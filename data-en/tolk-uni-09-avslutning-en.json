@@ -1,0 +1,214 @@
+{
+ "title": "通用09 结尾与下一步 (Avslutning och nästa steg)",
+ "lang": "en",
+ "priority": -92,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Nu börjar vi runda av. Jag sammanfattar vad vi har kommit överens om i dag.",
+   "en": "Now we'll start wrapping up. I'll summarise what we've agreed on today."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ja tack, en sammanfattning hjälper mig att komma ihåg allt när jag kommer hem.",
+   "en": "Yes please, a summary helps me remember everything when I get home."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du ska skicka in intyget senast den femtonde, och jag fattar beslut inom två veckor efter det.",
+   "en": "You must send in the certificate by the fifteenth at the latest, and I'll make a decision within two weeks after that."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag inte hinner få intyget i tid, vem ska jag kontakta och hur?",
+   "en": "If I don't manage to get the certificate in time, who should I contact and how?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ring växeln och be att få prata med mig, eller skicka ett meddelande via vår e-tjänst.",
+   "en": "Call the switchboard and ask to speak to me, or send a message via our e-service."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kommer nästa möte också att ha tolk? Jag vill gärna ha samma tolk om det går.",
+   "en": "Will the next meeting also have an interpreter? I'd like the same interpreter if possible."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi bokar tolk till nästa möte också. Jag kan inte lova samma tolk, men jag skriver önskemålet i journalen.",
+   "en": "We'll book an interpreter for the next meeting too. I can't promise the same one, but I'll note your wish in the record."
+  },
+  {
+   "speaker": "client",
+   "sv": "Har jag förstått rätt att jag inte behöver göra något mer förrän beslutet kommer?",
+   "en": "Have I understood correctly that I don't need to do anything else until the decision comes?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det stämmer, förutom intyget. Har du några sista frågor innan vi avslutar?",
+   "en": "That's right, apart from the certificate. Do you have any final questions before we finish?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Nej, allt känns tydligt nu. Tack för ett lugnt och respektfullt samtal.",
+   "en": "No, everything feels clear now. Thank you for a calm and respectful conversation."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tack själv för att du kom. Du får en skriftlig sammanfattning hemskickad inom några dagar.",
+   "en": "Thank you for coming. You'll receive a written summary at home within a few days."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hej då, och tack till tolken också. Vi ses vid nästa möte.",
+   "en": "Goodbye, and thank you to the interpreter as well. See you at the next meeting."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Nu börjar vi runda av. Jag sammanfattar vad vi har kommit överens om i dag.",
+   "answer_start": 13.1,
+   "answer_lang": "en",
+   "answer_text": "Now we'll start wrapping up. I'll summarise what we've agreed on today.",
+   "end": 18.62
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 20.12,
+   "orig_lang": "en",
+   "orig_text": "Yes please, a summary helps me remember everything when I get home.",
+   "answer_start": 29.28,
+   "answer_lang": "sv",
+   "answer_text": "Ja tack, en sammanfattning hjälper mig att komma ihåg allt när jag kommer hem.",
+   "end": 34.73
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 36.23,
+   "orig_lang": "sv",
+   "orig_text": "Du ska skicka in intyget senast den femtonde, och jag fattar beslut inom två veckor efter det.",
+   "answer_start": 49.12,
+   "answer_lang": "en",
+   "answer_text": "You must send in the certificate by the fifteenth at the latest, and I'll make a decision within two weeks after that.",
+   "end": 56.29
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 57.79,
+   "orig_lang": "en",
+   "orig_text": "If I don't manage to get the certificate in time, who should I contact and how?",
+   "answer_start": 67.79,
+   "answer_lang": "sv",
+   "answer_text": "Om jag inte hinner få intyget i tid, vem ska jag kontakta och hur?",
+   "end": 72.9
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 74.4,
+   "orig_lang": "sv",
+   "orig_text": "Ring växeln och be att få prata med mig, eller skicka ett meddelande via vår e-tjänst.",
+   "answer_start": 86.55,
+   "answer_lang": "en",
+   "answer_text": "Call the switchboard and ask to speak to me, or send a message via our e-service.",
+   "end": 92.23
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 93.73,
+   "orig_lang": "en",
+   "orig_text": "Will the next meeting also have an interpreter? I'd like the same interpreter if possible.",
+   "answer_start": 106.11,
+   "answer_lang": "sv",
+   "answer_text": "Kommer nästa möte också att ha tolk? Jag vill gärna ha samma tolk om det går.",
+   "end": 113.06
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 114.56,
+   "orig_lang": "sv",
+   "orig_text": "Vi bokar tolk till nästa möte också. Jag kan inte lova samma tolk, men jag skriver önskemålet i journalen.",
+   "answer_start": 131.89,
+   "answer_lang": "en",
+   "answer_text": "We'll book an interpreter for the next meeting too. I can't promise the same one, but I'll note your wish in the record.",
+   "end": 140.1
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 141.6,
+   "orig_lang": "en",
+   "orig_text": "Have I understood correctly that I don't need to do anything else until the decision comes?",
+   "answer_start": 152.16,
+   "answer_lang": "sv",
+   "answer_text": "Har jag förstått rätt att jag inte behöver göra något mer förrän beslutet kommer?",
+   "end": 157.52
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 159.02,
+   "orig_lang": "sv",
+   "orig_text": "Det stämmer, förutom intyget. Har du några sista frågor innan vi avslutar?",
+   "answer_start": 173.63,
+   "answer_lang": "en",
+   "answer_text": "That's right, apart from the certificate. Do you have any final questions before we finish?",
+   "end": 180.42
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 181.92,
+   "orig_lang": "en",
+   "orig_text": "No, everything feels clear now. Thank you for a calm and respectful conversation.",
+   "answer_start": 194.59,
+   "answer_lang": "sv",
+   "answer_text": "Nej, allt känns tydligt nu. Tack för ett lugnt och respektfullt samtal.",
+   "end": 201.8
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 203.3,
+   "orig_lang": "sv",
+   "orig_text": "Tack själv för att du kom. Du får en skriftlig sammanfattning hemskickad inom några dagar.",
+   "answer_start": 217.95,
+   "answer_lang": "en",
+   "answer_text": "Thank you for coming. You'll receive a written summary at home within a few days.",
+   "end": 224.16
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 225.66,
+   "orig_lang": "en",
+   "orig_text": "Goodbye, and thank you to the interpreter as well. See you at the next meeting.",
+   "answer_start": 237.2,
+   "answer_lang": "sv",
+   "answer_text": "Hej då, och tack till tolken också. Vi ses vid nästa möte.",
+   "end": 243.59
+  }
+ ],
+ "duration": 245.65
+}

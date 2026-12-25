@@ -1,0 +1,282 @@
+{
+ "title": "身份证号与协调号 (Personnummer och samordningsnummer)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har fått uppehållstillstånd och ska folkbokföras. Då får du personnummer från Skatteverket.",
+   "en": "You've received a residence permit and are going to register in the population register. Then you'll get a personal identity number from the Tax Agency."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har samordningsnummer sedan asyltiden. Vad är skillnaden mot personnummer?",
+   "en": "During the asylum period I had a coordination number. What's the difference from a personal identity number?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Samordningsnummer ges till personer som inte folkbokförs, för kontakt med myndigheter och arbete.",
+   "en": "A coordination number is given to people not registered in the population register, for contact with agencies and work."
+  },
+  {
+   "speaker": "client",
+   "sv": "Med personnummer kan jag få BankID, bankkonto och id-kort, eller hur?",
+   "en": "With a personal identity number I can get BankID, a bank account and ID, right?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, personnummer underlättar bank, vård, skola och myndighetskontakter. Id-kort ansöks hos Skatteverket.",
+   "en": "Yes, a personal identity number facilitates banking, healthcare, school and agency contact. ID is applied for at the Tax Agency."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnen föddes i Sverige under asyltiden. Får de personnummer automatiskt?",
+   "en": "My child was born in Sweden during the asylum period. Does she automatically get a personal identity number?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Barn som folkbokförs får personnummer. Födelseanmälan från sjukhuset och föräldrars status avgör.",
+   "en": "A child registered in the population register gets a personal identity number. The hospital birth report and parents' status decide."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång tid tar folkbokföringen? Jag behöver börja SFI och söka arbete.",
+   "en": "How long does population registration take? I need to start SFI and look for work."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Handläggningen tar vanligtvis fyra till åtta veckor om handlingarna är kompletta: pass, tillstånd, hyreskontrakt.",
+   "en": "With complete documents usually four to eight weeks: passport, permit, tenancy contract."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min adress är anläggningsboende fortfarande. Kan jag folkbokföras där?",
+   "en": "My address is still the accommodation centre. Can I register there?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Folkbokföring sker på bostaden där du bor stadigvarande. Kommunen hjälper till med bosättning efter tillstånd.",
+   "en": "Registration is at the home where you live long-term. After a permit, the municipality helps with settlement."
+  },
+  {
+   "speaker": "client",
+   "sv": "Personnumrets fyra sista siffror, ska jag skydda dem som lösenord?",
+   "en": "The last four digits of the personal identity number — should they be protected like a password?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Personnummer är offentlig uppgift i Sverige men ska hanteras försiktigt mot identitetsstöld. BankID är din nyckel.",
+   "en": "Personal identity numbers are public information in Sweden, but handle them carefully against identity theft. BankID is your key."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om uppgifterna är fel, till exempel födelsedatum från hemlandet, hur rättas det?",
+   "en": "If information is wrong, for example date of birth from my home country, how is it corrected?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kontakta Skatteverket med dokument som styrker rätt uppgift. Ändring av födelsetid kräver starka skäl.",
+   "en": "Contact the Tax Agency with documents proving the correct information. Changing date of birth requires strong reasons."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Med personnummer känner jag att livet i Sverige börjar på riktigt.",
+   "en": "Thank you. With a personal identity number it feels like life in Sweden truly begins."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har fått uppehållstillstånd och ska folkbokföras. Då får du personnummer från Skatteverket.",
+   "answer_start": 15.4,
+   "answer_lang": "en",
+   "answer_text": "You've received a residence permit and are going to register in the population register. Then you'll get a personal identity number from the Tax Agency.",
+   "end": 25.05
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 26.55,
+   "orig_lang": "en",
+   "orig_text": "During the asylum period I had a coordination number. What's the difference from a personal identity number?",
+   "answer_start": 41.09,
+   "answer_lang": "sv",
+   "answer_text": "Jag har samordningsnummer sedan asyltiden. Vad är skillnaden mot personnummer?",
+   "end": 48.56
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 50.06,
+   "orig_lang": "sv",
+   "orig_text": "Samordningsnummer ges till personer som inte folkbokförs, för kontakt med myndigheter och arbete.",
+   "answer_start": 63.78,
+   "answer_lang": "en",
+   "answer_text": "A coordination number is given to people not registered in the population register, for contact with agencies and work.",
+   "end": 71.51
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 73.01,
+   "orig_lang": "en",
+   "orig_text": "With a personal identity number I can get BankID, a bank account and ID, right?",
+   "answer_start": 84.69,
+   "answer_lang": "sv",
+   "answer_text": "Med personnummer kan jag få BankID, bankkonto och id-kort, eller hur?",
+   "end": 90.98
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 92.48,
+   "orig_lang": "sv",
+   "orig_text": "Ja, personnummer underlättar bank, vård, skola och myndighetskontakter. Id-kort ansöks hos Skatteverket.",
+   "answer_start": 112.29,
+   "answer_lang": "en",
+   "answer_text": "Yes, a personal identity number facilitates banking, healthcare, school and agency contact. ID is applied for at the Tax Agency.",
+   "end": 122.9
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 124.4,
+   "orig_lang": "en",
+   "orig_text": "My child was born in Sweden during the asylum period. Does she automatically get a personal identity number?",
+   "answer_start": 139.69,
+   "answer_lang": "sv",
+   "answer_text": "Barnen föddes i Sverige under asyltiden. Får de personnummer automatiskt?",
+   "end": 147.21
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 148.71,
+   "orig_lang": "sv",
+   "orig_text": "Barn som folkbokförs får personnummer. Födelseanmälan från sjukhuset och föräldrars status avgör.",
+   "answer_start": 166.26,
+   "answer_lang": "en",
+   "answer_text": "A child registered in the population register gets a personal identity number. The hospital birth report and parents' status decide.",
+   "end": 175.55
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 177.05,
+   "orig_lang": "en",
+   "orig_text": "How long does population registration take? I need to start SFI and look for work.",
+   "answer_start": 190.42,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid tar folkbokföringen? Jag behöver börja SFI och söka arbete.",
+   "end": 198.08
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 199.58,
+   "orig_lang": "sv",
+   "orig_text": "Handläggningen tar vanligtvis fyra till åtta veckor om handlingarna är kompletta: pass, tillstånd, hyreskontrakt.",
+   "answer_start": 215.69,
+   "answer_lang": "en",
+   "answer_text": "With complete documents usually four to eight weeks: passport, permit, tenancy contract.",
+   "end": 222.8
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 224.3,
+   "orig_lang": "en",
+   "orig_text": "My address is still the accommodation centre. Can I register there?",
+   "answer_start": 234.58,
+   "answer_lang": "sv",
+   "answer_text": "Min adress är anläggningsboende fortfarande. Kan jag folkbokföras där?",
+   "end": 242.12
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 243.62,
+   "orig_lang": "sv",
+   "orig_text": "Folkbokföring sker på bostaden där du bor stadigvarande. Kommunen hjälper till med bosättning efter tillstånd.",
+   "answer_start": 260.57,
+   "answer_lang": "en",
+   "answer_text": "Registration is at the home where you live long-term. After a permit, the municipality helps with settlement.",
+   "end": 268.76
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 270.26,
+   "orig_lang": "en",
+   "orig_text": "The last four digits of the personal identity number — should they be protected like a password?",
+   "answer_start": 282.04,
+   "answer_lang": "sv",
+   "answer_text": "Personnumrets fyra sista siffror, ska jag skydda dem som lösenord?",
+   "end": 287.9
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 289.4,
+   "orig_lang": "sv",
+   "orig_text": "Personnummer är offentlig uppgift i Sverige men ska hanteras försiktigt mot identitetsstöld. BankID är din nyckel.",
+   "answer_start": 307.66,
+   "answer_lang": "en",
+   "answer_text": "Personal identity numbers are public information in Sweden, but handle them carefully against identity theft. BankID is your key.",
+   "end": 317.43
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 318.93,
+   "orig_lang": "en",
+   "orig_text": "If information is wrong, for example date of birth from my home country, how is it corrected?",
+   "answer_start": 330.75,
+   "answer_lang": "sv",
+   "answer_text": "Om uppgifterna är fel, till exempel födelsedatum från hemlandet, hur rättas det?",
+   "end": 337.55
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 339.05,
+   "orig_lang": "sv",
+   "orig_text": "Kontakta Skatteverket med dokument som styrker rätt uppgift. Ändring av födelsetid kräver starka skäl.",
+   "answer_start": 356.62,
+   "answer_lang": "en",
+   "answer_text": "Contact the Tax Agency with documents proving the correct information. Changing date of birth requires strong reasons.",
+   "end": 365.55
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 367.05,
+   "orig_lang": "en",
+   "orig_text": "Thank you. With a personal identity number it feels like life in Sweden truly begins.",
+   "answer_start": 380.23,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Med personnummer känner jag att livet i Sverige börjar på riktigt.",
+   "end": 386.29
+  }
+ ],
+ "duration": 388.51
+}

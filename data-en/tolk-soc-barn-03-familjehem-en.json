@@ -1,0 +1,282 @@
+{
+ "title": "寄养家庭安置 (Familjehem)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Er dotter, tolv år, ska placeras i familjehem enligt vårdplanen. I dag träffar ni familjehemmet.",
+   "en": "Your twelve-year-old daughter will be placed in a foster home according to the care plan. Today you'll meet the foster family."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag förstår att jag inte kan ta hand om henne just nu på grund av mitt missbruk, men det gör ont.",
+   "en": "I understand I can't care for her right now because of my addiction, but it hurts."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Placeringen är frivillig enligt SoL så länge samtycket gäller. Målet är återförening när situationen stabiliserats.",
+   "en": "As long as consent is valid, placement is voluntary under the Social Services Act. The goal is reunification when the situation stabilises."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur ofta får jag träffa henne? Hon är det viktigaste i mitt liv.",
+   "en": "How often can I see her? She's the most important thing in my life."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Umgänge planeras varannan helg med stöd i början, och telefonsamtal två gånger i veckan.",
+   "en": "The contact plan is every other weekend, with support at first, and phone calls twice a week."
+  },
+  {
+   "speaker": "client",
+   "sv": "Familjehemmet talar bara svenska. Hon ska inte glömma kinesiska och vår kultur.",
+   "en": "The foster family only speaks Swedish. She shouldn't forget Chinese and our culture."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi skriver i genomförandeplanen: modersmålsundervisning, kinesisk mat ibland och firande av högtider.",
+   "en": "We'll write into the implementation plan: mother-tongue teaching, occasional Chinese food and festival celebrations."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vem bestämmer om skola, läkare och pass? Jag är fortfarande hennes mamma.",
+   "en": "Who decides about school, doctors and passport? I'm still her mother."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du behåller vårdnaden vid SoL-placering, men socialnämnden ansvarar för den dagliga omsorgen under placeringen.",
+   "en": "In a voluntary placement you keep custody, but the social welfare board is responsible for day-to-day care during placement."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur länge ska hon bo där? Jag går i behandling och lämnar prover varje vecka.",
+   "en": "How long will she live there? I'm in treatment and provide test samples every week."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vårdplanen följs upp var sjätte månad. Omprövning sker utifrån hennes behov och din förändring.",
+   "en": "The care plan is followed up every six months. It's reviewed based on her needs and your change."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får hon en egen socialsekreterare som hon kan ringa om hon är ledsen?",
+   "en": "Does she have her own social worker she can call when she's sad?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, barnsekreteraren besöker henne regelbundet och hon får nummer till jouren på kvällar.",
+   "en": "Yes, the child's social worker visits her regularly, and she has an evening on-call number."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill skriva brev till henne varje vecka. Kan familjehemmet läsa dem för henne?",
+   "en": "I want to write her a letter every week. Can the foster family read it to her?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Självklart, kontakt mellan er uppmuntras om det är bra för henne. Vi planerar första umgänget på lördag.",
+   "en": "Of course, contact between you is encouraged if it's good for her. We'll plan the first visit on Saturday."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Säg till henne att mamma kämpar för att bli frisk och komma tillbaka.",
+   "en": "Thank you. Tell her Mum is working on recovery and coming back."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Er dotter, tolv år, ska placeras i familjehem enligt vårdplanen. I dag träffar ni familjehemmet.",
+   "answer_start": 17.22,
+   "answer_lang": "en",
+   "answer_text": "Your twelve-year-old daughter will be placed in a foster home according to the care plan. Today you'll meet the foster family.",
+   "end": 25.17
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 26.67,
+   "orig_lang": "en",
+   "orig_text": "I understand I can't care for her right now because of my addiction, but it hurts.",
+   "answer_start": 37.04,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår att jag inte kan ta hand om henne just nu på grund av mitt missbruk, men det gör ont.",
+   "end": 43.16
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 44.66,
+   "orig_lang": "sv",
+   "orig_text": "Placeringen är frivillig enligt SoL så länge samtycket gäller. Målet är återförening när situationen stabiliserats.",
+   "answer_start": 63.45,
+   "answer_lang": "en",
+   "answer_text": "As long as consent is valid, placement is voluntary under the Social Services Act. The goal is reunification when the situation stabilises.",
+   "end": 73.93
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 75.43,
+   "orig_lang": "en",
+   "orig_text": "How often can I see her? She's the most important thing in my life.",
+   "answer_start": 86.69,
+   "answer_lang": "sv",
+   "answer_text": "Hur ofta får jag träffa henne? Hon är det viktigaste i mitt liv.",
+   "end": 92.79
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 94.29,
+   "orig_lang": "sv",
+   "orig_text": "Umgänge planeras varannan helg med stöd i början, och telefonsamtal två gånger i veckan.",
+   "answer_start": 107.45,
+   "answer_lang": "en",
+   "answer_text": "The contact plan is every other weekend, with support at first, and phone calls twice a week.",
+   "end": 114.03
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 115.53,
+   "orig_lang": "en",
+   "orig_text": "The foster family only speaks Swedish. She shouldn't forget Chinese and our culture.",
+   "answer_start": 127.96,
+   "answer_lang": "sv",
+   "answer_text": "Familjehemmet talar bara svenska. Hon ska inte glömma kinesiska och vår kultur.",
+   "end": 135.53
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 137.03,
+   "orig_lang": "sv",
+   "orig_text": "Vi skriver i genomförandeplanen: modersmålsundervisning, kinesisk mat ibland och firande av högtider.",
+   "answer_start": 152.94,
+   "answer_lang": "en",
+   "answer_text": "We'll write into the implementation plan: mother-tongue teaching, occasional Chinese food and festival celebrations.",
+   "end": 160.89
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 162.39,
+   "orig_lang": "en",
+   "orig_text": "Who decides about school, doctors and passport? I'm still her mother.",
+   "answer_start": 174.03,
+   "answer_lang": "sv",
+   "answer_text": "Vem bestämmer om skola, läkare och pass? Jag är fortfarande hennes mamma.",
+   "end": 181.79
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 183.29,
+   "orig_lang": "sv",
+   "orig_text": "Du behåller vårdnaden vid SoL-placering, men socialnämnden ansvarar för den dagliga omsorgen under placeringen.",
+   "answer_start": 198.22,
+   "answer_lang": "en",
+   "answer_text": "In a voluntary placement you keep custody, but the social welfare board is responsible for day-to-day care during placement.",
+   "end": 206.22
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 207.72,
+   "orig_lang": "en",
+   "orig_text": "How long will she live there? I'm in treatment and provide test samples every week.",
+   "answer_start": 219.59,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge ska hon bo där? Jag går i behandling och lämnar prover varje vecka.",
+   "end": 226.77
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 228.27,
+   "orig_lang": "sv",
+   "orig_text": "Vårdplanen följs upp var sjätte månad. Omprövning sker utifrån hennes behov och din förändring.",
+   "answer_start": 244.05,
+   "answer_lang": "en",
+   "answer_text": "The care plan is followed up every six months. It's reviewed based on her needs and your change.",
+   "end": 251.04
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 252.54,
+   "orig_lang": "en",
+   "orig_text": "Does she have her own social worker she can call when she's sad?",
+   "answer_start": 260.9,
+   "answer_lang": "sv",
+   "answer_text": "Får hon en egen socialsekreterare som hon kan ringa om hon är ledsen?",
+   "end": 266.16
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 267.66,
+   "orig_lang": "sv",
+   "orig_text": "Ja, barnsekreteraren besöker henne regelbundet och hon får nummer till jouren på kvällar.",
+   "answer_start": 280.17,
+   "answer_lang": "en",
+   "answer_text": "Yes, the child's social worker visits her regularly, and she has an evening on-call number.",
+   "end": 286.6
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 288.1,
+   "orig_lang": "en",
+   "orig_text": "I want to write her a letter every week. Can the foster family read it to her?",
+   "answer_start": 299.41,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill skriva brev till henne varje vecka. Kan familjehemmet läsa dem för henne?",
+   "end": 306.51
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 308.01,
+   "orig_lang": "sv",
+   "orig_text": "Självklart, kontakt mellan er uppmuntras om det är bra för henne. Vi planerar första umgänget på lördag.",
+   "answer_start": 324.56,
+   "answer_lang": "en",
+   "answer_text": "Of course, contact between you is encouraged if it's good for her. We'll plan the first visit on Saturday.",
+   "end": 332.36
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 333.86,
+   "orig_lang": "en",
+   "orig_text": "Thank you. Tell her Mum is working on recovery and coming back.",
+   "answer_start": 344.0,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Säg till henne att mamma kämpar för att bli frisk och komma tillbaka.",
+   "end": 350.39
+  }
+ ],
+ "duration": 352.62
+}

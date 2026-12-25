@@ -1,0 +1,282 @@
+{
+ "title": "SoL联系人心理健康 (Kontaktperson SoL)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har beviljats kontaktperson enligt socialtjänstlagen för social samvaro och stöd i vardagen.",
+   "en": "You've been granted an SoL contact person for socialising and everyday support."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har depression och ångest och träffar nästan ingen. Familjen bor i Kina.",
+   "en": "I have depression and anxiety and hardly see anyone. My family lives in China."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kontaktpersonen träffar dig två gånger i månaden för promenad, fika eller kulturaktivitet.",
+   "en": "The contact person meets you twice a month for walks, coffee or cultural activities."
+  },
+  {
+   "speaker": "client",
+   "sv": "Är kontaktpersonen utbildad i psykisk ohälsa? Jag vill inte förklara allt från början.",
+   "en": "Is the contact person trained in mental health? I don't want to explain everything from the beginning."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kontaktpersoner får introduktion och handledning. Matchning sker efter intressen och erfarenhet.",
+   "en": "Contact persons receive introduction and supervision. Matching is by interests and experience."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag tycker om natur och fotografering. En lugn person passar mig bäst.",
+   "en": "I like nature and photography. A calm person suits me best."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi föreslår en kontaktperson med samma intressen. Ni provar tre träffar och utvärderar.",
+   "en": "We'll recommend a contact person with similar interests. You'll try three meetings and evaluate."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan kontaktpersonen följa med till vårdcentralen eller myndigheter som stöd?",
+   "en": "Can the contact person accompany me to the health centre or agencies as support?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Socialt stöd vid besök kan ingå om det skrivs i planen, men inte terapi eller myndighetsbeslut.",
+   "en": "If stated in the plan, accompaniment to appointments as social support can be included, but not treatment or agency decisions."
+  },
+  {
+   "speaker": "client",
+   "sv": "Sekretess gäller väl? Jag berättar privata saker när vi promenerar.",
+   "en": "Confidentiality applies, right? I talk about private matters on walks."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kontaktpersonen har tystnadsplikt. Vid allvarlig oro för din säkerhet kontaktas handläggaren.",
+   "en": "The contact person is bound by confidentiality. If there's serious concern for your safety, they contact the assessor."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om vi inte trivs ihop, kan jag byta utan att det blir konstigt?",
+   "en": "If we don't get on, can I change without embarrassment?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, meddela handläggaren så ordnar vi ny matchning. Relationen ska kännas trygg för båda.",
+   "en": "Yes, notify the assessor to arrange a new match. The relationship should feel safe for both."
+  },
+  {
+   "speaker": "client",
+   "sv": "Målet är att jag vågar gå till träffpunkten själv så småningom.",
+   "en": "The goal is for me eventually to dare go to the activity centre myself."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kontaktperson kan vara brygga till andra sociala sammanhang. Uppföljning om sex månader.",
+   "en": "The contact person can be a bridge to other social contact. Follow-up in six months."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. En människa som väntar på mig gör veckan lättare.",
+   "en": "Thank you. Having someone waiting for me makes the week easier."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har beviljats kontaktperson enligt socialtjänstlagen för social samvaro och stöd i vardagen.",
+   "answer_start": 13.2,
+   "answer_lang": "en",
+   "answer_text": "You've been granted an SoL contact person for socialising and everyday support.",
+   "end": 18.57
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 20.07,
+   "orig_lang": "en",
+   "orig_text": "I have depression and anxiety and hardly see anyone. My family lives in China.",
+   "answer_start": 32.78,
+   "answer_lang": "sv",
+   "answer_text": "Jag har depression och ångest och träffar nästan ingen. Familjen bor i Kina.",
+   "end": 40.35
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 41.85,
+   "orig_lang": "sv",
+   "orig_text": "Kontaktpersonen träffar dig två gånger i månaden för promenad, fika eller kulturaktivitet.",
+   "answer_start": 55.0,
+   "answer_lang": "en",
+   "answer_text": "The contact person meets you twice a month for walks, coffee or cultural activities.",
+   "end": 61.12
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 62.62,
+   "orig_lang": "en",
+   "orig_text": "Is the contact person trained in mental health? I don't want to explain everything from the beginning.",
+   "answer_start": 75.8,
+   "answer_lang": "sv",
+   "answer_text": "Är kontaktpersonen utbildad i psykisk ohälsa? Jag vill inte förklara allt från början.",
+   "end": 83.99
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 85.49,
+   "orig_lang": "sv",
+   "orig_text": "Kontaktpersoner får introduktion och handledning. Matchning sker efter intressen och erfarenhet.",
+   "answer_start": 101.64,
+   "answer_lang": "en",
+   "answer_text": "Contact persons receive introduction and supervision. Matching is by interests and experience.",
+   "end": 109.25
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 110.75,
+   "orig_lang": "en",
+   "orig_text": "I like nature and photography. A calm person suits me best.",
+   "answer_start": 121.22,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker om natur och fotografering. En lugn person passar mig bäst.",
+   "end": 128.33
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 129.83,
+   "orig_lang": "sv",
+   "orig_text": "Vi föreslår en kontaktperson med samma intressen. Ni provar tre träffar och utvärderar.",
+   "answer_start": 145.52,
+   "answer_lang": "en",
+   "answer_text": "We'll recommend a contact person with similar interests. You'll try three meetings and evaluate.",
+   "end": 152.88
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 154.38,
+   "orig_lang": "en",
+   "orig_text": "Can the contact person accompany me to the health centre or agencies as support?",
+   "answer_start": 164.52,
+   "answer_lang": "sv",
+   "answer_text": "Kan kontaktpersonen följa med till vårdcentralen eller myndigheter som stöd?",
+   "end": 170.35
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 171.85,
+   "orig_lang": "sv",
+   "orig_text": "Socialt stöd vid besök kan ingå om det skrivs i planen, men inte terapi eller myndighetsbeslut.",
+   "answer_start": 186.29,
+   "answer_lang": "en",
+   "answer_text": "If stated in the plan, accompaniment to appointments as social support can be included, but not treatment or agency decisions.",
+   "end": 194.9
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 196.4,
+   "orig_lang": "en",
+   "orig_text": "Confidentiality applies, right? I talk about private matters on walks.",
+   "answer_start": 208.36,
+   "answer_lang": "sv",
+   "answer_text": "Sekretess gäller väl? Jag berättar privata saker när vi promenerar.",
+   "end": 215.46
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 216.96,
+   "orig_lang": "sv",
+   "orig_text": "Kontaktpersonen har tystnadsplikt. Vid allvarlig oro för din säkerhet kontaktas handläggaren.",
+   "answer_start": 233.01,
+   "answer_lang": "en",
+   "answer_text": "The contact person is bound by confidentiality. If there's serious concern for your safety, they contact the assessor.",
+   "end": 241.63
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 243.13,
+   "orig_lang": "en",
+   "orig_text": "If we don't get on, can I change without embarrassment?",
+   "answer_start": 250.93,
+   "answer_lang": "sv",
+   "answer_text": "Om vi inte trivs ihop, kan jag byta utan att det blir konstigt?",
+   "end": 256.16
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 257.66,
+   "orig_lang": "sv",
+   "orig_text": "Ja, meddela handläggaren så ordnar vi ny matchning. Relationen ska kännas trygg för båda.",
+   "answer_start": 272.85,
+   "answer_lang": "en",
+   "answer_text": "Yes, notify the assessor to arrange a new match. The relationship should feel safe for both.",
+   "end": 280.29
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 281.79,
+   "orig_lang": "en",
+   "orig_text": "The goal is for me eventually to dare go to the activity centre myself.",
+   "answer_start": 291.23,
+   "answer_lang": "sv",
+   "answer_text": "Målet är att jag vågar gå till träffpunkten själv så småningom.",
+   "end": 296.08
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 297.58,
+   "orig_lang": "sv",
+   "orig_text": "Kontaktperson kan vara brygga till andra sociala sammanhang. Uppföljning om sex månader.",
+   "answer_start": 312.43,
+   "answer_lang": "en",
+   "answer_text": "The contact person can be a bridge to other social contact. Follow-up in six months.",
+   "end": 319.34
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 320.84,
+   "orig_lang": "en",
+   "orig_text": "Thank you. Having someone waiting for me makes the week easier.",
+   "answer_start": 330.51,
+   "answer_lang": "sv",
+   "answer_text": "Tack. En människa som väntar på mig gör veckan lättare.",
+   "end": 336.23
+  }
+ ],
+ "duration": 338.48
+}

@@ -1,0 +1,282 @@
+{
+ "title": "心理健康住房支持 (Boendestöd)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har beviljats boendestöd enligt socialtjänstlagen. Stödet hjälper dig klara vardagen i eget boende.",
+   "en": "You've been granted SoL housing support. The support helps you manage everyday life in your own home."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har schizofreni och perioder när jag inte orkar städa, handla eller öppna post.",
+   "en": "I have schizophrenia, and sometimes I don't have the energy to clean, shop or open post."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Boendestödjaren kommer tre gånger i veckan: struktur, matlagning, tvätt och myndighetskontakter tillsammans.",
+   "en": "The housing support worker comes three times a week: structure, cooking, laundry and contacting agencies together."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill inte att personalen gör allt åt mig. Jag vill lära mig själv igen.",
+   "en": "I don't want staff to do everything for me. I want to learn to do it myself again."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Målet är självständighet. Vi gör saker tillsammans och tränar färdigheter steg för steg.",
+   "en": "The goal is independence. We do things together and gradually train skills."
+  },
+  {
+   "speaker": "client",
+   "sv": "Medicinen tar jag via psykiatrin. Boendestöd påminner mig ibland när jag glömmer.",
+   "en": "Medication is through psychiatry. Housing support sometimes reminds me when I forget."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Samverkan med psykiatrin sker med ditt samtycke, gärna via SIP så alla har samma plan.",
+   "en": "With your consent we cooperate with psychiatry, preferably through a SIP so everyone has the same plan."
+  },
+  {
+   "speaker": "client",
+   "sv": "Grannarna klagar på lukt från lägenheten när jag mår dåligt. Jag skäms.",
+   "en": "When I'm unwell, neighbours complain about smells from the flat. I'm ashamed."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi arbetar förebyggande med städning och sophantering för att behålla bostaden. Hyresvärden informeras vid behov med samtycke.",
+   "en": "We clean and handle rubbish preventively to keep your home. If needed, the landlord is notified with your consent."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ekonomin: räkningar blir liggande och inkasso kommer. God man har jag funderat på.",
+   "en": "Finances: bills are left, debt collection comes. I've considered a guardian."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Boendestöd hjälper sortera post och betala i tid. God man prövas separat hos överförmyndaren.",
+   "en": "Housing support helps sort post and pay on time. A guardian is examined separately by the chief guardian's office."
+  },
+  {
+   "speaker": "client",
+   "sv": "Socialt isolerar jag mig. Vänner har försvunnit under sjukdomsåren.",
+   "en": "I'm socially isolated. Friends disappeared during the years of illness."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Träffpunkt och sysselsättning kan ingå i planen för social gemenskap i din takt.",
+   "en": "Activity centres and activities can be included in the plan, socialising at your pace."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag blir akut dålig på natten, vem ringer jag? Boendestöd är dagtid.",
+   "en": "Who do I call if I acutely get worse at night? Housing support is daytime."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Psykiatrins jour, 1177 eller 112 vid akut fara. Krisplan skrivs med varningssignaler och kontakter.",
+   "en": "The psychiatric on-call service, 1177, or 112 in acute danger. The crisis plan states warning signs and contacts."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Med boendestöd kan jag bo kvar hemma och må bättre.",
+   "en": "Thank you. With housing support I can stay at home and get better."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har beviljats boendestöd enligt socialtjänstlagen. Stödet hjälper dig klara vardagen i eget boende.",
+   "answer_start": 16.99,
+   "answer_lang": "en",
+   "answer_text": "You've been granted SoL housing support. The support helps you manage everyday life in your own home.",
+   "end": 24.21
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 25.71,
+   "orig_lang": "en",
+   "orig_text": "I have schizophrenia, and sometimes I don't have the energy to clean, shop or open post.",
+   "answer_start": 37.21,
+   "answer_lang": "sv",
+   "answer_text": "Jag har schizofreni och perioder när jag inte orkar städa, handla eller öppna post.",
+   "end": 43.91
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 45.41,
+   "orig_lang": "sv",
+   "orig_text": "Boendestödjaren kommer tre gånger i veckan: struktur, matlagning, tvätt och myndighetskontakter tillsammans.",
+   "answer_start": 61.1,
+   "answer_lang": "en",
+   "answer_text": "The housing support worker comes three times a week: structure, cooking, laundry and contacting agencies together.",
+   "end": 69.4
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 70.9,
+   "orig_lang": "en",
+   "orig_text": "I don't want staff to do everything for me. I want to learn to do it myself again.",
+   "answer_start": 82.72,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill inte att personalen gör allt åt mig. Jag vill lära mig själv igen.",
+   "end": 89.12
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 90.62,
+   "orig_lang": "sv",
+   "orig_text": "Målet är självständighet. Vi gör saker tillsammans och tränar färdigheter steg för steg.",
+   "answer_start": 105.89,
+   "answer_lang": "en",
+   "answer_text": "The goal is independence. We do things together and gradually train skills.",
+   "end": 112.13
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 113.63,
+   "orig_lang": "en",
+   "orig_text": "Medication is through psychiatry. Housing support sometimes reminds me when I forget.",
+   "answer_start": 126.2,
+   "answer_lang": "sv",
+   "answer_text": "Medicinen tar jag via psykiatrin. Boendestöd påminner mig ibland när jag glömmer.",
+   "end": 134.03
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 135.53,
+   "orig_lang": "sv",
+   "orig_text": "Samverkan med psykiatrin sker med ditt samtycke, gärna via SIP så alla har samma plan.",
+   "answer_start": 148.88,
+   "answer_lang": "en",
+   "answer_text": "With your consent we cooperate with psychiatry, preferably through a SIP so everyone has the same plan.",
+   "end": 156.03
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 157.53,
+   "orig_lang": "en",
+   "orig_text": "When I'm unwell, neighbours complain about smells from the flat. I'm ashamed.",
+   "answer_start": 169.49,
+   "answer_lang": "sv",
+   "answer_text": "Grannarna klagar på lukt från lägenheten när jag mår dåligt. Jag skäms.",
+   "end": 176.64
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 178.14,
+   "orig_lang": "sv",
+   "orig_text": "Vi arbetar förebyggande med städning och sophantering för att behålla bostaden. Hyresvärden informeras vid behov med samtycke.",
+   "answer_start": 197.28,
+   "answer_lang": "en",
+   "answer_text": "We clean and handle rubbish preventively to keep your home. If needed, the landlord is notified with your consent.",
+   "end": 205.51
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 207.01,
+   "orig_lang": "en",
+   "orig_text": "Finances: bills are left, debt collection comes. I've considered a guardian.",
+   "answer_start": 219.63,
+   "answer_lang": "sv",
+   "answer_text": "Ekonomin: räkningar blir liggande och inkasso kommer. God man har jag funderat på.",
+   "end": 227.99
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 229.49,
+   "orig_lang": "sv",
+   "orig_text": "Boendestöd hjälper sortera post och betala i tid. God man prövas separat hos överförmyndaren.",
+   "answer_start": 246.67,
+   "answer_lang": "en",
+   "answer_text": "Housing support helps sort post and pay on time. A guardian is examined separately by the chief guardian's office.",
+   "end": 255.17
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 256.67,
+   "orig_lang": "en",
+   "orig_text": "I'm socially isolated. Friends disappeared during the years of illness.",
+   "answer_start": 267.98,
+   "answer_lang": "sv",
+   "answer_text": "Socialt isolerar jag mig. Vänner har försvunnit under sjukdomsåren.",
+   "end": 275.06
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 276.56,
+   "orig_lang": "sv",
+   "orig_text": "Träffpunkt och sysselsättning kan ingå i planen för social gemenskap i din takt.",
+   "answer_start": 288.75,
+   "answer_lang": "en",
+   "answer_text": "Activity centres and activities can be included in the plan, socialising at your pace.",
+   "end": 294.96
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 296.46,
+   "orig_lang": "en",
+   "orig_text": "Who do I call if I acutely get worse at night? Housing support is daytime.",
+   "answer_start": 308.75,
+   "answer_lang": "sv",
+   "answer_text": "Om jag blir akut dålig på natten, vem ringer jag? Boendestöd är dagtid.",
+   "end": 316.12
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 317.62,
+   "orig_lang": "sv",
+   "orig_text": "Psykiatrins jour, 1177 eller 112 vid akut fara. Krisplan skrivs med varningssignaler och kontakter.",
+   "answer_start": 337.1,
+   "answer_lang": "en",
+   "answer_text": "The psychiatric on-call service, 1177, or 112 in acute danger. The crisis plan states warning signs and contacts.",
+   "end": 347.88
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 349.38,
+   "orig_lang": "en",
+   "orig_text": "Thank you. With housing support I can stay at home and get better.",
+   "answer_start": 359.66,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Med boendestöd kan jag bo kvar hemma och må bättre.",
+   "end": 365.69
+  }
+ ],
+ "duration": 367.92
+}

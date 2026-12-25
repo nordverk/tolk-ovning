@@ -1,0 +1,282 @@
+{
+ "title": "结婚与离婚手续 (Äktenskap och skilsmässa)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Ni vill gifta er. Först ansöker ni om hindersprövning hos Skatteverket för att kontrollera att inga hinder finns.",
+   "en": "You want to get married. First apply to the Tax Agency for an impediment review, to confirm there are no obstacles."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är svensk medborgare, min partner har uppehållstillstånd. Vilka dokument behövs?",
+   "en": "I'm a Swedish citizen and my partner has a residence permit. What documents are needed?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Personbevis, legitimation och om någon varit gift tidigare: skilsmässodom eller dödsbevis översatt.",
+   "en": "Personal certificate, ID, and if previously married: divorce judgment or a translated death certificate."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hindersprövningen gäller hur länge? Vi planerar vigsel i juni på rådhuset.",
+   "en": "How long is the impediment review valid? We plan a town hall wedding in June."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Intyget gäller fyra månader. Borgerlig vigsel bokas hos kommunen, två vittnen ska närvara.",
+   "en": "The certificate is valid for four months. Civil weddings are booked with the municipality, with two witnesses present."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer juridiskt när vi gifter oss med egendom och skulder?",
+   "en": "Legally, how are property and debts handled after marriage?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Giftorättsgods delas lika vid skilsmässa om ni inte skriver äktenskapsförord om enskild egendom.",
+   "en": "On divorce, marital property is divided equally, unless you write a prenuptial agreement making it separate property."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min syster ska skilja sig. Hur går skilsmässa till om båda är överens?",
+   "en": "My sister is getting divorced. If both agree, how does divorce proceed?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ansökan skickas till tingsrätten. Finns barn under 16 år eller om bara en vill skiljas gäller betänketid sex månader.",
+   "en": "The application goes to the district court. If there are children under 16 or only one spouse wants divorce, there's a six-month reconsideration period."
+  },
+  {
+   "speaker": "client",
+   "sv": "Under betänketiden, måste de bo tillsammans? De bråkar varje dag.",
+   "en": "Must they live together during the reconsideration period? They argue every day."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, de kan bo isär. Efter betänketiden ska skilsmässan fullföljas inom sex månader, annars förfaller ansökan.",
+   "en": "No, they can live apart. After the reconsideration period, the divorce must be completed within six months, otherwise the application lapses."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bodelning av lägenhet och lån, vem hjälper till om de inte kommer överens?",
+   "en": "For division of the flat and loans, who helps if they disagree?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bodelningsförrättare kan utses av tingsrätten. Avtal om vårdnad och underhåll prövas separat.",
+   "en": "The district court can appoint an estate division executor. Custody and maintenance agreements are examined separately."
+  },
+  {
+   "speaker": "client",
+   "sv": "Efternamn efter vigsel, kan vi behålla våra egna namn?",
+   "en": "And surnames after marriage — can we keep our own?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, ni väljer gemensamt efternamn eller behåller era. Anmälan görs till Skatteverket.",
+   "en": "Yes, you choose a common surname or keep your own. Report it to the Tax Agency."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Vi ansöker om hindersprövning i dag och bokar vigsel i juni.",
+   "en": "Thank you. We'll apply for the impediment review today and book the June wedding."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ni vill gifta er. Först ansöker ni om hindersprövning hos Skatteverket för att kontrollera att inga hinder finns.",
+   "answer_start": 16.99,
+   "answer_lang": "en",
+   "answer_text": "You want to get married. First apply to the Tax Agency for an impediment review, to confirm there are no obstacles.",
+   "end": 25.48
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 26.98,
+   "orig_lang": "en",
+   "orig_text": "I'm a Swedish citizen and my partner has a residence permit. What documents are needed?",
+   "answer_start": 39.6,
+   "answer_lang": "sv",
+   "answer_text": "Jag är svensk medborgare, min partner har uppehållstillstånd. Vilka dokument behövs?",
+   "end": 48.05
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 49.55,
+   "orig_lang": "sv",
+   "orig_text": "Personbevis, legitimation och om någon varit gift tidigare: skilsmässodom eller dödsbevis översatt.",
+   "answer_start": 64.64,
+   "answer_lang": "en",
+   "answer_text": "Personal certificate, ID, and if previously married: divorce judgment or a translated death certificate.",
+   "end": 72.34
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 73.84,
+   "orig_lang": "en",
+   "orig_text": "How long is the impediment review valid? We plan a town hall wedding in June.",
+   "answer_start": 85.99,
+   "answer_lang": "sv",
+   "answer_text": "Hindersprövningen gäller hur länge? Vi planerar vigsel i juni på rådhuset.",
+   "end": 93.82
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 95.32,
+   "orig_lang": "sv",
+   "orig_text": "Intyget gäller fyra månader. Borgerlig vigsel bokas hos kommunen, två vittnen ska närvara.",
+   "answer_start": 111.57,
+   "answer_lang": "en",
+   "answer_text": "The certificate is valid for four months. Civil weddings are booked with the municipality, with two witnesses present.",
+   "end": 120.06
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 121.56,
+   "orig_lang": "en",
+   "orig_text": "Legally, how are property and debts handled after marriage?",
+   "answer_start": 129.97,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer juridiskt när vi gifter oss med egendom och skulder?",
+   "end": 135.23
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 136.73,
+   "orig_lang": "sv",
+   "orig_text": "Giftorättsgods delas lika vid skilsmässa om ni inte skriver äktenskapsförord om enskild egendom.",
+   "answer_start": 150.64,
+   "answer_lang": "en",
+   "answer_text": "On divorce, marital property is divided equally, unless you write a prenuptial agreement making it separate property.",
+   "end": 158.49
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 159.99,
+   "orig_lang": "en",
+   "orig_text": "My sister is getting divorced. If both agree, how does divorce proceed?",
+   "answer_start": 172.28,
+   "answer_lang": "sv",
+   "answer_text": "Min syster ska skilja sig. Hur går skilsmässa till om båda är överens?",
+   "end": 179.51
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 181.01,
+   "orig_lang": "sv",
+   "orig_text": "Ansökan skickas till tingsrätten. Finns barn under 16 år eller om bara en vill skiljas gäller betänketid sex månader.",
+   "answer_start": 200.07,
+   "answer_lang": "en",
+   "answer_text": "The application goes to the district court. If there are children under 16 or only one spouse wants divorce, there's a six-month reconsideration period.",
+   "end": 210.77
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 212.27,
+   "orig_lang": "en",
+   "orig_text": "Must they live together during the reconsideration period? They argue every day.",
+   "answer_start": 224.56,
+   "answer_lang": "sv",
+   "answer_text": "Under betänketiden, måste de bo tillsammans? De bråkar varje dag.",
+   "end": 232.03
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 233.53,
+   "orig_lang": "sv",
+   "orig_text": "Nej, de kan bo isär. Efter betänketiden ska skilsmässan fullföljas inom sex månader, annars förfaller ansökan.",
+   "answer_start": 252.87,
+   "answer_lang": "en",
+   "answer_text": "No, they can live apart. After the reconsideration period, the divorce must be completed within six months, otherwise the application lapses.",
+   "end": 263.69
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 265.19,
+   "orig_lang": "en",
+   "orig_text": "For division of the flat and loans, who helps if they disagree?",
+   "answer_start": 273.92,
+   "answer_lang": "sv",
+   "answer_text": "Bodelning av lägenhet och lån, vem hjälper till om de inte kommer överens?",
+   "end": 280.29
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 281.79,
+   "orig_lang": "sv",
+   "orig_text": "Bodelningsförrättare kan utses av tingsrätten. Avtal om vårdnad och underhåll prövas separat.",
+   "answer_start": 298.56,
+   "answer_lang": "en",
+   "answer_text": "The district court can appoint an estate division executor. Custody and maintenance agreements are examined separately.",
+   "end": 306.89
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 308.39,
+   "orig_lang": "en",
+   "orig_text": "And surnames after marriage — can we keep our own?",
+   "answer_start": 316.09,
+   "answer_lang": "sv",
+   "answer_text": "Efternamn efter vigsel, kan vi behålla våra egna namn?",
+   "end": 321.19
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 322.69,
+   "orig_lang": "sv",
+   "orig_text": "Ja, ni väljer gemensamt efternamn eller behåller era. Anmälan görs till Skatteverket.",
+   "answer_start": 338.38,
+   "answer_lang": "en",
+   "answer_text": "Yes, you choose a common surname or keep your own. Report it to the Tax Agency.",
+   "end": 345.2
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 346.7,
+   "orig_lang": "en",
+   "orig_text": "Thank you. We'll apply for the impediment review today and book the June wedding.",
+   "answer_start": 358.15,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Vi ansöker om hindersprövning i dag och bokar vigsel i juni.",
+   "end": 364.97
+  }
+ ],
+ "duration": 367.21
+}

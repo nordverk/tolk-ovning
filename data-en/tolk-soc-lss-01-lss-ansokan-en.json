@@ -1,0 +1,282 @@
+{
+ "title": "LSS支持申请评估 (LSS-ansökan)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen. Du ansöker om stöd enligt LSS, lagen om stöd och service till vissa funktionshindrade.",
+   "en": "Welcome. You've applied for support under LSS, the Act concerning Support and Service for Persons with Certain Functional Impairments."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har autism och adhd. Jag klarar inte vardagen ensam, särskilt ekonomi, städning och kontakter.",
+   "en": "I have autism and ADHD. I can't manage everyday life alone, especially finances, cleaning and contacts."
+  },
+  {
+   "speaker": "soc",
+   "sv": "För LSS krävs att du tillhör personkretsen. Diagnosintyg från psykiatrin behövs i utredningen.",
+   "en": "LSS requires that you belong to the eligible group. The investigation needs a diagnostic certificate from psychiatry."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har utredning från 2019. Behöver jag göra en ny? Den var väldigt jobbig.",
+   "en": "I have an assessment from 2019. Does it need to be redone? That was very hard."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Oftast räcker befintligt underlag. Vi kompletterar med aktuell funktionsbedömning hemma hos dig.",
+   "en": "Usually existing documentation is enough. We'll supplement with a current functional assessment in your home."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vilka insatser kan jag få? Jag har hört om boendestöd och daglig verksamhet.",
+   "en": "What services can I get? I've heard about housing support and daily activities."
+  },
+  {
+   "speaker": "soc",
+   "sv": "LSS-insatser är till exempel personlig assistans, ledsagarservice, kontaktperson, daglig verksamhet och bostad med särskild service.",
+   "en": "LSS services include personal assistance, escort service, contact person, daily activities and special service housing."
+  },
+  {
+   "speaker": "client",
+   "sv": "Boendestöd är väl enligt socialtjänstlagen, inte LSS? Jag vill ha rätt stöd.",
+   "en": "Housing support is under the Social Services Act, not LSS, right? I want the right support."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Precis, boendestöd ges enligt SoL. Vi prövar båda lagarna så du får det stöd som bäst motsvarar behovet.",
+   "en": "Correct, housing support is under SoL. We'll examine both acts so you get the support that best meets your needs."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag behöver hjälp att komma igång på morgonen och att handla. Annars äter jag bara nudlar.",
+   "en": "I need help getting started in the mornings and shopping. Otherwise I only eat noodles."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi kartlägger vad du klarar själv, med påminnelser och med praktisk hjälp. Målet är självständighet och delaktighet.",
+   "en": "We'll map what you can do yourself, with reminders, and with practical help. The goal is independence and participation."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång tid tar utredningen? Jag har väntat länge på hjälp.",
+   "en": "How long does the investigation take? I've waited for help a long time."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Handläggningen ska vara skyndsam, vanligtvis sex till åtta veckor. Beslutet kan överklagas till förvaltningsrätten.",
+   "en": "Processing should be prompt, usually six to eight weeks. The decision can be appealed to the administrative court."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kostar LSS-insatser något? Jag lever på aktivitetsersättning.",
+   "en": "Do LSS services cost anything? I live on activity compensation."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Insatserna är i princip avgiftsfria, men du betalar själv hyra, mat och fritidsaktiviteter.",
+   "en": "Services are in principle free, but you pay rent, food and leisure activities yourself."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bra. Jag vill också ha en individuell plan så alla vet vem som gör vad.",
+   "en": "Okay. I also want an individual plan so everyone knows who does what."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen. Du ansöker om stöd enligt LSS, lagen om stöd och service till vissa funktionshindrade.",
+   "answer_start": 16.94,
+   "answer_lang": "en",
+   "answer_text": "Welcome. You've applied for support under LSS, the Act concerning Support and Service for Persons with Certain Functional Impairments.",
+   "end": 26.57
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 28.07,
+   "orig_lang": "en",
+   "orig_text": "I have autism and ADHD. I can't manage everyday life alone, especially finances, cleaning and contacts.",
+   "answer_start": 44.43,
+   "answer_lang": "sv",
+   "answer_text": "Jag har autism och adhd. Jag klarar inte vardagen ensam, särskilt ekonomi, städning och kontakter.",
+   "end": 54.52
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 56.02,
+   "orig_lang": "sv",
+   "orig_text": "För LSS krävs att du tillhör personkretsen. Diagnosintyg från psykiatrin behövs i utredningen.",
+   "answer_start": 73.85,
+   "answer_lang": "en",
+   "answer_text": "LSS requires that you belong to the eligible group. The investigation needs a diagnostic certificate from psychiatry.",
+   "end": 82.25
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 83.75,
+   "orig_lang": "en",
+   "orig_text": "I have an assessment from 2019. Does it need to be redone? That was very hard.",
+   "answer_start": 98.43,
+   "answer_lang": "sv",
+   "answer_text": "Jag har utredning från 2019. Behöver jag göra en ny? Den var väldigt jobbig.",
+   "end": 107.87
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 109.37,
+   "orig_lang": "sv",
+   "orig_text": "Oftast räcker befintligt underlag. Vi kompletterar med aktuell funktionsbedömning hemma hos dig.",
+   "answer_start": 125.52,
+   "answer_lang": "en",
+   "answer_text": "Usually existing documentation is enough. We'll supplement with a current functional assessment in your home.",
+   "end": 133.51
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 135.01,
+   "orig_lang": "en",
+   "orig_text": "What services can I get? I've heard about housing support and daily activities.",
+   "answer_start": 147.16,
+   "answer_lang": "sv",
+   "answer_text": "Vilka insatser kan jag få? Jag har hört om boendestöd och daglig verksamhet.",
+   "end": 154.68
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 156.18,
+   "orig_lang": "sv",
+   "orig_text": "LSS-insatser är till exempel personlig assistans, ledsagarservice, kontaktperson, daglig verksamhet och bostad med särskild service.",
+   "answer_start": 175.42,
+   "answer_lang": "en",
+   "answer_text": "LSS services include personal assistance, escort service, contact person, daily activities and special service housing.",
+   "end": 184.71
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 186.21,
+   "orig_lang": "en",
+   "orig_text": "Housing support is under the Social Services Act, not LSS, right? I want the right support.",
+   "answer_start": 200.47,
+   "answer_lang": "sv",
+   "answer_text": "Boendestöd är väl enligt socialtjänstlagen, inte LSS? Jag vill ha rätt stöd.",
+   "end": 208.65
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 210.15,
+   "orig_lang": "sv",
+   "orig_text": "Precis, boendestöd ges enligt SoL. Vi prövar båda lagarna så du får det stöd som bäst motsvarar behovet.",
+   "answer_start": 228.15,
+   "answer_lang": "en",
+   "answer_text": "Correct, housing support is under SoL. We'll examine both acts so you get the support that best meets your needs.",
+   "end": 236.6
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 238.1,
+   "orig_lang": "en",
+   "orig_text": "I need help getting started in the mornings and shopping. Otherwise I only eat noodles.",
+   "answer_start": 250.53,
+   "answer_lang": "sv",
+   "answer_text": "Jag behöver hjälp att komma igång på morgonen och att handla. Annars äter jag bara nudlar.",
+   "end": 257.76
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 259.26,
+   "orig_lang": "sv",
+   "orig_text": "Vi kartlägger vad du klarar själv, med påminnelser och med praktisk hjälp. Målet är självständighet och delaktighet.",
+   "answer_start": 277.38,
+   "answer_lang": "en",
+   "answer_text": "We'll map what you can do yourself, with reminders, and with practical help. The goal is independence and participation.",
+   "end": 286.21
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 287.71,
+   "orig_lang": "en",
+   "orig_text": "How long does the investigation take? I've waited for help a long time.",
+   "answer_start": 298.92,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid tar utredningen? Jag har väntat länge på hjälp.",
+   "end": 305.63
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 307.13,
+   "orig_lang": "sv",
+   "orig_text": "Handläggningen ska vara skyndsam, vanligtvis sex till åtta veckor. Beslutet kan överklagas till förvaltningsrätten.",
+   "answer_start": 325.58,
+   "answer_lang": "en",
+   "answer_text": "Processing should be prompt, usually six to eight weeks. The decision can be appealed to the administrative court.",
+   "end": 333.65
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 335.15,
+   "orig_lang": "en",
+   "orig_text": "Do LSS services cost anything? I live on activity compensation.",
+   "answer_start": 346.51,
+   "answer_lang": "sv",
+   "answer_text": "Kostar LSS-insatser något? Jag lever på aktivitetsersättning.",
+   "end": 354.05
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 355.55,
+   "orig_lang": "sv",
+   "orig_text": "Insatserna är i princip avgiftsfria, men du betalar själv hyra, mat och fritidsaktiviteter.",
+   "answer_start": 369.79,
+   "answer_lang": "en",
+   "answer_text": "Services are in principle free, but you pay rent, food and leisure activities yourself.",
+   "end": 376.2
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 377.7,
+   "orig_lang": "en",
+   "orig_text": "Okay. I also want an individual plan so everyone knows who does what.",
+   "answer_start": 389.38,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Jag vill också ha en individuell plan så alla vet vem som gör vad.",
+   "end": 396.03
+  }
+ ],
+ "duration": 398.26
+}

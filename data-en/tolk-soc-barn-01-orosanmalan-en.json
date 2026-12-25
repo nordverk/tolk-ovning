@@ -1,0 +1,282 @@
+{
+ "title": "儿童担忧报告谈话 (Orosanmälan)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Vi har fått en orosanmälan från förskolan om er dotter, fyra år. I dag informerar vi er och lyssnar på er bild.",
+   "en": "We received a concern report from the nursery about your four-year-old daughter. Today we'll inform you and hear your views."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad har förskolan sagt? Hon är blyg men mår bra hemma. Vi är chockade.",
+   "en": "What did the nursery say? She's shy but fine at home. We're shocked."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Personalen har sett blåmärken på armen två gånger och att hon ofta är trött och hungrig på morgonen.",
+   "en": "Staff twice saw bruises on her arm and noticed she's often tired and hungry in the mornings."
+  },
+  {
+   "speaker": "client",
+   "sv": "Blåmärkena är från lekplatsen, hon ramlar ofta. Frukost äter hon hemma, men lite.",
+   "en": "The bruises came from the playground, she falls often. She eats breakfast at home, but only a little."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Förskolan har anmälningsplikt vid oro för barn. Det betyder inte att ni gjort fel, men vi måste bedöma.",
+   "en": "The nursery has a duty to report when concerned about a child. It doesn't mean you've done wrong, but we must assess."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kommer ni att ta henne ifrån oss? Jag har hört hemska historier om socialtjänsten.",
+   "en": "Will you take her away from us? I've heard horror stories about social services."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, målet är stöd i familjen. Först gör vi en förhandsbedömning inom fjorton dagar om utredning behövs.",
+   "en": "No, the goal is to support the family. First we do a preliminary assessment within fourteen days to decide whether an investigation is needed."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi arbetar båda skift och mormor hjälper ibland. Sömnen blir sen ibland, det erkänner jag.",
+   "en": "We both work shifts, and Grandmother sometimes helps. Bedtime is sometimes late, I admit."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tack för ärligheten. Vi pratar om rutiner för sömn, mat och hämtning, och om ni behöver föräldrastöd.",
+   "en": "Thank you for being honest. We'll talk about routines for sleep, food and collection, and whether you need parenting support."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan vi få hjälp med förskoleavgift och bostad? Ekonomin är pressad just nu.",
+   "en": "Can we get help with nursery fees and housing? Finances are tight at the moment."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ekonomiskt bistånd prövas separat. Vi kan också koppla familjestöd och BVC för hälsokontroll.",
+   "en": "Financial assistance is examined separately. We can also contact family support and the child health centre for a health check."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ska ni prata med dottern ensam? Hon talar mest kinesiska hemma.",
+   "en": "Will you talk to our daughter alone? She mainly speaks Chinese at home."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vid utredning pratar vi med barnet på ett åldersanpassat sätt, med tolk vid behov och oftast med er kännedom.",
+   "en": "During an investigation we talk with the child in an age-appropriate way, with an interpreter if needed, usually with your knowledge."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi vill samarbeta. Skriv gärna vad som händer steg för steg på kinesiska.",
+   "en": "We're willing to cooperate. Please write down in Chinese what happens at each step."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ni får skriftlig information och min kontakt. Nästa möte är om en vecka för att återkoppla bedömningen.",
+   "en": "You'll receive written information and my contact details. Next week we'll meet to feed back the assessment result."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Vi älskar vår dotter och vill göra rätt. Hjälp oss förstå systemet.",
+   "en": "Thank you. We love our daughter and want to do the right thing. Please help us understand this system."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vi har fått en orosanmälan från förskolan om er dotter, fyra år. I dag informerar vi er och lyssnar på er bild.",
+   "answer_start": 17.69,
+   "answer_lang": "en",
+   "answer_text": "We received a concern report from the nursery about your four-year-old daughter. Today we'll inform you and hear your views.",
+   "end": 25.66
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 27.16,
+   "orig_lang": "en",
+   "orig_text": "What did the nursery say? She's shy but fine at home. We're shocked.",
+   "answer_start": 40.29,
+   "answer_lang": "sv",
+   "answer_text": "Vad har förskolan sagt? Hon är blyg men mår bra hemma. Vi är chockade.",
+   "end": 48.61
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 50.11,
+   "orig_lang": "sv",
+   "orig_text": "Personalen har sett blåmärken på armen två gånger och att hon ofta är trött och hungrig på morgonen.",
+   "answer_start": 62.89,
+   "answer_lang": "en",
+   "answer_text": "Staff twice saw bruises on her arm and noticed she's often tired and hungry in the mornings.",
+   "end": 69.06
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 70.56,
+   "orig_lang": "en",
+   "orig_text": "The bruises came from the playground, she falls often. She eats breakfast at home, but only a little.",
+   "answer_start": 84.72,
+   "answer_lang": "sv",
+   "answer_text": "Blåmärkena är från lekplatsen, hon ramlar ofta. Frukost äter hon hemma, men lite.",
+   "end": 93.49
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 94.99,
+   "orig_lang": "sv",
+   "orig_text": "Förskolan har anmälningsplikt vid oro för barn. Det betyder inte att ni gjort fel, men vi måste bedöma.",
+   "answer_start": 111.58,
+   "answer_lang": "en",
+   "answer_text": "The nursery has a duty to report when concerned about a child. It doesn't mean you've done wrong, but we must assess.",
+   "end": 120.34
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 121.84,
+   "orig_lang": "en",
+   "orig_text": "Will you take her away from us? I've heard horror stories about social services.",
+   "answer_start": 133.52,
+   "answer_lang": "sv",
+   "answer_text": "Kommer ni att ta henne ifrån oss? Jag har hört hemska historier om socialtjänsten.",
+   "end": 140.7
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 142.2,
+   "orig_lang": "sv",
+   "orig_text": "Nej, målet är stöd i familjen. Först gör vi en förhandsbedömning inom fjorton dagar om utredning behövs.",
+   "answer_start": 160.37,
+   "answer_lang": "en",
+   "answer_text": "No, the goal is to support the family. First we do a preliminary assessment within fourteen days to decide whether an investigation is needed.",
+   "end": 170.55
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 172.05,
+   "orig_lang": "en",
+   "orig_text": "We both work shifts, and Grandmother sometimes helps. Bedtime is sometimes late, I admit.",
+   "answer_start": 186.07,
+   "answer_lang": "sv",
+   "answer_text": "Vi arbetar båda skift och mormor hjälper ibland. Sömnen blir sen ibland, det erkänner jag.",
+   "end": 194.59
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 196.09,
+   "orig_lang": "sv",
+   "orig_text": "Tack för ärligheten. Vi pratar om rutiner för sömn, mat och hämtning, och om ni behöver föräldrastöd.",
+   "answer_start": 213.0,
+   "answer_lang": "en",
+   "answer_text": "Thank you for being honest. We'll talk about routines for sleep, food and collection, and whether you need parenting support.",
+   "end": 221.91
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 223.41,
+   "orig_lang": "en",
+   "orig_text": "Can we get help with nursery fees and housing? Finances are tight at the moment.",
+   "answer_start": 235.51,
+   "answer_lang": "sv",
+   "answer_text": "Kan vi få hjälp med förskoleavgift och bostad? Ekonomin är pressad just nu.",
+   "end": 243.3
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 244.8,
+   "orig_lang": "sv",
+   "orig_text": "Ekonomiskt bistånd prövas separat. Vi kan också koppla familjestöd och BVC för hälsokontroll.",
+   "answer_start": 261.85,
+   "answer_lang": "en",
+   "answer_text": "Financial assistance is examined separately. We can also contact family support and the child health centre for a health check.",
+   "end": 270.82
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 272.32,
+   "orig_lang": "en",
+   "orig_text": "Will you talk to our daughter alone? She mainly speaks Chinese at home.",
+   "answer_start": 283.44,
+   "answer_lang": "sv",
+   "answer_text": "Ska ni prata med dottern ensam? Hon talar mest kinesiska hemma.",
+   "end": 290.05
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 291.55,
+   "orig_lang": "sv",
+   "orig_text": "Vid utredning pratar vi med barnet på ett åldersanpassat sätt, med tolk vid behov och oftast med er kännedom.",
+   "answer_start": 305.68,
+   "answer_lang": "en",
+   "answer_text": "During an investigation we talk with the child in an age-appropriate way, with an interpreter if needed, usually with your knowledge.",
+   "end": 313.75
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 315.25,
+   "orig_lang": "en",
+   "orig_text": "We're willing to cooperate. Please write down in Chinese what happens at each step.",
+   "answer_start": 327.68,
+   "answer_lang": "sv",
+   "answer_text": "Vi vill samarbeta. Skriv gärna vad som händer steg för steg på kinesiska.",
+   "end": 335.1
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 336.6,
+   "orig_lang": "sv",
+   "orig_text": "Ni får skriftlig information och min kontakt. Nästa möte är om en vecka för att återkoppla bedömningen.",
+   "answer_start": 352.9,
+   "answer_lang": "en",
+   "answer_text": "You'll receive written information and my contact details. Next week we'll meet to feed back the assessment result.",
+   "end": 360.94
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 362.44,
+   "orig_lang": "en",
+   "orig_text": "Thank you. We love our daughter and want to do the right thing. Please help us understand this system.",
+   "answer_start": 377.82,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Vi älskar vår dotter och vill göra rätt. Hjälp oss förstå systemet.",
+   "end": 386.22
+  }
+ ],
+ "duration": 388.45
+}

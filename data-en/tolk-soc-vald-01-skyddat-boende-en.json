@@ -1,0 +1,282 @@
+{
+ "title": "受保护住所 (Skyddat boende)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har utsatts för våld av din partner och behöver skyddat boende. Din säkerhet är viktigast nu.",
+   "en": "You've been subjected to partner violence and need protected housing. Your safety is most important now."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han slog mig i går och hotade att döda mig om jag lämnar. Barnen såg allt.",
+   "en": "He hit me yesterday and threatened to kill me if I leave. The children saw it all."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Socialtjänsten erbjuder skyddat boende på hemlig adress, med personal och säkerhetsplanering.",
+   "en": "The social services provide protected housing at a secret address, with staff and a safety plan."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får barnen följa med? De är fyra och sju år och går på förskola och skola.",
+   "en": "Can the children come with me? They're four and seven, at nursery and school."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, barnen följer med. Skola och förskola ordnas på nya orten utan att adressen röjs.",
+   "en": "Yes, the children come with you. School and nursery are arranged in the new place without revealing the address."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har inga pengar eller kläder med mig. Han tog mitt bankkort och pass.",
+   "en": "I brought no money or clothes. He took my bank card and passport."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi ordnar akut ekonomiskt bistånd, kläder och hjälp att spärra kort och skaffa nya handlingar.",
+   "en": "We'll arrange emergency financial assistance and clothes, and help freeze the card and obtain new documents."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur länge kan vi stanna på boendet? Jag har ingenstans att ta vägen efteråt.",
+   "en": "How long can we stay at the housing? Afterwards I have nowhere to go."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Placeringen omprövas regelbundet. Målet är eget tryggt boende med stöd, i samarbete med bostadsbolag.",
+   "en": "The placement is reviewed regularly. The goal is, in cooperation with housing companies, your own safe home with support."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han vet var min syster bor och ringer hela tiden. Jag vågar inte svara.",
+   "en": "He knows where my sister lives and keeps calling. I don't dare answer."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Byt telefonnummer, stäng av platstjänster och berätta inte adressen för någon. Polisen kan ge skyddsåtgärder.",
+   "en": "Change your phone number, turn off location sharing, and don't tell anyone the address. The police can provide protection measures."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnen är rädda och kissar i sängen igen. Finns det stöd för dem?",
+   "en": "The children are frightened and have started wetting the bed again. Is there support for them?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Barn som upplevt våld har rätt till stöd. Trappan-samtal och BUP kopplas in vid behov.",
+   "en": "Children who experience violence have the right to support. If needed, we contact Trappan counselling and child psychiatry."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag skäms och familjen säger att jag ska gå tillbaka för barnens skull.",
+   "en": "I'm ashamed, and my family says go back for the children's sake."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Våld är aldrig ditt fel. Stödcentrum och kvinnojouren kan stötta dig i beslutet, utan press.",
+   "en": "Violence is never your fault. Support centres and women's shelters can support your decision without pressure."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag åker till boendet i dag och polisanmäler med ert stöd.",
+   "en": "Thank you. I'll go to the housing today and report to the police with your support."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har utsatts för våld av din partner och behöver skyddat boende. Din säkerhet är viktigast nu.",
+   "answer_start": 14.79,
+   "answer_lang": "en",
+   "answer_text": "You've been subjected to partner violence and need protected housing. Your safety is most important now.",
+   "end": 22.42
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 23.92,
+   "orig_lang": "en",
+   "orig_text": "He hit me yesterday and threatened to kill me if I leave. The children saw it all.",
+   "answer_start": 35.79,
+   "answer_lang": "sv",
+   "answer_text": "Han slog mig i går och hotade att döda mig om jag lämnar. Barnen såg allt.",
+   "end": 43.33
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 44.83,
+   "orig_lang": "sv",
+   "orig_text": "Socialtjänsten erbjuder skyddat boende på hemlig adress, med personal och säkerhetsplanering.",
+   "answer_start": 57.9,
+   "answer_lang": "en",
+   "answer_text": "The social services provide protected housing at a secret address, with staff and a safety plan.",
+   "end": 64.72
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 66.22,
+   "orig_lang": "en",
+   "orig_text": "Can the children come with me? They're four and seven, at nursery and school.",
+   "answer_start": 77.39,
+   "answer_lang": "sv",
+   "answer_text": "Får barnen följa med? De är fyra och sju år och går på förskola och skola.",
+   "end": 84.84
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 86.34,
+   "orig_lang": "sv",
+   "orig_text": "Ja, barnen följer med. Skola och förskola ordnas på nya orten utan att adressen röjs.",
+   "answer_start": 102.39,
+   "answer_lang": "en",
+   "answer_text": "Yes, the children come with you. School and nursery are arranged in the new place without revealing the address.",
+   "end": 110.5
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 112.0,
+   "orig_lang": "en",
+   "orig_text": "I brought no money or clothes. He took my bank card and passport.",
+   "answer_start": 123.36,
+   "answer_lang": "sv",
+   "answer_text": "Jag har inga pengar eller kläder med mig. Han tog mitt bankkort och pass.",
+   "end": 130.33
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 131.83,
+   "orig_lang": "sv",
+   "orig_text": "Vi ordnar akut ekonomiskt bistånd, kläder och hjälp att spärra kort och skaffa nya handlingar.",
+   "answer_start": 145.5,
+   "answer_lang": "en",
+   "answer_text": "We'll arrange emergency financial assistance and clothes, and help freeze the card and obtain new documents.",
+   "end": 152.7
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 154.2,
+   "orig_lang": "en",
+   "orig_text": "How long can we stay at the housing? Afterwards I have nowhere to go.",
+   "answer_start": 165.23,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge kan vi stanna på boendet? Jag har ingenstans att ta vägen efteråt.",
+   "end": 172.39
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 173.89,
+   "orig_lang": "sv",
+   "orig_text": "Placeringen omprövas regelbundet. Målet är eget tryggt boende med stöd, i samarbete med bostadsbolag.",
+   "answer_start": 191.91,
+   "answer_lang": "en",
+   "answer_text": "The placement is reviewed regularly. The goal is, in cooperation with housing companies, your own safe home with support.",
+   "end": 200.94
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 202.44,
+   "orig_lang": "en",
+   "orig_text": "He knows where my sister lives and keeps calling. I don't dare answer.",
+   "answer_start": 213.37,
+   "answer_lang": "sv",
+   "answer_text": "Han vet var min syster bor och ringer hela tiden. Jag vågar inte svara.",
+   "end": 220.37
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 221.87,
+   "orig_lang": "sv",
+   "orig_text": "Byt telefonnummer, stäng av platstjänster och berätta inte adressen för någon. Polisen kan ge skyddsåtgärder.",
+   "answer_start": 239.48,
+   "answer_lang": "en",
+   "answer_text": "Change your phone number, turn off location sharing, and don't tell anyone the address. The police can provide protection measures.",
+   "end": 248.72
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 250.22,
+   "orig_lang": "en",
+   "orig_text": "The children are frightened and have started wetting the bed again. Is there support for them?",
+   "answer_start": 262.0,
+   "answer_lang": "sv",
+   "answer_text": "Barnen är rädda och kissar i sängen igen. Finns det stöd för dem?",
+   "end": 268.84
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 270.34,
+   "orig_lang": "sv",
+   "orig_text": "Barn som upplevt våld har rätt till stöd. Trappan-samtal och BUP kopplas in vid behov.",
+   "answer_start": 285.2,
+   "answer_lang": "en",
+   "answer_text": "Children who experience violence have the right to support. If needed, we contact Trappan counselling and child psychiatry.",
+   "end": 294.27
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 295.77,
+   "orig_lang": "en",
+   "orig_text": "I'm ashamed, and my family says go back for the children's sake.",
+   "answer_start": 304.88,
+   "answer_lang": "sv",
+   "answer_text": "Jag skäms och familjen säger att jag ska gå tillbaka för barnens skull.",
+   "end": 310.02
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 311.52,
+   "orig_lang": "sv",
+   "orig_text": "Våld är aldrig ditt fel. Stödcentrum och kvinnojouren kan stötta dig i beslutet, utan press.",
+   "answer_start": 327.68,
+   "answer_lang": "en",
+   "answer_text": "Violence is never your fault. Support centres and women's shelters can support your decision without pressure.",
+   "end": 335.41
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 336.91,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I'll go to the housing today and report to the police with your support.",
+   "answer_start": 348.41,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag åker till boendet i dag och polisanmäler med ert stöd.",
+   "end": 354.7
+  }
+ ],
+ "duration": 356.9
+}

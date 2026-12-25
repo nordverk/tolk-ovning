@@ -1,0 +1,282 @@
+{
+ "title": "精神科SIP协调计划 (SIP psykiatri)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkomna till SIP-möte. Psykiatri, socialtjänst och du ska göra en samordnad individuell plan.",
+   "en": "Welcome to the SIP meeting. Psychiatry, social services and you will draw up a coordinated individual plan."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har schizoaffektiv sjukdom. Medicin, boendestöd och sysselsättning måste hänga ihop.",
+   "en": "I have schizoaffective disorder. Medication, housing support and activities must fit together."
+  },
+  {
+   "speaker": "soc",
+   "sv": "SIP är din plan. Vi skriver mål, vem som gör vad och uppföljning. Du godkänner planen.",
+   "en": "The SIP is your plan. We write goals, who does what, and follow-up. You approve the plan."
+  },
+  {
+   "speaker": "client",
+   "sv": "Psykiatrin byter läkare ofta. Jag måste berätta min historia om och om igen.",
+   "en": "Psychiatry changes doctors often. I have to tell my history over and over."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Fast vårdkontakt utses i psykiatrin. Krisplan med varningssignaler delas med boendestöd med ditt samtycke.",
+   "en": "Psychiatry will designate a fixed healthcare contact. The crisis plan's warning signs are shared with housing support with your consent."
+  },
+  {
+   "speaker": "client",
+   "sv": "Boendestöd tre gånger i veckan fungerar bra. Sysselsättning vill jag öka till tre dagar.",
+   "en": "Housing support three times a week is good. I want to increase activities to three days."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Socialtjänsten ansvarar för boendestöd och sysselsättning, regionen för vård och medicin. Ansvarsfördelningen skrivs tydligt.",
+   "en": "Social services are responsible for housing support and activities, the region for healthcare and medication. The division of responsibility is clearly stated."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ekonomin med sjukersättning och bostadstillägg är stabil nu. God man hjälper räkningar.",
+   "en": "Finances with sickness compensation and housing supplement are stable now. A guardian helps with bills."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ekonomi och bostad följs upp i planen. Vid inläggning på psykiatrin meddelas boendestöd och god man.",
+   "en": "Finances and housing are followed up in the plan. Psychiatric admission is notified to housing support and the guardian."
+  },
+  {
+   "speaker": "client",
+   "sv": "Anhöriga ska kontaktas vid kris, min syster i Sverige. Skriv hennes nummer i planen.",
+   "en": "In a crisis, contact my relative, my sister in Sweden. Put her number in the plan."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Anhörigkontakt och samtycke dokumenteras. Du kan ändra samtycke när som helst.",
+   "en": "Consent for relative contact is recorded. You can change your consent at any time."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mål för året: stabil hälsa, egen lägenhet kvar och praktik på bibliotek.",
+   "en": "This year's goals: stable health, keep my own flat, and a library placement."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Målen bryts ned i delmål med datum. Uppföljning av SIP om tre månader, eller tidigare vid förändring.",
+   "en": "Goals are broken into sub-goals with dates. The SIP is followed up in three months, sooner if things change."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag får kopia av planen på papper. Digitala system är svåra för mig.",
+   "en": "I'll get a paper copy of the plan. Digital systems are hard for me."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Planen skickas hem och finns i journalen. Kontaktpersoner med telefonnummer står på första sidan.",
+   "en": "The plan is sent home and is in the medical record. Contact phone numbers are on the first page."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. När alla samarbetar känner jag mig tryggare i vardagen.",
+   "en": "Thank you. When everyone cooperates, my everyday life feels safer."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkomna till SIP-möte. Psykiatri, socialtjänst och du ska göra en samordnad individuell plan.",
+   "answer_start": 17.22,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the SIP meeting. Psychiatry, social services and you will draw up a coordinated individual plan.",
+   "end": 26.03
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 27.53,
+   "orig_lang": "en",
+   "orig_text": "I have schizoaffective disorder. Medication, housing support and activities must fit together.",
+   "answer_start": 41.79,
+   "answer_lang": "sv",
+   "answer_text": "Jag har schizoaffektiv sjukdom. Medicin, boendestöd och sysselsättning måste hänga ihop.",
+   "end": 50.29
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 51.79,
+   "orig_lang": "sv",
+   "orig_text": "SIP är din plan. Vi skriver mål, vem som gör vad och uppföljning. Du godkänner planen.",
+   "answer_start": 70.71,
+   "answer_lang": "en",
+   "answer_text": "The SIP is your plan. We write goals, who does what, and follow-up. You approve the plan.",
+   "end": 78.99
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 80.49,
+   "orig_lang": "en",
+   "orig_text": "Psychiatry changes doctors often. I have to tell my history over and over.",
+   "answer_start": 92.59,
+   "answer_lang": "sv",
+   "answer_text": "Psykiatrin byter läkare ofta. Jag måste berätta min historia om och om igen.",
+   "end": 100.09
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 101.59,
+   "orig_lang": "sv",
+   "orig_text": "Fast vårdkontakt utses i psykiatrin. Krisplan med varningssignaler delas med boendestöd med ditt samtycke.",
+   "answer_start": 119.3,
+   "answer_lang": "en",
+   "answer_text": "Psychiatry will designate a fixed healthcare contact. The crisis plan's warning signs are shared with housing support with your consent.",
+   "end": 128.61
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 130.11,
+   "orig_lang": "en",
+   "orig_text": "Housing support three times a week is good. I want to increase activities to three days.",
+   "answer_start": 143.66,
+   "answer_lang": "sv",
+   "answer_text": "Boendestöd tre gånger i veckan fungerar bra. Sysselsättning vill jag öka till tre dagar.",
+   "end": 151.98
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 153.48,
+   "orig_lang": "sv",
+   "orig_text": "Socialtjänsten ansvarar för boendestöd och sysselsättning, regionen för vård och medicin. Ansvarsfördelningen skrivs tydligt.",
+   "answer_start": 173.75,
+   "answer_lang": "en",
+   "answer_text": "Social services are responsible for housing support and activities, the region for healthcare and medication. The division of responsibility is clearly stated.",
+   "end": 184.84
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 186.34,
+   "orig_lang": "en",
+   "orig_text": "Finances with sickness compensation and housing supplement are stable now. A guardian helps with bills.",
+   "answer_start": 201.25,
+   "answer_lang": "sv",
+   "answer_text": "Ekonomin med sjukersättning och bostadstillägg är stabil nu. God man hjälper räkningar.",
+   "end": 209.7
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 211.2,
+   "orig_lang": "sv",
+   "orig_text": "Ekonomi och bostad följs upp i planen. Vid inläggning på psykiatrin meddelas boendestöd och god man.",
+   "answer_start": 228.16,
+   "answer_lang": "en",
+   "answer_text": "Finances and housing are followed up in the plan. Psychiatric admission is notified to housing support and the guardian.",
+   "end": 236.73
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 238.23,
+   "orig_lang": "en",
+   "orig_text": "In a crisis, contact my relative, my sister in Sweden. Put her number in the plan.",
+   "answer_start": 251.41,
+   "answer_lang": "sv",
+   "answer_text": "Anhöriga ska kontaktas vid kris, min syster i Sverige. Skriv hennes nummer i planen.",
+   "end": 259.76
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 261.26,
+   "orig_lang": "sv",
+   "orig_text": "Anhörigkontakt och samtycke dokumenteras. Du kan ändra samtycke när som helst.",
+   "answer_start": 275.89,
+   "answer_lang": "en",
+   "answer_text": "Consent for relative contact is recorded. You can change your consent at any time.",
+   "end": 282.29
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 283.79,
+   "orig_lang": "en",
+   "orig_text": "This year's goals: stable health, keep my own flat, and a library placement.",
+   "answer_start": 295.05,
+   "answer_lang": "sv",
+   "answer_text": "Mål för året: stabil hälsa, egen lägenhet kvar och praktik på bibliotek.",
+   "end": 302.08
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 303.58,
+   "orig_lang": "sv",
+   "orig_text": "Målen bryts ned i delmål med datum. Uppföljning av SIP om tre månader, eller tidigare vid förändring.",
+   "answer_start": 322.23,
+   "answer_lang": "en",
+   "answer_text": "Goals are broken into sub-goals with dates. The SIP is followed up in three months, sooner if things change.",
+   "end": 330.75
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 332.25,
+   "orig_lang": "en",
+   "orig_text": "I'll get a paper copy of the plan. Digital systems are hard for me.",
+   "answer_start": 343.04,
+   "answer_lang": "sv",
+   "answer_text": "Jag får kopia av planen på papper. Digitala system är svåra för mig.",
+   "end": 350.49
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 351.99,
+   "orig_lang": "sv",
+   "orig_text": "Planen skickas hem och finns i journalen. Kontaktpersoner med telefonnummer står på första sidan.",
+   "answer_start": 367.59,
+   "answer_lang": "en",
+   "answer_text": "The plan is sent home and is in the medical record. Contact phone numbers are on the first page.",
+   "end": 374.6
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 376.1,
+   "orig_lang": "en",
+   "orig_text": "Thank you. When everyone cooperates, my everyday life feels safer.",
+   "answer_start": 387.64,
+   "answer_lang": "sv",
+   "answer_text": "Tack. När alla samarbetar känner jag mig tryggare i vardagen.",
+   "end": 393.67
+  }
+ ],
+ "duration": 395.9
+}

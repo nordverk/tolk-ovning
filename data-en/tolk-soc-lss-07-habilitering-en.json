@@ -1,0 +1,282 @@
+{
+ "title": "康复 habilitering 计划 (Habilitering)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkomna till habiliteringen. Er son har cerebral pares och vi gör en habiliteringsplan tillsammans.",
+   "en": "Welcome to the habilitation centre. Your son has cerebral palsy, and together we'll draw up a habilitation plan."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han är sju år, sitter i rullstol och talar lite. Vi vill att han ska kunna leka med andra barn.",
+   "en": "He's seven, uses a wheelchair and speaks little. We hope he can play with other children."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Teamet består av läkare, fysioterapeut, arbetsterapeut, logoped och kurator. Ni föräldrar är viktigast.",
+   "en": "The team includes a doctor, physiotherapist, occupational therapist, speech therapist and social worker. You parents are most important."
+  },
+  {
+   "speaker": "client",
+   "sv": "Logopeden sa att han behöver kommunikationshjälpmedel. Vad finns det?",
+   "en": "The speech therapist says he needs communication aids. What is available?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi provar bildstöd, tecken som stöd och en talapparat med symboler på svenska och kinesiska.",
+   "en": "We'll try picture support, sign support and a speech device with Swedish and Chinese symbols."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han har spasticitet i benen och ont på natten. Medicinen hjälper bara lite.",
+   "en": "He has spasticity in his legs and pain at night. Medication helps only a little."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Läkaren bedömer botoxinjektioner och ortoser. Fysioterapeuten tränar rörlighet och sittställning.",
+   "en": "The doctor will assess botulinum toxin injections and orthoses. The physiotherapist trains mobility and sitting posture."
+  },
+  {
+   "speaker": "client",
+   "sv": "Skolan säger att han behöver assistent hela dagen. Vem beslutar det?",
+   "en": "The school says he needs an assistant all day. Who decides?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Skolan ansvarar för särskilt stöd i skolan. Personlig assistans enligt LSS prövas av kommunen och Försäkringskassan.",
+   "en": "The school is responsible for special support in school. LSS personal assistance is examined by the municipality and Social Insurance Agency."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi föräldrar är utmattade. Finns det avlösning och föräldragrupp på kinesiska?",
+   "en": "We parents are exhausted. Is there respite and a parent group in Chinese?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ni kan söka avlösarservice och korttidsvistelse enligt LSS. Föräldrastöd ordnas med tolk vid behov.",
+   "en": "You can apply for LSS respite service and short-term stays. Parent support can have an interpreter as needed."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bostaden är trång och badrummet litet. Rullstolen kommer inte in.",
+   "en": "Our home is cramped and the bathroom small. The wheelchair doesn't fit."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Arbetsterapeuten skriver intyg för bostadsanpassningsbidrag hos kommunen, till exempel ramp och dusch.",
+   "en": "The occupational therapist issues a certificate to apply to the municipality for a housing adaptation grant, for example a ramp and shower."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur ofta följer vi upp planen? Jag vill veta vem jag ringer med frågor.",
+   "en": "How often is the plan followed up? I want to know who to call with problems."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Uppföljning var sjätte månad. Ni får en fast vårdkontakt och planen i journalen via 1177.",
+   "en": "Follow-up every six months. You have a fixed healthcare contact, and the plan can be seen in the 1177 medical record."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Målet är att han ska vara glad, smärtfri och med i gemenskapen.",
+   "en": "Thank you. The goal is for him to be happy, pain-free and included in the group."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkomna till habiliteringen. Er son har cerebral pares och vi gör en habiliteringsplan tillsammans.",
+   "answer_start": 16.66,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the habilitation centre. Your son has cerebral palsy, and together we'll draw up a habilitation plan.",
+   "end": 25.25
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 26.75,
+   "orig_lang": "en",
+   "orig_text": "He's seven, uses a wheelchair and speaks little. We hope he can play with other children.",
+   "answer_start": 39.23,
+   "answer_lang": "sv",
+   "answer_text": "Han är sju år, sitter i rullstol och talar lite. Vi vill att han ska kunna leka med andra barn.",
+   "end": 47.58
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 49.08,
+   "orig_lang": "sv",
+   "orig_text": "Teamet består av läkare, fysioterapeut, arbetsterapeut, logoped och kurator. Ni föräldrar är viktigast.",
+   "answer_start": 68.67,
+   "answer_lang": "en",
+   "answer_text": "The team includes a doctor, physiotherapist, occupational therapist, speech therapist and social worker. You parents are most important.",
+   "end": 79.13
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 80.63,
+   "orig_lang": "en",
+   "orig_text": "The speech therapist says he needs communication aids. What is available?",
+   "answer_start": 92.31,
+   "answer_lang": "sv",
+   "answer_text": "Logopeden sa att han behöver kommunikationshjälpmedel. Vad finns det?",
+   "end": 98.99
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 100.49,
+   "orig_lang": "sv",
+   "orig_text": "Vi provar bildstöd, tecken som stöd och en talapparat med symboler på svenska och kinesiska.",
+   "answer_start": 114.39,
+   "answer_lang": "en",
+   "answer_text": "We'll try picture support, sign support and a speech device with Swedish and Chinese symbols.",
+   "end": 120.9
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 122.4,
+   "orig_lang": "en",
+   "orig_text": "He has spasticity in his legs and pain at night. Medication helps only a little.",
+   "answer_start": 135.02,
+   "answer_lang": "sv",
+   "answer_text": "Han har spasticitet i benen och ont på natten. Medicinen hjälper bara lite.",
+   "end": 142.83
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 144.33,
+   "orig_lang": "sv",
+   "orig_text": "Läkaren bedömer botoxinjektioner och ortoser. Fysioterapeuten tränar rörlighet och sittställning.",
+   "answer_start": 161.18,
+   "answer_lang": "en",
+   "answer_text": "The doctor will assess botulinum toxin injections and orthoses. The physiotherapist trains mobility and sitting posture.",
+   "end": 170.51
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 172.01,
+   "orig_lang": "en",
+   "orig_text": "The school says he needs an assistant all day. Who decides?",
+   "answer_start": 182.43,
+   "answer_lang": "sv",
+   "answer_text": "Skolan säger att han behöver assistent hela dagen. Vem beslutar det?",
+   "end": 189.25
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 190.75,
+   "orig_lang": "sv",
+   "orig_text": "Skolan ansvarar för särskilt stöd i skolan. Personlig assistans enligt LSS prövas av kommunen och Försäkringskassan.",
+   "answer_start": 210.0,
+   "answer_lang": "en",
+   "answer_text": "The school is responsible for special support in school. LSS personal assistance is examined by the municipality and Social Insurance Agency.",
+   "end": 220.49
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 221.99,
+   "orig_lang": "en",
+   "orig_text": "We parents are exhausted. Is there respite and a parent group in Chinese?",
+   "answer_start": 233.72,
+   "answer_lang": "sv",
+   "answer_text": "Vi föräldrar är utmattade. Finns det avlösning och föräldragrupp på kinesiska?",
+   "end": 241.7
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 243.2,
+   "orig_lang": "sv",
+   "orig_text": "Ni kan söka avlösarservice och korttidsvistelse enligt LSS. Föräldrastöd ordnas med tolk vid behov.",
+   "answer_start": 261.21,
+   "answer_lang": "en",
+   "answer_text": "You can apply for LSS respite service and short-term stays. Parent support can have an interpreter as needed.",
+   "end": 269.33
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 270.83,
+   "orig_lang": "en",
+   "orig_text": "Our home is cramped and the bathroom small. The wheelchair doesn't fit.",
+   "answer_start": 281.86,
+   "answer_lang": "sv",
+   "answer_text": "Bostaden är trång och badrummet litet. Rullstolen kommer inte in.",
+   "end": 289.11
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 290.61,
+   "orig_lang": "sv",
+   "orig_text": "Arbetsterapeuten skriver intyg för bostadsanpassningsbidrag hos kommunen, till exempel ramp och dusch.",
+   "answer_start": 304.99,
+   "answer_lang": "en",
+   "answer_text": "The occupational therapist issues a certificate to apply to the municipality for a housing adaptation grant, for example a ramp and shower.",
+   "end": 313.97
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 315.47,
+   "orig_lang": "en",
+   "orig_text": "How often is the plan followed up? I want to know who to call with problems.",
+   "answer_start": 326.87,
+   "answer_lang": "sv",
+   "answer_text": "Hur ofta följer vi upp planen? Jag vill veta vem jag ringer med frågor.",
+   "end": 333.67
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 335.17,
+   "orig_lang": "sv",
+   "orig_text": "Uppföljning var sjätte månad. Ni får en fast vårdkontakt och planen i journalen via 1177.",
+   "answer_start": 351.74,
+   "answer_lang": "en",
+   "answer_text": "Follow-up every six months. You have a fixed healthcare contact, and the plan can be seen in the 1177 medical record.",
+   "end": 361.25
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 362.75,
+   "orig_lang": "en",
+   "orig_text": "Thank you. The goal is for him to be happy, pain-free and included in the group.",
+   "answer_start": 374.67,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Målet är att han ska vara glad, smärtfri och med i gemenskapen.",
+   "end": 381.64
+  }
+ ],
+ "duration": 383.87
+}

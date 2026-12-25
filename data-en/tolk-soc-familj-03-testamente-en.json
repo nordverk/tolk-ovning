@@ -1,0 +1,282 @@
+{
+ "title": "遗嘱订立咨询 (Testamente)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du vill skriva testamente. Vi går igenom familj, egendom och dina önskemål för fördelningen.",
+   "en": "You want to write a will. We'll go through family, property and distribution wishes."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har två barn och sambo sedan tio år. Sambon ärver ju inte automatiskt i Sverige.",
+   "en": "I have two children and a cohabiting partner of ten years. Cohabiting partners don't automatically inherit in Sweden."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Precis, sambor har ingen arvsrätt utan testamente. Barnen är bröstarvingar med rätt till laglott.",
+   "en": "Correct, without a will a cohabiting partner has no inheritance rights. Children are direct heirs with rights to the statutory share."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill att sambon ska kunna bo kvar i huset och få hälften av sparandet.",
+   "en": "I want my cohabiting partner to be able to stay in the house and receive half the savings."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Testamentet kan ge sambon nyttjanderätt eller äganderätt, med hänsyn till barnens laglott.",
+   "en": "The will can give your partner a right of use or ownership, taking the children's statutory share into account."
+  },
+  {
+   "speaker": "client",
+   "sv": "Formkraven är stränga, eller hur? Två vittnen samtidigt när jag skriver under.",
+   "en": "Formal requirements are strict, right? Two witnesses present at the same time when signing."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, skriftligt, underskrivet i samtidig närvaro av två vittnen som inte är arvingar. De ska veta att det är testamente.",
+   "en": "Yes, in writing, signed in the simultaneous presence of two witnesses who are not heirs. They should know it's a will."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag ändra testamentet senare om livet förändras?",
+   "en": "If life changes, can I change the will later?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, nytt testamente upphäver det gamla om det framgår. Förvara originalet säkert, till exempel hos jurist.",
+   "en": "Yes, a new will revokes the old if stated. Keep the original safely, for example with a lawyer."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill också ge 50 000 kronor till kinesiska föreningen och mina böcker till biblioteket.",
+   "en": "I also want to give 50,000 kronor to an association in China, and books to the library."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Legat skrivs tydligt med mottagare och belopp. Utse testamentsexekutor som verkställer önskemålen.",
+   "en": "Bequests should clearly state recipient and amount. Appoint an executor to carry out your wishes."
+  },
+  {
+   "speaker": "client",
+   "sv": "Enskild egendom för barnen, så deras arv inte delas vid skilsmässa. Går det?",
+   "en": "Children's property as separate property, so the inheritance isn't divided on divorce. Is that possible?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, villkor om enskild egendom skrivs i testamentet och gäller även avkastning om du anger det.",
+   "en": "Yes, a separate property condition is written into the will, including returns if stated."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnen är vuxna och förstår. Jag pratar med dem innan jag skriver under.",
+   "en": "The children are adults and understand. I'll talk to them before signing."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Öppenhet minskar tvister. Vi upprättar utkast, du läser i lugn och ro med tolk innan underskrift.",
+   "en": "Openness reduces disputes. We'll draft it, and you read it calmly with an interpreter before signing."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Det känns tryggt att ha papperen i ordning för familjen.",
+   "en": "Thank you. Having documents in order for the family is reassuring."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du vill skriva testamente. Vi går igenom familj, egendom och dina önskemål för fördelningen.",
+   "answer_start": 16.05,
+   "answer_lang": "en",
+   "answer_text": "You want to write a will. We'll go through family, property and distribution wishes.",
+   "end": 22.6
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 24.1,
+   "orig_lang": "en",
+   "orig_text": "I have two children and a cohabiting partner of ten years. Cohabiting partners don't automatically inherit in Sweden.",
+   "answer_start": 40.32,
+   "answer_lang": "sv",
+   "answer_text": "Jag har två barn och sambo sedan tio år. Sambon ärver ju inte automatiskt i Sverige.",
+   "end": 48.41
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 49.91,
+   "orig_lang": "sv",
+   "orig_text": "Precis, sambor har ingen arvsrätt utan testamente. Barnen är bröstarvingar med rätt till laglott.",
+   "answer_start": 67.34,
+   "answer_lang": "en",
+   "answer_text": "Correct, without a will a cohabiting partner has no inheritance rights. Children are direct heirs with rights to the statutory share.",
+   "end": 76.7
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 78.2,
+   "orig_lang": "en",
+   "orig_text": "I want my cohabiting partner to be able to stay in the house and receive half the savings.",
+   "answer_start": 89.27,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill att sambon ska kunna bo kvar i huset och få hälften av sparandet.",
+   "end": 95.0
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 96.5,
+   "orig_lang": "sv",
+   "orig_text": "Testamentet kan ge sambon nyttjanderätt eller äganderätt, med hänsyn till barnens laglott.",
+   "answer_start": 109.7,
+   "answer_lang": "en",
+   "answer_text": "The will can give your partner a right of use or ownership, taking the children's statutory share into account.",
+   "end": 116.59
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 118.09,
+   "orig_lang": "en",
+   "orig_text": "Formal requirements are strict, right? Two witnesses present at the same time when signing.",
+   "answer_start": 131.83,
+   "answer_lang": "sv",
+   "answer_text": "Formkraven är stränga, eller hur? Två vittnen samtidigt när jag skriver under.",
+   "end": 139.88
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 141.38,
+   "orig_lang": "sv",
+   "orig_text": "Ja, skriftligt, underskrivet i samtidig närvaro av två vittnen som inte är arvingar. De ska veta att det är testamente.",
+   "answer_start": 160.76,
+   "answer_lang": "en",
+   "answer_text": "Yes, in writing, signed in the simultaneous presence of two witnesses who are not heirs. They should know it's a will.",
+   "end": 169.3
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 170.8,
+   "orig_lang": "en",
+   "orig_text": "If life changes, can I change the will later?",
+   "answer_start": 177.9,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag ändra testamentet senare om livet förändras?",
+   "end": 182.68
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 184.18,
+   "orig_lang": "sv",
+   "orig_text": "Ja, nytt testamente upphäver det gamla om det framgår. Förvara originalet säkert, till exempel hos jurist.",
+   "answer_start": 202.73,
+   "answer_lang": "en",
+   "answer_text": "Yes, a new will revokes the old if stated. Keep the original safely, for example with a lawyer.",
+   "end": 210.43
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 211.93,
+   "orig_lang": "en",
+   "orig_text": "I also want to give 50,000 kronor to an association in China, and books to the library.",
+   "answer_start": 223.89,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill också ge 50 000 kronor till kinesiska föreningen och mina böcker till biblioteket.",
+   "end": 230.8
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 232.3,
+   "orig_lang": "sv",
+   "orig_text": "Legat skrivs tydligt med mottagare och belopp. Utse testamentsexekutor som verkställer önskemålen.",
+   "answer_start": 249.19,
+   "answer_lang": "en",
+   "answer_text": "Bequests should clearly state recipient and amount. Appoint an executor to carry out your wishes.",
+   "end": 256.58
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 258.08,
+   "orig_lang": "en",
+   "orig_text": "Children's property as separate property, so the inheritance isn't divided on divorce. Is that possible?",
+   "answer_start": 272.29,
+   "answer_lang": "sv",
+   "answer_text": "Enskild egendom för barnen, så deras arv inte delas vid skilsmässa. Går det?",
+   "end": 280.12
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 281.62,
+   "orig_lang": "sv",
+   "orig_text": "Ja, villkor om enskild egendom skrivs i testamentet och gäller även avkastning om du anger det.",
+   "answer_start": 296.0,
+   "answer_lang": "en",
+   "answer_text": "Yes, a separate property condition is written into the will, including returns if stated.",
+   "end": 302.33
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 303.83,
+   "orig_lang": "en",
+   "orig_text": "The children are adults and understand. I'll talk to them before signing.",
+   "answer_start": 314.81,
+   "answer_lang": "sv",
+   "answer_text": "Barnen är vuxna och förstår. Jag pratar med dem innan jag skriver under.",
+   "end": 322.02
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 323.52,
+   "orig_lang": "sv",
+   "orig_text": "Öppenhet minskar tvister. Vi upprättar utkast, du läser i lugn och ro med tolk innan underskrift.",
+   "answer_start": 341.07,
+   "answer_lang": "en",
+   "answer_text": "Openness reduces disputes. We'll draft it, and you read it calmly with an interpreter before signing.",
+   "end": 348.82
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 350.32,
+   "orig_lang": "en",
+   "orig_text": "Thank you. Having documents in order for the family is reassuring.",
+   "answer_start": 360.83,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Det känns tryggt att ha papperen i ordning för familjen.",
+   "end": 366.62
+  }
+ ],
+ "duration": 368.86
+}

@@ -1,0 +1,282 @@
+{
+ "title": "银行与身份 BankID (Bank och ID)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du ska öppna bankkonto och skaffa BankID. Ta med pass, uppehållstillstånd och personbevis.",
+   "en": "You want to open a bank account and get BankID. Bring passport, residence permit and personal certificate."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har personnummer nu och arbete. Lönen ska betalas till kontot nästa månad.",
+   "en": "I now have a personal identity number and a job. Salary will be paid into the account next month."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Banken kontrollerar identitet och ställer frågor om inkomst och transaktioner enligt penningtvättslagen.",
+   "en": "The bank verifies identity and asks about income and transactions under anti-money-laundering law."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag skickar pengar till föräldrarna i Kina varje månad. Är det tillåtet?",
+   "en": "I send money to my parents in China every month. Is that allowed?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, men banken kan fråga om syfte och mottagare. Spara kvitton på överföringar och växelkurs.",
+   "en": "Yes, but the bank may ask about purpose and recipient. Keep transfer receipts and exchange rates."
+  },
+  {
+   "speaker": "client",
+   "sv": "BankID på mobilen, hur aktiverar jag det säkert? Jag är rädd för bedrägerier.",
+   "en": "How do I activate mobile BankID safely? I'm afraid of fraud."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Aktivera via bankens app eller kontor. Lämna aldrig koder till någon som ringer, banken frågar aldrig så.",
+   "en": "Activate through the bank app or office. Never give codes to callers, the bank never asks like that."
+  },
+  {
+   "speaker": "client",
+   "sv": "Swish vill jag ha för att betala vänner och på marknaden.",
+   "en": "I want Swish to pay friends and at markets."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Swish kopplas till mobilnummer och konto. Sätt beloppsgräns i appen för säkerheten.",
+   "en": "Swish is linked to your mobile number and account. Set amount limits in the app for safety."
+  },
+  {
+   "speaker": "client",
+   "sv": "Id-kort från Skatteverket har jag ansökt om. Räcker passet tills det kommer?",
+   "en": "I've applied for a Tax Agency ID card. Until it arrives, is my passport enough?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Pass gäller som legitimation. Id-kortet underlättar vardagen och krävs för vissa tjänster.",
+   "en": "A passport works as ID. An ID card makes everyday life easier, and some services require it."
+  },
+  {
+   "speaker": "client",
+   "sv": "Autogiro för hyra och el vill jag ha så räkningar betalas i tid.",
+   "en": "I want direct debit for rent and electricity so bills are paid on time."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi registrerar autogiro med medgivande till hyresvärd och elbolag. Kontrollera saldot före dragning.",
+   "en": "We'll register direct debit and authorise the landlord and electricity company. Check your balance before deductions."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om kortet tappas bort, hur spärrar jag det snabbt även på natten?",
+   "en": "If my card is lost, how do I freeze it quickly at night?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Spärra i appen direkt eller ring bankens spärrnummer dygnet runt. Numret står på kortet och hemsidan.",
+   "en": "Freeze it immediately in the app or call the bank's blocking number around the clock. The number is on the card and website."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Med konto och BankID kan jag sköta myndighetsärenden själv.",
+   "en": "Thank you. With an account and BankID I can handle official matters myself."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du ska öppna bankkonto och skaffa BankID. Ta med pass, uppehållstillstånd och personbevis.",
+   "answer_start": 15.63,
+   "answer_lang": "en",
+   "answer_text": "You want to open a bank account and get BankID. Bring passport, residence permit and personal certificate.",
+   "end": 23.6
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 25.1,
+   "orig_lang": "en",
+   "orig_text": "I now have a personal identity number and a job. Salary will be paid into the account next month.",
+   "answer_start": 39.17,
+   "answer_lang": "sv",
+   "answer_text": "Jag har personnummer nu och arbete. Lönen ska betalas till kontot nästa månad.",
+   "end": 47.09
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 48.59,
+   "orig_lang": "sv",
+   "orig_text": "Banken kontrollerar identitet och ställer frågor om inkomst och transaktioner enligt penningtvättslagen.",
+   "answer_start": 62.6,
+   "answer_lang": "en",
+   "answer_text": "The bank verifies identity and asks about income and transactions under anti-money-laundering law.",
+   "end": 69.23
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 70.73,
+   "orig_lang": "en",
+   "orig_text": "I send money to my parents in China every month. Is that allowed?",
+   "answer_start": 81.52,
+   "answer_lang": "sv",
+   "answer_text": "Jag skickar pengar till föräldrarna i Kina varje månad. Är det tillåtet?",
+   "end": 88.39
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 89.89,
+   "orig_lang": "sv",
+   "orig_text": "Ja, men banken kan fråga om syfte och mottagare. Spara kvitton på överföringar och växelkurs.",
+   "answer_start": 107.14,
+   "answer_lang": "en",
+   "answer_text": "Yes, but the bank may ask about purpose and recipient. Keep transfer receipts and exchange rates.",
+   "end": 114.94
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 116.44,
+   "orig_lang": "en",
+   "orig_text": "How do I activate mobile BankID safely? I'm afraid of fraud.",
+   "answer_start": 128.12,
+   "answer_lang": "sv",
+   "answer_text": "BankID på mobilen, hur aktiverar jag det säkert? Jag är rädd för bedrägerier.",
+   "end": 135.88
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 137.38,
+   "orig_lang": "sv",
+   "orig_text": "Aktivera via bankens app eller kontor. Lämna aldrig koder till någon som ringer, banken frågar aldrig så.",
+   "answer_start": 154.37,
+   "answer_lang": "en",
+   "answer_text": "Activate through the bank app or office. Never give codes to callers, the bank never asks like that.",
+   "end": 162.15
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 163.65,
+   "orig_lang": "en",
+   "orig_text": "I want Swish to pay friends and at markets.",
+   "answer_start": 170.33,
+   "answer_lang": "sv",
+   "answer_text": "Swish vill jag ha för att betala vänner och på marknaden.",
+   "end": 174.85
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 176.35,
+   "orig_lang": "sv",
+   "orig_text": "Swish kopplas till mobilnummer och konto. Sätt beloppsgräns i appen för säkerheten.",
+   "answer_start": 191.38,
+   "answer_lang": "en",
+   "answer_text": "Swish is linked to your mobile number and account. Set amount limits in the app for safety.",
+   "end": 198.07
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 199.57,
+   "orig_lang": "en",
+   "orig_text": "I've applied for a Tax Agency ID card. Until it arrives, is my passport enough?",
+   "answer_start": 212.94,
+   "answer_lang": "sv",
+   "answer_text": "Id-kort från Skatteverket har jag ansökt om. Räcker passet tills det kommer?",
+   "end": 220.29
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 221.79,
+   "orig_lang": "sv",
+   "orig_text": "Pass gäller som legitimation. Id-kortet underlättar vardagen och krävs för vissa tjänster.",
+   "answer_start": 236.96,
+   "answer_lang": "en",
+   "answer_text": "A passport works as ID. An ID card makes everyday life easier, and some services require it.",
+   "end": 245.07
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 246.57,
+   "orig_lang": "en",
+   "orig_text": "I want direct debit for rent and electricity so bills are paid on time.",
+   "answer_start": 256.15,
+   "answer_lang": "sv",
+   "answer_text": "Autogiro för hyra och el vill jag ha så räkningar betalas i tid.",
+   "end": 261.8
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 263.3,
+   "orig_lang": "sv",
+   "orig_text": "Vi registrerar autogiro med medgivande till hyresvärd och elbolag. Kontrollera saldot före dragning.",
+   "answer_start": 280.52,
+   "answer_lang": "en",
+   "answer_text": "We'll register direct debit and authorise the landlord and electricity company. Check your balance before deductions.",
+   "end": 288.92
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 290.42,
+   "orig_lang": "en",
+   "orig_text": "If my card is lost, how do I freeze it quickly at night?",
+   "answer_start": 299.34,
+   "answer_lang": "sv",
+   "answer_text": "Om kortet tappas bort, hur spärrar jag det snabbt även på natten?",
+   "end": 304.84
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 306.34,
+   "orig_lang": "sv",
+   "orig_text": "Spärra i appen direkt eller ring bankens spärrnummer dygnet runt. Numret står på kortet och hemsidan.",
+   "answer_start": 322.97,
+   "answer_lang": "en",
+   "answer_text": "Freeze it immediately in the app or call the bank's blocking number around the clock. The number is on the card and website.",
+   "end": 330.98
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 332.48,
+   "orig_lang": "en",
+   "orig_text": "Thank you. With an account and BankID I can handle official matters myself.",
+   "answer_start": 344.58,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Med konto och BankID kan jag sköta myndighetsärenden själv.",
+   "end": 351.19
+  }
+ ],
+ "duration": 353.42
+}

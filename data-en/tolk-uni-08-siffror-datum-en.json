@@ -1,0 +1,214 @@
+{
+ "title": "通用08 数字日期与金额 (Siffror, datum och belopp)",
+ "lang": "en",
+ "priority": -93,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Nu går vi igenom viktiga siffror. Säg gärna ditt personnummer långsamt, en siffra i taget.",
+   "en": "Now we'll go through important numbers. Please say your personal identity number slowly, one digit at a time."
+  },
+  {
+   "speaker": "client",
+   "sv": "Åttiofem, noll tre, fjorton, sedan fyra siffror: fem, sex, sju, åtta.",
+   "en": "Eighty-five, zero three, fourteen, then four digits: five, six, seven, eight."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tack. Nästa möte är tisdagen den fjärde mars klockan halv tio på förmiddagen.",
+   "en": "Thank you. The next meeting is on Tuesday the fourth of March at half past nine in the morning."
+  },
+  {
+   "speaker": "client",
+   "sv": "Halv tio betyder alltså nio trettio, inte tio trettio? Det är lätt att blanda ihop.",
+   "en": "So 'half past nine'... in Swedish 'halv tio' means nine thirty, not ten thirty? That's easy to mix up."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Precis, halv tio är nio trettio. Jag skriver också tiden med siffror på kallelsen.",
+   "en": "Exactly, 'halv tio' is nine thirty. I'll also write the time in figures on the appointment letter."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur mycket ska jag betala tillbaka varje månad, och när ska första betalningen vara inne?",
+   "en": "How much do I have to pay back each month, and when must the first payment be in?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Beloppet är ettusen tvåhundra femtio kronor i månaden, med förfallodag den tjugosjunde.",
+   "en": "The amount is one thousand two hundred and fifty kronor a month, with the due date on the twenty-seventh."
+  },
+  {
+   "speaker": "client",
+   "sv": "Var det ettusen tvåhundra femtio, eller ettusen femhundra tjugo? Siffrorna låter lika.",
+   "en": "Was it one thousand two hundred and fifty, or one thousand five hundred and twenty? The numbers sound similar."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ettusen tvåhundra femtio kronor. Tolken upprepar alltid belopp, och du får gärna kontrollera efteråt.",
+   "en": "One thousand two hundred and fifty kronor. The interpreter always repeats amounts, and you're welcome to check afterwards."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mitt telefonnummer är noll sju tre, ett två tre, fyra fem sex sju.",
+   "en": "My phone number is zero seven three, one two three, four five six seven."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag läser tillbaka numret för att kontrollera. Säg till direkt om någon siffra är fel.",
+   "en": "I'll read the number back to check. Tell me straight away if any digit is wrong."
+  },
+  {
+   "speaker": "client",
+   "sv": "Allt stämmer. Jag har skrivit ner datumet, tiden och beloppet i min kalender.",
+   "en": "Everything is correct. I've written the date, the time and the amount in my calendar."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Nu går vi igenom viktiga siffror. Säg gärna ditt personnummer långsamt, en siffra i taget.",
+   "answer_start": 15.54,
+   "answer_lang": "en",
+   "answer_text": "Now we'll go through important numbers. Please say your personal identity number slowly, one digit at a time.",
+   "end": 23.75
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 25.25,
+   "orig_lang": "en",
+   "orig_text": "Eighty-five, zero three, fourteen, then four digits: five, six, seven, eight.",
+   "answer_start": 38.76,
+   "answer_lang": "sv",
+   "answer_text": "Åttiofem, noll tre, fjorton, sedan fyra siffror: fem, sex, sju, åtta.",
+   "end": 47.93
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 49.43,
+   "orig_lang": "sv",
+   "orig_text": "Tack. Nästa möte är tisdagen den fjärde mars klockan halv tio på förmiddagen.",
+   "answer_start": 63.58,
+   "answer_lang": "en",
+   "answer_text": "Thank you. The next meeting is on Tuesday the fourth of March at half past nine in the morning.",
+   "end": 70.64
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 72.14,
+   "orig_lang": "en",
+   "orig_text": "So 'half past nine'... in Swedish 'halv tio' means nine thirty, not ten thirty? That's easy to mix up.",
+   "answer_start": 88.41,
+   "answer_lang": "sv",
+   "answer_text": "Halv tio betyder alltså nio trettio, inte tio trettio? Det är lätt att blanda ihop.",
+   "end": 96.74
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 98.24,
+   "orig_lang": "sv",
+   "orig_text": "Precis, halv tio är nio trettio. Jag skriver också tiden med siffror på kallelsen.",
+   "answer_start": 113.65,
+   "answer_lang": "en",
+   "answer_text": "Exactly, 'halv tio' is nine thirty. I'll also write the time in figures on the appointment letter.",
+   "end": 121.19
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 122.69,
+   "orig_lang": "en",
+   "orig_text": "How much do I have to pay back each month, and when must the first payment be in?",
+   "answer_start": 133.06,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket ska jag betala tillbaka varje månad, och när ska första betalningen vara inne?",
+   "end": 139.21
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 140.71,
+   "orig_lang": "sv",
+   "orig_text": "Beloppet är ettusen tvåhundra femtio kronor i månaden, med förfallodag den tjugosjunde.",
+   "answer_start": 153.64,
+   "answer_lang": "en",
+   "answer_text": "The amount is one thousand two hundred and fifty kronor a month, with the due date on the twenty-seventh.",
+   "end": 160.43
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 161.93,
+   "orig_lang": "en",
+   "orig_text": "Was it one thousand two hundred and fifty, or one thousand five hundred and twenty? The numbers sound similar.",
+   "answer_start": 176.84,
+   "answer_lang": "sv",
+   "answer_text": "Var det ettusen tvåhundra femtio, eller ettusen femhundra tjugo? Siffrorna låter lika.",
+   "end": 185.75
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 187.25,
+   "orig_lang": "sv",
+   "orig_text": "Ettusen tvåhundra femtio kronor. Tolken upprepar alltid belopp, och du får gärna kontrollera efteråt.",
+   "answer_start": 203.87,
+   "answer_lang": "en",
+   "answer_text": "One thousand two hundred and fifty kronor. The interpreter always repeats amounts, and you're welcome to check afterwards.",
+   "end": 212.42
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 213.92,
+   "orig_lang": "en",
+   "orig_text": "My phone number is zero seven three, one two three, four five six seven.",
+   "answer_start": 225.04,
+   "answer_lang": "sv",
+   "answer_text": "Mitt telefonnummer är noll sju tre, ett två tre, fyra fem sex sju.",
+   "end": 232.63
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 234.13,
+   "orig_lang": "sv",
+   "orig_text": "Jag läser tillbaka numret för att kontrollera. Säg till direkt om någon siffra är fel.",
+   "answer_start": 248.74,
+   "answer_lang": "en",
+   "answer_text": "I'll read the number back to check. Tell me straight away if any digit is wrong.",
+   "end": 254.93
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 256.43,
+   "orig_lang": "en",
+   "orig_text": "Everything is correct. I've written the date, the time and the amount in my calendar.",
+   "answer_start": 268.72,
+   "answer_lang": "sv",
+   "answer_text": "Allt stämmer. Jag har skrivit ner datumet, tiden och beloppet i min kalender.",
+   "end": 276.26
+  }
+ ],
+ "duration": 278.31
+}

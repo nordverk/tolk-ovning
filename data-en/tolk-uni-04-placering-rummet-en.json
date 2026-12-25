@@ -1,0 +1,214 @@
+{
+ "title": "通用04 座位与现场安排 (Placering i rummet)",
+ "lang": "en",
+ "priority": -97,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Sätt dig gärna här mittemot mig. Tolken sitter bredvid dig, lite snett bakom, så att vi kan ha ögonkontakt.",
+   "en": "Please sit here opposite me. The interpreter sits next to you, slightly behind, so that we can maintain eye contact."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ska jag titta på tolken eller på dig när jag svarar på frågorna?",
+   "en": "Should I look at the interpreter or at you when I answer the questions?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Titta på mig, eftersom det är jag som ställer frågorna och fattar besluten i ärendet.",
+   "en": "Look at me, because I'm the one asking the questions and making the decisions in your case."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min fru följde med som stöd. Får hon sitta kvar i rummet under samtalet?",
+   "en": "My wife came with me for support. May she stay in the room during the conversation?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, om du vill det. Men hon ska inte tolka, och frågorna riktas till dig personligen.",
+   "en": "Yes, if you'd like that. But she must not interpret, and the questions are directed to you personally."
+  },
+  {
+   "speaker": "client",
+   "sv": "Varför får inte min son tolka? Han talar både svenska och kinesiska flytande.",
+   "en": "Why can't my son interpret? He speaks both Swedish and Chinese fluently."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Barn och anhöriga ska inte tolka. Det kan bli fel, och vissa ämnen är för känsliga för familjen.",
+   "en": "Children and relatives should not interpret. Mistakes can happen, and some topics are too sensitive for the family."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har svårt att höra på vänster öra. Kan tolken sitta på min högra sida i stället?",
+   "en": "I have difficulty hearing in my left ear. Could the interpreter sit on my right side instead?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Självklart, vi flyttar stolen. Säg till om ljudet eller ljuset i rummet stör dig.",
+   "en": "Of course, we'll move the chair. Tell me if the sound or the light in the room bothers you."
+  },
+  {
+   "speaker": "client",
+   "sv": "Dörren står på glänt. Kan vi stänga den så att ingen utanför hör vad vi säger?",
+   "en": "The door is ajar. Can we close it so that no one outside hears what we say?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, vi stänger dörren. Om du behöver en paus för vatten eller toalett, säg bara till.",
+   "en": "Yes, we'll close the door. If you need a break for water or the toilet, just say so."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, nu sitter jag bra. Vi kan börja när du är redo.",
+   "en": "Thank you, I'm sitting comfortably now. We can start when you're ready."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Sätt dig gärna här mittemot mig. Tolken sitter bredvid dig, lite snett bakom, så att vi kan ha ögonkontakt.",
+   "answer_start": 16.33,
+   "answer_lang": "en",
+   "answer_text": "Please sit here opposite me. The interpreter sits next to you, slightly behind, so that we can maintain eye contact.",
+   "end": 24.71
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 26.21,
+   "orig_lang": "en",
+   "orig_text": "Should I look at the interpreter or at you when I answer the questions?",
+   "answer_start": 34.62,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag titta på tolken eller på dig när jag svarar på frågorna?",
+   "end": 39.44
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 40.94,
+   "orig_lang": "sv",
+   "orig_text": "Titta på mig, eftersom det är jag som ställer frågorna och fattar besluten i ärendet.",
+   "answer_start": 53.09,
+   "answer_lang": "en",
+   "answer_text": "Look at me, because I'm the one asking the questions and making the decisions in your case.",
+   "end": 58.85
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 60.35,
+   "orig_lang": "en",
+   "orig_text": "My wife came with me for support. May she stay in the room during the conversation?",
+   "answer_start": 72.5,
+   "answer_lang": "sv",
+   "answer_text": "Min fru följde med som stöd. Får hon sitta kvar i rummet under samtalet?",
+   "end": 79.85
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 81.35,
+   "orig_lang": "sv",
+   "orig_text": "Ja, om du vill det. Men hon ska inte tolka, och frågorna riktas till dig personligen.",
+   "answer_start": 96.01,
+   "answer_lang": "en",
+   "answer_text": "Yes, if you'd like that. But she must not interpret, and the questions are directed to you personally.",
+   "end": 103.81
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 105.31,
+   "orig_lang": "en",
+   "orig_text": "Why can't my son interpret? He speaks both Swedish and Chinese fluently.",
+   "answer_start": 117.6,
+   "answer_lang": "sv",
+   "answer_text": "Varför får inte min son tolka? Han talar både svenska och kinesiska flytande.",
+   "end": 125.16
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 126.66,
+   "orig_lang": "sv",
+   "orig_text": "Barn och anhöriga ska inte tolka. Det kan bli fel, och vissa ämnen är för känsliga för familjen.",
+   "answer_start": 142.45,
+   "answer_lang": "en",
+   "answer_text": "Children and relatives should not interpret. Mistakes can happen, and some topics are too sensitive for the family.",
+   "end": 150.85
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 152.35,
+   "orig_lang": "en",
+   "orig_text": "I have difficulty hearing in my left ear. Could the interpreter sit on my right side instead?",
+   "answer_start": 165.58,
+   "answer_lang": "sv",
+   "answer_text": "Jag har svårt att höra på vänster öra. Kan tolken sitta på min högra sida i stället?",
+   "end": 173.31
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 174.81,
+   "orig_lang": "sv",
+   "orig_text": "Självklart, vi flyttar stolen. Säg till om ljudet eller ljuset i rummet stör dig.",
+   "answer_start": 189.38,
+   "answer_lang": "en",
+   "answer_text": "Of course, we'll move the chair. Tell me if the sound or the light in the room bothers you.",
+   "end": 196.12
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 197.62,
+   "orig_lang": "en",
+   "orig_text": "The door is ajar. Can we close it so that no one outside hears what we say?",
+   "answer_start": 209.91,
+   "answer_lang": "sv",
+   "answer_text": "Dörren står på glänt. Kan vi stänga den så att ingen utanför hör vad vi säger?",
+   "end": 217.23
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 218.73,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vi stänger dörren. Om du behöver en paus för vatten eller toalett, säg bara till.",
+   "answer_start": 233.35,
+   "answer_lang": "en",
+   "answer_text": "Yes, we'll close the door. If you need a break for water or the toilet, just say so.",
+   "end": 240.5
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 242.0,
+   "orig_lang": "en",
+   "orig_text": "Thank you, I'm sitting comfortably now. We can start when you're ready.",
+   "answer_start": 252.75,
+   "answer_lang": "sv",
+   "answer_text": "Tack, nu sitter jag bra. Vi kan börja när du är redo.",
+   "end": 258.63
+  }
+ ],
+ "duration": 260.69
+}

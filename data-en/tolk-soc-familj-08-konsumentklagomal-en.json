@@ -1,0 +1,282 @@
+{
+ "title": "消费者投诉 (Konsumentklagomål)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har köpt en tvättmaskin som slutade fungera efter fyra månader. Vi går igenom reklamationsrätten.",
+   "en": "The washing machine you bought broke after four months. We'll go through your right to complain."
+  },
+  {
+   "speaker": "client",
+   "sv": "Butiken säger att jag ska betala reparation själv. Garantin var bara tre månader, säger de.",
+   "en": "The shop says I pay for repairs myself. They say the warranty is only three months."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Konsumentköplagen ger tre års reklamationsrätt. Fel som visar sig inom två år antas ha funnits vid köpet.",
+   "en": "The Consumer Sales Act gives a three-year right to complain. Faults appearing within two years are presumed to have existed at purchase."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad kan jag kräva: reparation, ny maskin eller pengarna tillbaka?",
+   "en": "What can I demand: repair, a new machine or a refund?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Säljaren ska avhjälpa felet eller leverera ny vara utan kostnad och inom skälig tid.",
+   "en": "The seller should remedy the fault free of charge within a reasonable time or deliver a new product."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har kvitto och har mejlat butiken två gånger utan svar. Vad gör jag nu?",
+   "en": "I have the receipt and emailed the shop twice with no reply. What now?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Reklamera skriftligt med datum och beskrivning. Kontakta kommunens konsumentvägledare för hjälp.",
+   "en": "Complain in writing with dates and a description. Contact the municipal consumer adviser for help."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om butiken vägrar, kan jag anmäla till Allmänna reklamationsnämnden?",
+   "en": "If the shop refuses, can I report to the National Board for Consumer Disputes?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, ARN prövar tvisten kostnadsfritt och rekommenderar lösning. De flesta företag följer beslutet.",
+   "en": "Yes, ARN examines disputes free of charge and recommends a solution. Most companies follow the decision."
+  },
+  {
+   "speaker": "client",
+   "sv": "Maskinen köptes på avbetalning. Ska jag fortsätta betala under tvisten?",
+   "en": "The machine was bought on instalments. Do I keep paying during the dispute?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan hålla inne betalning motsvarande felet, men meddela kreditgivaren skriftligt för att undvika inkasso.",
+   "en": "You can withhold payment equivalent to the fault, but notify the creditor in writing to avoid debt collection."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ångerrätt vid köp på nätet är 14 dagar. Gäller det även här i butik?",
+   "en": "Online purchases have a 14-day right of withdrawal. Does that apply in physical shops too?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ångerrätt gäller distansköp, inte köp i butik om inte butiken erbjuder öppet köp.",
+   "en": "The right of withdrawal applies to distance purchases, not physical shops, unless the shop offers open purchase."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill ha ny maskin eftersom reparationen tar sex veckor och jag har småbarn.",
+   "en": "I want a new machine, because repair takes six weeks and I have small children."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vid väsentligt fel eller dröjsmål kan du häva köpet. Skriv yrkandet tydligt till butiken i dag.",
+   "en": "For major faults or delays you can cancel the purchase. Write your demand clearly to the shop today."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag skickar reklamationen rekommenderat och sparar kopior.",
+   "en": "Thank you. I'll send the complaint by registered post and keep copies."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har köpt en tvättmaskin som slutade fungera efter fyra månader. Vi går igenom reklamationsrätten.",
+   "answer_start": 16.52,
+   "answer_lang": "en",
+   "answer_text": "The washing machine you bought broke after four months. We'll go through your right to complain.",
+   "end": 23.14
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 24.64,
+   "orig_lang": "en",
+   "orig_text": "The shop says I pay for repairs myself. They say the warranty is only three months.",
+   "answer_start": 37.73,
+   "answer_lang": "sv",
+   "answer_text": "Butiken säger att jag ska betala reparation själv. Garantin var bara tre månader, säger de.",
+   "end": 46.11
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 47.61,
+   "orig_lang": "sv",
+   "orig_text": "Konsumentköplagen ger tre års reklamationsrätt. Fel som visar sig inom två år antas ha funnits vid köpet.",
+   "answer_start": 66.06,
+   "answer_lang": "en",
+   "answer_text": "The Consumer Sales Act gives a three-year right to complain. Faults appearing within two years are presumed to have existed at purchase.",
+   "end": 75.47
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 76.97,
+   "orig_lang": "en",
+   "orig_text": "What can I demand: repair, a new machine or a refund?",
+   "answer_start": 85.75,
+   "answer_lang": "sv",
+   "answer_text": "Vad kan jag kräva: reparation, ny maskin eller pengarna tillbaka?",
+   "end": 91.52
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 93.02,
+   "orig_lang": "sv",
+   "orig_text": "Säljaren ska avhjälpa felet eller leverera ny vara utan kostnad och inom skälig tid.",
+   "answer_start": 105.66,
+   "answer_lang": "en",
+   "answer_text": "The seller should remedy the fault free of charge within a reasonable time or deliver a new product.",
+   "end": 111.92
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 113.42,
+   "orig_lang": "en",
+   "orig_text": "I have the receipt and emailed the shop twice with no reply. What now?",
+   "answer_start": 124.54,
+   "answer_lang": "sv",
+   "answer_text": "Jag har kvitto och har mejlat butiken två gånger utan svar. Vad gör jag nu?",
+   "end": 131.56
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 133.06,
+   "orig_lang": "sv",
+   "orig_text": "Reklamera skriftligt med datum och beskrivning. Kontakta kommunens konsumentvägledare för hjälp.",
+   "answer_start": 148.83,
+   "answer_lang": "en",
+   "answer_text": "Complain in writing with dates and a description. Contact the municipal consumer adviser for help.",
+   "end": 156.24
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 157.74,
+   "orig_lang": "en",
+   "orig_text": "If the shop refuses, can I report to the National Board for Consumer Disputes?",
+   "answer_start": 168.16,
+   "answer_lang": "sv",
+   "answer_text": "Om butiken vägrar, kan jag anmäla till Allmänna reklamationsnämnden?",
+   "end": 174.04
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 175.54,
+   "orig_lang": "sv",
+   "orig_text": "Ja, ARN prövar tvisten kostnadsfritt och rekommenderar lösning. De flesta företag följer beslutet.",
+   "answer_start": 192.74,
+   "answer_lang": "en",
+   "answer_text": "Yes, ARN examines disputes free of charge and recommends a solution. Most companies follow the decision.",
+   "end": 201.14
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 202.64,
+   "orig_lang": "en",
+   "orig_text": "The machine was bought on instalments. Do I keep paying during the dispute?",
+   "answer_start": 214.09,
+   "answer_lang": "sv",
+   "answer_text": "Maskinen köptes på avbetalning. Ska jag fortsätta betala under tvisten?",
+   "end": 221.56
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 223.06,
+   "orig_lang": "sv",
+   "orig_text": "Du kan hålla inne betalning motsvarande felet, men meddela kreditgivaren skriftligt för att undvika inkasso.",
+   "answer_start": 237.76,
+   "answer_lang": "en",
+   "answer_text": "You can withhold payment equivalent to the fault, but notify the creditor in writing to avoid debt collection.",
+   "end": 244.75
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 246.25,
+   "orig_lang": "en",
+   "orig_text": "Online purchases have a 14-day right of withdrawal. Does that apply in physical shops too?",
+   "answer_start": 260.13,
+   "answer_lang": "sv",
+   "answer_text": "Ångerrätt vid köp på nätet är 14 dagar. Gäller det även här i butik?",
+   "end": 267.62
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 269.12,
+   "orig_lang": "sv",
+   "orig_text": "Ångerrätt gäller distansköp, inte köp i butik om inte butiken erbjuder öppet köp.",
+   "answer_start": 282.01,
+   "answer_lang": "en",
+   "answer_text": "The right of withdrawal applies to distance purchases, not physical shops, unless the shop offers open purchase.",
+   "end": 289.71
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 291.21,
+   "orig_lang": "en",
+   "orig_text": "I want a new machine, because repair takes six weeks and I have small children.",
+   "answer_start": 301.35,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill ha ny maskin eftersom reparationen tar sex veckor och jag har småbarn.",
+   "end": 307.28
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 308.78,
+   "orig_lang": "sv",
+   "orig_text": "Vid väsentligt fel eller dröjsmål kan du häva köpet. Skriv yrkandet tydligt till butiken i dag.",
+   "answer_start": 325.41,
+   "answer_lang": "en",
+   "answer_text": "For major faults or delays you can cancel the purchase. Write your demand clearly to the shop today.",
+   "end": 332.92
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 334.42,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I'll send the complaint by registered post and keep copies.",
+   "answer_start": 345.21,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag skickar reklamationen rekommenderat och sparar kopior.",
+   "end": 351.8
+  }
+ ],
+ "duration": 354.04
+}

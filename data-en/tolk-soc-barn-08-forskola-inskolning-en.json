@@ -1,0 +1,282 @@
+{
+ "title": "幼儿园入园适应 (Förskola – inskolning)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkomna till förskolan. Er son börjar inskolning på måndag. Första veckan är ni med korta stunder.",
+   "en": "Welcome to the nursery. Your son starts settling in on Monday. The first week you stay with him for short periods."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han är två år och har bara varit hemma med mormor. Han gråter när jag går.",
+   "en": "He's two and has been home with Grandmother. He cries when I leave."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Inskolning sker gradvis: dag ett en timme med förälder, sedan längre stunder och vila här.",
+   "en": "Settling in is gradual: the first day a parent stays an hour, then longer periods and sleeping here."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han äter kinesisk mat hemma och sover med nappflaska. Hur gör ni här?",
+   "en": "He eats Chinese food at home and sleeps with a bottle. How do you do it here?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi serverar varierad mat och han får prova i sin takt. Ta med trygghetsfilt och foto på familjen.",
+   "en": "We offer varied food, and he tries at his own pace. Please bring a comfort blanket and a family photo."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han talar kinesiska och lite svenska. Förstår personalen honom?",
+   "en": "He speaks Chinese and a little Swedish. Will staff understand him?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi använder bilder, tecken och några kinesiska ord. Modersmål stöds i vardagen, svenska lär han sig i leken.",
+   "en": "We use pictures, gestures and some Chinese words. Mother tongue is supported daily, and Swedish is learned through play."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad kostar förskolan? Vi arbetar båda och behöver plats 30 timmar i veckan.",
+   "en": "How much does nursery cost? We both work and need a 30-hour-a-week place."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Avgiften beräknas efter inkomst med maxtaxa. Syskonrabatt gäller. Ansökan om reducerad avgift görs hos kommunen.",
+   "en": "Fees are calculated based on income, with a maximum cap. Siblings get a discount. Apply to the municipality for reduction."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om han blir sjuk, när ska han stanna hemma? Jag kan inte vara hemma ofta från jobbet.",
+   "en": "If he's ill, when should he stay home? I can't take leave often."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vid feber och allmänpåverkan stannar han hemma. Ni kan få tillfällig föräldrapenning från Försäkringskassan.",
+   "en": "Stay home with fever and general malaise. You can receive temporary parental benefit from the Social Insurance Agency."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vem hämtar om vi blir sena? Mormor kan hämta ibland, hon talar inte svenska.",
+   "en": "Who collects him if we're late? Grandmother can sometimes collect, she doesn't speak Swedish."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Skriv upp godkända hämtare i appen. Vi lämnar bara till personer på listan med legitimation.",
+   "en": "Register approved collectors in the app. We only hand over to people on the list with ID."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ska han ha egna kläder och regnkläder här? Vädret i Sverige är kallt.",
+   "en": "Does he need his own clothes and rainwear here? Swedish weather is cold."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, extra ombyte, regnkläder och stövlar märks med namn. Vi är ute varje dag.",
+   "en": "Yes, spare clothes, rainwear and boots labelled with his name. We're outdoors every day."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Vi börjar lugnt och hoppas han trivs med nya kompisar.",
+   "en": "Thank you. We'll start slowly and hope he likes his new friends."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkomna till förskolan. Er son börjar inskolning på måndag. Första veckan är ni med korta stunder.",
+   "answer_start": 18.11,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the nursery. Your son starts settling in on Monday. The first week you stay with him for short periods.",
+   "end": 27.18
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 28.68,
+   "orig_lang": "en",
+   "orig_text": "He's two and has been home with Grandmother. He cries when I leave.",
+   "answer_start": 39.52,
+   "answer_lang": "sv",
+   "answer_text": "Han är två år och har bara varit hemma med mormor. Han gråter när jag går.",
+   "end": 46.53
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 48.03,
+   "orig_lang": "sv",
+   "orig_text": "Inskolning sker gradvis: dag ett en timme med förälder, sedan längre stunder och vila här.",
+   "answer_start": 61.34,
+   "answer_lang": "en",
+   "answer_text": "Settling in is gradual: the first day a parent stays an hour, then longer periods and sleeping here.",
+   "end": 68.49
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 69.99,
+   "orig_lang": "en",
+   "orig_text": "He eats Chinese food at home and sleeps with a bottle. How do you do it here?",
+   "answer_start": 81.67,
+   "answer_lang": "sv",
+   "answer_text": "Han äter kinesisk mat hemma och sover med nappflaska. Hur gör ni här?",
+   "end": 88.92
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 90.42,
+   "orig_lang": "sv",
+   "orig_text": "Vi serverar varierad mat och han får prova i sin takt. Ta med trygghetsfilt och foto på familjen.",
+   "answer_start": 106.63,
+   "answer_lang": "en",
+   "answer_text": "We offer varied food, and he tries at his own pace. Please bring a comfort blanket and a family photo.",
+   "end": 114.45
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 115.95,
+   "orig_lang": "en",
+   "orig_text": "He speaks Chinese and a little Swedish. Will staff understand him?",
+   "answer_start": 127.02,
+   "answer_lang": "sv",
+   "answer_text": "Han talar kinesiska och lite svenska. Förstår personalen honom?",
+   "end": 133.9
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 135.4,
+   "orig_lang": "sv",
+   "orig_text": "Vi använder bilder, tecken och några kinesiska ord. Modersmål stöds i vardagen, svenska lär han sig i leken.",
+   "answer_start": 153.99,
+   "answer_lang": "en",
+   "answer_text": "We use pictures, gestures and some Chinese words. Mother tongue is supported daily, and Swedish is learned through play.",
+   "end": 163.2
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 164.7,
+   "orig_lang": "en",
+   "orig_text": "How much does nursery cost? We both work and need a 30-hour-a-week place.",
+   "answer_start": 178.54,
+   "answer_lang": "sv",
+   "answer_text": "Vad kostar förskolan? Vi arbetar båda och behöver plats 30 timmar i veckan.",
+   "end": 186.29
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 187.79,
+   "orig_lang": "sv",
+   "orig_text": "Avgiften beräknas efter inkomst med maxtaxa. Syskonrabatt gäller. Ansökan om reducerad avgift görs hos kommunen.",
+   "answer_start": 209.95,
+   "answer_lang": "en",
+   "answer_text": "Fees are calculated based on income, with a maximum cap. Siblings get a discount. Apply to the municipality for reduction.",
+   "end": 220.29
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 221.79,
+   "orig_lang": "en",
+   "orig_text": "If he's ill, when should he stay home? I can't take leave often.",
+   "answer_start": 232.49,
+   "answer_lang": "sv",
+   "answer_text": "Om han blir sjuk, när ska han stanna hemma? Jag kan inte vara hemma ofta från jobbet.",
+   "end": 239.98
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 241.48,
+   "orig_lang": "sv",
+   "orig_text": "Vid feber och allmänpåverkan stannar han hemma. Ni kan få tillfällig föräldrapenning från Försäkringskassan.",
+   "answer_start": 258.16,
+   "answer_lang": "en",
+   "answer_text": "Stay home with fever and general malaise. You can receive temporary parental benefit from the Social Insurance Agency.",
+   "end": 266.72
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 268.22,
+   "orig_lang": "en",
+   "orig_text": "Who collects him if we're late? Grandmother can sometimes collect, she doesn't speak Swedish.",
+   "answer_start": 281.17,
+   "answer_lang": "sv",
+   "answer_text": "Vem hämtar om vi blir sena? Mormor kan hämta ibland, hon talar inte svenska.",
+   "end": 288.92
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 290.42,
+   "orig_lang": "sv",
+   "orig_text": "Skriv upp godkända hämtare i appen. Vi lämnar bara till personer på listan med legitimation.",
+   "answer_start": 306.17,
+   "answer_lang": "en",
+   "answer_text": "Register approved collectors in the app. We only hand over to people on the list with ID.",
+   "end": 312.94
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 314.44,
+   "orig_lang": "en",
+   "orig_text": "Does he need his own clothes and rainwear here? Swedish weather is cold.",
+   "answer_start": 325.8,
+   "answer_lang": "sv",
+   "answer_text": "Ska han ha egna kläder och regnkläder här? Vädret i Sverige är kallt.",
+   "end": 333.27
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 334.77,
+   "orig_lang": "sv",
+   "orig_text": "Ja, extra ombyte, regnkläder och stövlar märks med namn. Vi är ute varje dag.",
+   "answer_start": 350.41,
+   "answer_lang": "en",
+   "answer_text": "Yes, spare clothes, rainwear and boots labelled with his name. We're outdoors every day.",
+   "end": 357.66
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 359.16,
+   "orig_lang": "en",
+   "orig_text": "Thank you. We'll start slowly and hope he likes his new friends.",
+   "answer_start": 369.81,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Vi börjar lugnt och hoppas han trivs med nya kompisar.",
+   "end": 376.01
+  }
+ ],
+ "duration": 378.25
+}

@@ -1,0 +1,282 @@
+{
+ "title": "LSS特殊住所 (Bostad med särskild service LSS)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du står i kö till gruppbostad enligt LSS. I dag visar vi en lägenhet som blir ledig i juni.",
+   "en": "You're in the queue for LSS group housing. Today we'll look at a flat that becomes vacant in June."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag bor hos föräldrarna och är 28 år. Jag vill flytta hemifrån men behöver personal nära.",
+   "en": "I'm 28 and live with my parents. I want to move out, but need staff nearby."
+  },
+  {
+   "speaker": "soc",
+   "sv": "I gruppbostaden har du egen lägenhet med kök och badrum, plus gemensamma utrymmen och personal dygnet runt.",
+   "en": "In group housing you have your own flat with kitchen and bathroom, plus common areas and staff around the clock."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bestämmer personalen när jag ska sova och vad jag äter? Jag vill bestämma själv.",
+   "en": "Do staff decide when I sleep and what I eat? I want to decide myself."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du bestämmer över ditt liv. Personalen ger stöd enligt genomförandeplanen, till exempel matlagning och medicin.",
+   "en": "You decide your own life. Staff provide support according to the implementation plan, for example cooking and medication."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad kostar hyran? Jag har aktivitetsersättning och bostadstillägg.",
+   "en": "How much is the rent? I have activity compensation and housing supplement."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hyran är 6 800 kronor. Bostadstillägg från Försäkringskassan kan täcka en stor del.",
+   "en": "The rent is 6,800 kronor. Housing supplement from the Social Insurance Agency can cover a large part."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får min flickvän sova över? Och kan jag ha katt?",
+   "en": "Can my girlfriend stay overnight? Can I have a cat?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Besök och övernattning är tillåtet som i eget hem. Husdjur prövas med hänsyn till allergier hos andra.",
+   "en": "Visits and overnight stays are allowed as in your own home. Pets are examined considering others' allergies."
+  },
+  {
+   "speaker": "client",
+   "sv": "Föräldrarna är oroliga att jag ska bli ensam eller utnyttjad ekonomiskt.",
+   "en": "My parents worry I'll be lonely or financially exploited."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi arbetar med trygghet, ekonomi med god man vid behov och sociala aktiviteter i huset.",
+   "en": "We focus on safety, help with finances from a guardian if needed, and social activities in the housing."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång tid har jag att tacka ja? Jag vill prata med familjen först.",
+   "en": "How long do I have to accept? I want to talk to my family first."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du har en vecka att svara. Om du tackar nej behåller du beslutet men kan få vänta på nästa lediga plats.",
+   "en": "You have a week to reply. If you refuse, you keep the decision but may wait for the next vacancy."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag provbo en helg innan jag flyttar in på riktigt?",
+   "en": "Can I try staying a weekend before moving in permanently?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, inskolning planeras stegvis med övernattningar och personal du lär känna.",
+   "en": "Yes, the settling-in period is gradual, including overnight stays and getting to know staff."
+  },
+  {
+   "speaker": "client",
+   "sv": "Lägenheten känns bra. Jag vill tacka ja, men mamma ska få se den först på torsdag.",
+   "en": "The flat feels good. I want to accept, but Mum wants to see it first on Thursday."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du står i kö till gruppbostad enligt LSS. I dag visar vi en lägenhet som blir ledig i juni.",
+   "answer_start": 16.19,
+   "answer_lang": "en",
+   "answer_text": "You're in the queue for LSS group housing. Today we'll look at a flat that becomes vacant in June.",
+   "end": 23.27
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 24.77,
+   "orig_lang": "en",
+   "orig_text": "I'm 28 and live with my parents. I want to move out, but need staff nearby.",
+   "answer_start": 37.86,
+   "answer_lang": "sv",
+   "answer_text": "Jag bor hos föräldrarna och är 28 år. Jag vill flytta hemifrån men behöver personal nära.",
+   "end": 46.26
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 47.76,
+   "orig_lang": "sv",
+   "orig_text": "I gruppbostaden har du egen lägenhet med kök och badrum, plus gemensamma utrymmen och personal dygnet runt.",
+   "answer_start": 62.57,
+   "answer_lang": "en",
+   "answer_text": "In group housing you have your own flat with kitchen and bathroom, plus common areas and staff around the clock.",
+   "end": 69.6
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 71.1,
+   "orig_lang": "en",
+   "orig_text": "Do staff decide when I sleep and what I eat? I want to decide myself.",
+   "answer_start": 82.78,
+   "answer_lang": "sv",
+   "answer_text": "Bestämmer personalen när jag ska sova och vad jag äter? Jag vill bestämma själv.",
+   "end": 90.06
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 91.56,
+   "orig_lang": "sv",
+   "orig_text": "Du bestämmer över ditt liv. Personalen ger stöd enligt genomförandeplanen, till exempel matlagning och medicin.",
+   "answer_start": 109.35,
+   "answer_lang": "en",
+   "answer_text": "You decide your own life. Staff provide support according to the implementation plan, for example cooking and medication.",
+   "end": 118.3
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 119.8,
+   "orig_lang": "en",
+   "orig_text": "How much is the rent? I have activity compensation and housing supplement.",
+   "answer_start": 131.39,
+   "answer_lang": "sv",
+   "answer_text": "Vad kostar hyran? Jag har aktivitetsersättning och bostadstillägg.",
+   "end": 138.4
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 139.9,
+   "orig_lang": "sv",
+   "orig_text": "Hyran är 6 800 kronor. Bostadstillägg från Försäkringskassan kan täcka en stor del.",
+   "answer_start": 157.09,
+   "answer_lang": "en",
+   "answer_text": "The rent is 6,800 kronor. Housing supplement from the Social Insurance Agency can cover a large part.",
+   "end": 165.88
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 167.38,
+   "orig_lang": "en",
+   "orig_text": "Can my girlfriend stay overnight? Can I have a cat?",
+   "answer_start": 176.54,
+   "answer_lang": "sv",
+   "answer_text": "Får min flickvän sova över? Och kan jag ha katt?",
+   "end": 182.16
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 183.66,
+   "orig_lang": "sv",
+   "orig_text": "Besök och övernattning är tillåtet som i eget hem. Husdjur prövas med hänsyn till allergier hos andra.",
+   "answer_start": 200.94,
+   "answer_lang": "en",
+   "answer_text": "Visits and overnight stays are allowed as in your own home. Pets are examined considering others' allergies.",
+   "end": 208.6
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 210.1,
+   "orig_lang": "en",
+   "orig_text": "My parents worry I'll be lonely or financially exploited.",
+   "answer_start": 218.6,
+   "answer_lang": "sv",
+   "answer_text": "Föräldrarna är oroliga att jag ska bli ensam eller utnyttjad ekonomiskt.",
+   "end": 224.94
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 226.44,
+   "orig_lang": "sv",
+   "orig_text": "Vi arbetar med trygghet, ekonomi med god man vid behov och sociala aktiviteter i huset.",
+   "answer_start": 240.45,
+   "answer_lang": "en",
+   "answer_text": "We focus on safety, help with finances from a guardian if needed, and social activities in the housing.",
+   "end": 247.98
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 249.48,
+   "orig_lang": "en",
+   "orig_text": "How long do I have to accept? I want to talk to my family first.",
+   "answer_start": 260.41,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid har jag att tacka ja? Jag vill prata med familjen först.",
+   "end": 267.0
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 268.5,
+   "orig_lang": "sv",
+   "orig_text": "Du har en vecka att svara. Om du tackar nej behåller du beslutet men kan få vänta på nästa lediga plats.",
+   "answer_start": 284.94,
+   "answer_lang": "en",
+   "answer_text": "You have a week to reply. If you refuse, you keep the decision but may wait for the next vacancy.",
+   "end": 292.33
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 293.83,
+   "orig_lang": "en",
+   "orig_text": "Can I try staying a weekend before moving in permanently?",
+   "answer_start": 301.77,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag provbo en helg innan jag flyttar in på riktigt?",
+   "end": 306.5
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 308.0,
+   "orig_lang": "sv",
+   "orig_text": "Ja, inskolning planeras stegvis med övernattningar och personal du lär känna.",
+   "answer_start": 320.28,
+   "answer_lang": "en",
+   "answer_text": "Yes, the settling-in period is gradual, including overnight stays and getting to know staff.",
+   "end": 326.97
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 328.47,
+   "orig_lang": "en",
+   "orig_text": "The flat feels good. I want to accept, but Mum wants to see it first on Thursday.",
+   "answer_start": 341.65,
+   "answer_lang": "sv",
+   "answer_text": "Lägenheten känns bra. Jag vill tacka ja, men mamma ska få se den först på torsdag.",
+   "end": 349.0
+  }
+ ],
+ "duration": 351.24
+}

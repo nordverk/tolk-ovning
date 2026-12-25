@@ -1,0 +1,282 @@
+{
+ "title": "暴力后经济支持 (Våld – ekonomi)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Efter separationen har du skulder som partnern tog i ditt namn. Vi går igenom ekonomi och rättigheter.",
+   "en": "After separation you have debts your partner took in your name. We'll go through finances and rights."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han tog lån med mitt BankID när jag sov. Nu kräver Kronofogden 200 000 kronor av mig.",
+   "en": "While I slept he used my BankID to take loans. Now the enforcement authority demands 200,000 kronor from me."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ekonomiskt våld och bedrägeri ska polisanmälas. Bestrid skulderna skriftligt till fordringsägarna med polisanmälan.",
+   "en": "Financial violence and fraud should be reported to the police. Dispute the debts with creditors in writing, with the police report."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har ingen inkomst eftersom han förbjöd arbete. Hyran på skyddade boendet, vem betalar?",
+   "en": "I have no income because he forbade me to work. Who pays the protected housing rent?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ekonomiskt bistånd enligt SoL täcker försörjning och boende under skyddsplacering, efter prövning.",
+   "en": "SoL financial assistance, after assessment, covers living costs and housing during protected placement."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnbidrag och bostadsbidrag gick till hans konto. Kan det ändras till mig?",
+   "en": "Child benefit and housing allowance go into his account. Can they be changed to me?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Försäkringskassan ändrar mottagare utifrån barnets boende. Anmäl separation och ny adress med sekretess.",
+   "en": "The Social Insurance Agency changes the recipient based on where the children live. Report separation and new address with confidentiality."
+  },
+  {
+   "speaker": "client",
+   "sv": "Skuldrådgivning behövs. Jag förstår inte inkassobreven och är rädd att öppna posten.",
+   "en": "I need debt counselling. I don't understand debt collection letters and am afraid to open post."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Budget- och skuldrådgivaren går igenom alla skulder, förhandlar och prövar skuldsanering på sikt.",
+   "en": "A budget and debt counsellor maps all debts, negotiates, and examines debt restructuring long-term."
+  },
+  {
+   "speaker": "client",
+   "sv": "Arbete vill jag börja med, deltid i vården. Arbetsförmedlingen kan hjälpa?",
+   "en": "I want to start working, part-time in care. Can the employment service help?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, etablering på arbetsmarknaden med stöd, praktik och validering av din utbildning.",
+   "en": "Yes, entering the labour market with support, placements and education recognition."
+  },
+  {
+   "speaker": "client",
+   "sv": "Underhåll för barnen betalar han inte. Underhållsstöd från Försäkringskassan söker jag.",
+   "en": "He doesn't pay maintenance for the children. I'll apply for maintenance support from the Social Insurance Agency."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Rätt, ansök direkt. Försäkringskassan kräver honom på beloppet utifrån inkomst.",
+   "en": "Correct, apply directly. The Social Insurance Agency claims from him based on income."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bankkonto i eget namn har jag öppnat med skyddad adress. Det känns som frihet.",
+   "en": "I've opened a bank account in my own name with a protected address. It feels like freedom."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ekonomisk självständighet är central i eftervården. Vi följer upp budgeten varje månad.",
+   "en": "Financial independence is central to follow-up support. We follow up the budget monthly."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Steg för steg tar jag tillbaka kontrollen över mitt liv.",
+   "en": "Thank you. Step by step I'm taking back control of my life."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Efter separationen har du skulder som partnern tog i ditt namn. Vi går igenom ekonomi och rättigheter.",
+   "answer_start": 16.29,
+   "answer_lang": "en",
+   "answer_text": "After separation you have debts your partner took in your name. We'll go through finances and rights.",
+   "end": 23.32
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 24.82,
+   "orig_lang": "en",
+   "orig_text": "While I slept he used my BankID to take loans. Now the enforcement authority demands 200,000 kronor from me.",
+   "answer_start": 41.93,
+   "answer_lang": "sv",
+   "answer_text": "Han tog lån med mitt BankID när jag sov. Nu kräver Kronofogden 200 000 kronor av mig.",
+   "end": 50.53
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 52.03,
+   "orig_lang": "sv",
+   "orig_text": "Ekonomiskt våld och bedrägeri ska polisanmälas. Bestrid skulderna skriftligt till fordringsägarna med polisanmälan.",
+   "answer_start": 70.38,
+   "answer_lang": "en",
+   "answer_text": "Financial violence and fraud should be reported to the police. Dispute the debts with creditors in writing, with the police report.",
+   "end": 79.55
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 81.05,
+   "orig_lang": "en",
+   "orig_text": "I have no income because he forbade me to work. Who pays the protected housing rent?",
+   "answer_start": 93.81,
+   "answer_lang": "sv",
+   "answer_text": "Jag har ingen inkomst eftersom han förbjöd arbete. Hyran på skyddade boendet, vem betalar?",
+   "end": 102.48
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 103.98,
+   "orig_lang": "sv",
+   "orig_text": "Ekonomiskt bistånd enligt SoL täcker försörjning och boende under skyddsplacering, efter prövning.",
+   "answer_start": 117.56,
+   "answer_lang": "en",
+   "answer_text": "SoL financial assistance, after assessment, covers living costs and housing during protected placement.",
+   "end": 125.0
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 126.5,
+   "orig_lang": "en",
+   "orig_text": "Child benefit and housing allowance go into his account. Can they be changed to me?",
+   "answer_start": 138.6,
+   "answer_lang": "sv",
+   "answer_text": "Barnbidrag och bostadsbidrag gick till hans konto. Kan det ändras till mig?",
+   "end": 145.88
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 147.38,
+   "orig_lang": "sv",
+   "orig_text": "Försäkringskassan ändrar mottagare utifrån barnets boende. Anmäl separation och ny adress med sekretess.",
+   "answer_start": 164.91,
+   "answer_lang": "en",
+   "answer_text": "The Social Insurance Agency changes the recipient based on where the children live. Report separation and new address with confidentiality.",
+   "end": 174.75
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 176.25,
+   "orig_lang": "en",
+   "orig_text": "I need debt counselling. I don't understand debt collection letters and am afraid to open post.",
+   "answer_start": 189.71,
+   "answer_lang": "sv",
+   "answer_text": "Skuldrådgivning behövs. Jag förstår inte inkassobreven och är rädd att öppna posten.",
+   "end": 197.47
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 198.97,
+   "orig_lang": "sv",
+   "orig_text": "Budget- och skuldrådgivaren går igenom alla skulder, förhandlar och prövar skuldsanering på sikt.",
+   "answer_start": 212.83,
+   "answer_lang": "en",
+   "answer_text": "A budget and debt counsellor maps all debts, negotiates, and examines debt restructuring long-term.",
+   "end": 219.91
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 221.41,
+   "orig_lang": "en",
+   "orig_text": "I want to start working, part-time in care. Can the employment service help?",
+   "answer_start": 232.86,
+   "answer_lang": "sv",
+   "answer_text": "Arbete vill jag börja med, deltid i vården. Arbetsförmedlingen kan hjälpa?",
+   "end": 240.54
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 242.04,
+   "orig_lang": "sv",
+   "orig_text": "Ja, etablering på arbetsmarknaden med stöd, praktik och validering av din utbildning.",
+   "answer_start": 255.63,
+   "answer_lang": "en",
+   "answer_text": "Yes, entering the labour market with support, placements and education recognition.",
+   "end": 261.97
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 263.47,
+   "orig_lang": "en",
+   "orig_text": "He doesn't pay maintenance for the children. I'll apply for maintenance support from the Social Insurance Agency.",
+   "answer_start": 277.91,
+   "answer_lang": "sv",
+   "answer_text": "Underhåll för barnen betalar han inte. Underhållsstöd från Försäkringskassan söker jag.",
+   "end": 285.53
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 287.03,
+   "orig_lang": "sv",
+   "orig_text": "Rätt, ansök direkt. Försäkringskassan kräver honom på beloppet utifrån inkomst.",
+   "answer_start": 302.91,
+   "answer_lang": "en",
+   "answer_text": "Correct, apply directly. The Social Insurance Agency claims from him based on income.",
+   "end": 310.11
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 311.61,
+   "orig_lang": "en",
+   "orig_text": "I've opened a bank account in my own name with a protected address. It feels like freedom.",
+   "answer_start": 324.32,
+   "answer_lang": "sv",
+   "answer_text": "Bankkonto i eget namn har jag öppnat med skyddad adress. Det känns som frihet.",
+   "end": 332.34
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 333.84,
+   "orig_lang": "sv",
+   "orig_text": "Ekonomisk självständighet är central i eftervården. Vi följer upp budgeten varje månad.",
+   "answer_start": 349.9,
+   "answer_lang": "en",
+   "answer_text": "Financial independence is central to follow-up support. We follow up the budget monthly.",
+   "end": 356.91
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 358.41,
+   "orig_lang": "en",
+   "orig_text": "Thank you. Step by step I'm taking back control of my life.",
+   "answer_start": 369.02,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Steg för steg tar jag tillbaka kontrollen över mitt liv.",
+   "end": 375.07
+  }
+ ],
+ "duration": 377.3
+}

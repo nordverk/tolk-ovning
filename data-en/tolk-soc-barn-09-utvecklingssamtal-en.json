@@ -1,0 +1,282 @@
+{
+ "title": "学校发展谈话 (Utvecklingssamtal)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkomna till utvecklingssamtal. Er dotter går i femman och vi går igenom kunskaper, trivsel och mål.",
+   "en": "Welcome to the development talk. Your daughter is in year five, and we'll go through knowledge, well-being and goals."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur går det i svenska och matematik? Hemma läser hon mest kinesiska böcker.",
+   "en": "How are Swedish and maths? At home she mainly reads Chinese books."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Svenska läsförståelse är god, men skrivandet behöver utvecklas. Matematik ligger över förväntan för årskursen.",
+   "en": "Swedish reading comprehension is good, but writing needs development. Maths is above year expectations."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hon säger att hon har få vänner och äter ensam i matsalen ibland.",
+   "en": "She says she has few friends and sometimes eats alone in the canteen."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi har sett att hon ofta är med två klasskamrater på rasterna. Skolkuratorn kan stödja socialt om hon vill.",
+   "en": "We see her often with two classmates at breaks. If she'd like, the school counsellor can offer social support."
+  },
+  {
+   "speaker": "client",
+   "sv": "Modersmålsundervisning i kinesiska har hon på tisdagar. Krockar det med idrotten?",
+   "en": "She has Chinese mother-tongue lessons on Tuesdays. Do they clash with PE?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Schemat är justerat så hon inte missar idrott. Modersmål stärker både kinesiska och svenska.",
+   "en": "The timetable has been adjusted so she doesn't miss PE. Mother tongue strengthens both Chinese and Swedish."
+  },
+  {
+   "speaker": "client",
+   "sv": "Läxorna tar lång tid och hon blir stressad på kvällarna. Vi kan inte hjälpa på svenska.",
+   "en": "Homework takes a long time and she gets anxious in the evenings. We can't help in Swedish."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Läxhjälp finns tisdag och torsdag efter skolan. Vi sätter mål: planera läxor och läsa 20 minuter dagligen.",
+   "en": "There's homework help after school on Tuesdays and Thursdays. We'll set goals: plan homework, read 20 minutes a day."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hon vill börja spela piano på kulturskolan. Finns det kö och avgift?",
+   "en": "She wants to learn piano at the culture school. Is there a queue and fees?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kulturskolan har kö till piano, avgift per termin. Anmälan görs på kommunens hemsida.",
+   "en": "Piano at the culture school has a queue and a fee per term. Register on the municipality's website."
+  },
+  {
+   "speaker": "client",
+   "sv": "Nationella prov i sexan oroar henne redan. Hur förbereder skolan?",
+   "en": "Year six national tests already worry her. How does the school prepare?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi övar provformat i lugn takt och pratar om strategier mot stress med elevhälsan.",
+   "en": "We practise test formats calmly and talk with student health services about strategies for handling pressure."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi är stolta över henne. Skriv målen på kinesiska så vi kan följa upp hemma.",
+   "en": "We're proud of her. Please write the goals in Chinese so we can follow up at home."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Individuella utvecklingsplanen skickas hem. Nästa samtal är i vår, kontakta mig vid frågor.",
+   "en": "The individual development plan is sent home. The next talk is in spring, contact me if you have questions."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack för att ni ser både hennes styrkor och det hon behöver öva på.",
+   "en": "Thank you for seeing both her strengths and what she needs to practise."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkomna till utvecklingssamtal. Er dotter går i femman och vi går igenom kunskaper, trivsel och mål.",
+   "answer_start": 16.85,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the development talk. Your daughter is in year five, and we'll go through knowledge, well-being and goals.",
+   "end": 25.3
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 26.8,
+   "orig_lang": "en",
+   "orig_text": "How are Swedish and maths? At home she mainly reads Chinese books.",
+   "answer_start": 38.3,
+   "answer_lang": "sv",
+   "answer_text": "Hur går det i svenska och matematik? Hemma läser hon mest kinesiska böcker.",
+   "end": 45.74
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 47.24,
+   "orig_lang": "sv",
+   "orig_text": "Svenska läsförståelse är god, men skrivandet behöver utvecklas. Matematik ligger över förväntan för årskursen.",
+   "answer_start": 65.84,
+   "answer_lang": "en",
+   "answer_text": "Swedish reading comprehension is good, but writing needs development. Maths is above year expectations.",
+   "end": 73.88
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 75.38,
+   "orig_lang": "en",
+   "orig_text": "She says she has few friends and sometimes eats alone in the canteen.",
+   "answer_start": 84.49,
+   "answer_lang": "sv",
+   "answer_text": "Hon säger att hon har få vänner och äter ensam i matsalen ibland.",
+   "end": 89.85
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 91.35,
+   "orig_lang": "sv",
+   "orig_text": "Vi har sett att hon ofta är med två klasskamrater på rasterna. Skolkuratorn kan stödja socialt om hon vill.",
+   "answer_start": 108.16,
+   "answer_lang": "en",
+   "answer_text": "We see her often with two classmates at breaks. If she'd like, the school counsellor can offer social support.",
+   "end": 115.96
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 117.46,
+   "orig_lang": "en",
+   "orig_text": "She has Chinese mother-tongue lessons on Tuesdays. Do they clash with PE?",
+   "answer_start": 129.0,
+   "answer_lang": "sv",
+   "answer_text": "Modersmålsundervisning i kinesiska har hon på tisdagar. Krockar det med idrotten?",
+   "end": 136.92
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 138.42,
+   "orig_lang": "sv",
+   "orig_text": "Schemat är justerat så hon inte missar idrott. Modersmål stärker både kinesiska och svenska.",
+   "answer_start": 154.63,
+   "answer_lang": "en",
+   "answer_text": "The timetable has been adjusted so she doesn't miss PE. Mother tongue strengthens both Chinese and Swedish.",
+   "end": 162.86
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 164.36,
+   "orig_lang": "en",
+   "orig_text": "Homework takes a long time and she gets anxious in the evenings. We can't help in Swedish.",
+   "answer_start": 177.54,
+   "answer_lang": "sv",
+   "answer_text": "Läxorna tar lång tid och hon blir stressad på kvällarna. Vi kan inte hjälpa på svenska.",
+   "end": 185.17
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 186.67,
+   "orig_lang": "sv",
+   "orig_text": "Läxhjälp finns tisdag och torsdag efter skolan. Vi sätter mål: planera läxor och läsa 20 minuter dagligen.",
+   "answer_start": 204.52,
+   "answer_lang": "en",
+   "answer_text": "There's homework help after school on Tuesdays and Thursdays. We'll set goals: plan homework, read 20 minutes a day.",
+   "end": 213.84
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 215.34,
+   "orig_lang": "en",
+   "orig_text": "She wants to learn piano at the culture school. Is there a queue and fees?",
+   "answer_start": 226.6,
+   "answer_lang": "sv",
+   "answer_text": "Hon vill börja spela piano på kulturskolan. Finns det kö och avgift?",
+   "end": 233.8
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 235.3,
+   "orig_lang": "sv",
+   "orig_text": "Kulturskolan har kö till piano, avgift per termin. Anmälan görs på kommunens hemsida.",
+   "answer_start": 251.33,
+   "answer_lang": "en",
+   "answer_text": "Piano at the culture school has a queue and a fee per term. Register on the municipality's website.",
+   "end": 258.79
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 260.29,
+   "orig_lang": "en",
+   "orig_text": "Year six national tests already worry her. How does the school prepare?",
+   "answer_start": 271.65,
+   "answer_lang": "sv",
+   "answer_text": "Nationella prov i sexan oroar henne redan. Hur förbereder skolan?",
+   "end": 278.95
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 280.45,
+   "orig_lang": "sv",
+   "orig_text": "Vi övar provformat i lugn takt och pratar om strategier mot stress med elevhälsan.",
+   "answer_start": 293.24,
+   "answer_lang": "en",
+   "answer_text": "We practise test formats calmly and talk with student health services about strategies for handling pressure.",
+   "end": 300.34
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 301.84,
+   "orig_lang": "en",
+   "orig_text": "We're proud of her. Please write the goals in Chinese so we can follow up at home.",
+   "answer_start": 314.08,
+   "answer_lang": "sv",
+   "answer_text": "Vi är stolta över henne. Skriv målen på kinesiska så vi kan följa upp hemma.",
+   "end": 321.24
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 322.74,
+   "orig_lang": "sv",
+   "orig_text": "Individuella utvecklingsplanen skickas hem. Nästa samtal är i vår, kontakta mig vid frågor.",
+   "answer_start": 338.77,
+   "answer_lang": "en",
+   "answer_text": "The individual development plan is sent home. The next talk is in spring, contact me if you have questions.",
+   "end": 346.91
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 348.41,
+   "orig_lang": "en",
+   "orig_text": "Thank you for seeing both her strengths and what she needs to practise.",
+   "answer_start": 357.43,
+   "answer_lang": "sv",
+   "answer_text": "Tack för att ni ser både hennes styrkor och det hon behöver öva på.",
+   "end": 362.52
+  }
+ ],
+ "duration": 364.74
+}

@@ -1,0 +1,214 @@
+{
+ "title": "通用05 电话口译技术检查 (Telefontolkning – teknikkontroll)",
+ "lang": "en",
+ "priority": -96,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Hej, det här är ett trepartssamtal med tolk. Hör ni mig tydligt båda två?",
+   "en": "Hello, this is a three-way call with an interpreter. Can you both hear me clearly?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag hör dig, men ljudet är lite lågt. Kan du tala högre eller komma närmare telefonen?",
+   "en": "I can hear you, but the sound is a bit low. Could you speak louder or come closer to the phone?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nu sätter jag på högtalaren. Är det bättre så här, eller ekar det i rummet?",
+   "en": "Now I'm turning on the speakerphone. Is that better, or does it echo in the room?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Nu hörs det bra. Jag sitter i ett tyst rum och har stängt dörren.",
+   "en": "Now it sounds good. I'm sitting in a quiet room and I've closed the door."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra. Eftersom vi inte ser varandra måste vi säga våra namn varje gång vi börjar prata.",
+   "en": "Good. Since we can't see each other, we must say our names every time we start speaking."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om samtalet bryts, vem ringer upp igen? Jag har bara ett kontantkort med lite saldo.",
+   "en": "If the call is cut off, who calls back? I only have a prepaid card with a small balance."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag ringer upp dig igen på samma nummer. Du behöver inte ringa själv och det kostar dig ingenting.",
+   "en": "I'll call you back on the same number. You don't need to call yourself, and it won't cost you anything."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan du stava namnet på handläggaren långsamt? Jag vill skriva ner det rätt.",
+   "en": "Could you spell the case officer's name slowly? I want to write it down correctly."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Visst. Och om du behöver läsa upp ett nummer, säg en siffra i taget och pausa mellan grupperna.",
+   "en": "Of course. And if you need to read out a number, say one digit at a time and pause between the groups."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det brusar ibland när någon pratar samtidigt. Ska vi vänta tills tolken är klar?",
+   "en": "There's sometimes noise when someone speaks at the same time. Should we wait until the interpreter has finished?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, prata en i taget och vänta på tolkningen. Annars försvinner ord i telefonlinjen.",
+   "en": "Yes, speak one at a time and wait for the interpreting. Otherwise words get lost on the phone line."
+  },
+  {
+   "speaker": "client",
+   "sv": "Förstått. Jag är redo, och jag har papper och penna framför mig.",
+   "en": "Understood. I'm ready, and I have paper and a pen in front of me."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, det här är ett trepartssamtal med tolk. Hör ni mig tydligt båda två?",
+   "answer_start": 13.57,
+   "answer_lang": "en",
+   "answer_text": "Hello, this is a three-way call with an interpreter. Can you both hear me clearly?",
+   "end": 19.91
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 21.41,
+   "orig_lang": "en",
+   "orig_text": "I can hear you, but the sound is a bit low. Could you speak louder or come closer to the phone?",
+   "answer_start": 30.0,
+   "answer_lang": "sv",
+   "answer_text": "Jag hör dig, men ljudet är lite lågt. Kan du tala högre eller komma närmare telefonen?",
+   "end": 38.15
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 39.65,
+   "orig_lang": "sv",
+   "orig_text": "Nu sätter jag på högtalaren. Är det bättre så här, eller ekar det i rummet?",
+   "answer_start": 52.77,
+   "answer_lang": "en",
+   "answer_text": "Now I'm turning on the speakerphone. Is that better, or does it echo in the room?",
+   "end": 58.77
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 60.27,
+   "orig_lang": "en",
+   "orig_text": "Now it sounds good. I'm sitting in a quiet room and I've closed the door.",
+   "answer_start": 71.53,
+   "answer_lang": "sv",
+   "answer_text": "Nu hörs det bra. Jag sitter i ett tyst rum och har stängt dörren.",
+   "end": 77.8
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 79.3,
+   "orig_lang": "sv",
+   "orig_text": "Bra. Eftersom vi inte ser varandra måste vi säga våra namn varje gång vi börjar prata.",
+   "answer_start": 93.02,
+   "answer_lang": "en",
+   "answer_text": "Good. Since we can't see each other, we must say our names every time we start speaking.",
+   "end": 99.79
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 101.29,
+   "orig_lang": "en",
+   "orig_text": "If the call is cut off, who calls back? I only have a prepaid card with a small balance.",
+   "answer_start": 107.69,
+   "answer_lang": "sv",
+   "answer_text": "Om samtalet bryts, vem ringer upp igen? Jag har bara ett kontantkort med lite saldo.",
+   "end": 115.57
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 117.07,
+   "orig_lang": "sv",
+   "orig_text": "Jag ringer upp dig igen på samma nummer. Du behöver inte ringa själv och det kostar dig ingenting.",
+   "answer_start": 131.65,
+   "answer_lang": "en",
+   "answer_text": "I'll call you back on the same number. You don't need to call yourself, and it won't cost you anything.",
+   "end": 138.75
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 140.25,
+   "orig_lang": "en",
+   "orig_text": "Could you spell the case officer's name slowly? I want to write it down correctly.",
+   "answer_start": 151.61,
+   "answer_lang": "sv",
+   "answer_text": "Kan du stava namnet på handläggaren långsamt? Jag vill skriva ner det rätt.",
+   "end": 158.79
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 160.29,
+   "orig_lang": "sv",
+   "orig_text": "Visst. Och om du behöver läsa upp ett nummer, säg en siffra i taget och pausa mellan grupperna.",
+   "answer_start": 174.86,
+   "answer_lang": "en",
+   "answer_text": "Of course. And if you need to read out a number, say one digit at a time and pause between the groups.",
+   "end": 182.35
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 183.85,
+   "orig_lang": "en",
+   "orig_text": "There's sometimes noise when someone speaks at the same time. Should we wait until the interpreter has finished?",
+   "answer_start": 198.39,
+   "answer_lang": "sv",
+   "answer_text": "Det brusar ibland när någon pratar samtidigt. Ska vi vänta tills tolken är klar?",
+   "end": 206.13
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 207.63,
+   "orig_lang": "sv",
+   "orig_text": "Ja, prata en i taget och vänta på tolkningen. Annars försvinner ord i telefonlinjen.",
+   "answer_start": 223.3,
+   "answer_lang": "en",
+   "answer_text": "Yes, speak one at a time and wait for the interpreting. Otherwise words get lost on the phone line.",
+   "end": 230.74
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 232.24,
+   "orig_lang": "en",
+   "orig_text": "Understood. I'm ready, and I have paper and a pen in front of me.",
+   "answer_start": 242.75,
+   "answer_lang": "sv",
+   "answer_text": "Förstått. Jag är redo, och jag har papper och penna framför mig.",
+   "end": 248.8
+  }
+ ],
+ "duration": 250.84
+}

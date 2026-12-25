@@ -1,0 +1,282 @@
+{
+ "title": "心理健康日间活动 sysselsättning (Sysselsättning)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du ansöker om sysselsättning enligt SoL. Verksamheten erbjuder arbete i kök, trädgård och hantverk.",
+   "en": "You've applied for SoL activities. The centre offers kitchen, garden and craft work."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har bipolär sjukdom och har varit sjukskriven länge. Dagarna hemma blir tomma och ångesten växer.",
+   "en": "I have bipolar disorder and have been on long-term sick leave. Days at home are empty and anxiety grows."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Sysselsättning ger struktur, social gemenskap och meningsfullhet, anpassat efter dagsform.",
+   "en": "Activities provide structure, social contact and meaning, adapted to how you feel that day."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur många dagar i veckan? Jag orkar inte heltid ännu.",
+   "en": "How many days a week? I can't manage full-time yet."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Börja två dagar i veckan, tre timmar per gång. Öka gradvis om det fungerar.",
+   "en": "Start with two days a week, three hours each time. Increase gradually if it goes well."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag ersättning för att delta? Jag lever på sjukersättning.",
+   "en": "Is there payment for attending? I live on sickness compensation."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kommunen betalar flitpeng per dag i vissa verksamheter. Sjukersättningen påverkas inte av sysselsättning enligt SoL.",
+   "en": "At some centres the municipality pays a daily incentive. SoL activities don't affect sickness compensation."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag tycker om att laga mat och odla. Kan jag välja grupp själv?",
+   "en": "I like cooking and gardening. Can I choose my group?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, genomförandeplanen utgår från dina intressen och mål, till exempel praktik på sikt.",
+   "en": "Yes, the implementation plan is based on your interests and goals, for example a placement in the long term."
+  },
+  {
+   "speaker": "client",
+   "sv": "Psykiatrin stödjer ansökan. Medicinen gör mig trött på morgonen.",
+   "en": "Psychiatry supports the application. Medication makes me tired in the mornings."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tider anpassas, start klockan tio i stället för åtta. Handledaren känner till din situation med samtycke.",
+   "en": "Times are adjusted, starting at ten instead of eight. With your consent, supervisors know about your situation."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag får en depressiv period och inte kommer, förlorar jag platsen?",
+   "en": "If I don't come during a depressive period, do I lose my place?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Platsen behålls under sjukperiod med kontakt. Vi planerar återgång mjukt utan krav på prestation.",
+   "en": "Your place is kept during illness and we keep in contact. We plan your return gently, without performance demands."
+  },
+  {
+   "speaker": "client",
+   "sv": "Målet på sikt är arbete på deltid. Arbetsförmedlingen och Försäkringskassan kopplas in senare.",
+   "en": "The long-term goal is part-time work. The employment service and Social Insurance Agency will be contacted later."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Sysselsättning kan vara steg mot arbetslivsinriktad rehabilitering. Vi följer upp var tredje månad.",
+   "en": "Activities can be a step towards work-oriented rehabilitation. We follow up every three months."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Att ha någonstans att gå på morgonen betyder mycket.",
+   "en": "Thank you. Having somewhere to go in the mornings means a lot."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du ansöker om sysselsättning enligt SoL. Verksamheten erbjuder arbete i kök, trädgård och hantverk.",
+   "answer_start": 17.83,
+   "answer_lang": "en",
+   "answer_text": "You've applied for SoL activities. The centre offers kitchen, garden and craft work.",
+   "end": 24.82
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 26.32,
+   "orig_lang": "en",
+   "orig_text": "I have bipolar disorder and have been on long-term sick leave. Days at home are empty and anxiety grows.",
+   "answer_start": 41.37,
+   "answer_lang": "sv",
+   "answer_text": "Jag har bipolär sjukdom och har varit sjukskriven länge. Dagarna hemma blir tomma och ångesten växer.",
+   "end": 50.4
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 51.9,
+   "orig_lang": "sv",
+   "orig_text": "Sysselsättning ger struktur, social gemenskap och meningsfullhet, anpassat efter dagsform.",
+   "answer_start": 66.23,
+   "answer_lang": "en",
+   "answer_text": "Activities provide structure, social contact and meaning, adapted to how you feel that day.",
+   "end": 73.21
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 74.71,
+   "orig_lang": "en",
+   "orig_text": "How many days a week? I can't manage full-time yet.",
+   "answer_start": 84.24,
+   "answer_lang": "sv",
+   "answer_text": "Hur många dagar i veckan? Jag orkar inte heltid ännu.",
+   "end": 90.46
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 91.96,
+   "orig_lang": "sv",
+   "orig_text": "Börja två dagar i veckan, tre timmar per gång. Öka gradvis om det fungerar.",
+   "answer_start": 106.62,
+   "answer_lang": "en",
+   "answer_text": "Start with two days a week, three hours each time. Increase gradually if it goes well.",
+   "end": 113.6
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 115.1,
+   "orig_lang": "en",
+   "orig_text": "Is there payment for attending? I live on sickness compensation.",
+   "answer_start": 125.61,
+   "answer_lang": "sv",
+   "answer_text": "Får jag ersättning för att delta? Jag lever på sjukersättning.",
+   "end": 131.83
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 133.33,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen betalar flitpeng per dag i vissa verksamheter. Sjukersättningen påverkas inte av sysselsättning enligt SoL.",
+   "answer_start": 151.97,
+   "answer_lang": "en",
+   "answer_text": "At some centres the municipality pays a daily incentive. SoL activities don't affect sickness compensation.",
+   "end": 160.61
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 162.11,
+   "orig_lang": "en",
+   "orig_text": "I like cooking and gardening. Can I choose my group?",
+   "answer_start": 171.22,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker om att laga mat och odla. Kan jag välja grupp själv?",
+   "end": 177.53
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 179.03,
+   "orig_lang": "sv",
+   "orig_text": "Ja, genomförandeplanen utgår från dina intressen och mål, till exempel praktik på sikt.",
+   "answer_start": 193.09,
+   "answer_lang": "en",
+   "answer_text": "Yes, the implementation plan is based on your interests and goals, for example a placement in the long term.",
+   "end": 200.49
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 201.99,
+   "orig_lang": "en",
+   "orig_text": "Psychiatry supports the application. Medication makes me tired in the mornings.",
+   "answer_start": 214.42,
+   "answer_lang": "sv",
+   "answer_text": "Psykiatrin stödjer ansökan. Medicinen gör mig trött på morgonen.",
+   "end": 221.5
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 223.0,
+   "orig_lang": "sv",
+   "orig_text": "Tider anpassas, start klockan tio i stället för åtta. Handledaren känner till din situation med samtycke.",
+   "answer_start": 240.38,
+   "answer_lang": "en",
+   "answer_text": "Times are adjusted, starting at ten instead of eight. With your consent, supervisors know about your situation.",
+   "end": 248.85
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 250.35,
+   "orig_lang": "en",
+   "orig_text": "If I don't come during a depressive period, do I lose my place?",
+   "answer_start": 259.37,
+   "answer_lang": "sv",
+   "answer_text": "Om jag får en depressiv period och inte kommer, förlorar jag platsen?",
+   "end": 264.97
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 266.47,
+   "orig_lang": "sv",
+   "orig_text": "Platsen behålls under sjukperiod med kontakt. Vi planerar återgång mjukt utan krav på prestation.",
+   "answer_start": 282.85,
+   "answer_lang": "en",
+   "answer_text": "Your place is kept during illness and we keep in contact. We plan your return gently, without performance demands.",
+   "end": 291.35
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 292.85,
+   "orig_lang": "en",
+   "orig_text": "The long-term goal is part-time work. The employment service and Social Insurance Agency will be contacted later.",
+   "answer_start": 308.51,
+   "answer_lang": "sv",
+   "answer_text": "Målet på sikt är arbete på deltid. Arbetsförmedlingen och Försäkringskassan kopplas in senare.",
+   "end": 317.32
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 318.82,
+   "orig_lang": "sv",
+   "orig_text": "Sysselsättning kan vara steg mot arbetslivsinriktad rehabilitering. Vi följer upp var tredje månad.",
+   "answer_start": 335.22,
+   "answer_lang": "en",
+   "answer_text": "Activities can be a step towards work-oriented rehabilitation. We follow up every three months.",
+   "end": 342.9
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 344.4,
+   "orig_lang": "en",
+   "orig_text": "Thank you. Having somewhere to go in the mornings means a lot.",
+   "answer_start": 354.21,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Att ha någonstans att gå på morgonen betyder mycket.",
+   "end": 359.9
+  }
+ ],
+ "duration": 362.15
+}

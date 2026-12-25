@@ -1,0 +1,282 @@
+{
+ "title": "债务重组与执行局 (Skuldsanering och Kronofogden)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har skulder på 650 000 kronor och utmätning på lönen. Vi pratar om skuldsanering hos Kronofogden.",
+   "en": "You have debts of 650,000 kronor and your wages are being garnished. We'll talk about debt restructuring with the enforcement authority."
+  },
+  {
+   "speaker": "client",
+   "sv": "Skulderna är gamla lån, kreditkort och inkasso. Räntorna växer snabbare än jag betalar.",
+   "en": "The debts are old loans, credit cards and debt collection. Interest grows faster than I pay."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Skuldsanering kräver att du är så skuldsatt att du inte kan betala inom överskådlig tid och att det är skäligt.",
+   "en": "Debt restructuring requires that you're so indebted you can't repay within the foreseeable future, and that it's reasonable."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur går ansökan till? Jag har försökt förhandla med bankerna utan resultat.",
+   "en": "How does the application work? I've tried negotiating with the bank without success."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ansök hos Kronofogden med inkomst, utgifter, skulder och hur de uppkommit. Budget- och skuldrådgivare hjälper gratis.",
+   "en": "Apply to the enforcement authority with income, expenses, debts and how they arose. Budget and debt counsellors help free of charge."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag beviljas, betalar jag i fem år och resten skrivs av?",
+   "en": "If granted, I pay for five years and the rest is written off?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Betalningsplanen är vanligtvis fem år. Du lever på förbehållsbelopp och betalar överskottet till borgenärerna.",
+   "en": "The payment plan is usually five years. You live on the protected amount, and the remainder goes to creditors."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer med bostaden och bilen under skuldsaneringen?",
+   "en": "What happens to my home and car during debt restructuring?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tillgångar av värde kan behöva säljas. Bostad prövas utifrån värde, lån och familjens behov.",
+   "en": "Valuable assets may need to be sold. Housing is examined based on value, loans and family needs."
+  },
+  {
+   "speaker": "client",
+   "sv": "Spelberoende orsakade en del skulder. Jag går i behandling nu och spelar inte.",
+   "en": "Gambling addiction caused part of the debts. I'm in treatment now and don't gamble."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ansträngningar att lösa situationen och förändrat beteende vägs in i skälighetsbedömningen.",
+   "en": "Efforts to resolve the situation and changed behaviour are included in the reasonableness assessment."
+  },
+  {
+   "speaker": "client",
+   "sv": "Under ansökningstiden, fortsätter utmätningen på lönen?",
+   "en": "During the application, does wage garnishment continue?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "När skuldsanering inleds stoppas utmätning för skulder som ingår. Nya skulder ska undvikas helt.",
+   "en": "When debt restructuring starts, garnishment for included debts stops. New debts should be completely avoided."
+  },
+  {
+   "speaker": "client",
+   "sv": "Betalningsanmärkningar försvinner när saneringen är klar, eller hur?",
+   "en": "When restructuring is complete, the payment default record disappears, right?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Anmärkningen för skuldsanering finns under perioden. Efteråt kan kreditvärdigheten byggas upp igen.",
+   "en": "The debt restructuring record exists during the period. Afterwards credit can be rebuilt."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag bokar skuldrådgivning och samlar alla skuldbrev i en pärm.",
+   "en": "Thank you. I'll book debt counselling and gather all debt letters in a folder."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har skulder på 650 000 kronor och utmätning på lönen. Vi pratar om skuldsanering hos Kronofogden.",
+   "answer_start": 18.58,
+   "answer_lang": "en",
+   "answer_text": "You have debts of 650,000 kronor and your wages are being garnished. We'll talk about debt restructuring with the enforcement authority.",
+   "end": 28.68
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 30.18,
+   "orig_lang": "en",
+   "orig_text": "The debts are old loans, credit cards and debt collection. Interest grows faster than I pay.",
+   "answer_start": 44.3,
+   "answer_lang": "sv",
+   "answer_text": "Skulderna är gamla lån, kreditkort och inkasso. Räntorna växer snabbare än jag betalar.",
+   "end": 53.33
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 54.83,
+   "orig_lang": "sv",
+   "orig_text": "Skuldsanering kräver att du är så skuldsatt att du inte kan betala inom överskådlig tid och att det är skäligt.",
+   "answer_start": 68.55,
+   "answer_lang": "en",
+   "answer_text": "Debt restructuring requires that you're so indebted you can't repay within the foreseeable future, and that it's reasonable.",
+   "end": 76.18
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 77.68,
+   "orig_lang": "en",
+   "orig_text": "How does the application work? I've tried negotiating with the bank without success.",
+   "answer_start": 90.16,
+   "answer_lang": "sv",
+   "answer_text": "Hur går ansökan till? Jag har försökt förhandla med bankerna utan resultat.",
+   "end": 97.85
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 99.35,
+   "orig_lang": "sv",
+   "orig_text": "Ansök hos Kronofogden med inkomst, utgifter, skulder och hur de uppkommit. Budget- och skuldrådgivare hjälper gratis.",
+   "answer_start": 119.57,
+   "answer_lang": "en",
+   "answer_text": "Apply to the enforcement authority with income, expenses, debts and how they arose. Budget and debt counsellors help free of charge.",
+   "end": 129.24
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 130.74,
+   "orig_lang": "en",
+   "orig_text": "If granted, I pay for five years and the rest is written off?",
+   "answer_start": 139.61,
+   "answer_lang": "sv",
+   "answer_text": "Om jag beviljas, betalar jag i fem år och resten skrivs av?",
+   "end": 145.27
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 146.77,
+   "orig_lang": "sv",
+   "orig_text": "Betalningsplanen är vanligtvis fem år. Du lever på förbehållsbelopp och betalar överskottet till borgenärerna.",
+   "answer_start": 164.93,
+   "answer_lang": "en",
+   "answer_text": "The payment plan is usually five years. You live on the protected amount, and the remainder goes to creditors.",
+   "end": 173.02
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 174.52,
+   "orig_lang": "en",
+   "orig_text": "What happens to my home and car during debt restructuring?",
+   "answer_start": 182.74,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer med bostaden och bilen under skuldsaneringen?",
+   "end": 187.81
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 189.31,
+   "orig_lang": "sv",
+   "orig_text": "Tillgångar av värde kan behöva säljas. Bostad prövas utifrån värde, lån och familjens behov.",
+   "answer_start": 206.54,
+   "answer_lang": "en",
+   "answer_text": "Valuable assets may need to be sold. Housing is examined based on value, loans and family needs.",
+   "end": 214.72
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 216.22,
+   "orig_lang": "en",
+   "orig_text": "Gambling addiction caused part of the debts. I'm in treatment now and don't gamble.",
+   "answer_start": 228.46,
+   "answer_lang": "sv",
+   "answer_text": "Spelberoende orsakade en del skulder. Jag går i behandling nu och spelar inte.",
+   "end": 236.4
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 237.9,
+   "orig_lang": "sv",
+   "orig_text": "Ansträngningar att lösa situationen och förändrat beteende vägs in i skälighetsbedömningen.",
+   "answer_start": 250.54,
+   "answer_lang": "en",
+   "answer_text": "Efforts to resolve the situation and changed behaviour are included in the reasonableness assessment.",
+   "end": 257.18
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 258.68,
+   "orig_lang": "en",
+   "orig_text": "During the application, does wage garnishment continue?",
+   "answer_start": 266.57,
+   "answer_lang": "sv",
+   "answer_text": "Under ansökningstiden, fortsätter utmätningen på lönen?",
+   "end": 271.83
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 273.33,
+   "orig_lang": "sv",
+   "orig_text": "När skuldsanering inleds stoppas utmätning för skulder som ingår. Nya skulder ska undvikas helt.",
+   "answer_start": 290.19,
+   "answer_lang": "en",
+   "answer_text": "When debt restructuring starts, garnishment for included debts stops. New debts should be completely avoided.",
+   "end": 298.69
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 300.19,
+   "orig_lang": "en",
+   "orig_text": "When restructuring is complete, the payment default record disappears, right?",
+   "answer_start": 310.56,
+   "answer_lang": "sv",
+   "answer_text": "Betalningsanmärkningar försvinner när saneringen är klar, eller hur?",
+   "end": 316.66
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 318.16,
+   "orig_lang": "sv",
+   "orig_text": "Anmärkningen för skuldsanering finns under perioden. Efteråt kan kreditvärdigheten byggas upp igen.",
+   "answer_start": 334.93,
+   "answer_lang": "en",
+   "answer_text": "The debt restructuring record exists during the period. Afterwards credit can be rebuilt.",
+   "end": 342.03
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 343.53,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I'll book debt counselling and gather all debt letters in a folder.",
+   "answer_start": 354.65,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag bokar skuldrådgivning och samlar alla skuldbrev i en pärm.",
+   "end": 361.62
+  }
+ ],
+ "duration": 363.86
+}

@@ -1,0 +1,282 @@
+{
+ "title": "租房合同与权利 (Hyreskontrakt)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du ska skriva på hyreskontrakt för en tvåa. Vi går igenom hyra, uppsägningstid och besittningsskydd.",
+   "en": "You're going to sign a tenancy contract for a two-room flat. We'll go through rent, notice period and security of tenure."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hyran är 7 800 kronor inklusive värme. El och bredband tillkommer, eller hur?",
+   "en": "The rent is 7,800 kronor including heating. Electricity and broadband are extra, right?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, läs vad som ingår: värme, vatten, parkering. Hyreshöjning förhandlas med Hyresgästföreningen årligen.",
+   "en": "Yes, read what's included: heating, water, parking. Rent increases are negotiated annually with the tenants' association."
+  },
+  {
+   "speaker": "client",
+   "sv": "Andrahandsuthyrning kräver tillstånd från hyresvärden. Jag vill hyra ut när jag reser till Kina.",
+   "en": "Subletting requires the landlord's permission. I want to sublet when I travel to China."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ansök skriftligt i förväg. Otillåten andrahandsuthyrning kan leda till uppsägning och förverkande.",
+   "en": "Apply in writing in advance. Subletting without permission can lead to termination and forfeiture of rights."
+  },
+  {
+   "speaker": "client",
+   "sv": "Uppsägningstiden är tre månader. Gäller den även om jag hittar annat boende snabbt?",
+   "en": "The notice period is three months. Does that apply even if I find another home soon?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hyresgästen kan säga upp med tre månaders uppsägningstid till månadsskifte, om inte annat avtalats förmånligare.",
+   "en": "Tenants can terminate with three months' notice to the end of a month, unless the agreement is more favourable."
+  },
+  {
+   "speaker": "client",
+   "sv": "Besittningsskydd betyder att hyresvärden inte kan säga upp mig utan skäl, eller hur?",
+   "en": "Security of tenure means the landlord can't terminate me without grounds, right?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Förstahandskontrakt har starkt besittningsskydd. Uppsägning prövas av hyresnämnden vid tvist.",
+   "en": "First-hand contracts have strong security of tenure. In disputes, the rent tribunal examines termination."
+  },
+  {
+   "speaker": "client",
+   "sv": "Lägenheten har skador på golvet från förra hyresgästen. Ska jag fotografera?",
+   "en": "The flat's floor has damage from the previous tenant. Should I take photos?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Gör besiktningsprotokoll vid inflyttning med foton. Anmäl fel skriftligt så du inte betalar för gamla skador.",
+   "en": "Do an inspection record at move-in and take photos. Report faults in writing so you don't pay for old damage."
+  },
+  {
+   "speaker": "client",
+   "sv": "Störningar från grannar på natten, vart vänder jag mig?",
+   "en": "If neighbours disturb at night, where do I turn?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kontakta hyresvärden och störningsjouren. Dokumentera tider. Allvarliga störningar kan leda till uppsägning för grannen.",
+   "en": "Contact the landlord and the disturbance on-call service. Log the times. Serious disturbance can lead to the neighbour's termination."
+  },
+  {
+   "speaker": "client",
+   "sv": "Deposition kräver hyresvärden, två månadshyror. Är det normalt i Sverige?",
+   "en": "The landlord requires a deposit, two months' rent. Is that normal in Sweden?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Deposition förekommer men ska regleras i kontraktet och återbetalas vid utflyttning om inga skador finns.",
+   "en": "Deposits exist but should be stated in the contract and refunded on moving out if there's no damage."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag läser kontraktet med tolk innan jag skriver på i morgon.",
+   "en": "Thank you. I'll read the contract with an interpreter before signing tomorrow."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du ska skriva på hyreskontrakt för en tvåa. Vi går igenom hyra, uppsägningstid och besittningsskydd.",
+   "answer_start": 16.85,
+   "answer_lang": "en",
+   "answer_text": "You're going to sign a tenancy contract for a two-room flat. We'll go through rent, notice period and security of tenure.",
+   "end": 25.51
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 27.01,
+   "orig_lang": "en",
+   "orig_text": "The rent is 7,800 kronor including heating. Electricity and broadband are extra, right?",
+   "answer_start": 42.39,
+   "answer_lang": "sv",
+   "answer_text": "Hyran är 7 800 kronor inklusive värme. El och bredband tillkommer, eller hur?",
+   "end": 51.97
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 53.47,
+   "orig_lang": "sv",
+   "orig_text": "Ja, läs vad som ingår: värme, vatten, parkering. Hyreshöjning förhandlas med Hyresgästföreningen årligen.",
+   "answer_start": 73.33,
+   "answer_lang": "en",
+   "answer_text": "Yes, read what's included: heating, water, parking. Rent increases are negotiated annually with the tenants' association.",
+   "end": 83.45
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 84.95,
+   "orig_lang": "en",
+   "orig_text": "Subletting requires the landlord's permission. I want to sublet when I travel to China.",
+   "answer_start": 97.9,
+   "answer_lang": "sv",
+   "answer_text": "Andrahandsuthyrning kräver tillstånd från hyresvärden. Jag vill hyra ut när jag reser till Kina.",
+   "end": 106.43
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 107.93,
+   "orig_lang": "sv",
+   "orig_text": "Ansök skriftligt i förväg. Otillåten andrahandsuthyrning kan leda till uppsägning och förverkande.",
+   "answer_start": 124.17,
+   "answer_lang": "en",
+   "answer_text": "Apply in writing in advance. Subletting without permission can lead to termination and forfeiture of rights.",
+   "end": 132.09
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 133.59,
+   "orig_lang": "en",
+   "orig_text": "The notice period is three months. Does that apply even if I find another home soon?",
+   "answer_start": 146.44,
+   "answer_lang": "sv",
+   "answer_text": "Uppsägningstiden är tre månader. Gäller den även om jag hittar annat boende snabbt?",
+   "end": 154.53
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 156.03,
+   "orig_lang": "sv",
+   "orig_text": "Hyresgästen kan säga upp med tre månaders uppsägningstid till månadsskifte, om inte annat avtalats förmånligare.",
+   "answer_start": 171.4,
+   "answer_lang": "en",
+   "answer_text": "Tenants can terminate with three months' notice to the end of a month, unless the agreement is more favourable.",
+   "end": 178.48
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 179.98,
+   "orig_lang": "en",
+   "orig_text": "Security of tenure means the landlord can't terminate me without grounds, right?",
+   "answer_start": 190.59,
+   "answer_lang": "sv",
+   "answer_text": "Besittningsskydd betyder att hyresvärden inte kan säga upp mig utan skäl, eller hur?",
+   "end": 197.32
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 198.82,
+   "orig_lang": "sv",
+   "orig_text": "Förstahandskontrakt har starkt besittningsskydd. Uppsägning prövas av hyresnämnden vid tvist.",
+   "answer_start": 214.5,
+   "answer_lang": "en",
+   "answer_text": "First-hand contracts have strong security of tenure. In disputes, the rent tribunal examines termination.",
+   "end": 223.04
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 224.54,
+   "orig_lang": "en",
+   "orig_text": "The flat's floor has damage from the previous tenant. Should I take photos?",
+   "answer_start": 235.85,
+   "answer_lang": "sv",
+   "answer_text": "Lägenheten har skador på golvet från förra hyresgästen. Ska jag fotografera?",
+   "end": 243.42
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 244.92,
+   "orig_lang": "sv",
+   "orig_text": "Gör besiktningsprotokoll vid inflyttning med foton. Anmäl fel skriftligt så du inte betalar för gamla skador.",
+   "answer_start": 262.33,
+   "answer_lang": "en",
+   "answer_text": "Do an inspection record at move-in and take photos. Report faults in writing so you don't pay for old damage.",
+   "end": 270.47
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 271.97,
+   "orig_lang": "en",
+   "orig_text": "If neighbours disturb at night, where do I turn?",
+   "answer_start": 279.53,
+   "answer_lang": "sv",
+   "answer_text": "Störningar från grannar på natten, vart vänder jag mig?",
+   "end": 284.3
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 285.8,
+   "orig_lang": "sv",
+   "orig_text": "Kontakta hyresvärden och störningsjouren. Dokumentera tider. Allvarliga störningar kan leda till uppsägning för grannen.",
+   "answer_start": 305.83,
+   "answer_lang": "en",
+   "answer_text": "Contact the landlord and the disturbance on-call service. Log the times. Serious disturbance can lead to the neighbour's termination.",
+   "end": 316.15
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 317.65,
+   "orig_lang": "en",
+   "orig_text": "The landlord requires a deposit, two months' rent. Is that normal in Sweden?",
+   "answer_start": 329.71,
+   "answer_lang": "sv",
+   "answer_text": "Deposition kräver hyresvärden, två månadshyror. Är det normalt i Sverige?",
+   "end": 337.73
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 339.23,
+   "orig_lang": "sv",
+   "orig_text": "Deposition förekommer men ska regleras i kontraktet och återbetalas vid utflyttning om inga skador finns.",
+   "answer_start": 354.12,
+   "answer_lang": "en",
+   "answer_text": "Deposits exist but should be stated in the contract and refunded on moving out if there's no damage.",
+   "end": 360.53
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 362.03,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I'll read the contract with an interpreter before signing tomorrow.",
+   "answer_start": 373.29,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag läser kontraktet med tolk innan jag skriver på i morgon.",
+   "end": 379.63
+  }
+ ],
+ "duration": 381.87
+}

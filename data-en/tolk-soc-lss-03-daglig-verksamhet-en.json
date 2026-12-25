@@ -1,0 +1,282 @@
+{
+ "title": "日间活动安排 (Daglig verksamhet)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har beviljats daglig verksamhet enligt LSS. I dag besöker vi verksamheten med café och snickeri.",
+   "en": "You've been granted LSS daily activities. Today we'll visit the activity centre with a café and carpentry workshop."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har intellektuell funktionsnedsättning och vill arbeta, men inte för många timmar. Jag blir trött.",
+   "en": "I have an intellectual disability and want to work, but not too many hours. I get tired."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Daglig verksamhet anpassas efter förmåga. Du kan börja tre dagar i veckan, nio till fjorton.",
+   "en": "Daily activities are adapted to ability. You can start three days a week, nine to two."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag tycker om att baka och träffa människor. Kan jag arbeta i caféet?",
+   "en": "I like baking and meeting people. Can I work in the café?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, vi gör en genomförandeplan med mål: baka, kassa med stöd och städning. Handledaren heter Sara.",
+   "en": "Yes, we'll draw up an implementation plan with goals including baking, till work with support, and cleaning. The supervisor is called Sara."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag lön? Min kompis får habiliteringsersättning, vad är det?",
+   "en": "Do I get a wage? My friend has a rehabilitation allowance, what is that?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Daglig verksamhet är inte anställning, men kommunen betalar habiliteringsersättning per dag du deltar.",
+   "en": "Daily activities aren't employment, but the municipality pays a rehabilitation allowance for days you attend."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur tar jag mig hit? Bussen är svår för mig, jag går vilse.",
+   "en": "How do I get here? The bus is hard for me, I get lost."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan ansöka om färdtjänst eller träna bussresan med ledsagare tills du klarar den själv.",
+   "en": "You can apply for special transport, or practise the bus route with an escort until you can manage alone."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mamma är orolig för mobbning. Finns det personal hela tiden?",
+   "en": "Mum worries about bullying. Are staff always present?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Personal finns på plats och vi har nolltolerans mot kränkningar. Du får en stödperson att prata med.",
+   "en": "Staff are present and we have zero tolerance for abusive treatment. You'll have a support person to talk to."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag prova två veckor innan jag bestämmer mig?",
+   "en": "Can I try for two weeks before deciding?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, provperiod ingår. Efteråt utvärderar vi tillsammans med din gode man om du vill.",
+   "en": "Yes, a trial period is included. Afterwards we'll evaluate together with your guardian, if you'd like."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill också lära mig läsa menyer och räkna pengar bättre.",
+   "en": "I also want to learn to read menus and count money better."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det skriver vi som utvecklingsmål. Målet kan på sikt vara praktik på en vanlig arbetsplats med stöd.",
+   "en": "We'll write that as development goals. A long-term goal could be a placement at an ordinary workplace with support."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bra. Jag börjar på måndag och tar med förkläde hemifrån.",
+   "en": "Okay. I'll start on Monday and bring an apron from home."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har beviljats daglig verksamhet enligt LSS. I dag besöker vi verksamheten med café och snickeri.",
+   "answer_start": 16.94,
+   "answer_lang": "en",
+   "answer_text": "You've been granted LSS daily activities. Today we'll visit the activity centre with a café and carpentry workshop.",
+   "end": 25.68
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 27.18,
+   "orig_lang": "en",
+   "orig_text": "I have an intellectual disability and want to work, but not too many hours. I get tired.",
+   "answer_start": 40.41,
+   "answer_lang": "sv",
+   "answer_text": "Jag har intellektuell funktionsnedsättning och vill arbeta, men inte för många timmar. Jag blir trött.",
+   "end": 49.06
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 50.56,
+   "orig_lang": "sv",
+   "orig_text": "Daglig verksamhet anpassas efter förmåga. Du kan börja tre dagar i veckan, nio till fjorton.",
+   "answer_start": 67.17,
+   "answer_lang": "en",
+   "answer_text": "Daily activities are adapted to ability. You can start three days a week, nine to two.",
+   "end": 74.47
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 75.97,
+   "orig_lang": "en",
+   "orig_text": "I like baking and meeting people. Can I work in the café?",
+   "answer_start": 85.83,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker om att baka och träffa människor. Kan jag arbeta i caféet?",
+   "end": 92.86
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 94.36,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vi gör en genomförandeplan med mål: baka, kassa med stöd och städning. Handledaren heter Sara.",
+   "answer_start": 112.54,
+   "answer_lang": "en",
+   "answer_text": "Yes, we'll draw up an implementation plan with goals including baking, till work with support, and cleaning. The supervisor is called Sara.",
+   "end": 123.17
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 124.67,
+   "orig_lang": "en",
+   "orig_text": "Do I get a wage? My friend has a rehabilitation allowance, what is that?",
+   "answer_start": 136.49,
+   "answer_lang": "sv",
+   "answer_text": "Får jag lön? Min kompis får habiliteringsersättning, vad är det?",
+   "end": 143.25
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 144.75,
+   "orig_lang": "sv",
+   "orig_text": "Daglig verksamhet är inte anställning, men kommunen betalar habiliteringsersättning per dag du deltar.",
+   "answer_start": 159.22,
+   "answer_lang": "en",
+   "answer_text": "Daily activities aren't employment, but the municipality pays a rehabilitation allowance for days you attend.",
+   "end": 166.59
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 168.09,
+   "orig_lang": "en",
+   "orig_text": "How do I get here? The bus is hard for me, I get lost.",
+   "answer_start": 178.42,
+   "answer_lang": "sv",
+   "answer_text": "Hur tar jag mig hit? Bussen är svår för mig, jag går vilse.",
+   "end": 185.38
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 186.88,
+   "orig_lang": "sv",
+   "orig_text": "Du kan ansöka om färdtjänst eller träna bussresan med ledsagare tills du klarar den själv.",
+   "answer_start": 199.26,
+   "answer_lang": "en",
+   "answer_text": "You can apply for special transport, or practise the bus route with an escort until you can manage alone.",
+   "end": 205.9
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 207.4,
+   "orig_lang": "en",
+   "orig_text": "Mum worries about bullying. Are staff always present?",
+   "answer_start": 216.98,
+   "answer_lang": "sv",
+   "answer_text": "Mamma är orolig för mobbning. Finns det personal hela tiden?",
+   "end": 223.8
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 225.3,
+   "orig_lang": "sv",
+   "orig_text": "Personal finns på plats och vi har nolltolerans mot kränkningar. Du får en stödperson att prata med.",
+   "answer_start": 241.46,
+   "answer_lang": "en",
+   "answer_text": "Staff are present and we have zero tolerance for abusive treatment. You'll have a support person to talk to.",
+   "end": 249.09
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 250.59,
+   "orig_lang": "en",
+   "orig_text": "Can I try for two weeks before deciding?",
+   "answer_start": 257.22,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag prova två veckor innan jag bestämmer mig?",
+   "end": 261.26
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 262.76,
+   "orig_lang": "sv",
+   "orig_text": "Ja, provperiod ingår. Efteråt utvärderar vi tillsammans med din gode man om du vill.",
+   "answer_start": 278.77,
+   "answer_lang": "en",
+   "answer_text": "Yes, a trial period is included. Afterwards we'll evaluate together with your guardian, if you'd like.",
+   "end": 286.71
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 288.21,
+   "orig_lang": "en",
+   "orig_text": "I also want to learn to read menus and count money better.",
+   "answer_start": 296.1,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill också lära mig läsa menyer och räkna pengar bättre.",
+   "end": 300.66
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 302.16,
+   "orig_lang": "sv",
+   "orig_text": "Det skriver vi som utvecklingsmål. Målet kan på sikt vara praktik på en vanlig arbetsplats med stöd.",
+   "answer_start": 318.23,
+   "answer_lang": "en",
+   "answer_text": "We'll write that as development goals. A long-term goal could be a placement at an ordinary workplace with support.",
+   "end": 326.34
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 327.84,
+   "orig_lang": "en",
+   "orig_text": "Okay. I'll start on Monday and bring an apron from home.",
+   "answer_start": 337.79,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Jag börjar på måndag och tar med förkläde hemifrån.",
+   "end": 343.48
+  }
+ ],
+ "duration": 345.72
+}

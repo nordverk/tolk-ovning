@@ -1,0 +1,316 @@
+{
+ "title": "高中选择与升学指导 (Gymnasieval)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till studie- och yrkesvägledningen. Du går i nian och ska välja gymnasieprogram senast 15 februari.",
+   "en": "Welcome to study and careers guidance. You're in year nine and choose upper secondary programmes by 15 February at the latest."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag gillar naturvetenskap och vill bli läkare, men betygen i svenska är bara C.",
+   "en": "I like natural science and want to become a doctor, but my Swedish grade is only a C."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Naturvetenskapsprogrammet kräver behörighet i svenska, engelska, matematik och NO-ämnen. Dina betyg räcker för behörighet.",
+   "en": "The natural science programme requires passes in Swedish, English, maths and science subjects. Your grades qualify you."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mina föräldrar vill att jag väljer natur, men jag älskar också musik och teater.",
+   "en": "My parents want me to choose natural science, but I also love music and drama."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Estetiska programmet ger också högskolebehörighet om du läser rätt kurser. Valet ska vara ditt, med föräldrarnas stöd.",
+   "en": "The aesthetic programme can also give university eligibility if you choose the right courses. The choice should be yours, with your parents' support."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad är skillnaden mellan högskoleförberedande och yrkesprogram?",
+   "en": "What's the difference between university-preparatory and vocational programmes?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Yrkesprogram leder till yrke och kan ge högskolebehörighet. Högskoleförberedande förbereder för vidare studier.",
+   "en": "Vocational programmes lead to a profession and can also give university eligibility. University-preparatory programmes prepare for further study."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har hört om meritvärde och antagningspoäng. Hur räknas det?",
+   "en": "I've heard about merit points and admission scores. How are they calculated?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Meritvärdet är summan av 16 bästa betyg plus moderna språk. Antagningen sker via gymnasieantagningen i regionen.",
+   "en": "Merit points are the sum of your 16 best grades plus modern languages. Admission is through the region's upper secondary admission system."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag besöka skolor på öppet hus och prova en dag som elev för en dag?",
+   "en": "Can I visit schools on open days and try being a student for a day?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, öppet hus i november och januari. Vi bokar elev för en dag på två skolor du är nyfiken på.",
+   "en": "Yes, open days are in November and January. We'll book trial days at two schools you're interested in."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag väljer fel, kan jag byta program efter ett år?",
+   "en": "If I choose wrong, can I change programme after a year?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Byte är möjligt i mån av plats, men du kan behöva läsa ikapp kurser. Därför är valet viktigt.",
+   "en": "You can change if there are places, but you may need to catch up. That's why the choice matters."
+  },
+  {
+   "speaker": "client",
+   "sv": "Modersmål kinesiska kan ge meritpoäng, eller hur? Jag läser det nu.",
+   "en": "Mother-tongue Chinese can give merit points, right? I'm studying it now."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Moderna språk ger meritpoäng vid antagning till högskolan om du läser steg tre och fyra.",
+   "en": "Modern languages studied to levels three and four give merit points for university admission."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag väljer natur som förstahandsval och estet musik som andra. Det känns som mitt val.",
+   "en": "I'll choose natural science as first choice and aesthetic music as second. It feels like my choice."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi fyller i ansökan tillsammans och föräldrarna får information på kinesiska om antagningen i juli.",
+   "en": "We'll fill in the application together, and your parents receive information in Chinese about July admission."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Nu förstår jag systemet bättre och är mindre stressad.",
+   "en": "Thank you. Now I understand the system better and feel less pressure."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till studie- och yrkesvägledningen. Du går i nian och ska välja gymnasieprogram senast 15 februari.",
+   "answer_start": 17.78,
+   "answer_lang": "en",
+   "answer_text": "Welcome to study and careers guidance. You're in year nine and choose upper secondary programmes by 15 February at the latest.",
+   "end": 27.22
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 28.72,
+   "orig_lang": "en",
+   "orig_text": "I like natural science and want to become a doctor, but my Swedish grade is only a C.",
+   "answer_start": 39.98,
+   "answer_lang": "sv",
+   "answer_text": "Jag gillar naturvetenskap och vill bli läkare, men betygen i svenska är bara C.",
+   "end": 46.3
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 47.8,
+   "orig_lang": "sv",
+   "orig_text": "Naturvetenskapsprogrammet kräver behörighet i svenska, engelska, matematik och NO-ämnen. Dina betyg räcker för behörighet.",
+   "answer_start": 68.54,
+   "answer_lang": "en",
+   "answer_text": "The natural science programme requires passes in Swedish, English, maths and science subjects. Your grades qualify you.",
+   "end": 77.82
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 79.32,
+   "orig_lang": "en",
+   "orig_text": "My parents want me to choose natural science, but I also love music and drama.",
+   "answer_start": 89.93,
+   "answer_lang": "sv",
+   "answer_text": "Mina föräldrar vill att jag väljer natur, men jag älskar också musik och teater.",
+   "end": 96.13
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 97.63,
+   "orig_lang": "sv",
+   "orig_text": "Estetiska programmet ger också högskolebehörighet om du läser rätt kurser. Valet ska vara ditt, med föräldrarnas stöd.",
+   "answer_start": 115.84,
+   "answer_lang": "en",
+   "answer_text": "The aesthetic programme can also give university eligibility if you choose the right courses. The choice should be yours, with your parents' support.",
+   "end": 125.9
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 127.4,
+   "orig_lang": "en",
+   "orig_text": "What's the difference between university-preparatory and vocational programmes?",
+   "answer_start": 137.4,
+   "answer_lang": "sv",
+   "answer_text": "Vad är skillnaden mellan högskoleförberedande och yrkesprogram?",
+   "end": 142.95
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 144.45,
+   "orig_lang": "sv",
+   "orig_text": "Yrkesprogram leder till yrke och kan ge högskolebehörighet. Högskoleförberedande förbereder för vidare studier.",
+   "answer_start": 162.24,
+   "answer_lang": "en",
+   "answer_text": "Vocational programmes lead to a profession and can also give university eligibility. University-preparatory programmes prepare for further study.",
+   "end": 172.59
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 174.09,
+   "orig_lang": "en",
+   "orig_text": "I've heard about merit points and admission scores. How are they calculated?",
+   "answer_start": 185.49,
+   "answer_lang": "sv",
+   "answer_text": "Jag har hört om meritvärde och antagningspoäng. Hur räknas det?",
+   "end": 192.11
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 193.61,
+   "orig_lang": "sv",
+   "orig_text": "Meritvärdet är summan av 16 bästa betyg plus moderna språk. Antagningen sker via gymnasieantagningen i regionen.",
+   "answer_start": 212.59,
+   "answer_lang": "en",
+   "answer_text": "Merit points are the sum of your 16 best grades plus modern languages. Admission is through the region's upper secondary admission system.",
+   "end": 222.17
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 223.67,
+   "orig_lang": "en",
+   "orig_text": "Can I visit schools on open days and try being a student for a day?",
+   "answer_start": 233.01,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag besöka skolor på öppet hus och prova en dag som elev för en dag?",
+   "end": 238.55
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 240.05,
+   "orig_lang": "sv",
+   "orig_text": "Ja, öppet hus i november och januari. Vi bokar elev för en dag på två skolor du är nyfiken på.",
+   "answer_start": 257.39,
+   "answer_lang": "en",
+   "answer_text": "Yes, open days are in November and January. We'll book trial days at two schools you're interested in.",
+   "end": 264.93
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 266.43,
+   "orig_lang": "en",
+   "orig_text": "If I choose wrong, can I change programme after a year?",
+   "answer_start": 274.7,
+   "answer_lang": "sv",
+   "answer_text": "Om jag väljer fel, kan jag byta program efter ett år?",
+   "end": 279.4
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 280.9,
+   "orig_lang": "sv",
+   "orig_text": "Byte är möjligt i mån av plats, men du kan behöva läsa ikapp kurser. Därför är valet viktigt.",
+   "answer_start": 297.68,
+   "answer_lang": "en",
+   "answer_text": "You can change if there are places, but you may need to catch up. That's why the choice matters.",
+   "end": 304.4
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 305.9,
+   "orig_lang": "en",
+   "orig_text": "Mother-tongue Chinese can give merit points, right? I'm studying it now.",
+   "answer_start": 317.11,
+   "answer_lang": "sv",
+   "answer_text": "Modersmål kinesiska kan ge meritpoäng, eller hur? Jag läser det nu.",
+   "end": 324.3
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 325.8,
+   "orig_lang": "sv",
+   "orig_text": "Moderna språk ger meritpoäng vid antagning till högskolan om du läser steg tre och fyra.",
+   "answer_start": 338.64,
+   "answer_lang": "en",
+   "answer_text": "Modern languages studied to levels three and four give merit points for university admission.",
+   "end": 344.88
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 346.38,
+   "orig_lang": "en",
+   "orig_text": "I'll choose natural science as first choice and aesthetic music as second. It feels like my choice.",
+   "answer_start": 360.59,
+   "answer_lang": "sv",
+   "answer_text": "Jag väljer natur som förstahandsval och estet musik som andra. Det känns som mitt val.",
+   "end": 368.75
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 370.25,
+   "orig_lang": "sv",
+   "orig_text": "Vi fyller i ansökan tillsammans och föräldrarna får information på kinesiska om antagningen i juli.",
+   "answer_start": 384.03,
+   "answer_lang": "en",
+   "answer_text": "We'll fill in the application together, and your parents receive information in Chinese about July admission.",
+   "end": 390.92
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 392.42,
+   "orig_lang": "en",
+   "orig_text": "Thank you. Now I understand the system better and feel less pressure.",
+   "answer_start": 403.35,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Nu förstår jag systemet bättre och är mindre stressad.",
+   "end": 409.53
+  }
+ ],
+ "duration": 411.84
+}

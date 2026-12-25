@@ -1,0 +1,282 @@
+{
+ "title": "暴力受害者支持中心 (Stödcentrum för våldsutsatta)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till stödcentrum för våldsutsatta. Vi gör en riskbedömning med FREDA och en säkerhetsplan.",
+   "en": "Welcome to the support centre for victims of violence. We use FREDA for risk assessment and safety planning."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min man kontrollerar min telefon, ekonomi och vilka jag träffar. Han har inte slagit, men hotar.",
+   "en": "My husband controls my phone, finances and who I see. He doesn't hit, but he threatens."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Psykiskt våld och kontrollerande beteende är också våld. Mönstret av makt och kontroll är viktigt att kartlägga.",
+   "en": "Psychological violence and controlling behaviour are also violence. Mapping power and control patterns is important."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han säger att jag är värdelös och att barnen tas ifrån mig om jag lämnar.",
+   "en": "He says I'm worthless and that if I leave, the children will be taken away."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hot om barnen är vanlig kontroll. Socialtjänsten bedömer barnets bästa, våldsutövaren är risken, inte du.",
+   "en": "Threatening with children is common control. Social services assess the children's best interests, and the perpetrator is the risk, not you."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har ingen egen inkomst eftersom han förbjöd mig att arbeta. Jag känner mig fången.",
+   "en": "I have no income of my own because he forbids me to work. I feel trapped."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ekonomiskt våld ingår i bedömningen. Vi kopplar ekonomiskt bistånd, arbetsförmedling och juridisk rådgivning.",
+   "en": "Financial violence is included in the assessment. We'll contact financial assistance, the employment service and legal advice."
+  },
+  {
+   "speaker": "client",
+   "sv": "Riskfaktorer: han dricker, har vapenlicens för jakt och är svartsjuk på allt.",
+   "en": "Risk factors: he drinks, has a hunting weapon licence, and is jealous of everything."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vapen, alkohol, svartsjuka och hot om dödligt våld höjer risken. Polisen informeras vid akut fara.",
+   "en": "Weapons, alcohol, jealousy and threats of lethal violence increase risk. In acute danger, notify the police."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill lämna men behöver plan: pass, pengar, barnens saker gömda hos systern.",
+   "en": "I want to leave but need a plan: passport, money and children's things hidden at my sister's."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Säkerhetsplan: viktigaste dokument, reservpengar, kodord med systern och flyktväg. Lämnande är farligaste tiden.",
+   "en": "Safety plan: important documents, spare money, a code word with your sister and an escape route. Leaving is the most dangerous period."
+  },
+  {
+   "speaker": "client",
+   "sv": "Stödsamtal varje vecka skulle hjälpa. Jag behöver förstå att det inte är mitt fel.",
+   "en": "Weekly support sessions help. I need to understand this isn't my fault."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi erbjuder stödsamtal, grupp för våldsutsatta och praktisk hjälp. Sekretess gäller, du bestämmer takten.",
+   "en": "We offer support sessions, victim groups and practical help. Confidentiality applies, and you decide the pace."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnen hör hoten. Orosanmälan till socialtjänsten har ni gjort, eller hur?",
+   "en": "The children hear the threats. You've made a concern report to social services, right?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vid oro för barn har vi anmälningsplikt. Vi informerar dig och arbetar för barnens trygghet tillsammans med dig.",
+   "en": "We have a duty to report when concerned about children. We inform you and work with you for the children's safety."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Med plan och stöd vågar jag ta första steget mot frihet.",
+   "en": "Thank you. With a plan and support, I dare take the first step towards freedom."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till stödcentrum för våldsutsatta. Vi gör en riskbedömning med FREDA och en säkerhetsplan.",
+   "answer_start": 16.15,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the support centre for victims of violence. We use FREDA for risk assessment and safety planning.",
+   "end": 23.97
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 25.47,
+   "orig_lang": "en",
+   "orig_text": "My husband controls my phone, finances and who I see. He doesn't hit, but he threatens.",
+   "answer_start": 39.82,
+   "answer_lang": "sv",
+   "answer_text": "Min man kontrollerar min telefon, ekonomi och vilka jag träffar. Han har inte slagit, men hotar.",
+   "end": 48.83
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 50.33,
+   "orig_lang": "sv",
+   "orig_text": "Psykiskt våld och kontrollerande beteende är också våld. Mönstret av makt och kontroll är viktigt att kartlägga.",
+   "answer_start": 67.41,
+   "answer_lang": "en",
+   "answer_text": "Psychological violence and controlling behaviour are also violence. Mapping power and control patterns is important.",
+   "end": 76.05
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 77.55,
+   "orig_lang": "en",
+   "orig_text": "He says I'm worthless and that if I leave, the children will be taken away.",
+   "answer_start": 87.31,
+   "answer_lang": "sv",
+   "answer_text": "Han säger att jag är värdelös och att barnen tas ifrån mig om jag lämnar.",
+   "end": 92.77
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 94.27,
+   "orig_lang": "sv",
+   "orig_text": "Hot om barnen är vanlig kontroll. Socialtjänsten bedömer barnets bästa, våldsutövaren är risken, inte du.",
+   "answer_start": 112.02,
+   "answer_lang": "en",
+   "answer_text": "Threatening with children is common control. Social services assess the children's best interests, and the perpetrator is the risk, not you.",
+   "end": 122.18
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 123.68,
+   "orig_lang": "en",
+   "orig_text": "I have no income of my own because he forbids me to work. I feel trapped.",
+   "answer_start": 135.36,
+   "answer_lang": "sv",
+   "answer_text": "Jag har ingen egen inkomst eftersom han förbjöd mig att arbeta. Jag känner mig fången.",
+   "end": 142.95
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 144.45,
+   "orig_lang": "sv",
+   "orig_text": "Ekonomiskt våld ingår i bedömningen. Vi kopplar ekonomiskt bistånd, arbetsförmedling och juridisk rådgivning.",
+   "answer_start": 162.94,
+   "answer_lang": "en",
+   "answer_text": "Financial violence is included in the assessment. We'll contact financial assistance, the employment service and legal advice.",
+   "end": 172.21
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 173.71,
+   "orig_lang": "en",
+   "orig_text": "Risk factors: he drinks, has a hunting weapon licence, and is jealous of everything.",
+   "answer_start": 185.02,
+   "answer_lang": "sv",
+   "answer_text": "Riskfaktorer: han dricker, har vapenlicens för jakt och är svartsjuk på allt.",
+   "end": 191.94
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 193.44,
+   "orig_lang": "sv",
+   "orig_text": "Vapen, alkohol, svartsjuka och hot om dödligt våld höjer risken. Polisen informeras vid akut fara.",
+   "answer_start": 212.12,
+   "answer_lang": "en",
+   "answer_text": "Weapons, alcohol, jealousy and threats of lethal violence increase risk. In acute danger, notify the police.",
+   "end": 221.24
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 222.74,
+   "orig_lang": "en",
+   "orig_text": "I want to leave but need a plan: passport, money and children's things hidden at my sister's.",
+   "answer_start": 234.28,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill lämna men behöver plan: pass, pengar, barnens saker gömda hos systern.",
+   "end": 241.34
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 242.84,
+   "orig_lang": "sv",
+   "orig_text": "Säkerhetsplan: viktigaste dokument, reservpengar, kodord med systern och flyktväg. Lämnande är farligaste tiden.",
+   "answer_start": 262.84,
+   "answer_lang": "en",
+   "answer_text": "Safety plan: important documents, spare money, a code word with your sister and an escape route. Leaving is the most dangerous period.",
+   "end": 273.18
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 274.68,
+   "orig_lang": "en",
+   "orig_text": "Weekly support sessions help. I need to understand this isn't my fault.",
+   "answer_start": 285.99,
+   "answer_lang": "sv",
+   "answer_text": "Stödsamtal varje vecka skulle hjälpa. Jag behöver förstå att det inte är mitt fel.",
+   "end": 293.02
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 294.52,
+   "orig_lang": "sv",
+   "orig_text": "Vi erbjuder stödsamtal, grupp för våldsutsatta och praktisk hjälp. Sekretess gäller, du bestämmer takten.",
+   "answer_start": 312.52,
+   "answer_lang": "en",
+   "answer_text": "We offer support sessions, victim groups and practical help. Confidentiality applies, and you decide the pace.",
+   "end": 321.37
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 322.87,
+   "orig_lang": "en",
+   "orig_text": "The children hear the threats. You've made a concern report to social services, right?",
+   "answer_start": 335.02,
+   "answer_lang": "sv",
+   "answer_text": "Barnen hör hoten. Orosanmälan till socialtjänsten har ni gjort, eller hur?",
+   "end": 343.04
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 344.54,
+   "orig_lang": "sv",
+   "orig_text": "Vid oro för barn har vi anmälningsplikt. Vi informerar dig och arbetar för barnens trygghet tillsammans med dig.",
+   "answer_start": 361.82,
+   "answer_lang": "en",
+   "answer_text": "We have a duty to report when concerned about children. We inform you and work with you for the children's safety.",
+   "end": 369.67
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 371.17,
+   "orig_lang": "en",
+   "orig_text": "Thank you. With a plan and support, I dare take the first step towards freedom.",
+   "answer_start": 383.27,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Med plan och stöd vågar jag ta första steget mot frihet.",
+   "end": 389.72
+  }
+ ],
+ "duration": 391.95
+}

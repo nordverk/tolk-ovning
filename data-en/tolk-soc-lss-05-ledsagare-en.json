@@ -1,0 +1,282 @@
+{
+ "title": "陪同服务申请 (Ledsagarservice)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du ansöker om ledsagarservice enligt LSS för att kunna delta i fritidsaktiviteter.",
+   "en": "You've applied for LSS escort service to take part in leisure activities."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är synskadad och vill gå på simning och konserter, men jag hittar inte och vågar inte ensam.",
+   "en": "I'm visually impaired and want to go swimming and to concerts, but I can't find my way and don't dare go alone."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ledsagaren följer med, beskriver omgivningen och hjälper praktiskt. Insatsen är avgiftsfri.",
+   "en": "The escort accompanies you, describes the environment and provides practical help. The service is free."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur många timmar kan jag få? Jag vill simma två gånger i veckan.",
+   "en": "How many hours can I get? I want to swim twice a week."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi bedömer behovet: simning, kultur och besök hos vänner. Förslag är 20 timmar i månaden.",
+   "en": "We'll assess needs: swimming, cultural activities and visiting friends. The suggestion is 20 hours a month."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag välja ledsagare? Jag vill ha någon som talar kinesiska ibland.",
+   "en": "Can I choose the escort? Sometimes I'd like someone who speaks Chinese."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi försöker matcha språk och intressen. Du får träffa ledsagaren innan ni börjar.",
+   "en": "We try to match language and interests. You'll meet the escort before starting."
+  },
+  {
+   "speaker": "client",
+   "sv": "Betalar ledsagaren sin egen biljett på konserten? Det blir dyrt för mig annars.",
+   "en": "Does the escort pay for their own concert ticket? Otherwise it's too expensive for me."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kommunen ersätter ledsagarens omkostnader enligt riktlinjerna, du betalar din egen biljett.",
+   "en": "The municipality reimburses the escort's costs under the rules, and you pay your own ticket."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan ledsagaren hjälpa mig handla kläder och läsa prislappar?",
+   "en": "Can the escort help me buy clothes and read price tags?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ledsagarservice är främst för fritid och socialt liv. Inköp kan ingå i hemtjänst eller boendestöd.",
+   "en": "Escort service is mainly for leisure and social life. Shopping can be included in home care or housing support."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill också gå på svensk-kinesiska föreningens träffar på lördagar.",
+   "en": "I also want to attend the Swedish-Chinese association meetings on Saturdays."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är ett bra exempel på delaktighet. Vi skriver in det i genomförandeplanen.",
+   "en": "That's a good example of participation in society. We'll write it into the implementation plan."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om ledsagaren blir sjuk, får jag en vikarie eller ställs simningen in?",
+   "en": "If the escort falls ill, do I get a substitute or is swimming cancelled?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Utföraren försöker ordna vikarie. Du avbokar senast dagen före om du själv är sjuk.",
+   "en": "The provider tries to arrange a substitute. If you're ill, cancel at least a day in advance."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Att komma ut bland folk betyder mycket för min psykiska hälsa.",
+   "en": "Thank you. Being able to go out and be with people means a lot for my mental health."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du ansöker om ledsagarservice enligt LSS för att kunna delta i fritidsaktiviteter.",
+   "answer_start": 12.64,
+   "answer_lang": "en",
+   "answer_text": "You've applied for LSS escort service to take part in leisure activities.",
+   "end": 17.96
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 19.46,
+   "orig_lang": "en",
+   "orig_text": "I'm visually impaired and want to go swimming and to concerts, but I can't find my way and don't dare go alone.",
+   "answer_start": 32.78,
+   "answer_lang": "sv",
+   "answer_text": "Jag är synskadad och vill gå på simning och konserter, men jag hittar inte och vågar inte ensam.",
+   "end": 39.6
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 41.1,
+   "orig_lang": "sv",
+   "orig_text": "Ledsagaren följer med, beskriver omgivningen och hjälper praktiskt. Insatsen är avgiftsfri.",
+   "answer_start": 57.54,
+   "answer_lang": "en",
+   "answer_text": "The escort accompanies you, describes the environment and provides practical help. The service is free.",
+   "end": 65.29
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 66.79,
+   "orig_lang": "en",
+   "orig_text": "How many hours can I get? I want to swim twice a week.",
+   "answer_start": 76.74,
+   "answer_lang": "sv",
+   "answer_text": "Hur många timmar kan jag få? Jag vill simma två gånger i veckan.",
+   "end": 82.86
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 84.36,
+   "orig_lang": "sv",
+   "orig_text": "Vi bedömer behovet: simning, kultur och besök hos vänner. Förslag är 20 timmar i månaden.",
+   "answer_start": 101.79,
+   "answer_lang": "en",
+   "answer_text": "We'll assess needs: swimming, cultural activities and visiting friends. The suggestion is 20 hours a month.",
+   "end": 110.67
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 112.17,
+   "orig_lang": "en",
+   "orig_text": "Can I choose the escort? Sometimes I'd like someone who speaks Chinese.",
+   "answer_start": 123.53,
+   "answer_lang": "sv",
+   "answer_text": "Får jag välja ledsagare? Jag vill ha någon som talar kinesiska ibland.",
+   "end": 130.28
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 131.78,
+   "orig_lang": "sv",
+   "orig_text": "Vi försöker matcha språk och intressen. Du får träffa ledsagaren innan ni börjar.",
+   "answer_start": 146.16,
+   "answer_lang": "en",
+   "answer_text": "We try to match language and interests. You'll meet the escort before starting.",
+   "end": 152.35
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 153.85,
+   "orig_lang": "en",
+   "orig_text": "Does the escort pay for their own concert ticket? Otherwise it's too expensive for me.",
+   "answer_start": 166.05,
+   "answer_lang": "sv",
+   "answer_text": "Betalar ledsagaren sin egen biljett på konserten? Det blir dyrt för mig annars.",
+   "end": 173.92
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 175.42,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen ersätter ledsagarens omkostnader enligt riktlinjerna, du betalar din egen biljett.",
+   "answer_start": 188.69,
+   "answer_lang": "en",
+   "answer_text": "The municipality reimburses the escort's costs under the rules, and you pay your own ticket.",
+   "end": 194.95
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 196.45,
+   "orig_lang": "en",
+   "orig_text": "Can the escort help me buy clothes and read price tags?",
+   "answer_start": 204.67,
+   "answer_lang": "sv",
+   "answer_text": "Kan ledsagaren hjälpa mig handla kläder och läsa prislappar?",
+   "end": 210.08
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 211.58,
+   "orig_lang": "sv",
+   "orig_text": "Ledsagarservice är främst för fritid och socialt liv. Inköp kan ingå i hemtjänst eller boendestöd.",
+   "answer_start": 228.52,
+   "answer_lang": "en",
+   "answer_text": "Escort service is mainly for leisure and social life. Shopping can be included in home care or housing support.",
+   "end": 236.85
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 238.35,
+   "orig_lang": "en",
+   "orig_text": "I also want to attend the Swedish-Chinese association meetings on Saturdays.",
+   "answer_start": 248.49,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill också gå på svensk-kinesiska föreningens träffar på lördagar.",
+   "end": 253.87
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 255.37,
+   "orig_lang": "sv",
+   "orig_text": "Det är ett bra exempel på delaktighet. Vi skriver in det i genomförandeplanen.",
+   "answer_start": 269.47,
+   "answer_lang": "en",
+   "answer_text": "That's a good example of participation in society. We'll write it into the implementation plan.",
+   "end": 276.79
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 278.29,
+   "orig_lang": "en",
+   "orig_text": "If the escort falls ill, do I get a substitute or is swimming cancelled?",
+   "answer_start": 288.52,
+   "answer_lang": "sv",
+   "answer_text": "Om ledsagaren blir sjuk, får jag en vikarie eller ställs simningen in?",
+   "end": 294.64
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 296.14,
+   "orig_lang": "sv",
+   "orig_text": "Utföraren försöker ordna vikarie. Du avbokar senast dagen före om du själv är sjuk.",
+   "answer_start": 311.51,
+   "answer_lang": "en",
+   "answer_text": "The provider tries to arrange a substitute. If you're ill, cancel at least a day in advance.",
+   "end": 318.78
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 320.28,
+   "orig_lang": "en",
+   "orig_text": "Thank you. Being able to go out and be with people means a lot for my mental health.",
+   "answer_start": 332.29,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Att komma ut bland folk betyder mycket för min psykiska hälsa.",
+   "end": 338.63
+  }
+ ],
+ "duration": 340.88
+}

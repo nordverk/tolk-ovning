@@ -1,0 +1,299 @@
+{
+ "title": "监护纠纷入口咨询 (Vårdnadstvist – ingång)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du funderar på att stämma om ensam vårdnad. Först ska vi se om samarbetssamtal kan lösa konflikten.",
+   "en": "You're considering suing for sole custody. First let's see whether cooperation talks can resolve the conflict."
+  },
+  {
+   "speaker": "client",
+   "sv": "Pappan hämtar inte sonen som avtalat och pratar illa om mig inför barnet. Jag orkar inte mer.",
+   "en": "His father doesn't collect our son as agreed and speaks badly of me in front of the child. I can't cope any more."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Gemensam vårdnad förutsätter samarbete i viktiga frågor: skola, vård och pass. Ensam vårdnad är ett stort ingrepp.",
+   "en": "Joint custody requires cooperation on important matters like school, healthcare and passport. Sole custody is a major intervention."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han vägrar skriva på passansökan så sonen kan hälsa på morföräldrarna i Kina.",
+   "en": "He refuses to sign the passport application, so our son can't go to China to see his grandparents."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det kan vara skäl att pröva vårdnaden, men domstolen ser till barnets bästa, inte föräldrarnas rättvisa.",
+   "en": "That may be grounds for reviewing custody, but the court looks at the child's best interests, not fairness between parents."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur går en vårdnadstvist till? Jag är rädd för domstol och kostnader.",
+   "en": "How does a custody dispute proceed? I'm afraid of court and costs."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du ansöker hos tingsrätten, domstolen håller muntlig förberedelse och kan besluta interimistiskt om boende och umgänge.",
+   "en": "You apply to the district court, which holds oral preparation and can make interim decisions on residence and contact."
+  },
+  {
+   "speaker": "client",
+   "sv": "Behöver jag advokat? Jag arbetar deltid och har låg inkomst.",
+   "en": "Do I need a lawyer? I work part-time with low income."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Rättshjälp kan beviljas utifrån inkomst, eller rättsskydd via hemförsäkringen. Kontrollera försäkringsvillkoren.",
+   "en": "Legal aid can be granted based on income, or legal protection through home insurance. Please check your insurance terms."
+  },
+  {
+   "speaker": "client",
+   "sv": "Socialtjänsten gör vårdnadsutredning, eller hur? De pratar med sonen och skolan.",
+   "en": "The social services do a custody investigation, right? They'll talk to our son and the school."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, utredningen tar tre till fyra månader. Barnet har rätt att uttrycka sin vilja utifrån ålder och mognad.",
+   "en": "Yes, the investigation takes three to four months. The child has the right to express wishes according to age and maturity."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Finns det våld eller missbruk hos pappan som påverkar umgänget? Det måste fram.",
+   "en": "Does the father have violence or addiction affecting contact? That must be presented."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han dricker på helgerna men har aldrig slagit. Sonen säger att pappa somnar tidigt.",
+   "en": "He drinks at weekends but has never hit anyone. Our son says Dad falls asleep early."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Dokumentera händelser sakligt med datum, utan att involvera barnet som budbärare.",
+   "en": "Document events and dates objectively, and don't make the child a messenger."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag börjar med samarbetssamtal, men om han inte kommer går jag vidare till domstol.",
+   "en": "I'll do cooperation talks first, but if he doesn't come, I'll go to court."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är en klok ordning. Familjerätten kallar er båda inom två veckor.",
+   "en": "That's a wise order. The family law unit will summon you both within two weeks."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack för tydligheten. Sonens trygghet är viktigast, inte att vinna mot pappan.",
+   "en": "Thank you for the clarity. Our son's safety matters most, not winning against his father."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du funderar på att stämma om ensam vårdnad. Först ska vi se om samarbetssamtal kan lösa konflikten.",
+   "answer_start": 16.29,
+   "answer_lang": "en",
+   "answer_text": "You're considering suing for sole custody. First let's see whether cooperation talks can resolve the conflict.",
+   "end": 24.37
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 25.87,
+   "orig_lang": "en",
+   "orig_text": "His father doesn't collect our son as agreed and speaks badly of me in front of the child. I can't cope any more.",
+   "answer_start": 41.2,
+   "answer_lang": "sv",
+   "answer_text": "Pappan hämtar inte sonen som avtalat och pratar illa om mig inför barnet. Jag orkar inte mer.",
+   "end": 49.63
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 51.13,
+   "orig_lang": "sv",
+   "orig_text": "Gemensam vårdnad förutsätter samarbete i viktiga frågor: skola, vård och pass. Ensam vårdnad är ett stort ingrepp.",
+   "answer_start": 70.86,
+   "answer_lang": "en",
+   "answer_text": "Joint custody requires cooperation on important matters like school, healthcare and passport. Sole custody is a major intervention.",
+   "end": 80.92
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 82.42,
+   "orig_lang": "en",
+   "orig_text": "He refuses to sign the passport application, so our son can't go to China to see his grandparents.",
+   "answer_start": 95.74,
+   "answer_lang": "sv",
+   "answer_text": "Han vägrar skriva på passansökan så sonen kan hälsa på morföräldrarna i Kina.",
+   "end": 101.84
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 103.34,
+   "orig_lang": "sv",
+   "orig_text": "Det kan vara skäl att pröva vårdnaden, men domstolen ser till barnets bästa, inte föräldrarnas rättvisa.",
+   "answer_start": 117.67,
+   "answer_lang": "en",
+   "answer_text": "That may be grounds for reviewing custody, but the court looks at the child's best interests, not fairness between parents.",
+   "end": 125.76
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 127.26,
+   "orig_lang": "en",
+   "orig_text": "How does a custody dispute proceed? I'm afraid of court and costs.",
+   "answer_start": 138.62,
+   "answer_lang": "sv",
+   "answer_text": "Hur går en vårdnadstvist till? Jag är rädd för domstol och kostnader.",
+   "end": 145.77
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 147.27,
+   "orig_lang": "sv",
+   "orig_text": "Du ansöker hos tingsrätten, domstolen håller muntlig förberedelse och kan besluta interimistiskt om boende och umgänge.",
+   "answer_start": 163.58,
+   "answer_lang": "en",
+   "answer_text": "You apply to the district court, which holds oral preparation and can make interim decisions on residence and contact.",
+   "end": 171.36
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 172.86,
+   "orig_lang": "en",
+   "orig_text": "Do I need a lawyer? I work part-time with low income.",
+   "answer_start": 182.39,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag advokat? Jag arbetar deltid och har låg inkomst.",
+   "end": 189.42
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 190.92,
+   "orig_lang": "sv",
+   "orig_text": "Rättshjälp kan beviljas utifrån inkomst, eller rättsskydd via hemförsäkringen. Kontrollera försäkringsvillkoren.",
+   "answer_start": 208.96,
+   "answer_lang": "en",
+   "answer_text": "Legal aid can be granted based on income, or legal protection through home insurance. Please check your insurance terms.",
+   "end": 218.11
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 219.61,
+   "orig_lang": "en",
+   "orig_text": "The social services do a custody investigation, right? They'll talk to our son and the school.",
+   "answer_start": 232.93,
+   "answer_lang": "sv",
+   "answer_text": "Socialtjänsten gör vårdnadsutredning, eller hur? De pratar med sonen och skolan.",
+   "end": 241.57
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 243.07,
+   "orig_lang": "sv",
+   "orig_text": "Ja, utredningen tar tre till fyra månader. Barnet har rätt att uttrycka sin vilja utifrån ålder och mognad.",
+   "answer_start": 261.11,
+   "answer_lang": "en",
+   "answer_text": "Yes, the investigation takes three to four months. The child has the right to express wishes according to age and maturity.",
+   "end": 270.13
+  },
+  {
+   "turn": 12,
+   "speaker": "soc",
+   "direction": "en->sv",
+   "start": 271.63,
+   "orig_lang": "en",
+   "orig_text": "Does the father have violence or addiction affecting contact? That must be presented.",
+   "answer_start": 284.81,
+   "answer_lang": "sv",
+   "answer_text": "Finns det våld eller missbruk hos pappan som påverkar umgänget? Det måste fram.",
+   "end": 291.73
+  },
+  {
+   "turn": 13,
+   "speaker": "client",
+   "direction": "sv->en",
+   "start": 293.23,
+   "orig_lang": "sv",
+   "orig_text": "Han dricker på helgerna men har aldrig slagit. Sonen säger att pappa somnar tidigt.",
+   "answer_start": 308.49,
+   "answer_lang": "en",
+   "answer_text": "He drinks at weekends but has never hit anyone. Our son says Dad falls asleep early.",
+   "end": 315.04
+  },
+  {
+   "turn": 14,
+   "speaker": "soc",
+   "direction": "en->sv",
+   "start": 316.54,
+   "orig_lang": "en",
+   "orig_text": "Document events and dates objectively, and don't make the child a messenger.",
+   "answer_start": 327.52,
+   "answer_lang": "sv",
+   "answer_text": "Dokumentera händelser sakligt med datum, utan att involvera barnet som budbärare.",
+   "end": 333.62
+  },
+  {
+   "turn": 15,
+   "speaker": "client",
+   "direction": "sv->en",
+   "start": 335.12,
+   "orig_lang": "sv",
+   "orig_text": "Jag börjar med samarbetssamtal, men om han inte kommer går jag vidare till domstol.",
+   "answer_start": 347.07,
+   "answer_lang": "en",
+   "answer_text": "I'll do cooperation talks first, but if he doesn't come, I'll go to court.",
+   "end": 352.11
+  },
+  {
+   "turn": 16,
+   "speaker": "soc",
+   "direction": "en->sv",
+   "start": 353.61,
+   "orig_lang": "en",
+   "orig_text": "That's a wise order. The family law unit will summon you both within two weeks.",
+   "answer_start": 366.88,
+   "answer_lang": "sv",
+   "answer_text": "Det är en klok ordning. Familjerätten kallar er båda inom två veckor.",
+   "end": 373.54
+  },
+  {
+   "turn": 17,
+   "speaker": "client",
+   "direction": "sv->en",
+   "start": 375.04,
+   "orig_lang": "sv",
+   "orig_text": "Tack för tydligheten. Sonens trygghet är viktigast, inte att vinna mot pappan.",
+   "answer_start": 390.97,
+   "answer_lang": "en",
+   "answer_text": "Thank you for the clarity. Our son's safety matters most, not winning against his father.",
+   "end": 397.3
+  }
+ ],
+ "duration": 399.57
+}

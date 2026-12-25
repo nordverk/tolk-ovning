@@ -1,0 +1,214 @@
+{
+ "title": "通用07 澄清与打断 (Förtydligande och avbrott)",
+ "lang": "en",
+ "priority": -94,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Ursäkta, tolken behöver ett förtydligande. Vad menar du med att situationen hemma är tung?",
+   "en": "Excuse me, the interpreter needs a clarification. What do you mean by the situation at home being heavy?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag menar att min mamma är sjuk och att jag hjälper henne varje dag efter jobbet.",
+   "en": "I mean that my mother is ill and that I help her every day after work."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tack, nu förstår jag. Tolken frågar alltid öppet, så att båda parter hör förklaringen.",
+   "en": "Thank you, now I understand. The interpreter always asks openly, so that both parties hear the explanation."
+  },
+  {
+   "speaker": "client",
+   "sv": "Förlåt, jag förstod inte det sista ordet. Kan du upprepa meningen långsammare?",
+   "en": "Sorry, I didn't understand the last word. Could you repeat the sentence more slowly?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Självklart. Jag sa att beslutet kan överklagas inom tre veckor från den dag du får det.",
+   "en": "Of course. I said that the decision can be appealed within three weeks from the day you receive it."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad betyder överklaga? Är det samma sak som att klaga eller att ansöka igen?",
+   "en": "What does 'appeal' mean? Is it the same as complaining or applying again?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Att överklaga betyder att en högre instans prövar beslutet på nytt. Det är inte samma sak som en ny ansökan.",
+   "en": "To appeal means that a higher authority examines the decision again. It's not the same as a new application."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan tolken förklara svåra ord åt mig, eller ska jag fråga dig direkt?",
+   "en": "Can the interpreter explain difficult words to me, or should I ask you directly?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Fråga mig direkt, så förklarar jag. Tolken översätter min förklaring, men lägger inte till egna förklaringar.",
+   "en": "Ask me directly, and I'll explain. The interpreter translates my explanation but doesn't add her own explanations."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ibland säger du två saker samtidigt, ett datum och en summa. Då tappar jag bort mig.",
+   "en": "Sometimes you say two things at once, a date and a sum. Then I lose track."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då delar vi upp informationen. Först datumet, sedan summan, och tolken översätter mellan varje del.",
+   "en": "Then we'll split up the information. First the date, then the sum, and the interpreter translates between each part."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, det hjälper mycket. Nu vågar jag säga till när jag inte förstår.",
+   "en": "Thank you, that helps a lot. Now I dare to speak up when I don't understand."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ursäkta, tolken behöver ett förtydligande. Vad menar du med att situationen hemma är tung?",
+   "answer_start": 15.3,
+   "answer_lang": "en",
+   "answer_text": "Excuse me, the interpreter needs a clarification. What do you mean by the situation at home being heavy?",
+   "end": 23.01
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 24.51,
+   "orig_lang": "en",
+   "orig_text": "I mean that my mother is ill and that I help her every day after work.",
+   "answer_start": 33.57,
+   "answer_lang": "sv",
+   "answer_text": "Jag menar att min mamma är sjuk och att jag hjälper henne varje dag efter jobbet.",
+   "end": 39.02
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 40.52,
+   "orig_lang": "sv",
+   "orig_text": "Tack, nu förstår jag. Tolken frågar alltid öppet, så att båda parter hör förklaringen.",
+   "answer_start": 55.51,
+   "answer_lang": "en",
+   "answer_text": "Thank you, now I understand. The interpreter always asks openly, so that both parties hear the explanation.",
+   "end": 64.1
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 65.6,
+   "orig_lang": "en",
+   "orig_text": "Sorry, I didn't understand the last word. Could you repeat the sentence more slowly?",
+   "answer_start": 78.08,
+   "answer_lang": "sv",
+   "answer_text": "Förlåt, jag förstod inte det sista ordet. Kan du upprepa meningen långsammare?",
+   "end": 85.82
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 87.32,
+   "orig_lang": "sv",
+   "orig_text": "Självklart. Jag sa att beslutet kan överklagas inom tre veckor från den dag du får det.",
+   "answer_start": 102.25,
+   "answer_lang": "en",
+   "answer_text": "Of course. I said that the decision can be appealed within three weeks from the day you receive it.",
+   "end": 109.01
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 110.51,
+   "orig_lang": "en",
+   "orig_text": "What does 'appeal' mean? Is it the same as complaining or applying again?",
+   "answer_start": 121.54,
+   "answer_lang": "sv",
+   "answer_text": "Vad betyder överklaga? Är det samma sak som att klaga eller att ansöka igen?",
+   "end": 128.81
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 130.31,
+   "orig_lang": "sv",
+   "orig_text": "Att överklaga betyder att en högre instans prövar beslutet på nytt. Det är inte samma sak som en ny ansökan.",
+   "answer_start": 148.02,
+   "answer_lang": "en",
+   "answer_text": "To appeal means that a higher authority examines the decision again. It's not the same as a new application.",
+   "end": 155.73
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 157.23,
+   "orig_lang": "en",
+   "orig_text": "Can the interpreter explain difficult words to me, or should I ask you directly?",
+   "answer_start": 167.27,
+   "answer_lang": "sv",
+   "answer_text": "Kan tolken förklara svåra ord åt mig, eller ska jag fråga dig direkt?",
+   "end": 173.09
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 174.59,
+   "orig_lang": "sv",
+   "orig_text": "Fråga mig direkt, så förklarar jag. Tolken översätter min förklaring, men lägger inte till egna förklaringar.",
+   "answer_start": 191.78,
+   "answer_lang": "en",
+   "answer_text": "Ask me directly, and I'll explain. The interpreter translates my explanation but doesn't add her own explanations.",
+   "end": 200.71
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 202.21,
+   "orig_lang": "en",
+   "orig_text": "Sometimes you say two things at once, a date and a sum. Then I lose track.",
+   "answer_start": 214.27,
+   "answer_lang": "sv",
+   "answer_text": "Ibland säger du två saker samtidigt, ett datum och en summa. Då tappar jag bort mig.",
+   "end": 222.58
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 224.08,
+   "orig_lang": "sv",
+   "orig_text": "Då delar vi upp informationen. Först datumet, sedan summan, och tolken översätter mellan varje del.",
+   "answer_start": 242.48,
+   "answer_lang": "en",
+   "answer_text": "Then we'll split up the information. First the date, then the sum, and the interpreter translates between each part.",
+   "end": 250.86
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 252.36,
+   "orig_lang": "en",
+   "orig_text": "Thank you, that helps a lot. Now I dare to speak up when I don't understand.",
+   "answer_start": 264.37,
+   "answer_lang": "sv",
+   "answer_text": "Tack, det hjälper mycket. Nu vågar jag säga till när jag inte förstår.",
+   "end": 270.97
+  }
+ ],
+ "duration": 273.03
+}

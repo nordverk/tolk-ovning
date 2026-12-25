@@ -1,0 +1,282 @@
+{
+ "title": "辅助器具申请 (Hjälpmedel)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Arbetsterapeuten har bedömt att du behöver en aktiv rullstol och duschstol. I dag provar vi ut dem.",
+   "en": "The occupational therapist has assessed that you need an active wheelchair and shower chair. Today we'll fit them."
+  },
+  {
+   "speaker": "client",
+   "sv": "Den gamla rullstolen är tung och jag får ont i axlarna. Jag vill kunna ta mig till affären själv.",
+   "en": "My old wheelchair is heavy and my shoulders hurt. I want to get to the shop myself."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hjälpmedel förskrivs utifrån behov och provas ut individuellt. Regionen ansvarar för rullstolar.",
+   "en": "Aids are prescribed based on need and fitted individually. The region is responsible for wheelchairs."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kostar det något? Jag har hört om egenavgift för hjälpmedel.",
+   "en": "Is there a charge? I heard aids have a personal fee."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vissa hjälpmedel har egenavgift, andra är kostnadsfria. Vi informerar innan förskrivning.",
+   "en": "Some aids have a personal fee, others are free. We'll inform you before prescribing."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hemma kommer jag inte in i badrummet med rullstolen. Dörren är för smal.",
+   "en": "At home the wheelchair doesn't fit into the bathroom. The door is too narrow."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då ansöker du om bostadsanpassningsbidrag hos kommunen för breddning av dörr och ramp vid entrén.",
+   "en": "Then you apply to the municipality for a housing adaptation grant to widen the door and build a ramp at the entrance."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hyresvärden måste väl godkänna? Jag bor i hyresrätt på andra våningen med hiss.",
+   "en": "The landlord must approve, right? I live in a rented flat on the second floor with a lift."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Fastighetsägaren ska medge åtgärderna. Kommunen hjälper till med handlingarna och intyg från arbetsterapeut.",
+   "en": "The property owner should consent to the measures. The municipality helps with documents, and the occupational therapist issues a certificate."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag behöver också griptång, strumppådragare och förhöjd toalettstol.",
+   "en": "I also need a reacher, sock aid and raised toilet seat."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Enkla hjälpmedel kan du köpa själv, men vi förskriver det som kräver utprovning för säkerheten.",
+   "en": "Simple aids you can buy yourself, but those needing fitting for safety we prescribe."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om rullstolen går sönder på helgen, vem reparerar den?",
+   "en": "If the wheelchair breaks at the weekend, who repairs it?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hjälpmedelscentralen har jour för akuta fel. Numret står på rullstolens etikett.",
+   "en": "The aids centre has an emergency fault service. The number is on the wheelchair label."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag få elrullstol för längre sträckor utomhus? Jag orkar inte rulla långt.",
+   "en": "Can I get a powered wheelchair for long outdoor distances? I don't have strength to push far."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Elrullstol kräver bedömning av körförmåga, förvaring och laddning. Vi bokar en särskild utprovning.",
+   "en": "A powered wheelchair requires assessment of driving ability, storage and charging. We'll book a specialist fitting."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bra. Med rätt hjälpmedel kan jag fortsätta arbeta och träffa vänner.",
+   "en": "Okay. With the right aids I can keep working and meeting friends."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Arbetsterapeuten har bedömt att du behöver en aktiv rullstol och duschstol. I dag provar vi ut dem.",
+   "answer_start": 15.49,
+   "answer_lang": "en",
+   "answer_text": "The occupational therapist has assessed that you need an active wheelchair and shower chair. Today we'll fit them.",
+   "end": 23.29
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 24.79,
+   "orig_lang": "en",
+   "orig_text": "My old wheelchair is heavy and my shoulders hurt. I want to get to the shop myself.",
+   "answer_start": 37.17,
+   "answer_lang": "sv",
+   "answer_text": "Den gamla rullstolen är tung och jag får ont i axlarna. Jag vill kunna ta mig till affären själv.",
+   "end": 45.06
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 46.56,
+   "orig_lang": "sv",
+   "orig_text": "Hjälpmedel förskrivs utifrån behov och provas ut individuellt. Regionen ansvarar för rullstolar.",
+   "answer_start": 63.88,
+   "answer_lang": "en",
+   "answer_text": "Aids are prescribed based on need and fitted individually. The region is responsible for wheelchairs.",
+   "end": 71.2
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 72.7,
+   "orig_lang": "en",
+   "orig_text": "Is there a charge? I heard aids have a personal fee.",
+   "answer_start": 82.14,
+   "answer_lang": "sv",
+   "answer_text": "Kostar det något? Jag har hört om egenavgift för hjälpmedel.",
+   "end": 88.53
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 90.03,
+   "orig_lang": "sv",
+   "orig_text": "Vissa hjälpmedel har egenavgift, andra är kostnadsfria. Vi informerar innan förskrivning.",
+   "answer_start": 106.47,
+   "answer_lang": "en",
+   "answer_text": "Some aids have a personal fee, others are free. We'll inform you before prescribing.",
+   "end": 113.11
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 114.61,
+   "orig_lang": "en",
+   "orig_text": "At home the wheelchair doesn't fit into the bathroom. The door is too narrow.",
+   "answer_start": 126.11,
+   "answer_lang": "sv",
+   "answer_text": "Hemma kommer jag inte in i badrummet med rullstolen. Dörren är för smal.",
+   "end": 133.03
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 134.53,
+   "orig_lang": "sv",
+   "orig_text": "Då ansöker du om bostadsanpassningsbidrag hos kommunen för breddning av dörr och ramp vid entrén.",
+   "answer_start": 147.87,
+   "answer_lang": "en",
+   "answer_text": "Then you apply to the municipality for a housing adaptation grant to widen the door and build a ramp at the entrance.",
+   "end": 155.31
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 156.81,
+   "orig_lang": "en",
+   "orig_text": "The landlord must approve, right? I live in a rented flat on the second floor with a lift.",
+   "answer_start": 170.13,
+   "answer_lang": "sv",
+   "answer_text": "Hyresvärden måste väl godkänna? Jag bor i hyresrätt på andra våningen med hiss.",
+   "end": 177.96
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 179.46,
+   "orig_lang": "sv",
+   "orig_text": "Fastighetsägaren ska medge åtgärderna. Kommunen hjälper till med handlingarna och intyg från arbetsterapeut.",
+   "answer_start": 196.22,
+   "answer_lang": "en",
+   "answer_text": "The property owner should consent to the measures. The municipality helps with documents, and the occupational therapist issues a certificate.",
+   "end": 206.01
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 207.51,
+   "orig_lang": "en",
+   "orig_text": "I also need a reacher, sock aid and raised toilet seat.",
+   "answer_start": 216.29,
+   "answer_lang": "sv",
+   "answer_text": "Jag behöver också griptång, strumppådragare och förhöjd toalettstol.",
+   "end": 222.03
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 223.53,
+   "orig_lang": "sv",
+   "orig_text": "Enkla hjälpmedel kan du köpa själv, men vi förskriver det som kräver utprovning för säkerheten.",
+   "answer_start": 236.6,
+   "answer_lang": "en",
+   "answer_text": "Simple aids you can buy yourself, but those needing fitting for safety we prescribe.",
+   "end": 242.1
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 243.6,
+   "orig_lang": "en",
+   "orig_text": "If the wheelchair breaks at the weekend, who repairs it?",
+   "answer_start": 251.45,
+   "answer_lang": "sv",
+   "answer_text": "Om rullstolen går sönder på helgen, vem reparerar den?",
+   "end": 256.32
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 257.82,
+   "orig_lang": "sv",
+   "orig_text": "Hjälpmedelscentralen har jour för akuta fel. Numret står på rullstolens etikett.",
+   "answer_start": 272.73,
+   "answer_lang": "en",
+   "answer_text": "The aids centre has an emergency fault service. The number is on the wheelchair label.",
+   "end": 279.42
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 280.92,
+   "orig_lang": "en",
+   "orig_text": "Can I get a powered wheelchair for long outdoor distances? I don't have strength to push far.",
+   "answer_start": 293.54,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag få elrullstol för längre sträckor utomhus? Jag orkar inte rulla långt.",
+   "end": 300.96
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 302.46,
+   "orig_lang": "sv",
+   "orig_text": "Elrullstol kräver bedömning av körförmåga, förvaring och laddning. Vi bokar en särskild utprovning.",
+   "answer_start": 319.46,
+   "answer_lang": "en",
+   "answer_text": "A powered wheelchair requires assessment of driving ability, storage and charging. We'll book a specialist fitting.",
+   "end": 327.96
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 329.46,
+   "orig_lang": "en",
+   "orig_text": "Okay. With the right aids I can keep working and meeting friends.",
+   "answer_start": 339.83,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Med rätt hjälpmedel kan jag fortsätta arbeta och träffa vänner.",
+   "end": 346.1
+  }
+ ],
+ "duration": 348.34
+}

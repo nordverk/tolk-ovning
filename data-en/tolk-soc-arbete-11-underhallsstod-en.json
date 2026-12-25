@@ -1,0 +1,282 @@
+{
+ "title": "抚养支持 underhållsstöd (Underhållsstöd)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du ansöker om underhållsstöd för din dotter, åtta år. Pappan betalar inte underhållsbidrag regelbundet.",
+   "en": "You've applied for maintenance support for your eight-year-old daughter. Her father pays maintenance irregularly."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han bor i annan stad och betalar ibland 500 kronor, ibland ingenting. Jag klarar inte ekonomin.",
+   "en": "He lives in another town and sometimes pays 500 kronor, sometimes nothing. I can't manage financially."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Underhållsstöd betalas av Försäkringskassan när den andra föräldern inte betalar. Beloppet beror på barnets ålder.",
+   "en": "When the other parent doesn't pay, the Social Insurance Agency pays maintenance support. The amount depends on the child's age."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur mycket är det för åttaåring? Och måste jag bevisa att han inte betalar?",
+   "en": "How much for an eight-year-old? Do I have to prove he doesn't pay?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "För barn 7 till 14 år är stödet drygt 1 800 kronor i månaden. Vi utreder betalningar och hans inkomst.",
+   "en": "For children aged 7 to 14, support is just over 1,800 kronor a month. We investigate payments and his income."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han säger att han har låg inkomst och nya barn. Ska han betala tillbaka till er?",
+   "en": "He says his income is low and he has a new child. Does he have to repay you?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Försäkringskassan kräver tillbaka från den bidragsskyldige föräldern utifrån betalningsförmåga.",
+   "en": "The Social Insurance Agency recovers from the liable parent according to ability to pay."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om han börjar betala direkt till mig, ska jag meddela er då?",
+   "en": "If he starts paying me directly, do I have to notify you?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, anmäl ändringar direkt för att undvika återkrav. Underhåll kan också regleras i avtal eller dom.",
+   "en": "Yes, report changes immediately to avoid repayment. Maintenance can also be set by agreement or judgment."
+  },
+  {
+   "speaker": "client",
+   "sv": "Dottern träffar honom varannan helg. Påverkar umgänget stödet?",
+   "en": "My daughter sees him every other weekend. Does contact affect the support?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vid växelvis boende gäller andra regler. Vid umgänge kan avdrag göras om barnet bor hos honom längre perioder.",
+   "en": "Different rules apply to alternating residence. For contact, a deduction can be made if the child stays with him for a longer period."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill inte bråka med honom inför dottern. Kan ni sköta kontakten om pengar?",
+   "en": "I don't want to argue about money in front of my daughter. Can you handle the financial contact?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, Försäkringskassan sköter kravet mot honom. Du fokuserar på dotterns vardag och umgänge.",
+   "en": "Yes, the Social Insurance Agency handles claims against him. You focus on your daughter's everyday life and contact."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ansökan gör jag på Mina sidor med BankID. Behövs dom om vårdnad?",
+   "en": "I apply on My Pages with BankID. Do I need the custody judgment?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bifoga avtal eller beslut om boende om det finns. Beslut inom sex veckor om underlaget är komplett.",
+   "en": "If there's a residence agreement or decision, please attach it. When documents are complete, a decision comes within six weeks."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Stabil ekonomi gör att jag kan köpa vinterkläder till henne.",
+   "en": "Thank you. Stable finances mean I can buy her winter clothes."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du ansöker om underhållsstöd för din dotter, åtta år. Pappan betalar inte underhållsbidrag regelbundet.",
+   "answer_start": 17.46,
+   "answer_lang": "en",
+   "answer_text": "You've applied for maintenance support for your eight-year-old daughter. Her father pays maintenance irregularly.",
+   "end": 24.85
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 26.35,
+   "orig_lang": "en",
+   "orig_text": "He lives in another town and sometimes pays 500 kronor, sometimes nothing. I can't manage financially.",
+   "answer_start": 41.87,
+   "answer_lang": "sv",
+   "answer_text": "Han bor i annan stad och betalar ibland 500 kronor, ibland ingenting. Jag klarar inte ekonomin.",
+   "end": 51.43
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 52.93,
+   "orig_lang": "sv",
+   "orig_text": "Underhållsstöd betalas av Försäkringskassan när den andra föräldern inte betalar. Beloppet beror på barnets ålder.",
+   "answer_start": 70.48,
+   "answer_lang": "en",
+   "answer_text": "When the other parent doesn't pay, the Social Insurance Agency pays maintenance support. The amount depends on the child's age.",
+   "end": 79.56
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 81.06,
+   "orig_lang": "en",
+   "orig_text": "How much for an eight-year-old? Do I have to prove he doesn't pay?",
+   "answer_start": 91.43,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket är det för åttaåring? Och måste jag bevisa att han inte betalar?",
+   "end": 98.08
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 99.58,
+   "orig_lang": "sv",
+   "orig_text": "För barn 7 till 14 år är stödet drygt 1 800 kronor i månaden. Vi utreder betalningar och hans inkomst.",
+   "answer_start": 119.06,
+   "answer_lang": "en",
+   "answer_text": "For children aged 7 to 14, support is just over 1,800 kronor a month. We investigate payments and his income.",
+   "end": 129.1
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 130.6,
+   "orig_lang": "en",
+   "orig_text": "He says his income is low and he has a new child. Does he have to repay you?",
+   "answer_start": 142.61,
+   "answer_lang": "sv",
+   "answer_text": "Han säger att han har låg inkomst och nya barn. Ska han betala tillbaka till er?",
+   "end": 150.03
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 151.53,
+   "orig_lang": "sv",
+   "orig_text": "Försäkringskassan kräver tillbaka från den bidragsskyldige föräldern utifrån betalningsförmåga.",
+   "answer_start": 164.79,
+   "answer_lang": "en",
+   "answer_text": "The Social Insurance Agency recovers from the liable parent according to ability to pay.",
+   "end": 170.95
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 172.45,
+   "orig_lang": "en",
+   "orig_text": "If he starts paying me directly, do I have to notify you?",
+   "answer_start": 181.18,
+   "answer_lang": "sv",
+   "answer_text": "Om han börjar betala direkt till mig, ska jag meddela er då?",
+   "end": 186.02
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 187.52,
+   "orig_lang": "sv",
+   "orig_text": "Ja, anmäl ändringar direkt för att undvika återkrav. Underhåll kan också regleras i avtal eller dom.",
+   "answer_start": 205.03,
+   "answer_lang": "en",
+   "answer_text": "Yes, report changes immediately to avoid repayment. Maintenance can also be set by agreement or judgment.",
+   "end": 213.55
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 215.05,
+   "orig_lang": "en",
+   "orig_text": "My daughter sees him every other weekend. Does contact affect the support?",
+   "answer_start": 226.26,
+   "answer_lang": "sv",
+   "answer_text": "Dottern träffar honom varannan helg. Påverkar umgänget stödet?",
+   "end": 233.11
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 234.61,
+   "orig_lang": "sv",
+   "orig_text": "Vid växelvis boende gäller andra regler. Vid umgänge kan avdrag göras om barnet bor hos honom längre perioder.",
+   "answer_start": 252.23,
+   "answer_lang": "en",
+   "answer_text": "Different rules apply to alternating residence. For contact, a deduction can be made if the child stays with him for a longer period.",
+   "end": 261.42
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 262.92,
+   "orig_lang": "en",
+   "orig_text": "I don't want to argue about money in front of my daughter. Can you handle the financial contact?",
+   "answer_start": 276.24,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill inte bråka med honom inför dottern. Kan ni sköta kontakten om pengar?",
+   "end": 282.96
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 284.46,
+   "orig_lang": "sv",
+   "orig_text": "Ja, Försäkringskassan sköter kravet mot honom. Du fokuserar på dotterns vardag och umgänge.",
+   "answer_start": 300.67,
+   "answer_lang": "en",
+   "answer_text": "Yes, the Social Insurance Agency handles claims against him. You focus on your daughter's everyday life and contact.",
+   "end": 309.34
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 310.84,
+   "orig_lang": "en",
+   "orig_text": "I apply on My Pages with BankID. Do I need the custody judgment?",
+   "answer_start": 322.52,
+   "answer_lang": "sv",
+   "answer_text": "Ansökan gör jag på Mina sidor med BankID. Behövs dom om vårdnad?",
+   "end": 329.75
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 331.25,
+   "orig_lang": "sv",
+   "orig_text": "Bifoga avtal eller beslut om boende om det finns. Beslut inom sex veckor om underlaget är komplett.",
+   "answer_start": 348.86,
+   "answer_lang": "en",
+   "answer_text": "If there's a residence agreement or decision, please attach it. When documents are complete, a decision comes within six weeks.",
+   "end": 358.12
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 359.62,
+   "orig_lang": "en",
+   "orig_text": "Thank you. Stable finances mean I can buy her winter clothes.",
+   "answer_start": 370.46,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Stabil ekonomi gör att jag kan köpa vinterkläder till henne.",
+   "end": 376.56
+  }
+ ],
+ "duration": 378.79
+}

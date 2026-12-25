@@ -1,0 +1,282 @@
+{
+ "title": "特殊交通 färdtjänst 申请 (Färdtjänst)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du ansöker om färdtjänst. För att beviljas ska du ha väsentliga svårigheter att förflytta dig eller åka kollektivt.",
+   "en": "You've applied for special transport. Approval requires major difficulties moving or using public transport."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har svår artros och använder rollator. Bussen har höga steg och hållplatsen är 800 meter bort.",
+   "en": "I have severe arthritis and use a walking frame. Bus steps are high, and the stop is 800 metres from home."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi behöver läkarintyg som beskriver funktionsnedsättningen och hur länge den varar.",
+   "en": "We need a doctor's certificate describing the functional impairment and its duration."
+  },
+  {
+   "speaker": "client",
+   "sv": "Är färdtjänst taxi till dörren? Kan föraren hjälpa mig med kassar?",
+   "en": "Is special transport a taxi to the door? Can the driver help with bags?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Färdtjänst är samåkning i taxi eller specialfordon. Föraren hjälper till vid på- och avstigning.",
+   "en": "Special transport is a shared taxi or dedicated vehicle. The driver helps with getting in and out."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur bokar jag resa och hur långt i förväg? Jag ska till vårdcentralen på tisdag.",
+   "en": "How do I book, and how far in advance? I need to go to the health centre on Tuesday."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du bokar via beställningscentralen senast två timmar före. Sjukresor bokas separat via regionen.",
+   "en": "You book through the booking centre at least two hours in advance. Healthcare travel is booked separately through the region."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad kostar resan? Jag åker till dottern i grannkommunen ibland.",
+   "en": "How much does it cost? I sometimes go to my daughter's in a neighbouring municipality."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Egenavgiften motsvarar ungefär kollektivtrafiktaxa plus tillägg. Resor utanför kommunen kan kräva riksfärdtjänst.",
+   "en": "The personal fee is roughly equivalent to a public transport fare plus a supplement. Travel outside the municipality may require national special transport."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan min man följa med som ledsagare utan extra kostnad?",
+   "en": "Can my husband travel free as an escort?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Om du beviljas ledsagare i färdtjänsten åker ledsagaren gratis. Annars betalar medresenär avgift.",
+   "en": "If you're granted a travel escort, the escort travels free. Otherwise fellow travellers pay."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tillståndet gäller hur länge? Min artros blir inte bättre.",
+   "en": "How long is the permit valid? My arthritis won't improve."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tillstånd ges oftast för tre till fem år, vid varaktig funktionsnedsättning längre. Ny ansökan före utgång.",
+   "en": "Permits are usually three to five years, longer for long-term impairment. Reapply before it expires."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill också åka till simhallen och föreningen, inte bara läkare.",
+   "en": "I also want to go to the swimming pool and association, not just the doctor."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Färdtjänst gäller för fritidsresor inom kommunen, inte bara vård. Antal resor kan begränsas i beslutet.",
+   "en": "Special transport applies to leisure travel within the municipality, not just healthcare. The decision may limit the number of trips."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Med färdtjänst kan jag behålla mitt sociala liv trots benen.",
+   "en": "Thank you. With special transport I can keep a social life despite my legs."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du ansöker om färdtjänst. För att beviljas ska du ha väsentliga svårigheter att förflytta dig eller åka kollektivt.",
+   "answer_start": 18.07,
+   "answer_lang": "en",
+   "answer_text": "You've applied for special transport. Approval requires major difficulties moving or using public transport.",
+   "end": 26.32
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 27.82,
+   "orig_lang": "en",
+   "orig_text": "I have severe arthritis and use a walking frame. Bus steps are high, and the stop is 800 metres from home.",
+   "answer_start": 43.95,
+   "answer_lang": "sv",
+   "answer_text": "Jag har svår artros och använder rollator. Bussen har höga steg och hållplatsen är 800 meter bort.",
+   "end": 53.72
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 55.22,
+   "orig_lang": "sv",
+   "orig_text": "Vi behöver läkarintyg som beskriver funktionsnedsättningen och hur länge den varar.",
+   "answer_start": 66.89,
+   "answer_lang": "en",
+   "answer_text": "We need a doctor's certificate describing the functional impairment and its duration.",
+   "end": 72.43
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 73.93,
+   "orig_lang": "en",
+   "orig_text": "Is special transport a taxi to the door? Can the driver help with bags?",
+   "answer_start": 85.66,
+   "answer_lang": "sv",
+   "answer_text": "Är färdtjänst taxi till dörren? Kan föraren hjälpa mig med kassar?",
+   "end": 92.36
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 93.86,
+   "orig_lang": "sv",
+   "orig_text": "Färdtjänst är samåkning i taxi eller specialfordon. Föraren hjälper till vid på- och avstigning.",
+   "answer_start": 110.21,
+   "answer_lang": "en",
+   "answer_text": "Special transport is a shared taxi or dedicated vehicle. The driver helps with getting in and out.",
+   "end": 117.74
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 119.24,
+   "orig_lang": "en",
+   "orig_text": "How do I book, and how far in advance? I need to go to the health centre on Tuesday.",
+   "answer_start": 132.28,
+   "answer_lang": "sv",
+   "answer_text": "Hur bokar jag resa och hur långt i förväg? Jag ska till vårdcentralen på tisdag.",
+   "end": 139.85
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 141.35,
+   "orig_lang": "sv",
+   "orig_text": "Du bokar via beställningscentralen senast två timmar före. Sjukresor bokas separat via regionen.",
+   "answer_start": 158.71,
+   "answer_lang": "en",
+   "answer_text": "You book through the booking centre at least two hours in advance. Healthcare travel is booked separately through the region.",
+   "end": 166.83
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 168.33,
+   "orig_lang": "en",
+   "orig_text": "How much does it cost? I sometimes go to my daughter's in a neighbouring municipality.",
+   "answer_start": 180.86,
+   "answer_lang": "sv",
+   "answer_text": "Vad kostar resan? Jag åker till dottern i grannkommunen ibland.",
+   "end": 187.44
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 188.94,
+   "orig_lang": "sv",
+   "orig_text": "Egenavgiften motsvarar ungefär kollektivtrafiktaxa plus tillägg. Resor utanför kommunen kan kräva riksfärdtjänst.",
+   "answer_start": 208.19,
+   "answer_lang": "en",
+   "answer_text": "The personal fee is roughly equivalent to a public transport fare plus a supplement. Travel outside the municipality may require national special transport.",
+   "end": 218.96
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 220.46,
+   "orig_lang": "en",
+   "orig_text": "Can my husband travel free as an escort?",
+   "answer_start": 227.04,
+   "answer_lang": "sv",
+   "answer_text": "Kan min man följa med som ledsagare utan extra kostnad?",
+   "end": 231.97
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 233.47,
+   "orig_lang": "sv",
+   "orig_text": "Om du beviljas ledsagare i färdtjänsten åker ledsagaren gratis. Annars betalar medresenär avgift.",
+   "answer_start": 250.6,
+   "answer_lang": "en",
+   "answer_text": "If you're granted a travel escort, the escort travels free. Otherwise fellow travellers pay.",
+   "end": 257.94
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 259.44,
+   "orig_lang": "en",
+   "orig_text": "How long is the permit valid? My arthritis won't improve.",
+   "answer_start": 269.77,
+   "answer_lang": "sv",
+   "answer_text": "Tillståndet gäller hur länge? Min artros blir inte bättre.",
+   "end": 276.2
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 277.7,
+   "orig_lang": "sv",
+   "orig_text": "Tillstånd ges oftast för tre till fem år, vid varaktig funktionsnedsättning längre. Ny ansökan före utgång.",
+   "answer_start": 296.26,
+   "answer_lang": "en",
+   "answer_text": "Permits are usually three to five years, longer for long-term impairment. Reapply before it expires.",
+   "end": 304.25
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 305.75,
+   "orig_lang": "en",
+   "orig_text": "I also want to go to the swimming pool and association, not just the doctor.",
+   "answer_start": 315.75,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill också åka till simhallen och föreningen, inte bara läkare.",
+   "end": 321.23
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 322.73,
+   "orig_lang": "sv",
+   "orig_text": "Färdtjänst gäller för fritidsresor inom kommunen, inte bara vård. Antal resor kan begränsas i beslutet.",
+   "answer_start": 340.8,
+   "answer_lang": "en",
+   "answer_text": "Special transport applies to leisure travel within the municipality, not just healthcare. The decision may limit the number of trips.",
+   "end": 350.35
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 351.85,
+   "orig_lang": "en",
+   "orig_text": "Thank you. With special transport I can keep a social life despite my legs.",
+   "answer_start": 363.77,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Med färdtjänst kan jag behålla mitt sociala liv trots benen.",
+   "end": 369.99
+  }
+ ],
+ "duration": 372.23
+}

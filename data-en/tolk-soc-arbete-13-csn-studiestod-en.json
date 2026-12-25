@@ -1,0 +1,282 @@
+{
+ "title": "CSN学习资助 (CSN studiestöd)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du ansöker om studiemedel från CSN för komvuxstudier på heltid. Vi går igenom bidrag och lån.",
+   "en": "You've applied for CSN student finance for full-time adult education. We'll go through grants and loans."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag läser svenska som andraspråk och matematik för att bli behörig till undersköterskeutbildning.",
+   "en": "I study Swedish as a second language and maths to qualify for assistant nurse training."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Studiemedel består av studiebidrag och frivilligt studielån. Beloppet beror på studietakt och veckor.",
+   "en": "Student finance consists of a study grant and a voluntary student loan. The amount depends on study pace and number of weeks."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag arbetar extra på helger. Hur mycket får jag tjäna utan att stödet minskas?",
+   "en": "I work extra at weekends. How much can I earn without reducing the finance?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Fribeloppet reglerar inkomst vid sidan av studier. Överskridande minskar studiemedlen och kan ge återkrav.",
+   "en": "An income limit regulates earnings alongside studies. Exceeding it reduces student finance and may lead to repayment."
+  },
+  {
+   "speaker": "client",
+   "sv": "Måste jag klara kurserna för att få fortsatt stöd nästa termin?",
+   "en": "Do I have to pass courses to keep finance next term?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, studieresultat prövas: du ska klara minst 75 procent av poängen, annars kan stödet stoppas.",
+   "en": "Yes, study results are examined: at least 75 per cent of credits must be passed, otherwise finance may stop."
+  },
+  {
+   "speaker": "client",
+   "sv": "Lånet ska betalas tillbaka. När börjar återbetalningen och hur mycket per år?",
+   "en": "The loan must be repaid. When does repayment start, and how much per year?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Återbetalning börjar året efter studierna avslutas, under högst 25 år med ränta. Beloppet beror på skuld och inkomst.",
+   "en": "Repayment starts the year after studies end, over at most 25 years including interest. The amount depends on debt and income."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har barn och kan få tilläggsbidrag, eller hur? Det hjälper ekonomin.",
+   "en": "I have children and can get a supplementary grant, right? That helps financially."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tilläggsbidrag ges för barn under 18 år när du studerar med studiemedel. Ansök samtidigt.",
+   "en": "When studying with student finance, there's a supplementary grant for children under 18. Apply at the same time."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag blir sjuk under studierna, ska jag anmäla till CSN och Försäkringskassan?",
+   "en": "If I fall ill during studies, do I notify CSN and the Social Insurance Agency?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, sjukanmälan skyddar studiemedel och kan ge avskrivning av lån för sjukperioden.",
+   "en": "Yes, reporting sick leave protects student finance and can write off loans for the sick period."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ansökan görs på CSN Mina sidor med BankID. Skolan rapporterar studietakt.",
+   "en": "Applications are made on CSN My Pages with BankID. The school reports study pace."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Beslut inom fyra veckor. Utbetalning månadsvis i förskott om du lämnar studieförsäkran.",
+   "en": "A decision comes within four weeks. Payment is monthly in advance after submitting the study assurance."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Med studiemedel kan jag studera utan att arbeta för mycket.",
+   "en": "Thank you. With student finance I can study without working too much."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du ansöker om studiemedel från CSN för komvuxstudier på heltid. Vi går igenom bidrag och lån.",
+   "answer_start": 17.13,
+   "answer_lang": "en",
+   "answer_text": "You've applied for CSN student finance for full-time adult education. We'll go through grants and loans.",
+   "end": 25.15
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 26.65,
+   "orig_lang": "en",
+   "orig_text": "I study Swedish as a second language and maths to qualify for assistant nurse training.",
+   "answer_start": 37.44,
+   "answer_lang": "sv",
+   "answer_text": "Jag läser svenska som andraspråk och matematik för att bli behörig till undersköterskeutbildning.",
+   "end": 44.63
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 46.13,
+   "orig_lang": "sv",
+   "orig_text": "Studiemedel består av studiebidrag och frivilligt studielån. Beloppet beror på studietakt och veckor.",
+   "answer_start": 62.94,
+   "answer_lang": "en",
+   "answer_text": "Student finance consists of a study grant and a voluntary student loan. The amount depends on study pace and number of weeks.",
+   "end": 72.21
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 73.71,
+   "orig_lang": "en",
+   "orig_text": "I work extra at weekends. How much can I earn without reducing the finance?",
+   "answer_start": 85.72,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetar extra på helger. Hur mycket får jag tjäna utan att stödet minskas?",
+   "end": 93.5
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 95.0,
+   "orig_lang": "sv",
+   "orig_text": "Fribeloppet reglerar inkomst vid sidan av studier. Överskridande minskar studiemedlen och kan ge återkrav.",
+   "answer_start": 112.94,
+   "answer_lang": "en",
+   "answer_text": "An income limit regulates earnings alongside studies. Exceeding it reduces student finance and may lead to repayment.",
+   "end": 121.72
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 123.22,
+   "orig_lang": "en",
+   "orig_text": "Do I have to pass courses to keep finance next term?",
+   "answer_start": 131.02,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag klara kurserna för att få fortsatt stöd nästa termin?",
+   "end": 135.85
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 137.35,
+   "orig_lang": "sv",
+   "orig_text": "Ja, studieresultat prövas: du ska klara minst 75 procent av poängen, annars kan stödet stoppas.",
+   "answer_start": 153.08,
+   "answer_lang": "en",
+   "answer_text": "Yes, study results are examined: at least 75 per cent of credits must be passed, otherwise finance may stop.",
+   "end": 161.65
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 163.15,
+   "orig_lang": "en",
+   "orig_text": "The loan must be repaid. When does repayment start, and how much per year?",
+   "answer_start": 175.21,
+   "answer_lang": "sv",
+   "answer_text": "Lånet ska betalas tillbaka. När börjar återbetalningen och hur mycket per år?",
+   "end": 182.94
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 184.44,
+   "orig_lang": "sv",
+   "orig_text": "Återbetalning börjar året efter studierna avslutas, under högst 25 år med ränta. Beloppet beror på skuld och inkomst.",
+   "answer_start": 204.11,
+   "answer_lang": "en",
+   "answer_text": "Repayment starts the year after studies end, over at most 25 years including interest. The amount depends on debt and income.",
+   "end": 213.83
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 215.33,
+   "orig_lang": "en",
+   "orig_text": "I have children and can get a supplementary grant, right? That helps financially.",
+   "answer_start": 227.25,
+   "answer_lang": "sv",
+   "answer_text": "Jag har barn och kan få tilläggsbidrag, eller hur? Det hjälper ekonomin.",
+   "end": 234.57
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 236.07,
+   "orig_lang": "sv",
+   "orig_text": "Tilläggsbidrag ges för barn under 18 år när du studerar med studiemedel. Ansök samtidigt.",
+   "answer_start": 252.1,
+   "answer_lang": "en",
+   "answer_text": "When studying with student finance, there's a supplementary grant for children under 18. Apply at the same time.",
+   "end": 260.71
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 262.21,
+   "orig_lang": "en",
+   "orig_text": "If I fall ill during studies, do I notify CSN and the Social Insurance Agency?",
+   "answer_start": 273.99,
+   "answer_lang": "sv",
+   "answer_text": "Om jag blir sjuk under studierna, ska jag anmäla till CSN och Försäkringskassan?",
+   "end": 280.48
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 281.98,
+   "orig_lang": "sv",
+   "orig_text": "Ja, sjukanmälan skyddar studiemedel och kan ge avskrivning av lån för sjukperioden.",
+   "answer_start": 294.57,
+   "answer_lang": "en",
+   "answer_text": "Yes, reporting sick leave protects student finance and can write off loans for the sick period.",
+   "end": 301.12
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 302.62,
+   "orig_lang": "en",
+   "orig_text": "Applications are made on CSN My Pages with BankID. The school reports study pace.",
+   "answer_start": 316.36,
+   "answer_lang": "sv",
+   "answer_text": "Ansökan görs på CSN Mina sidor med BankID. Skolan rapporterar studietakt.",
+   "end": 324.91
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 326.41,
+   "orig_lang": "sv",
+   "orig_text": "Beslut inom fyra veckor. Utbetalning månadsvis i förskott om du lämnar studieförsäkran.",
+   "answer_start": 342.19,
+   "answer_lang": "en",
+   "answer_text": "A decision comes within four weeks. Payment is monthly in advance after submitting the study assurance.",
+   "end": 350.28
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 351.78,
+   "orig_lang": "en",
+   "orig_text": "Thank you. With student finance I can study without working too much.",
+   "answer_start": 362.99,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Med studiemedel kan jag studera utan att arbeta för mycket.",
+   "end": 369.34
+  }
+ ],
+ "duration": 371.56
+}

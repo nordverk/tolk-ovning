@@ -1,0 +1,282 @@
+{
+ "title": "校园霸凌处理 (Mobbning – kränkande behandling)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Ni har anmält att er dotter utsätts för mobbning. Rektor ska skyndsamt utreda kränkande behandling.",
+   "en": "You've reported that your daughter is being bullied. The headteacher should promptly investigate abusive treatment."
+  },
+  {
+   "speaker": "client",
+   "sv": "Klasskamrater kallar henne rasistiska namn, fryser ut henne och sprider bilder i sociala medier.",
+   "en": "Classmates call her racist names, exclude her, and spread pictures on social media."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är oacceptabelt och kan vara diskriminering. Skolan dokumenterar, pratar med inblandade och vidtar åtgärder.",
+   "en": "That's unacceptable and may constitute discrimination. The school documents, talks to those involved and takes measures."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hon gråter varje kväll och vill byta skola. Hon är bara elva år.",
+   "en": "She cries every night and wants to change schools. She's only eleven."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Trygghetsteamet gör en kartläggning på raster och i klassrum. Vuxennärvaron ökas där det händer.",
+   "en": "The safety team will map break times and classroom situations. Adult supervision is increased where incidents happen."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bilderna togs i omklädningsrummet. Det känns som ett brott. Ska vi polisanmäla?",
+   "en": "The photos were taken in the changing room. It feels like a crime. Should we report it to the police?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vid misstanke om brott kan ni polisanmäla. Skolan samarbetar med polisen och stöttar er i kontakten.",
+   "en": "If a crime is suspected, you can report it. The school cooperates with the police and supports you in making contact."
+  },
+  {
+   "speaker": "client",
+   "sv": "Läraren sa först att det var vanlig lek. Därför tappade vi förtroendet.",
+   "en": "The teacher initially said it was normal play. That's why we've lost trust."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag beklagar det bemötandet. Nu ansvarar rektor och ni får skriftlig återkoppling varje vecka.",
+   "en": "I apologise for that response. Now the headteacher is responsible, and you'll receive written feedback every week."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan hon få stöd av kurator och slippa idrott med den klassen ett tag?",
+   "en": "Can she get counsellor support and temporarily not do PE with that class?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kuratorssamtal erbjuds direkt. Schemaändringar görs så hon känner sig trygg utan att straffas.",
+   "en": "Counsellor sessions are offered immediately. The timetable is adapted so she feels safe, not punished."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om skolan inte får stopp på det, vart vänder vi oss då?",
+   "en": "If the school can't stop it, where do we turn?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ni kan anmäla till Skolinspektionen och Barn- och elevombudet. Diskrimineringsombudsmannen prövar diskriminering.",
+   "en": "You can report to the Schools Inspectorate and the Child and School Student Representative. The Equality Ombudsman examines discrimination."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi vill att de andra föräldrarna informeras, men utan att peka ut vår dotter mer.",
+   "en": "We want other parents informed, but without pointing further at our daughter."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Klassen arbetar med värdegrund och nätetikett generellt. Enskilda samtal sker med berörda familjer.",
+   "en": "The whole class will work on values and online etiquette. Separate talks are held with the families involved."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack för att ni tar det på allvar nu. Hon ska våga gå till skolan igen.",
+   "en": "Thank you for taking it seriously now. She should dare to go to school again."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ni har anmält att er dotter utsätts för mobbning. Rektor ska skyndsamt utreda kränkande behandling.",
+   "answer_start": 15.96,
+   "answer_lang": "en",
+   "answer_text": "You've reported that your daughter is being bullied. The headteacher should promptly investigate abusive treatment.",
+   "end": 23.54
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 25.04,
+   "orig_lang": "en",
+   "orig_text": "Classmates call her racist names, exclude her, and spread pictures on social media.",
+   "answer_start": 36.91,
+   "answer_lang": "sv",
+   "answer_text": "Klasskamrater kallar henne rasistiska namn, fryser ut henne och sprider bilder i sociala medier.",
+   "end": 44.3
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 45.8,
+   "orig_lang": "sv",
+   "orig_text": "Det är oacceptabelt och kan vara diskriminering. Skolan dokumenterar, pratar med inblandade och vidtar åtgärder.",
+   "answer_start": 64.22,
+   "answer_lang": "en",
+   "answer_text": "That's unacceptable and may constitute discrimination. The school documents, talks to those involved and takes measures.",
+   "end": 72.83
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 74.33,
+   "orig_lang": "en",
+   "orig_text": "She cries every night and wants to change schools. She's only eleven.",
+   "answer_start": 85.36,
+   "answer_lang": "sv",
+   "answer_text": "Hon gråter varje kväll och vill byta skola. Hon är bara elva år.",
+   "end": 92.3
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 93.8,
+   "orig_lang": "sv",
+   "orig_text": "Trygghetsteamet gör en kartläggning på raster och i klassrum. Vuxennärvaron ökas där det händer.",
+   "answer_start": 109.72,
+   "answer_lang": "en",
+   "answer_text": "The safety team will map break times and classroom situations. Adult supervision is increased where incidents happen.",
+   "end": 118.36
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 119.86,
+   "orig_lang": "en",
+   "orig_text": "The photos were taken in the changing room. It feels like a crime. Should we report it to the police?",
+   "answer_start": 135.71,
+   "answer_lang": "sv",
+   "answer_text": "Bilderna togs i omklädningsrummet. Det känns som ett brott. Ska vi polisanmäla?",
+   "end": 145.0
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 146.5,
+   "orig_lang": "sv",
+   "orig_text": "Vid misstanke om brott kan ni polisanmäla. Skolan samarbetar med polisen och stöttar er i kontakten.",
+   "answer_start": 162.9,
+   "answer_lang": "en",
+   "answer_text": "If a crime is suspected, you can report it. The school cooperates with the police and supports you in making contact.",
+   "end": 171.27
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 172.77,
+   "orig_lang": "en",
+   "orig_text": "The teacher initially said it was normal play. That's why we've lost trust.",
+   "answer_start": 184.22,
+   "answer_lang": "sv",
+   "answer_text": "Läraren sa först att det var vanlig lek. Därför tappade vi förtroendet.",
+   "end": 191.31
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 192.81,
+   "orig_lang": "sv",
+   "orig_text": "Jag beklagar det bemötandet. Nu ansvarar rektor och ni får skriftlig återkoppling varje vecka.",
+   "answer_start": 208.77,
+   "answer_lang": "en",
+   "answer_text": "I apologise for that response. Now the headteacher is responsible, and you'll receive written feedback every week.",
+   "end": 216.91
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 218.41,
+   "orig_lang": "en",
+   "orig_text": "Can she get counsellor support and temporarily not do PE with that class?",
+   "answer_start": 228.08,
+   "answer_lang": "sv",
+   "answer_text": "Kan hon få stöd av kurator och slippa idrott med den klassen ett tag?",
+   "end": 233.29
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 234.79,
+   "orig_lang": "sv",
+   "orig_text": "Kuratorssamtal erbjuds direkt. Schemaändringar görs så hon känner sig trygg utan att straffas.",
+   "answer_start": 251.47,
+   "answer_lang": "en",
+   "answer_text": "Counsellor sessions are offered immediately. The timetable is adapted so she feels safe, not punished.",
+   "end": 259.29
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 260.79,
+   "orig_lang": "en",
+   "orig_text": "If the school can't stop it, where do we turn?",
+   "answer_start": 267.89,
+   "answer_lang": "sv",
+   "answer_text": "Om skolan inte får stopp på det, vart vänder vi oss då?",
+   "end": 272.55
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 274.05,
+   "orig_lang": "sv",
+   "orig_text": "Ni kan anmäla till Skolinspektionen och Barn- och elevombudet. Diskrimineringsombudsmannen prövar diskriminering.",
+   "answer_start": 292.08,
+   "answer_lang": "en",
+   "answer_text": "You can report to the Schools Inspectorate and the Child and School Student Representative. The Equality Ombudsman examines discrimination.",
+   "end": 301.51
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 303.01,
+   "orig_lang": "en",
+   "orig_text": "We want other parents informed, but without pointing further at our daughter.",
+   "answer_start": 313.01,
+   "answer_lang": "sv",
+   "answer_text": "Vi vill att de andra föräldrarna informeras, men utan att peka ut vår dotter mer.",
+   "end": 319.49
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 320.99,
+   "orig_lang": "sv",
+   "orig_text": "Klassen arbetar med värdegrund och nätetikett generellt. Enskilda samtal sker med berörda familjer.",
+   "answer_start": 337.53,
+   "answer_lang": "en",
+   "answer_text": "The whole class will work on values and online etiquette. Separate talks are held with the families involved.",
+   "end": 345.02
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 346.52,
+   "orig_lang": "en",
+   "orig_text": "Thank you for taking it seriously now. She should dare to go to school again.",
+   "answer_start": 357.83,
+   "answer_lang": "sv",
+   "answer_text": "Tack för att ni tar det på allvar nu. Hon ska våga gå till skolan igen.",
+   "end": 364.19
+  }
+ ],
+ "duration": 366.43
+}

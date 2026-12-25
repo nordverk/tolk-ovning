@@ -1,0 +1,282 @@
+{
+ "title": "LSS决定申诉 (Överklagande LSS)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Kommunen avslog din ansökan om daglig verksamhet med motiveringen att du kan arbeta på öppna arbetsmarknaden.",
+   "en": "The municipality refused your application for daily activities, on the grounds that you can work in the open labour market."
+  },
+  {
+   "speaker": "client",
+   "sv": "Men jag har försökt praktik tre gånger och blivit sjukskriven varje gång. Jag har autism och utmattning.",
+   "en": "But I've tried three placements and went on sick leave every time. I have autism and exhaustion."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Överklagandet ska skickas till kommunen inom tre veckor. Kommunen prövar om beslutet ska ändras och skickar sedan till förvaltningsrätten.",
+   "en": "The appeal should be sent to the municipality within three weeks. The municipality examines whether to change the decision, then forwards it to the administrative court."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad ska jag skriva? Jag är dålig på formella brev och blir stressad.",
+   "en": "What should I write? I'm not good at formal letters and get anxious."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Beskriv diagnos, funktionsnedsättning, tidigare praktikförsök och varför daglig verksamhet behövs för struktur och delaktighet.",
+   "en": "Describe the diagnosis, functional impairment, previous placement attempts, and why daily activities are needed for structure and participation."
+  },
+  {
+   "speaker": "client",
+   "sv": "Läkaren och psykologen stödjer ansökan. Deras intyg var med, men kommunen struntade i dem.",
+   "en": "The doctor and psychologist support the application. Their certificates were attached, but the municipality ignored them."
+  },
+  {
+   "speaker": "soc",
+   "sv": "I överklagandet yrkar vi att rätten upphäver beslutet och beviljar insatsen, alternativt återförvisar ärendet.",
+   "en": "In the appeal we ask the court to revoke the decision and grant the service, or send the case back for reconsideration."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kostar det att överklaga? Behöver jag advokat i förvaltningsrätten?",
+   "en": "Does appealing cost anything? Do I need a lawyer at the administrative court?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Överklagande är kostnadsfritt. Du kan föra din talan själv eller med ombud; rättshjälp prövas vid behov.",
+   "en": "Appealing is free. You can present your case yourself or through a representative; legal aid is examined if needed."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång tid tar det i domstolen? Jag sitter hemma isolerad under tiden.",
+   "en": "How long does the court take? Meanwhile I'm isolated at home."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Handläggningen kan ta sex till tolv månader. Under tiden kan vi söka boendestöd och sysselsättning enligt SoL.",
+   "en": "Processing can take six to twelve months. In the meantime we can apply for SoL housing support and activities."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag begära inhibition så jag får börja direkt?",
+   "en": "Can I request a stay of enforcement to start immediately?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Inhibition gäller verkställighet av beslut; vid avslag på förmån är det svårt, men rätten kan pröva interimistiskt beslut.",
+   "en": "A stay of enforcement concerns execution of decisions; it's harder when a benefit is refused, but the court can examine an interim decision."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min gode man hjälper mig skriva. Ska vi bifoga praktikintygen från Arbetsförmedlingen?",
+   "en": "My guardian helps me write. Should we attach placement certificates from the employment service?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, alla handlingar som visar arbetsförmågans begränsning är viktiga. Skicka kopior och behåll originalen.",
+   "en": "Yes, all documents showing limited work capacity are important. Send copies and keep the originals."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag vill ha en meningsfull vardag, inte sitta hemma och må sämre.",
+   "en": "Thank you. I want a meaningful everyday life, not sitting at home getting worse."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen avslog din ansökan om daglig verksamhet med motiveringen att du kan arbeta på öppna arbetsmarknaden.",
+   "answer_start": 15.12,
+   "answer_lang": "en",
+   "answer_text": "The municipality refused your application for daily activities, on the grounds that you can work in the open labour market.",
+   "end": 23.11
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 24.61,
+   "orig_lang": "en",
+   "orig_text": "But I've tried three placements and went on sick leave every time. I have autism and exhaustion.",
+   "answer_start": 38.12,
+   "answer_lang": "sv",
+   "answer_text": "Men jag har försökt praktik tre gånger och blivit sjukskriven varje gång. Jag har autism och utmattning.",
+   "end": 47.05
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 48.55,
+   "orig_lang": "sv",
+   "orig_text": "Överklagandet ska skickas till kommunen inom tre veckor. Kommunen prövar om beslutet ska ändras och skickar sedan till förvaltningsrätten.",
+   "answer_start": 68.22,
+   "answer_lang": "en",
+   "answer_text": "The appeal should be sent to the municipality within three weeks. The municipality examines whether to change the decision, then forwards it to the administrative court.",
+   "end": 79.31
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 80.81,
+   "orig_lang": "en",
+   "orig_text": "What should I write? I'm not good at formal letters and get anxious.",
+   "answer_start": 91.37,
+   "answer_lang": "sv",
+   "answer_text": "Vad ska jag skriva? Jag är dålig på formella brev och blir stressad.",
+   "end": 98.0
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 99.5,
+   "orig_lang": "sv",
+   "orig_text": "Beskriv diagnos, funktionsnedsättning, tidigare praktikförsök och varför daglig verksamhet behövs för struktur och delaktighet.",
+   "answer_start": 117.67,
+   "answer_lang": "en",
+   "answer_text": "Describe the diagnosis, functional impairment, previous placement attempts, and why daily activities are needed for structure and participation.",
+   "end": 127.39
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 128.89,
+   "orig_lang": "en",
+   "orig_text": "The doctor and psychologist support the application. Their certificates were attached, but the municipality ignored them.",
+   "answer_start": 144.08,
+   "answer_lang": "sv",
+   "answer_text": "Läkaren och psykologen stödjer ansökan. Deras intyg var med, men kommunen struntade i dem.",
+   "end": 153.33
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 154.83,
+   "orig_lang": "sv",
+   "orig_text": "I överklagandet yrkar vi att rätten upphäver beslutet och beviljar insatsen, alternativt återförvisar ärendet.",
+   "answer_start": 170.7,
+   "answer_lang": "en",
+   "answer_text": "In the appeal we ask the court to revoke the decision and grant the service, or send the case back for reconsideration.",
+   "end": 178.35
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 179.85,
+   "orig_lang": "en",
+   "orig_text": "Does appealing cost anything? Do I need a lawyer at the administrative court?",
+   "answer_start": 190.78,
+   "answer_lang": "sv",
+   "answer_text": "Kostar det att överklaga? Behöver jag advokat i förvaltningsrätten?",
+   "end": 197.88
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 199.38,
+   "orig_lang": "sv",
+   "orig_text": "Överklagande är kostnadsfritt. Du kan föra din talan själv eller med ombud; rättshjälp prövas vid behov.",
+   "answer_start": 216.37,
+   "answer_lang": "en",
+   "answer_text": "Appealing is free. You can present your case yourself or through a representative; legal aid is examined if needed.",
+   "end": 224.62
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 226.12,
+   "orig_lang": "en",
+   "orig_text": "How long does the court take? Meanwhile I'm isolated at home.",
+   "answer_start": 236.26,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid tar det i domstolen? Jag sitter hemma isolerad under tiden.",
+   "end": 243.42
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 244.92,
+   "orig_lang": "sv",
+   "orig_text": "Handläggningen kan ta sex till tolv månader. Under tiden kan vi söka boendestöd och sysselsättning enligt SoL.",
+   "answer_start": 262.47,
+   "answer_lang": "en",
+   "answer_text": "Processing can take six to twelve months. In the meantime we can apply for SoL housing support and activities.",
+   "end": 270.56
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 272.06,
+   "orig_lang": "en",
+   "orig_text": "Can I request a stay of enforcement to start immediately?",
+   "answer_start": 279.86,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag begära inhibition så jag får börja direkt?",
+   "end": 284.08
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 285.58,
+   "orig_lang": "sv",
+   "orig_text": "Inhibition gäller verkställighet av beslut; vid avslag på förmån är det svårt, men rätten kan pröva interimistiskt beslut.",
+   "answer_start": 302.88,
+   "answer_lang": "en",
+   "answer_text": "A stay of enforcement concerns execution of decisions; it's harder when a benefit is refused, but the court can examine an interim decision.",
+   "end": 312.31
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 313.81,
+   "orig_lang": "en",
+   "orig_text": "My guardian helps me write. Should we attach placement certificates from the employment service?",
+   "answer_start": 327.18,
+   "answer_lang": "sv",
+   "answer_text": "Min gode man hjälper mig skriva. Ska vi bifoga praktikintygen från Arbetsförmedlingen?",
+   "end": 335.3
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 336.8,
+   "orig_lang": "sv",
+   "orig_text": "Ja, alla handlingar som visar arbetsförmågans begränsning är viktiga. Skicka kopior och behåll originalen.",
+   "answer_start": 354.82,
+   "answer_lang": "en",
+   "answer_text": "Yes, all documents showing limited work capacity are important. Send copies and keep the originals.",
+   "end": 362.79
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 364.29,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I want a meaningful everyday life, not sitting at home getting worse.",
+   "answer_start": 376.49,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag vill ha en meningsfull vardag, inte sitta hemma och må sämre.",
+   "end": 383.19
+  }
+ ],
+ "duration": 385.42
+}

@@ -1,0 +1,214 @@
+{
+ "title": "通用01 问候与自我介绍 (Hälsning och presentation)",
+ "lang": "en",
+ "priority": -100,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Hej och välkommen! Jag heter Anna Lindberg och arbetar som handläggare här. Tolken är med oss under hela samtalet.",
+   "en": "Hello and welcome! My name is Anna Lindberg and I work as a case officer here. The interpreter will be with us throughout the conversation."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hej, tack så mycket. Jag heter Li Wei. Det är första gången jag är här, så jag är lite nervös.",
+   "en": "Hello, thank you very much. My name is Li Wei. This is my first time here, so I'm a little nervous."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är helt förståeligt. Vi har bokat en timme, och syftet i dag är att gå igenom din situation och nästa steg.",
+   "en": "That's completely understandable. We've booked an hour, and the purpose today is to go through your situation and the next steps."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ska jag visa min legitimation först? Jag har också tagit med de papper som stod i kallelsen.",
+   "en": "Should I show my ID first? I've also brought the papers mentioned in the appointment letter."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, tack. Lägg gärna legitimationen och handlingarna här på bordet, så tittar vi på dem tillsammans.",
+   "en": "Yes, thank you. Please put your ID and the documents here on the table, and we'll look at them together."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ursäkta, hur uttalas ditt efternamn? Jag vill gärna säga det rätt.",
+   "en": "Excuse me, how is your surname pronounced? I'd like to say it correctly."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Lindberg, med betoning på första stavelsen. Och jag ska försöka uttala ditt namn rätt också.",
+   "en": "Lindberg, with the stress on the first syllable. And I'll try to pronounce your name correctly too."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Om jag inte förstår något under samtalet, får jag avbryta och fråga då?",
+   "en": "Thank you. If there's something I don't understand during the conversation, may I interrupt and ask?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Självklart. Det är viktigt att du förstår allt innan vi går vidare eller fattar några beslut.",
+   "en": "Of course. It's important that you understand everything before we move on or make any decisions."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bra. Jag har skrivit ner några frågor som jag hoppas vi hinner ta upp i dag.",
+   "en": "Good. I've written down a few questions that I hope we'll have time to go through today."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det låter bra. Vi börjar med det viktigaste, och i slutet kontrollerar vi att alla dina frågor har fått svar.",
+   "en": "That sounds good. We'll start with the most important things, and at the end we'll check that all your questions have been answered."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej, då är jag redo. Tack för att ni bokade en tolk som talar mitt språk.",
+   "en": "Okay, then I'm ready. Thank you for booking an interpreter who speaks my language."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej och välkommen! Jag heter Anna Lindberg och arbetar som handläggare här. Tolken är med oss under hela samtalet.",
+   "answer_start": 20.03,
+   "answer_lang": "en",
+   "answer_text": "Hello and welcome! My name is Anna Lindberg and I work as a case officer here. The interpreter will be with us throughout the conversation.",
+   "end": 30.28
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 31.78,
+   "orig_lang": "en",
+   "orig_text": "Hello, thank you very much. My name is Li Wei. This is my first time here, so I'm a little nervous.",
+   "answer_start": 48.94,
+   "answer_lang": "sv",
+   "answer_text": "Hej, tack så mycket. Jag heter Li Wei. Det är första gången jag är här, så jag är lite nervös.",
+   "end": 58.35
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 59.85,
+   "orig_lang": "sv",
+   "orig_text": "Det är helt förståeligt. Vi har bokat en timme, och syftet i dag är att gå igenom din situation och nästa steg.",
+   "answer_start": 76.9,
+   "answer_lang": "en",
+   "answer_text": "That's completely understandable. We've booked an hour, and the purpose today is to go through your situation and the next steps.",
+   "end": 85.76
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 87.26,
+   "orig_lang": "en",
+   "orig_text": "Should I show my ID first? I've also brought the papers mentioned in the appointment letter.",
+   "answer_start": 99.88,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag visa min legitimation först? Jag har också tagit med de papper som stod i kallelsen.",
+   "end": 107.71
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 109.21,
+   "orig_lang": "sv",
+   "orig_text": "Ja, tack. Lägg gärna legitimationen och handlingarna här på bordet, så tittar vi på dem tillsammans.",
+   "answer_start": 125.32,
+   "answer_lang": "en",
+   "answer_text": "Yes, thank you. Please put your ID and the documents here on the table, and we'll look at them together.",
+   "end": 133.0
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 134.5,
+   "orig_lang": "en",
+   "orig_text": "Excuse me, how is your surname pronounced? I'd like to say it correctly.",
+   "answer_start": 146.56,
+   "answer_lang": "sv",
+   "answer_text": "Ursäkta, hur uttalas ditt efternamn? Jag vill gärna säga det rätt.",
+   "end": 153.66
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 155.16,
+   "orig_lang": "sv",
+   "orig_text": "Lindberg, med betoning på första stavelsen. Och jag ska försöka uttala ditt namn rätt också.",
+   "answer_start": 170.77,
+   "answer_lang": "en",
+   "answer_text": "Lindberg, with the stress on the first syllable. And I'll try to pronounce your name correctly too.",
+   "end": 178.14
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 179.64,
+   "orig_lang": "en",
+   "orig_text": "Thank you. If there's something I don't understand during the conversation, may I interrupt and ask?",
+   "answer_start": 193.1,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Om jag inte förstår något under samtalet, får jag avbryta och fråga då?",
+   "end": 200.26
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 201.76,
+   "orig_lang": "sv",
+   "orig_text": "Självklart. Det är viktigt att du förstår allt innan vi går vidare eller fattar några beslut.",
+   "answer_start": 216.37,
+   "answer_lang": "en",
+   "answer_text": "Of course. It's important that you understand everything before we move on or make any decisions.",
+   "end": 223.42
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 224.92,
+   "orig_lang": "en",
+   "orig_text": "Good. I've written down a few questions that I hope we'll have time to go through today.",
+   "answer_start": 236.79,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Jag har skrivit ner några frågor som jag hoppas vi hinner ta upp i dag.",
+   "end": 242.77
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 244.27,
+   "orig_lang": "sv",
+   "orig_text": "Det låter bra. Vi börjar med det viktigaste, och i slutet kontrollerar vi att alla dina frågor har fått svar.",
+   "answer_start": 261.18,
+   "answer_lang": "en",
+   "answer_text": "That sounds good. We'll start with the most important things, and at the end we'll check that all your questions have been answered.",
+   "end": 269.6
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 271.1,
+   "orig_lang": "en",
+   "orig_text": "Okay, then I'm ready. Thank you for booking an interpreter who speaks my language.",
+   "answer_start": 283.53,
+   "answer_lang": "sv",
+   "answer_text": "Okej, då är jag redo. Tack för att ni bokade en tolk som talar mitt språk.",
+   "end": 290.78
+  }
+ ],
+ "duration": 292.84
+}

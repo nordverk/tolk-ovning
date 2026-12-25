@@ -1,0 +1,282 @@
+{
+ "title": "个人助理申请 (Personlig assistans)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du ansöker om personlig assistans. Vi går igenom dina grundläggande behov: hygien, måltider, påklädning och kommunikation.",
+   "en": "You've applied for personal assistance. We'll map your basic needs: hygiene, eating, dressing and communication."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har muskelsjukdom och sitter i elrullstol. Jag behöver hjälp med allt utom att äta med specialbestick.",
+   "en": "I have a muscle disease and use a powered wheelchair. I need help with everything except eating with special cutlery."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Om grundläggande behov överstiger 20 timmar i veckan ansöker du om assistansersättning hos Försäkringskassan.",
+   "en": "If basic needs exceed 20 hours a week, you apply to the Social Insurance Agency for assistance compensation."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kommunen sa att jag behöver 35 timmar grundläggande och 20 timmar övriga behov. Stämmer det?",
+   "en": "The municipality says I need 35 hours of basic needs and 20 hours of other needs. Is that right?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det prövar Försäkringskassan i sin utredning, ofta med hembesök och medicinskt underlag.",
+   "en": "The Social Insurance Agency examines it in an investigation, usually including a home visit and medical documentation."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill anställa mina egna assistenter via ett kooperativ. Får jag välja vem som kommer?",
+   "en": "I want to employ my own assistants through a cooperative. Can I choose who comes?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, självbestämmande är centralt. Du kan välja kommunen, ett företag eller kooperativ som anordnare.",
+   "en": "Yes, self-determination is central. You can choose the municipality, a company or a cooperative as organiser."
+  },
+  {
+   "speaker": "client",
+   "sv": "På natten behöver jag vändas var tredje timme för att undvika trycksår.",
+   "en": "At night I need turning every three hours to avoid pressure sores."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nattbehov bedöms särskilt: vaken assistans eller jour. Läkarintyg om trycksår och andning är viktigt.",
+   "en": "Night needs are assessed separately: waking assistant or on-call. A doctor's certificate about pressure sores and breathing is important."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag arbetar 50 procent på distans. Assistansen måste fungera även under arbetstid.",
+   "en": "I work remotely 50 per cent. Assistants must be present during working hours too."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Assistans kan beviljas för arbete, studier och fritid som övriga personliga behov, om grundbehoven är uppfyllda.",
+   "en": "If basic needs are met, assistance can be used for other personal needs such as work, studies and leisure."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om assistenten blir sjuk? Jag kan inte vara ensam.",
+   "en": "What if an assistant falls ill? I can't be alone."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Anordnaren ansvarar för vikarie. Kommunen har yttersta ansvaret om assistansen tillfälligt bryter samman.",
+   "en": "The organiser is responsible for substitutes. If assistance temporarily breaks down, the municipality has ultimate responsibility."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill leva som andra: träffa vänner, resa och bestämma över min dag.",
+   "en": "I want to live like others: meet friends, travel, decide my own day."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är precis lagens syfte: goda levnadsvillkor och full delaktighet i samhällslivet.",
+   "en": "That is exactly the purpose of the law: good living conditions and full participation in society."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag skickar läkarintygen i morgon och väntar på Försäkringskassans utredning.",
+   "en": "Thank you. I'll send the doctor's certificate tomorrow and wait for the Social Insurance Agency investigation."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du ansöker om personlig assistans. Vi går igenom dina grundläggande behov: hygien, måltider, påklädning och kommunikation.",
+   "answer_start": 21.01,
+   "answer_lang": "en",
+   "answer_text": "You've applied for personal assistance. We'll map your basic needs: hygiene, eating, dressing and communication.",
+   "end": 29.85
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 31.35,
+   "orig_lang": "en",
+   "orig_text": "I have a muscle disease and use a powered wheelchair. I need help with everything except eating with special cutlery.",
+   "answer_start": 45.89,
+   "answer_lang": "sv",
+   "answer_text": "Jag har muskelsjukdom och sitter i elrullstol. Jag behöver hjälp med allt utom att äta med specialbestick.",
+   "end": 55.15
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 56.65,
+   "orig_lang": "sv",
+   "orig_text": "Om grundläggande behov överstiger 20 timmar i veckan ansöker du om assistansersättning hos Försäkringskassan.",
+   "answer_start": 71.28,
+   "answer_lang": "en",
+   "answer_text": "If basic needs exceed 20 hours a week, you apply to the Social Insurance Agency for assistance compensation.",
+   "end": 79.13
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 80.63,
+   "orig_lang": "en",
+   "orig_text": "The municipality says I need 35 hours of basic needs and 20 hours of other needs. Is that right?",
+   "answer_start": 95.82,
+   "answer_lang": "sv",
+   "answer_text": "Kommunen sa att jag behöver 35 timmar grundläggande och 20 timmar övriga behov. Stämmer det?",
+   "end": 104.2
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 105.7,
+   "orig_lang": "sv",
+   "orig_text": "Det prövar Försäkringskassan i sin utredning, ofta med hembesök och medicinskt underlag.",
+   "answer_start": 118.72,
+   "answer_lang": "en",
+   "answer_text": "The Social Insurance Agency examines it in an investigation, usually including a home visit and medical documentation.",
+   "end": 126.83
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 128.33,
+   "orig_lang": "en",
+   "orig_text": "I want to employ my own assistants through a cooperative. Can I choose who comes?",
+   "answer_start": 140.2,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill anställa mina egna assistenter via ett kooperativ. Får jag välja vem som kommer?",
+   "end": 148.05
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 149.55,
+   "orig_lang": "sv",
+   "orig_text": "Ja, självbestämmande är centralt. Du kan välja kommunen, ett företag eller kooperativ som anordnare.",
+   "answer_start": 167.58,
+   "answer_lang": "en",
+   "answer_text": "Yes, self-determination is central. You can choose the municipality, a company or a cooperative as organiser.",
+   "end": 176.46
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 177.96,
+   "orig_lang": "en",
+   "orig_text": "At night I need turning every three hours to avoid pressure sores.",
+   "answer_start": 187.12,
+   "answer_lang": "sv",
+   "answer_text": "På natten behöver jag vändas var tredje timme för att undvika trycksår.",
+   "end": 192.43
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 193.93,
+   "orig_lang": "sv",
+   "orig_text": "Nattbehov bedöms särskilt: vaken assistans eller jour. Läkarintyg om trycksår och andning är viktigt.",
+   "answer_start": 211.63,
+   "answer_lang": "en",
+   "answer_text": "Night needs are assessed separately: waking assistant or on-call. A doctor's certificate about pressure sores and breathing is important.",
+   "end": 220.89
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 222.39,
+   "orig_lang": "en",
+   "orig_text": "I work remotely 50 per cent. Assistants must be present during working hours too.",
+   "answer_start": 232.9,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetar 50 procent på distans. Assistansen måste fungera även under arbetstid.",
+   "end": 241.57
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 243.07,
+   "orig_lang": "sv",
+   "orig_text": "Assistans kan beviljas för arbete, studier och fritid som övriga personliga behov, om grundbehoven är uppfyllda.",
+   "answer_start": 259.13,
+   "answer_lang": "en",
+   "answer_text": "If basic needs are met, assistance can be used for other personal needs such as work, studies and leisure.",
+   "end": 266.5
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 268.0,
+   "orig_lang": "en",
+   "orig_text": "What if an assistant falls ill? I can't be alone.",
+   "answer_start": 277.16,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om assistenten blir sjuk? Jag kan inte vara ensam.",
+   "end": 283.74
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 285.24,
+   "orig_lang": "sv",
+   "orig_text": "Anordnaren ansvarar för vikarie. Kommunen har yttersta ansvaret om assistansen tillfälligt bryter samman.",
+   "answer_start": 302.57,
+   "answer_lang": "en",
+   "answer_text": "The organiser is responsible for substitutes. If assistance temporarily breaks down, the municipality has ultimate responsibility.",
+   "end": 312.5
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 314.0,
+   "orig_lang": "en",
+   "orig_text": "I want to live like others: meet friends, travel, decide my own day.",
+   "answer_start": 324.37,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill leva som andra: träffa vänner, resa och bestämma över min dag.",
+   "end": 330.51
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 332.01,
+   "orig_lang": "sv",
+   "orig_text": "Det är precis lagens syfte: goda levnadsvillkor och full delaktighet i samhällslivet.",
+   "answer_start": 345.24,
+   "answer_lang": "en",
+   "answer_text": "That is exactly the purpose of the law: good living conditions and full participation in society.",
+   "end": 352.17
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 353.67,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I'll send the doctor's certificate tomorrow and wait for the Social Insurance Agency investigation.",
+   "answer_start": 367.88,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag skickar läkarintygen i morgon och väntar på Försäkringskassans utredning.",
+   "end": 375.45
+  }
+ ],
+ "duration": 377.7
+}

@@ -1,0 +1,282 @@
+{
+ "title": "家庭咨询 (Familjerådgivning)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkomna till familjerådgivningen. Samtalen är frivilliga och vi har förstärkt sekretess, inga journaler förs.",
+   "en": "Welcome to family counselling. Sessions are voluntary, we have strengthened confidentiality, and no records are kept."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi bråkar om pengar, barnuppfostran och svärföräldrarna. Vi pratar knappt längre.",
+   "en": "We argue about money, parenting and in-laws. We hardly talk to each other any more."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Berätta var och en vad ni önskar förändra. Vi avbryter inte varandra och tolken översätter allt.",
+   "en": "Please each say what you'd like to change. We don't interrupt each other, and the interpreter translates everything."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han arbetar alltid och hjälper aldrig hemma. Jag känner mig ensam med barnen.",
+   "en": "He always works and never helps with housework. I feel lonely with the children."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hur ser arbetsfördelningen ut en vanlig vecka, och vad skulle kännas rättvist för båda?",
+   "en": "How is an ordinary week divided, and what would be fair to both of you?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag tar övertid för att betala lånet. Hemma får jag bara kritik, aldrig uppskattning.",
+   "en": "I work overtime to repay loans. At home I only get criticism, never appreciation."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ni beskriver samma mönster: kritik, försvar och tystnad. Vi övar på att uttrycka behov utan anklagelser.",
+   "en": "You describe the same pattern: criticism, defence and silence. We'll practise expressing needs without blame."
+  },
+  {
+   "speaker": "client",
+   "sv": "I vår kultur ska man inte skiljas. Mina föräldrar skulle skämmas. Men jag är olycklig.",
+   "en": "In our culture you shouldn't divorce. My parents would be ashamed. But I'm not happy."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Familjerådgivning kan handla om att reparera relationen eller att separera på ett bra sätt för barnen.",
+   "en": "Family counselling can be about repairing the relationship, or separating in a way that's good for the children."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnen hör våra bråk på natten. Det är det värsta. Vi måste sluta skrika.",
+   "en": "The children hear us arguing at night. That's the worst. We must stop shouting."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi gör en plan för paus vid konflikt: stoppord, gå till varsitt rum, återuppta samtalet nästa dag.",
+   "en": "We'll make a conflict pause plan: a stop word, go to separate rooms, talk again the next day."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Finns det våld eller hot i relationen? Jag måste fråga för säkerheten.",
+   "en": "Is there violence or threats in the relationship? I have to ask for safety."
+  },
+  {
+   "speaker": "client",
+   "sv": "Nej, inget våld. Men han slår i dörrar och jag gråter mycket.",
+   "en": "No violence. But he slams doors, and I cry a lot."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi träffas fem gånger till att börja med, varannan vecka. Avgift 200 kronor per samtal, kan reduceras.",
+   "en": "We'll meet five times first, every two weeks. Each session is 200 kronor, with reductions possible."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi provar. Hemläxa: prata tjugo minuter utan telefon varje kväll.",
+   "en": "We'll try. Homework: talk for twenty minutes every evening without phones."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra. Nästa samtal om två veckor följer vi upp hur hemläxan och pausplanen fungerat.",
+   "en": "Good. At the next session in two weeks we'll follow up the homework and how the pause plan worked."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkomna till familjerådgivningen. Samtalen är frivilliga och vi har förstärkt sekretess, inga journaler förs.",
+   "answer_start": 17.46,
+   "answer_lang": "en",
+   "answer_text": "Welcome to family counselling. Sessions are voluntary, we have strengthened confidentiality, and no records are kept.",
+   "end": 26.43
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 27.93,
+   "orig_lang": "en",
+   "orig_text": "We argue about money, parenting and in-laws. We hardly talk to each other any more.",
+   "answer_start": 41.16,
+   "answer_lang": "sv",
+   "answer_text": "Vi bråkar om pengar, barnuppfostran och svärföräldrarna. Vi pratar knappt längre.",
+   "end": 49.45
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 50.95,
+   "orig_lang": "sv",
+   "orig_text": "Berätta var och en vad ni önskar förändra. Vi avbryter inte varandra och tolken översätter allt.",
+   "answer_start": 67.1,
+   "answer_lang": "en",
+   "answer_text": "Please each say what you'd like to change. We don't interrupt each other, and the interpreter translates everything.",
+   "end": 75.23
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 76.73,
+   "orig_lang": "en",
+   "orig_text": "He always works and never helps with housework. I feel lonely with the children.",
+   "answer_start": 88.79,
+   "answer_lang": "sv",
+   "answer_text": "Han arbetar alltid och hjälper aldrig hemma. Jag känner mig ensam med barnen.",
+   "end": 96.23
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 97.73,
+   "orig_lang": "sv",
+   "orig_text": "Hur ser arbetsfördelningen ut en vanlig vecka, och vad skulle kännas rättvist för båda?",
+   "answer_start": 110.01,
+   "answer_lang": "en",
+   "answer_text": "How is an ordinary week divided, and what would be fair to both of you?",
+   "end": 114.96
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 116.46,
+   "orig_lang": "en",
+   "orig_text": "I work overtime to repay loans. At home I only get criticism, never appreciation.",
+   "answer_start": 129.92,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar övertid för att betala lånet. Hemma får jag bara kritik, aldrig uppskattning.",
+   "end": 138.01
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 139.51,
+   "orig_lang": "sv",
+   "orig_text": "Ni beskriver samma mönster: kritik, försvar och tystnad. Vi övar på att uttrycka behov utan anklagelser.",
+   "answer_start": 158.25,
+   "answer_lang": "en",
+   "answer_text": "You describe the same pattern: criticism, defence and silence. We'll practise expressing needs without blame.",
+   "end": 166.96
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 168.46,
+   "orig_lang": "en",
+   "orig_text": "In our culture you shouldn't divorce. My parents would be ashamed. But I'm not happy.",
+   "answer_start": 182.48,
+   "answer_lang": "sv",
+   "answer_text": "I vår kultur ska man inte skiljas. Mina föräldrar skulle skämmas. Men jag är olycklig.",
+   "end": 191.99
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 193.49,
+   "orig_lang": "sv",
+   "orig_text": "Familjerådgivning kan handla om att reparera relationen eller att separera på ett bra sätt för barnen.",
+   "answer_start": 206.79,
+   "answer_lang": "en",
+   "answer_text": "Family counselling can be about repairing the relationship, or separating in a way that's good for the children.",
+   "end": 213.65
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 215.15,
+   "orig_lang": "en",
+   "orig_text": "The children hear us arguing at night. That's the worst. We must stop shouting.",
+   "answer_start": 229.03,
+   "answer_lang": "sv",
+   "answer_text": "Barnen hör våra bråk på natten. Det är det värsta. Vi måste sluta skrika.",
+   "end": 237.24
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 238.74,
+   "orig_lang": "sv",
+   "orig_text": "Vi gör en plan för paus vid konflikt: stoppord, gå till varsitt rum, återuppta samtalet nästa dag.",
+   "answer_start": 253.69,
+   "answer_lang": "en",
+   "answer_text": "We'll make a conflict pause plan: a stop word, go to separate rooms, talk again the next day.",
+   "end": 260.77
+  },
+  {
+   "turn": 12,
+   "speaker": "soc",
+   "direction": "en->sv",
+   "start": 262.27,
+   "orig_lang": "en",
+   "orig_text": "Is there violence or threats in the relationship? I have to ask for safety.",
+   "answer_start": 274.09,
+   "answer_lang": "sv",
+   "answer_text": "Finns det våld eller hot i relationen? Jag måste fråga för säkerheten.",
+   "end": 280.75
+  },
+  {
+   "turn": 13,
+   "speaker": "client",
+   "direction": "sv->en",
+   "start": 282.25,
+   "orig_lang": "sv",
+   "orig_text": "Nej, inget våld. Men han slår i dörrar och jag gråter mycket.",
+   "answer_start": 295.93,
+   "answer_lang": "en",
+   "answer_text": "No violence. But he slams doors, and I cry a lot.",
+   "end": 301.16
+  },
+  {
+   "turn": 14,
+   "speaker": "soc",
+   "direction": "en->sv",
+   "start": 302.66,
+   "orig_lang": "en",
+   "orig_text": "We'll meet five times first, every two weeks. Each session is 200 kronor, with reductions possible.",
+   "answer_start": 319.63,
+   "answer_lang": "sv",
+   "answer_text": "Vi träffas fem gånger till att börja med, varannan vecka. Avgift 200 kronor per samtal, kan reduceras.",
+   "end": 328.95
+  },
+  {
+   "turn": 15,
+   "speaker": "client",
+   "direction": "sv->en",
+   "start": 330.45,
+   "orig_lang": "sv",
+   "orig_text": "Vi provar. Hemläxa: prata tjugo minuter utan telefon varje kväll.",
+   "answer_start": 345.57,
+   "answer_lang": "en",
+   "answer_text": "We'll try. Homework: talk for twenty minutes every evening without phones.",
+   "end": 351.52
+  },
+  {
+   "turn": 16,
+   "speaker": "soc",
+   "direction": "en->sv",
+   "start": 353.02,
+   "orig_lang": "en",
+   "orig_text": "Good. At the next session in two weeks we'll follow up the homework and how the pause plan worked.",
+   "answer_start": 367.09,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Nästa samtal om två veckor följer vi upp hur hemläxan och pausplanen fungerat.",
+   "end": 374.34
+  }
+ ],
+ "duration": 376.58
+}

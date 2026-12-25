@@ -1,0 +1,282 @@
+{
+ "title": "暴力后住房安置 (Efter våld – bostad)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har bott på skyddat boende i fyra månader. Nu planerar vi eget boende med säkerhet.",
+   "en": "You've lived in protected housing for four months. Now we'll plan your own home with safety."
+  },
+  {
+   "speaker": "client",
+   "sv": "Förövaren vet min gamla adress och arbetsplats. Jag behöver flytta till annan kommun.",
+   "en": "The perpetrator knows my old address and workplace. I need to move to another municipality."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kommunen kan hjälpa med förtur till bostad vid våld, i samarbete med allmännyttan och annan kommun.",
+   "en": "The municipality can cooperate with public housing and another municipality to help victims of violence get housing priority."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hyreskontrakt i eget namn vill jag ha. Tidigare stod allt på honom.",
+   "en": "I want a tenancy contract in my own name. Before, everything was in his name."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Eget kontrakt ger självständighet. Ekonomiskt bistånd kan täcka hyra och deposition under övergången.",
+   "en": "Your own contract gives independence. Financial assistance can cover rent and deposit during the transition."
+  },
+  {
+   "speaker": "client",
+   "sv": "Skyddad folkbokföring och sekretessmarkering, hur ansöker jag hos Skatteverket?",
+   "en": "Protected population registration and secrecy marker — how do I apply to the Tax Agency?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Skyddade personuppgifter ansöks hos Skatteverket med underlag om hot. Fingerade personuppgifter beslutas av polisen vid allvarlig fara.",
+   "en": "Protected personal data is applied for at the Tax Agency with threat documentation. In serious danger, the police decide on fictitious personal data."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnens skola på nya orten måste hålla adressen hemlig. Hur informeras de?",
+   "en": "The children's school in the new place must keep the address secret. How are they informed?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Skolan får sekretessinstruktioner. Hämtning sker bara av godkända personer med legitimation.",
+   "en": "The school receives confidentiality instructions. Collection is only by approved people with ID."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kontaktförbudet gäller ett år till. Han har brutit det två gånger med sms.",
+   "en": "The restraining order has another year. He's violated it twice by text message."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Brott mot kontaktförbud anmäls till polisen varje gång. Dokumentation stärker skyddet och eventuell förlängning.",
+   "en": "Report every violation of the restraining order to the police. Documentation strengthens protection and possible extension."
+  },
+  {
+   "speaker": "client",
+   "sv": "Möbler och husgeråd behöver jag. Jag lämnade allt i gamla lägenheten.",
+   "en": "I need furniture and kitchen equipment. I left everything in the old flat."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bistånd till hemutrustning prövas. Second hand och välgörenhetsorganisationer kan komplettera.",
+   "en": "Assistance for household items is examined. Second-hand and charities can supplement."
+  },
+  {
+   "speaker": "client",
+   "sv": "Stödperson från stödcentrum följer med första tiden i nya bostaden, eller hur?",
+   "en": "The support centre's support person accompanies me at the new home at first, right?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, eftervård med stödsamtal och praktisk hjälp ingår. Du ska inte stå ensam i uppbyggnaden.",
+   "en": "Yes, follow-up support sessions and practical help are included. You shouldn't rebuild alone."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Ett eget hem utan rädsla är min dröm för barnen och mig.",
+   "en": "Thank you. My own home without fear is the dream for me and the children."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har bott på skyddat boende i fyra månader. Nu planerar vi eget boende med säkerhet.",
+   "answer_start": 14.98,
+   "answer_lang": "en",
+   "answer_text": "You've lived in protected housing for four months. Now we'll plan your own home with safety.",
+   "end": 21.72
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 23.22,
+   "orig_lang": "en",
+   "orig_text": "The perpetrator knows my old address and workplace. I need to move to another municipality.",
+   "answer_start": 36.45,
+   "answer_lang": "sv",
+   "answer_text": "Förövaren vet min gamla adress och arbetsplats. Jag behöver flytta till annan kommun.",
+   "end": 44.45
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 45.95,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen kan hjälpa med förtur till bostad vid våld, i samarbete med allmännyttan och annan kommun.",
+   "answer_start": 59.71,
+   "answer_lang": "en",
+   "answer_text": "The municipality can cooperate with public housing and another municipality to help victims of violence get housing priority.",
+   "end": 68.26
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 69.76,
+   "orig_lang": "en",
+   "orig_text": "I want a tenancy contract in my own name. Before, everything was in his name.",
+   "answer_start": 82.19,
+   "answer_lang": "sv",
+   "answer_text": "Hyreskontrakt i eget namn vill jag ha. Tidigare stod allt på honom.",
+   "end": 89.28
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 90.78,
+   "orig_lang": "sv",
+   "orig_text": "Eget kontrakt ger självständighet. Ekonomiskt bistånd kan täcka hyra och deposition under övergången.",
+   "answer_start": 107.86,
+   "answer_lang": "en",
+   "answer_text": "Your own contract gives independence. Financial assistance can cover rent and deposit during the transition.",
+   "end": 116.0
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 117.5,
+   "orig_lang": "en",
+   "orig_text": "Protected population registration and secrecy marker — how do I apply to the Tax Agency?",
+   "answer_start": 129.7,
+   "answer_lang": "sv",
+   "answer_text": "Skyddad folkbokföring och sekretessmarkering, hur ansöker jag hos Skatteverket?",
+   "end": 136.5
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 138.0,
+   "orig_lang": "sv",
+   "orig_text": "Skyddade personuppgifter ansöks hos Skatteverket med underlag om hot. Fingerade personuppgifter beslutas av polisen vid allvarlig fara.",
+   "answer_start": 158.97,
+   "answer_lang": "en",
+   "answer_text": "Protected personal data is applied for at the Tax Agency with threat documentation. In serious danger, the police decide on fictitious personal data.",
+   "end": 170.03
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 171.53,
+   "orig_lang": "en",
+   "orig_text": "The children's school in the new place must keep the address secret. How are they informed?",
+   "answer_start": 184.15,
+   "answer_lang": "sv",
+   "answer_text": "Barnens skola på nya orten måste hålla adressen hemlig. Hur informeras de?",
+   "end": 191.91
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 193.41,
+   "orig_lang": "sv",
+   "orig_text": "Skolan får sekretessinstruktioner. Hämtning sker bara av godkända personer med legitimation.",
+   "answer_start": 209.28,
+   "answer_lang": "en",
+   "answer_text": "The school receives confidentiality instructions. Collection is only by approved people with ID.",
+   "end": 216.91
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 218.41,
+   "orig_lang": "en",
+   "orig_text": "The restraining order has another year. He's violated it twice by text message.",
+   "answer_start": 230.7,
+   "answer_lang": "sv",
+   "answer_text": "Kontaktförbudet gäller ett år till. Han har brutit det två gånger med sms.",
+   "end": 238.63
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 240.13,
+   "orig_lang": "sv",
+   "orig_text": "Brott mot kontaktförbud anmäls till polisen varje gång. Dokumentation stärker skyddet och eventuell förlängning.",
+   "answer_start": 257.96,
+   "answer_lang": "en",
+   "answer_text": "Report every violation of the restraining order to the police. Documentation strengthens protection and possible extension.",
+   "end": 266.94
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 268.44,
+   "orig_lang": "en",
+   "orig_text": "I need furniture and kitchen equipment. I left everything in the old flat.",
+   "answer_start": 279.8,
+   "answer_lang": "sv",
+   "answer_text": "Möbler och husgeråd behöver jag. Jag lämnade allt i gamla lägenheten.",
+   "end": 286.89
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 288.39,
+   "orig_lang": "sv",
+   "orig_text": "Bistånd till hemutrustning prövas. Second hand och välgörenhetsorganisationer kan komplettera.",
+   "answer_start": 304.77,
+   "answer_lang": "en",
+   "answer_text": "Assistance for household items is examined. Second-hand and charities can supplement.",
+   "end": 311.68
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 313.18,
+   "orig_lang": "en",
+   "orig_text": "The support centre's support person accompanies me at the new home at first, right?",
+   "answer_start": 323.6,
+   "answer_lang": "sv",
+   "answer_text": "Stödperson från stödcentrum följer med första tiden i nya bostaden, eller hur?",
+   "end": 330.27
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 331.77,
+   "orig_lang": "sv",
+   "orig_text": "Ja, eftervård med stödsamtal och praktisk hjälp ingår. Du ska inte stå ensam i uppbyggnaden.",
+   "answer_start": 348.45,
+   "answer_lang": "en",
+   "answer_text": "Yes, follow-up support sessions and practical help are included. You shouldn't rebuild alone.",
+   "end": 355.8
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 357.3,
+   "orig_lang": "en",
+   "orig_text": "Thank you. My own home without fear is the dream for me and the children.",
+   "answer_start": 368.23,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Ett eget hem utan rädsla är min dröm för barnen och mig.",
+   "end": 374.51
+  }
+ ],
+ "duration": 376.74
+}

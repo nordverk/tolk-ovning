@@ -1,0 +1,282 @@
+{
+ "title": "养老金与住房补贴 (Pension och bostadstillägg)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har allmän pension och ansöker om bostadstillägg hos Pensionsmyndigheten. Vi räknar på inkomst och hyra.",
+   "en": "You have a public pension and are applying to the Pensions Agency for housing supplement. We'll calculate income and rent."
+  },
+  {
+   "speaker": "client",
+   "sv": "Pensionen är 13 500 kronor före skatt. Hyran är 8 900 kronor för två rum och kök.",
+   "en": "My pension is 13,500 kronor before tax. The rent for a two-room flat is 8,900 kronor."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bostadstillägg kan täcka stor del av hyran upp till taket, beroende på inkomst, förmögenhet och bostadskostnad.",
+   "en": "Housing supplement can cover most of the rent up to a ceiling, depending on income, assets and housing costs."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har sparande på 80 000 kronor. Påverkar det tillägget?",
+   "en": "I have 80,000 kronor in savings. Does that affect the supplement?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Förmögenhet över fribeloppet räknas som inkomst. Ange alla tillgångar ärligt i ansökan.",
+   "en": "Assets above the exempt amount count as income. State all assets honestly in the application."
+  },
+  {
+   "speaker": "client",
+   "sv": "Garantipension får jag delvis eftersom jag bott i Sverige 22 år. Stämmer det?",
+   "en": "I partly receive guarantee pension because I've lived in Sweden for 22 years. Is that right?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Garantipension kräver bosättningstid i Sverige, full efter 40 år. Din pension beräknas proportionellt.",
+   "en": "Guarantee pension requires residence time in Sweden, 40 years for the full amount. Your pension is calculated proportionally."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tjänstepension från kommunen får jag 1 200 kronor. Ska den räknas med?",
+   "en": "I receive an occupational pension of 1,200 kronor from the municipality. Must it be included?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, all pension och inkomst räknas. Pensionsmyndigheten hämtar uppgifter från Skatteverket och utbetalare.",
+   "en": "Yes, all pensions and income are included. The Pensions Agency obtains information from the Tax Agency and payers."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om hyran höjs eller jag flyttar, måste jag anmäla ändring?",
+   "en": "If the rent rises or I move, must I report changes?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Anmäl ändringar inom 14 dagar för att undvika återkrav. Bostadstillägg omprövas årligen.",
+   "en": "Report changes within 14 days to avoid repayment. Housing supplement is reviewed annually."
+  },
+  {
+   "speaker": "client",
+   "sv": "Äldreförsörjningsstöd har jag hört om för dem med låg pension. Vad är det?",
+   "en": "I've heard about elderly income support for low pensioners. What is that?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det garanterar skälig levnadsnivå om pension och bostadstillägg inte räcker, efter prövning av alla inkomster.",
+   "en": "If pension and housing supplement aren't enough, a reasonable standard of living is guaranteed after examination of all income."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ansökan gör jag på papper med hjälp av dottern. BankID har jag inte.",
+   "en": "My daughter and I apply on paper. I don't have BankID."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Pappersansökan går bra, bifoga hyreskontrakt och inkomstuppgifter. Beslut inom åtta veckor.",
+   "en": "Paper applications are fine, attach the tenancy contract and income information. A decision comes within eight weeks."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Med bostadstillägg kan jag bo kvar nära barnbarnen.",
+   "en": "Thank you. With housing supplement I can keep living near my grandchildren."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har allmän pension och ansöker om bostadstillägg hos Pensionsmyndigheten. Vi räknar på inkomst och hyra.",
+   "answer_start": 17.22,
+   "answer_lang": "en",
+   "answer_text": "You have a public pension and are applying to the Pensions Agency for housing supplement. We'll calculate income and rent.",
+   "end": 25.45
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 26.95,
+   "orig_lang": "en",
+   "orig_text": "My pension is 13,500 kronor before tax. The rent for a two-room flat is 8,900 kronor.",
+   "answer_start": 44.39,
+   "answer_lang": "sv",
+   "answer_text": "Pensionen är 13 500 kronor före skatt. Hyran är 8 900 kronor för två rum och kök.",
+   "end": 54.88
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 56.38,
+   "orig_lang": "sv",
+   "orig_text": "Bostadstillägg kan täcka stor del av hyran upp till taket, beroende på inkomst, förmögenhet och bostadskostnad.",
+   "answer_start": 72.17,
+   "answer_lang": "en",
+   "answer_text": "Housing supplement can cover most of the rent up to a ceiling, depending on income, assets and housing costs.",
+   "end": 79.8
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 81.3,
+   "orig_lang": "en",
+   "orig_text": "I have 80,000 kronor in savings. Does that affect the supplement?",
+   "answer_start": 92.42,
+   "answer_lang": "sv",
+   "answer_text": "Jag har sparande på 80 000 kronor. Påverkar det tillägget?",
+   "end": 99.33
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 100.83,
+   "orig_lang": "sv",
+   "orig_text": "Förmögenhet över fribeloppet räknas som inkomst. Ange alla tillgångar ärligt i ansökan.",
+   "answer_start": 117.75,
+   "answer_lang": "en",
+   "answer_text": "Assets above the exempt amount count as income. State all assets honestly in the application.",
+   "end": 125.02
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 126.52,
+   "orig_lang": "en",
+   "orig_text": "I partly receive guarantee pension because I've lived in Sweden for 22 years. Is that right?",
+   "answer_start": 140.59,
+   "answer_lang": "sv",
+   "answer_text": "Garantipension får jag delvis eftersom jag bott i Sverige 22 år. Stämmer det?",
+   "end": 148.18
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 149.68,
+   "orig_lang": "sv",
+   "orig_text": "Garantipension kräver bosättningstid i Sverige, full efter 40 år. Din pension beräknas proportionellt.",
+   "answer_start": 167.66,
+   "answer_lang": "en",
+   "answer_text": "Guarantee pension requires residence time in Sweden, 40 years for the full amount. Your pension is calculated proportionally.",
+   "end": 177.07
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 178.57,
+   "orig_lang": "en",
+   "orig_text": "I receive an occupational pension of 1,200 kronor from the municipality. Must it be included?",
+   "answer_start": 193.72,
+   "answer_lang": "sv",
+   "answer_text": "Tjänstepension från kommunen får jag 1 200 kronor. Ska den räknas med?",
+   "end": 201.5
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 203.0,
+   "orig_lang": "sv",
+   "orig_text": "Ja, all pension och inkomst räknas. Pensionsmyndigheten hämtar uppgifter från Skatteverket och utbetalare.",
+   "answer_start": 221.45,
+   "answer_lang": "en",
+   "answer_text": "Yes, all pensions and income are included. The Pensions Agency obtains information from the Tax Agency and payers.",
+   "end": 230.24
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 231.74,
+   "orig_lang": "en",
+   "orig_text": "If the rent rises or I move, must I report changes?",
+   "answer_start": 240.52,
+   "answer_lang": "sv",
+   "answer_text": "Om hyran höjs eller jag flyttar, måste jag anmäla ändring?",
+   "end": 245.87
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 247.37,
+   "orig_lang": "sv",
+   "orig_text": "Anmäl ändringar inom 14 dagar för att undvika återkrav. Bostadstillägg omprövas årligen.",
+   "answer_start": 263.73,
+   "answer_lang": "en",
+   "answer_text": "Report changes within 14 days to avoid repayment. Housing supplement is reviewed annually.",
+   "end": 271.29
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 272.79,
+   "orig_lang": "en",
+   "orig_text": "I've heard about elderly income support for low pensioners. What is that?",
+   "answer_start": 283.91,
+   "answer_lang": "sv",
+   "answer_text": "Äldreförsörjningsstöd har jag hört om för dem med låg pension. Vad är det?",
+   "end": 290.71
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 292.21,
+   "orig_lang": "sv",
+   "orig_text": "Det garanterar skälig levnadsnivå om pension och bostadstillägg inte räcker, efter prövning av alla inkomster.",
+   "answer_start": 307.42,
+   "answer_lang": "en",
+   "answer_text": "If pension and housing supplement aren't enough, a reasonable standard of living is guaranteed after examination of all income.",
+   "end": 315.66
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 317.16,
+   "orig_lang": "en",
+   "orig_text": "My daughter and I apply on paper. I don't have BankID.",
+   "answer_start": 327.35,
+   "answer_lang": "sv",
+   "answer_text": "Ansökan gör jag på papper med hjälp av dottern. BankID har jag inte.",
+   "end": 334.21
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 335.71,
+   "orig_lang": "sv",
+   "orig_text": "Pappersansökan går bra, bifoga hyreskontrakt och inkomstuppgifter. Beslut inom åtta veckor.",
+   "answer_start": 352.45,
+   "answer_lang": "en",
+   "answer_text": "Paper applications are fine, attach the tenancy contract and income information. A decision comes within eight weeks.",
+   "end": 361.23
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 362.73,
+   "orig_lang": "en",
+   "orig_text": "Thank you. With housing supplement I can keep living near my grandchildren.",
+   "answer_start": 373.8,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Med bostadstillägg kan jag bo kvar nära barnbarnen.",
+   "end": 379.64
+  }
+ ],
+ "duration": 381.86
+}

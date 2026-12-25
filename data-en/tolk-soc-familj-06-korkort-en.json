@@ -1,0 +1,282 @@
+{
+ "title": "驾照考试与换证 (Körkort)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du vill ta svenskt körkort. Först ansöker du om körkortstillstånd hos Transportstyrelsen med syntest.",
+   "en": "You want to get a Swedish driving licence. First apply to the Transport Agency for a learner's permit and do a vision test."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har kinesiskt körkort sedan tio år. Kan jag byta det mot svenskt?",
+   "en": "I've had a Chinese driving licence for ten years. Can I exchange it for a Swedish one?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Körkort från länder utanför EES kan i regel inte bytas, du måste ta svenskt körkort genom prov.",
+   "en": "Licences from countries outside the EEA usually can't be exchanged; you must pass the tests for a Swedish licence."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag köra med kinesiskt körkort och internationellt körkortstillstånd i Sverige?",
+   "en": "Can I drive in Sweden with my Chinese licence and an international driving permit?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vid tillfällig vistelse ja, men när du är folkbokförd i Sverige gäller begränsad tid. Kontrollera reglerna noga.",
+   "en": "For temporary stays yes, but once registered in Sweden the period is limited. Check the rules carefully."
+  },
+  {
+   "speaker": "client",
+   "sv": "Riskutbildning, teoriprov och uppkörning. Teorin finns på kinesiska?",
+   "en": "Risk training, theory test and driving test. Is the theory test available in Chinese?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Teoriprov kan göras på flera språk och med tolk i vissa fall. Boka via Trafikverket, öva på trafikregler.",
+   "en": "The theory test is available in several languages, in some cases with an interpreter. Book through the Transport Agency and practise traffic rules."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag körde mycket i Kina men vinterväglag och rondeller i Sverige är nya för mig.",
+   "en": "I drive a lot in China, but Swedish winter road conditions and roundabouts are new to me."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Körskola rekommenderas för att lära svensk körstil: eco-driving, hastighetsanpassning och oskyddade trafikanter.",
+   "en": "Driving school lessons in Swedish driving style are recommended: eco-driving, speed adaptation and vulnerable road users."
+  },
+  {
+   "speaker": "client",
+   "sv": "Privat övningskörning med min man som handledare, vad krävs?",
+   "en": "For private practice with my husband as supervisor, what's required?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Handledarutbildning, introduktionsutbildning för er båda och godkännande från Transportstyrelsen.",
+   "en": "Supervisor training, introductory training for both of you, and Transport Agency approval."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad kostar körkortet totalt ungefär? Jag sparar till lektioner.",
+   "en": "How much does a licence cost in total? I'm saving for lessons."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kostnaden varierar, ofta 15 000 till 25 000 kronor med lektioner, prov och avgifter.",
+   "en": "Costs vary, often 15,000 to 25,000 kronor including lessons, tests and fees."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag kör för fort eller rattfull under prövotiden, vad händer?",
+   "en": "What happens with speeding or drink-driving during the probationary period?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Prövotiden är två år. Allvarliga brott leder till återkallelse och nytt prov. Rattfylleri är brott.",
+   "en": "The probationary period is two years. Serious offences lead to revocation and retesting. Drink-driving is a crime."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag ansöker om körkortstillstånd i dag och bokar syntest hos optiker.",
+   "en": "Thank you. I'll apply for the learner's permit today and book a vision test with an optician."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du vill ta svenskt körkort. Först ansöker du om körkortstillstånd hos Transportstyrelsen med syntest.",
+   "answer_start": 16.66,
+   "answer_lang": "en",
+   "answer_text": "You want to get a Swedish driving licence. First apply to the Transport Agency for a learner's permit and do a vision test.",
+   "end": 25.4
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 26.9,
+   "orig_lang": "en",
+   "orig_text": "I've had a Chinese driving licence for ten years. Can I exchange it for a Swedish one?",
+   "answer_start": 39.99,
+   "answer_lang": "sv",
+   "answer_text": "Jag har kinesiskt körkort sedan tio år. Kan jag byta det mot svenskt?",
+   "end": 46.95
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 48.45,
+   "orig_lang": "sv",
+   "orig_text": "Körkort från länder utanför EES kan i regel inte bytas, du måste ta svenskt körkort genom prov.",
+   "answer_start": 62.7,
+   "answer_lang": "en",
+   "answer_text": "Licences from countries outside the EEA usually can't be exchanged; you must pass the tests for a Swedish licence.",
+   "end": 70.74
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 72.24,
+   "orig_lang": "en",
+   "orig_text": "Can I drive in Sweden with my Chinese licence and an international driving permit?",
+   "answer_start": 82.57,
+   "answer_lang": "sv",
+   "answer_text": "Får jag köra med kinesiskt körkort och internationellt körkortstillstånd i Sverige?",
+   "end": 88.82
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 90.32,
+   "orig_lang": "sv",
+   "orig_text": "Vid tillfällig vistelse ja, men när du är folkbokförd i Sverige gäller begränsad tid. Kontrollera reglerna noga.",
+   "answer_start": 108.43,
+   "answer_lang": "en",
+   "answer_text": "For temporary stays yes, but once registered in Sweden the period is limited. Check the rules carefully.",
+   "end": 116.42
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 117.92,
+   "orig_lang": "en",
+   "orig_text": "Risk training, theory test and driving test. Is the theory test available in Chinese?",
+   "answer_start": 131.66,
+   "answer_lang": "sv",
+   "answer_text": "Riskutbildning, teoriprov och uppkörning. Teorin finns på kinesiska?",
+   "end": 139.58
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 141.08,
+   "orig_lang": "sv",
+   "orig_text": "Teoriprov kan göras på flera språk och med tolk i vissa fall. Boka via Trafikverket, öva på trafikregler.",
+   "answer_start": 159.12,
+   "answer_lang": "en",
+   "answer_text": "The theory test is available in several languages, in some cases with an interpreter. Book through the Transport Agency and practise traffic rules.",
+   "end": 169.2
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 170.7,
+   "orig_lang": "en",
+   "orig_text": "I drive a lot in China, but Swedish winter road conditions and roundabouts are new to me.",
+   "answer_start": 182.43,
+   "answer_lang": "sv",
+   "answer_text": "Jag körde mycket i Kina men vinterväglag och rondeller i Sverige är nya för mig.",
+   "end": 188.46
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 189.96,
+   "orig_lang": "sv",
+   "orig_text": "Körskola rekommenderas för att lära svensk körstil: eco-driving, hastighetsanpassning och oskyddade trafikanter.",
+   "answer_start": 205.69,
+   "answer_lang": "en",
+   "answer_text": "Driving school lessons in Swedish driving style are recommended: eco-driving, speed adaptation and vulnerable road users.",
+   "end": 214.6
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 216.1,
+   "orig_lang": "en",
+   "orig_text": "For private practice with my husband as supervisor, what's required?",
+   "answer_start": 225.54,
+   "answer_lang": "sv",
+   "answer_text": "Privat övningskörning med min man som handledare, vad krävs?",
+   "end": 231.06
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 232.56,
+   "orig_lang": "sv",
+   "orig_text": "Handledarutbildning, introduktionsutbildning för er båda och godkännande från Transportstyrelsen.",
+   "answer_start": 246.34,
+   "answer_lang": "en",
+   "answer_text": "Supervisor training, introductory training for both of you, and Transport Agency approval.",
+   "end": 252.94
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 254.44,
+   "orig_lang": "en",
+   "orig_text": "How much does a licence cost in total? I'm saving for lessons.",
+   "answer_start": 265.14,
+   "answer_lang": "sv",
+   "answer_text": "Vad kostar körkortet totalt ungefär? Jag sparar till lektioner.",
+   "end": 272.06
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 273.56,
+   "orig_lang": "sv",
+   "orig_text": "Kostnaden varierar, ofta 15 000 till 25 000 kronor med lektioner, prov och avgifter.",
+   "answer_start": 288.4,
+   "answer_lang": "en",
+   "answer_text": "Costs vary, often 15,000 to 25,000 kronor including lessons, tests and fees.",
+   "end": 296.13
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 297.63,
+   "orig_lang": "en",
+   "orig_text": "What happens with speeding or drink-driving during the probationary period?",
+   "answer_start": 307.49,
+   "answer_lang": "sv",
+   "answer_text": "Om jag kör för fort eller rattfull under prövotiden, vad händer?",
+   "end": 312.87
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 314.37,
+   "orig_lang": "sv",
+   "orig_text": "Prövotiden är två år. Allvarliga brott leder till återkallelse och nytt prov. Rattfylleri är brott.",
+   "answer_start": 333.62,
+   "answer_lang": "en",
+   "answer_text": "The probationary period is two years. Serious offences lead to revocation and retesting. Drink-driving is a crime.",
+   "end": 343.31
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 344.81,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I'll apply for the learner's permit today and book a vision test with an optician.",
+   "answer_start": 357.1,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag ansöker om körkortstillstånd i dag och bokar syntest hos optiker.",
+   "end": 364.56
+  }
+ ],
+ "duration": 366.79
+}

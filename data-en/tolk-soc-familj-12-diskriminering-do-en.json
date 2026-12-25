@@ -1,0 +1,282 @@
+{
+ "title": "歧视投诉 DO (Diskriminering – DO)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du vill anmäla diskriminering till Diskrimineringsombudsmannen, DO. Berätta vad som hände på arbetet.",
+   "en": "You want to report discrimination to the Equality Ombudsman, DO. Tell me what happened at work."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag sökte tjänst som teamledare men chefen sa att kunderna vill ha någon som talar perfekt svenska.",
+   "en": "I applied for a team leader position, but the manager said clients want someone with perfect Swedish."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Diskrimineringslagen förbjuder diskriminering på grund av etnisk tillhörighet, kön, ålder, funktionsnedsättning med flera grunder.",
+   "en": "The Discrimination Act prohibits discrimination based on ethnicity, sex, age, disability and other grounds."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har arbetat där fem år med goda omdömen. En nyanställd svensk fick tjänsten.",
+   "en": "I've worked there five years with good evaluations. A newly hired Swede got the position."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Arbetsgivaren ska kunna visa sakliga skäl för beslutet. Dokumentera datum, uttalanden och vittnen.",
+   "en": "The employer should be able to show objective reasons for the decision. Document dates, statements and witnesses."
+  },
+  {
+   "speaker": "client",
+   "sv": "Facket är jag medlem i. Ska jag gå via facket först eller DO?",
+   "en": "I'm a union member. Should I go through the union or DO first?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Facket kan förhandla med arbetsgivaren och driva ärendet. DO utreder och kan företräda i domstol i vissa fall.",
+   "en": "The union can negotiate with the employer and handle the case. DO investigates and in some cases can represent you in court."
+  },
+  {
+   "speaker": "client",
+   "sv": "Trakasserier från kollegor om mitt uttal förekommer också. Chefen gör ingenting.",
+   "en": "Colleagues also harass me about my accent. The manager does nothing."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Arbetsgivaren har skyldighet att utreda trakasserier och vidta åtgärder. Anmäl skriftligt till chef och skyddsombud.",
+   "en": "The employer has a duty to investigate harassment and take measures. Report in writing to the manager and safety representative."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag få skadestånd om diskriminering bevisas? Jag vill främst ha rättvis chans.",
+   "en": "If discrimination is proven, can I get compensation? I mainly want a fair chance."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Diskrimineringsersättning kan utdömas av domstol. DO:s utredning är kostnadsfri för dig.",
+   "en": "The court can award discrimination compensation. DO's investigation is free for you."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är rädd för repressalier om jag anmäler. Chefen kan göra mitt schema sämre.",
+   "en": "I'm afraid of retaliation after reporting. The manager could give me worse shifts."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Repressalier mot den som anmäler diskriminering är förbjudna. Dokumentera förändringar efter anmälan.",
+   "en": "Retaliation against people who report discrimination is prohibited. Document changes after reporting."
+  },
+  {
+   "speaker": "client",
+   "sv": "Anmälan till DO görs på nätet. Behöver jag skriva på svenska?",
+   "en": "Reporting to DO is online. Must I write in Swedish?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan anmäla på flera språk och få tolk i kontakten. Bifoga anställningsbevis och mejl om tjänsten.",
+   "en": "You can report in several languages and get an interpreter when contacted. Attach employment certificates and job emails."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag anmäler både till facket och DO och sparar all dokumentation.",
+   "en": "Thank you. I'll report to both the union and DO, and keep all documents."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du vill anmäla diskriminering till Diskrimineringsombudsmannen, DO. Berätta vad som hände på arbetet.",
+   "answer_start": 16.57,
+   "answer_lang": "en",
+   "answer_text": "You want to report discrimination to the Equality Ombudsman, DO. Tell me what happened at work.",
+   "end": 23.91
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 25.41,
+   "orig_lang": "en",
+   "orig_text": "I applied for a team leader position, but the manager said clients want someone with perfect Swedish.",
+   "answer_start": 37.65,
+   "answer_lang": "sv",
+   "answer_text": "Jag sökte tjänst som teamledare men chefen sa att kunderna vill ha någon som talar perfekt svenska.",
+   "end": 44.67
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 46.17,
+   "orig_lang": "sv",
+   "orig_text": "Diskrimineringslagen förbjuder diskriminering på grund av etnisk tillhörighet, kön, ålder, funktionsnedsättning med flera grunder.",
+   "answer_start": 64.44,
+   "answer_lang": "en",
+   "answer_text": "The Discrimination Act prohibits discrimination based on ethnicity, sex, age, disability and other grounds.",
+   "end": 72.5
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 74.0,
+   "orig_lang": "en",
+   "orig_text": "I've worked there five years with good evaluations. A newly hired Swede got the position.",
+   "answer_start": 87.27,
+   "answer_lang": "sv",
+   "answer_text": "Jag har arbetat där fem år med goda omdömen. En nyanställd svensk fick tjänsten.",
+   "end": 95.2
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 96.7,
+   "orig_lang": "sv",
+   "orig_text": "Arbetsgivaren ska kunna visa sakliga skäl för beslutet. Dokumentera datum, uttalanden och vittnen.",
+   "answer_start": 113.85,
+   "answer_lang": "en",
+   "answer_text": "The employer should be able to show objective reasons for the decision. Document dates, statements and witnesses.",
+   "end": 121.98
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 123.48,
+   "orig_lang": "en",
+   "orig_text": "I'm a union member. Should I go through the union or DO first?",
+   "answer_start": 134.46,
+   "answer_lang": "sv",
+   "answer_text": "Facket är jag medlem i. Ska jag gå via facket först eller DO?",
+   "end": 140.77
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 142.27,
+   "orig_lang": "sv",
+   "orig_text": "Facket kan förhandla med arbetsgivaren och driva ärendet. DO utreder och kan företräda i domstol i vissa fall.",
+   "answer_start": 160.27,
+   "answer_lang": "en",
+   "answer_text": "The union can negotiate with the employer and handle the case. DO investigates and in some cases can represent you in court.",
+   "end": 169.46
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 170.96,
+   "orig_lang": "en",
+   "orig_text": "Colleagues also harass me about my accent. The manager does nothing.",
+   "answer_start": 181.94,
+   "answer_lang": "sv",
+   "answer_text": "Trakasserier från kollegor om mitt uttal förekommer också. Chefen gör ingenting.",
+   "end": 189.94
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 191.44,
+   "orig_lang": "sv",
+   "orig_text": "Arbetsgivaren har skyldighet att utreda trakasserier och vidta åtgärder. Anmäl skriftligt till chef och skyddsombud.",
+   "answer_start": 209.46,
+   "answer_lang": "en",
+   "answer_text": "The employer has a duty to investigate harassment and take measures. Report in writing to the manager and safety representative.",
+   "end": 218.46
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 219.96,
+   "orig_lang": "en",
+   "orig_text": "If discrimination is proven, can I get compensation? I mainly want a fair chance.",
+   "answer_start": 233.0,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag få skadestånd om diskriminering bevisas? Jag vill främst ha rättvis chans.",
+   "end": 240.85
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 242.35,
+   "orig_lang": "sv",
+   "orig_text": "Diskrimineringsersättning kan utdömas av domstol. DO:s utredning är kostnadsfri för dig.",
+   "answer_start": 257.76,
+   "answer_lang": "en",
+   "answer_text": "The court can award discrimination compensation. DO's investigation is free for you.",
+   "end": 264.65
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 266.15,
+   "orig_lang": "en",
+   "orig_text": "I'm afraid of retaliation after reporting. The manager could give me worse shifts.",
+   "answer_start": 278.44,
+   "answer_lang": "sv",
+   "answer_text": "Jag är rädd för repressalier om jag anmäler. Chefen kan göra mitt schema sämre.",
+   "end": 285.74
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 287.24,
+   "orig_lang": "sv",
+   "orig_text": "Repressalier mot den som anmäler diskriminering är förbjudna. Dokumentera förändringar efter anmälan.",
+   "answer_start": 303.59,
+   "answer_lang": "en",
+   "answer_text": "Retaliation against people who report discrimination is prohibited. Document changes after reporting.",
+   "end": 311.67
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 313.17,
+   "orig_lang": "en",
+   "orig_text": "Reporting to DO is online. Must I write in Swedish?",
+   "answer_start": 322.93,
+   "answer_lang": "sv",
+   "answer_text": "Anmälan till DO görs på nätet. Behöver jag skriva på svenska?",
+   "end": 329.49
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 330.99,
+   "orig_lang": "sv",
+   "orig_text": "Du kan anmäla på flera språk och få tolk i kontakten. Bifoga anställningsbevis och mejl om tjänsten.",
+   "answer_start": 347.3,
+   "answer_lang": "en",
+   "answer_text": "You can report in several languages and get an interpreter when contacted. Attach employment certificates and job emails.",
+   "end": 356.06
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 357.56,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I'll report to both the union and DO, and keep all documents.",
+   "answer_start": 369.34,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag anmäler både till facket och DO och sparar all dokumentation.",
+   "end": 376.21
+  }
+ ],
+ "duration": 378.45
+}

@@ -1,0 +1,282 @@
+{
+ "title": "心理健康活动中心 (Träffpunkt)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till träffpunkten. Här träffas personer med psykisk ohälsa för gemenskap, fika och aktiviteter.",
+   "en": "Welcome to the activity centre. Here people with mental health problems meet for socialising, coffee and activities."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har ångest och isolerar mig hemma. Att komma hit första gången var svårt.",
+   "en": "I have anxiety and am isolated at home. Coming here for the first time is hard."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Träffpunkten är öppen vardagar tio till femton, ingen remiss behövs. Du deltar i din takt.",
+   "en": "The centre is open weekdays ten to three, no referral needed. You take part at your own pace."
+  },
+  {
+   "speaker": "client",
+   "sv": "Aktiviteter som promenadgrupp, måleri och matlagning på fredagar låter bra.",
+   "en": "The walking group, painting and Friday cooking activity sound good."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Schema finns på anslagstavlan. Personal finns för samtal och stöd att hitta vidare till sysselsättning.",
+   "en": "The timetable is on the noticeboard. Staff talk with you and support you in finding activities."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kostar fika och lunch? Jag har låg inkomst från aktivitetsersättning.",
+   "en": "Do coffee and lunch cost anything? My income from activity compensation is low."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Fika är billigt, lunch serveras till självkostnadspris vissa dagar. Ingen ska avstå av ekonomiska skäl, prata med personalen.",
+   "en": "Coffee is cheap, and lunch some days at cost price. No one should miss out for financial reasons, talk to staff."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill träffa andra som förstår psykisk ohälsa utan att döma.",
+   "en": "I want to meet others who understand mental health without judging."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Peer support finns: personer med egen erfarenhet arbetar här och leder grupper om återhämtning.",
+   "en": "There's peer support: people with their own experience work here and lead recovery groups."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag få hjälp med dator och myndighetskontakter här?",
+   "en": "Can I get help with computers and agency contacts here?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Datorrum och stöd med digitala tjänster finns tisdagar. Personligt ombud besöker en gång i månaden.",
+   "en": "On Tuesdays there's a computer room and digital services support. The personal ombudsman comes once a month."
+  },
+  {
+   "speaker": "client",
+   "sv": "Högtider firas tillsammans? Jul och midsommar är ensamma hemma.",
+   "en": "Do you celebrate festivals together? Christmas and midsummer are lonely at home."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi firar högtider med mat och gemenskap. Anmälan på listan så maten räcker till alla.",
+   "en": "We celebrate festivals with food and socialising. Sign up on the list so there's enough food."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag börjar med promenadgruppen på onsdagar. Steg för steg ut ur isoleringen.",
+   "en": "I'll start with the Wednesday walking group. Step by step out of isolation."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Välkommen tillbaka. Personalen lär känna dig och du bestämmer hur mycket du berättar.",
+   "en": "Welcome back. Staff will recognise you, and you decide how much to tell."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack för värmen. Här känner jag mig som människa, inte bara diagnos.",
+   "en": "Thank you for the warmth. Here I feel like a person, not just a diagnosis."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till träffpunkten. Här träffas personer med psykisk ohälsa för gemenskap, fika och aktiviteter.",
+   "answer_start": 17.5,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the activity centre. Here people with mental health problems meet for socialising, coffee and activities.",
+   "end": 26.1
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 27.6,
+   "orig_lang": "en",
+   "orig_text": "I have anxiety and am isolated at home. Coming here for the first time is hard.",
+   "answer_start": 40.13,
+   "answer_lang": "sv",
+   "answer_text": "Jag har ångest och isolerar mig hemma. Att komma hit första gången var svårt.",
+   "end": 47.26
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 48.76,
+   "orig_lang": "sv",
+   "orig_text": "Träffpunkten är öppen vardagar tio till femton, ingen remiss behövs. Du deltar i din takt.",
+   "answer_start": 65.02,
+   "answer_lang": "en",
+   "answer_text": "The centre is open weekdays ten to three, no referral needed. You take part at your own pace.",
+   "end": 72.53
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 74.03,
+   "orig_lang": "en",
+   "orig_text": "The walking group, painting and Friday cooking activity sound good.",
+   "answer_start": 83.65,
+   "answer_lang": "sv",
+   "answer_text": "Aktiviteter som promenadgrupp, måleri och matlagning på fredagar låter bra.",
+   "end": 90.41
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 91.91,
+   "orig_lang": "sv",
+   "orig_text": "Schema finns på anslagstavlan. Personal finns för samtal och stöd att hitta vidare till sysselsättning.",
+   "answer_start": 108.44,
+   "answer_lang": "en",
+   "answer_text": "The timetable is on the noticeboard. Staff talk with you and support you in finding activities.",
+   "end": 115.64
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 117.14,
+   "orig_lang": "en",
+   "orig_text": "Do coffee and lunch cost anything? My income from activity compensation is low.",
+   "answer_start": 129.57,
+   "answer_lang": "sv",
+   "answer_text": "Kostar fika och lunch? Jag har låg inkomst från aktivitetsersättning.",
+   "end": 136.91
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 138.41,
+   "orig_lang": "sv",
+   "orig_text": "Fika är billigt, lunch serveras till självkostnadspris vissa dagar. Ingen ska avstå av ekonomiska skäl, prata med personalen.",
+   "answer_start": 159.22,
+   "answer_lang": "en",
+   "answer_text": "Coffee is cheap, and lunch some days at cost price. No one should miss out for financial reasons, talk to staff.",
+   "end": 167.93
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 169.43,
+   "orig_lang": "en",
+   "orig_text": "I want to meet others who understand mental health without judging.",
+   "answer_start": 177.74,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill träffa andra som förstår psykisk ohälsa utan att döma.",
+   "end": 183.05
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 184.55,
+   "orig_lang": "sv",
+   "orig_text": "Peer support finns: personer med egen erfarenhet arbetar här och leder grupper om återhämtning.",
+   "answer_start": 198.57,
+   "answer_lang": "en",
+   "answer_text": "There's peer support: people with their own experience work here and lead recovery groups.",
+   "end": 204.45
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 205.95,
+   "orig_lang": "en",
+   "orig_text": "Can I get help with computers and agency contacts here?",
+   "answer_start": 213.7,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag få hjälp med dator och myndighetskontakter här?",
+   "end": 218.22
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 219.72,
+   "orig_lang": "sv",
+   "orig_text": "Datorrum och stöd med digitala tjänster finns tisdagar. Personligt ombud besöker en gång i månaden.",
+   "answer_start": 236.53,
+   "answer_lang": "en",
+   "answer_text": "On Tuesdays there's a computer room and digital services support. The personal ombudsman comes once a month.",
+   "end": 244.71
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 246.21,
+   "orig_lang": "en",
+   "orig_text": "Do you celebrate festivals together? Christmas and midsummer are lonely at home.",
+   "answer_start": 258.17,
+   "answer_lang": "sv",
+   "answer_text": "Högtider firas tillsammans? Jul och midsommar är ensamma hemma.",
+   "end": 265.5
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 267.0,
+   "orig_lang": "sv",
+   "orig_text": "Vi firar högtider med mat och gemenskap. Anmälan på listan så maten räcker till alla.",
+   "answer_start": 282.37,
+   "answer_lang": "en",
+   "answer_text": "We celebrate festivals with food and socialising. Sign up on the list so there's enough food.",
+   "end": 289.31
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 290.81,
+   "orig_lang": "en",
+   "orig_text": "I'll start with the Wednesday walking group. Step by step out of isolation.",
+   "answer_start": 302.59,
+   "answer_lang": "sv",
+   "answer_text": "Jag börjar med promenadgruppen på onsdagar. Steg för steg ut ur isoleringen.",
+   "end": 310.34
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 311.84,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen tillbaka. Personalen lär känna dig och du bestämmer hur mycket du berättar.",
+   "answer_start": 325.86,
+   "answer_lang": "en",
+   "answer_text": "Welcome back. Staff will recognise you, and you decide how much to tell.",
+   "end": 332.15
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 333.65,
+   "orig_lang": "en",
+   "orig_text": "Thank you for the warmth. Here I feel like a person, not just a diagnosis.",
+   "answer_start": 345.47,
+   "answer_lang": "sv",
+   "answer_text": "Tack för värmen. Här känner jag mig som människa, inte bara diagnos.",
+   "end": 352.52
+  }
+ ],
+ "duration": 354.72
+}

@@ -1,0 +1,282 @@
+{
+ "title": "儿童津贴与住房补贴 (Barnbidrag och bostadsbidrag)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Ni har två barn, tre och sju år. Barnbidrag betalas automatiskt, bostadsbidrag ansöker ni om.",
+   "en": "You have two children, three and seven. Child benefit is paid automatically, housing allowance must be applied for."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnbidraget kommer den 20:e varje månad. Flerbarnstillägg får vi också, eller hur?",
+   "en": "Child benefit arrives on the 20th of each month. We also have the large family supplement, right?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, flerbarnstillägg från andra barnet. Barnbidrag är skattefritt och betalas till barnet fyller 16 år.",
+   "en": "Yes, the large family supplement from the second child. Child benefit is tax-free and paid until the child turns 16."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hyran är 11 500 kronor för tre rum och kök. Vår inkomst är låg just nu.",
+   "en": "The rent for our three-room flat is 11,500 kronor. Our income is low at the moment."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bostadsbidrag beräknas på inkomst, hyra, bostadsyta och antal barn. Ansök med hyreskontrakt och inkomstuppgifter.",
+   "en": "Housing allowance is calculated based on income, rent, floor area and number of children. Apply with the tenancy contract and income information."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag arbetar deltid och mannen är arbetslös. Inkomsten varierar varje månad.",
+   "en": "I work part-time and my husband is unemployed. Income changes monthly."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ange beräknad årsinkomst och anmäl ändringar direkt, annars kan återkrav uppstå vid avstämning.",
+   "en": "State expected annual income and report changes immediately, otherwise repayment may be required at reconciliation."
+  },
+  {
+   "speaker": "client",
+   "sv": "Studiebidrag för sjuttonåringen då? Han börjar gymnasiet i höst.",
+   "en": "And study allowance for our 17-year-old? He starts upper secondary school in the autumn."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Studiebidrag från CSN ersätter barnbidraget från kvartalet efter 16-årsdagen, vid heltidsstudier.",
+   "en": "For full-time studies, CSN study allowance replaces child benefit from the quarter after the 16th birthday."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan bostadsbidrag påverka ekonomiskt bistånd från kommunen?",
+   "en": "Does housing allowance affect municipal financial assistance?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, alla inkomster räknas vid biståndsprövning. Informera socialtjänsten om beslutet.",
+   "en": "Yes, all income is counted in the assistance assessment. Notify the social services of the decision."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi flyttar till större lägenhet i september. Måste vi ansöka på nytt?",
+   "en": "We're moving to a larger flat in September. Do we need to apply again?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Anmäl flytt och ny hyra inom 14 dagar. Bostadsbidraget räknas om från flyttmånaden.",
+   "en": "Report the move and new rent within 14 days. Housing allowance is recalculated from the month of the move."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Hjälp oss fylla i ansökan så siffrorna blir rätt.",
+   "en": "Thank you. Help us fill in the application so the figures are correct."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi går igenom inkomst per person, hyra inklusive värme och barnens personnummer steg för steg.",
+   "en": "We'll go through each person's income, rent including heating, and the children's personal identity numbers step by step."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bra. Med bostadsbidrag klarar vi hyran utan att låna.",
+   "en": "Okay. With housing allowance we can pay the rent without borrowing money."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ni har två barn, tre och sju år. Barnbidrag betalas automatiskt, bostadsbidrag ansöker ni om.",
+   "answer_start": 17.27,
+   "answer_lang": "en",
+   "answer_text": "You have two children, three and seven. Child benefit is paid automatically, housing allowance must be applied for.",
+   "end": 26.29
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 27.79,
+   "orig_lang": "en",
+   "orig_text": "Child benefit arrives on the 20th of each month. We also have the large family supplement, right?",
+   "answer_start": 41.95,
+   "answer_lang": "sv",
+   "answer_text": "Barnbidraget kommer den 20:e varje månad. Flerbarnstillägg får vi också, eller hur?",
+   "end": 50.2
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 51.7,
+   "orig_lang": "sv",
+   "orig_text": "Ja, flerbarnstillägg från andra barnet. Barnbidrag är skattefritt och betalas till barnet fyller 16 år.",
+   "answer_start": 69.58,
+   "answer_lang": "en",
+   "answer_text": "Yes, the large family supplement from the second child. Child benefit is tax-free and paid until the child turns 16.",
+   "end": 78.8
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 80.3,
+   "orig_lang": "en",
+   "orig_text": "The rent for our three-room flat is 11,500 kronor. Our income is low at the moment.",
+   "answer_start": 95.26,
+   "answer_lang": "sv",
+   "answer_text": "Hyran är 11 500 kronor för tre rum och kök. Vår inkomst är låg just nu.",
+   "end": 104.12
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 105.62,
+   "orig_lang": "sv",
+   "orig_text": "Bostadsbidrag beräknas på inkomst, hyra, bostadsyta och antal barn. Ansök med hyreskontrakt och inkomstuppgifter.",
+   "answer_start": 126.18,
+   "answer_lang": "en",
+   "answer_text": "Housing allowance is calculated based on income, rent, floor area and number of children. Apply with the tenancy contract and income information.",
+   "end": 136.83
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 138.33,
+   "orig_lang": "en",
+   "orig_text": "I work part-time and my husband is unemployed. Income changes monthly.",
+   "answer_start": 149.87,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetar deltid och mannen är arbetslös. Inkomsten varierar varje månad.",
+   "end": 157.94
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 159.44,
+   "orig_lang": "sv",
+   "orig_text": "Ange beräknad årsinkomst och anmäl ändringar direkt, annars kan återkrav uppstå vid avstämning.",
+   "answer_start": 173.63,
+   "answer_lang": "en",
+   "answer_text": "State expected annual income and report changes immediately, otherwise repayment may be required at reconciliation.",
+   "end": 181.74
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 183.24,
+   "orig_lang": "en",
+   "orig_text": "And study allowance for our 17-year-old? He starts upper secondary school in the autumn.",
+   "answer_start": 196.47,
+   "answer_lang": "sv",
+   "answer_text": "Studiebidrag för sjuttonåringen då? Han börjar gymnasiet i höst.",
+   "end": 203.46
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 204.96,
+   "orig_lang": "sv",
+   "orig_text": "Studiebidrag från CSN ersätter barnbidraget från kvartalet efter 16-årsdagen, vid heltidsstudier.",
+   "answer_start": 220.41,
+   "answer_lang": "en",
+   "answer_text": "For full-time studies, CSN study allowance replaces child benefit from the quarter after the 16th birthday.",
+   "end": 228.21
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 229.71,
+   "orig_lang": "en",
+   "orig_text": "Does housing allowance affect municipal financial assistance?",
+   "answer_start": 238.21,
+   "answer_lang": "sv",
+   "answer_text": "Kan bostadsbidrag påverka ekonomiskt bistånd från kommunen?",
+   "end": 243.76
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 245.26,
+   "orig_lang": "sv",
+   "orig_text": "Ja, alla inkomster räknas vid biståndsprövning. Informera socialtjänsten om beslutet.",
+   "answer_start": 261.6,
+   "answer_lang": "en",
+   "answer_text": "Yes, all income is counted in the assistance assessment. Notify the social services of the decision.",
+   "end": 269.43
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 270.93,
+   "orig_lang": "en",
+   "orig_text": "We're moving to a larger flat in September. Do we need to apply again?",
+   "answer_start": 282.14,
+   "answer_lang": "sv",
+   "answer_text": "Vi flyttar till större lägenhet i september. Måste vi ansöka på nytt?",
+   "end": 289.38
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 290.88,
+   "orig_lang": "sv",
+   "orig_text": "Anmäl flytt och ny hyra inom 14 dagar. Bostadsbidraget räknas om från flyttmånaden.",
+   "answer_start": 307.32,
+   "answer_lang": "en",
+   "answer_text": "Report the move and new rent within 14 days. Housing allowance is recalculated from the month of the move.",
+   "end": 315.55
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 317.05,
+   "orig_lang": "en",
+   "orig_text": "Thank you. Help us fill in the application so the figures are correct.",
+   "answer_start": 327.42,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Hjälp oss fylla i ansökan så siffrorna blir rätt.",
+   "end": 333.16
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 334.66,
+   "orig_lang": "sv",
+   "orig_text": "Vi går igenom inkomst per person, hyra inklusive värme och barnens personnummer steg för steg.",
+   "answer_start": 348.01,
+   "answer_lang": "en",
+   "answer_text": "We'll go through each person's income, rent including heating, and the children's personal identity numbers step by step.",
+   "end": 355.88
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 357.38,
+   "orig_lang": "en",
+   "orig_text": "Okay. With housing allowance we can pay the rent without borrowing money.",
+   "answer_start": 368.08,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Med bostadsbidrag klarar vi hyran utan att låna.",
+   "end": 374.06
+  }
+ ],
+ "duration": 376.3
+}

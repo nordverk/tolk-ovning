@@ -1,0 +1,282 @@
+{
+ "title": "遗产清册与继承 (Bouppteckning och arv)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Din mamma har avlidit. Bouppteckning ska göras inom tre månader och registreras hos Skatteverket.",
+   "en": "Your mother has passed away. The estate inventory should be completed within three months and registered with the Tax Agency."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag och min bror är arvingar. Mamma hade lägenhet, bankkonton och skulder på kreditkort.",
+   "en": "My brother and I are heirs. Mum had a flat, bank accounts and credit card debts."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bouppteckningen listar tillgångar och skulder på dödsdagen, samt arvingar och testamente om det finns.",
+   "en": "The estate inventory lists assets and debts on the date of death, plus heirs and any will."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bror bor i Kina och kan inte komma. Kan han ge fullmakt till mig?",
+   "en": "My brother lives in China and can't come. Can he give me power of attorney?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, fullmakt för bouppteckning och arvskifte. Två förrättningsmän ska intyga uppgifterna.",
+   "en": "Yes, power of attorney for the estate inventory and estate division. Two executors certify the information."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om skulderna är större än tillgångarna? Ärver vi skulderna?",
+   "en": "What if debts exceed assets? Do we inherit debts?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "I Sverige ärver man inte skulder personligen. Dödsboet betalar skulderna så långt tillgångarna räcker.",
+   "en": "In Sweden you don't personally inherit debts. The estate pays debts to the extent of its assets."
+  },
+  {
+   "speaker": "client",
+   "sv": "Lägenheten är bostadsrätt värd 2,5 miljoner. Ska den säljas eller kan jag köpa ut bror?",
+   "en": "The flat is a housing cooperative worth 2.5 million. Should it be sold, or do I buy out my brother's share?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Arvskifte avtalas mellan arvingarna. Värdering görs av mäklare, lagfart och föreningens godkännande behövs.",
+   "en": "Estate division is by agreement between heirs. An agent values it, and title registration and association approval are needed."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mamma hade testamente som ger mig mer eftersom jag vårdade henne. Gäller det?",
+   "en": "Mum had a will giving me more because I cared for her. Is it valid?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Testamente ska delges arvingarna. Bröstarvingar har rätt till laglott, hälften av arvslotten, trots testamente.",
+   "en": "The will should be notified to the heirs. Direct heirs are entitled to the statutory share, half the inheritance share, despite a will."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bankkontona är spärrade. Hur betalar vi begravning och räkningar under tiden?",
+   "en": "The bank accounts are frozen. How do we pay the funeral and bills in the meantime?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Dödsboets räkningar, begravning och bouppteckning kan betalas från kontot med fakturor till banken.",
+   "en": "Estate bills, the funeral and the inventory can be paid from the account to the bank against invoices."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi anlitar jurist för bouppteckningen. Kostnaden tas från dödsboet, eller hur?",
+   "en": "We'll hire a lawyer for the estate inventory. Costs come from the estate, right?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, skäliga kostnader betalas av dödsboet. Skatteverket registrerar bouppteckningen inom ungefär fyra veckor.",
+   "en": "Yes, reasonable costs are paid by the estate. The Tax Agency registers the estate inventory in about four weeks."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag samlar kontoutdrag, lagfart och testamentet till mötet nästa vecka.",
+   "en": "Thank you. I'll gather statements, title documents and the will for next week's meeting."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Din mamma har avlidit. Bouppteckning ska göras inom tre månader och registreras hos Skatteverket.",
+   "answer_start": 16.57,
+   "answer_lang": "en",
+   "answer_text": "Your mother has passed away. The estate inventory should be completed within three months and registered with the Tax Agency.",
+   "end": 25.06
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 26.56,
+   "orig_lang": "en",
+   "orig_text": "My brother and I are heirs. Mum had a flat, bank accounts and credit card debts.",
+   "answer_start": 39.74,
+   "answer_lang": "sv",
+   "answer_text": "Jag och min bror är arvingar. Mamma hade lägenhet, bankkonton och skulder på kreditkort.",
+   "end": 48.46
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 49.96,
+   "orig_lang": "sv",
+   "orig_text": "Bouppteckningen listar tillgångar och skulder på dödsdagen, samt arvingar och testamente om det finns.",
+   "answer_start": 63.96,
+   "answer_lang": "en",
+   "answer_text": "The estate inventory lists assets and debts on the date of death, plus heirs and any will.",
+   "end": 70.29
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 71.79,
+   "orig_lang": "en",
+   "orig_text": "My brother lives in China and can't come. Can he give me power of attorney?",
+   "answer_start": 83.19,
+   "answer_lang": "sv",
+   "answer_text": "Bror bor i Kina och kan inte komma. Kan han ge fullmakt till mig?",
+   "end": 89.74
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 91.24,
+   "orig_lang": "sv",
+   "orig_text": "Ja, fullmakt för bouppteckning och arvskifte. Två förrättningsmän ska intyga uppgifterna.",
+   "answer_start": 106.99,
+   "answer_lang": "en",
+   "answer_text": "Yes, power of attorney for the estate inventory and estate division. Two executors certify the information.",
+   "end": 115.32
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 116.82,
+   "orig_lang": "en",
+   "orig_text": "What if debts exceed assets? Do we inherit debts?",
+   "answer_start": 126.3,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om skulderna är större än tillgångarna? Ärver vi skulderna?",
+   "end": 133.32
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 134.82,
+   "orig_lang": "sv",
+   "orig_text": "I Sverige ärver man inte skulder personligen. Dödsboet betalar skulderna så långt tillgångarna räcker.",
+   "answer_start": 151.17,
+   "answer_lang": "en",
+   "answer_text": "In Sweden you don't personally inherit debts. The estate pays debts to the extent of its assets.",
+   "end": 158.61
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 160.11,
+   "orig_lang": "en",
+   "orig_text": "The flat is a housing cooperative worth 2.5 million. Should it be sold, or do I buy out my brother's share?",
+   "answer_start": 176.66,
+   "answer_lang": "sv",
+   "answer_text": "Lägenheten är bostadsrätt värd 2,5 miljoner. Ska den säljas eller kan jag köpa ut bror?",
+   "end": 185.76
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 187.26,
+   "orig_lang": "sv",
+   "orig_text": "Arvskifte avtalas mellan arvingarna. Värdering görs av mäklare, lagfart och föreningens godkännande behövs.",
+   "answer_start": 205.38,
+   "answer_lang": "en",
+   "answer_text": "Estate division is by agreement between heirs. An agent values it, and title registration and association approval are needed.",
+   "end": 215.1
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 216.6,
+   "orig_lang": "en",
+   "orig_text": "Mum had a will giving me more because I cared for her. Is it valid?",
+   "answer_start": 226.97,
+   "answer_lang": "sv",
+   "answer_text": "Mamma hade testamente som ger mig mer eftersom jag vårdade henne. Gäller det?",
+   "end": 233.77
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 235.27,
+   "orig_lang": "sv",
+   "orig_text": "Testamente ska delges arvingarna. Bröstarvingar har rätt till laglott, hälften av arvslotten, trots testamente.",
+   "answer_start": 253.99,
+   "answer_lang": "en",
+   "answer_text": "The will should be notified to the heirs. Direct heirs are entitled to the statutory share, half the inheritance share, despite a will.",
+   "end": 263.64
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 265.14,
+   "orig_lang": "en",
+   "orig_text": "The bank accounts are frozen. How do we pay the funeral and bills in the meantime?",
+   "answer_start": 277.57,
+   "answer_lang": "sv",
+   "answer_text": "Bankkontona är spärrade. Hur betalar vi begravning och räkningar under tiden?",
+   "end": 285.35
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 286.85,
+   "orig_lang": "sv",
+   "orig_text": "Dödsboets räkningar, begravning och bouppteckning kan betalas från kontot med fakturor till banken.",
+   "answer_start": 301.23,
+   "answer_lang": "en",
+   "answer_text": "Estate bills, the funeral and the inventory can be paid from the account to the bank against invoices.",
+   "end": 307.81
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 309.31,
+   "orig_lang": "en",
+   "orig_text": "We'll hire a lawyer for the estate inventory. Costs come from the estate, right?",
+   "answer_start": 320.99,
+   "answer_lang": "sv",
+   "answer_text": "Vi anlitar jurist för bouppteckningen. Kostnaden tas från dödsboet, eller hur?",
+   "end": 329.49
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 330.99,
+   "orig_lang": "sv",
+   "orig_text": "Ja, skäliga kostnader betalas av dödsboet. Skatteverket registrerar bouppteckningen inom ungefär fyra veckor.",
+   "answer_start": 350.19,
+   "answer_lang": "en",
+   "answer_text": "Yes, reasonable costs are paid by the estate. The Tax Agency registers the estate inventory in about four weeks.",
+   "end": 358.9
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 360.4,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I'll gather statements, title documents and the will for next week's meeting.",
+   "answer_start": 373.11,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag samlar kontoutdrag, lagfart och testamentet till mötet nästa vecka.",
+   "end": 380.91
+  }
+ ],
+ "duration": 383.17
+}

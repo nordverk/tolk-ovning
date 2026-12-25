@@ -1,0 +1,214 @@
+{
+ "title": "通用10 投诉与不满处理 (Klagomål och missnöje)",
+ "lang": "en",
+ "priority": -91,
+ "turns": [
+  {
+   "speaker": "client",
+   "sv": "Ursäkta, jag måste säga att jag har svårt att förstå tolken i dag. Dialekten är annorlunda än min.",
+   "en": "Excuse me, I have to say that I'm having difficulty understanding the interpreter today. The dialect is different from mine."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tack för att du säger det direkt. Vi pausar samtalet och ser om vi kan lösa det på en gång.",
+   "en": "Thank you for saying so directly. We'll pause the conversation and see if we can solve it straight away."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det är inte tolkens fel, men vissa ord betyder något annat där jag kommer ifrån.",
+   "en": "It's not the interpreter's fault, but some words mean something else where I come from."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi kan boka en ny tid med en annan tolk, eller fortsätta långsammare om du vill försöka.",
+   "en": "We can book a new appointment with a different interpreter, or continue more slowly if you'd like to try."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill helst boka om. Det här samtalet är för viktigt för att jag ska missförstå något.",
+   "en": "I'd prefer to rebook. This conversation is too important for me to misunderstand anything."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det respekterar jag. Jag bokar om mötet och noterar att du önskar en tolk med din dialekt.",
+   "en": "I respect that. I'll rebook the meeting and note that you would like an interpreter with your dialect."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är också missnöjd med att beslutet tog så lång tid. Vart kan jag vända mig med det?",
+   "en": "I'm also dissatisfied that the decision took so long. Where can I turn with that?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan lämna ett skriftligt klagomål till vår chef. Jag ger dig adressen och förklarar hur det går till.",
+   "en": "You can submit a written complaint to our manager. I'll give you the address and explain how it works."
+  },
+  {
+   "speaker": "client",
+   "sv": "Påverkar ett klagomål mitt ärende negativt? Jag vill inte få problem för att jag klagar.",
+   "en": "Will a complaint affect my case negatively? I don't want problems because I complain."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, du har rätt att klaga. Klagomålet hanteras separat och påverkar inte bedömningen av ditt ärende.",
+   "en": "No, you have the right to complain. The complaint is handled separately and doesn't affect the assessment of your case."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan tolken hjälpa mig att skriva klagomålet efter mötet?",
+   "en": "Can the interpreter help me write the complaint after the meeting?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tolken översätter bara under uppdraget. Men jag kan boka en tid där vi går igenom klagomålet tillsammans med tolk.",
+   "en": "The interpreter only translates during the assignment. But I can book an appointment where we go through the complaint together with an interpreter."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "client",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ursäkta, jag måste säga att jag har svårt att förstå tolken i dag. Dialekten är annorlunda än min.",
+   "answer_start": 16.66,
+   "answer_lang": "en",
+   "answer_text": "Excuse me, I have to say that I'm having difficulty understanding the interpreter today. The dialect is different from mine.",
+   "end": 24.85
+  },
+  {
+   "turn": 2,
+   "speaker": "soc",
+   "direction": "en->sv",
+   "start": 26.35,
+   "orig_lang": "en",
+   "orig_text": "Thank you for saying so directly. We'll pause the conversation and see if we can solve it straight away.",
+   "answer_start": 41.4,
+   "answer_lang": "sv",
+   "answer_text": "Tack för att du säger det direkt. Vi pausar samtalet och ser om vi kan lösa det på en gång.",
+   "end": 48.6
+  },
+  {
+   "turn": 3,
+   "speaker": "client",
+   "direction": "sv->en",
+   "start": 50.1,
+   "orig_lang": "sv",
+   "orig_text": "Det är inte tolkens fel, men vissa ord betyder något annat där jag kommer ifrån.",
+   "answer_start": 61.63,
+   "answer_lang": "en",
+   "answer_text": "It's not the interpreter's fault, but some words mean something else where I come from.",
+   "end": 66.74
+  },
+  {
+   "turn": 4,
+   "speaker": "soc",
+   "direction": "en->sv",
+   "start": 68.24,
+   "orig_lang": "en",
+   "orig_text": "We can book a new appointment with a different interpreter, or continue more slowly if you'd like to try.",
+   "answer_start": 81.7,
+   "answer_lang": "sv",
+   "answer_text": "Vi kan boka en ny tid med en annan tolk, eller fortsätta långsammare om du vill försöka.",
+   "end": 87.85
+  },
+  {
+   "turn": 5,
+   "speaker": "client",
+   "direction": "sv->en",
+   "start": 89.35,
+   "orig_lang": "sv",
+   "orig_text": "Jag vill helst boka om. Det här samtalet är för viktigt för att jag ska missförstå något.",
+   "answer_start": 104.33,
+   "answer_lang": "en",
+   "answer_text": "I'd prefer to rebook. This conversation is too important for me to misunderstand anything.",
+   "end": 110.89
+  },
+  {
+   "turn": 6,
+   "speaker": "soc",
+   "direction": "en->sv",
+   "start": 112.39,
+   "orig_lang": "en",
+   "orig_text": "I respect that. I'll rebook the meeting and note that you would like an interpreter with your dialect.",
+   "answer_start": 126.18,
+   "answer_lang": "sv",
+   "answer_text": "Det respekterar jag. Jag bokar om mötet och noterar att du önskar en tolk med din dialekt.",
+   "end": 133.89
+  },
+  {
+   "turn": 7,
+   "speaker": "client",
+   "direction": "sv->en",
+   "start": 135.39,
+   "orig_lang": "sv",
+   "orig_text": "Jag är också missnöjd med att beslutet tog så lång tid. Vart kan jag vända mig med det?",
+   "answer_start": 149.86,
+   "answer_lang": "en",
+   "answer_text": "I'm also dissatisfied that the decision took so long. Where can I turn with that?",
+   "end": 155.96
+  },
+  {
+   "turn": 8,
+   "speaker": "soc",
+   "direction": "en->sv",
+   "start": 157.46,
+   "orig_lang": "en",
+   "orig_text": "You can submit a written complaint to our manager. I'll give you the address and explain how it works.",
+   "answer_start": 171.44,
+   "answer_lang": "sv",
+   "answer_text": "Du kan lämna ett skriftligt klagomål till vår chef. Jag ger dig adressen och förklarar hur det går till.",
+   "end": 179.29
+  },
+  {
+   "turn": 9,
+   "speaker": "client",
+   "direction": "sv->en",
+   "start": 180.79,
+   "orig_lang": "sv",
+   "orig_text": "Påverkar ett klagomål mitt ärende negativt? Jag vill inte få problem för att jag klagar.",
+   "answer_start": 196.81,
+   "answer_lang": "en",
+   "answer_text": "Will a complaint affect my case negatively? I don't want problems because I complain.",
+   "end": 202.93
+  },
+  {
+   "turn": 10,
+   "speaker": "soc",
+   "direction": "en->sv",
+   "start": 204.43,
+   "orig_lang": "en",
+   "orig_text": "No, you have the right to complain. The complaint is handled separately and doesn't affect the assessment of your case.",
+   "answer_start": 221.12,
+   "answer_lang": "sv",
+   "answer_text": "Nej, du har rätt att klaga. Klagomålet hanteras separat och påverkar inte bedömningen av ditt ärende.",
+   "end": 229.57
+  },
+  {
+   "turn": 11,
+   "speaker": "client",
+   "direction": "sv->en",
+   "start": 231.07,
+   "orig_lang": "sv",
+   "orig_text": "Kan tolken hjälpa mig att skriva klagomålet efter mötet?",
+   "answer_start": 241.29,
+   "answer_lang": "en",
+   "answer_text": "Can the interpreter help me write the complaint after the meeting?",
+   "end": 245.06
+  },
+  {
+   "turn": 12,
+   "speaker": "soc",
+   "direction": "en->sv",
+   "start": 246.56,
+   "orig_lang": "en",
+   "orig_text": "The interpreter only translates during the assignment. But I can book an appointment where we go through the complaint together with an interpreter.",
+   "answer_start": 264.65,
+   "answer_lang": "sv",
+   "answer_text": "Tolken översätter bara under uppdraget. Men jag kan boka en tid där vi går igenom klagomålet tillsammans med tolk.",
+   "end": 273.68
+  }
+ ],
+ "duration": 275.73
+}

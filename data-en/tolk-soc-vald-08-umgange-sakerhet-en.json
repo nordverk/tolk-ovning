@@ -1,0 +1,282 @@
+{
+ "title": "暴力后探视安全 (Umgänge – säkerhet efter våld)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Frågan är umgänge mellan barnen och pappan som utövat våld mot dig. Barnens säkerhet avgör.",
+   "en": "The question is the children's contact with their father, who subjected you to violence. The children's safety decides."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han säger att han gått behandling och vill träffa barnen varannan helg utan stöd.",
+   "en": "He says he's had treatment and wants to see the children every other weekend without support."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Riskbedömning görs utifrån våldets allvar, förändring över tid och barnens egna upplevelser och önskemål.",
+   "en": "Risk assessment is based on the severity of violence, change over time, and the children's own experiences and wishes."
+  },
+  {
+   "speaker": "client",
+   "sv": "Dottern, tio år, vill träffa pappa men är rädd när han höjer rösten.",
+   "en": "Our ten-year-old daughter wants to see Dad, but gets frightened when he raises his voice."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Umgänge med umgängesstöd på neutral plats kan prövas, med tydliga regler och avbrytande vid hot.",
+   "en": "Contact with support in a neutral place can be tried, with clear rules and interruption if there are threats."
+  },
+  {
+   "speaker": "client",
+   "sv": "Överlämning ska inte ske hemma hos mig. Han får inte veta vår adress.",
+   "en": "Handovers shouldn't be at my home. He mustn't know our address."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Överlämning sker via umgängeslokalen eller skola. Din adress skyddas av sekretess.",
+   "en": "Handovers go through the contact centre or school. Your address is protected by confidentiality."
+  },
+  {
+   "speaker": "client",
+   "sv": "Behandlingen för våldsutövare, hur vet vi att den fungerar?",
+   "en": "Perpetrator treatment — how do we know it works?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Uppföljning med behandlare, nykterhet och beteendeförändring över tid krävs, inte bara intyg om deltagande.",
+   "en": "Follow-up with the therapist, sobriety and behaviour change over time are needed, not just attendance certificates."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om han hotar mig via barnen eller frågar var vi bor under umgänget?",
+   "en": "What if he threatens me through the children or asks where we live during contact?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Umgängesstödet rapporterar och umgänget kan pausas. Barn ska aldrig vara budbärare i konflikten.",
+   "en": "Contact support reports it, and contact can be paused. Children should never be messengers in conflict."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tingsrätten beslutar om umgänge om vi inte enas. Socialtjänsten gör utredning.",
+   "en": "If we disagree, the district court decides contact. Social services investigate."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vårdnadsutredningen belyser våld, risk och barnets bästa. Ditt skyddsbehov vägs in.",
+   "en": "The custody investigation clarifies violence, risk and the children's best interests. Your protection needs are included."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill att barnen har relation till pappa om det är tryggt. Men tryggheten först.",
+   "en": "If it's safe, I want the children to have a relationship with Dad. But safety first."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är en klok hållning. Planen omprövas var tredje månad utifrån hur umgängena fungerat.",
+   "en": "That's a wise attitude. The plan is reviewed every three months based on how contact goes."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Skriv reglerna tydligt så barnen vet vad som gäller.",
+   "en": "Thank you. Clear written rules let the children know what applies."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Frågan är umgänge mellan barnen och pappan som utövat våld mot dig. Barnens säkerhet avgör.",
+   "answer_start": 15.91,
+   "answer_lang": "en",
+   "answer_text": "The question is the children's contact with their father, who subjected you to violence. The children's safety decides.",
+   "end": 24.41
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 25.91,
+   "orig_lang": "en",
+   "orig_text": "He says he's had treatment and wants to see the children every other weekend without support.",
+   "answer_start": 36.7,
+   "answer_lang": "sv",
+   "answer_text": "Han säger att han gått behandling och vill träffa barnen varannan helg utan stöd.",
+   "end": 42.61
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 44.11,
+   "orig_lang": "sv",
+   "orig_text": "Riskbedömning görs utifrån våldets allvar, förändring över tid och barnens egna upplevelser och önskemål.",
+   "answer_start": 59.35,
+   "answer_lang": "en",
+   "answer_text": "Risk assessment is based on the severity of violence, change over time, and the children's own experiences and wishes.",
+   "end": 67.39
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 68.89,
+   "orig_lang": "en",
+   "orig_text": "Our ten-year-old daughter wants to see Dad, but gets frightened when he raises his voice.",
+   "answer_start": 80.25,
+   "answer_lang": "sv",
+   "answer_text": "Dottern, tio år, vill träffa pappa men är rädd när han höjer rösten.",
+   "end": 86.28
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 87.78,
+   "orig_lang": "sv",
+   "orig_text": "Umgänge med umgängesstöd på neutral plats kan prövas, med tydliga regler och avbrytande vid hot.",
+   "answer_start": 102.11,
+   "answer_lang": "en",
+   "answer_text": "Contact with support in a neutral place can be tried, with clear rules and interruption if there are threats.",
+   "end": 108.95
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 110.45,
+   "orig_lang": "en",
+   "orig_text": "Handovers shouldn't be at my home. He mustn't know our address.",
+   "answer_start": 120.78,
+   "answer_lang": "sv",
+   "answer_text": "Överlämning ska inte ske hemma hos mig. Han får inte veta vår adress.",
+   "end": 127.14
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 128.64,
+   "orig_lang": "sv",
+   "orig_text": "Överlämning sker via umgängeslokalen eller skola. Din adress skyddas av sekretess.",
+   "answer_start": 143.82,
+   "answer_lang": "en",
+   "answer_text": "Handovers go through the contact centre or school. Your address is protected by confidentiality.",
+   "end": 151.24
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 152.74,
+   "orig_lang": "en",
+   "orig_text": "Perpetrator treatment — how do we know it works?",
+   "answer_start": 160.44,
+   "answer_lang": "sv",
+   "answer_text": "Behandlingen för våldsutövare, hur vet vi att den fungerar?",
+   "end": 165.95
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 167.45,
+   "orig_lang": "sv",
+   "orig_text": "Uppföljning med behandlare, nykterhet och beteendeförändring över tid krävs, inte bara intyg om deltagande.",
+   "answer_start": 183.23,
+   "answer_lang": "en",
+   "answer_text": "Follow-up with the therapist, sobriety and behaviour change over time are needed, not just attendance certificates.",
+   "end": 191.03
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 192.53,
+   "orig_lang": "en",
+   "orig_text": "What if he threatens me through the children or asks where we live during contact?",
+   "answer_start": 202.53,
+   "answer_lang": "sv",
+   "answer_text": "Om han hotar mig via barnen eller frågar var vi bor under umgänget?",
+   "end": 207.74
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 209.24,
+   "orig_lang": "sv",
+   "orig_text": "Umgängesstödet rapporterar och umgänget kan pausas. Barn ska aldrig vara budbärare i konflikten.",
+   "answer_start": 225.17,
+   "answer_lang": "en",
+   "answer_text": "Contact support reports it, and contact can be paused. Children should never be messengers in conflict.",
+   "end": 233.21
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 234.71,
+   "orig_lang": "en",
+   "orig_text": "If we disagree, the district court decides contact. Social services investigate.",
+   "answer_start": 248.03,
+   "answer_lang": "sv",
+   "answer_text": "Tingsrätten beslutar om umgänge om vi inte enas. Socialtjänsten gör utredning.",
+   "end": 256.14
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 257.64,
+   "orig_lang": "sv",
+   "orig_text": "Vårdnadsutredningen belyser våld, risk och barnets bästa. Ditt skyddsbehov vägs in.",
+   "answer_start": 273.06,
+   "answer_lang": "en",
+   "answer_text": "The custody investigation clarifies violence, risk and the children's best interests. Your protection needs are included.",
+   "end": 282.11
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 283.61,
+   "orig_lang": "en",
+   "orig_text": "If it's safe, I want the children to have a relationship with Dad. But safety first.",
+   "answer_start": 296.18,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill att barnen har relation till pappa om det är tryggt. Men tryggheten först.",
+   "end": 303.39
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 304.89,
+   "orig_lang": "sv",
+   "orig_text": "Det är en klok hållning. Planen omprövas var tredje månad utifrån hur umgängena fungerat.",
+   "answer_start": 320.62,
+   "answer_lang": "en",
+   "answer_text": "That's a wise attitude. The plan is reviewed every three months based on how contact goes.",
+   "end": 327.79
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 329.29,
+   "orig_lang": "en",
+   "orig_text": "Thank you. Clear written rules let the children know what applies.",
+   "answer_start": 339.52,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Skriv reglerna tydligt så barnen vet vad som gäller.",
+   "end": 345.34
+  }
+ ],
+ "duration": 347.56
+}

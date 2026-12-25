@@ -1,0 +1,282 @@
+{
+ "title": "家暴报警衔接 (Polisanmälan – våld i nära relation)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Vi ska till polisen för att anmäla misshandel och hot från din före detta partner.",
+   "en": "We're going to the police to report assault and threats by your former partner."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är rädd att han ska hämnas om jag anmäler. Han sa att ingen tror på mig.",
+   "en": "I'm afraid he'll retaliate if I report him. He says no one will believe me."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Polisen gör en riskbedömning och kan besluta om kontaktförbud. Du får målsägandebiträde vid behov.",
+   "en": "The police do a risk assessment and can decide on a restraining order. If needed, you get counsel for the injured party."
+  },
+  {
+   "speaker": "client",
+   "sv": "Blåmärkena fotograferade sjukhuset i går. Journalen finns också.",
+   "en": "The hospital photographed the bruises yesterday. It's in the medical record too."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Rättsintyg och foton är viktig bevisning. Spara sms, hot och vittnen som hört bråken.",
+   "en": "Forensic certificates and photos are important evidence. Save text messages, threats and witnesses who heard arguments."
+  },
+  {
+   "speaker": "client",
+   "sv": "Förhöret hos polisen, får jag tolk och stödperson med mig?",
+   "en": "At the police interview, can I bring an interpreter and a support person?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, tolk bokas och stöd från brottsofferjouren kan följa med. Du berättar i din takt, pauser är okej.",
+   "en": "Yes, an interpreter is booked, and victim support can accompany you. You tell your story at your own pace and can take breaks."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han har nyckel till lägenheten fortfarande. Jag sover hos väninna nu.",
+   "en": "He still has a key to the flat. I'm sleeping at a friend's now."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Byt lås med hyresvärdens tillstånd och begär kontaktförbud som omfattar bostaden och arbetsplatsen.",
+   "en": "Change the lock with the landlord's permission, and request a restraining order covering home and workplace."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnen var hemma när han slog mig. Ska de förhöras av polisen?",
+   "en": "The children were home when he hit me. Will they be questioned by police?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Barnförhör sker på Barnahus med specialutbildad polis, om det behövs för utredningen och barnets bästa.",
+   "en": "If needed for the investigation and the children's best interests, child interviews are held at a children's house by trained police."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer efter anmälan? Blir han gripen i dag?",
+   "en": "What happens after the report? Will he be arrested today?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Åklagaren beslutar om anhållande utifrån bevis och risk för fortsatt brott. Du informeras om beslut.",
+   "en": "The prosecutor decides on detention based on evidence and risk of continued crime. You'll be informed of decisions."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ekonomiskt är jag beroende av honom. Utan hans lön klarar jag inte hyran.",
+   "en": "Financially I depend on him. Without his salary I can't pay the rent."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Socialtjänsten prövar ekonomiskt bistånd akut. Ingen ska behöva stanna i våld av ekonomiska skäl.",
+   "en": "Social services examine emergency financial assistance. No one should stay in violence for financial reasons."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej, jag anmäler. Jag vill leva utan rädsla för mig och barnen.",
+   "en": "Okay, I'll report it. I want to live without fear for me and the children."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vi ska till polisen för att anmäla misshandel och hot från din före detta partner.",
+   "answer_start": 10.81,
+   "answer_lang": "en",
+   "answer_text": "We're going to the police to report assault and threats by your former partner.",
+   "end": 15.61
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 17.11,
+   "orig_lang": "en",
+   "orig_text": "I'm afraid he'll retaliate if I report him. He says no one will believe me.",
+   "answer_start": 28.84,
+   "answer_lang": "sv",
+   "answer_text": "Jag är rädd att han ska hämnas om jag anmäler. Han sa att ingen tror på mig.",
+   "end": 35.82
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 37.32,
+   "orig_lang": "sv",
+   "orig_text": "Polisen gör en riskbedömning och kan besluta om kontaktförbud. Du får målsägandebiträde vid behov.",
+   "answer_start": 54.62,
+   "answer_lang": "en",
+   "answer_text": "The police do a risk assessment and can decide on a restraining order. If needed, you get counsel for the injured party.",
+   "end": 63.14
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 64.64,
+   "orig_lang": "en",
+   "orig_text": "The hospital photographed the bruises yesterday. It's in the medical record too.",
+   "answer_start": 76.65,
+   "answer_lang": "sv",
+   "answer_text": "Blåmärkena fotograferade sjukhuset i går. Journalen finns också.",
+   "end": 83.75
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 85.25,
+   "orig_lang": "sv",
+   "orig_text": "Rättsintyg och foton är viktig bevisning. Spara sms, hot och vittnen som hört bråken.",
+   "answer_start": 101.66,
+   "answer_lang": "en",
+   "answer_text": "Forensic certificates and photos are important evidence. Save text messages, threats and witnesses who heard arguments.",
+   "end": 110.9
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 112.4,
+   "orig_lang": "en",
+   "orig_text": "At the police interview, can I bring an interpreter and a support person?",
+   "answer_start": 121.79,
+   "answer_lang": "sv",
+   "answer_text": "Förhöret hos polisen, får jag tolk och stödperson med mig?",
+   "end": 126.86
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 128.36,
+   "orig_lang": "sv",
+   "orig_text": "Ja, tolk bokas och stöd från brottsofferjouren kan följa med. Du berättar i din takt, pauser är okej.",
+   "answer_start": 146.48,
+   "answer_lang": "en",
+   "answer_text": "Yes, an interpreter is booked, and victim support can accompany you. You tell your story at your own pace and can take breaks.",
+   "end": 155.62
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 157.12,
+   "orig_lang": "en",
+   "orig_text": "He still has a key to the flat. I'm sleeping at a friend's now.",
+   "answer_start": 167.54,
+   "answer_lang": "sv",
+   "answer_text": "Han har nyckel till lägenheten fortfarande. Jag sover hos väninna nu.",
+   "end": 174.1
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 175.6,
+   "orig_lang": "sv",
+   "orig_text": "Byt lås med hyresvärdens tillstånd och begär kontaktförbud som omfattar bostaden och arbetsplatsen.",
+   "answer_start": 189.6,
+   "answer_lang": "en",
+   "answer_text": "Change the lock with the landlord's permission, and request a restraining order covering home and workplace.",
+   "end": 196.37
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 197.87,
+   "orig_lang": "en",
+   "orig_text": "The children were home when he hit me. Will they be questioned by police?",
+   "answer_start": 208.62,
+   "answer_lang": "sv",
+   "answer_text": "Barnen var hemma när han slog mig. Ska de förhöras av polisen?",
+   "end": 215.2
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 216.7,
+   "orig_lang": "sv",
+   "orig_text": "Barnförhör sker på Barnahus med specialutbildad polis, om det behövs för utredningen och barnets bästa.",
+   "answer_start": 230.85,
+   "answer_lang": "en",
+   "answer_text": "If needed for the investigation and the children's best interests, child interviews are held at a children's house by trained police.",
+   "end": 239.03
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 240.53,
+   "orig_lang": "en",
+   "orig_text": "What happens after the report? Will he be arrested today?",
+   "answer_start": 250.57,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer efter anmälan? Blir han gripen i dag?",
+   "end": 256.68
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 258.18,
+   "orig_lang": "sv",
+   "orig_text": "Åklagaren beslutar om anhållande utifrån bevis och risk för fortsatt brott. Du informeras om beslut.",
+   "answer_start": 275.51,
+   "answer_lang": "en",
+   "answer_text": "The prosecutor decides on detention based on evidence and risk of continued crime. You'll be informed of decisions.",
+   "end": 283.93
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 285.43,
+   "orig_lang": "en",
+   "orig_text": "Financially I depend on him. Without his salary I can't pay the rent.",
+   "answer_start": 296.83,
+   "answer_lang": "sv",
+   "answer_text": "Ekonomiskt är jag beroende av honom. Utan hans lön klarar jag inte hyran.",
+   "end": 304.03
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 305.53,
+   "orig_lang": "sv",
+   "orig_text": "Socialtjänsten prövar ekonomiskt bistånd akut. Ingen ska behöva stanna i våld av ekonomiska skäl.",
+   "answer_start": 322.77,
+   "answer_lang": "en",
+   "answer_text": "Social services examine emergency financial assistance. No one should stay in violence for financial reasons.",
+   "end": 331.48
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 332.98,
+   "orig_lang": "en",
+   "orig_text": "Okay, I'll report it. I want to live without fear for me and the children.",
+   "answer_start": 344.24,
+   "answer_lang": "sv",
+   "answer_text": "Okej, jag anmäler. Jag vill leva utan rädsla för mig och barnen.",
+   "end": 351.42
+  }
+ ],
+ "duration": 353.66
+}

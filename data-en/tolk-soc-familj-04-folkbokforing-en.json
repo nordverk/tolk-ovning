@@ -1,0 +1,282 @@
+{
+ "title": "户籍登记 folkbokföring (Folkbokföring)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du ska anmäla flytt till Skatteverket inom en vecka efter att du flyttat till ny adress.",
+   "en": "Report your move to the Tax Agency within a week of moving to a new address."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag flyttar från Malmö till Emmaboda för arbete. Ska jag anmäla även till arbetsgivare och bank?",
+   "en": "I moved from Malmö to Emmaboda for work. Should I also notify my employer and bank?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Folkbokföringen uppdaterar många myndigheter automatiskt, men bank, försäkring och föreningar meddelar du själv.",
+   "en": "Population registration automatically updates many agencies, but you notify banks, insurers and associations yourself."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min dotter flyttar med mig och ska byta skola. Hur anmäls barnets flytt?",
+   "en": "My daughter moves with me and changes school. How is a child's move reported?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vårdnadshavare anmäler barnets flytt. Vid gemensam vårdnad ska båda godkänna om barnet flyttar.",
+   "en": "Custodians report the child's move. With joint custody, both should approve the child's move."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag bor inneboende hos en vän först. Kan jag folkbokföra mig där?",
+   "en": "At first I'm lodging with a friend. Can I register there?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du ska folkbokföras där du regelmässigt tillbringar dygnsvilan. Inneboende skrivs med lägenhetsnummer.",
+   "en": "You should register where you regularly spend the night resting. When lodging, write the flat number."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag inte anmäler flytt i tid? Jag glömde förra gången.",
+   "en": "What happens if I don't report the move in time? Last time I forgot."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Felaktig folkbokföring kan påverka bidrag, skatt och rösträtt, och kan vara brottsligt vid uppsåt.",
+   "en": "Incorrect registration can affect benefits, tax and voting rights, and intentional errors may be an offence."
+  },
+  {
+   "speaker": "client",
+   "sv": "Personbevis behöver jag till banken. Hur beställer jag det?",
+   "en": "I need a personal certificate for the bank. How do I order it?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Personbevis beställs på Skatteverkets hemsida med BankID eller på servicekontor med legitimation.",
+   "en": "Personal certificates are ordered on the Tax Agency website with BankID, or at a service office with ID."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag gifter mig i sommar och byter efternamn. Anmäls det också till Skatteverket?",
+   "en": "I'm getting married in summer and changing surname. Is that also reported to the Tax Agency?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Namnändring anmäls till Skatteverket. Nytt id-kort och pass behövs efter namnbytet.",
+   "en": "Name changes are reported to the Tax Agency. After a name change you need new ID and passport."
+  },
+  {
+   "speaker": "client",
+   "sv": "Särskild postadress vill jag ha eftersom jag reser mycket i arbetet.",
+   "en": "I travel a lot for work and want a special postal address."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Särskild postadress anmäls separat och gäller för myndighetspost. Folkbokföringsadressen ändras inte.",
+   "en": "A special postal address is reported separately and applies to official post. Your registered address doesn't change."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag anmäler flytten i dag på nätet med BankID.",
+   "en": "Thank you. I'll report the move online today with BankID."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du ska anmäla flytt till Skatteverket inom en vecka efter att du flyttat till ny adress.",
+   "answer_start": 11.47,
+   "answer_lang": "en",
+   "answer_text": "Report your move to the Tax Agency within a week of moving to a new address.",
+   "end": 16.67
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 18.17,
+   "orig_lang": "en",
+   "orig_text": "I moved from Malmö to Emmaboda for work. Should I also notify my employer and bank?",
+   "answer_start": 31.54,
+   "answer_lang": "sv",
+   "answer_text": "Jag flyttar från Malmö till Emmaboda för arbete. Ska jag anmäla även till arbetsgivare och bank?",
+   "end": 40.64
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 42.14,
+   "orig_lang": "sv",
+   "orig_text": "Folkbokföringen uppdaterar många myndigheter automatiskt, men bank, försäkring och föreningar meddelar du själv.",
+   "answer_start": 58.11,
+   "answer_lang": "en",
+   "answer_text": "Population registration automatically updates many agencies, but you notify banks, insurers and associations yourself.",
+   "end": 67.18
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 68.68,
+   "orig_lang": "en",
+   "orig_text": "My daughter moves with me and changes school. How is a child's move reported?",
+   "answer_start": 80.88,
+   "answer_lang": "sv",
+   "answer_text": "Min dotter flyttar med mig och ska byta skola. Hur anmäls barnets flytt?",
+   "end": 88.06
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 89.56,
+   "orig_lang": "sv",
+   "orig_text": "Vårdnadshavare anmäler barnets flytt. Vid gemensam vårdnad ska båda godkänna om barnet flyttar.",
+   "answer_start": 105.81,
+   "answer_lang": "en",
+   "answer_text": "Custodians report the child's move. With joint custody, both should approve the child's move.",
+   "end": 113.18
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 114.68,
+   "orig_lang": "en",
+   "orig_text": "At first I'm lodging with a friend. Can I register there?",
+   "answer_start": 124.21,
+   "answer_lang": "sv",
+   "answer_text": "Jag bor inneboende hos en vän först. Kan jag folkbokföra mig där?",
+   "end": 131.03
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 132.53,
+   "orig_lang": "sv",
+   "orig_text": "Du ska folkbokföras där du regelmässigt tillbringar dygnsvilan. Inneboende skrivs med lägenhetsnummer.",
+   "answer_start": 149.39,
+   "answer_lang": "en",
+   "answer_text": "You should register where you regularly spend the night resting. When lodging, write the flat number.",
+   "end": 156.61
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 158.11,
+   "orig_lang": "en",
+   "orig_text": "What happens if I don't report the move in time? Last time I forgot.",
+   "answer_start": 169.42,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag inte anmäler flytt i tid? Jag glömde förra gången.",
+   "end": 176.05
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 177.55,
+   "orig_lang": "sv",
+   "orig_text": "Felaktig folkbokföring kan påverka bidrag, skatt och rösträtt, och kan vara brottsligt vid uppsåt.",
+   "answer_start": 192.11,
+   "answer_lang": "en",
+   "answer_text": "Incorrect registration can affect benefits, tax and voting rights, and intentional errors may be an offence.",
+   "end": 199.94
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 201.44,
+   "orig_lang": "en",
+   "orig_text": "I need a personal certificate for the bank. How do I order it?",
+   "answer_start": 211.58,
+   "answer_lang": "sv",
+   "answer_text": "Personbevis behöver jag till banken. Hur beställer jag det?",
+   "end": 217.58
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 219.08,
+   "orig_lang": "sv",
+   "orig_text": "Personbevis beställs på Skatteverkets hemsida med BankID eller på servicekontor med legitimation.",
+   "answer_start": 232.86,
+   "answer_lang": "en",
+   "answer_text": "Personal certificates are ordered on the Tax Agency website with BankID, or at a service office with ID.",
+   "end": 240.32
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 241.82,
+   "orig_lang": "en",
+   "orig_text": "I'm getting married in summer and changing surname. Is that also reported to the Tax Agency?",
+   "answer_start": 255.19,
+   "answer_lang": "sv",
+   "answer_text": "Jag gifter mig i sommar och byter efternamn. Anmäls det också till Skatteverket?",
+   "end": 262.77
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 264.27,
+   "orig_lang": "sv",
+   "orig_text": "Namnändring anmäls till Skatteverket. Nytt id-kort och pass behövs efter namnbytet.",
+   "answer_start": 279.88,
+   "answer_lang": "en",
+   "answer_text": "Name changes are reported to the Tax Agency. After a name change you need new ID and passport.",
+   "end": 287.47
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 288.97,
+   "orig_lang": "en",
+   "orig_text": "I travel a lot for work and want a special postal address.",
+   "answer_start": 297.24,
+   "answer_lang": "sv",
+   "answer_text": "Särskild postadress vill jag ha eftersom jag reser mycket i arbetet.",
+   "end": 302.45
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 303.95,
+   "orig_lang": "sv",
+   "orig_text": "Särskild postadress anmäls separat och gäller för myndighetspost. Folkbokföringsadressen ändras inte.",
+   "answer_start": 321.33,
+   "answer_lang": "en",
+   "answer_text": "A special postal address is reported separately and applies to official post. Your registered address doesn't change.",
+   "end": 329.68
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 331.18,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I'll report the move online today with BankID.",
+   "answer_start": 341.46,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag anmäler flytten i dag på nätet med BankID.",
+   "end": 347.44
+  }
+ ],
+ "duration": 349.68
+}

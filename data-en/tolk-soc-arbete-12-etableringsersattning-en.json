@@ -1,0 +1,282 @@
+{
+ "title": "融入津贴 etableringsersättning (Etableringsersättning)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du deltar i etableringsprogrammet hos Arbetsförmedlingen. Etableringsersättning betalas av Försäkringskassan.",
+   "en": "You're taking part in the employment service's establishment programme. Establishment benefit is paid by the Social Insurance Agency."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag läser SFI 15 timmar i veckan och samhällsorientering. Dessutom praktik på förskola.",
+   "en": "I study SFI 15 hours a week and civic orientation. I also have a placement at a nursery."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Programmet är på heltid, 40 timmar i veckan, i högst 24 månader. Frånvaro utan giltig anledning minskar ersättningen.",
+   "en": "The programme is full-time, 40 hours a week, for at most 24 months. Absence without valid reason reduces the benefit."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur mycket får jag per dag? Jag har två barn och hyran är hög.",
+   "en": "How much do I get per day? I have two children and high rent."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ersättningen är per dag du deltar, plus etableringstillägg för barn och bostadsersättning vid hög hyra.",
+   "en": "Benefit is paid per day of participation, plus an establishment supplement for children and housing compensation for high rent."
+  },
+  {
+   "speaker": "client",
+   "sv": "Måste jag aktivitetsrapportera som andra arbetssökande?",
+   "en": "Do I have to report activities like other jobseekers?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du följer handlingsplanen och rapporterar närvaro via Arbetsförmedlingen. Sök arbete parallellt med SFI.",
+   "en": "You follow your action plan and report attendance through the employment service. You look for work while studying SFI."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min utbildning som lärare från hemlandet, kan den valideras?",
+   "en": "Can my teaching education from my home country be recognised?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Validering via UHR och kompletterande utbildning kan leda till lärarlegitimation. Vi bokar vägledning.",
+   "en": "Through UHR recognition and supplementary education you can gain teacher qualification. We'll book guidance."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnen är sjuka ibland och jag måste vara hemma. Förlorar jag ersättning då?",
+   "en": "The children are sometimes ill and I have to stay home. Will I lose benefit then?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tillfällig föräldrapenning kan ersätta etableringsersättning vid vård av sjukt barn, anmäl samma dag.",
+   "en": "When caring for a sick child, temporary parental benefit can replace establishment benefit, declared the same day."
+  },
+  {
+   "speaker": "client",
+   "sv": "Efter programmet, vad händer om jag inte fått arbete?",
+   "en": "After the programme, what happens if I haven't got a job?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då fortsätter stöd via Arbetsförmedlingen, a-kassa om villkoren uppfylls eller ekonomiskt bistånd hos kommunen.",
+   "en": "Then continued employment service support, unemployment insurance if conditions are met, or municipal financial assistance."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill arbeta som barnskötare. Praktiken ger mig referenser och svenska ord.",
+   "en": "I want to become a nursery assistant. The placement gives me references and Swedish vocabulary."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Målet är arbete eller utbildning som leder till egen försörjning. Vi följer upp planen var tredje månad.",
+   "en": "The goal is work or education leading to self-sufficiency. We follow up the plan every three months."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. SFI och praktik tillsammans hjälper mig in i samhället.",
+   "en": "Thank you. SFI and the placement together help me integrate into society."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du deltar i etableringsprogrammet hos Arbetsförmedlingen. Etableringsersättning betalas av Försäkringskassan.",
+   "answer_start": 17.78,
+   "answer_lang": "en",
+   "answer_text": "You're taking part in the employment service's establishment programme. Establishment benefit is paid by the Social Insurance Agency.",
+   "end": 26.98
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 28.48,
+   "orig_lang": "en",
+   "orig_text": "I study SFI 15 hours a week and civic orientation. I also have a placement at a nursery.",
+   "answer_start": 42.92,
+   "answer_lang": "sv",
+   "answer_text": "Jag läser SFI 15 timmar i veckan och samhällsorientering. Dessutom praktik på förskola.",
+   "end": 51.69
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 53.19,
+   "orig_lang": "sv",
+   "orig_text": "Programmet är på heltid, 40 timmar i veckan, i högst 24 månader. Frånvaro utan giltig anledning minskar ersättningen.",
+   "answer_start": 73.61,
+   "answer_lang": "en",
+   "answer_text": "The programme is full-time, 40 hours a week, for at most 24 months. Absence without valid reason reduces the benefit.",
+   "end": 83.5
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 85.0,
+   "orig_lang": "en",
+   "orig_text": "How much do I get per day? I have two children and high rent.",
+   "answer_start": 95.33,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket får jag per dag? Jag har två barn och hyran är hög.",
+   "end": 101.67
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 103.17,
+   "orig_lang": "sv",
+   "orig_text": "Ersättningen är per dag du deltar, plus etableringstillägg för barn och bostadsersättning vid hög hyra.",
+   "answer_start": 117.36,
+   "answer_lang": "en",
+   "answer_text": "Benefit is paid per day of participation, plus an establishment supplement for children and housing compensation for high rent.",
+   "end": 125.62
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 127.12,
+   "orig_lang": "en",
+   "orig_text": "Do I have to report activities like other jobseekers?",
+   "answer_start": 134.73,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag aktivitetsrapportera som andra arbetssökande?",
+   "end": 139.61
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 141.11,
+   "orig_lang": "sv",
+   "orig_text": "Du följer handlingsplanen och rapporterar närvaro via Arbetsförmedlingen. Sök arbete parallellt med SFI.",
+   "answer_start": 158.85,
+   "answer_lang": "en",
+   "answer_text": "You follow your action plan and report attendance through the employment service. You look for work while studying SFI.",
+   "end": 167.04
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 168.54,
+   "orig_lang": "en",
+   "orig_text": "Can my teaching education from my home country be recognised?",
+   "answer_start": 177.37,
+   "answer_lang": "sv",
+   "answer_text": "Min utbildning som lärare från hemlandet, kan den valideras?",
+   "end": 183.21
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 184.71,
+   "orig_lang": "sv",
+   "orig_text": "Validering via UHR och kompletterande utbildning kan leda till lärarlegitimation. Vi bokar vägledning.",
+   "answer_start": 201.33,
+   "answer_lang": "en",
+   "answer_text": "Through UHR recognition and supplementary education you can gain teacher qualification. We'll book guidance.",
+   "end": 209.61
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 211.11,
+   "orig_lang": "en",
+   "orig_text": "The children are sometimes ill and I have to stay home. Will I lose benefit then?",
+   "answer_start": 222.79,
+   "answer_lang": "sv",
+   "answer_text": "Barnen är sjuka ibland och jag måste vara hemma. Förlorar jag ersättning då?",
+   "end": 230.31
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 231.81,
+   "orig_lang": "sv",
+   "orig_text": "Tillfällig föräldrapenning kan ersätta etableringsersättning vid vård av sjukt barn, anmäl samma dag.",
+   "answer_start": 245.71,
+   "answer_lang": "en",
+   "answer_text": "When caring for a sick child, temporary parental benefit can replace establishment benefit, declared the same day.",
+   "end": 253.51
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 255.01,
+   "orig_lang": "en",
+   "orig_text": "After the programme, what happens if I haven't got a job?",
+   "answer_start": 263.09,
+   "answer_lang": "sv",
+   "answer_text": "Efter programmet, vad händer om jag inte fått arbete?",
+   "end": 267.7
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 269.2,
+   "orig_lang": "sv",
+   "orig_text": "Då fortsätter stöd via Arbetsförmedlingen, a-kassa om villkoren uppfylls eller ekonomiskt bistånd hos kommunen.",
+   "answer_start": 284.57,
+   "answer_lang": "en",
+   "answer_text": "Then continued employment service support, unemployment insurance if conditions are met, or municipal financial assistance.",
+   "end": 293.21
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 294.71,
+   "orig_lang": "en",
+   "orig_text": "I want to become a nursery assistant. The placement gives me references and Swedish vocabulary.",
+   "answer_start": 307.98,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill arbeta som barnskötare. Praktiken ger mig referenser och svenska ord.",
+   "end": 315.58
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 317.08,
+   "orig_lang": "sv",
+   "orig_text": "Målet är arbete eller utbildning som leder till egen försörjning. Vi följer upp planen var tredje månad.",
+   "answer_start": 334.26,
+   "answer_lang": "en",
+   "answer_text": "The goal is work or education leading to self-sufficiency. We follow up the plan every three months.",
+   "end": 341.82
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 343.32,
+   "orig_lang": "en",
+   "orig_text": "Thank you. SFI and the placement together help me integrate into society.",
+   "answer_start": 355.14,
+   "answer_lang": "sv",
+   "answer_text": "Tack. SFI och praktik tillsammans hjälper mig in i samhället.",
+   "end": 361.71
+  }
+ ],
+ "duration": 363.93
+}

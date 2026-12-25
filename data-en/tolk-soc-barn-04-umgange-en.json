@@ -1,0 +1,282 @@
+{
+ "title": "探视安排与监督探视 (Umgänge)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Ni har separerat och ska göra en umgängesplan för barnen, fem och åtta år. Barnens bästa styr.",
+   "en": "You've separated and need to draw up a contact plan for the children aged five and eight. The children's best interests come first."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill ha barnen varannan vecka. Mamman säger att jag dricker för mycket och vägrar.",
+   "en": "I want the children every other week. Their mother says I drink too much and refuses."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vid oro kan umgänge ske med umgängesstöd på en neutral plats, så barnen känner sig trygga.",
+   "en": "When there are concerns, contact can take place in a neutral place with contact support, so the children feel safe."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har slutat dricka och lämnar prover. Jag vill visa att jag är en bra pappa.",
+   "en": "I've stopped drinking and provide tests. I want to prove I'm a good father."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi föreslår upptrappning: först lördagar med stöd i tre månader, sedan övernattning om det fungerar.",
+   "en": "We suggest a gradual increase: first Saturdays with support for three months, then overnight stays if it goes well."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnen saknar mig och gråter i telefon. De ska inte straffas för våra bråk.",
+   "en": "The children miss me and cry on the phone. They shouldn't be punished for our arguments."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Barn har rätt till umgänge med båda föräldrarna om det är tryggt. Vi lyssnar på barnen utifrån ålder.",
+   "en": "If it's safe, children have the right to contact with both parents. We hear the children's views according to age."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hämtning och lämning blir alltid bråk. Kan vi byta via förskolan i stället?",
+   "en": "Handovers always lead to arguments. Can we hand over through the nursery?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, överlämning via förskola och skola minskar konflikter. Kommunikation sker via en app för föräldrar.",
+   "en": "Yes, handovers through nursery and school reduce conflict. Communication goes through a parenting app."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om mamman inte lämnar barnen enligt överenskommelsen?",
+   "en": "What if their mother doesn't hand over the children as agreed?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Avtal som godkänts av socialnämnden kan verkställas av tingsrätten. Dokumentera avvikelser sakligt.",
+   "en": "An agreement approved by the social welfare board can be enforced by the district court. Document deviations objectively."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill också fira kinesiskt nyår med barnen och ta dem till mina föräldrar.",
+   "en": "I also want to celebrate Chinese New Year with the children and take them to my parents."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Högtider och lov skrivs in i planen i förväg, med resor och passfrågor tydligt reglerade.",
+   "en": "Festivals and holidays are written into the plan in advance, with travel and passport issues clearly regulated."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan vi få samarbetssamtal för att sluta bråka om allt smått?",
+   "en": "Can we get cooperation talks to stop arguing about small things?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, familjerätten erbjuder samarbetssamtal. Nästa möte om två veckor utvärderar vi första umgängena.",
+   "en": "Yes, the family law unit offers cooperation talks. The next meeting in two weeks will evaluate the first contacts."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej. Barnen först, även om det är svårt för oss vuxna.",
+   "en": "Okay. The children come first, even though it's hard for us adults."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ni har separerat och ska göra en umgängesplan för barnen, fem och åtta år. Barnens bästa styr.",
+   "answer_start": 15.87,
+   "answer_lang": "en",
+   "answer_text": "You've separated and need to draw up a contact plan for the children aged five and eight. The children's best interests come first.",
+   "end": 25.03
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 26.53,
+   "orig_lang": "en",
+   "orig_text": "I want the children every other week. Their mother says I drink too much and refuses.",
+   "answer_start": 38.91,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill ha barnen varannan vecka. Mamman säger att jag dricker för mycket och vägrar.",
+   "end": 46.29
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 47.79,
+   "orig_lang": "sv",
+   "orig_text": "Vid oro kan umgänge ske med umgängesstöd på en neutral plats, så barnen känner sig trygga.",
+   "answer_start": 60.91,
+   "answer_lang": "en",
+   "answer_text": "When there are concerns, contact can take place in a neutral place with contact support, so the children feel safe.",
+   "end": 68.78
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 70.28,
+   "orig_lang": "en",
+   "orig_text": "I've stopped drinking and provide tests. I want to prove I'm a good father.",
+   "answer_start": 81.73,
+   "answer_lang": "sv",
+   "answer_text": "Jag har slutat dricka och lämnar prover. Jag vill visa att jag är en bra pappa.",
+   "end": 88.71
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 90.21,
+   "orig_lang": "sv",
+   "orig_text": "Vi föreslår upptrappning: först lördagar med stöd i tre månader, sedan övernattning om det fungerar.",
+   "answer_start": 104.61,
+   "answer_lang": "en",
+   "answer_text": "We suggest a gradual increase: first Saturdays with support for three months, then overnight stays if it goes well.",
+   "end": 112.53
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 114.03,
+   "orig_lang": "en",
+   "orig_text": "The children miss me and cry on the phone. They shouldn't be punished for our arguments.",
+   "answer_start": 126.41,
+   "answer_lang": "sv",
+   "answer_text": "Barnen saknar mig och gråter i telefon. De ska inte straffas för våra bråk.",
+   "end": 133.84
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 135.34,
+   "orig_lang": "sv",
+   "orig_text": "Barn har rätt till umgänge med båda föräldrarna om det är tryggt. Vi lyssnar på barnen utifrån ålder.",
+   "answer_start": 151.03,
+   "answer_lang": "en",
+   "answer_text": "If it's safe, children have the right to contact with both parents. We hear the children's views according to age.",
+   "end": 159.07
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 160.57,
+   "orig_lang": "en",
+   "orig_text": "Handovers always lead to arguments. Can we hand over through the nursery?",
+   "answer_start": 171.93,
+   "answer_lang": "sv",
+   "answer_text": "Hämtning och lämning blir alltid bråk. Kan vi byta via förskolan i stället?",
+   "end": 179.55
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 181.05,
+   "orig_lang": "sv",
+   "orig_text": "Ja, överlämning via förskola och skola minskar konflikter. Kommunikation sker via en app för föräldrar.",
+   "answer_start": 198.32,
+   "answer_lang": "en",
+   "answer_text": "Yes, handovers through nursery and school reduce conflict. Communication goes through a parenting app.",
+   "end": 206.24
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 207.74,
+   "orig_lang": "en",
+   "orig_text": "What if their mother doesn't hand over the children as agreed?",
+   "answer_start": 215.49,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om mamman inte lämnar barnen enligt överenskommelsen?",
+   "end": 220.85
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 222.35,
+   "orig_lang": "sv",
+   "orig_text": "Avtal som godkänts av socialnämnden kan verkställas av tingsrätten. Dokumentera avvikelser sakligt.",
+   "answer_start": 239.76,
+   "answer_lang": "en",
+   "answer_text": "An agreement approved by the social welfare board can be enforced by the district court. Document deviations objectively.",
+   "end": 248.5
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 250.0,
+   "orig_lang": "en",
+   "orig_text": "I also want to celebrate Chinese New Year with the children and take them to my parents.",
+   "answer_start": 260.84,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill också fira kinesiskt nyår med barnen och ta dem till mina föräldrar.",
+   "end": 266.29
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 267.79,
+   "orig_lang": "sv",
+   "orig_text": "Högtider och lov skrivs in i planen i förväg, med resor och passfrågor tydligt reglerade.",
+   "answer_start": 281.42,
+   "answer_lang": "en",
+   "answer_text": "Festivals and holidays are written into the plan in advance, with travel and passport issues clearly regulated.",
+   "end": 288.96
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 290.46,
+   "orig_lang": "en",
+   "orig_text": "Can we get cooperation talks to stop arguing about small things?",
+   "answer_start": 299.9,
+   "answer_lang": "sv",
+   "answer_text": "Kan vi få samarbetssamtal för att sluta bråka om allt smått?",
+   "end": 304.92
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 306.42,
+   "orig_lang": "sv",
+   "orig_text": "Ja, familjerätten erbjuder samarbetssamtal. Nästa möte om två veckor utvärderar vi första umgängena.",
+   "answer_start": 323.94,
+   "answer_lang": "en",
+   "answer_text": "Yes, the family law unit offers cooperation talks. The next meeting in two weeks will evaluate the first contacts.",
+   "end": 332.94
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 334.44,
+   "orig_lang": "en",
+   "orig_text": "Okay. The children come first, even though it's hard for us adults.",
+   "answer_start": 345.7,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Barnen först, även om det är svårt för oss vuxna.",
+   "end": 351.75
+  }
+ ],
+ "duration": 353.97
+}

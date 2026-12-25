@@ -1,0 +1,282 @@
+{
+ "title": "学校缺勤跟进 (Skolfrånvaro)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Er son i åttan har 35 procent frånvaro den här terminen. I dag kartlägger vi orsaker och stöd.",
+   "en": "Your son in year eight has 35 per cent absence this term. Today we'll go through causes and support."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han säger att han har ont i magen varje morgon. På kvällen spelar han datorspel till klockan två.",
+   "en": "He says his stomach hurts every morning. At night he plays computer games until two."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Frånvaro kan bero på ångest, mobbning, sömn eller svårigheter i ämnen. Vi behöver förstå mönstret.",
+   "en": "Absence can stem from anxiety, bullying, sleep or subject difficulties. We need to understand the pattern."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han blev retad för sitt uttal förra året. Nu vågar han inte redovisa inför klassen.",
+   "en": "Last year he was teased for his accent. Now he doesn't dare present in front of the class."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är allvarligt. Skolan ska utreda kränkande behandling och göra en plan mot mobbning.",
+   "en": "That's serious. The school should investigate abusive treatment and draw up an anti-bullying plan."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi har försökt väcka honom, men han låser dörren. Vi känner oss maktlösa som föräldrar.",
+   "en": "We try to wake him, but he locks the door. As parents we feel powerless."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Elevhälsan erbjuder samtal med kurator och skolsköterska. Vid psykisk ohälsa remitterar vi till BUP.",
+   "en": "Student health services offer counsellor and school nurse sessions. If there are mental health problems, we refer to child and adolescent psychiatry."
+  },
+  {
+   "speaker": "client",
+   "sv": "Betygen sjunker i svenska och engelska. Han var duktig i matematik förut.",
+   "en": "Grades in Swedish and English are dropping. He used to be good at maths."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi gör anpassningar: mindre grupp på morgonen, tydlig start på dagen och möjlighet att redovisa enskilt.",
+   "en": "We'll make adaptations: a small group in the mornings, a clear start to the day, and presenting alone."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan socialtjänsten hjälpa med rutiner hemma? Vi bråkar varje morgon.",
+   "en": "Can social services help establish routines at home? We argue every morning."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Familjestöd kan arbeta med sömn, skärmtid och morgonrutiner. Skolplikt innebär att ni ska se till att han går till skolan.",
+   "en": "Family support can work on sleep, screen time and morning routines. Compulsory schooling means you should ensure he goes to school."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi stänger av wifi klockan tjugotvå från och med nu. Det blir bråk men nödvändigt.",
+   "en": "From now on we turn off the Wi-Fi at ten. There will be arguments, but it's necessary."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi följer upp närvaron varje vecka i sex veckor. Mentor ringer hem samma dag vid ogiltig frånvaro.",
+   "en": "We'll follow up attendance weekly for six weeks. For unexplained absence, the mentor calls home the same day."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han vill träna fotboll igen om han orkar. Det var hans stora intresse.",
+   "en": "If he has energy, he wants to play football again. That used to be his biggest interest."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Fysisk aktivitet och fritid skrivs in i planen. Målet är gradvis återgång, inte allt på en gång.",
+   "en": "Sports and leisure go into the plan. The goal is a gradual return, not everything at once."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Vi vill ha vår glada son tillbaka och han ska klara gymnasiet.",
+   "en": "Thank you. We want our happy son back, and he needs to complete upper secondary school."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Er son i åttan har 35 procent frånvaro den här terminen. I dag kartlägger vi orsaker och stöd.",
+   "answer_start": 16.52,
+   "answer_lang": "en",
+   "answer_text": "Your son in year eight has 35 per cent absence this term. Today we'll go through causes and support.",
+   "end": 24.03
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 25.53,
+   "orig_lang": "en",
+   "orig_text": "He says his stomach hurts every morning. At night he plays computer games until two.",
+   "answer_start": 38.2,
+   "answer_lang": "sv",
+   "answer_text": "Han säger att han har ont i magen varje morgon. På kvällen spelar han datorspel till klockan två.",
+   "end": 46.26
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 47.76,
+   "orig_lang": "sv",
+   "orig_text": "Frånvaro kan bero på ångest, mobbning, sömn eller svårigheter i ämnen. Vi behöver förstå mönstret.",
+   "answer_start": 65.99,
+   "answer_lang": "en",
+   "answer_text": "Absence can stem from anxiety, bullying, sleep or subject difficulties. We need to understand the pattern.",
+   "end": 74.54
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 76.04,
+   "orig_lang": "en",
+   "orig_text": "Last year he was teased for his accent. Now he doesn't dare present in front of the class.",
+   "answer_start": 88.85,
+   "answer_lang": "sv",
+   "answer_text": "Han blev retad för sitt uttal förra året. Nu vågar han inte redovisa inför klassen.",
+   "end": 96.99
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 98.49,
+   "orig_lang": "sv",
+   "orig_text": "Det är allvarligt. Skolan ska utreda kränkande behandling och göra en plan mot mobbning.",
+   "answer_start": 113.01,
+   "answer_lang": "en",
+   "answer_text": "That's serious. The school should investigate abusive treatment and draw up an anti-bullying plan.",
+   "end": 120.33
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 121.83,
+   "orig_lang": "en",
+   "orig_text": "We try to wake him, but he locks the door. As parents we feel powerless.",
+   "answer_start": 133.56,
+   "answer_lang": "sv",
+   "answer_text": "Vi har försökt väcka honom, men han låser dörren. Vi känner oss maktlösa som föräldrar.",
+   "end": 141.7
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 143.2,
+   "orig_lang": "sv",
+   "orig_text": "Elevhälsan erbjuder samtal med kurator och skolsköterska. Vid psykisk ohälsa remitterar vi till BUP.",
+   "answer_start": 160.39,
+   "answer_lang": "en",
+   "answer_text": "Student health services offer counsellor and school nurse sessions. If there are mental health problems, we refer to child and adolescent psychiatry.",
+   "end": 170.64
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 172.14,
+   "orig_lang": "en",
+   "orig_text": "Grades in Swedish and English are dropping. He used to be good at maths.",
+   "answer_start": 183.35,
+   "answer_lang": "sv",
+   "answer_text": "Betygen sjunker i svenska och engelska. Han var duktig i matematik förut.",
+   "end": 190.92
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 192.42,
+   "orig_lang": "sv",
+   "orig_text": "Vi gör anpassningar: mindre grupp på morgonen, tydlig start på dagen och möjlighet att redovisa enskilt.",
+   "answer_start": 207.65,
+   "answer_lang": "en",
+   "answer_text": "We'll make adaptations: a small group in the mornings, a clear start to the day, and presenting alone.",
+   "end": 214.73
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 216.23,
+   "orig_lang": "en",
+   "orig_text": "Can social services help establish routines at home? We argue every morning.",
+   "answer_start": 228.43,
+   "answer_lang": "sv",
+   "answer_text": "Kan socialtjänsten hjälpa med rutiner hemma? Vi bråkar varje morgon.",
+   "end": 235.64
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 237.14,
+   "orig_lang": "sv",
+   "orig_text": "Familjestöd kan arbeta med sömn, skärmtid och morgonrutiner. Skolplikt innebär att ni ska se till att han går till skolan.",
+   "answer_start": 256.47,
+   "answer_lang": "en",
+   "answer_text": "Family support can work on sleep, screen time and morning routines. Compulsory schooling means you should ensure he goes to school.",
+   "end": 265.92
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 267.42,
+   "orig_lang": "en",
+   "orig_text": "From now on we turn off the Wi-Fi at ten. There will be arguments, but it's necessary.",
+   "answer_start": 280.23,
+   "answer_lang": "sv",
+   "answer_text": "Vi stänger av wifi klockan tjugotvå från och med nu. Det blir bråk men nödvändigt.",
+   "end": 288.37
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 289.87,
+   "orig_lang": "sv",
+   "orig_text": "Vi följer upp närvaron varje vecka i sex veckor. Mentor ringer hem samma dag vid ogiltig frånvaro.",
+   "answer_start": 306.78,
+   "answer_lang": "en",
+   "answer_text": "We'll follow up attendance weekly for six weeks. For unexplained absence, the mentor calls home the same day.",
+   "end": 315.3
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 316.8,
+   "orig_lang": "en",
+   "orig_text": "If he has energy, he wants to play football again. That used to be his biggest interest.",
+   "answer_start": 329.89,
+   "answer_lang": "sv",
+   "answer_text": "Han vill träna fotboll igen om han orkar. Det var hans stora intresse.",
+   "end": 337.04
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 338.54,
+   "orig_lang": "sv",
+   "orig_text": "Fysisk aktivitet och fritid skrivs in i planen. Målet är gradvis återgång, inte allt på en gång.",
+   "answer_start": 356.16,
+   "answer_lang": "en",
+   "answer_text": "Sports and leisure go into the plan. The goal is a gradual return, not everything at once.",
+   "end": 363.41
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 364.91,
+   "orig_lang": "en",
+   "orig_text": "Thank you. We want our happy son back, and he needs to complete upper secondary school.",
+   "answer_start": 377.53,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Vi vill ha vår glada son tillbaka och han ska klara gymnasiet.",
+   "end": 384.09
+  }
+ ],
+ "duration": 386.31
+}

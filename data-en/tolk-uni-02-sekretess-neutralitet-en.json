@@ -1,0 +1,214 @@
+{
+ "title": "通用02 保密与中立 (Sekretess och neutralitet)",
+ "lang": "en",
+ "priority": -99,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Innan vi börjar vill tolken presentera sig. Tolken har tystnadsplikt och får inte berätta för någon vad som sägs här.",
+   "en": "Before we begin, the interpreter would like to introduce herself. The interpreter is bound by confidentiality and may not tell anyone what is said here."
+  },
+  {
+   "speaker": "client",
+   "sv": "Gäller det även om jag berättar något känsligt om min familj eller min hälsa?",
+   "en": "Does that apply even if I talk about something sensitive concerning my family or my health?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja. Allt som sägs under samtalet omfattas av sekretess, även sådant som är känsligt eller privat.",
+   "en": "Yes. Everything said during the conversation is covered by confidentiality, including things that are sensitive or private."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kommer tolken att skriva ner något om mig och spara det efteråt?",
+   "en": "Will the interpreter write down anything about me and keep it afterwards?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tolken kan göra korta anteckningar som stöd för minnet, men de förstörs efter uppdraget.",
+   "en": "The interpreter may make brief notes to support her memory, but they are destroyed after the assignment."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tar tolken någons parti, eller hjälper tolken mig att förklara vad jag menar?",
+   "en": "Does the interpreter take anyone's side, or will the interpreter help me explain what I mean?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tolken är neutral och opartisk. Tolken översätter allt som sägs, utan att lägga till egna åsikter eller råd.",
+   "en": "The interpreter is neutral and impartial. The interpreter translates everything that is said, without adding her own opinions or advice."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag säger något som jag ångrar och inte vill ska översättas?",
+   "en": "What happens if I say something I regret and don't want it to be interpreted?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Allt som sägs i rummet ska tolkas. Därför är det bra att tänka efter innan du svarar på svåra frågor.",
+   "en": "Everything said in the room must be interpreted. That's why it's good to think before you answer difficult questions."
+  },
+  {
+   "speaker": "client",
+   "sv": "Förstår tolken min dialekt? Jag kommer från norra Kina och talar mandarin.",
+   "en": "Does the interpreter understand my dialect? I come from northern China and speak Mandarin."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Om något ord är oklart kommer tolken att fråga öppet, så att båda parter hör frågan och svaret.",
+   "en": "If a word is unclear, the interpreter will ask openly, so that both parties hear the question and the answer."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det känns tryggt. Då kan jag berätta öppet om min situation.",
+   "en": "That feels safe. Then I can talk openly about my situation."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Innan vi börjar vill tolken presentera sig. Tolken har tystnadsplikt och får inte berätta för någon vad som sägs här.",
+   "answer_start": 17.04,
+   "answer_lang": "en",
+   "answer_text": "Before we begin, the interpreter would like to introduce herself. The interpreter is bound by confidentiality and may not tell anyone what is said here.",
+   "end": 27.4
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 28.9,
+   "orig_lang": "en",
+   "orig_text": "Does that apply even if I talk about something sensitive concerning my family or my health?",
+   "answer_start": 40.16,
+   "answer_lang": "sv",
+   "answer_text": "Gäller det även om jag berättar något känsligt om min familj eller min hälsa?",
+   "end": 45.63
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 47.13,
+   "orig_lang": "sv",
+   "orig_text": "Ja. Allt som sägs under samtalet omfattas av sekretess, även sådant som är känsligt eller privat.",
+   "answer_start": 63.72,
+   "answer_lang": "en",
+   "answer_text": "Yes. Everything said during the conversation is covered by confidentiality, including things that are sensitive or private.",
+   "end": 72.84
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 74.34,
+   "orig_lang": "en",
+   "orig_text": "Will the interpreter write down anything about me and keep it afterwards?",
+   "answer_start": 83.21,
+   "answer_lang": "sv",
+   "answer_text": "Kommer tolken att skriva ner något om mig och spara det efteråt?",
+   "end": 88.12
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 89.62,
+   "orig_lang": "sv",
+   "orig_text": "Tolken kan göra korta anteckningar som stöd för minnet, men de förstörs efter uppdraget.",
+   "answer_start": 102.22,
+   "answer_lang": "en",
+   "answer_text": "The interpreter may make brief notes to support her memory, but they are destroyed after the assignment.",
+   "end": 108.77
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 110.27,
+   "orig_lang": "en",
+   "orig_text": "Does the interpreter take anyone's side, or will the interpreter help me explain what I mean?",
+   "answer_start": 121.58,
+   "answer_lang": "sv",
+   "answer_text": "Tar tolken någons parti, eller hjälper tolken mig att förklara vad jag menar?",
+   "end": 127.39
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 128.89,
+   "orig_lang": "sv",
+   "orig_text": "Tolken är neutral och opartisk. Tolken översätter allt som sägs, utan att lägga till egna åsikter eller råd.",
+   "answer_start": 147.49,
+   "answer_lang": "en",
+   "answer_text": "The interpreter is neutral and impartial. The interpreter translates everything that is said, without adding her own opinions or advice.",
+   "end": 156.94
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 158.44,
+   "orig_lang": "en",
+   "orig_text": "What happens if I say something I regret and don't want it to be interpreted?",
+   "answer_start": 168.02,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag säger något som jag ångrar och inte vill ska översättas?",
+   "end": 173.33
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 174.83,
+   "orig_lang": "sv",
+   "orig_text": "Allt som sägs i rummet ska tolkas. Därför är det bra att tänka efter innan du svarar på svåra frågor.",
+   "answer_start": 190.66,
+   "answer_lang": "en",
+   "answer_text": "Everything said in the room must be interpreted. That's why it's good to think before you answer difficult questions.",
+   "end": 198.48
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 199.98,
+   "orig_lang": "en",
+   "orig_text": "Does the interpreter understand my dialect? I come from northern China and speak Mandarin.",
+   "answer_start": 213.25,
+   "answer_lang": "sv",
+   "answer_text": "Förstår tolken min dialekt? Jag kommer från norra Kina och talar mandarin.",
+   "end": 220.71
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 222.21,
+   "orig_lang": "sv",
+   "orig_text": "Om något ord är oklart kommer tolken att fråga öppet, så att båda parter hör frågan och svaret.",
+   "answer_start": 235.97,
+   "answer_lang": "en",
+   "answer_text": "If a word is unclear, the interpreter will ask openly, so that both parties hear the question and the answer.",
+   "end": 243.19
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 244.69,
+   "orig_lang": "en",
+   "orig_text": "That feels safe. Then I can talk openly about my situation.",
+   "answer_start": 255.34,
+   "answer_lang": "sv",
+   "answer_text": "Det känns tryggt. Då kan jag berätta öppet om min situation.",
+   "end": 261.74
+  }
+ ],
+ "duration": 263.8
+}

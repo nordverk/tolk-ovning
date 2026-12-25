@@ -1,0 +1,282 @@
+{
+ "title": "报税 deklaration (Deklaration)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Inkomstdeklarationen ska lämnas senast 2 maj. Vi går igenom förtryckta uppgifter och avdrag.",
+   "en": "The income tax return must be submitted by 2 May at the latest. We'll go through pre-filled information and deductions."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag arbetar som undersköterska och har också hyresintäkt från en lägenhet jag hyr ut.",
+   "en": "I work as an assistant nurse and also have rental income from letting a flat."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Lön och skatteavdrag är förtryckta från arbetsgivaren. Hyresintäkt deklareras som inkomst av kapital med schablonavdrag.",
+   "en": "Salary and tax deducted are pre-filled by the employer. Rental income is declared as capital income, with a standard deduction."
+  },
+  {
+   "speaker": "client",
+   "sv": "Reseavdrag för pendling till arbetet, 45 kilometer enkel väg med bil. Gäller det?",
+   "en": "Commuting deduction, 45 kilometres each way by car. Does it apply?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Reseavdrag kräver tidsvinst jämfört med kollektivtrafik och avstånd. Spara underlag om Skatteverket frågar.",
+   "en": "Commuting deduction requires time saved compared with public transport and distance. Keep documentation in case the Tax Agency asks."
+  },
+  {
+   "speaker": "client",
+   "sv": "ROT-avdrag för badrumsrenovering förra året, fakturan var 80 000 kronor.",
+   "en": "Last year I had ROT deduction for bathroom renovation, invoice 80,000 kronor."
+  },
+  {
+   "speaker": "soc",
+   "sv": "ROT ger skattereduktion för arbetskostnad om du äger bostaden och betalat via bank. Företaget rapporterar till Skatteverket.",
+   "en": "If you own the home and pay by bank, ROT gives tax reduction for labour costs. The company reports to the Tax Agency."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag sålde fonder med vinst 12 000 kronor. ISK-kontot beskattas väl schablonmässigt?",
+   "en": "I sold funds at a profit of 12,000 kronor. ISK accounts are taxed at a standard rate, right?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "ISK beskattas med schablonintäkt som är förtryckt. Vanlig depå deklareras på K4-blankett för värdepapper.",
+   "en": "ISK is taxed on pre-filled standard income. Ordinary accounts declare securities on form K4."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kvarskatt eller skatteåterbäring, när betalas den ut om jag deklarerar digitalt?",
+   "en": "Additional tax or refund — when is it paid for digital filing?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Digital deklaration utan ändringar ger återbäring i april. Kvarskatt betalas senast november.",
+   "en": "Digital filing without changes gives a refund in April. Additional tax is paid by November at the latest."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har inkomst från Kina, pension till mamma som jag förvaltar. Ska det deklareras?",
+   "en": "I have income from China, managing my mother's pension. Must it be declared?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Din egen utländska inkomst deklareras i Sverige om du är obegränsat skattskyldig. Mammas pengar är inte din inkomst om du bara förvaltar.",
+   "en": "If you're liable to unlimited tax, your own foreign income is declared in Sweden. Your mother's money, if you only manage it, isn't your income."
+  },
+  {
+   "speaker": "client",
+   "sv": "BankID har jag nu. Jag deklarerar på nätet och kontrollerar kontonummer för återbäring.",
+   "en": "I have BankID now. I'll file online and check the refund account."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kontrollera förtryckta uppgifter noga, fel kan ge skattetillägg. Spara deklarationen i sju år.",
+   "en": "Check pre-filled information carefully, errors can lead to tax surcharges. Keep the return for seven years."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Nästa år för jag anteckningar om resor och kvitton löpande.",
+   "en": "Thank you. Next year I'll continuously record travel and receipts."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Inkomstdeklarationen ska lämnas senast 2 maj. Vi går igenom förtryckta uppgifter och avdrag.",
+   "answer_start": 15.82,
+   "answer_lang": "en",
+   "answer_text": "The income tax return must be submitted by 2 May at the latest. We'll go through pre-filled information and deductions.",
+   "end": 25.2
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 26.7,
+   "orig_lang": "en",
+   "orig_text": "I work as an assistant nurse and also have rental income from letting a flat.",
+   "answer_start": 36.65,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetar som undersköterska och har också hyresintäkt från en lägenhet jag hyr ut.",
+   "end": 43.09
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 44.59,
+   "orig_lang": "sv",
+   "orig_text": "Lön och skatteavdrag är förtryckta från arbetsgivaren. Hyresintäkt deklareras som inkomst av kapital med schablonavdrag.",
+   "answer_start": 64.16,
+   "answer_lang": "en",
+   "answer_text": "Salary and tax deducted are pre-filled by the employer. Rental income is declared as capital income, with a standard deduction.",
+   "end": 73.66
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 75.16,
+   "orig_lang": "en",
+   "orig_text": "Commuting deduction, 45 kilometres each way by car. Does it apply?",
+   "answer_start": 87.08,
+   "answer_lang": "sv",
+   "answer_text": "Reseavdrag för pendling till arbetet, 45 kilometer enkel väg med bil. Gäller det?",
+   "end": 95.77
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 97.27,
+   "orig_lang": "sv",
+   "orig_text": "Reseavdrag kräver tidsvinst jämfört med kollektivtrafik och avstånd. Spara underlag om Skatteverket frågar.",
+   "answer_start": 116.01,
+   "answer_lang": "en",
+   "answer_text": "Commuting deduction requires time saved compared with public transport and distance. Keep documentation in case the Tax Agency asks.",
+   "end": 125.99
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 127.49,
+   "orig_lang": "en",
+   "orig_text": "Last year I had ROT deduction for bathroom renovation, invoice 80,000 kronor.",
+   "answer_start": 139.87,
+   "answer_lang": "sv",
+   "answer_text": "ROT-avdrag för badrumsrenovering förra året, fakturan var 80 000 kronor.",
+   "end": 147.06
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 148.56,
+   "orig_lang": "sv",
+   "orig_text": "ROT ger skattereduktion för arbetskostnad om du äger bostaden och betalat via bank. Företaget rapporterar till Skatteverket.",
+   "answer_start": 168.65,
+   "answer_lang": "en",
+   "answer_text": "If you own the home and pay by bank, ROT gives tax reduction for labour costs. The company reports to the Tax Agency.",
+   "end": 177.65
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 179.15,
+   "orig_lang": "en",
+   "orig_text": "I sold funds at a profit of 12,000 kronor. ISK accounts are taxed at a standard rate, right?",
+   "answer_start": 194.16,
+   "answer_lang": "sv",
+   "answer_text": "Jag sålde fonder med vinst 12 000 kronor. ISK-kontot beskattas väl schablonmässigt?",
+   "end": 202.92
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 204.42,
+   "orig_lang": "sv",
+   "orig_text": "ISK beskattas med schablonintäkt som är förtryckt. Vanlig depå deklareras på K4-blankett för värdepapper.",
+   "answer_start": 223.02,
+   "answer_lang": "en",
+   "answer_text": "ISK is taxed on pre-filled standard income. Ordinary accounts declare securities on form K4.",
+   "end": 231.18
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 232.68,
+   "orig_lang": "en",
+   "orig_text": "Additional tax or refund — when is it paid for digital filing?",
+   "answer_start": 241.74,
+   "answer_lang": "sv",
+   "answer_text": "Kvarskatt eller skatteåterbäring, när betalas den ut om jag deklarerar digitalt?",
+   "end": 248.73
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 250.23,
+   "orig_lang": "sv",
+   "orig_text": "Digital deklaration utan ändringar ger återbäring i april. Kvarskatt betalas senast november.",
+   "answer_start": 266.95,
+   "answer_lang": "en",
+   "answer_text": "Digital filing without changes gives a refund in April. Additional tax is paid by November at the latest.",
+   "end": 275.15
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 276.65,
+   "orig_lang": "en",
+   "orig_text": "I have income from China, managing my mother's pension. Must it be declared?",
+   "answer_start": 288.57,
+   "answer_lang": "sv",
+   "answer_text": "Jag har inkomst från Kina, pension till mamma som jag förvaltar. Ska det deklareras?",
+   "end": 296.76
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 298.26,
+   "orig_lang": "sv",
+   "orig_text": "Din egen utländska inkomst deklareras i Sverige om du är obegränsat skattskyldig. Mammas pengar är inte din inkomst om du bara förvaltar.",
+   "answer_start": 319.14,
+   "answer_lang": "en",
+   "answer_text": "If you're liable to unlimited tax, your own foreign income is declared in Sweden. Your mother's money, if you only manage it, isn't your income.",
+   "end": 329.27
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 330.77,
+   "orig_lang": "en",
+   "orig_text": "I have BankID now. I'll file online and check the refund account.",
+   "answer_start": 342.31,
+   "answer_lang": "sv",
+   "answer_text": "BankID har jag nu. Jag deklarerar på nätet och kontrollerar kontonummer för återbäring.",
+   "end": 350.59
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 352.09,
+   "orig_lang": "sv",
+   "orig_text": "Kontrollera förtryckta uppgifter noga, fel kan ge skattetillägg. Spara deklarationen i sju år.",
+   "answer_start": 368.68,
+   "answer_lang": "en",
+   "answer_text": "Check pre-filled information carefully, errors can lead to tax surcharges. Keep the return for seven years.",
+   "end": 376.93
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 378.43,
+   "orig_lang": "en",
+   "orig_text": "Thank you. Next year I'll continuously record travel and receipts.",
+   "answer_start": 389.32,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Nästa år för jag anteckningar om resor och kvitton löpande.",
+   "end": 395.83
+  }
+ ],
+ "duration": 398.07
+}

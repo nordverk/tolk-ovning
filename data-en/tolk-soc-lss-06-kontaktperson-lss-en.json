@@ -1,0 +1,282 @@
+{
+ "title": "LSS联系人 (Kontaktperson LSS)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har beviljats kontaktperson enligt LSS. I dag träffar du Erik som kan bli din kontaktperson.",
+   "en": "You've been granted an LSS contact person. Today you'll meet Erik, who may become your contact person."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag bor i gruppbostad men har inga vänner utanför. Jag känner mig ensam på helgerna.",
+   "en": "I live in group housing but have no friends outside. I feel lonely at weekends."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kontaktpersonen är en medmänniska, inte personal. Ni träffas för samvaro, till exempel fika, promenad eller bio.",
+   "en": "A contact person is a companion, not staff. You meet and spend time together, for example coffee, walks or cinema."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur ofta träffas man? Och vem betalar fikat?",
+   "en": "How often do we meet? Who pays for coffee?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vanligt är två till fyra gånger i månaden. Kontaktpersonen får arvode och omkostnadsersättning från kommunen.",
+   "en": "Usually two to four times a month. The contact person receives payment and expense reimbursement from the municipality."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag tycker om fotboll och matlagning. Erik, gillar du det också?",
+   "en": "I like football and cooking. Erik, do you like those too?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi matchar efter intressen. Ni provar tre träffar och utvärderar sedan om det känns bra för båda.",
+   "en": "We match by interests. You'll try three meetings, then evaluate whether it feels good for both."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan kontaktpersonen hjälpa mig med myndighetsbrev och bankärenden?",
+   "en": "Can the contact person help me with official letters and banking?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, det är god mans eller boendestödets uppgift. Kontaktpersonen är för socialt stöd och fritid.",
+   "en": "No, that's the guardian's or housing support's job. The contact person is for social support and leisure."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om vi inte trivs ihop? Jag vågar inte säga nej.",
+   "en": "What if we don't get on? I don't dare say no."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan alltid kontakta handläggaren och byta kontaktperson utan att förklara i detalj.",
+   "en": "You can contact the assessor at any time to change contact person, without detailed explanations."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill lära mig åka buss till stan själv. Kan Erik öva med mig?",
+   "en": "I want to learn to take the bus into town alone. Can Erik practise with me?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, att stärka självständighet i vardagen kan ingå, steg för steg med trygghet.",
+   "en": "Yes, gradually increasing independence in everyday life can be included, provided it's safe."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mina föräldrar vill träffa Erik först. Är det okej?",
+   "en": "My parents want to meet Erik first. Is that okay?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Självklart, vi ordnar ett gemensamt möte. Sekretess gäller för det du berättar för kontaktpersonen.",
+   "en": "Of course, we'll arrange a joint meeting. What you tell the contact person is confidential."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bra. Jag hoppas vi kan gå på fotboll tillsammans i vår.",
+   "en": "Okay. I hope we can go to football together in spring."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har beviljats kontaktperson enligt LSS. I dag träffar du Erik som kan bli din kontaktperson.",
+   "answer_start": 16.33,
+   "answer_lang": "en",
+   "answer_text": "You've been granted an LSS contact person. Today you'll meet Erik, who may become your contact person.",
+   "end": 24.18
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 25.68,
+   "orig_lang": "en",
+   "orig_text": "I live in group housing but have no friends outside. I feel lonely at weekends.",
+   "answer_start": 38.39,
+   "answer_lang": "sv",
+   "answer_text": "Jag bor i gruppbostad men har inga vänner utanför. Jag känner mig ensam på helgerna.",
+   "end": 46.0
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 47.5,
+   "orig_lang": "sv",
+   "orig_text": "Kontaktpersonen är en medmänniska, inte personal. Ni träffas för samvaro, till exempel fika, promenad eller bio.",
+   "answer_start": 66.84,
+   "answer_lang": "en",
+   "answer_text": "A contact person is a companion, not staff. You meet and spend time together, for example coffee, walks or cinema.",
+   "end": 75.82
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 77.32,
+   "orig_lang": "en",
+   "orig_text": "How often do we meet? Who pays for coffee?",
+   "answer_start": 85.73,
+   "answer_lang": "sv",
+   "answer_text": "Hur ofta träffas man? Och vem betalar fikat?",
+   "end": 91.71
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 93.21,
+   "orig_lang": "sv",
+   "orig_text": "Vanligt är två till fyra gånger i månaden. Kontaktpersonen får arvode och omkostnadsersättning från kommunen.",
+   "answer_start": 110.68,
+   "answer_lang": "en",
+   "answer_text": "Usually two to four times a month. The contact person receives payment and expense reimbursement from the municipality.",
+   "end": 119.44
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 120.94,
+   "orig_lang": "en",
+   "orig_text": "I like football and cooking. Erik, do you like those too?",
+   "answer_start": 130.89,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker om fotboll och matlagning. Erik, gillar du det också?",
+   "end": 137.39
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 138.89,
+   "orig_lang": "sv",
+   "orig_text": "Vi matchar efter intressen. Ni provar tre träffar och utvärderar sedan om det känns bra för båda.",
+   "answer_start": 154.74,
+   "answer_lang": "en",
+   "answer_text": "We match by interests. You'll try three meetings, then evaluate whether it feels good for both.",
+   "end": 162.34
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 163.84,
+   "orig_lang": "en",
+   "orig_text": "Can the contact person help me with official letters and banking?",
+   "answer_start": 172.06,
+   "answer_lang": "sv",
+   "answer_text": "Kan kontaktpersonen hjälpa mig med myndighetsbrev och bankärenden?",
+   "end": 177.52
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 179.02,
+   "orig_lang": "sv",
+   "orig_text": "Nej, det är god mans eller boendestödets uppgift. Kontaktpersonen är för socialt stöd och fritid.",
+   "answer_start": 196.38,
+   "answer_lang": "en",
+   "answer_text": "No, that's the guardian's or housing support's job. The contact person is for social support and leisure.",
+   "end": 204.44
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 205.94,
+   "orig_lang": "en",
+   "orig_text": "What if we don't get on? I don't dare say no.",
+   "answer_start": 214.58,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om vi inte trivs ihop? Jag vågar inte säga nej.",
+   "end": 220.7
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 222.2,
+   "orig_lang": "sv",
+   "orig_text": "Du kan alltid kontakta handläggaren och byta kontaktperson utan att förklara i detalj.",
+   "answer_start": 234.2,
+   "answer_lang": "en",
+   "answer_text": "You can contact the assessor at any time to change contact person, without detailed explanations.",
+   "end": 240.99
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 242.49,
+   "orig_lang": "en",
+   "orig_text": "I want to learn to take the bus into town alone. Can Erik practise with me?",
+   "answer_start": 253.7,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill lära mig åka buss till stan själv. Kan Erik öva med mig?",
+   "end": 260.41
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 261.91,
+   "orig_lang": "sv",
+   "orig_text": "Ja, att stärka självständighet i vardagen kan ingå, steg för steg med trygghet.",
+   "answer_start": 274.65,
+   "answer_lang": "en",
+   "answer_text": "Yes, gradually increasing independence in everyday life can be included, provided it's safe.",
+   "end": 281.49
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 282.99,
+   "orig_lang": "en",
+   "orig_text": "My parents want to meet Erik first. Is that okay?",
+   "answer_start": 292.38,
+   "answer_lang": "sv",
+   "answer_text": "Mina föräldrar vill träffa Erik först. Är det okej?",
+   "end": 298.45
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 299.95,
+   "orig_lang": "sv",
+   "orig_text": "Självklart, vi ordnar ett gemensamt möte. Sekretess gäller för det du berättar för kontaktpersonen.",
+   "answer_start": 316.63,
+   "answer_lang": "en",
+   "answer_text": "Of course, we'll arrange a joint meeting. What you tell the contact person is confidential.",
+   "end": 323.76
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 325.26,
+   "orig_lang": "en",
+   "orig_text": "Okay. I hope we can go to football together in spring.",
+   "answer_start": 334.74,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Jag hoppas vi kan gå på fotboll tillsammans i vår.",
+   "end": 340.23
+  }
+ ],
+ "duration": 342.48
+}

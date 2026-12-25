@@ -1,0 +1,282 @@
+{
+ "title": "学校特殊支持 åtgärdsprogram (Särskilt stöd i skolan)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Utredningen visar att er son har dyslexi och adhd. Skolan upprättar ett åtgärdsprogram för särskilt stöd.",
+   "en": "The assessment shows your son has dyslexia and ADHD. The school is drawing up an action plan for special support."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han är smart men läser långsamt och tappar koncentrationen. Läxorna blir krig hemma.",
+   "en": "He's clever but reads slowly and his attention wanders. Homework at home becomes a war."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Stödet omfattar speciallärare tre gånger i veckan, inlästa läromedel och längre tid på prov.",
+   "en": "Support includes a special needs teacher three times a week, audio materials and extended time in tests."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får han sitta i mindre grupp ibland? Stora klassen med 28 elever är för rörig.",
+   "en": "Can he sometimes be in a small group? A big class of 28 is too noisy."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, anpassningar i klassrummet först: placering fram, tydliga instruktioner och pauser. Mindre grupp vid behov.",
+   "en": "Yes, first adaptations in the classroom: sitting at the front, clear instructions and breaks. A small group if needed."
+  },
+  {
+   "speaker": "client",
+   "sv": "Medicin mot adhd diskuterar vi med BUP. Skolan ska inte pressa oss, eller hur?",
+   "en": "We discuss ADHD medication with child psychiatry. The school shouldn't pressure us, right?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Beslut om medicin är vårdens och ert. Skolan anpassar undervisningen oavsett medicinering.",
+   "en": "Medication decisions belong to healthcare and you. The school adapts teaching whether or not medication is used."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur följer ni upp om stödet fungerar? Betygen är viktiga för gymnasiet.",
+   "en": "How do you follow up whether support works? Grades matter for upper secondary school."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Åtgärdsprogrammet utvärderas varannan månad med er och eleven. Mål mäts i läsning, skrivning och arbetsro.",
+   "en": "The action plan is evaluated every two months with you and the student. Goals are measured in reading, writing and calm in lessons."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan vi överklaga om vi tycker stödet är för lite?",
+   "en": "If we feel support is too little, can we appeal?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Beslut om åtgärdsprogram kan överklagas till Skolväsendets överklagandenämnd inom tre veckor.",
+   "en": "The action plan decision can be appealed within three weeks to the Board of Appeal for Education."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han skäms över att gå till specialläraren. Kompisarna frågar vart han ska.",
+   "en": "He's ashamed to go to the special needs teacher. Friends ask where he's going."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi normaliserar stöd i klassen och låter honom välja tider som känns minst utpekande.",
+   "en": "We normalise support in the class and let him choose the least conspicuous times."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hemma läser vi högt på kinesiska och svenska växelvis. Det tycker han om.",
+   "en": "At home we take turns reading aloud in Chinese and Swedish. He likes it."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det stärker språkutvecklingen. Skriv in läsrutinen i planen som hemmets bidrag.",
+   "en": "That strengthens language development. We'll write the reading routine into the plan as the family's contribution."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Med rätt stöd kan han visa vad han kan.",
+   "en": "Thank you. With the right support, he can show his abilities."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Utredningen visar att er son har dyslexi och adhd. Skolan upprättar ett åtgärdsprogram för särskilt stöd.",
+   "answer_start": 18.25,
+   "answer_lang": "en",
+   "answer_text": "The assessment shows your son has dyslexia and ADHD. The school is drawing up an action plan for special support.",
+   "end": 27.04
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 28.54,
+   "orig_lang": "en",
+   "orig_text": "He's clever but reads slowly and his attention wanders. Homework at home becomes a war.",
+   "answer_start": 41.67,
+   "answer_lang": "sv",
+   "answer_text": "Han är smart men läser långsamt och tappar koncentrationen. Läxorna blir krig hemma.",
+   "end": 50.06
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 51.56,
+   "orig_lang": "sv",
+   "orig_text": "Stödet omfattar speciallärare tre gånger i veckan, inlästa läromedel och längre tid på prov.",
+   "answer_start": 65.38,
+   "answer_lang": "en",
+   "answer_text": "Support includes a special needs teacher three times a week, audio materials and extended time in tests.",
+   "end": 73.08
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 74.58,
+   "orig_lang": "en",
+   "orig_text": "Can he sometimes be in a small group? A big class of 28 is too noisy.",
+   "answer_start": 86.82,
+   "answer_lang": "sv",
+   "answer_text": "Får han sitta i mindre grupp ibland? Stora klassen med 28 elever är för rörig.",
+   "end": 95.19
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 96.69,
+   "orig_lang": "sv",
+   "orig_text": "Ja, anpassningar i klassrummet först: placering fram, tydliga instruktioner och pauser. Mindre grupp vid behov.",
+   "answer_start": 116.02,
+   "answer_lang": "en",
+   "answer_text": "Yes, first adaptations in the classroom: sitting at the front, clear instructions and breaks. A small group if needed.",
+   "end": 125.33
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 126.83,
+   "orig_lang": "en",
+   "orig_text": "We discuss ADHD medication with child psychiatry. The school shouldn't pressure us, right?",
+   "answer_start": 140.71,
+   "answer_lang": "sv",
+   "answer_text": "Medicin mot adhd diskuterar vi med BUP. Skolan ska inte pressa oss, eller hur?",
+   "end": 149.33
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 150.83,
+   "orig_lang": "sv",
+   "orig_text": "Beslut om medicin är vårdens och ert. Skolan anpassar undervisningen oavsett medicinering.",
+   "answer_start": 167.69,
+   "answer_lang": "en",
+   "answer_text": "Medication decisions belong to healthcare and you. The school adapts teaching whether or not medication is used.",
+   "end": 175.87
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 177.37,
+   "orig_lang": "en",
+   "orig_text": "How do you follow up whether support works? Grades matter for upper secondary school.",
+   "answer_start": 189.99,
+   "answer_lang": "sv",
+   "answer_text": "Hur följer ni upp om stödet fungerar? Betygen är viktiga för gymnasiet.",
+   "end": 197.56
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 199.06,
+   "orig_lang": "sv",
+   "orig_text": "Åtgärdsprogrammet utvärderas varannan månad med er och eleven. Mål mäts i läsning, skrivning och arbetsro.",
+   "answer_start": 217.5,
+   "answer_lang": "en",
+   "answer_text": "The action plan is evaluated every two months with you and the student. Goals are measured in reading, writing and calm in lessons.",
+   "end": 226.93
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 228.43,
+   "orig_lang": "en",
+   "orig_text": "If we feel support is too little, can we appeal?",
+   "answer_start": 235.9,
+   "answer_lang": "sv",
+   "answer_text": "Kan vi överklaga om vi tycker stödet är för lite?",
+   "end": 240.39
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 241.89,
+   "orig_lang": "sv",
+   "orig_text": "Beslut om åtgärdsprogram kan överklagas till Skolväsendets överklagandenämnd inom tre veckor.",
+   "answer_start": 255.71,
+   "answer_lang": "en",
+   "answer_text": "The action plan decision can be appealed within three weeks to the Board of Appeal for Education.",
+   "end": 261.95
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 263.45,
+   "orig_lang": "en",
+   "orig_text": "He's ashamed to go to the special needs teacher. Friends ask where he's going.",
+   "answer_start": 275.13,
+   "answer_lang": "sv",
+   "answer_text": "Han skäms över att gå till specialläraren. Kompisarna frågar vart han ska.",
+   "end": 282.29
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 283.79,
+   "orig_lang": "sv",
+   "orig_text": "Vi normaliserar stöd i klassen och låter honom välja tider som känns minst utpekande.",
+   "answer_start": 295.92,
+   "answer_lang": "en",
+   "answer_text": "We normalise support in the class and let him choose the least conspicuous times.",
+   "end": 301.34
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 302.84,
+   "orig_lang": "en",
+   "orig_text": "At home we take turns reading aloud in Chinese and Swedish. He likes it.",
+   "answer_start": 314.43,
+   "answer_lang": "sv",
+   "answer_text": "Hemma läser vi högt på kinesiska och svenska växelvis. Det tycker han om.",
+   "end": 321.53
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 323.03,
+   "orig_lang": "sv",
+   "orig_text": "Det stärker språkutvecklingen. Skriv in läsrutinen i planen som hemmets bidrag.",
+   "answer_start": 337.43,
+   "answer_lang": "en",
+   "answer_text": "That strengthens language development. We'll write the reading routine into the plan as the family's contribution.",
+   "end": 345.44
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 346.94,
+   "orig_lang": "en",
+   "orig_text": "Thank you. With the right support, he can show his abilities.",
+   "answer_start": 357.27,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Med rätt stöd kan han visa vad han kan.",
+   "end": 362.41
+  }
+ ],
+ "duration": 364.65
+}

@@ -1,0 +1,214 @@
+{
+ "title": "通用06 视频口译技术检查 (Videotolkning – teknikkontroll)",
+ "lang": "en",
+ "priority": -95,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till videomötet. Ser du mig och tolken på skärmen, och hör du oss utan fördröjning?",
+   "en": "Welcome to the video meeting. Can you see me and the interpreter on the screen, and can you hear us without delay?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag ser er båda, men bilden fryser ibland. Min internetuppkoppling är ganska svag hemma.",
+   "en": "I can see you both, but the picture sometimes freezes. My internet connection at home is rather weak."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Stäng gärna av kameran om bilden fryser, så prioriteras ljudet. Ljudet är viktigast för tolkningen.",
+   "en": "Please turn off the camera if the picture freezes, so the sound is prioritised. The sound is most important for the interpreting."
+  },
+  {
+   "speaker": "client",
+   "sv": "Nu har jag stängt av kameran. Hörs min röst tydligare nu?",
+   "en": "Now I've turned off the camera. Does my voice sound clearer now?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, mycket bättre. Sätt dig gärna så att ljuset faller på ansiktet om du slår på kameran igen.",
+   "en": "Yes, much better. Please sit so that the light falls on your face if you turn the camera on again."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag ska visa ett dokument. Ska jag hålla det framför kameran eller dela skärmen?",
+   "en": "I'm going to show a document. Should I hold it in front of the camera or share my screen?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Dela gärna skärmen om dokumentet är digitalt. Pappersdokument kan du fotografera och skicka efteråt.",
+   "en": "Please share your screen if the document is digital. Paper documents you can photograph and send afterwards."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det ekar när jag pratar. Kanske ska jag använda hörlurar i stället?",
+   "en": "It echoes when I talk. Maybe I should use headphones instead?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hörlurar hjälper ofta. Stäng också av mikrofonen när du inte pratar, så slipper vi bakgrundsljud.",
+   "en": "Headphones often help. Also turn off your microphone when you're not talking, so we avoid background noise."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag tappar uppkopplingen helt, får jag en ny länk eller ringer ni mig på telefon?",
+   "en": "If I lose my connection completely, will I get a new link or will you call me on the phone?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vänta kvar i mötet i fem minuter. Annars ringer jag dig på telefon och vi fortsätter med telefontolk.",
+   "en": "Please wait in the meeting for five minutes. Otherwise I'll call you on the phone and we'll continue with a telephone interpreter."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej, nu fungerar allt. Jag sitter ensam i rummet och är redo att börja.",
+   "en": "Okay, now everything works. I'm sitting alone in the room and I'm ready to start."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till videomötet. Ser du mig och tolken på skärmen, och hör du oss utan fördröjning?",
+   "answer_start": 15.96,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the video meeting. Can you see me and the interpreter on the screen, and can you hear us without delay?",
+   "end": 23.81
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 25.31,
+   "orig_lang": "en",
+   "orig_text": "I can see you both, but the picture sometimes freezes. My internet connection at home is rather weak.",
+   "answer_start": 39.75,
+   "answer_lang": "sv",
+   "answer_text": "Jag ser er båda, men bilden fryser ibland. Min internetuppkoppling är ganska svag hemma.",
+   "end": 48.17
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 49.67,
+   "orig_lang": "sv",
+   "orig_text": "Stäng gärna av kameran om bilden fryser, så prioriteras ljudet. Ljudet är viktigast för tolkningen.",
+   "answer_start": 66.85,
+   "answer_lang": "en",
+   "answer_text": "Please turn off the camera if the picture freezes, so the sound is prioritised. The sound is most important for the interpreting.",
+   "end": 75.8
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 77.3,
+   "orig_lang": "en",
+   "orig_text": "Now I've turned off the camera. Does my voice sound clearer now?",
+   "answer_start": 87.91,
+   "answer_lang": "sv",
+   "answer_text": "Nu har jag stängt av kameran. Hörs min röst tydligare nu?",
+   "end": 94.11
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 95.61,
+   "orig_lang": "sv",
+   "orig_text": "Ja, mycket bättre. Sätt dig gärna så att ljuset faller på ansiktet om du slår på kameran igen.",
+   "answer_start": 111.15,
+   "answer_lang": "en",
+   "answer_text": "Yes, much better. Please sit so that the light falls on your face if you turn the camera on again.",
+   "end": 118.45
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 119.95,
+   "orig_lang": "en",
+   "orig_text": "I'm going to show a document. Should I hold it in front of the camera or share my screen?",
+   "answer_start": 132.38,
+   "answer_lang": "sv",
+   "answer_text": "Jag ska visa ett dokument. Ska jag hålla det framför kameran eller dela skärmen?",
+   "end": 139.78
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 141.28,
+   "orig_lang": "sv",
+   "orig_text": "Dela gärna skärmen om dokumentet är digitalt. Pappersdokument kan du fotografera och skicka efteråt.",
+   "answer_start": 158.74,
+   "answer_lang": "en",
+   "answer_text": "Please share your screen if the document is digital. Paper documents you can photograph and send afterwards.",
+   "end": 166.37
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 167.87,
+   "orig_lang": "en",
+   "orig_text": "It echoes when I talk. Maybe I should use headphones instead?",
+   "answer_start": 178.34,
+   "answer_lang": "sv",
+   "answer_text": "Det ekar när jag pratar. Kanske ska jag använda hörlurar i stället?",
+   "end": 185.33
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 186.83,
+   "orig_lang": "sv",
+   "orig_text": "Hörlurar hjälper ofta. Stäng också av mikrofonen när du inte pratar, så slipper vi bakgrundsljud.",
+   "answer_start": 203.36,
+   "answer_lang": "en",
+   "answer_text": "Headphones often help. Also turn off your microphone when you're not talking, so we avoid background noise.",
+   "end": 211.42
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 212.92,
+   "orig_lang": "en",
+   "orig_text": "If I lose my connection completely, will I get a new link or will you call me on the phone?",
+   "answer_start": 223.81,
+   "answer_lang": "sv",
+   "answer_text": "Om jag tappar uppkopplingen helt, får jag en ny länk eller ringer ni mig på telefon?",
+   "end": 229.72
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 231.22,
+   "orig_lang": "sv",
+   "orig_text": "Vänta kvar i mötet i fem minuter. Annars ringer jag dig på telefon och vi fortsätter med telefontolk.",
+   "answer_start": 247.56,
+   "answer_lang": "en",
+   "answer_text": "Please wait in the meeting for five minutes. Otherwise I'll call you on the phone and we'll continue with a telephone interpreter.",
+   "end": 255.72
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 257.22,
+   "orig_lang": "en",
+   "orig_text": "Okay, now everything works. I'm sitting alone in the room and I'm ready to start.",
+   "answer_start": 269.51,
+   "answer_lang": "sv",
+   "answer_text": "Okej, nu fungerar allt. Jag sitter ensam i rummet och är redo att börja.",
+   "end": 277.15
+  }
+ ],
+ "duration": 279.2
+}
