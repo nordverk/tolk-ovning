@@ -721,41 +721,14 @@ async function autoMeaning(w){
   if(t&&t.toLowerCase()!==w.toLowerCase()){cache[key]=t;localStorage.setItem('vocabCache',JSON.stringify(cache));return t}}catch(e){}
  return local?(local[0]||local[1]||''):'';
 }
-/* Pronunciation: Swedish only. Primary = Google Translate Swedish TTS mp3
-   (tl=sv, any clicked word incl. inflected forms; verified 200 audio/mpeg).
-   Fallback = speechSynthesis ONLY with an explicitly Swedish voice.
-   Never fall back to the default/English voice (that read Swedish words
-   with English pronunciation), and never stay silent without feedback:
-   devices without a Swedish voice previously got English or nothing. */
-let pronAudio=null;
-function svVoice(){try{const vs=speechSynthesis.getVoices()||[];
- return vs.find(v=>/^sv[-_]SE/i.test(v.lang))||vs.find(v=>/^sv/i.test(v.lang))||null}catch(e){return null}}
-try{if(window.speechSynthesis)speechSynthesis.getVoices()}catch(e){}
-function pronounceSv(w,btn){
- let settled=false;
- const restore=()=>{if(btn&&btn.isConnected)btn.textContent='🔊'};
- const fail=()=>{if(settled)return;settled=true;
-  const v=svVoice();
-  if(v){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(w);
-   u.voice=v;u.lang=v.lang||'sv-SE';u.rate=0.9;speechSynthesis.speak(u);restore();return}catch(e){}}
-  if(btn&&btn.isConnected){btn.textContent='🔇';
-   btn.title=T('发音暂不可用（无瑞典语语音）','Pronunciation unavailable (no Swedish voice)','النطق غير متاح');
-   setTimeout(restore,1800)}};
- try{if(pronAudio)pronAudio.pause();
-  pronAudio=new Audio('https://translate.google.com/translate_tts?ie=UTF-8&tl=sv&client=tw-ob&q='+encodeURIComponent(w));
-  pronAudio.onerror=fail;
-  const p=pronAudio.play();if(p&&p.catch)p.catch(fail);
- }catch(e){fail()}
-}
 document.addEventListener('click',async e=>{
  const el=e.target.closest&&e.target.closest('#sub .w');if(!el)return;
  const w=el.dataset.w;await loadDict();
  let pop=document.getElementById('vocabpop');if(pop)pop.remove();
  pop=document.createElement('div');pop.id='vocabpop';
- pop.innerHTML=`<b style="font-size:19px">${esc(w)}</b> <button id="vpron" title="${T('瑞典语发音','Swedish pronunciation','النطق السويدي')}" aria-label="${T('瑞典语发音','Swedish pronunciation','النطق السويدي')}">🔊</button><div id="vmean" style="color:#666;margin-top:4px">${T('查询中…','Looking up…','جارٍ البحث…')}</div><input id="vinput" placeholder="${T('意思（自动填写，可修改）','Meaning (auto-filled, editable)','المعنى (يُملأ تلقائيًا، قابل للتعديل)')}"><button class="add" id="vadd">${T('加入生词本','Add to word list','أضف إلى قائمة الكلمات')}</button><button id="vclose">${T('关闭','Close','إغلاق')}</button>`;
+ pop.innerHTML=`<b style="font-size:19px">${esc(w)}</b><div id="vmean" style="color:#666;margin-top:4px">${T('查询中…','Looking up…','جارٍ البحث…')}</div><input id="vinput" placeholder="${T('意思（自动填写，可修改）','Meaning (auto-filled, editable)','المعنى (يُملأ تلقائيًا، قابل للتعديل)')}"><button class="add" id="vadd">${T('加入生词本','Add to word list','أضف إلى قائمة الكلمات')}</button><button id="vclose">${T('关闭','Close','إغلاق')}</button>`;
  document.body.appendChild(pop);
  pop.querySelector('#vclose').onclick=()=>pop.remove();
- pop.querySelector('#vpron').onclick=e=>pronounceSv(w,e.currentTarget);
  const mean=await autoMeaning(w);
  const inp=pop.querySelector('#vinput');if(inp){inp.value=mean;pop.querySelector('#vmean').textContent=mean?T('自动释义，确认后加入：','Auto meaning, confirm to add:','معنى تلقائي، أكّد للإضافة:'):T('未查到，请手动填写：','Not found, type it in:','غير موجود، اكتبه يدويًا:')}
  pop.querySelector('#vadd').onclick=()=>{const v=JSON.parse(localStorage.getItem('vocab')||'[]');
