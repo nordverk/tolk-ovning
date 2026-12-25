@@ -1,0 +1,308 @@
+{
+ "title": "住房06 合租冲突调解",
+ "lang": "ar",
+ "stem": "tolk-extra-boende-06-delat-boende",
+ "domain": "social",
+ "group": "vaxjo-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Ni delar en trea genom kommunens boende för unga vuxna, och det har kommit klagomål om konflikter. Berätta din version först.",
+   "ar": "كنتم تتشاركون في شقة مكونة من ثلاث غرف نوم من خلال مجلس إسكان الشباب وشكا أحدهم من وجود خلاف بينكم. دعونا نتحدث عن الإصدار الخاص بك أولا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min rumskamrat har fester varje helg till klockan tre på natten. Jag jobbar tidiga morgnar på lagret och får aldrig sova.",
+   "ar": "زميلتي في الغرفة تقيم حفلاتها حتى الثالثة صباحًا في نهاية كل أسبوع. أعمل في النوبة الصباحية في أحد المستودعات ولا أستطيع النوم جيدًا أبدًا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Enligt husreglerna ska det vara tyst efter klockan tjugotvå på vardagar och tjugotre på helger. Har du pratat med honom direkt om störningarna?",
+   "ar": "وفقًا للوائح المنزل، يجب الحفاظ على الهدوء بعد الساعة عشرة مساءً في أيام الأسبوع وبعد الساعة أحد عشر مساءً في عطلات نهاية الأسبوع. هل تحدثت معه مباشرة حول قضية الإزعاج؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har sagt till hundra gånger. Han skrattar bara och säger att jag är tråkig. Dessutom försvinner min mat ur kylskåpet.",
+   "ar": "لقد قلت ذلك مائة مرة. لقد ضحك للتو وقال إنني أشعر بالملل. ويستمر الطعام في الاختفاء من ثلاجتي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi ska ha ett gemensamt möte med er båda nästa vecka och skriva en överenskommelse om kök, städning och gäster. Under tiden dokumenterar du störningarna med datum och klockslag.",
+   "ar": "سيكون لدينا اجتماع مشترك معكما الأسبوع المقبل لكتابة اتفاقية بشأن المطبخ والتنظيف والضيوف. وفي نفس الوقت يرجى تسجيل الإزعاج والإشارة إلى التاريخ والوقت."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om han fortsätter? Jag betalar fyra tusen åttahundra i hyra för mitt rum, det är mycket pengar för mig.",
+   "ar": "وماذا لو استمر على هذا النحو؟ يبلغ إيجار غرفتي أربعة ألفًا وثمانمائة كرونة، وهو مبلغ كبير بالنسبة لي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Upprepade störningar kan leda till en skriftlig varning och i förlängningen uppsägning av hans kontrakt. Men vi försöker alltid med medling och stöd först.",
+   "ar": "قد يؤدي الإزعاج المتكرر إلى إنذار كتابي وإنهاء عقده في النهاية. لكننا نحاول دائمًا التوسط والدعم أولاً."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han röker också inomhus fast det är rökfritt. Min astma blir sämre, jag har fått öka medicinen.",
+   "ar": "كما أنه كان يدخن في الداخل، على الرغم من أنها كانت غرفة لغير المدخنين. لقد أصبح الربو أسوأ واضطررت إلى زيادة أدويتي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är allvarligt. Rökning inomhus bryter mot kontraktet och kan ge ersättningskrav för sanering. Ta med läkarintyg om astman till mötet på torsdag.",
+   "ar": "هذا أمر خطير. التدخين في الداخل ينتهك العقد وقد يؤدي إلى مطالبات بالتعويض عن التنظيف والتطهير. أحضر مذكرة الطبيب الخاصة بالربو إلى اجتماع الخميس."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag inte bara få byta till ett eget boende? Jag har stått i intern kö i åtta månader.",
+   "ar": "ألا يمكنني الانتقال إلى سكن منفصل؟ لقد كنت في قائمة الانتظار الداخلية لمدة ثمانية أشهر."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Den interna kön prioriterar efter behov och kötid. Ditt ärende kan prioriteras om konflikten inte går att lösa, men vi måste först pröva medlingen i fyra veckor.",
+   "ar": "يتم تحديد أولويات قوائم الانتظار الداخلية بناءً على الطلب ووقت الانتظار. إذا لم يكن من الممكن حل النزاع، فيمكن التعامل مع قضيتك أولاً، ولكن يجب أن نحاول الوساطة لمدة أربعة أسابيع أولاً."
+  },
+  {
+   "speaker": "client",
+   "sv": "Fyra veckor till av oväsen... Jag vet inte om jag klarar det. Jag har börjat sova hos min syster ibland.",
+   "ar": "لا أعرف إذا كان بإمكاني تحمل الضجيج من حولي لفترة أطول... لا أعرف إذا كان بإمكاني الصمود. لقد بدأت النوم في منزل أختي في بعض الأحيان."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Om situationen blir akut, till exempel hot eller våld, ringer du polisen på etthundratolv och sedan journumret till boendet. Säkerheten går alltid först.",
+   "ar": "إذا كان الموقف عاجلاً، مثل التهديدات أو العنف، اتصل بالرقم مائة واثنا عشر للاتصال بالشرطة أولاً، ثم اتصل بهاتف الخدمة في مكان إقامتك. السلامة تأتي دائمًا في المقام الأول."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han har inte hotat mig, men hans kompisar är läskiga när de är fulla. En gång slog någon sönder en stol i köket.",
+   "ar": "لم يهددني، لكن أصدقائه كانوا مخيفين عندما كانوا في حالة سكر. ذات مرة كسر أحدهم كرسيًا في المطبخ."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Skadegörelse ska anmälas till fastighetsskötaren direkt, och kostnaden kan debiteras den som orsakat den. Jag noterar stolen i journalen och tar upp det på mötet.",
+   "ar": "ينبغي الإبلاغ عن الأضرار على الفور إلى مدير العقار وقد يتم فرض رسوم على مرتكب الجريمة. لقد وضعت أمر الكرسي في الملف وسأطرحه في الاجتماع."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej. Jag kommer på torsdag klockan fjorton. Ska jag ta med störningsdagboken?",
+   "ar": "نعم. سآتي الساعة أربعة عشر ظهرًا يوم الخميس. هل أحتاج إلى إحضار دفتر سجل الإزعاج؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, ta med den och läkarintyget. Målet är en skriftlig överenskommelse som ni båda skriver under, med uppföljning efter två veckor.",
+   "ar": "نعم، أحضر دفتر السجلات الخاص بك ومذكرة الطبيب. الهدف هو الحصول على اتفاقية مكتوبة تقومان بالتوقيع عليها ومتابعتها بعد أسبوعين."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ni delar en trea genom kommunens boende för unga vuxna, och det har kommit klagomål om konflikter. Berätta din version först.",
+   "answer_start": 18.58,
+   "answer_lang": "ar",
+   "answer_text": "كنتم تتشاركون في شقة مكونة من ثلاث غرف نوم من خلال مجلس إسكان الشباب وشكا أحدهم من وجود خلاف بينكم. دعونا نتحدث عن الإصدار الخاص بك أولا.",
+   "end": 32.88
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 34.38,
+   "orig_lang": "ar",
+   "orig_text": "زميلتي في الغرفة تقيم حفلاتها حتى الثالثة صباحًا في نهاية كل أسبوع. أعمل في النوبة الصباحية في أحد المستودعات ولا أستطيع النوم جيدًا أبدًا.",
+   "answer_start": 55.42,
+   "answer_lang": "sv",
+   "answer_text": "Min rumskamrat har fester varje helg till klockan tre på natten. Jag jobbar tidiga morgnar på lagret och får aldrig sova.",
+   "end": 65.28
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 66.78,
+   "orig_lang": "sv",
+   "orig_text": "Enligt husreglerna ska det vara tyst efter klockan tjugotvå på vardagar och tjugotre på helger. Har du pratat med honom direkt om störningarna?",
+   "answer_start": 86.7,
+   "answer_lang": "ar",
+   "answer_text": "وفقًا للوائح المنزل، يجب الحفاظ على الهدوء بعد الساعة عشرة مساءً في أيام الأسبوع وبعد الساعة أحد عشر مساءً في عطلات نهاية الأسبوع. هل تحدثت معه مباشرة حول قضية الإزعاج؟",
+   "end": 102.78
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 104.28,
+   "orig_lang": "ar",
+   "orig_text": "لقد قلت ذلك مائة مرة. لقد ضحك للتو وقال إنني أشعر بالملل. ويستمر الطعام في الاختفاء من ثلاجتي.",
+   "answer_start": 122.98,
+   "answer_lang": "sv",
+   "answer_text": "Jag har sagt till hundra gånger. Han skrattar bara och säger att jag är tråkig. Dessutom försvinner min mat ur kylskåpet.",
+   "end": 134.29
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 135.79,
+   "orig_lang": "sv",
+   "orig_text": "Vi ska ha ett gemensamt möte med er båda nästa vecka och skriva en överenskommelse om kök, städning och gäster. Under tiden dokumenterar du störningarna med datum och klockslag.",
+   "answer_start": 159.39,
+   "answer_lang": "ar",
+   "answer_text": "سيكون لدينا اجتماع مشترك معكما الأسبوع المقبل لكتابة اتفاقية بشأن المطبخ والتنظيف والضيوف. وفي نفس الوقت يرجى تسجيل الإزعاج والإشارة إلى التاريخ والوقت.",
+   "end": 173.57
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 175.07,
+   "orig_lang": "ar",
+   "orig_text": "وماذا لو استمر على هذا النحو؟ يبلغ إيجار غرفتي أربعة ألفًا وثمانمائة كرونة، وهو مبلغ كبير بالنسبة لي.",
+   "answer_start": 191.34,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om han fortsätter? Jag betalar fyra tusen åttahundra i hyra för mitt rum, det är mycket pengar för mig.",
+   "end": 200.7
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 202.2,
+   "orig_lang": "sv",
+   "orig_text": "Upprepade störningar kan leda till en skriftlig varning och i förlängningen uppsägning av hans kontrakt. Men vi försöker alltid med medling och stöd först.",
+   "answer_start": 222.91,
+   "answer_lang": "ar",
+   "answer_text": "قد يؤدي الإزعاج المتكرر إلى إنذار كتابي وإنهاء عقده في النهاية. لكننا نحاول دائمًا التوسط والدعم أولاً.",
+   "end": 233.47
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 234.97,
+   "orig_lang": "ar",
+   "orig_text": "كما أنه كان يدخن في الداخل، على الرغم من أنها كانت غرفة لغير المدخنين. لقد أصبح الربو أسوأ واضطررت إلى زيادة أدويتي.",
+   "answer_start": 253.77,
+   "answer_lang": "sv",
+   "answer_text": "Han röker också inomhus fast det är rökfritt. Min astma blir sämre, jag har fått öka medicinen.",
+   "end": 262.8
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 264.3,
+   "orig_lang": "sv",
+   "orig_text": "Det är allvarligt. Rökning inomhus bryter mot kontraktet och kan ge ersättningskrav för sanering. Ta med läkarintyg om astman till mötet på torsdag.",
+   "answer_start": 288.27,
+   "answer_lang": "ar",
+   "answer_text": "هذا أمر خطير. التدخين في الداخل ينتهك العقد وقد يؤدي إلى مطالبات بالتعويض عن التنظيف والتطهير. أحضر مذكرة الطبيب الخاصة بالربو إلى اجتماع الخميس.",
+   "end": 302.77
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 304.27,
+   "orig_lang": "ar",
+   "orig_text": "ألا يمكنني الانتقال إلى سكن منفصل؟ لقد كنت في قائمة الانتظار الداخلية لمدة ثمانية أشهر.",
+   "answer_start": 319.84,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag inte bara få byta till ett eget boende? Jag har stått i intern kö i åtta månader.",
+   "end": 328.1
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 329.6,
+   "orig_lang": "sv",
+   "orig_text": "Den interna kön prioriterar efter behov och kötid. Ditt ärende kan prioriteras om konflikten inte går att lösa, men vi måste först pröva medlingen i fyra veckor.",
+   "answer_start": 353.76,
+   "answer_lang": "ar",
+   "answer_text": "يتم تحديد أولويات قوائم الانتظار الداخلية بناءً على الطلب ووقت الانتظار. إذا لم يكن من الممكن حل النزاع، فيمكن التعامل مع قضيتك أولاً، ولكن يجب أن نحاول الوساطة لمدة أربعة أسابيع أولاً.",
+   "end": 371.83
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 373.33,
+   "orig_lang": "ar",
+   "orig_text": "لا أعرف إذا كان بإمكاني تحمل الضجيج من حولي لفترة أطول... لا أعرف إذا كان بإمكاني الصمود. لقد بدأت النوم في منزل أختي في بعض الأحيان.",
+   "answer_start": 395.26,
+   "answer_lang": "sv",
+   "answer_text": "Fyra veckor till av oväsen... Jag vet inte om jag klarar det. Jag har börjat sova hos min syster ibland.",
+   "end": 405.15
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 406.65,
+   "orig_lang": "sv",
+   "orig_text": "Om situationen blir akut, till exempel hot eller våld, ringer du polisen på etthundratolv och sedan journumret till boendet. Säkerheten går alltid först.",
+   "answer_start": 429.46,
+   "answer_lang": "ar",
+   "answer_text": "إذا كان الموقف عاجلاً، مثل التهديدات أو العنف، اتصل بالرقم مائة واثنا عشر للاتصال بالشرطة أولاً، ثم اتصل بهاتف الخدمة في مكان إقامتك. السلامة تأتي دائمًا في المقام الأول.",
+   "end": 445.87
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 447.37,
+   "orig_lang": "ar",
+   "orig_text": "لم يهددني، لكن أصدقائه كانوا مخيفين عندما كانوا في حالة سكر. ذات مرة كسر أحدهم كرسيًا في المطبخ.",
+   "answer_start": 465.14,
+   "answer_lang": "sv",
+   "answer_text": "Han har inte hotat mig, men hans kompisar är läskiga när de är fulla. En gång slog någon sönder en stol i köket.",
+   "end": 474.63
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 476.13,
+   "orig_lang": "sv",
+   "orig_text": "Skadegörelse ska anmälas till fastighetsskötaren direkt, och kostnaden kan debiteras den som orsakat den. Jag noterar stolen i journalen och tar upp det på mötet.",
+   "answer_start": 498.69,
+   "answer_lang": "ar",
+   "answer_text": "ينبغي الإبلاغ عن الأضرار على الفور إلى مدير العقار وقد يتم فرض رسوم على مرتكب الجريمة. لقد وضعت أمر الكرسي في الملف وسأطرحه في الاجتماع.",
+   "end": 511.7
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 513.2,
+   "orig_lang": "ar",
+   "orig_text": "نعم. سآتي الساعة أربعة عشر ظهرًا يوم الخميس. هل أحتاج إلى إحضار دفتر سجل الإزعاج؟",
+   "answer_start": 530.03,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Jag kommer på torsdag klockan fjorton. Ska jag ta med störningsdagboken?",
+   "end": 538.32
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 539.82,
+   "orig_lang": "sv",
+   "orig_text": "Ja, ta med den och läkarintyget. Målet är en skriftlig överenskommelse som ni båda skriver under, med uppföljning efter två veckor.",
+   "answer_start": 560.6,
+   "answer_lang": "ar",
+   "answer_text": "نعم، أحضر دفتر السجلات الخاص بك ومذكرة الطبيب. الهدف هو الحصول على اتفاقية مكتوبة تقومان بالتوقيع عليها ومتابعتها بعد أسبوعين.",
+   "end": 574.11
+  }
+ ],
+ "duration": 576.39
+}

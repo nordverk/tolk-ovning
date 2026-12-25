@@ -1,0 +1,308 @@
+{
+ "title": "紧急经济援助 akut bistånd",
+ "lang": "ar",
+ "stem": "tolk-extra-ekonomi-08-akut-bistand",
+ "domain": "social",
+ "group": "vaxjo-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har sökt akut bistånd. Berätta vad som har hänt och vad du behöver hjälp med i dag.",
+   "ar": "لقد تقدمت بطلب للحصول على المساعدة الطارئة. تحدث عما حدث وما هي المساعدة التي تحتاجها اليوم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Elbolaget stänger av elen i morgon. Jag har barn hemma, det är minusgrader. Jag vet inte vad jag ska göra.",
+   "ar": "شركة الكهرباء ستقطع الكهرباء غدا لدي أطفال في المنزل ودرجة الحرارة أقل من الصفر. لا أعرف ماذا أفعل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hur stor är elskulden, och har du fått inkassokrav och varsel om frånkoppling?",
+   "ar": "كم تبلغ ديون الكهرباء؟ هل تلقيت طلبات التحصيل وإشعارات الانقطاع؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Fyra tusen tvåhundra kronor. Jag betalade hyran i stället, jag trodde elen kunde vänta. Förlåt, jag skäms.",
+   "ar": "أربعة آلاف ومئتان كرونة. لقد دفعت الإيجار أولاً، معتقدًا أن فاتورة الكهرباء يمكن أن تنتظر. أنا آسف، أشعر بالخجل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi prioriterar barnens hälsa. Akut bistånd kan beviljas till elskuld om frånkoppling hotar, men vi prövar först om du kan få anstånd.",
+   "ar": "نحن نعطي الأولوية لصحة أطفالنا. إذا كنت تواجه انقطاعًا في التيار الكهربائي، فقد تتم الموافقة على المساعدة الطارئة لدفع ديون فاتورة الكهرباء الخاصة بك، ولكن قم أولاً بمراجعة ما إذا كان من الممكن تمديدها."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag ringde elbolaget, de sa nej till avbetalningsplan eftersom jag missat förut. De vill ha allt i dag.",
+   "ar": "اتصلت بشركة الكهرباء ورفضوا خطة التقسيط لأنني تخلفت عن سدادها من قبل. إنهم يطالبون بالدفع الكامل اليوم."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då kontaktar jag dem direkt och bekräftar beloppet. Biståndet betalas i så fall direkt till elbolaget, inte till ditt konto.",
+   "ar": "ثم سأتصل بهم مباشرة لتأكيد المبلغ. يتم دفع المساعدة مباشرة إلى شركة الكهرباء ولا تدخل في حسابك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, tack. Mat har vi nästan ingen heller, kylskåpet är tomt sedan i går.",
+   "ar": "شكرا لك، شكرا لك. لم يبق أي طعام تقريبًا والثلاجة فارغة منذ الأمس."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi kan bevilja matpengar enligt akutnorm, cirka sjuttiofem kronor per vuxen och dag, fram till nästa ordinarie utbetalning.",
+   "ar": "يمكننا الموافقة على المساعدة الغذائية على أساس طارئ، حوالي خمسة وسبعين كرونة لكل شخص بالغ يوميًا، حتى الدفعة المنتظمة التالية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnen är fem och åtta. Får de också matpengar, eller bara jag?",
+   "ar": "ويبلغ عمر الأطفال خمس وثماني سنوات. هل يحصلون أيضًا على مساعدات غذائية أم أنا وحدي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, barn räknas med lägre belopp beroende på ålder. Vi räknar för tio dagar och du får ett rekvisitionsbeslut eller utbetalning i dag.",
+   "ar": "نعم، يتم احتساب مبلغ أقل للأطفال بناءً على أعمارهم. لنعد عشرة أيام، سيصلك اليوم قرار تحصيل القسيمة أو الدفع."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har också mediciner att hämta, astmamedicin till sonen, den kostar trehundra. Det är livsviktigt.",
+   "ar": "أحتاج أيضًا إلى شراء الدواء، دواء الربو لابني، ثلاثمائة كرونة. هذا عن الحياة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nödvändig medicin inom högkostnadsskyddet kan beviljas akut. Ta med recept och kvitto, så ersätter vi kostnaden.",
+   "ar": "يمكن الموافقة على الأدوية الأساسية التي تغطيها الحماية عالية التكلفة على أساس طارئ. أحضر الوصفة الطبية والإيصال وسنقوم بتعويضك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag lovar att komma på budgetmötet nästa vecka. Det här får inte hända igen, barnen fryser.",
+   "ar": "أعدك أن أحضر اجتماع الميزانية الأسبوع المقبل. لا يمكن أن يحدث هذا مرة أخرى، سوف يتجمد الطفل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra. Akut bistånd är en tillfällig lösning. Vi gör en plan för elräkningen varje månad, med autogiro om möjligt.",
+   "ar": "جيد جدًا. المساعدة الطارئة هي حل مؤقت. نحن نخطط لفواتير الكهرباء الشهرية ونستخدم الدفع التلقائي كلما أمكن ذلك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag få beslutet skriftligt? Jag vill visa elbolaget att kommunen betalar.",
+   "ar": "هل يمكنني الحصول على قرار مكتوب؟ أريد أن أظهر لشركة الكهرباء أن المدينة ستدفع."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, du får beslutet i handen i dag, och vi ringer elbolaget tillsammans nu direkt.",
+   "ar": "نعم، يمكنك الحصول على قرارك اليوم وسنتصل بشركة الكهرباء معًا الآن."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har sökt akut bistånd. Berätta vad som har hänt och vad du behöver hjälp med i dag.",
+   "answer_start": 13.95,
+   "answer_lang": "ar",
+   "answer_text": "لقد تقدمت بطلب للحصول على المساعدة الطارئة. تحدث عما حدث وما هي المساعدة التي تحتاجها اليوم.",
+   "end": 23.71
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 25.21,
+   "orig_lang": "ar",
+   "orig_text": "شركة الكهرباء ستقطع الكهرباء غدا لدي أطفال في المنزل ودرجة الحرارة أقل من الصفر. لا أعرف ماذا أفعل.",
+   "answer_start": 43.26,
+   "answer_lang": "sv",
+   "answer_text": "Elbolaget stänger av elen i morgon. Jag har barn hemma, det är minusgrader. Jag vet inte vad jag ska göra.",
+   "end": 53.42
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 54.92,
+   "orig_lang": "sv",
+   "orig_text": "Hur stor är elskulden, och har du fått inkassokrav och varsel om frånkoppling?",
+   "answer_start": 66.67,
+   "answer_lang": "ar",
+   "answer_text": "كم تبلغ ديون الكهرباء؟ هل تلقيت طلبات التحصيل وإشعارات الانقطاع؟",
+   "end": 73.75
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 75.25,
+   "orig_lang": "ar",
+   "orig_text": "أربعة آلاف ومئتان كرونة. لقد دفعت الإيجار أولاً، معتقدًا أن فاتورة الكهرباء يمكن أن تنتظر. أنا آسف، أشعر بالخجل.",
+   "answer_start": 97.7,
+   "answer_lang": "sv",
+   "answer_text": "Fyra tusen tvåhundra kronor. Jag betalade hyran i stället, jag trodde elen kunde vänta. Förlåt, jag skäms.",
+   "end": 109.2
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 110.7,
+   "orig_lang": "sv",
+   "orig_text": "Vi prioriterar barnens hälsa. Akut bistånd kan beviljas till elskuld om frånkoppling hotar, men vi prövar först om du kan få anstånd.",
+   "answer_start": 131.4,
+   "answer_lang": "ar",
+   "answer_text": "نحن نعطي الأولوية لصحة أطفالنا. إذا كنت تواجه انقطاعًا في التيار الكهربائي، فقد تتم الموافقة على المساعدة الطارئة لدفع ديون فاتورة الكهرباء الخاصة بك، ولكن قم أولاً بمراجعة ما إذا كان من الممكن تمديدها.",
+   "end": 150.29
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 151.79,
+   "orig_lang": "ar",
+   "orig_text": "اتصلت بشركة الكهرباء ورفضوا خطة التقسيط لأنني تخلفت عن سدادها من قبل. إنهم يطالبون بالدفع الكامل اليوم.",
+   "answer_start": 169.18,
+   "answer_lang": "sv",
+   "answer_text": "Jag ringde elbolaget, de sa nej till avbetalningsplan eftersom jag missat förut. De vill ha allt i dag.",
+   "end": 178.54
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 180.04,
+   "orig_lang": "sv",
+   "orig_text": "Då kontaktar jag dem direkt och bekräftar beloppet. Biståndet betalas i så fall direkt till elbolaget, inte till ditt konto.",
+   "answer_start": 199.15,
+   "answer_lang": "ar",
+   "answer_text": "ثم سأتصل بهم مباشرة لتأكيد المبلغ. يتم دفع المساعدة مباشرة إلى شركة الكهرباء ولا تدخل في حسابك.",
+   "end": 209.64
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 211.14,
+   "orig_lang": "ar",
+   "orig_text": "شكرا لك، شكرا لك. لم يبق أي طعام تقريبًا والثلاجة فارغة منذ الأمس.",
+   "answer_start": 225.21,
+   "answer_lang": "sv",
+   "answer_text": "Tack, tack. Mat har vi nästan ingen heller, kylskåpet är tomt sedan i går.",
+   "end": 232.65
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 234.15,
+   "orig_lang": "sv",
+   "orig_text": "Vi kan bevilja matpengar enligt akutnorm, cirka sjuttiofem kronor per vuxen och dag, fram till nästa ordinarie utbetalning.",
+   "answer_start": 250.6,
+   "answer_lang": "ar",
+   "answer_text": "يمكننا الموافقة على المساعدة الغذائية على أساس طارئ، حوالي خمسة وسبعين كرونة لكل شخص بالغ يوميًا، حتى الدفعة المنتظمة التالية.",
+   "end": 262.86
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 264.36,
+   "orig_lang": "ar",
+   "orig_text": "ويبلغ عمر الأطفال خمس وثماني سنوات. هل يحصلون أيضًا على مساعدات غذائية أم أنا وحدي؟",
+   "answer_start": 279.69,
+   "answer_lang": "sv",
+   "answer_text": "Barnen är fem och åtta. Får de också matpengar, eller bara jag?",
+   "end": 286.93
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 288.43,
+   "orig_lang": "sv",
+   "orig_text": "Ja, barn räknas med lägre belopp beroende på ålder. Vi räknar för tio dagar och du får ett rekvisitionsbeslut eller utbetalning i dag.",
+   "answer_start": 309.87,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يتم احتساب مبلغ أقل للأطفال بناءً على أعمارهم. لنعد عشرة أيام، سيصلك اليوم قرار تحصيل القسيمة أو الدفع.",
+   "end": 322.11
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 323.61,
+   "orig_lang": "ar",
+   "orig_text": "أحتاج أيضًا إلى شراء الدواء، دواء الربو لابني، ثلاثمائة كرونة. هذا عن الحياة.",
+   "answer_start": 338.24,
+   "answer_lang": "sv",
+   "answer_text": "Jag har också mediciner att hämta, astmamedicin till sonen, den kostar trehundra. Det är livsviktigt.",
+   "end": 347.44
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 348.94,
+   "orig_lang": "sv",
+   "orig_text": "Nödvändig medicin inom högkostnadsskyddet kan beviljas akut. Ta med recept och kvitto, så ersätter vi kostnaden.",
+   "answer_start": 367.48,
+   "answer_lang": "ar",
+   "answer_text": "يمكن الموافقة على الأدوية الأساسية التي تغطيها الحماية عالية التكلفة على أساس طارئ. أحضر الوصفة الطبية والإيصال وسنقوم بتعويضك.",
+   "end": 380.17
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 381.67,
+   "orig_lang": "ar",
+   "orig_text": "أعدك أن أحضر اجتماع الميزانية الأسبوع المقبل. لا يمكن أن يحدث هذا مرة أخرى، سوف يتجمد الطفل.",
+   "answer_start": 398.78,
+   "answer_lang": "sv",
+   "answer_text": "Jag lovar att komma på budgetmötet nästa vecka. Det här får inte hända igen, barnen fryser.",
+   "end": 406.78
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 408.28,
+   "orig_lang": "sv",
+   "orig_text": "Bra. Akut bistånd är en tillfällig lösning. Vi gör en plan för elräkningen varje månad, med autogiro om möjligt.",
+   "answer_start": 428.78,
+   "answer_lang": "ar",
+   "answer_text": "جيد جدًا. المساعدة الطارئة هي حل مؤقت. نحن نخطط لفواتير الكهرباء الشهرية ونستخدم الدفع التلقائي كلما أمكن ذلك.",
+   "end": 441.62
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 443.12,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني الحصول على قرار مكتوب؟ أريد أن أظهر لشركة الكهرباء أن المدينة ستدفع.",
+   "answer_start": 457.24,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag få beslutet skriftligt? Jag vill visa elbolaget att kommunen betalar.",
+   "end": 464.75
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 466.25,
+   "orig_lang": "sv",
+   "orig_text": "Ja, du får beslutet i handen i dag, och vi ringer elbolaget tillsammans nu direkt.",
+   "answer_start": 478.96,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يمكنك الحصول على قرارك اليوم وسنتصل بشركة الكهرباء معًا الآن.",
+   "end": 486.08
+  }
+ ],
+ "duration": 488.38
+}

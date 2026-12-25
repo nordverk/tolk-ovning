@@ -1,0 +1,325 @@
+{
+ "title": "住房03 被驱逐后的安置",
+ "lang": "ar",
+ "stem": "tolk-extra-boende-03-vrakning",
+ "domain": "social",
+ "group": "vaxjo-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du blev avhyst från din lägenhet i går av Kronofogden. Berätta vad som hände och var dina tillhörigheter finns nu.",
+   "ar": "لقد أُجبرت على الخروج من شقتك بالأمس من قبل المديرية التنفيذية. أخبرنا بما حدث وأين توجد متعلقاتك الآن."
+  },
+  {
+   "speaker": "client",
+   "sv": "De kom klockan nio på morgonen och bytte lås. Mina möbler står i ett förråd någonstans, jag vet inte ens var. Jag har bara kläderna jag har på mig.",
+   "ar": "جاؤوا في التاسعة صباحًا وغيروا الأقفال. أثاثي موجود في مستودع في مكان ما، ولا أعرف حتى مكانه. ليس لدي سوى الملابس على ظهري."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vid en avhysning förvaras bohaget i tre månader hos Kronofogden, och du kan hämta det mot en avgift. Fick du någon information om hyresskulden?",
+   "ar": "عندما تضطر إلى الخروج، سيتم تخزين الأثاث في مكتب التنفيذ لمدة ثلاثة أشهر ويمكنك استعادته بعد دفع الرسوم. هل وصلتك معلومات عن متأخرات الإيجار؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Hyresskulden var trettiosex tusen kronor, tre månadshyror. Jag förlorade jobbet i september och vågade inte öppna posten.",
+   "ar": "كان المبلغ المستحق ستة وثلاثين ألف كرونة، إيجار ثلاثة أشهر. لقد فقدت وظيفتي في سبتمبر وكنت خائفًا من فتح البريد."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är viktigt att du kontaktar oss eller hyresvärden tidigt vid betalningssvårigheter, eftersom kommunen har ett vräkningsförebyggande arbete. Men nu måste vi lösa den akuta situationen.",
+   "ar": "من المهم الاتصال بنا أو بمالك العقار في أقرب وقت ممكن إذا كنت تواجه مشكلة في الدفع لأن المدينة تبذل جهودًا لمنع الإخلاء. ولكن يتعين علينا الآن أن نتعامل مع حالة الطوارئ العاجلة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag sov i trapphuset i natt. Jag fryser och jag skäms så fruktansvärt.",
+   "ar": "لقد نمت في الممر الليلة الماضية. لقد كنت باردًا جدًا وخجولًا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi beviljar dig akutboende på vandrarhem i fjorton dagar medan vi utreder. Du får ett eget rum med delat kök, och egenavgiften är åttio kronor per dygn som dras från försörjningsstödet.",
+   "ar": "نوافق على إقامتك الطارئة في نزل الشباب لمدة أربعة عشر يومًا أثناء إجراء التحقيق. لديك غرفة خاصة بك، ومطبخ مشترك، وتدفع ثمانين كرونة في اليوم، تُخصم من بدل المعيشة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Fjorton dagar... Sedan då? Ingen hyresvärd vill ha mig med betalningsanmärkningar.",
+   "ar": "أربعة عشر يوما...ماذا بعد؟ لدي سجل مدفوعات سيئ ولا يوجد مالك على استعداد لتأجيري."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi kan erbjuda ett socialt kontrakt via kommunen om du uppfyller villkoren: skuldrådgivning, en avbetalningsplan och regelbunden kontakt med oss. Först behöver du registrera dig som arbetssökande hos Arbetsförmedlingen.",
+   "ar": "يمكننا أن نقدم عقدًا اجتماعيًا من خلال البلدية إذا كنت تستوفي الشروط: تلقي استشارات بشأن الديون، وإعداد خطة لاستهلاك الدين، والاتصال بنا بشكل منتظم. تحتاج أولاً إلى التسجيل كباحث عن عمل لدى خدمة التوظيف."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har redan bokat tid hos budget- och skuldrådgivningen nästa tisdag. Tror du det hjälper?",
+   "ar": "لقد حددت موعدًا لاستشارة الميزانية والديون يوم الثلاثاء المقبل. هل تجدها مفيدة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, det är ett bra steg. Skuldrådgivaren kan förhandla med fordringsägarna och på sikt hjälpa dig ansöka om skuldsanering om skulderna är omöjliga att betala.",
+   "ar": "نعم، هذه خطوة جيدة. يمكن لمستشار الديون التفاوض مع الدائنين، وعلى المدى الطويل، مساعدتك في التقدم بطلب لإعادة هيكلة الديون إذا كان الدين غير قابل للسداد بالفعل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag få tillbaka mina saker utan att betala? Jag har mina barns foton i en låda där.",
+   "ar": "هل يمكنني استعادة أغراضي دون أن أدفع؟ صور أطفالي في صندوق."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Personliga handlingar och fotografier kan du oftast hämta utan avgift. Jag ringer Kronofogden i eftermiddag och frågar om exakt adress och öppettider till förrådet.",
+   "ar": "يمكن عادةً استرجاع المستندات والصور الشخصية مجانًا. لقد اتصلت بالمديرية التنفيذية بعد ظهر هذا اليوم لمعرفة العنوان الدقيق وساعات عمل المستودع."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Min dotter är nio år och bor hos sin pappa varannan vecka. Jag måste ha någonstans där hon kan sova.",
+   "ar": "شكرًا. ابنتي تبلغ من العمر تسع سنوات وتعيش مع والدها كل أسبوعين. كان علي أن أحصل على مكان يمكنها أن تنام فيه."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det förstår jag, barnperspektivet väger tungt i vår bedömning. Om du sköter vandrarhemmet och mötena kan vi ansöka om en genomgångslägenhet på tre till sex månader.",
+   "ar": "أفهم أن منظور الطفل له وزن كبير في تقييماتنا. إذا كنت تتصرف بشكل جيد في النزل وتحضر الاجتماعات في الوقت المحدد، فيمكننا التقدم بطلب للحصول على شقة مؤقتة لمدة تتراوح بين ثلاثة وستة أشهر."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag lovar att komma på alla möten. När är nästa?",
+   "ar": "وأتعهد بحضور جميع الاجتماعات. متى المرة القادمة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nästa uppföljning är den tjugonde januari klockan elva här på kontoret. Ta med beslutet om avhysning, kontoutdrag för tre månader och intyg från Arbetsförmedlingen.",
+   "ar": "المتابعة التالية ستكون يوم عشرون يناير الساعة أحد عشر وصفر هنا في المكتب. قم بإحضار دليل على قرار الإخلاء، وكشوفات حساب مصرفية لمدة ثلاثة أشهر وخدمة التوظيف."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej. Tack för att ni inte dömer mig. Det betyder mycket just nu.",
+   "ar": "نعم. شكرا لك على عدم الحكم علي. وهذا يعني الكثير بالنسبة لي الآن."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du blev avhyst från din lägenhet i går av Kronofogden. Berätta vad som hände och var dina tillhörigheter finns nu.",
+   "answer_start": 17.88,
+   "answer_lang": "ar",
+   "answer_text": "لقد أُجبرت على الخروج من شقتك بالأمس من قبل المديرية التنفيذية. أخبرنا بما حدث وأين توجد متعلقاتك الآن.",
+   "end": 28.58
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 30.08,
+   "orig_lang": "ar",
+   "orig_text": "جاؤوا في التاسعة صباحًا وغيروا الأقفال. أثاثي موجود في مستودع في مكان ما، ولا أعرف حتى مكانه. ليس لدي سوى الملابس على ظهري.",
+   "answer_start": 51.59,
+   "answer_lang": "sv",
+   "answer_text": "De kom klockan nio på morgonen och bytte lås. Mina möbler står i ett förråd någonstans, jag vet inte ens var. Jag har bara kläderna jag har på mig.",
+   "end": 64.0
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 65.5,
+   "orig_lang": "sv",
+   "orig_text": "Vid en avhysning förvaras bohaget i tre månader hos Kronofogden, och du kan hämta det mot en avgift. Fick du någon information om hyresskulden?",
+   "answer_start": 86.95,
+   "answer_lang": "ar",
+   "answer_text": "عندما تضطر إلى الخروج، سيتم تخزين الأثاث في مكتب التنفيذ لمدة ثلاثة أشهر ويمكنك استعادته بعد دفع الرسوم. هل وصلتك معلومات عن متأخرات الإيجار؟",
+   "end": 101.35
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 102.85,
+   "orig_lang": "ar",
+   "orig_text": "كان المبلغ المستحق ستة وثلاثين ألف كرونة، إيجار ثلاثة أشهر. لقد فقدت وظيفتي في سبتمبر وكنت خائفًا من فتح البريد.",
+   "answer_start": 122.07,
+   "answer_lang": "sv",
+   "answer_text": "Hyresskulden var trettiosex tusen kronor, tre månadshyror. Jag förlorade jobbet i september och vågade inte öppna posten.",
+   "end": 132.92
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 134.42,
+   "orig_lang": "sv",
+   "orig_text": "Det är viktigt att du kontaktar oss eller hyresvärden tidigt vid betalningssvårigheter, eftersom kommunen har ett vräkningsförebyggande arbete. Men nu måste vi lösa den akuta situationen.",
+   "answer_start": 159.15,
+   "answer_lang": "ar",
+   "answer_text": "من المهم الاتصال بنا أو بمالك العقار في أقرب وقت ممكن إذا كنت تواجه مشكلة في الدفع لأن المدينة تبذل جهودًا لمنع الإخلاء. ولكن يتعين علينا الآن أن نتعامل مع حالة الطوارئ العاجلة.",
+   "end": 175.54
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 177.04,
+   "orig_lang": "ar",
+   "orig_text": "لقد نمت في الممر الليلة الماضية. لقد كنت باردًا جدًا وخجولًا.",
+   "answer_start": 189.33,
+   "answer_lang": "sv",
+   "answer_text": "Jag sov i trapphuset i natt. Jag fryser och jag skäms så fruktansvärt.",
+   "end": 196.65
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 198.15,
+   "orig_lang": "sv",
+   "orig_text": "Vi beviljar dig akutboende på vandrarhem i fjorton dagar medan vi utreder. Du får ett eget rum med delat kök, och egenavgiften är åttio kronor per dygn som dras från försörjningsstödet.",
+   "answer_start": 224.14,
+   "answer_lang": "ar",
+   "answer_text": "نوافق على إقامتك الطارئة في نزل الشباب لمدة أربعة عشر يومًا أثناء إجراء التحقيق. لديك غرفة خاصة بك، ومطبخ مشترك، وتدفع ثمانين كرونة في اليوم، تُخصم من بدل المعيشة.",
+   "end": 241.23
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 242.73,
+   "orig_lang": "ar",
+   "orig_text": "أربعة عشر يوما...ماذا بعد؟ لدي سجل مدفوعات سيئ ولا يوجد مالك على استعداد لتأجيري.",
+   "answer_start": 258.25,
+   "answer_lang": "sv",
+   "answer_text": "Fjorton dagar... Sedan då? Ingen hyresvärd vill ha mig med betalningsanmärkningar.",
+   "end": 267.3
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 268.8,
+   "orig_lang": "sv",
+   "orig_text": "Vi kan erbjuda ett socialt kontrakt via kommunen om du uppfyller villkoren: skuldrådgivning, en avbetalningsplan och regelbunden kontakt med oss. Först behöver du registrera dig som arbetssökande hos Arbetsförmedlingen.",
+   "answer_start": 297.83,
+   "answer_lang": "ar",
+   "answer_text": "يمكننا أن نقدم عقدًا اجتماعيًا من خلال البلدية إذا كنت تستوفي الشروط: تلقي استشارات بشأن الديون، وإعداد خطة لاستهلاك الدين، والاتصال بنا بشكل منتظم. تحتاج أولاً إلى التسجيل كباحث عن عمل لدى خدمة التوظيف.",
+   "end": 316.91
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 318.41,
+   "orig_lang": "ar",
+   "orig_text": "لقد حددت موعدًا لاستشارة الميزانية والديون يوم الثلاثاء المقبل. هل تجدها مفيدة؟",
+   "answer_start": 332.81,
+   "answer_lang": "sv",
+   "answer_text": "Jag har redan bokat tid hos budget- och skuldrådgivningen nästa tisdag. Tror du det hjälper?",
+   "end": 340.88
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 342.38,
+   "orig_lang": "sv",
+   "orig_text": "Ja, det är ett bra steg. Skuldrådgivaren kan förhandla med fordringsägarna och på sikt hjälpa dig ansöka om skuldsanering om skulderna är omöjliga att betala.",
+   "answer_start": 364.38,
+   "answer_lang": "ar",
+   "answer_text": "نعم، هذه خطوة جيدة. يمكن لمستشار الديون التفاوض مع الدائنين، وعلى المدى الطويل، مساعدتك في التقدم بطلب لإعادة هيكلة الديون إذا كان الدين غير قابل للسداد بالفعل.",
+   "end": 380.63
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 382.13,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني استعادة أغراضي دون أن أدفع؟ صور أطفالي في صندوق.",
+   "answer_start": 393.63,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag få tillbaka mina saker utan att betala? Jag har mina barns foton i en låda där.",
+   "end": 401.56
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 403.06,
+   "orig_lang": "sv",
+   "orig_text": "Personliga handlingar och fotografier kan du oftast hämta utan avgift. Jag ringer Kronofogden i eftermiddag och frågar om exakt adress och öppettider till förrådet.",
+   "answer_start": 426.09,
+   "answer_lang": "ar",
+   "answer_text": "يمكن عادةً استرجاع المستندات والصور الشخصية مجانًا. لقد اتصلت بالمديرية التنفيذية بعد ظهر هذا اليوم لمعرفة العنوان الدقيق وساعات عمل المستودع.",
+   "end": 439.86
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 441.36,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. ابنتي تبلغ من العمر تسع سنوات وتعيش مع والدها كل أسبوعين. كان علي أن أحصل على مكان يمكنها أن تنام فيه.",
+   "answer_start": 460.53,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Min dotter är nio år och bor hos sin pappa varannan vecka. Jag måste ha någonstans där hon kan sova.",
+   "end": 470.54
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 472.04,
+   "orig_lang": "sv",
+   "orig_text": "Det förstår jag, barnperspektivet väger tungt i vår bedömning. Om du sköter vandrarhemmet och mötena kan vi ansöka om en genomgångslägenhet på tre till sex månader.",
+   "answer_start": 495.88,
+   "answer_lang": "ar",
+   "answer_text": "أفهم أن منظور الطفل له وزن كبير في تقييماتنا. إذا كنت تتصرف بشكل جيد في النزل وتحضر الاجتماعات في الوقت المحدد، فيمكننا التقدم بطلب للحصول على شقة مؤقتة لمدة تتراوح بين ثلاثة وستة أشهر.",
+   "end": 514.57
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 516.07,
+   "orig_lang": "ar",
+   "orig_text": "وأتعهد بحضور جميع الاجتماعات. متى المرة القادمة؟",
+   "answer_start": 526.77,
+   "answer_lang": "sv",
+   "answer_text": "Jag lovar att komma på alla möten. När är nästa?",
+   "end": 532.25
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 533.75,
+   "orig_lang": "sv",
+   "orig_text": "Nästa uppföljning är den tjugonde januari klockan elva här på kontoret. Ta med beslutet om avhysning, kontoutdrag för tre månader och intyg från Arbetsförmedlingen.",
+   "answer_start": 557.29,
+   "answer_lang": "ar",
+   "answer_text": "المتابعة التالية ستكون يوم عشرون يناير الساعة أحد عشر وصفر هنا في المكتب. قم بإحضار دليل على قرار الإخلاء، وكشوفات حساب مصرفية لمدة ثلاثة أشهر وخدمة التوظيف.",
+   "end": 572.77
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 574.27,
+   "orig_lang": "ar",
+   "orig_text": "نعم. شكرا لك على عدم الحكم علي. وهذا يعني الكثير بالنسبة لي الآن.",
+   "answer_start": 588.29,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Tack för att ni inte dömer mig. Det betyder mycket just nu.",
+   "end": 595.66
+  }
+ ],
+ "duration": 598.01
+}

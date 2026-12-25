@@ -1,0 +1,325 @@
+{
+ "title": "家庭治疗会面 (Familjeterapi)",
+ "lang": "ar",
+ "stem": "tolk-extra-behandling-07-familjeterapi",
+ "domain": "social",
+ "group": "vaxjo-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkomna till familjeterapin. Syftet är att förbättra kommunikationen och förstå hur beroendet har påverkat hela familjen.",
+   "ar": "مرحبا بكم في العلاج الأسري. الهدف هو تحسين التواصل وفهم كيفية تأثير الإدمان على الأسرة بأكملها."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min fru är arg hela tiden och barnen pratar knappt med mig. Jag vet inte var jag ska börja.",
+   "ar": "زوجتي غاضبة طوال الوقت والأطفال نادراً ما يتحدثون معي. لا أعرف من أين أبدأ."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi börjar med att alla får berätta sin upplevelse utan att bli avbrutna. Terapeuten ser till att samtalet känns tryggt för alla.",
+   "ar": "نبدأ بالسماح للجميع بالتعبير عن مشاعرهم دون انقطاع. سيتأكد المعالج من أن المحادثة آمنة للجميع."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har lovat så många gånger att sluta, och brutit löftena. Varför skulle de tro mig nu?",
+   "ar": "لقد وعدت بالتوقف عن الشرب مرات عديدة، ودائمًا ما أخلف وعدي. لماذا يجب أن يصدقوني الآن؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tillit byggs genom handlingar över tid, inte löften. Familjeterapin hjälper er att sätta gränser och hitta nya mönster i vardagen.",
+   "ar": "يتم بناء الثقة من خلال الإجراءات طويلة المدى، وليس الوعود. يساعدك العلاج الأسري على وضع الحدود وإيجاد طرق جديدة للتواصل مع بعضكما البعض في حياتك اليومية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min son är femton och har börjat skolka. Jag är rädd att han hamnar snett som jag.",
+   "ar": "كان ابني في الخامسة عشرة من عمره وبدأ يتغيب عن المدرسة. وأخاف أن يضل مثلي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Barn till föräldrar med beroende löper högre risk, men stöd i tid gör stor skillnad. Skolan och socialtjänsten kan samverka kring honom.",
+   "ar": "إن أطفال المدمنين معرضون لخطر أكبر، ولكن الدعم في الوقت المناسب يمكن أن يحدث فرقًا كبيرًا. يمكن للمدارس والخدمات الاجتماعية التعاون من حوله."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ska barnen vara med på samtalen? Jag vill inte att de ska höra allt det värsta.",
+   "ar": "هل سيكون الأطفال جزءًا من المحادثة؟ لا أريدهم أن يسمعوا الأسوأ"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi anpassar efter ålder. De första tre träffarna är bara för er vuxna, sedan bjuder vi in barnen till delar som passar dem.",
+   "ar": "نحن نتكيف على أساس العمر. ستكون الاجتماعات الثلاثة الأولى مع البالغين فقط، ثم قم بدعوة الأطفال للمشاركة في الأقسام المناسبة لهم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min fru säger att hon har varit medberoende, att hon har täckt upp för mig i åratal.",
+   "ar": "تقول زوجتي إنها كانت تعتمد على الآخرين وكانت تغطيني لسنوات."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Medberoende är vanligt och inget att skämmas för. Anhörigstöd finns även separat, till exempel gruppträffar varannan tisdag kväll.",
+   "ar": "الاعتماد المتبادل أمر شائع ولا يوجد ما نخجل منه. يأتي دعم الأسرة أيضًا في أشكال فردية، مثل التجمعات الجماعية كل ليلة ثلاثاء."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi bråkar mest om pengar. Jag har dolt skulder och hon hittade breven från inkasso.",
+   "ar": "لقد تشاجرنا بشكل رئيسي من أجل المال. لقد قمت بإخفاء الدين ووجدت خطاب وكالة تحصيل الديون."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ekonomi tar vi upp i ett eget samtal med budgetrådgivare. I terapin fokuserar vi på känslor, ansvar och hur ni talar med varandra.",
+   "ar": "سيتم التعامل مع القضايا الاقتصادية في محادثات منفصلة مع مستشاري الميزانية لدينا. في العلاج نركز على العواطف والمسؤوليات وكيفية التواصل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur ofta träffas vi? Vi jobbar båda och barnen har aktiviteter på kvällarna.",
+   "ar": "كم مرة نرى بعضنا البعض؟ نحن جميعًا نعمل والأطفال لديهم أنشطة مسائية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Varannan vecka, nittio minuter, torsdagar klockan sexton trettio. Sammanlagt åtta träffar, med utvärdering efter fyra.",
+   "ar": "مرة كل أسبوعين، تسعون دقيقة في كل مرة، الخميس الساعة أربعة وثلاثون مساءً. ثماني مرات في المجموع، مع أربع تقييمات لاحقة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är villig att göra jobbet. Jag vill vara en pappa de kan lita på igen.",
+   "ar": "أنا على استعداد للعمل بجد. أريد أن أكون أبًا يمكنهم الوثوق به مرة أخرى."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är en bra utgångspunkt. Hemuppgiften till nästa gång är att ni äter middag tillsammans tre kvällar utan telefoner.",
+   "ar": "هذه نقطة انطلاق جيدة. الواجب المنزلي في المرة القادمة هو أن تتناول ثلاث وجبات عشاء معًا، بدون هاتفك الخلوي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tre kvällar... det ska vi klara. Tack för i dag.",
+   "ar": "ثلاث وجبات عشاء... يمكننا أن نفعل ذلك. شكرا للحديث اليوم."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkomna till familjeterapin. Syftet är att förbättra kommunikationen och förstå hur beroendet har påverkat hela familjen.",
+   "answer_start": 19.24,
+   "answer_lang": "ar",
+   "answer_text": "مرحبا بكم في العلاج الأسري. الهدف هو تحسين التواصل وفهم كيفية تأثير الإدمان على الأسرة بأكملها.",
+   "end": 28.88
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 30.38,
+   "orig_lang": "ar",
+   "orig_text": "زوجتي غاضبة طوال الوقت والأطفال نادراً ما يتحدثون معي. لا أعرف من أين أبدأ.",
+   "answer_start": 44.03,
+   "answer_lang": "sv",
+   "answer_text": "Min fru är arg hela tiden och barnen pratar knappt med mig. Jag vet inte var jag ska börja.",
+   "end": 51.81
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 53.31,
+   "orig_lang": "sv",
+   "orig_text": "Vi börjar med att alla får berätta sin upplevelse utan att bli avbrutna. Terapeuten ser till att samtalet känns tryggt för alla.",
+   "answer_start": 71.71,
+   "answer_lang": "ar",
+   "answer_text": "نبدأ بالسماح للجميع بالتعبير عن مشاعرهم دون انقطاع. سيتأكد المعالج من أن المحادثة آمنة للجميع.",
+   "end": 81.75
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 83.25,
+   "orig_lang": "ar",
+   "orig_text": "لقد وعدت بالتوقف عن الشرب مرات عديدة، ودائمًا ما أخلف وعدي. لماذا يجب أن يصدقوني الآن؟",
+   "answer_start": 98.77,
+   "answer_lang": "sv",
+   "answer_text": "Jag har lovat så många gånger att sluta, och brutit löftena. Varför skulle de tro mig nu?",
+   "end": 106.67
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 108.17,
+   "orig_lang": "sv",
+   "orig_text": "Tillit byggs genom handlingar över tid, inte löften. Familjeterapin hjälper er att sätta gränser och hitta nya mönster i vardagen.",
+   "answer_start": 128.63,
+   "answer_lang": "ar",
+   "answer_text": "يتم بناء الثقة من خلال الإجراءات طويلة المدى، وليس الوعود. يساعدك العلاج الأسري على وضع الحدود وإيجاد طرق جديدة للتواصل مع بعضكما البعض في حياتك اليومية.",
+   "end": 143.35
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 144.85,
+   "orig_lang": "ar",
+   "orig_text": "كان ابني في الخامسة عشرة من عمره وبدأ يتغيب عن المدرسة. وأخاف أن يضل مثلي.",
+   "answer_start": 159.2,
+   "answer_lang": "sv",
+   "answer_text": "Min son är femton och har börjat skolka. Jag är rädd att han hamnar snett som jag.",
+   "end": 166.36
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 167.86,
+   "orig_lang": "sv",
+   "orig_text": "Barn till föräldrar med beroende löper högre risk, men stöd i tid gör stor skillnad. Skolan och socialtjänsten kan samverka kring honom.",
+   "answer_start": 188.55,
+   "answer_lang": "ar",
+   "answer_text": "إن أطفال المدمنين معرضون لخطر أكبر، ولكن الدعم في الوقت المناسب يمكن أن يحدث فرقًا كبيرًا. يمكن للمدارس والخدمات الاجتماعية التعاون من حوله.",
+   "end": 202.06
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 203.56,
+   "orig_lang": "ar",
+   "orig_text": "هل سيكون الأطفال جزءًا من المحادثة؟ لا أريدهم أن يسمعوا الأسوأ",
+   "answer_start": 215.24,
+   "answer_lang": "sv",
+   "answer_text": "Ska barnen vara med på samtalen? Jag vill inte att de ska höra allt det värsta.",
+   "end": 222.23
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 223.73,
+   "orig_lang": "sv",
+   "orig_text": "Vi anpassar efter ålder. De första tre träffarna är bara för er vuxna, sedan bjuder vi in barnen till delar som passar dem.",
+   "answer_start": 241.94,
+   "answer_lang": "ar",
+   "answer_text": "نحن نتكيف على أساس العمر. ستكون الاجتماعات الثلاثة الأولى مع البالغين فقط، ثم قم بدعوة الأطفال للمشاركة في الأقسام المناسبة لهم.",
+   "end": 254.42
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 255.92,
+   "orig_lang": "ar",
+   "orig_text": "تقول زوجتي إنها كانت تعتمد على الآخرين وكانت تغطيني لسنوات.",
+   "answer_start": 265.64,
+   "answer_lang": "sv",
+   "answer_text": "Min fru säger att hon har varit medberoende, att hon har täckt upp för mig i åratal.",
+   "end": 271.81
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 273.31,
+   "orig_lang": "sv",
+   "orig_text": "Medberoende är vanligt och inget att skämmas för. Anhörigstöd finns även separat, till exempel gruppträffar varannan tisdag kväll.",
+   "answer_start": 293.17,
+   "answer_lang": "ar",
+   "answer_text": "الاعتماد المتبادل أمر شائع ولا يوجد ما نخجل منه. يأتي دعم الأسرة أيضًا في أشكال فردية، مثل التجمعات الجماعية كل ليلة ثلاثاء.",
+   "end": 305.94
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 307.44,
+   "orig_lang": "ar",
+   "orig_text": "لقد تشاجرنا بشكل رئيسي من أجل المال. لقد قمت بإخفاء الدين ووجدت خطاب وكالة تحصيل الديون.",
+   "answer_start": 323.1,
+   "answer_lang": "sv",
+   "answer_text": "Vi bråkar mest om pengar. Jag har dolt skulder och hon hittade breven från inkasso.",
+   "end": 330.98
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 332.48,
+   "orig_lang": "sv",
+   "orig_text": "Ekonomi tar vi upp i ett eget samtal med budgetrådgivare. I terapin fokuserar vi på känslor, ansvar och hur ni talar med varandra.",
+   "answer_start": 352.51,
+   "answer_lang": "ar",
+   "answer_text": "سيتم التعامل مع القضايا الاقتصادية في محادثات منفصلة مع مستشاري الميزانية لدينا. في العلاج نركز على العواطف والمسؤوليات وكيفية التواصل.",
+   "end": 365.59
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 367.09,
+   "orig_lang": "ar",
+   "orig_text": "كم مرة نرى بعضنا البعض؟ نحن جميعًا نعمل والأطفال لديهم أنشطة مسائية.",
+   "answer_start": 379.94,
+   "answer_lang": "sv",
+   "answer_text": "Hur ofta träffas vi? Vi jobbar båda och barnen har aktiviteter på kvällarna.",
+   "end": 387.38
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 388.88,
+   "orig_lang": "sv",
+   "orig_text": "Varannan vecka, nittio minuter, torsdagar klockan sexton trettio. Sammanlagt åtta träffar, med utvärdering efter fyra.",
+   "answer_start": 408.23,
+   "answer_lang": "ar",
+   "answer_text": "مرة كل أسبوعين، تسعون دقيقة في كل مرة، الخميس الساعة أربعة وثلاثون مساءً. ثماني مرات في المجموع، مع أربع تقييمات لاحقة.",
+   "end": 421.55
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 423.05,
+   "orig_lang": "ar",
+   "orig_text": "أنا على استعداد للعمل بجد. أريد أن أكون أبًا يمكنهم الوثوق به مرة أخرى.",
+   "answer_start": 436.0,
+   "answer_lang": "sv",
+   "answer_text": "Jag är villig att göra jobbet. Jag vill vara en pappa de kan lita på igen.",
+   "end": 442.67
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 444.17,
+   "orig_lang": "sv",
+   "orig_text": "Det är en bra utgångspunkt. Hemuppgiften till nästa gång är att ni äter middag tillsammans tre kvällar utan telefoner.",
+   "answer_start": 461.98,
+   "answer_lang": "ar",
+   "answer_text": "هذه نقطة انطلاق جيدة. الواجب المنزلي في المرة القادمة هو أن تتناول ثلاث وجبات عشاء معًا، بدون هاتفك الخلوي.",
+   "end": 473.5
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 475.0,
+   "orig_lang": "ar",
+   "orig_text": "ثلاث وجبات عشاء... يمكننا أن نفعل ذلك. شكرا للحديث اليوم.",
+   "answer_start": 490.01,
+   "answer_lang": "sv",
+   "answer_text": "Tre kvällar... det ska vi klara. Tack för i dag.",
+   "end": 495.66
+  }
+ ],
+ "duration": 497.99
+}

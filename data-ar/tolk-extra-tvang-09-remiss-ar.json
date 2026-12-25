@@ -1,0 +1,291 @@
+{
+ "title": "强制措施 09 治疗机构转介",
+ "lang": "ar",
+ "stem": "tolk-extra-tvang-09-remiss",
+ "domain": "social",
+ "group": "vaxjo-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Vi ska skriva remiss till ett behandlingshem för beroendevård, och jag behöver ditt samtycke för att dela relevanta uppgifter om missbruk och hälsa.",
+   "ar": "نحن نكتب خطابات إحالة إلى مرافق علاج الإدمان ونحتاج إلى إذنك لمشاركة المعلومات الضرورية حول الإدمان والصحة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vilket hem då? Jag vill inte till Norrland igen, min familj bor i Växjö och jag behöver dem nära.",
+   "ar": "أي مؤسسة؟ لا أريد الذهاب إلى منطقة نوربوتن بعد الآن، فعائلتي تعيش في فاكسجو وأحتاج إليهم."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi föreslår ett HVB-hem i Kronoberg med tolvstegsprogram och KBT, men plats måste bekräftas och avgiftningen på sjukhuset ska vara klar först.",
+   "ar": "نوصي بمنشأة HVB في مقاطعة كرونوبيرج التي تقدم برنامجًا من اثنتي عشرة خطوة وعلاجًا سلوكيًا معرفيًا، ويخضع لتأكيد مساحة السرير واستكمال إزالة السموم من المستشفى أولاً."
+  },
+  {
+   "speaker": "client",
+   "sv": "HVB, avgiftning, KBT... förklara långsamt. Och hur länge ska jag vara där, tre månader eller sex?",
+   "ar": "HVB، التخلص من السموم، KBT...يرجى الشرح ببطء. كم من الوقت سأبقى هناك، ثلاثة أشهر أو ستة أشهر؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "HVB betyder hem för vård eller boende. Vistelsen planeras till tolv veckor med uppföljning varannan vecka och möjlighet till förlängning efter ny bedömning.",
+   "ar": "يشير HVB إلى منشأة رعاية أو سكنية. تبلغ مدة الإقامة المخطط لها اثني عشر أسبوعًا، مع زيارات متابعة كل أسبوعين، ويمكن تمديدها عند إعادة التقييم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vem betalar? Jag har försörjningsstöd och kan inte betala egenavgift på flera tusen i månaden.",
+   "ar": "من يدفع؟ أتلقى بدل معيشة ولا أستطيع تحمل النفقات النثرية التي تبلغ عدة آلاف من الكرونات شهريًا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Socialnämnden beslutar om bistånd till vårdkostnaden enligt socialtjänstlagen; eventuell egenavgift beräknas utifrån din inkomst och förbehållsbelopp.",
+   "ar": "ويحدد مجلس الرعاية الاجتماعية المساعدة في تكاليف العلاج بموجب قانون الخدمات الاجتماعية؛ يتم احتساب التكاليف النثرية المحتملة بناءً على دخلك ومبلغ الاحتفاظ."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag ta med mina mediciner mot ångest? Förra hemmet tog dem och jag fick panikattacker.",
+   "ar": "هل يمكنني إحضار أدوية مضادة للقلق؟ لقد أخذتها المنشأة الأخيرة وأصبت بنوبة ذعر."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Läkemedel ska förvaras och delas ut av personal enligt ordination. Remissen ska innehålla aktuell läkemedelslista och risk för abstinens eller självmordstankar.",
+   "ar": "يجب أن يقوم الموظفون بحفظ الأدوية وتوزيعها وفقًا للوصفات الطبية. يجب أن يتضمن خطاب الإحالة قائمة بالأدوية الحالية وخطر الانسحاب أو الأفكار الانتحارية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har haft självmordstankar när jag dricker, men inte nu. Måste ni skriva det i remissen?",
+   "ar": "لقد كانت تراودني أفكار انتحارية عندما كنت أشرب الخمر، لكن ليس الآن. هل يجب عليك تضمين خطاب الإحالة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, av säkerhetsskäl måste riskbedömningen vara ärlig, men uppgifterna omfattas av sekretess och delas bara med mottagande vårdgivare.",
+   "ar": "نعم، يجب أن تكون تقييمات المخاطر صادقة لأسباب أمنية، ولكن المعلومات محمية بالسرية ولا تتم مشاركتها إلا مع المنشأة التي تتلقى العلاج."
+  },
+  {
+   "speaker": "client",
+   "sv": "När får jag svar om plats? Jag sover på härbärget nu och det är fullt av droger där.",
+   "ar": "متى ستعرف ما إذا كانت الأسرة متوفرة؟ أنا الآن أنام في ملجأ حيث المخدرات منتشرة في كل مكان."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Remissvaret väntas inom fem arbetsdagar. Under tiden erbjuder vi akutboende, daglig kontakt och provtagning på beroendemottagningen måndag och torsdag.",
+   "ar": "من المتوقع أن تصل ردود الإحالة خلال خمسة أيام عمل. خلال هذا الوقت نقدم الإقامة في حالات الطوارئ، والاتصال اليومي، والاختبار في عيادة الإدمان يومي الاثنين والخميس."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag tackar nej till det här hemmet, förlorar jag chansen till behandling helt?",
+   "ar": "إذا رفضت هذه المنشأة، فهل سأفقد فرصة العلاج بالكامل؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, men alternativen kan vara färre och väntetiden längre. Vi dokumenterar dina önskemål om avstånd, språkstöd och behandlingsinriktning.",
+   "ar": "لا، ولكن قد تكون الخيارات أقل والانتظار لفترة أطول. سنقوم بتوثيق رغباتك فيما يتعلق بالمسافة والدعم اللغوي والتوجيه العلاجي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej, jag samtycker till remissen, men skriv att jag vill ha kinesiskt språkstöd och besök av familjen på helger.",
+   "ar": "حسنًا، أوافق على الإحالة ولكنني أوضح أنني أريد دعم اللغة الصينية والزيارات العائلية في عطلة نهاية الأسبوع."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vi ska skriva remiss till ett behandlingshem för beroendevård, och jag behöver ditt samtycke för att dela relevanta uppgifter om missbruk och hälsa.",
+   "answer_start": 17.04,
+   "answer_lang": "ar",
+   "answer_text": "نحن نكتب خطابات إحالة إلى مرافق علاج الإدمان ونحتاج إلى إذنك لمشاركة المعلومات الضرورية حول الإدمان والصحة.",
+   "end": 26.97
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 28.47,
+   "orig_lang": "ar",
+   "orig_text": "أي مؤسسة؟ لا أريد الذهاب إلى منطقة نوربوتن بعد الآن، فعائلتي تعيش في فاكسجو وأحتاج إليهم.",
+   "answer_start": 43.85,
+   "answer_lang": "sv",
+   "answer_text": "Vilket hem då? Jag vill inte till Norrland igen, min familj bor i Växjö och jag behöver dem nära.",
+   "end": 51.58
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 53.08,
+   "orig_lang": "sv",
+   "orig_text": "Vi föreslår ett HVB-hem i Kronoberg med tolvstegsprogram och KBT, men plats måste bekräftas och avgiftningen på sjukhuset ska vara klar först.",
+   "answer_start": 73.03,
+   "answer_lang": "ar",
+   "answer_text": "نوصي بمنشأة HVB في مقاطعة كرونوبيرج التي تقدم برنامجًا من اثنتي عشرة خطوة وعلاجًا سلوكيًا معرفيًا، ويخضع لتأكيد مساحة السرير واستكمال إزالة السموم من المستشفى أولاً.",
+   "end": 88.68
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 90.18,
+   "orig_lang": "ar",
+   "orig_text": "HVB، التخلص من السموم، KBT...يرجى الشرح ببطء. كم من الوقت سأبقى هناك، ثلاثة أشهر أو ستة أشهر؟",
+   "answer_start": 109.02,
+   "answer_lang": "sv",
+   "answer_text": "HVB, avgiftning, KBT... förklara långsamt. Och hur länge ska jag vara där, tre månader eller sex?",
+   "end": 119.48
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 120.98,
+   "orig_lang": "sv",
+   "orig_text": "HVB betyder hem för vård eller boende. Vistelsen planeras till tolv veckor med uppföljning varannan vecka och möjlighet till förlängning efter ny bedömning.",
+   "answer_start": 143.07,
+   "answer_lang": "ar",
+   "answer_text": "يشير HVB إلى منشأة رعاية أو سكنية. تبلغ مدة الإقامة المخطط لها اثني عشر أسبوعًا، مع زيارات متابعة كل أسبوعين، ويمكن تمديدها عند إعادة التقييم.",
+   "end": 158.19
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 159.69,
+   "orig_lang": "ar",
+   "orig_text": "من يدفع؟ أتلقى بدل معيشة ولا أستطيع تحمل النفقات النثرية التي تبلغ عدة آلاف من الكرونات شهريًا.",
+   "answer_start": 176.8,
+   "answer_lang": "sv",
+   "answer_text": "Vem betalar? Jag har försörjningsstöd och kan inte betala egenavgift på flera tusen i månaden.",
+   "end": 185.01
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 186.51,
+   "orig_lang": "sv",
+   "orig_text": "Socialnämnden beslutar om bistånd till vårdkostnaden enligt socialtjänstlagen; eventuell egenavgift beräknas utifrån din inkomst och förbehållsbelopp.",
+   "answer_start": 206.46,
+   "answer_lang": "ar",
+   "answer_text": "ويحدد مجلس الرعاية الاجتماعية المساعدة في تكاليف العلاج بموجب قانون الخدمات الاجتماعية؛ يتم احتساب التكاليف النثرية المحتملة بناءً على دخلك ومبلغ الاحتفاظ.",
+   "end": 220.19
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 221.69,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني إحضار أدوية مضادة للقلق؟ لقد أخذتها المنشأة الأخيرة وأصبت بنوبة ذعر.",
+   "answer_start": 235.53,
+   "answer_lang": "sv",
+   "answer_text": "Får jag ta med mina mediciner mot ångest? Förra hemmet tog dem och jag fick panikattacker.",
+   "end": 243.47
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 244.97,
+   "orig_lang": "sv",
+   "orig_text": "Läkemedel ska förvaras och delas ut av personal enligt ordination. Remissen ska innehålla aktuell läkemedelslista och risk för abstinens eller självmordstankar.",
+   "answer_start": 267.74,
+   "answer_lang": "ar",
+   "answer_text": "يجب أن يقوم الموظفون بحفظ الأدوية وتوزيعها وفقًا للوصفات الطبية. يجب أن يتضمن خطاب الإحالة قائمة بالأدوية الحالية وخطر الانسحاب أو الأفكار الانتحارية.",
+   "end": 282.24
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 283.74,
+   "orig_lang": "ar",
+   "orig_text": "لقد كانت تراودني أفكار انتحارية عندما كنت أشرب الخمر، لكن ليس الآن. هل يجب عليك تضمين خطاب الإحالة؟",
+   "answer_start": 300.85,
+   "answer_lang": "sv",
+   "answer_text": "Jag har haft självmordstankar när jag dricker, men inte nu. Måste ni skriva det i remissen?",
+   "end": 309.02
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 310.52,
+   "orig_lang": "sv",
+   "orig_text": "Ja, av säkerhetsskäl måste riskbedömningen vara ärlig, men uppgifterna omfattas av sekretess och delas bara med mottagande vårdgivare.",
+   "answer_start": 328.4,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يجب أن تكون تقييمات المخاطر صادقة لأسباب أمنية، ولكن المعلومات محمية بالسرية ولا تتم مشاركتها إلا مع المنشأة التي تتلقى العلاج.",
+   "end": 341.57
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 343.07,
+   "orig_lang": "ar",
+   "orig_text": "متى ستعرف ما إذا كانت الأسرة متوفرة؟ أنا الآن أنام في ملجأ حيث المخدرات منتشرة في كل مكان.",
+   "answer_start": 359.11,
+   "answer_lang": "sv",
+   "answer_text": "När får jag svar om plats? Jag sover på härbärget nu och det är fullt av droger där.",
+   "end": 366.65
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 368.15,
+   "orig_lang": "sv",
+   "orig_text": "Remissvaret väntas inom fem arbetsdagar. Under tiden erbjuder vi akutboende, daglig kontakt och provtagning på beroendemottagningen måndag och torsdag.",
+   "answer_start": 390.72,
+   "answer_lang": "ar",
+   "answer_text": "من المتوقع أن تصل ردود الإحالة خلال خمسة أيام عمل. خلال هذا الوقت نقدم الإقامة في حالات الطوارئ، والاتصال اليومي، والاختبار في عيادة الإدمان يومي الاثنين والخميس.",
+   "end": 406.25
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 407.75,
+   "orig_lang": "ar",
+   "orig_text": "إذا رفضت هذه المنشأة، فهل سأفقد فرصة العلاج بالكامل؟",
+   "answer_start": 417.47,
+   "answer_lang": "sv",
+   "answer_text": "Om jag tackar nej till det här hemmet, förlorar jag chansen till behandling helt?",
+   "end": 423.11
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 424.61,
+   "orig_lang": "sv",
+   "orig_text": "Nej, men alternativen kan vara färre och väntetiden längre. Vi dokumenterar dina önskemål om avstånd, språkstöd och behandlingsinriktning.",
+   "answer_start": 446.44,
+   "answer_lang": "ar",
+   "answer_text": "لا، ولكن قد تكون الخيارات أقل والانتظار لفترة أطول. سنقوم بتوثيق رغباتك فيما يتعلق بالمسافة والدعم اللغوي والتوجيه العلاجي.",
+   "end": 459.16
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 460.66,
+   "orig_lang": "ar",
+   "orig_text": "حسنًا، أوافق على الإحالة ولكنني أوضح أنني أريد دعم اللغة الصينية والزيارات العائلية في عطلة نهاية الأسبوع.",
+   "answer_start": 475.95,
+   "answer_lang": "sv",
+   "answer_text": "Okej, jag samtycker till remissen, men skriv att jag vill ha kinesiskt språkstöd och besök av familjen på helger.",
+   "end": 483.83
+  }
+ ],
+ "duration": 486.06
+}

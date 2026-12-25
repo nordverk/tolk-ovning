@@ -1,0 +1,325 @@
+{
+ "title": "尿检与唾液检测说明 (urinprov)",
+ "lang": "ar",
+ "stem": "tolk-extra-beroende-05-urinprov",
+ "domain": "social",
+ "group": "vaxjo-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Som en del av din behandlingsplan ska du lämna urinprov två gånger i veckan. I dag går jag igenom hur provtagningen går till och vad resultaten betyder.",
+   "ar": "كجزء من خطة العلاج الخاصة بك، سيتم إجراء اختبارات البول مرتين في الأسبوع. سأشرح اليوم عملية أخذ العينات ومعنى النتائج."
+  },
+  {
+   "speaker": "client",
+   "sv": "Måste någon titta på när jag kissar? Det känns pinsamt. Och vad händer om provet är positivt?",
+   "ar": "هل يجب على أحد أن يراقبني أتبول؟ إنه شعور محرج. ماذا يحدث إذا كانت النتيجة إيجابية؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Provtagningen sker övervakat av personal av samma kön för att undvika manipulation, till exempel utspädning eller att man lämnar någon annans urin.",
+   "ar": "ويتم الإشراف على أخذ العينات من قبل موظفين من نفس الجنس لتجنب الاحتيال، مثل تخفيف أو استخدام بول شخص آخر."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag förstår, men det är ändå jobbigt. Hur länge syns cannabis i urinen? Jag rökte för tre veckor sedan, före behandlingen.",
+   "ar": "أنا أفهم، ولكن لا يزال يؤلمني. كم من الوقت يمكن اكتشاف الماريجوانا في البول؟ لقد تناولته منذ ثلاثة أسابيع، قبل العلاج."
+  },
+  {
+   "speaker": "soc",
+   "sv": "THC kan påvisas i urin i flera veckor vid regelbundet bruk, ibland upp till sex veckor, eftersom det lagras i fettvävnad. Därför tittar vi på om värdena sjunker över tid.",
+   "ar": "مع الاستخدام المنتظم، يمكن اكتشاف رباعي هيدروكانابينول (THC) في البول لمدة أسابيع، وأحيانًا تصل إلى ستة أسابيع، لأنه يتم تخزينه في الأنسجة الدهنية. لذلك نحن ننظر لمعرفة ما إذا كانت القيم تنخفض مع مرور الوقت."
+  },
+  {
+   "speaker": "client",
+   "sv": "Och tabletter, typ bensodiazepiner? Och alkohol, det försvinner väl snabbt?",
+   "ar": "ماذا عن الحبوب مثل البنزوديازيبينات؟ هل يختفي الكحول بسرعة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bensodiazepiner kan synas i tre till sju dagar beroende på preparat. Alkohol mäts bättre med blodprov som PEth, som visar konsumtion två till fyra veckor bakåt.",
+   "ar": "ويمكن اكتشاف البنزوديازيبينات لمدة تتراوح بين ثلاثة وسبعة أيام، حسب النوع. من الأفضل قياس الكحول من خلال اختبار الدم مثل اختبار PEth، والذي يُظهر تناول الكحول خلال الأسبوعين أو الأربعة أسابيع الماضية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad är det där med kreatinin som sjuksköterskan nämnde? Mitt prov var tydligen för utspätt förra gången.",
+   "ar": "ما هو الكرياتينين الذي تشير إليه الممرضة؟ بدت عينتي الأخيرة مائية جدًا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kreatinin visar om urinen är utspädd. Dricker man väldigt mycket vatten före provet sjunker kreatininvärdet, och provet kan underkännas och behöva tas om.",
+   "ar": "يمكن أن يظهر الكرياتينين ما إذا كان البول مخففًا. إذا شربت الكثير من الماء قبل أخذ العينة، فسوف تنخفض قيمة الكرياتينين وقد يتم الحكم على العينة بأنها غير صالحة وتحتاج إلى إعادة أخذها."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag drack bara mycket kaffe den morgonen, jag försökte inte fuska. Kan vi ta salivprov i stället ibland?",
+   "ar": "لقد شربت الكثير من القهوة ذلك الصباح، ولم أكن أحاول الغش. هل يمكننا في بعض الأحيان إجراء اختبار اللعاب بدلاً من ذلك؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Salivprov används ibland vid misstanke om nyligt intag, men detektionsfönstret är kortare, ofta ett till två dygn. Urinprov ger längre historik.",
+   "ar": "يتم استخدام اختبار اللعاب في بعض الأحيان عند الاشتباه في الاستخدام الحديث، ولكن فترة الكشف أقصر، وعادة ما تكون من يوم إلى يومين. يمكن أن يوفر اختبار البول تاريخًا أطول."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag får ett positivt prov, blir jag utskriven från behandlingen då? Jag är rädd för att förlora min plats.",
+   "ar": "إذا كانت نتيجة اختباري إيجابية، فهل سيتم فصلي من العلاج؟ كنت خائفة من فقدان مكاني."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ett positivt prov leder inte automatiskt till utskrivning. Vi samtalar om vad som hänt, justerar planen och dokumenterar. Däremot påverkar upprepade positiva prov bedömningen av till exempel umgänge eller boende.",
+   "ar": "النتيجة الإيجابية لا تؤدي تلقائيًا إلى الطرد. نتحدث عما حدث ونعدل الخطط ونوثق. لكن الاختبارات الإيجابية المتكررة يمكن أن تؤثر على تقييمات أشياء مثل الزيارة أو السكن."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej. Tiderna är måndag och torsdag klockan nio, eller hur? Jag jobbar skift, ibland slutar jag klockan sju på morgonen.",
+   "ar": "نعم. إنها التاسعة صباحاً يومي الإثنين والخميس، أليس كذلك؟ أعمل في نوبات وأحياناً أنزل في السابعة صباحاً."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Precis, måndag och torsdag mellan nio och elva. Kan du inte komma måste du ringa före klockan åtta samma morgon, annars räknas det som uteblivet prov.",
+   "ar": "نعم، بين الساعة التاسعة والحادية عشرة يومي الاثنين والخميس. إذا لم تتمكن من الحضور، فيجب عليك الاتصال قبل الساعة ثمانية صباحًا في ذلك اليوم، وإلا فسيتم احتساب ذلك على أنه عدم حضور."
+  },
+  {
+   "speaker": "client",
+   "sv": "Och legitimation ska jag ha med, det vet jag. Hur lång tid tar det innan jag får svar på provet?",
+   "ar": "أعلم أنني بحاجة لإحضار بطاقة الهوية. كم من الوقت يستغرق الحصول على نتائج الاختبار؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Snabbtestet ger svar samma dag, men vid positivt resultat skickas provet för verifiering med masspektrometri, vilket tar tre till fem arbetsdagar. Du får alltid besked av mig personligen.",
+   "ar": "يوفر الاختبار السريع نتائج في نفس اليوم، ولكن إذا كانت إيجابية، يتم إرسال العينة للتحقق منها بواسطة قياس الطيف الكتلي، والذي يستغرق من ثلاثة إلى خمسة أيام عمل. وسأبلغك شخصيا بالنتائج."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack för att du förklarade. Det känns mindre läskigt nu när jag vet vad som händer steg för steg.",
+   "ar": "شكرا لك على شرحك. يبدو الأمر أقل رعبًا عندما تعرف ما يمكن توقعه في كل خطوة على الطريق."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Som en del av din behandlingsplan ska du lämna urinprov två gånger i veckan. I dag går jag igenom hur provtagningen går till och vad resultaten betyder.",
+   "answer_start": 21.29,
+   "answer_lang": "ar",
+   "answer_text": "كجزء من خطة العلاج الخاصة بك، سيتم إجراء اختبارات البول مرتين في الأسبوع. سأشرح اليوم عملية أخذ العينات ومعنى النتائج.",
+   "end": 33.1
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 34.6,
+   "orig_lang": "ar",
+   "orig_text": "هل يجب على أحد أن يراقبني أتبول؟ إنه شعور محرج. ماذا يحدث إذا كانت النتيجة إيجابية؟",
+   "answer_start": 51.34,
+   "answer_lang": "sv",
+   "answer_text": "Måste någon titta på när jag kissar? Det känns pinsamt. Och vad händer om provet är positivt?",
+   "end": 60.99
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 62.49,
+   "orig_lang": "sv",
+   "orig_text": "Provtagningen sker övervakat av personal av samma kön för att undvika manipulation, till exempel utspädning eller att man lämnar någon annans urin.",
+   "answer_start": 81.04,
+   "answer_lang": "ar",
+   "answer_text": "ويتم الإشراف على أخذ العينات من قبل موظفين من نفس الجنس لتجنب الاحتيال، مثل تخفيف أو استخدام بول شخص آخر.",
+   "end": 91.0
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 92.5,
+   "orig_lang": "ar",
+   "orig_text": "أنا أفهم، ولكن لا يزال يؤلمني. كم من الوقت يمكن اكتشاف الماريجوانا في البول؟ لقد تناولته منذ ثلاثة أسابيع، قبل العلاج.",
+   "answer_start": 113.54,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår, men det är ändå jobbigt. Hur länge syns cannabis i urinen? Jag rökte för tre veckor sedan, före behandlingen.",
+   "end": 125.59
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 127.09,
+   "orig_lang": "sv",
+   "orig_text": "THC kan påvisas i urin i flera veckor vid regelbundet bruk, ibland upp till sex veckor, eftersom det lagras i fettvävnad. Därför tittar vi på om värdena sjunker över tid.",
+   "answer_start": 152.66,
+   "answer_lang": "ar",
+   "answer_text": "مع الاستخدام المنتظم، يمكن اكتشاف رباعي هيدروكانابينول (THC) في البول لمدة أسابيع، وأحيانًا تصل إلى ستة أسابيع، لأنه يتم تخزينه في الأنسجة الدهنية. لذلك نحن ننظر لمعرفة ما إذا كانت القيم تنخفض مع مرور الوقت.",
+   "end": 173.18
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 174.68,
+   "orig_lang": "ar",
+   "orig_text": "ماذا عن الحبوب مثل البنزوديازيبينات؟ هل يختفي الكحول بسرعة؟",
+   "answer_start": 186.04,
+   "answer_lang": "sv",
+   "answer_text": "Och tabletter, typ bensodiazepiner? Och alkohol, det försvinner väl snabbt?",
+   "end": 194.28
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 195.78,
+   "orig_lang": "sv",
+   "orig_text": "Bensodiazepiner kan synas i tre till sju dagar beroende på preparat. Alkohol mäts bättre med blodprov som PEth, som visar konsumtion två till fyra veckor bakåt.",
+   "answer_start": 220.35,
+   "answer_lang": "ar",
+   "answer_text": "ويمكن اكتشاف البنزوديازيبينات لمدة تتراوح بين ثلاثة وسبعة أيام، حسب النوع. من الأفضل قياس الكحول من خلال اختبار الدم مثل اختبار PEth، والذي يُظهر تناول الكحول خلال الأسبوعين أو الأربعة أسابيع الماضية.",
+   "end": 238.5
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 240.0,
+   "orig_lang": "ar",
+   "orig_text": "ما هو الكرياتينين الذي تشير إليه الممرضة؟ بدت عينتي الأخيرة مائية جدًا.",
+   "answer_start": 252.57,
+   "answer_lang": "sv",
+   "answer_text": "Vad är det där med kreatinin som sjuksköterskan nämnde? Mitt prov var tydligen för utspätt förra gången.",
+   "end": 261.38
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 262.88,
+   "orig_lang": "sv",
+   "orig_text": "Kreatinin visar om urinen är utspädd. Dricker man väldigt mycket vatten före provet sjunker kreatininvärdet, och provet kan underkännas och behöva tas om.",
+   "answer_start": 285.45,
+   "answer_lang": "ar",
+   "answer_text": "يمكن أن يظهر الكرياتينين ما إذا كان البول مخففًا. إذا شربت الكثير من الماء قبل أخذ العينة، فسوف تنخفض قيمة الكرياتينين وقد يتم الحكم على العينة بأنها غير صالحة وتحتاج إلى إعادة أخذها.",
+   "end": 302.85
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 304.35,
+   "orig_lang": "ar",
+   "orig_text": "لقد شربت الكثير من القهوة ذلك الصباح، ولم أكن أحاول الغش. هل يمكننا في بعض الأحيان إجراء اختبار اللعاب بدلاً من ذلك؟",
+   "answer_start": 323.57,
+   "answer_lang": "sv",
+   "answer_text": "Jag drack bara mycket kaffe den morgonen, jag försökte inte fuska. Kan vi ta salivprov i stället ibland?",
+   "end": 332.31
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 333.81,
+   "orig_lang": "sv",
+   "orig_text": "Salivprov används ibland vid misstanke om nyligt intag, men detektionsfönstret är kortare, ofta ett till två dygn. Urinprov ger längre historik.",
+   "answer_start": 356.1,
+   "answer_lang": "ar",
+   "answer_text": "يتم استخدام اختبار اللعاب في بعض الأحيان عند الاشتباه في الاستخدام الحديث، ولكن فترة الكشف أقصر، وعادة ما تكون من يوم إلى يومين. يمكن أن يوفر اختبار البول تاريخًا أطول.",
+   "end": 371.48
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 372.98,
+   "orig_lang": "ar",
+   "orig_text": "إذا كانت نتيجة اختباري إيجابية، فهل سيتم فصلي من العلاج؟ كنت خائفة من فقدان مكاني.",
+   "answer_start": 388.64,
+   "answer_lang": "sv",
+   "answer_text": "Om jag får ett positivt prov, blir jag utskriven från behandlingen då? Jag är rädd för att förlora min plats.",
+   "end": 397.14
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 398.64,
+   "orig_lang": "sv",
+   "orig_text": "Ett positivt prov leder inte automatiskt till utskrivning. Vi samtalar om vad som hänt, justerar planen och dokumenterar. Däremot påverkar upprepade positiva prov bedömningen av till exempel umgänge eller boende.",
+   "answer_start": 430.29,
+   "answer_lang": "ar",
+   "answer_text": "النتيجة الإيجابية لا تؤدي تلقائيًا إلى الطرد. نتحدث عما حدث ونعدل الخطط ونوثق. لكن الاختبارات الإيجابية المتكررة يمكن أن تؤثر على تقييمات أشياء مثل الزيارة أو السكن.",
+   "end": 447.26
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 448.76,
+   "orig_lang": "ar",
+   "orig_text": "نعم. إنها التاسعة صباحاً يومي الإثنين والخميس، أليس كذلك؟ أعمل في نوبات وأحياناً أنزل في السابعة صباحاً.",
+   "answer_start": 468.63,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Tiderna är måndag och torsdag klockan nio, eller hur? Jag jobbar skift, ibland slutar jag klockan sju på morgonen.",
+   "end": 479.87
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 481.37,
+   "orig_lang": "sv",
+   "orig_text": "Precis, måndag och torsdag mellan nio och elva. Kan du inte komma måste du ringa före klockan åtta samma morgon, annars räknas det som uteblivet prov.",
+   "answer_start": 503.32,
+   "answer_lang": "ar",
+   "answer_text": "نعم، بين الساعة التاسعة والحادية عشرة يومي الاثنين والخميس. إذا لم تتمكن من الحضور، فيجب عليك الاتصال قبل الساعة ثمانية صباحًا في ذلك اليوم، وإلا فسيتم احتساب ذلك على أنه عدم حضور.",
+   "end": 521.16
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 522.66,
+   "orig_lang": "ar",
+   "orig_text": "أعلم أنني بحاجة لإحضار بطاقة الهوية. كم من الوقت يستغرق الحصول على نتائج الاختبار؟",
+   "answer_start": 536.87,
+   "answer_lang": "sv",
+   "answer_text": "Och legitimation ska jag ha med, det vet jag. Hur lång tid tar det innan jag får svar på provet?",
+   "end": 544.5
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 546.0,
+   "orig_lang": "sv",
+   "orig_text": "Snabbtestet ger svar samma dag, men vid positivt resultat skickas provet för verifiering med masspektrometri, vilket tar tre till fem arbetsdagar. Du får alltid besked av mig personligen.",
+   "answer_start": 572.56,
+   "answer_lang": "ar",
+   "answer_text": "يوفر الاختبار السريع نتائج في نفس اليوم، ولكن إذا كانت إيجابية، يتم إرسال العينة للتحقق منها بواسطة قياس الطيف الكتلي، والذي يستغرق من ثلاثة إلى خمسة أيام عمل. وسأبلغك شخصيا بالنتائج.",
+   "end": 590.61
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 592.11,
+   "orig_lang": "ar",
+   "orig_text": "شكرا لك على شرحك. يبدو الأمر أقل رعبًا عندما تعرف ما يمكن توقعه في كل خطوة على الطريق.",
+   "answer_start": 606.98,
+   "answer_lang": "sv",
+   "answer_text": "Tack för att du förklarade. Det känns mindre läskigt nu när jag vet vad som händer steg för steg.",
+   "end": 614.74
+  }
+ ],
+ "duration": 617.06
+}

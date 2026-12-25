@@ -1,0 +1,308 @@
+{
+ "title": "预算规划 budgetplanering",
+ "lang": "ar",
+ "stem": "tolk-extra-ekonomi-03-budget",
+ "domain": "social",
+ "group": "vaxjo-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Vi ska göra en hushållsbudget utifrån Konsumentverkets beräkningar. Först kartlägger vi fasta kostnader och rörliga utgifter.",
+   "ar": "يتعين علينا إعداد ميزانية الأسرة بناءً على حسابات مكتب المستهلك. قم أولاً بفرز النفقات الثابتة والنفقات المتغيرة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag får tretton tusen efter skatt, men pengarna är slut den tjugonde. Jag vet inte vart de tar vägen.",
+   "ar": "لدي ثلاثة عشر ألفًا بعد خصم الضريبة، لكن المال سوف يختفي في اليوم العشرين. لا أعرف أين ذهبت الزهور."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hyran är sex tusen femhundra, el cirka åttahundra, mobil trehundra. Då återstår ungefär fem tusen fyra hundra till mat och övrigt.",
+   "ar": "الإيجار ستة ألفًا وخمسمائة، وفاتورة الكهرباء حوالي ثمانمائة، وفاتورة الهاتف المحمول ثلاثمائة. ويتبقى حوالي خمسة آلاف وأربعمائة للطعام والمصاريف الأخرى."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mat blir dyrt. Jag köper hämtmat när jag är trött efter jobbet, kanske två tusen i månaden.",
+   "ar": "الأكل مكلف. عندما أشعر بالتعب بعد العمل، أشتري طعامًا جاهزًا، ربما بألفين في الشهر."
+  },
+  {
+   "speaker": "soc",
+   "sv": "En ensam vuxen beräknas behöva cirka tre tusen trehundra kronor till mat om man lagar hemma. Hämtmat spräcker lätt budgeten.",
+   "ar": "تشير التقديرات إلى أن الشخص البالغ يحتاج إلى حوالي ثلاثة ألفًا وثلاثمائة كرونة شهريًا لطهي الطعام في المنزل. من السهل أن تنفق ميزانيتك مع تناول الطعام في الخارج."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har också avbetalning på telefonen, fyrahundra i månaden, och streamingtjänster för trehundrafemtio.",
+   "ar": "ولدي أيضًا قسط للهاتف المحمول بـ أربعمائة شهريًا، وخدمة البث بـ ثلاثمائة وخمسون."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi skiljer på behov och önskemål. Abonnemang som inte används kan sägas upp, och avbetalningen ska in i budgeten som fast kostnad.",
+   "ar": "نحن نفرق بين الضروريات والرغبات. يمكن إلغاء الاشتراكات غير المستخدمة وإدراج الأقساط في الميزانية كمصروف ثابت."
+  },
+  {
+   "speaker": "client",
+   "sv": "Men barnen kommer varannan helg. Då vill jag göra något roligt, bio eller pizza, annars känner jag mig som en dålig förälder.",
+   "ar": "لكن الأطفال يأتون كل أسبوعين. أريد أن أفعل شيئًا ممتعًا بعد ذلك، أشاهد فيلمًا أو أتناول البيتزا، وإلا أشعر بأنني والد سيء."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då avsätter vi en särskild post för umgänge, till exempel femhundra kronor, så att det inte blir en överraskning varje gång.",
+   "ar": "ثم نخصص مبلغًا خاصًا لزيارة الأطفال، مثل خمسمائة كرونة، حتى لا نفرط في الإنفاق دون قصد في كل مرة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag spara något alls? Jag har ingen buffert, om tvättmaskinen går sönder är det kris.",
+   "ar": "هل هناك أي شيء آخر يمكنني حفظه؟ ليس لدي احتياطي للطوارئ، إذا تعطلت الغسالة فهذه أزمة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi börjar med tvåhundra kronor direkt på löndagen, via autogiro till ett sparkonto. Små belopp regelbundet bygger en buffert.",
+   "ar": "نبدأ بتحويل تلقائي لمائتي كرونة مباشرة إلى حساب التوفير في يوم الدفع. يمكن للودائع العادية الصغيرة بناء احتياطيات الطوارئ."
+  },
+  {
+   "speaker": "client",
+   "sv": "Autogiro låter bra, då hinner jag inte spendera dem. Men elräkningen varierar så mycket på vintern.",
+   "ar": "يبدو الدفع التلقائي رائعًا لذا ليس لدي الوقت لإنفاقه. لكن فواتير الكهرباء تتغير بشكل كبير في الشتاء."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Därför räknar vi med ett genomsnitt per år och lägger undan extra på sommaren. Det kallas att periodisera kostnader.",
+   "ar": "لذا، فإننا نحسبه على أساس متوسط العام بأكمله، ونوفر المزيد في الصيف. وهذا ما يسمى تخصيص التكاليف لفترات مختلفة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag skriver upp allt i en app nu. I går såg jag att kaffe ute kostade sexhundra förra månaden, det var en chock.",
+   "ar": "أقوم الآن بتسجيل جميع نفقاتي في التطبيق. بالأمس رأيت أنني أنفقت ستمائة دولار على القهوة الشهر الماضي. لقد صدمت جدا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra, det är första steget. Vi följer upp om fyra veckor och jämför utfallet med budgeten, utan att döma.",
+   "ar": "عظيم، هذه هي الخطوة الأولى. نتابع الأمر بعد أربعة أسابيع ونقارن النفقات الفعلية بالميزانية دون إصدار أحكام."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Om jag håller budgeten, kan jag kanske betala av telefonen i förtid till sommaren.",
+   "ar": "شكرًا. إذا التزمت بميزانيتي، فقد أتمكن من سداد قسط هاتفي قبل الصيف."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är ett realistiskt delmål. Kontrollera bara om det finns en avgift för förtidsinlösen innan du betalar extra.",
+   "ar": "هذا هدف صغير واقعي. قبل إجراء أي دفعات إضافية، تحقق مما إذا كانت هناك أي رسوم سداد مبكر."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vi ska göra en hushållsbudget utifrån Konsumentverkets beräkningar. Först kartlägger vi fasta kostnader och rörliga utgifter.",
+   "answer_start": 18.86,
+   "answer_lang": "ar",
+   "answer_text": "يتعين علينا إعداد ميزانية الأسرة بناءً على حسابات مكتب المستهلك. قم أولاً بفرز النفقات الثابتة والنفقات المتغيرة.",
+   "end": 30.09
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 31.59,
+   "orig_lang": "ar",
+   "orig_text": "لدي ثلاثة عشر ألفًا بعد خصم الضريبة، لكن المال سوف يختفي في اليوم العشرين. لا أعرف أين ذهبت الزهور.",
+   "answer_start": 48.8,
+   "answer_lang": "sv",
+   "answer_text": "Jag får tretton tusen efter skatt, men pengarna är slut den tjugonde. Jag vet inte vart de tar vägen.",
+   "end": 57.9
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 59.4,
+   "orig_lang": "sv",
+   "orig_text": "Hyran är sex tusen femhundra, el cirka åttahundra, mobil trehundra. Då återstår ungefär fem tusen fyra hundra till mat och övrigt.",
+   "answer_start": 81.69,
+   "answer_lang": "ar",
+   "answer_text": "الإيجار ستة ألفًا وخمسمائة، وفاتورة الكهرباء حوالي ثمانمائة، وفاتورة الهاتف المحمول ثلاثمائة. ويتبقى حوالي خمسة آلاف وأربعمائة للطعام والمصاريف الأخرى.",
+   "end": 96.59
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 98.09,
+   "orig_lang": "ar",
+   "orig_text": "الأكل مكلف. عندما أشعر بالتعب بعد العمل، أشتري طعامًا جاهزًا، ربما بألفين في الشهر.",
+   "answer_start": 113.84,
+   "answer_lang": "sv",
+   "answer_text": "Mat blir dyrt. Jag köper hämtmat när jag är trött efter jobbet, kanske två tusen i månaden.",
+   "end": 122.38
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 123.88,
+   "orig_lang": "sv",
+   "orig_text": "En ensam vuxen beräknas behöva cirka tre tusen trehundra kronor till mat om man lagar hemma. Hämtmat spräcker lätt budgeten.",
+   "answer_start": 142.79,
+   "answer_lang": "ar",
+   "answer_text": "تشير التقديرات إلى أن الشخص البالغ يحتاج إلى حوالي ثلاثة ألفًا وثلاثمائة كرونة شهريًا لطهي الطعام في المنزل. من السهل أن تنفق ميزانيتك مع تناول الطعام في الخارج.",
+   "end": 157.24
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 158.74,
+   "orig_lang": "ar",
+   "orig_text": "ولدي أيضًا قسط للهاتف المحمول بـ أربعمائة شهريًا، وخدمة البث بـ ثلاثمائة وخمسون.",
+   "answer_start": 172.2,
+   "answer_lang": "sv",
+   "answer_text": "Jag har också avbetalning på telefonen, fyrahundra i månaden, och streamingtjänster för trehundrafemtio.",
+   "end": 180.22
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 181.72,
+   "orig_lang": "sv",
+   "orig_text": "Vi skiljer på behov och önskemål. Abonnemang som inte används kan sägas upp, och avbetalningen ska in i budgeten som fast kostnad.",
+   "answer_start": 201.15,
+   "answer_lang": "ar",
+   "answer_text": "نحن نفرق بين الضروريات والرغبات. يمكن إلغاء الاشتراكات غير المستخدمة وإدراج الأقساط في الميزانية كمصروف ثابت.",
+   "end": 212.51
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 214.01,
+   "orig_lang": "ar",
+   "orig_text": "لكن الأطفال يأتون كل أسبوعين. أريد أن أفعل شيئًا ممتعًا بعد ذلك، أشاهد فيلمًا أو أتناول البيتزا، وإلا أشعر بأنني والد سيء.",
+   "answer_start": 233.79,
+   "answer_lang": "sv",
+   "answer_text": "Men barnen kommer varannan helg. Då vill jag göra något roligt, bio eller pizza, annars känner jag mig som en dålig förälder.",
+   "end": 243.71
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 245.21,
+   "orig_lang": "sv",
+   "orig_text": "Då avsätter vi en särskild post för umgänge, till exempel femhundra kronor, så att det inte blir en överraskning varje gång.",
+   "answer_start": 260.99,
+   "answer_lang": "ar",
+   "answer_text": "ثم نخصص مبلغًا خاصًا لزيارة الأطفال، مثل خمسمائة كرونة، حتى لا نفرط في الإنفاق دون قصد في كل مرة.",
+   "end": 270.47
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 271.97,
+   "orig_lang": "ar",
+   "orig_text": "هل هناك أي شيء آخر يمكنني حفظه؟ ليس لدي احتياطي للطوارئ، إذا تعطلت الغسالة فهذه أزمة.",
+   "answer_start": 287.44,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag spara något alls? Jag har ingen buffert, om tvättmaskinen går sönder är det kris.",
+   "end": 295.4
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 296.9,
+   "orig_lang": "sv",
+   "orig_text": "Vi börjar med tvåhundra kronor direkt på löndagen, via autogiro till ett sparkonto. Små belopp regelbundet bygger en buffert.",
+   "answer_start": 316.94,
+   "answer_lang": "ar",
+   "answer_text": "نبدأ بتحويل تلقائي لمائتي كرونة مباشرة إلى حساب التوفير في يوم الدفع. يمكن للودائع العادية الصغيرة بناء احتياطيات الطوارئ.",
+   "end": 329.03
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 330.53,
+   "orig_lang": "ar",
+   "orig_text": "يبدو الدفع التلقائي رائعًا لذا ليس لدي الوقت لإنفاقه. لكن فواتير الكهرباء تتغير بشكل كبير في الشتاء.",
+   "answer_start": 347.22,
+   "answer_lang": "sv",
+   "answer_text": "Autogiro låter bra, då hinner jag inte spendera dem. Men elräkningen varierar så mycket på vintern.",
+   "end": 356.13
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 357.63,
+   "orig_lang": "sv",
+   "orig_text": "Därför räknar vi med ett genomsnitt per år och lägger undan extra på sommaren. Det kallas att periodisera kostnader.",
+   "answer_start": 375.09,
+   "answer_lang": "ar",
+   "answer_text": "لذا، فإننا نحسبه على أساس متوسط العام بأكمله، ونوفر المزيد في الصيف. وهذا ما يسمى تخصيص التكاليف لفترات مختلفة.",
+   "end": 387.38
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 388.88,
+   "orig_lang": "ar",
+   "orig_text": "أقوم الآن بتسجيل جميع نفقاتي في التطبيق. بالأمس رأيت أنني أنفقت ستمائة دولار على القهوة الشهر الماضي. لقد صدمت جدا.",
+   "answer_start": 409.45,
+   "answer_lang": "sv",
+   "answer_text": "Jag skriver upp allt i en app nu. I går såg jag att kaffe ute kostade sexhundra förra månaden, det var en chock.",
+   "end": 418.9
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 420.4,
+   "orig_lang": "sv",
+   "orig_text": "Bra, det är första steget. Vi följer upp om fyra veckor och jämför utfallet med budgeten, utan att döma.",
+   "answer_start": 437.72,
+   "answer_lang": "ar",
+   "answer_text": "عظيم، هذه هي الخطوة الأولى. نتابع الأمر بعد أربعة أسابيع ونقارن النفقات الفعلية بالميزانية دون إصدار أحكام.",
+   "end": 448.9
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 450.4,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. إذا التزمت بميزانيتي، فقد أتمكن من سداد قسط هاتفي قبل الصيف.",
+   "answer_start": 464.52,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Om jag håller budgeten, kan jag kanske betala av telefonen i förtid till sommaren.",
+   "end": 471.97
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 473.47,
+   "orig_lang": "sv",
+   "orig_text": "Det är ett realistiskt delmål. Kontrollera bara om det finns en avgift för förtidsinlösen innan du betalar extra.",
+   "answer_start": 491.44,
+   "answer_lang": "ar",
+   "answer_text": "هذا هدف صغير واقعي. قبل إجراء أي دفعات إضافية، تحقق مما إذا كانت هناك أي رسوم سداد مبكر.",
+   "end": 501.91
+  }
+ ],
+ "duration": 504.18
+}

@@ -1,0 +1,308 @@
+{
+ "title": "住房01 紧急住宿申请",
+ "lang": "ar",
+ "stem": "tolk-extra-boende-01-akutboende",
+ "domain": "social",
+ "group": "vaxjo-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen. Du har ansökt om akutboende hos oss på stöd- och utredningsenheten. Kan du berätta var du sov i natt och varför du inte kan bo kvar där?",
+   "ar": "مرحباً. لقد طلبت الإقامة الطارئة من قسم الدعم والتحقيقات لدينا. هل يمكنك أن تخبرني أين نمت الليلة الماضية ولماذا لا يمكنك الاستمرار في العيش هناك؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag sov hos en bekant på soffan, men han sa att jag måste flytta ut i dag. Jag har ingenstans att ta vägen, jag är helt slut.",
+   "ar": "لقد نمت على أريكة أحد معارفي، لكنه قال أنني يجب أن أغادر اليوم. لم يكن لدي مكان أذهب إليه، وكنت على وشك الانهيار."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag förstår. För att bevilja akutboende behöver vi göra en utredning enligt socialtjänstlagen och bedöma om du själv kan ordna tak över huvudet. Har du några inkomster eller besparingar?",
+   "ar": "أفهم. للموافقة على السكن في حالات الطوارئ، نحتاج إلى إجراء تحقيق بموجب قانون الخدمات الاجتماعية لتقييم ما إذا كان بإمكانك العثور على سكن بنفسك. هل لديك دخل أو مدخرات؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag fick försörjningsstöd förra månaden, fyra tusen trehundra kronor, men allt gick till skulder. På kontot har jag bara tvåhundra kronor kvar.",
+   "ar": "لقد حصلت على بدل معيشة قدره أربعة ألفًا وثلاثمائة كرونة الشهر الماضي، ولكنني سددت جميع ديوني. ولم يتبق في الحساب سوى مائتي كرونة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då beviljar vi dig en plats på härbärget i första hand i sju nätter, från i kväll den tredje januari till den tionde januari. Inskrivningen sker mellan klockan sexton och nitton.",
+   "ar": "ثم سنوافق أولاً على بقائك في الملجأ لمدة سبع ليالٍ، من الليلة ثلاثة يناير إلى عشرة يناير. وقت تسجيل الوصول هو من الساعة ستة عشر وصفر إلى الساعة تسعة عشر وصفر."
+  },
+  {
+   "speaker": "client",
+   "sv": "Sju nätter bara? Vad händer sedan? Jag har en sexårig dotter som bor hos sin mamma, och jag vill inte att hon ska se mig så här.",
+   "ar": "سبع ليال فقط؟ ماذا تفعل بعد ذلك؟ لدي ابنة تبلغ من العمر ست سنوات تعيش مع والدتها، ولا أريدها أن تراني بهذه الطريقة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Beslutet kan förlängas efter ny bedömning, men du måste själv vara aktiv: söka bostad, stå i bostadskö och komma på uppföljningsmötena. Vi bokar ett nytt möte den nionde januari klockan tio.",
+   "ar": "يمكن تمديدها بعد إعادة التقييم، ولكن يجب عليك اتخاذ إجراء فعال بنفسك: العثور على منزل، والتسجيل في قائمة انتظار السكن، وحضور اجتماعات المتابعة. سنلتقي مرة أخرى في الساعة العاشرة صباحًا يوم تسعة يناير."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej. Vad gäller på härbärget? Får jag ha mina saker där? Jag har en väska med kläder och mina mediciner.",
+   "ar": "نعم. ما هي قواعد الملاجئ؟ هل يمكن وضع أغراضي هناك؟ لدي حقيبة ملابس وأدوية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du får ett låsbart skåp för värdesaker. Alkohol och droger är förbjudna, och vid våld eller hot blir du utskriven direkt. Frukost och kvällsmat ingår, och det finns dusch och tvättmaskin.",
+   "ar": "سيكون لديك خزانة مقفلة للأشياء الثمينة الخاصة بك. يحظر الكحول والمخدرات، وسيؤدي السلوك العنيف أو التهديدي إلى الإخلاء الفوري. يشمل الإفطار والعشاء ودش وغسالة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag dricker inte längre, jag har varit nykter i tre månader. Men jag tar sömntabletter, är det okej?",
+   "ar": "لم أعد أشرب الخمر، لقد كنت رصينًا لمدة ثلاثة أشهر. ولكن هل من المقبول أن أتناول الحبوب المنومة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Receptbelagda mediciner är tillåtna om du visar upp receptet vid inskrivningen. Personalen kan förvara dem i medicinskåpet om du önskar.",
+   "ar": "يتم قبول الأدوية الموصوفة طبيًا، ما عليك سوى إظهار الوصفة الطبية عند تسجيل الوصول. إذا كنت ترغب في ذلك، يمكن للموظفين تخزين الأدوية الخاصة بك في خزانة الأدوية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Men om jag inte får förlängt, vart ska jag då? Jag är rädd att hamna på gatan igen i kylan.",
+   "ar": "شكرًا. ولكن إذا لم أحصل على تمديد، أين سأذهب؟ كنت خائفًا من الاضطرار إلى العيش في الشوارع في البرد مرة أخرى."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Om vi avslår en förlängning får du ett skriftligt beslut med motivering, och du kan överklaga till förvaltningsrätten inom tre veckor. Socialjouren kan också nås på kvällar och helger vid akuta situationer.",
+   "ar": "إذا رفضنا التمديد، فسوف تتلقى قرارًا مكتوبًا يتضمن الأسباب ويمكنك الاستئناف أمام المحكمة الإدارية في غضون ثلاثة أسابيع. في حالة الطوارئ في المساء وعطلات نهاية الأسبوع، يمكنك أيضًا الاتصال بخدمة الواجب الاجتماعي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan ni hjälpa mig att ringa dit i kväll så att platsen inte försvinner? Min telefon är nästan död.",
+   "ar": "هل يمكنك الاتصال بي الليلة لتجنب نفاد الأسرة؟ هاتفي على وشك نفاد البطارية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, jag ringer härbärget nu och reserverar platsen i ditt namn. Du får också en bussbiljett och en matkupong på hundrafemtio kronor för i dag.",
+   "ar": "حسنًا، سأتصل بالملجأ الآن وأحجز سريرًا باسمك. سوف تحصل أيضًا على تذكرة حافلة وقسيمة وجبة بقيمة مائة وخمسين كرونة لهذا اليوم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack så mycket. Jag ska komma på mötet den nionde, det lovar jag. Jag vill verkligen få ordning på livet igen.",
+   "ar": "شكراً جزيلاً. أعدك أن أحضر الاجتماع يوم تسعة يناير. أنا حقا أريد أن أعيش حياتي مرة أخرى."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det låter bra. Ta med legitimation och kontoutdrag till mötet, så går vi igenom din boendeplan tillsammans. Ta hand om dig nu.",
+   "ar": "جيد جدًا. أحضر هويتك وكشوف حسابك البنكي إلى الاجتماع وسنقوم بترتيب خطة الإسكان الخاصة بك معًا. اعتن بنفسك الآن."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen. Du har ansökt om akutboende hos oss på stöd- och utredningsenheten. Kan du berätta var du sov i natt och varför du inte kan bo kvar där?",
+   "answer_start": 23.26,
+   "answer_lang": "ar",
+   "answer_text": "مرحباً. لقد طلبت الإقامة الطارئة من قسم الدعم والتحقيقات لدينا. هل يمكنك أن تخبرني أين نمت الليلة الماضية ولماذا لا يمكنك الاستمرار في العيش هناك؟",
+   "end": 37.47
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 38.97,
+   "orig_lang": "ar",
+   "orig_text": "لقد نمت على أريكة أحد معارفي، لكنه قال أنني يجب أن أغادر اليوم. لم يكن لدي مكان أذهب إليه، وكنت على وشك الانهيار.",
+   "answer_start": 57.67,
+   "answer_lang": "sv",
+   "answer_text": "Jag sov hos en bekant på soffan, men han sa att jag måste flytta ut i dag. Jag har ingenstans att ta vägen, jag är helt slut.",
+   "end": 67.47
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 68.97,
+   "orig_lang": "sv",
+   "orig_text": "Jag förstår. För att bevilja akutboende behöver vi göra en utredning enligt socialtjänstlagen och bedöma om du själv kan ordna tak över huvudet. Har du några inkomster eller besparingar?",
+   "answer_start": 95.93,
+   "answer_lang": "ar",
+   "answer_text": "أفهم. للموافقة على السكن في حالات الطوارئ، نحتاج إلى إجراء تحقيق بموجب قانون الخدمات الاجتماعية لتقييم ما إذا كان بإمكانك العثور على سكن بنفسك. هل لديك دخل أو مدخرات؟",
+   "end": 112.73
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 114.23,
+   "orig_lang": "ar",
+   "orig_text": "لقد حصلت على بدل معيشة قدره أربعة ألفًا وثلاثمائة كرونة الشهر الماضي، ولكنني سددت جميع ديوني. ولم يتبق في الحساب سوى مائتي كرونة.",
+   "answer_start": 134.95,
+   "answer_lang": "sv",
+   "answer_text": "Jag fick försörjningsstöd förra månaden, fyra tusen trehundra kronor, men allt gick till skulder. På kontot har jag bara tvåhundra kronor kvar.",
+   "end": 146.33
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 147.83,
+   "orig_lang": "sv",
+   "orig_text": "Då beviljar vi dig en plats på härbärget i första hand i sju nätter, från i kväll den tredje januari till den tionde januari. Inskrivningen sker mellan klockan sexton och nitton.",
+   "answer_start": 171.48,
+   "answer_lang": "ar",
+   "answer_text": "ثم سنوافق أولاً على بقائك في الملجأ لمدة سبع ليالٍ، من الليلة ثلاثة يناير إلى عشرة يناير. وقت تسجيل الوصول هو من الساعة ستة عشر وصفر إلى الساعة تسعة عشر وصفر.",
+   "end": 186.48
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 187.98,
+   "orig_lang": "ar",
+   "orig_text": "سبع ليال فقط؟ ماذا تفعل بعد ذلك؟ لدي ابنة تبلغ من العمر ست سنوات تعيش مع والدتها، ولا أريدها أن تراني بهذه الطريقة.",
+   "answer_start": 209.54,
+   "answer_lang": "sv",
+   "answer_text": "Sju nätter bara? Vad händer sedan? Jag har en sexårig dotter som bor hos sin mamma, och jag vill inte att hon ska se mig så här.",
+   "end": 220.37
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 221.87,
+   "orig_lang": "sv",
+   "orig_text": "Beslutet kan förlängas efter ny bedömning, men du måste själv vara aktiv: söka bostad, stå i bostadskö och komma på uppföljningsmötena. Vi bokar ett nytt möte den nionde januari klockan tio.",
+   "answer_start": 248.74,
+   "answer_lang": "ar",
+   "answer_text": "يمكن تمديدها بعد إعادة التقييم، ولكن يجب عليك اتخاذ إجراء فعال بنفسك: العثور على منزل، والتسجيل في قائمة انتظار السكن، وحضور اجتماعات المتابعة. سنلتقي مرة أخرى في الساعة العاشرة صباحًا يوم تسعة يناير.",
+   "end": 268.49
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 269.99,
+   "orig_lang": "ar",
+   "orig_text": "نعم. ما هي قواعد الملاجئ؟ هل يمكن وضع أغراضي هناك؟ لدي حقيبة ملابس وأدوية.",
+   "answer_start": 288.46,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Vad gäller på härbärget? Får jag ha mina saker där? Jag har en väska med kläder och mina mediciner.",
+   "end": 299.55
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 301.05,
+   "orig_lang": "sv",
+   "orig_text": "Du får ett låsbart skåp för värdesaker. Alkohol och droger är förbjudna, och vid våld eller hot blir du utskriven direkt. Frukost och kvällsmat ingår, och det finns dusch och tvättmaskin.",
+   "answer_start": 329.52,
+   "answer_lang": "ar",
+   "answer_text": "سيكون لديك خزانة مقفلة للأشياء الثمينة الخاصة بك. يحظر الكحول والمخدرات، وسيؤدي السلوك العنيف أو التهديدي إلى الإخلاء الفوري. يشمل الإفطار والعشاء ودش وغسالة.",
+   "end": 345.7
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 347.2,
+   "orig_lang": "ar",
+   "orig_text": "لم أعد أشرب الخمر، لقد كنت رصينًا لمدة ثلاثة أشهر. ولكن هل من المقبول أن أتناول الحبوب المنومة؟",
+   "answer_start": 364.22,
+   "answer_lang": "sv",
+   "answer_text": "Jag dricker inte längre, jag har varit nykter i tre månader. Men jag tar sömntabletter, är det okej?",
+   "end": 372.6
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 374.1,
+   "orig_lang": "sv",
+   "orig_text": "Receptbelagda mediciner är tillåtna om du visar upp receptet vid inskrivningen. Personalen kan förvara dem i medicinskåpet om du önskar.",
+   "answer_start": 394.84,
+   "answer_lang": "ar",
+   "answer_text": "يتم قبول الأدوية الموصوفة طبيًا، ما عليك سوى إظهار الوصفة الطبية عند تسجيل الوصول. إذا كنت ترغب في ذلك، يمكن للموظفين تخزين الأدوية الخاصة بك في خزانة الأدوية.",
+   "end": 410.73
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 412.23,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. ولكن إذا لم أحصل على تمديد، أين سأذهب؟ كنت خائفًا من الاضطرار إلى العيش في الشوارع في البرد مرة أخرى.",
+   "answer_start": 432.1,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Men om jag inte får förlängt, vart ska jag då? Jag är rädd att hamna på gatan igen i kylan.",
+   "end": 441.15
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 442.65,
+   "orig_lang": "sv",
+   "orig_text": "Om vi avslår en förlängning får du ett skriftligt beslut med motivering, och du kan överklaga till förvaltningsrätten inom tre veckor. Socialjouren kan också nås på kvällar och helger vid akuta situationer.",
+   "answer_start": 469.34,
+   "answer_lang": "ar",
+   "answer_text": "إذا رفضنا التمديد، فسوف تتلقى قرارًا مكتوبًا يتضمن الأسباب ويمكنك الاستئناف أمام المحكمة الإدارية في غضون ثلاثة أسابيع. في حالة الطوارئ في المساء وعطلات نهاية الأسبوع، يمكنك أيضًا الاتصال بخدمة الواجب الاجتماعي.",
+   "end": 488.35
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 489.85,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنك الاتصال بي الليلة لتجنب نفاد الأسرة؟ هاتفي على وشك نفاد البطارية.",
+   "answer_start": 503.4,
+   "answer_lang": "sv",
+   "answer_text": "Kan ni hjälpa mig att ringa dit i kväll så att platsen inte försvinner? Min telefon är nästan död.",
+   "end": 511.52
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 513.02,
+   "orig_lang": "sv",
+   "orig_text": "Ja, jag ringer härbärget nu och reserverar platsen i ditt namn. Du får också en bussbiljett och en matkupong på hundrafemtio kronor för i dag.",
+   "answer_start": 533.5,
+   "answer_lang": "ar",
+   "answer_text": "حسنًا، سأتصل بالملجأ الآن وأحجز سريرًا باسمك. سوف تحصل أيضًا على تذكرة حافلة وقسيمة وجبة بقيمة مائة وخمسين كرونة لهذا اليوم.",
+   "end": 546.77
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 548.27,
+   "orig_lang": "ar",
+   "orig_text": "شكراً جزيلاً. أعدك أن أحضر الاجتماع يوم تسعة يناير. أنا حقا أريد أن أعيش حياتي مرة أخرى.",
+   "answer_start": 566.04,
+   "answer_lang": "sv",
+   "answer_text": "Tack så mycket. Jag ska komma på mötet den nionde, det lovar jag. Jag vill verkligen få ordning på livet igen.",
+   "end": 575.86
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 577.36,
+   "orig_lang": "sv",
+   "orig_text": "Det låter bra. Ta med legitimation och kontoutdrag till mötet, så går vi igenom din boendeplan tillsammans. Ta hand om dig nu.",
+   "answer_start": 599.04,
+   "answer_lang": "ar",
+   "answer_text": "جيد جدًا. أحضر هويتك وكشوف حسابك البنكي إلى الاجتماع وسنقوم بترتيب خطة الإسكان الخاصة بك معًا. اعتن بنفسك الآن.",
+   "end": 612.05
+  }
+ ],
+ "duration": 614.32
+}

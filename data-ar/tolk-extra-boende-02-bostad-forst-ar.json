@@ -1,0 +1,308 @@
+{
+ "title": "住房02 Bostad först条件说明",
+ "lang": "ar",
+ "stem": "tolk-extra-boende-02-bostad-forst",
+ "domain": "social",
+ "group": "vaxjo-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "I dag ska vi prata om Bostad först, som är en insats för personer med långvarig hemlöshet kombinerad med missbruk eller psykisk ohälsa. Du har varit hemlös i nästan två år, stämmer det?",
+   "ar": "نتحدث اليوم عن الإسكان أولاً، وهو مقياس للأشخاص الذين يعانون من الإدمان بشكل مزمن أو مشاكل في الصحة العقلية. لقد كنت بلا مأوى لمدة عامين تقريبًا، أليس كذلك؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Ja, sedan våren tjugotjugotre. Jag har bott på härbärge, hos kompisar, ibland i en bil. Jag orkar inte mer.",
+   "ar": "نعم، ابتداءً من ربيع عام ألفان وثلاثة وعشرون. لقد أقمت في الملاجئ وبيوت الأصدقاء، وأحياناً كنت أنام في سيارتي. لا أستطيع الصمود لفترة أطول."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Grundtanken i Bostad först är att du först får en egen lägenhet med förstahandskontrakt via kommunen, utan krav på nykterhet i förväg. Stödet kommer till dig i hemmet i stället.",
+   "ar": "المفهوم الأساسي لـ \"الإسكان أولاً\" هو أن نوفر لك أولاً شقة خاصة بك بموجب عقد مباشر من خلال حكومة البلدية، دون الحاجة إلى الامتناع عن الكحول والمخدرات مسبقًا. خدمات الدعم تأتي إلى منزلك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Menar du att jag får en lägenhet fast jag fortfarande dricker ibland? Det låter för bra för att vara sant.",
+   "ar": "هل تقصد أنه يمكنني الحصول على شقة حتى لو كنت لا أزال أشرب الخمر من حين لآخر؟ يبدو الأمر جيدًا جدًا لدرجة يصعب تصديقها."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, men det finns villkor: du ska betala hyran i tid, inte störa grannarna och ta emot besök av boendestödsteamet minst en gång i veckan. Hyran för en etta ligger runt fem tusen sexhundra kronor i månaden.",
+   "ar": "نعم، ولكن هناك شروط: دفع الإيجار في الوقت المحدد، وعدم إزعاج الجيران، والحصول على زيارة منزلية من فريق الدعم السكني مرة واحدة على الأقل في الأسبوع. يبلغ الإيجار الشهري للشقة المكونة من غرفة نوم واحدة حوالي خمسة ألفًا وستمائة كرونة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Fem tusen sexhundra... Jag har aktivitetsersättning på ungefär nio tusen i månaden. Räcker det?",
+   "ar": "خمسة آلاف وستمائة... يبلغ تعويض نشاطي الشهري حوالي تسعة آلاف كرونة. هل يكفي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi hjälper dig att ansöka om bostadstillägg hos Försäkringskassan, vilket kan täcka en stor del av hyran. Dessutom kan hyran betalas direkt via autogiro så att den aldrig blir sen.",
+   "ar": "سنساعدك في التقدم بطلب للحصول على إعانات الإسكان من مكتب الضمان الاجتماعي، والتي يمكن أن تغطي معظم الإيجار. بالإضافة إلى ذلك، يمكن دفع الإيجار مباشرة من خلال الخصم التلقائي ولن يتأخر أبدًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag får ett återfall och festar i lägenheten? Kastar ni ut mig då?",
+   "ar": "إذا انتكست وأقمت حفلة في شقتي، هل ستطردني؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ett återfall i sig leder inte till uppsägning. Men upprepade störningar, skadegörelse eller obetalda hyror kan leda till att kontraktet sägs upp enligt hyreslagen, efter varningar.",
+   "ar": "الانتكاس في حد ذاته لن يؤدي إلى الإنهاء. ومع ذلك، إذا قمت بإزعاج الجيران بشكل متكرر أو إتلاف المنزل أو التخلف عن سداد الإيجار، فقد يتم إنهاء عقدك وفقًا لقانون الإيجار بعد التحذير."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har en skuld hos Kronofogden på åttiotvå tusen kronor. Hindrar det mig från att få kontrakt?",
+   "ar": "لدي دين قدره اثنان وثمانون ألف كرونة للمجلس التنفيذي. هل هذا سيمنعني من توقيع العقد؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, kommunen står som hyresgäst i början och hyr ut till dig i andra hand. Efter tolv till arton månader utan allvarliga problem kan kontraktet skrivas över på dig som förstahandskontrakt.",
+   "ar": "لا، تقوم البلدية في البداية بدور المستأجر ومن ثم تقوم بتأجيره لك من الباطن. إذا لم تكن هناك مشاكل خطيرة خلال اثني عشر إلى ثمانية عشر شهرًا، فيمكن نقل العقد إلى اسمك ويصبح عقدًا مباشرًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det skulle betyda allt. Jag har en son som är fjorton, han vill hälsa på mig men har aldrig kunnat.",
+   "ar": "وهذا يعني كل شيء بالنسبة لي. ابني يبلغ من العمر أربعة عشر عامًا ويريد أن يأتي لرؤيتي لكنه لم يتمكن من الحضور مطلقًا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Teamet består av en socialsekreterare, en sjuksköterska och en boendestödjare. Vi gör en genomförandeplan tillsammans med dina egna mål, till exempel kontakt med beroendevården.",
+   "ar": "يتكون الفريق من أخصائي اجتماعي وممرضة وعامل دعم سكني. سنعمل معك لوضع خطة تنفيذ تتضمن أهدافك الخاصة، مثل الاتصال بمقدم علاج الإدمان."
+  },
+  {
+   "speaker": "client",
+   "sv": "När kan jag flytta in om jag tackar ja? Jag vill inte vänta ett år till.",
+   "ar": "إذا قبلت، متى يمكنني الانتقال؟ لا أريد الانتظار سنة أخرى."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Just nu finns en ledig etta på Araby som blir inflyttningsklar den första februari. Vi behöver ditt samtycke i dag för att reservera den, och sedan gör vi ett hembesök tillsammans nästa vecka.",
+   "ar": "توجد حاليًا شقة شاغرة بغرفة نوم واحدة في منطقة عربي، متاحة للانتقال إليها في الأول من فبراير. نحتاج إلى موافقتك اليوم للحجز وسنذهب لإلقاء نظرة على العقار معًا في الأسبوع المقبل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ja, jag tackar ja. Jag ska verkligen försöka sköta det här den här gången.",
+   "ar": "حسنا، أنا أقبل. سأبذل قصارى جهدي لأعيش حياة جيدة هذه المرة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra. Då skriver vi under samtycket nu, och jag bokar kontraktsskrivning den tjugosjunde januari klockan tretton. Ta med legitimation och det senaste beslutet om aktivitetsersättning.",
+   "ar": "جيد. دعونا نوقع على نموذج الموافقة الآن. سأحدد موعدًا لتوقيع العقد الساعة ثلاثة عشر وصفر يوم سبعة وعشرون يناير. إحضار الهوية وآخر قرارات التعويض عن الأحداث."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I dag ska vi prata om Bostad först, som är en insats för personer med långvarig hemlöshet kombinerad med missbruk eller psykisk ohälsa. Du har varit hemlös i nästan två år, stämmer det?",
+   "answer_start": 25.37,
+   "answer_lang": "ar",
+   "answer_text": "نتحدث اليوم عن الإسكان أولاً، وهو مقياس للأشخاص الذين يعانون من الإدمان بشكل مزمن أو مشاكل في الصحة العقلية. لقد كنت بلا مأوى لمدة عامين تقريبًا، أليس كذلك؟",
+   "end": 41.06
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 42.56,
+   "orig_lang": "ar",
+   "orig_text": "نعم، ابتداءً من ربيع عام ألفان وثلاثة وعشرون. لقد أقمت في الملاجئ وبيوت الأصدقاء، وأحياناً كنت أنام في سيارتي. لا أستطيع الصمود لفترة أطول.",
+   "answer_start": 66.74,
+   "answer_lang": "sv",
+   "answer_text": "Ja, sedan våren tjugotjugotre. Jag har bott på härbärge, hos kompisar, ibland i en bil. Jag orkar inte mer.",
+   "end": 78.36
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 79.86,
+   "orig_lang": "sv",
+   "orig_text": "Grundtanken i Bostad först är att du först får en egen lägenhet med förstahandskontrakt via kommunen, utan krav på nykterhet i förväg. Stödet kommer till dig i hemmet i stället.",
+   "answer_start": 104.68,
+   "answer_lang": "ar",
+   "answer_text": "المفهوم الأساسي لـ \"الإسكان أولاً\" هو أن نوفر لك أولاً شقة خاصة بك بموجب عقد مباشر من خلال حكومة البلدية، دون الحاجة إلى الامتناع عن الكحول والمخدرات مسبقًا. خدمات الدعم تأتي إلى منزلك.",
+   "end": 122.94
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 124.44,
+   "orig_lang": "ar",
+   "orig_text": "هل تقصد أنه يمكنني الحصول على شقة حتى لو كنت لا أزال أشرب الخمر من حين لآخر؟ يبدو الأمر جيدًا جدًا لدرجة يصعب تصديقها.",
+   "answer_start": 143.89,
+   "answer_lang": "sv",
+   "answer_text": "Menar du att jag får en lägenhet fast jag fortfarande dricker ibland? Det låter för bra för att vara sant.",
+   "end": 152.42
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 153.92,
+   "orig_lang": "sv",
+   "orig_text": "Ja, men det finns villkor: du ska betala hyran i tid, inte störa grannarna och ta emot besök av boendestödsteamet minst en gång i veckan. Hyran för en etta ligger runt fem tusen sexhundra kronor i månaden.",
+   "answer_start": 183.22,
+   "answer_lang": "ar",
+   "answer_text": "نعم، ولكن هناك شروط: دفع الإيجار في الوقت المحدد، وعدم إزعاج الجيران، والحصول على زيارة منزلية من فريق الدعم السكني مرة واحدة على الأقل في الأسبوع. يبلغ الإيجار الشهري للشقة المكونة من غرفة نوم واحدة حوالي خمسة ألفًا وستمائة كرونة.",
+   "end": 205.35
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 206.85,
+   "orig_lang": "ar",
+   "orig_text": "خمسة آلاف وستمائة... يبلغ تعويض نشاطي الشهري حوالي تسعة آلاف كرونة. هل يكفي؟",
+   "answer_start": 223.03,
+   "answer_lang": "sv",
+   "answer_text": "Fem tusen sexhundra... Jag har aktivitetsersättning på ungefär nio tusen i månaden. Räcker det?",
+   "end": 233.02
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 234.52,
+   "orig_lang": "sv",
+   "orig_text": "Vi hjälper dig att ansöka om bostadstillägg hos Försäkringskassan, vilket kan täcka en stor del av hyran. Dessutom kan hyran betalas direkt via autogiro så att den aldrig blir sen.",
+   "answer_start": 259.29,
+   "answer_lang": "ar",
+   "answer_text": "سنساعدك في التقدم بطلب للحصول على إعانات الإسكان من مكتب الضمان الاجتماعي، والتي يمكن أن تغطي معظم الإيجار. بالإضافة إلى ذلك، يمكن دفع الإيجار مباشرة من خلال الخصم التلقائي ولن يتأخر أبدًا.",
+   "end": 277.09
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 278.59,
+   "orig_lang": "ar",
+   "orig_text": "إذا انتكست وأقمت حفلة في شقتي، هل ستطردني؟",
+   "answer_start": 286.9,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag får ett återfall och festar i lägenheten? Kastar ni ut mig då?",
+   "end": 294.3
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 295.8,
+   "orig_lang": "sv",
+   "orig_text": "Ett återfall i sig leder inte till uppsägning. Men upprepade störningar, skadegörelse eller obetalda hyror kan leda till att kontraktet sägs upp enligt hyreslagen, efter varningar.",
+   "answer_start": 321.24,
+   "answer_lang": "ar",
+   "answer_text": "الانتكاس في حد ذاته لن يؤدي إلى الإنهاء. ومع ذلك، إذا قمت بإزعاج الجيران بشكل متكرر أو إتلاف المنزل أو التخلف عن سداد الإيجار، فقد يتم إنهاء عقدك وفقًا لقانون الإيجار بعد التحذير.",
+   "end": 338.25
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 339.75,
+   "orig_lang": "ar",
+   "orig_text": "لدي دين قدره اثنان وثمانون ألف كرونة للمجلس التنفيذي. هل هذا سيمنعني من توقيع العقد؟",
+   "answer_start": 354.62,
+   "answer_lang": "sv",
+   "answer_text": "Jag har en skuld hos Kronofogden på åttiotvå tusen kronor. Hindrar det mig från att få kontrakt?",
+   "end": 363.15
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 364.65,
+   "orig_lang": "sv",
+   "orig_text": "Nej, kommunen står som hyresgäst i början och hyr ut till dig i andra hand. Efter tolv till arton månader utan allvarliga problem kan kontraktet skrivas över på dig som förstahandskontrakt.",
+   "answer_start": 389.69,
+   "answer_lang": "ar",
+   "answer_text": "لا، تقوم البلدية في البداية بدور المستأجر ومن ثم تقوم بتأجيره لك من الباطن. إذا لم تكن هناك مشاكل خطيرة خلال اثني عشر إلى ثمانية عشر شهرًا، فيمكن نقل العقد إلى اسمك ويصبح عقدًا مباشرًا.",
+   "end": 407.74
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 409.24,
+   "orig_lang": "ar",
+   "orig_text": "وهذا يعني كل شيء بالنسبة لي. ابني يبلغ من العمر أربعة عشر عامًا ويريد أن يأتي لرؤيتي لكنه لم يتمكن من الحضور مطلقًا.",
+   "answer_start": 427.1,
+   "answer_lang": "sv",
+   "answer_text": "Det skulle betyda allt. Jag har en son som är fjorton, han vill hälsa på mig men har aldrig kunnat.",
+   "end": 435.38
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 436.88,
+   "orig_lang": "sv",
+   "orig_text": "Teamet består av en socialsekreterare, en sjuksköterska och en boendestödjare. Vi gör en genomförandeplan tillsammans med dina egna mål, till exempel kontakt med beroendevården.",
+   "answer_start": 462.08,
+   "answer_lang": "ar",
+   "answer_text": "يتكون الفريق من أخصائي اجتماعي وممرضة وعامل دعم سكني. سنعمل معك لوضع خطة تنفيذ تتضمن أهدافك الخاصة، مثل الاتصال بمقدم علاج الإدمان.",
+   "end": 476.6
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 478.1,
+   "orig_lang": "ar",
+   "orig_text": "إذا قبلت، متى يمكنني الانتقال؟ لا أريد الانتظار سنة أخرى.",
+   "answer_start": 490.2,
+   "answer_lang": "sv",
+   "answer_text": "När kan jag flytta in om jag tackar ja? Jag vill inte vänta ett år till.",
+   "end": 496.93
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 498.43,
+   "orig_lang": "sv",
+   "orig_text": "Just nu finns en ledig etta på Araby som blir inflyttningsklar den första februari. Vi behöver ditt samtycke i dag för att reservera den, och sedan gör vi ett hembesök tillsammans nästa vecka.",
+   "answer_start": 523.44,
+   "answer_lang": "ar",
+   "answer_text": "توجد حاليًا شقة شاغرة بغرفة نوم واحدة في منطقة عربي، متاحة للانتقال إليها في الأول من فبراير. نحتاج إلى موافقتك اليوم للحجز وسنذهب لإلقاء نظرة على العقار معًا في الأسبوع المقبل.",
+   "end": 540.91
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 542.41,
+   "orig_lang": "ar",
+   "orig_text": "حسنا، أنا أقبل. سأبذل قصارى جهدي لأعيش حياة جيدة هذه المرة.",
+   "answer_start": 555.36,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag tackar ja. Jag ska verkligen försöka sköta det här den här gången.",
+   "end": 562.06
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 563.56,
+   "orig_lang": "sv",
+   "orig_text": "Bra. Då skriver vi under samtycket nu, och jag bokar kontraktsskrivning den tjugosjunde januari klockan tretton. Ta med legitimation och det senaste beslutet om aktivitetsersättning.",
+   "answer_start": 590.67,
+   "answer_lang": "ar",
+   "answer_text": "جيد. دعونا نوقع على نموذج الموافقة الآن. سأحدد موعدًا لتوقيع العقد الساعة ثلاثة عشر وصفر يوم سبعة وعشرون يناير. إحضار الهوية وآخر قرارات التعويض عن الأحداث.",
+   "end": 607.78
+  }
+ ],
+ "duration": 610.05
+}

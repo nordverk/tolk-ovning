@@ -1,0 +1,308 @@
+{
+ "title": "损害赔偿 Skadestånd",
+ "lang": "ar",
+ "stem": "tolk-jur-domstol-07-skadestand",
+ "domain": "legal",
+ "group": "legal",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till tingsrätten. I dag ska vi gå igenom ett skadeståndsanspråk efter en misshandel. Tolken tolkar allt som sägs och har tystnadsplikt. Har du några frågor innan vi börjar?",
+   "ar": "مرحبا بكم في المحكمة الجزئية. اليوم نحن نتعامل مع مطالبة بالتعويض عن الأضرار بعد الاعتداء. سيقوم المترجم بترجمة كل ما يقال ويلتزم بالحفاظ على سريته. هل لديك أي أسئلة قبل البدء؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag blev slagen utanför en krog och fick en bruten näsa. Jag var sjukskriven i tre veckor och förlorade lön.",
+   "ar": "لقد تعرضت للضرب خارج الحانة وأصيبت بكسر في الأنف. لقد كنت مريضًا لمدة ثلاثة أسابيع وفقدت الأجر."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kan du berätta mer detaljerat: när hände det, var befann du dig, och vilka andra personer var inblandade? Det är viktigt att skilja på vad du själv såg och vad andra har berättat.",
+   "ar": "هل يمكنك الخوض في مزيد من التفاصيل: متى حدث ذلك، وأين كنت، ومن كان متورطًا أيضًا؟ من المهم التمييز بين ما تراه بعينك وما يقوله لك الآخرون."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det var den tredje april, ungefär klockan tjugo. Jag minns det tydligt eftersom jag ringde min syster direkt efteråt. Hon kan bekräfta tidpunkten.",
+   "ar": "كانت الساعة حوالي الساعة الثامنة مساء يوم ثلاثة أبريل. أتذكر ذلك بوضوح لأنني اتصلت بأختي بعد ذلك مباشرة. يمكنها تأكيد الوقت."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Den rättsliga grunden finns främst i SkL, RB. Det betyder att vi måste pröva omständigheterna noggrant och att beslutet ska motiveras skriftligt.",
+   "ar": "الأساس القانوني هو بشكل رئيسي في SkL، RB. وهذا يعني أنه يجب علينا مراجعة الوضع بعناية ويجب أن تكون القرارات مكتوبة مع الأسباب."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är orolig för konsekvenserna. Kan det här påverka mitt arbete, min bostad eller mitt uppehållstillstånd? Jag har aldrig varit i en sådan här situation förut.",
+   "ar": "أنا قلق بشأن العواقب. هل سيؤثر ذلك على وظيفتي أو مسكني أو تصريح إقامتي؟ لم يسبق لي أن واجهت هذا الوضع."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag förstår oron. Nästa steg är att tingsrätten går igenom underlaget, hör berörda personer och därefter fattar beslut eller lämnar ärendet vidare. Du kommer att få besked skriftligt.",
+   "ar": "أنا أفهم مخاوفك. والخطوة التالية هي أن تقوم محكمة المقاطعة بمراجعة المواد والاستماع إلى المعنيين ثم اتخاذ قرار أو نقل القضية. سيتم إخطارك كتابيًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad kostar det för mig? Jag har hört belopp som tolv tusen kronor, men jag vet inte om det gäller mig eller motparten.",
+   "ar": "كم أحتاج أن أدفع؟ وسمعت أن المبلغ كان اثني عشر ألف كرونة، لكن لا أعلم إن كان لي أم للطرف الآخر."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kostnaden beror på ärendets utgång och på reglerna om avgifter och ersättning. I vissa fall kan rättshjälp, försäkring eller staten stå för kostnaden. Vi kontrollerar det innan något krav skickas till dig.",
+   "ar": "وتعتمد الرسوم على نتيجة القضية والقواعد المتعلقة بالرسوم والتعويضات. في بعض الحالات، قد تغطي المساعدة القانونية أو التأمين أو الدولة التكاليف. سوف نقوم بالتحقق من أي طلب دفع قبل إرساله إليك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har tagit med läkarintyg, lönespecifikationer och kvitton. Räcker det, eller behöver ni original och översättningar också?",
+   "ar": "أحضرت مذكرة طبيبي، وقسائم الدفع والإيصالات. فهل هذه كافية، أم أنك تحتاج أيضًا إلى أصول وترجمات؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är bra underlag. Lämna kopior i dag och behåll originalen tills vi ber om dem. Handlingar på andra språk ska som regel översättas, och översättningen ska vara korrekt och fullständig.",
+   "ar": "المواد جيدة. أرسل النسخة اليوم واحتفظ بالأصل حتى نطلبه. غالبًا ما تتطلب المستندات المكتوبة باللغات الأخرى ترجمة، ويجب أن تكون الترجمة دقيقة وكاملة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det här påverkar hela familjen. Barnen märker att jag är stressad, och jag har svårt att koncentrera mig på jobbet.",
+   "ar": "وهذا يؤثر على الأسرة بأكملها. لاحظ أطفالي أنني متوتر وأنني أواجه صعوبة في التركيز في العمل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "När det gäller utgången: skadestånd kan omfatta sveda och värk, kränkning, inkomstförlust och kostnader. Inget är avgjort i förväg, och bedömningen bygger på bevisningen och de uppgifter som kommer fram.",
+   "ar": "وفيما يتعلق بالنتيجة: قد يشمل التعويض الألم والمعاناة والاعتداء المهين وفقدان الدخل والنفقات. لا يوجد شيء محدد مسبقًا وتستند التقييمات إلى الأدلة والمعلومات المقدمة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag inte är nöjd med beslutet, kan jag överklaga då? Hur gör jag och hur lång tid har jag på mig?",
+   "ar": "هل يمكنني الاستئناف إذا لم أكن راضيًا عن القرار؟ كيف أفعل هذا وإلى متى؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "I de flesta fall kan beslutet överklagas inom tre veckor från den dag du fick del av det. Överklagandet ska vara skriftligt, ange vilket beslut det gäller och varför du anser att det är fel. Anvisningar följer med beslutet.",
+   "ar": "في معظم الحالات، يمكنك الاستئناف خلال ثلاثة أسابيع من تاريخ استلام القرار. يجب أن يكون الاستئناف كتابيًا، مع ذكر القرار الذي تم اتخاذه ولماذا تعتقد أنه كان خاطئًا. سيكون خطاب القرار مصحوبًا بالتعليمات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Då sammanfattar jag: jag lämnar läkarintyg, lönespecifikationer och kvitton i dag, väntar på skriftligt besked och kontaktar er om något ändras. Stämmer det?",
+   "ar": "لذلك اسمحوا لي أن ألخص ما يلي: لقد قدمت مذكرة الطبيب وكعب الراتب والإيصالات اليوم وأنتظر إشعارًا كتابيًا وسأتصل بك إذا كانت هناك أي تغييرات. هل هذا صحيح؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det stämmer. Nästa kontakt sker senast den tredje april, eller tidigare om något viktigt händer. Ring tingsrätten om du får nya handlingar eller om din adress ändras. Tack för i dag.",
+   "ar": "هذا صحيح. سيتم الاتصال التالي في ثلاثة أبريل على أبعد تقدير، أو قبل ذلك إذا كانت هناك ظروف مهمة. إذا تلقيت مستندات جديدة أو قمت بتغيير عنوانك، فيرجى الاتصال بالمحكمة المحلية. شكرا لزيارتكم اليوم."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till tingsrätten. I dag ska vi gå igenom ett skadeståndsanspråk efter en misshandel. Tolken tolkar allt som sägs och har tystnadsplikt. Har du några frågor innan vi börjar?",
+   "answer_start": 29.06,
+   "answer_lang": "ar",
+   "answer_text": "مرحبا بكم في المحكمة الجزئية. اليوم نحن نتعامل مع مطالبة بالتعويض عن الأضرار بعد الاعتداء. سيقوم المترجم بترجمة كل ما يقال ويلتزم بالحفاظ على سريته. هل لديك أي أسئلة قبل البدء؟",
+   "end": 47.9
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 49.4,
+   "orig_lang": "ar",
+   "orig_text": "لقد تعرضت للضرب خارج الحانة وأصيبت بكسر في الأنف. لقد كنت مريضًا لمدة ثلاثة أسابيع وفقدت الأجر.",
+   "answer_start": 66.18,
+   "answer_lang": "sv",
+   "answer_text": "Jag blev slagen utanför en krog och fick en bruten näsa. Jag var sjukskriven i tre veckor och förlorade lön.",
+   "end": 75.58
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 77.08,
+   "orig_lang": "sv",
+   "orig_text": "Kan du berätta mer detaljerat: när hände det, var befann du dig, och vilka andra personer var inblandade? Det är viktigt att skilja på vad du själv såg och vad andra har berättat.",
+   "answer_start": 100.21,
+   "answer_lang": "ar",
+   "answer_text": "هل يمكنك الخوض في مزيد من التفاصيل: متى حدث ذلك، وأين كنت، ومن كان متورطًا أيضًا؟ من المهم التمييز بين ما تراه بعينك وما يقوله لك الآخرون.",
+   "end": 114.56
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 116.06,
+   "orig_lang": "ar",
+   "orig_text": "كانت الساعة حوالي الساعة الثامنة مساء يوم ثلاثة أبريل. أتذكر ذلك بوضوح لأنني اتصلت بأختي بعد ذلك مباشرة. يمكنها تأكيد الوقت.",
+   "answer_start": 137.99,
+   "answer_lang": "sv",
+   "answer_text": "Det var den tredje april, ungefär klockan tjugo. Jag minns det tydligt eftersom jag ringde min syster direkt efteråt. Hon kan bekräfta tidpunkten.",
+   "end": 150.52
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 152.02,
+   "orig_lang": "sv",
+   "orig_text": "Den rättsliga grunden finns främst i SkL, RB. Det betyder att vi måste pröva omständigheterna noggrant och att beslutet ska motiveras skriftligt.",
+   "answer_start": 173.61,
+   "answer_lang": "ar",
+   "answer_text": "الأساس القانوني هو بشكل رئيسي في SkL، RB. وهذا يعني أنه يجب علينا مراجعة الوضع بعناية ويجب أن تكون القرارات مكتوبة مع الأسباب.",
+   "end": 187.12
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 188.62,
+   "orig_lang": "ar",
+   "orig_text": "أنا قلق بشأن العواقب. هل سيؤثر ذلك على وظيفتي أو مسكني أو تصريح إقامتي؟ لم يسبق لي أن واجهت هذا الوضع.",
+   "answer_start": 207.88,
+   "answer_lang": "sv",
+   "answer_text": "Jag är orolig för konsekvenserna. Kan det här påverka mitt arbete, min bostad eller mitt uppehållstillstånd? Jag har aldrig varit i en sådan här situation förut.",
+   "end": 221.62
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 223.12,
+   "orig_lang": "sv",
+   "orig_text": "Jag förstår oron. Nästa steg är att tingsrätten går igenom underlaget, hör berörda personer och därefter fattar beslut eller lämnar ärendet vidare. Du kommer att få besked skriftligt.",
+   "answer_start": 250.75,
+   "answer_lang": "ar",
+   "answer_text": "أنا أفهم مخاوفك. والخطوة التالية هي أن تقوم محكمة المقاطعة بمراجعة المواد والاستماع إلى المعنيين ثم اتخاذ قرار أو نقل القضية. سيتم إخطارك كتابيًا.",
+   "end": 266.08
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 267.58,
+   "orig_lang": "ar",
+   "orig_text": "كم أحتاج أن أدفع؟ وسمعت أن المبلغ كان اثني عشر ألف كرونة، لكن لا أعلم إن كان لي أم للطرف الآخر.",
+   "answer_start": 284.08,
+   "answer_lang": "sv",
+   "answer_text": "Vad kostar det för mig? Jag har hört belopp som tolv tusen kronor, men jag vet inte om det gäller mig eller motparten.",
+   "end": 293.0
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 294.5,
+   "orig_lang": "sv",
+   "orig_text": "Kostnaden beror på ärendets utgång och på reglerna om avgifter och ersättning. I vissa fall kan rättshjälp, försäkring eller staten stå för kostnaden. Vi kontrollerar det innan något krav skickas till dig.",
+   "answer_start": 323.76,
+   "answer_lang": "ar",
+   "answer_text": "وتعتمد الرسوم على نتيجة القضية والقواعد المتعلقة بالرسوم والتعويضات. في بعض الحالات، قد تغطي المساعدة القانونية أو التأمين أو الدولة التكاليف. سوف نقوم بالتحقق من أي طلب دفع قبل إرساله إليك.",
+   "end": 342.6
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 344.1,
+   "orig_lang": "ar",
+   "orig_text": "أحضرت مذكرة طبيبي، وقسائم الدفع والإيصالات. فهل هذه كافية، أم أنك تحتاج أيضًا إلى أصول وترجمات؟",
+   "answer_start": 361.87,
+   "answer_lang": "sv",
+   "answer_text": "Jag har tagit med läkarintyg, lönespecifikationer och kvitton. Räcker det, eller behöver ni original och översättningar också?",
+   "end": 372.74
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 374.24,
+   "orig_lang": "sv",
+   "orig_text": "Det är bra underlag. Lämna kopior i dag och behåll originalen tills vi ber om dem. Handlingar på andra språk ska som regel översättas, och översättningen ska vara korrekt och fullständig.",
+   "answer_start": 401.55,
+   "answer_lang": "ar",
+   "answer_text": "المواد جيدة. أرسل النسخة اليوم واحتفظ بالأصل حتى نطلبه. غالبًا ما تتطلب المستندات المكتوبة باللغات الأخرى ترجمة، ويجب أن تكون الترجمة دقيقة وكاملة.",
+   "end": 417.05
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 418.55,
+   "orig_lang": "ar",
+   "orig_text": "وهذا يؤثر على الأسرة بأكملها. لاحظ أطفالي أنني متوتر وأنني أواجه صعوبة في التركيز في العمل.",
+   "answer_start": 433.79,
+   "answer_lang": "sv",
+   "answer_text": "Det här påverkar hela familjen. Barnen märker att jag är stressad, och jag har svårt att koncentrera mig på jobbet.",
+   "end": 442.84
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 444.34,
+   "orig_lang": "sv",
+   "orig_text": "När det gäller utgången: skadestånd kan omfatta sveda och värk, kränkning, inkomstförlust och kostnader. Inget är avgjort i förväg, och bedömningen bygger på bevisningen och de uppgifter som kommer fram.",
+   "answer_start": 472.3,
+   "answer_lang": "ar",
+   "answer_text": "وفيما يتعلق بالنتيجة: قد يشمل التعويض الألم والمعاناة والاعتداء المهين وفقدان الدخل والنفقات. لا يوجد شيء محدد مسبقًا وتستند التقييمات إلى الأدلة والمعلومات المقدمة.",
+   "end": 488.02
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 489.52,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني الاستئناف إذا لم أكن راضيًا عن القرار؟ كيف أفعل هذا وإلى متى؟",
+   "answer_start": 501.72,
+   "answer_lang": "sv",
+   "answer_text": "Om jag inte är nöjd med beslutet, kan jag överklaga då? Hur gör jag och hur lång tid har jag på mig?",
+   "end": 510.31
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 511.81,
+   "orig_lang": "sv",
+   "orig_text": "I de flesta fall kan beslutet överklagas inom tre veckor från den dag du fick del av det. Överklagandet ska vara skriftligt, ange vilket beslut det gäller och varför du anser att det är fel. Anvisningar följer med beslutet.",
+   "answer_start": 542.77,
+   "answer_lang": "ar",
+   "answer_text": "في معظم الحالات، يمكنك الاستئناف خلال ثلاثة أسابيع من تاريخ استلام القرار. يجب أن يكون الاستئناف كتابيًا، مع ذكر القرار الذي تم اتخاذه ولماذا تعتقد أنه كان خاطئًا. سيكون خطاب القرار مصحوبًا بالتعليمات.",
+   "end": 562.62
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 564.12,
+   "orig_lang": "ar",
+   "orig_text": "لذلك اسمحوا لي أن ألخص ما يلي: لقد قدمت مذكرة الطبيب وكعب الراتب والإيصالات اليوم وأنتظر إشعارًا كتابيًا وسأتصل بك إذا كانت هناك أي تغييرات. هل هذا صحيح؟",
+   "answer_start": 588.2,
+   "answer_lang": "sv",
+   "answer_text": "Då sammanfattar jag: jag lämnar läkarintyg, lönespecifikationer och kvitton i dag, väntar på skriftligt besked och kontaktar er om något ändras. Stämmer det?",
+   "end": 600.74
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 602.24,
+   "orig_lang": "sv",
+   "orig_text": "Det stämmer. Nästa kontakt sker senast den tredje april, eller tidigare om något viktigt händer. Ring tingsrätten om du får nya handlingar eller om din adress ändras. Tack för i dag.",
+   "answer_start": 631.51,
+   "answer_lang": "ar",
+   "answer_text": "هذا صحيح. سيتم الاتصال التالي في ثلاثة أبريل على أبعد تقدير، أو قبل ذلك إذا كانت هناك ظروف مهمة. إذا تلقيت مستندات جديدة أو قمت بتغيير عنوانك، فيرجى الاتصال بالمحكمة المحلية. شكرا لزيارتكم اليوم.",
+   "end": 652.19
+  }
+ ],
+ "duration": 654.46
+}

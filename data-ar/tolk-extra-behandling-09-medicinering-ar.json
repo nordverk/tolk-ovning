@@ -1,0 +1,325 @@
+{
+ "title": "药物治疗依从性谈话 (Medicinering och följsamhet)",
+ "lang": "ar",
+ "stem": "tolk-extra-behandling-09-medicinering",
+ "domain": "social",
+ "group": "vaxjo-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "I dag följer vi upp din medicinering mot alkoholberoende. Du har tagit naltrexon i fyra veckor, hur har det fungerat?",
+   "ar": "نتابع اليوم أدويتك لعلاج إدمان الكحول. كنت تتناول النالتريكسون لمدة أربعة أسابيع. كيف هو التأثير؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Sugen är mindre, faktiskt. Men ibland glömmer jag tabletten på morgonen när jag har bråttom.",
+   "ar": "لقد انخفض الإدمان على الكحول. لكن في بعض الأحيان، أثناء اندفاع الصباح، أنسى تناول دوائي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Följsamhet är avgörande för effekten. En dosett eller påminnelse i mobilen klockan åtta varje morgon kan hjälpa.",
+   "ar": "الامتثال أمر بالغ الأهمية للفعالية. يمكن أن يساعدك صندوق الأقراص أو التذكير على هاتفك كل صباح في الساعة ثمانية صباحًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag fick illamående första veckan och huvudvärk. Nu är det bättre, men jag undrar om levern tar skada.",
+   "ar": "في الأسبوع الأول شعرت بالغثيان والصداع. إنه أفضل الآن، لكني قلق بشأن تلف الكبد."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi kontrollerar levervärdena med blodprov var fjärde vecka. Dina senaste värden hade förbättrats sedan du minskade drickandet.",
+   "ar": "نقوم بسحب الدم كل أربعة أسابيع لفحص وظائف الكبد. لقد تحسنت مؤشراتك مؤخرًا منذ أن خفضت شربك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag dricker ändå, med medicinen i kroppen? Blir jag sjuk?",
+   "ar": "ماذا يحدث إذا شربت الكحول أثناء تناول الدواء؟ هل سأمرض؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Naltrexon blockerar belöningseffekten, så alkoholen ger mindre rus. Det är inte farligt på samma sätt som antabus, men målet är fortfarande nykterhet.",
+   "ar": "يمنع النالتريكسون تأثيرات المكافأة، وبالتالي تقل متعة تناول الكحول. انها ليست خطيرة مثل ديسفلفرام، ولكن الهدف لا يزال هو التوقف عن الشرب."
+  },
+  {
+   "speaker": "client",
+   "sv": "Antabus provade jag för fem år sedan. Jag drack ändå och blev jättesjuk, det var hemskt.",
+   "ar": "لقد حاولت ديسفلفرام منذ خمس سنوات. لقد شربته على أي حال ومرضت حقًا، كان الأمر فظيعًا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Därför valde läkaren naltrexon den här gången. Alternativet akamprosat tas tre gånger dagligen, vilket kräver mer planering.",
+   "ar": "لذلك اختار الطبيب هذه المرة النالتريكسون. يتم تناول الدواء البديل، أكامبروسيت، ثلاث مرات في اليوم ويتطلب المزيد من التخطيط."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag tar också blodtrycksmedicin och något för sömnen. Kan de krocka med varandra?",
+   "ar": "كما أنني أتناول أدوية خافضة للضغط وأدوية تساعد على النوم. هل سيتعارضون مع بعضهم البعض؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Apotekaren gör en läkemedelsgenomgång nästa tisdag. Ta med alla förpackningar, även receptfria preparat och naturmedel.",
+   "ar": "سيقوم الصيدلي بمراجعة الدواء يوم الثلاثاء القادم. يرجى إحضار جميع علب الأدوية الخاصة بك، بما في ذلك الأدوية التي لا تستلزم وصفة طبية والمستحضرات الطبيعية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ibland tänker jag att jag klarar mig utan medicin nu när det går bra. Kan jag sluta?",
+   "ar": "أعتقد أحيانًا أنه بعد أن تحسنت الأمور الآن، يمكنني الاستغناء عن الأدوية. هل يمكنني التوقف عن تناول الدواء؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Behandlingen rekommenderas i minst sex månader. Att sluta för tidigt ökar återfallsrisken, så diskutera alltid med läkaren först.",
+   "ar": "يوصى بالعلاج لمدة ستة أشهر على الأقل. قد يؤدي إيقاف الدواء مبكرًا إلى زيادة خطر الانتكاس، لذا تأكد من التحدث مع طبيبك أولاً."
+  },
+  {
+   "speaker": "client",
+   "sv": "Receptet går ut snart. Hur förnyar jag det, och vad kostar medicinen per månad?",
+   "ar": "الوصفة الطبية على وشك الانتهاء. كيف يمكنني تجديد الوصفة الطبية الخاصة بي؟ كم تكلفة الدواء شهريا؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Läkaren förnyar receptet vid besöket den artonde februari. Kostnaden ingår i högkostnadsskyddet, så du betalar högst tolvhundra kronor per år.",
+   "ar": "سيقوم الطبيب بإعادة صرف الوصفة الطبية خلال الاستشارة في ثمانية عشر فبراير. تتم تغطية الرسوم بحماية الرسوم المرتفعة، وتدفع ما يصل إلى ألف ومائتي كرونة سنويًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det är bra. Jag vill fortsätta, för första gången på länge känns det som att jag har kontroll.",
+   "ar": "جيد جدًا. كنت أرغب في الاستمرار وشعرت بالسيطرة لأول مرة منذ وقت طويل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi bokar nästa uppföljning om fyra veckor, med blodprov dagen före klockan åtta trettio, fastande.",
+   "ar": "حددنا موعدًا لزيارة المتابعة التالية بعد أربعة أسابيع، وتم سحب الدم على معدة فارغة في الساعة ثمانية وثلاثون صباحًا في اليوم السابق."
+  },
+  {
+   "speaker": "client",
+   "sv": "Fastande, okej. Jag skriver in det i kalendern direkt så jag inte glömmer.",
+   "ar": "على معدة فارغة، حسنا. سأضعه في التقويم الخاص بي على الفور حتى لا أنساه."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I dag följer vi upp din medicinering mot alkoholberoende. Du har tagit naltrexon i fyra veckor, hur har det fungerat?",
+   "answer_start": 18.39,
+   "answer_lang": "ar",
+   "answer_text": "نتابع اليوم أدويتك لعلاج إدمان الكحول. كنت تتناول النالتريكسون لمدة أربعة أسابيع. كيف هو التأثير؟",
+   "end": 29.5
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 31.0,
+   "orig_lang": "ar",
+   "orig_text": "لقد انخفض الإدمان على الكحول. لكن في بعض الأحيان، أثناء اندفاع الصباح، أنسى تناول دوائي.",
+   "answer_start": 47.32,
+   "answer_lang": "sv",
+   "answer_text": "Sugen är mindre, faktiskt. Men ibland glömmer jag tabletten på morgonen när jag har bråttom.",
+   "end": 55.94
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 57.44,
+   "orig_lang": "sv",
+   "orig_text": "Följsamhet är avgörande för effekten. En dosett eller påminnelse i mobilen klockan åtta varje morgon kan hjälpa.",
+   "answer_start": 75.33,
+   "answer_lang": "ar",
+   "answer_text": "الامتثال أمر بالغ الأهمية للفعالية. يمكن أن يساعدك صندوق الأقراص أو التذكير على هاتفك كل صباح في الساعة ثمانية صباحًا.",
+   "end": 87.16
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 88.66,
+   "orig_lang": "ar",
+   "orig_text": "في الأسبوع الأول شعرت بالغثيان والصداع. إنه أفضل الآن، لكني قلق بشأن تلف الكبد.",
+   "answer_start": 103.57,
+   "answer_lang": "sv",
+   "answer_text": "Jag fick illamående första veckan och huvudvärk. Nu är det bättre, men jag undrar om levern tar skada.",
+   "end": 112.64
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 114.14,
+   "orig_lang": "sv",
+   "orig_text": "Vi kontrollerar levervärdena med blodprov var fjärde vecka. Dina senaste värden hade förbättrats sedan du minskade drickandet.",
+   "answer_start": 132.93,
+   "answer_lang": "ar",
+   "answer_text": "نقوم بسحب الدم كل أربعة أسابيع لفحص وظائف الكبد. لقد تحسنت مؤشراتك مؤخرًا منذ أن خفضت شربك.",
+   "end": 142.91
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 144.41,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يحدث إذا شربت الكحول أثناء تناول الدواء؟ هل سأمرض؟",
+   "answer_start": 155.67,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag dricker ändå, med medicinen i kroppen? Blir jag sjuk?",
+   "end": 162.68
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 164.18,
+   "orig_lang": "sv",
+   "orig_text": "Naltrexon blockerar belöningseffekten, så alkoholen ger mindre rus. Det är inte farligt på samma sätt som antabus, men målet är fortfarande nykterhet.",
+   "answer_start": 186.61,
+   "answer_lang": "ar",
+   "answer_text": "يمنع النالتريكسون تأثيرات المكافأة، وبالتالي تقل متعة تناول الكحول. انها ليست خطيرة مثل ديسفلفرام، ولكن الهدف لا يزال هو التوقف عن الشرب.",
+   "end": 200.61
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 202.11,
+   "orig_lang": "ar",
+   "orig_text": "لقد حاولت ديسفلفرام منذ خمس سنوات. لقد شربته على أي حال ومرضت حقًا، كان الأمر فظيعًا.",
+   "answer_start": 217.3,
+   "answer_lang": "sv",
+   "answer_text": "Antabus provade jag för fem år sedan. Jag drack ändå och blev jättesjuk, det var hemskt.",
+   "end": 225.84
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 227.34,
+   "orig_lang": "sv",
+   "orig_text": "Därför valde läkaren naltrexon den här gången. Alternativet akamprosat tas tre gånger dagligen, vilket kräver mer planering.",
+   "answer_start": 247.4,
+   "answer_lang": "ar",
+   "answer_text": "لذلك اختار الطبيب هذه المرة النالتريكسون. يتم تناول الدواء البديل، أكامبروسيت، ثلاث مرات في اليوم ويتطلب المزيد من التخطيط.",
+   "end": 259.71
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 261.21,
+   "orig_lang": "ar",
+   "orig_text": "كما أنني أتناول أدوية خافضة للضغط وأدوية تساعد على النوم. هل سيتعارضون مع بعضهم البعض؟",
+   "answer_start": 275.98,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar också blodtrycksmedicin och något för sömnen. Kan de krocka med varandra?",
+   "end": 283.37
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 284.87,
+   "orig_lang": "sv",
+   "orig_text": "Apotekaren gör en läkemedelsgenomgång nästa tisdag. Ta med alla förpackningar, även receptfria preparat och naturmedel.",
+   "answer_start": 303.61,
+   "answer_lang": "ar",
+   "answer_text": "سيقوم الصيدلي بمراجعة الدواء يوم الثلاثاء القادم. يرجى إحضار جميع علب الأدوية الخاصة بك، بما في ذلك الأدوية التي لا تستلزم وصفة طبية والمستحضرات الطبيعية.",
+   "end": 318.61
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 320.11,
+   "orig_lang": "ar",
+   "orig_text": "أعتقد أحيانًا أنه بعد أن تحسنت الأمور الآن، يمكنني الاستغناء عن الأدوية. هل يمكنني التوقف عن تناول الدواء؟",
+   "answer_start": 337.22,
+   "answer_lang": "sv",
+   "answer_text": "Ibland tänker jag att jag klarar mig utan medicin nu när det går bra. Kan jag sluta?",
+   "end": 344.47
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 345.97,
+   "orig_lang": "sv",
+   "orig_text": "Behandlingen rekommenderas i minst sex månader. Att sluta för tidigt ökar återfallsrisken, så diskutera alltid med läkaren först.",
+   "answer_start": 366.06,
+   "answer_lang": "ar",
+   "answer_text": "يوصى بالعلاج لمدة ستة أشهر على الأقل. قد يؤدي إيقاف الدواء مبكرًا إلى زيادة خطر الانتكاس، لذا تأكد من التحدث مع طبيبك أولاً.",
+   "end": 378.86
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 380.36,
+   "orig_lang": "ar",
+   "orig_text": "الوصفة الطبية على وشك الانتهاء. كيف يمكنني تجديد الوصفة الطبية الخاصة بي؟ كم تكلفة الدواء شهريا؟",
+   "answer_start": 398.64,
+   "answer_lang": "sv",
+   "answer_text": "Receptet går ut snart. Hur förnyar jag det, och vad kostar medicinen per månad?",
+   "end": 406.27
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 407.77,
+   "orig_lang": "sv",
+   "orig_text": "Läkaren förnyar receptet vid besöket den artonde februari. Kostnaden ingår i högkostnadsskyddet, så du betalar högst tolvhundra kronor per år.",
+   "answer_start": 429.37,
+   "answer_lang": "ar",
+   "answer_text": "سيقوم الطبيب بإعادة صرف الوصفة الطبية خلال الاستشارة في ثمانية عشر فبراير. تتم تغطية الرسوم بحماية الرسوم المرتفعة، وتدفع ما يصل إلى ألف ومائتي كرونة سنويًا.",
+   "end": 444.87
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 446.37,
+   "orig_lang": "ar",
+   "orig_text": "جيد جدًا. كنت أرغب في الاستمرار وشعرت بالسيطرة لأول مرة منذ وقت طويل.",
+   "answer_start": 459.6,
+   "answer_lang": "sv",
+   "answer_text": "Det är bra. Jag vill fortsätta, för första gången på länge känns det som att jag har kontroll.",
+   "end": 466.78
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 468.28,
+   "orig_lang": "sv",
+   "orig_text": "Vi bokar nästa uppföljning om fyra veckor, med blodprov dagen före klockan åtta trettio, fastande.",
+   "answer_start": 482.66,
+   "answer_lang": "ar",
+   "answer_text": "حددنا موعدًا لزيارة المتابعة التالية بعد أربعة أسابيع، وتم سحب الدم على معدة فارغة في الساعة ثمانية وثلاثون صباحًا في اليوم السابق.",
+   "end": 494.44
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 495.94,
+   "orig_lang": "ar",
+   "orig_text": "على معدة فارغة، حسنا. سأضعه في التقويم الخاص بي على الفور حتى لا أنساه.",
+   "answer_start": 509.49,
+   "answer_lang": "sv",
+   "answer_text": "Fastande, okej. Jag skriver in det i kalendern direkt så jag inte glömmer.",
+   "end": 516.73
+  }
+ ],
+ "duration": 519.08
+}

@@ -1,0 +1,308 @@
+{
+ "title": "住房08 住房补贴申请",
+ "lang": "ar",
+ "stem": "tolk-extra-boende-08-bostadsbidrag",
+ "domain": "social",
+ "group": "vaxjo-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du vill ansöka om bostadsbidrag hos Försäkringskassan. Bidraget beror på inkomst, hyra, bostadens storlek och om du har barn hemma. Berätta om din situation.",
+   "ar": "تريد التقدم بطلب للحصول على إعانة الإسكان من إدارة الضمان الاجتماعي. تعتمد الإعانات على الدخل والإيجار ومساحة المعيشة وما إذا كان هناك أطفال في المنزل. أخبرنا عن حالتك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är ensamstående med två barn, fem och åtta år. Vi bor i en trea med hyra åtta tusen fyra hundra kronor. Jag jobbar deltid i hemtjänsten.",
+   "ar": "أنا والد وحيد مع طفلين، عمرهما خمسة وثمانية أعوام. نحن نعيش في شقة مكونة من ثلاث غرف نوم ويبلغ الإيجار ثمانية ألفًا وأربعمائة كرونة. أعمل بدوام جزئي في الرعاية المنزلية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då kan du ha rätt till bostadsbidrag som barnfamilj. Vilken är din beräknade årsinkomst före skatt i år?",
+   "ar": "إذن قد تكون مؤهلاً للحصول على إعانات الإسكان كعائلة لديها أطفال. ما هو دخلك السنوي المقدر قبل الضريبة هذا العام؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Ungefär tvåhundraåttio tusen kronor, plus underhållsstöd på tusenfemhundra per barn och månad.",
+   "ar": "ما يقرب من مائتان وثمانون ألف كرونة، بالإضافة إلى بدل صيانة شهري قدره ألف وخمسمائة كرونة لكل طفل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Underhållsstöd räknas inte som inkomst i bostadsbidraget, men lön, sjukpenning och föräldrapenning gör det. Det är viktigt att anmäla ändrad inkomst direkt, annars kan du bli återbetalningsskyldig.",
+   "ar": "لا يتم احتساب بدل الإعالة ضمن دخل بدل السكن، ولكن الأجور وبدل الإجازة المرضية وبدل رعاية الأطفال يتم احتسابه. ويجب الإبلاغ عن التغيرات في الدخل على الفور، وإلا فقد يتم رد الدعم المدفوع بالزيادة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Förra året fick jag betala tillbaka sex tusen kronor för att jag jobbade extra på sommaren. Det var tufft.",
+   "ar": "في العام الماضي، عدت ستة آلاف كرونة لأنني عملت لساعات إضافية في الصيف. إنه صعب."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, det kallas slutlig avstämning och sker året efter. Ett tips är att ange inkomsten lite högre än du tror, så minskar risken för återkrav.",
+   "ar": "نعم، وهذا ما يسمى بالفحص النهائي ويتم في العام التالي. أحد الاقتراحات هو الإبلاغ عن إيرادات أعلى قليلاً من المتوقع لتقليل مخاطر عمليات الاسترداد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur mycket kan jag få ungefär? Hyran höjdes med fyra procent i januari.",
+   "ar": "ما هو المبلغ الذي يمكنني الحصول عليه تقريبًا؟ وزادت الإيجارات أربعة بالمئة في يناير."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Med dina uppgifter kan bidraget bli runt två tusen trehundra kronor i månaden, men Försäkringskassan räknar exakt utifrån hyresavin och bostadsytan på sjuttiofyra kvadratmeter.",
+   "ar": "وبحسب بياناتك فإن الدعم يقارب ألفان وثلاثمائة كرون شهريا، لكن مكتب التأمينات الاجتماعية سيحسبها بدقة بناء على فاتورة الإيجار والمساحة أربعة وسبعون مترا مربعا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Behöver jag skicka in hyreskontraktet? Jag har det bara på papper hemma.",
+   "ar": "هل أحتاج إلى تقديم عقد الإيجار؟ ليس لدي سوى النسخة المطبوعة في المنزل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du ansöker enklast på Mina sidor med bank-id och laddar upp hyresavin. Kontraktet behövs bara om de begär komplettering. Beslutet brukar komma inom sex till åtta veckor.",
+   "ar": "أسهل شيء هو التقدم بطلب للحصول على قسيمة الإيجار وتحميلها باستخدام بطاقة الهوية الإلكترونية الخاصة بك على \"صفحتي\". العقد مطلوب فقط إذا طلبوا ملحقًا. وعادة ما يتم اتخاذ القرارات في غضون ستة إلى ثمانية أسابيع."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har inget bank-id, min telefon är för gammal. Kan jag ansöka på papper?",
+   "ar": "ليس لدي بطاقة هوية إلكترونية وهاتفي قديم جدًا. هل يمكنني التقديم على الورق؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, blanketten heter FK fyratusenåtta och finns på servicekontoret. Vi kan fylla i den tillsammans nu, och du postar den med kopia på hyresavin.",
+   "ar": "نعم، النموذج رقم FK أربعة ألفًا وثمانية متوفر في مكتب الخدمة. يمكننا ملئه معًا الآن ويمكنك إرساله مع نسخة من قسيمة الإيجار."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnen bor hos mig på heltid, deras pappa bor i Norge. Påverkar det bidraget?",
+   "ar": "يعيش الأطفال معي بدوام كامل ووالدهم في النرويج. وهل يؤثر ذلك على الدعم؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Barnen ska vara folkbokförda hos dig, vilket de är. Om ett barn fyller arton eller flyttar hemifrån måste du anmäla det, eftersom bidraget då räknas om.",
+   "ar": "يجب أن يتم تسجيل الأطفال معك، وهم كذلك. إذا بلغ الطفل ثمانية عشر عامًا أو انتقل إلى مكان آخر، فيجب تقديم إقرار حيث سيتم إعادة حساب الدعم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag fyller i blanketten nu. Ska jag skriva inkomsten som tvåhundranittio tusen för säkerhets skull?",
+   "ar": "شكرًا. أنا أقوم بملء النموذج الآن. لكي أكون على الجانب الآمن، هل يمكنني كتابة الدخل على أنه مائتان وتسعون ألفًا؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är klokt. Skriv under, datera och ta en kopia innan du postar. Om beslutet blir fel kan du begära omprövning inom två månader.",
+   "ar": "معقول جدا. قم بالتوقيع والتاريخ وعمل نسخة قبل الإرسال. إذا كان القرار خاطئًا، يمكنك تقديم طلب للمراجعة خلال شهرين."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du vill ansöka om bostadsbidrag hos Försäkringskassan. Bidraget beror på inkomst, hyra, bostadens storlek och om du har barn hemma. Berätta om din situation.",
+   "answer_start": 26.54,
+   "answer_lang": "ar",
+   "answer_text": "تريد التقدم بطلب للحصول على إعانة الإسكان من إدارة الضمان الاجتماعي. تعتمد الإعانات على الدخل والإيجار ومساحة المعيشة وما إذا كان هناك أطفال في المنزل. أخبرنا عن حالتك.",
+   "end": 42.83
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 44.33,
+   "orig_lang": "ar",
+   "orig_text": "أنا والد وحيد مع طفلين، عمرهما خمسة وثمانية أعوام. نحن نعيش في شقة مكونة من ثلاث غرف نوم ويبلغ الإيجار ثمانية ألفًا وأربعمائة كرونة. أعمل بدوام جزئي في الرعاية المنزلية.",
+   "answer_start": 72.07,
+   "answer_lang": "sv",
+   "answer_text": "Jag är ensamstående med två barn, fem och åtta år. Vi bor i en trea med hyra åtta tusen fyra hundra kronor. Jag jobbar deltid i hemtjänsten.",
+   "end": 85.47
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 86.97,
+   "orig_lang": "sv",
+   "orig_text": "Då kan du ha rätt till bostadsbidrag som barnfamilj. Vilken är din beräknade årsinkomst före skatt i år?",
+   "answer_start": 103.73,
+   "answer_lang": "ar",
+   "answer_text": "إذن قد تكون مؤهلاً للحصول على إعانات الإسكان كعائلة لديها أطفال. ما هو دخلك السنوي المقدر قبل الضريبة هذا العام؟",
+   "end": 114.7
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 116.2,
+   "orig_lang": "ar",
+   "orig_text": "ما يقرب من مائتان وثمانون ألف كرونة، بالإضافة إلى بدل صيانة شهري قدره ألف وخمسمائة كرونة لكل طفل.",
+   "answer_start": 131.3,
+   "answer_lang": "sv",
+   "answer_text": "Ungefär tvåhundraåttio tusen kronor, plus underhållsstöd på tusenfemhundra per barn och månad.",
+   "end": 139.16
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 140.66,
+   "orig_lang": "sv",
+   "orig_text": "Underhållsstöd räknas inte som inkomst i bostadsbidraget, men lön, sjukpenning och föräldrapenning gör det. Det är viktigt att anmäla ändrad inkomst direkt, annars kan du bli återbetalningsskyldig.",
+   "answer_start": 167.24,
+   "answer_lang": "ar",
+   "answer_text": "لا يتم احتساب بدل الإعالة ضمن دخل بدل السكن، ولكن الأجور وبدل الإجازة المرضية وبدل رعاية الأطفال يتم احتسابه. ويجب الإبلاغ عن التغيرات في الدخل على الفور، وإلا فقد يتم رد الدعم المدفوع بالزيادة.",
+   "end": 185.5
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 187.0,
+   "orig_lang": "ar",
+   "orig_text": "في العام الماضي، عدت ستة آلاف كرونة لأنني عملت لساعات إضافية في الصيف. إنه صعب.",
+   "answer_start": 202.1,
+   "answer_lang": "sv",
+   "answer_text": "Förra året fick jag betala tillbaka sex tusen kronor för att jag jobbade extra på sommaren. Det var tufft.",
+   "end": 210.53
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 212.03,
+   "orig_lang": "sv",
+   "orig_text": "Ja, det kallas slutlig avstämning och sker året efter. Ett tips är att ange inkomsten lite högre än du tror, så minskar risken för återkrav.",
+   "answer_start": 233.24,
+   "answer_lang": "ar",
+   "answer_text": "نعم، وهذا ما يسمى بالفحص النهائي ويتم في العام التالي. أحد الاقتراحات هو الإبلاغ عن إيرادات أعلى قليلاً من المتوقع لتقليل مخاطر عمليات الاسترداد.",
+   "end": 247.01
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 248.51,
+   "orig_lang": "ar",
+   "orig_text": "ما هو المبلغ الذي يمكنني الحصول عليه تقريبًا؟ وزادت الإيجارات أربعة بالمئة في يناير.",
+   "answer_start": 262.72,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket kan jag få ungefär? Hyran höjdes med fyra procent i januari.",
+   "end": 269.98
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 271.48,
+   "orig_lang": "sv",
+   "orig_text": "Med dina uppgifter kan bidraget bli runt två tusen trehundra kronor i månaden, men Försäkringskassan räknar exakt utifrån hyresavin och bostadsytan på sjuttiofyra kvadratmeter.",
+   "answer_start": 294.55,
+   "answer_lang": "ar",
+   "answer_text": "وبحسب بياناتك فإن الدعم يقارب ألفان وثلاثمائة كرون شهريا، لكن مكتب التأمينات الاجتماعية سيحسبها بدقة بناء على فاتورة الإيجار والمساحة أربعة وسبعون مترا مربعا.",
+   "end": 309.69
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 311.19,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج إلى تقديم عقد الإيجار؟ ليس لدي سوى النسخة المطبوعة في المنزل.",
+   "answer_start": 323.95,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag skicka in hyreskontraktet? Jag har det bara på papper hemma.",
+   "end": 330.6
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 332.1,
+   "orig_lang": "sv",
+   "orig_text": "Du ansöker enklast på Mina sidor med bank-id och laddar upp hyresavin. Kontraktet behövs bara om de begär komplettering. Beslutet brukar komma inom sex till åtta veckor.",
+   "answer_start": 359.03,
+   "answer_lang": "ar",
+   "answer_text": "أسهل شيء هو التقدم بطلب للحصول على قسيمة الإيجار وتحميلها باستخدام بطاقة الهوية الإلكترونية الخاصة بك على \"صفحتي\". العقد مطلوب فقط إذا طلبوا ملحقًا. وعادة ما يتم اتخاذ القرارات في غضون ستة إلى ثمانية أسابيع.",
+   "end": 379.23
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 380.73,
+   "orig_lang": "ar",
+   "orig_text": "ليس لدي بطاقة هوية إلكترونية وهاتفي قديم جدًا. هل يمكنني التقديم على الورق؟",
+   "answer_start": 394.33,
+   "answer_lang": "sv",
+   "answer_text": "Jag har inget bank-id, min telefon är för gammal. Kan jag ansöka på papper?",
+   "end": 401.73
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 403.23,
+   "orig_lang": "sv",
+   "orig_text": "Ja, blanketten heter FK fyratusenåtta och finns på servicekontoret. Vi kan fylla i den tillsammans nu, och du postar den med kopia på hyresavin.",
+   "answer_start": 426.03,
+   "answer_lang": "ar",
+   "answer_text": "نعم، النموذج رقم FK أربعة ألفًا وثمانية متوفر في مكتب الخدمة. يمكننا ملئه معًا الآن ويمكنك إرساله مع نسخة من قسيمة الإيجار.",
+   "end": 438.96
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 440.46,
+   "orig_lang": "ar",
+   "orig_text": "يعيش الأطفال معي بدوام كامل ووالدهم في النرويج. وهل يؤثر ذلك على الدعم؟",
+   "answer_start": 453.31,
+   "answer_lang": "sv",
+   "answer_text": "Barnen bor hos mig på heltid, deras pappa bor i Norge. Påverkar det bidraget?",
+   "end": 461.17
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 462.67,
+   "orig_lang": "sv",
+   "orig_text": "Barnen ska vara folkbokförda hos dig, vilket de är. Om ett barn fyller arton eller flyttar hemifrån måste du anmäla det, eftersom bidraget då räknas om.",
+   "answer_start": 484.05,
+   "answer_lang": "ar",
+   "answer_text": "يجب أن يتم تسجيل الأطفال معك، وهم كذلك. إذا بلغ الطفل ثمانية عشر عامًا أو انتقل إلى مكان آخر، فيجب تقديم إقرار حيث سيتم إعادة حساب الدعم.",
+   "end": 498.57
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 500.07,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. أنا أقوم بملء النموذج الآن. لكي أكون على الجانب الآمن، هل يمكنني كتابة الدخل على أنه مائتان وتسعون ألفًا؟",
+   "answer_start": 520.32,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag fyller i blanketten nu. Ska jag skriva inkomsten som tvåhundranittio tusen för säkerhets skull?",
+   "end": 530.38
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 531.88,
+   "orig_lang": "sv",
+   "orig_text": "Det är klokt. Skriv under, datera och ta en kopia innan du postar. Om beslutet blir fel kan du begära omprövning inom två månader.",
+   "answer_start": 555.25,
+   "answer_lang": "ar",
+   "answer_text": "معقول جدا. قم بالتوقيع والتاريخ وعمل نسخة قبل الإرسال. إذا كان القرار خاطئًا، يمكنك تقديم طلب للمراجعة خلال شهرين.",
+   "end": 568.3
+  }
+ ],
+ "duration": 570.6
+}

@@ -1,0 +1,308 @@
+{
+ "title": "生活救济金申请 försörjningsstöd",
+ "lang": "ar",
+ "stem": "tolk-extra-ekonomi-01-forsorjningsstod",
+ "domain": "social",
+ "group": "vaxjo-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till ekonomiskt bistånd. Du har ansökt om försörjningsstöd för januari. Vi går igenom riksnormen, dina inkomster och vilka underlag som saknas.",
+   "ar": "مرحبا بكم في قسم المساعدات المالية. لقد تقدمت بطلب للحصول على إعانة المعيشة لشهر يناير. دعونا نتحقق من مستويات المعيشة الأساسية في جميع أنحاء البلاد، ودخلك، والمواد المفقودة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack... jag är lite nervös. Jag fick slut på a-kassan i november, och hyran är sju tusen åttahundra kronor. Jag klarar det inte längre.",
+   "ar": "شكرا...أنا متوتر قليلا. سيتم تحصيل مخصصات التأمين ضد البطالة الخاصة بي في شهر نوفمبر، ويبلغ الإيجار سبعة ألفًا وثمانمائة كرونة. أنا فقط لا أستطيع الصمود لفترة أطول."
+  },
+  {
+   "speaker": "soc",
+   "sv": "För en ensamstående vuxen är riksnormen fyra tusen trehundra tio kronor per månad, plus skälig hyra och hemförsäkring. Vi räknar först av alla inkomster.",
+   "ar": "المستوى الأساسي الوطني للمعيشة لشخص بالغ أعزب هو أربعة ألفًا وثلاثمائة وعشرة كرونة سويدية شهريًا، بالإضافة إلى الإيجار المعقول والتأمين على المنزل. نحن نخصم كل الدخل أولا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag fick två tusen kronor av min syster till mat. Räknas det också? Det var bara ett lån, jag ska betala tillbaka.",
+   "ar": "أعطتني أختي ألفي كرونة لشراء الطعام. فهل يعتبر هذا دخلا؟ هذا مجرد قرض، ويجب أن أسدده."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, insättningar på kontot räknas som inkomst om du inte kan visa att det är ett lån med återbetalningsskyldighet. Ta med kontoutdrag för tre månader.",
+   "ar": "نعم، يعتبر الرصيد في الحساب بمثابة دخل، إلا إذا تمكنت من إثبات أنه قرض يجب سداده. يرجى إحضار بياناتك المصرفية للأشهر الثلاثة الماضية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Men jag har också en skuld hos Kronofogden, nästan fyrtio tusen. Tar de pengarna direkt om jag får bistånd?",
+   "ar": "لكن لا يزال لدي دين يقارب أربعون ألف كرونة في المجلس التنفيذي. إذا حصلت على المزايا، فهل سيأخذون المال فقط؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Försörjningsstöd är normalt skyddat från utmätning, eftersom det ska täcka levnadsomkostnader. Däremot måste du stå till arbetsmarknadens förfogande.",
+   "ar": "عادة لا تخضع استحقاقات الكفاف للحجب الإلزامي لأنها تهدف إلى تغطية نفقات المعيشة الأساسية. ومع ذلك، يجب أن تكون متاحًا للعمل في أي وقت."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag söker jobb varje vecka på Arbetsförmedlingen, men... jag har bara fått praktik på ett lager, utan lön.",
+   "ar": "كنت أبحث عن وظيفة في مكتب التوظيف كل أسبوع، لكن... حصلت فقط على تدريب في أحد المستودعات بدون راتب."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Praktiken räknas som aktivitet i din planering. Du ska redovisa sökta jobb, aktivitetsrapport och närvaro senast den tjugofemte varje månad.",
+   "ar": "يتم احتساب التدريب الداخلي على أنه أنشطة في برنامجك. يتعين عليك تقديم سجلات البحث عن وظيفة وتقارير النشاط وإثبات الحضور بحلول اليوم الخامس والعشرين من كل شهر."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag missar en dag för att jag är sjuk, får jag avslag då? Det hände förra månaden, jag hade feber.",
+   "ar": "هل سيتم حرمانى إذا تغيبت يوما بسبب المرض؟ لقد حدث ذلك الشهر الماضي، كنت أعاني من الحمى."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då behövs läkarintyg eller sjukintyg från första dagen. Utan giltig frånvaro kan vi göra en nedsättning av normen eller avslå ansökan.",
+   "ar": "قد يتطلب ذلك مذكرة طبيب أو شهادة إجازة مرضية من اليوم الأول. وبدون سبب وجيه للغياب، يجوز لنا تخفيض المبلغ القياسي أو رفض الطلب."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag förstår. Kan ni betala hyran direkt till hyresvärden? Jag är rädd att jag använder pengarna fel när jag är stressad.",
+   "ar": "أرى. هل يمكنك دفع الإيجار مباشرة إلى المالك؟ أخشى أن أنفق أموالي في المكان الخطأ عندما أشعر بالتوتر."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, vi kan betala hyra och el direkt till leverantören. Det kallas att biståndet utbetalas till tredje part, och det minskar risken för hyresskuld.",
+   "ar": "نعم، يمكننا دفع فواتير الإيجار والكهرباء مباشرة إلى المورد. وهذا ما يسمى مساعدة الدفع من طرف ثالث ويمكن أن يقلل من مخاطر التخلف عن سداد الإيجار."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, det känns tryggare. När får jag beslutet? Maten räcker bara till på fredag.",
+   "ar": "شكرا لك، وهذا يجعلني أشعر براحة أكبر. متى سأتلقى القرار؟ لا يوجد سوى ما يكفي من الطعام حتى يوم الجمعة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Om underlagen är kompletta fattar vi beslut inom tio arbetsdagar. Vid akut nöd kan du ansöka om matpengar för en kortare period.",
+   "ar": "إذا كانت المواد كاملة، فسنتخذ القرار خلال عشرة أيام عمل. إذا كان الوضع عاجلاً، يمكنك التقدم بطلب للحصول على مساعدة غذائية قصيرة الأجل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Då lämnar jag allt i dag. Hyreskontrakt, elräkning och kontoutdrag... jag hoppas jag inte glömt något.",
+   "ar": "ثم سأقوم بتسليم جميع المواد اليوم. عقد الإيجار وفاتورة الكهرباء وبيانات البنك... أتمنى ألا أكون نسيت شيئا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi kontrollerar tillsammans. Du får en skriftlig kompletteringslista, och beslutet kan överklagas till förvaltningsrätten inom tre veckor.",
+   "ar": "دعونا التحقق من ذلك معا. سوف تتلقى قائمة مكتوبة بالمعلومات الإضافية ويمكن استئناف القرار أمام المحكمة الإدارية في غضون ثلاثة أسابيع."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till ekonomiskt bistånd. Du har ansökt om försörjningsstöd för januari. Vi går igenom riksnormen, dina inkomster och vilka underlag som saknas.",
+   "answer_start": 25.13,
+   "answer_lang": "ar",
+   "answer_text": "مرحبا بكم في قسم المساعدات المالية. لقد تقدمت بطلب للحصول على إعانة المعيشة لشهر يناير. دعونا نتحقق من مستويات المعيشة الأساسية في جميع أنحاء البلاد، ودخلك، والمواد المفقودة.",
+   "end": 43.04
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 44.54,
+   "orig_lang": "ar",
+   "orig_text": "شكرا...أنا متوتر قليلا. سيتم تحصيل مخصصات التأمين ضد البطالة الخاصة بي في شهر نوفمبر، ويبلغ الإيجار سبعة ألفًا وثمانمائة كرونة. أنا فقط لا أستطيع الصمود لفترة أطول.",
+   "answer_start": 72.42,
+   "answer_lang": "sv",
+   "answer_text": "Tack... jag är lite nervös. Jag fick slut på a-kassan i november, och hyran är sju tusen åttahundra kronor. Jag klarar det inte längre.",
+   "end": 84.81
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 86.31,
+   "orig_lang": "sv",
+   "orig_text": "För en ensamstående vuxen är riksnormen fyra tusen trehundra tio kronor per månad, plus skälig hyra och hemförsäkring. Vi räknar först av alla inkomster.",
+   "answer_start": 108.92,
+   "answer_lang": "ar",
+   "answer_text": "المستوى الأساسي الوطني للمعيشة لشخص بالغ أعزب هو أربعة ألفًا وثلاثمائة وعشرة كرونة سويدية شهريًا، بالإضافة إلى الإيجار المعقول والتأمين على المنزل. نحن نخصم كل الدخل أولا.",
+   "end": 125.67
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 127.17,
+   "orig_lang": "ar",
+   "orig_text": "أعطتني أختي ألفي كرونة لشراء الطعام. فهل يعتبر هذا دخلا؟ هذا مجرد قرض، ويجب أن أسدده.",
+   "answer_start": 145.17,
+   "answer_lang": "sv",
+   "answer_text": "Jag fick två tusen kronor av min syster till mat. Räknas det också? Det var bara ett lån, jag ska betala tillbaka.",
+   "end": 155.97
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 157.47,
+   "orig_lang": "sv",
+   "orig_text": "Ja, insättningar på kontot räknas som inkomst om du inte kan visa att det är ett lån med återbetalningsskyldighet. Ta med kontoutdrag för tre månader.",
+   "answer_start": 179.53,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يعتبر الرصيد في الحساب بمثابة دخل، إلا إذا تمكنت من إثبات أنه قرض يجب سداده. يرجى إحضار بياناتك المصرفية للأشهر الثلاثة الماضية.",
+   "end": 193.16
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 194.66,
+   "orig_lang": "ar",
+   "orig_text": "لكن لا يزال لدي دين يقارب أربعون ألف كرونة في المجلس التنفيذي. إذا حصلت على المزايا، فهل سيأخذون المال فقط؟",
+   "answer_start": 213.5,
+   "answer_lang": "sv",
+   "answer_text": "Men jag har också en skuld hos Kronofogden, nästan fyrtio tusen. Tar de pengarna direkt om jag får bistånd?",
+   "end": 222.46
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 223.96,
+   "orig_lang": "sv",
+   "orig_text": "Försörjningsstöd är normalt skyddat från utmätning, eftersom det ska täcka levnadsomkostnader. Däremot måste du stå till arbetsmarknadens förfogande.",
+   "answer_start": 245.56,
+   "answer_lang": "ar",
+   "answer_text": "عادة لا تخضع استحقاقات الكفاف للحجب الإلزامي لأنها تهدف إلى تغطية نفقات المعيشة الأساسية. ومع ذلك، يجب أن تكون متاحًا للعمل في أي وقت.",
+   "end": 259.21
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 260.71,
+   "orig_lang": "ar",
+   "orig_text": "كنت أبحث عن وظيفة في مكتب التوظيف كل أسبوع، لكن... حصلت فقط على تدريب في أحد المستودعات بدون راتب.",
+   "answer_start": 278.2,
+   "answer_lang": "sv",
+   "answer_text": "Jag söker jobb varje vecka på Arbetsförmedlingen, men... jag har bara fått praktik på ett lager, utan lön.",
+   "end": 285.66
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 287.16,
+   "orig_lang": "sv",
+   "orig_text": "Praktiken räknas som aktivitet i din planering. Du ska redovisa sökta jobb, aktivitetsrapport och närvaro senast den tjugofemte varje månad.",
+   "answer_start": 308.62,
+   "answer_lang": "ar",
+   "answer_text": "يتم احتساب التدريب الداخلي على أنه أنشطة في برنامجك. يتعين عليك تقديم سجلات البحث عن وظيفة وتقارير النشاط وإثبات الحضور بحلول اليوم الخامس والعشرين من كل شهر.",
+   "end": 323.48
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 324.98,
+   "orig_lang": "ar",
+   "orig_text": "هل سيتم حرمانى إذا تغيبت يوما بسبب المرض؟ لقد حدث ذلك الشهر الماضي، كنت أعاني من الحمى.",
+   "answer_start": 340.64,
+   "answer_lang": "sv",
+   "answer_text": "Om jag missar en dag för att jag är sjuk, får jag avslag då? Det hände förra månaden, jag hade feber.",
+   "end": 348.83
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 350.33,
+   "orig_lang": "sv",
+   "orig_text": "Då behövs läkarintyg eller sjukintyg från första dagen. Utan giltig frånvaro kan vi göra en nedsättning av normen eller avslå ansökan.",
+   "answer_start": 370.79,
+   "answer_lang": "ar",
+   "answer_text": "قد يتطلب ذلك مذكرة طبيب أو شهادة إجازة مرضية من اليوم الأول. وبدون سبب وجيه للغياب، يجوز لنا تخفيض المبلغ القياسي أو رفض الطلب.",
+   "end": 384.4
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 385.9,
+   "orig_lang": "ar",
+   "orig_text": "أرى. هل يمكنك دفع الإيجار مباشرة إلى المالك؟ أخشى أن أنفق أموالي في المكان الخطأ عندما أشعر بالتوتر.",
+   "answer_start": 404.51,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår. Kan ni betala hyran direkt till hyresvärden? Jag är rädd att jag använder pengarna fel när jag är stressad.",
+   "end": 415.24
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 416.74,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vi kan betala hyra och el direkt till leverantören. Det kallas att biståndet utbetalas till tredje part, och det minskar risken för hyresskuld.",
+   "answer_start": 438.47,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يمكننا دفع فواتير الإيجار والكهرباء مباشرة إلى المورد. وهذا ما يسمى مساعدة الدفع من طرف ثالث ويمكن أن يقلل من مخاطر التخلف عن سداد الإيجار.",
+   "end": 452.92
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 454.42,
+   "orig_lang": "ar",
+   "orig_text": "شكرا لك، وهذا يجعلني أشعر براحة أكبر. متى سأتلقى القرار؟ لا يوجد سوى ما يكفي من الطعام حتى يوم الجمعة.",
+   "answer_start": 474.06,
+   "answer_lang": "sv",
+   "answer_text": "Tack, det känns tryggare. När får jag beslutet? Maten räcker bara till på fredag.",
+   "end": 483.02
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 484.52,
+   "orig_lang": "sv",
+   "orig_text": "Om underlagen är kompletta fattar vi beslut inom tio arbetsdagar. Vid akut nöd kan du ansöka om matpengar för en kortare period.",
+   "answer_start": 504.6,
+   "answer_lang": "ar",
+   "answer_text": "إذا كانت المواد كاملة، فسنتخذ القرار خلال عشرة أيام عمل. إذا كان الوضع عاجلاً، يمكنك التقدم بطلب للحصول على مساعدة غذائية قصيرة الأجل.",
+   "end": 518.79
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 520.29,
+   "orig_lang": "ar",
+   "orig_text": "ثم سأقوم بتسليم جميع المواد اليوم. عقد الإيجار وفاتورة الكهرباء وبيانات البنك... أتمنى ألا أكون نسيت شيئا.",
+   "answer_start": 539.98,
+   "answer_lang": "sv",
+   "answer_text": "Då lämnar jag allt i dag. Hyreskontrakt, elräkning och kontoutdrag... jag hoppas jag inte glömt något.",
+   "end": 548.5
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 550.0,
+   "orig_lang": "sv",
+   "orig_text": "Vi kontrollerar tillsammans. Du får en skriftlig kompletteringslista, och beslutet kan överklagas till förvaltningsrätten inom tre veckor.",
+   "answer_start": 570.75,
+   "answer_lang": "ar",
+   "answer_text": "دعونا التحقق من ذلك معا. سوف تتلقى قائمة مكتوبة بالمعلومات الإضافية ويمكن استئناف القرار أمام المحكمة الإدارية في غضون ثلاثة أسابيع.",
+   "end": 583.81
+  }
+ ],
+ "duration": 586.08
+}

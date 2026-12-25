@@ -1,0 +1,325 @@
+{
+ "title": "心理治疗转介 (Remiss till psykoterapi)",
+ "lang": "ar",
+ "stem": "tolk-extra-behandling-03-psykoterapi",
+ "domain": "social",
+ "group": "vaxjo-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Utredningen visar att du har symtom på depression och ångest utöver missbruket. Därför vill vi remittera dig till psykoterapi inom psykiatrin.",
+   "ar": "يكشف التقييم أنه بالإضافة إلى مشكلات الإدمان، فإن لديك أيضًا أعراض الاكتئاب والقلق. ولذلك نود تحويلك إلى طبيب نفسي للعلاج النفسي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Psykoterapi... betyder det att jag är psykiskt sjuk? Jag vill inte ha någon stämpel.",
+   "ar": "العلاج النفسي.. هل هذا يعني أنني مصاب بمرض نفسي؟ لا أريد أن يتم تصنيفي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det handlar om att få verktyg för att hantera tankar och känslor. Kognitiv beteendeterapi, KBT, har god evidens vid både ångest och beroende.",
+   "ar": "يتعلق الأمر باكتساب الأدوات اللازمة للتعامل مع أفكارك وعواطفك. العلاج السلوكي المعرفي، المعروف أيضًا باسم KBT، له نتائج ممتازة قائمة على الأدلة لكل من القلق والإدمان."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har provat samtal förut, men jag slutade efter tre gånger. Det kändes som att prata i tomma luften.",
+   "ar": "لقد حاولت العلاج بالكلام من قبل ولكني توقفت بعد ثلاث مرات. يبدو الأمر وكأنك تتحدث إلى الهواء الرقيق."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Den här gången samordnar vi insatserna. Terapeuten och jag har gemensamma uppföljningar, så att missbruksbehandlingen och terapin hänger ihop.",
+   "ar": "هذه المرة سوف نقوم بتنسيق التدخلات. سنتابع أنا والطبيب المعالج معًا لسد الفجوة بين علاج الإدمان والعلاج النفسي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång väntetid är det? Jag mår sämre nu på vintern, allt känns mörkt.",
+   "ar": "كم من الوقت عليك الانتظار؟ حالتي أسوأ في الشتاء الآن، كل شيء يبدو رماديًا جدًا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Väntetiden är ungefär sex till åtta veckor. Under tiden träffar du mig varje vecka, och vid akut försämring kontaktar du psykiatriska akutmottagningen.",
+   "ar": "مدة الانتظار حوالي ستة إلى ثمانية أسابيع. ستزورني مرة واحدة في الأسبوع خلال هذه الفترة وإذا كان هناك تفاقم حاد يرجى الاتصال بقسم طوارئ الطب النفسي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ibland tänker jag att alla skulle ha det bättre utan mig. Men jag skulle aldrig göra något, tror jag.",
+   "ar": "في بعض الأحيان أعتقد أن الجميع سيكونون في وضع أفضل بدوني. لكنني أعتقد أنني لن أفعل أي شيء في الواقع."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är viktigt att du berättar det. Har du haft konkreta planer på att skada dig själv den senaste månaden?",
+   "ar": "من المهم أن تتحدث. في الشهر الماضي، هل قمت بوضع أي خطط محددة لإيذاء نفسك؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Nej, inga planer. Det är mer en trötthet, som att jag inte orkar kämpa mer.",
+   "ar": "لا، لا خطة. الأمر أكثر إرهاقًا، كما لو أنني لا أستطيع الصمود لفترة أطول."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi gör en krisplan tillsammans med varningssignaler och telefonnummer. Självmordslinjen har öppet dygnet runt och är anonym.",
+   "ar": "نعمل معًا على إنشاء خطة للأزمات تتضمن علامات الإنذار المبكر وأرقام الهواتف. خط المساعدة الخاص بالانتحار مفتوح على مدار الساعة طوال أيام الأسبوع وهو مجهول."
+  },
+  {
+   "speaker": "client",
+   "sv": "Behöver jag ta antidepressiv medicin också? Jag är rädd för biverkningar.",
+   "ar": "هل ما زلت بحاجة إلى تناول مضادات الاكتئاب؟ أنا خائف من الآثار الجانبية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det bedömer läkaren vid nybesöket den tredje mars. Läkemedel kan kombineras med terapi, men beslutet är ditt efter information om för- och nackdelar.",
+   "ar": "سيقوم الطبيب بإجراء تقييم خلال الاستشارة الأولية في ثلاثة مارس. يمكن الجمع بين الأدوية والعلاج النفسي، ولكن القرار متروك لك بعد فهم الإيجابيات والسلبيات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan terapin vara på mitt modersmål? På svenska hittar jag inte orden för känslor.",
+   "ar": "هل يمكن تقديم العلاج بلغتي الأم؟ لا أستطيع العثور على الكلمات للتعبير عن المشاعر باللغة السويدية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi bokar tolk till de första samtalen och undersöker om det finns en terapeut som talar ditt språk. Det skriver jag in i remissen.",
+   "ar": "سوف نقوم بحجز مترجم للجلسات القليلة الأولى ونرى ما إذا كان هناك معالج يتحدث لغتك. وسوف أدرجه في خطاب الإحالة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur många gånger blir det? Jag vill veta vad jag ger mig in på.",
+   "ar": "كم مرة في المجموع؟ أردت أن أعرف ما الذي كنت أواجهه."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vanligtvis tio till femton sessioner, fyrtiofem minuter en gång i veckan. Därefter utvärderar vi effekten med skattningsskalor för depression och ångest.",
+   "ar": "عادة من عشر إلى خمس عشرة مرة، مرة واحدة في الأسبوع، لمدة خمس وأربعين دقيقة في كل مرة. ثم قمنا بتقييم التأثيرات باستخدام مقاييس الاكتئاب والقلق."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej, skicka remissen. Jag vill må bättre, även om det tar tid.",
+   "ar": "حسنًا، أرسل خطاب الإحالة. أريد أن أتحسن، حتى لو استغرق الأمر بعض الوقت."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Utredningen visar att du har symtom på depression och ångest utöver missbruket. Därför vill vi remittera dig till psykoterapi inom psykiatrin.",
+   "answer_start": 20.73,
+   "answer_lang": "ar",
+   "answer_text": "يكشف التقييم أنه بالإضافة إلى مشكلات الإدمان، فإن لديك أيضًا أعراض الاكتئاب والقلق. ولذلك نود تحويلك إلى طبيب نفسي للعلاج النفسي.",
+   "end": 33.5
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 35.0,
+   "orig_lang": "ar",
+   "orig_text": "العلاج النفسي.. هل هذا يعني أنني مصاب بمرض نفسي؟ لا أريد أن يتم تصنيفي.",
+   "answer_start": 50.19,
+   "answer_lang": "sv",
+   "answer_text": "Psykoterapi... betyder det att jag är psykiskt sjuk? Jag vill inte ha någon stämpel.",
+   "end": 57.73
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 59.23,
+   "orig_lang": "sv",
+   "orig_text": "Det handlar om att få verktyg för att hantera tankar och känslor. Kognitiv beteendeterapi, KBT, har god evidens vid både ångest och beroende.",
+   "answer_start": 81.61,
+   "answer_lang": "ar",
+   "answer_text": "يتعلق الأمر باكتساب الأدوات اللازمة للتعامل مع أفكارك وعواطفك. العلاج السلوكي المعرفي، المعروف أيضًا باسم KBT، له نتائج ممتازة قائمة على الأدلة لكل من القلق والإدمان.",
+   "end": 98.46
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 99.96,
+   "orig_lang": "ar",
+   "orig_text": "لقد حاولت العلاج بالكلام من قبل ولكني توقفت بعد ثلاث مرات. يبدو الأمر وكأنك تتحدث إلى الهواء الرقيق.",
+   "answer_start": 116.42,
+   "answer_lang": "sv",
+   "answer_text": "Jag har provat samtal förut, men jag slutade efter tre gånger. Det kändes som att prata i tomma luften.",
+   "end": 125.52
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 127.02,
+   "orig_lang": "sv",
+   "orig_text": "Den här gången samordnar vi insatserna. Terapeuten och jag har gemensamma uppföljningar, så att missbruksbehandlingen och terapin hänger ihop.",
+   "answer_start": 147.58,
+   "answer_lang": "ar",
+   "answer_text": "هذه المرة سوف نقوم بتنسيق التدخلات. سنتابع أنا والطبيب المعالج معًا لسد الفجوة بين علاج الإدمان والعلاج النفسي.",
+   "end": 158.71
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 160.21,
+   "orig_lang": "ar",
+   "orig_text": "كم من الوقت عليك الانتظار؟ حالتي أسوأ في الشتاء الآن، كل شيء يبدو رماديًا جدًا.",
+   "answer_start": 174.37,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång väntetid är det? Jag mår sämre nu på vintern, allt känns mörkt.",
+   "end": 181.47
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 182.97,
+   "orig_lang": "sv",
+   "orig_text": "Väntetiden är ungefär sex till åtta veckor. Under tiden träffar du mig varje vecka, och vid akut försämring kontaktar du psykiatriska akutmottagningen.",
+   "answer_start": 204.83,
+   "answer_lang": "ar",
+   "answer_text": "مدة الانتظار حوالي ستة إلى ثمانية أسابيع. ستزورني مرة واحدة في الأسبوع خلال هذه الفترة وإذا كان هناك تفاقم حاد يرجى الاتصال بقسم طوارئ الطب النفسي.",
+   "end": 219.08
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 220.58,
+   "orig_lang": "ar",
+   "orig_text": "في بعض الأحيان أعتقد أن الجميع سيكونون في وضع أفضل بدوني. لكنني أعتقد أنني لن أفعل أي شيء في الواقع.",
+   "answer_start": 236.76,
+   "answer_lang": "sv",
+   "answer_text": "Ibland tänker jag att alla skulle ha det bättre utan mig. Men jag skulle aldrig göra något, tror jag.",
+   "end": 244.97
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 246.47,
+   "orig_lang": "sv",
+   "orig_text": "Det är viktigt att du berättar det. Har du haft konkreta planer på att skada dig själv den senaste månaden?",
+   "answer_start": 261.74,
+   "answer_lang": "ar",
+   "answer_text": "من المهم أن تتحدث. في الشهر الماضي، هل قمت بوضع أي خطط محددة لإيذاء نفسك؟",
+   "end": 270.24
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 271.74,
+   "orig_lang": "ar",
+   "orig_text": "لا، لا خطة. الأمر أكثر إرهاقًا، كما لو أنني لا أستطيع الصمود لفترة أطول.",
+   "answer_start": 286.28,
+   "answer_lang": "sv",
+   "answer_text": "Nej, inga planer. Det är mer en trötthet, som att jag inte orkar kämpa mer.",
+   "end": 293.67
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 295.17,
+   "orig_lang": "sv",
+   "orig_text": "Vi gör en krisplan tillsammans med varningssignaler och telefonnummer. Självmordslinjen har öppet dygnet runt och är anonym.",
+   "answer_start": 313.91,
+   "answer_lang": "ar",
+   "answer_text": "نعمل معًا على إنشاء خطة للأزمات تتضمن علامات الإنذار المبكر وأرقام الهواتف. خط المساعدة الخاص بالانتحار مفتوح على مدار الساعة طوال أيام الأسبوع وهو مجهول.",
+   "end": 328.58
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 330.08,
+   "orig_lang": "ar",
+   "orig_text": "هل ما زلت بحاجة إلى تناول مضادات الاكتئاب؟ أنا خائف من الآثار الجانبية.",
+   "answer_start": 343.26,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag ta antidepressiv medicin också? Jag är rädd för biverkningar.",
+   "end": 350.58
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 352.08,
+   "orig_lang": "sv",
+   "orig_text": "Det bedömer läkaren vid nybesöket den tredje mars. Läkemedel kan kombineras med terapi, men beslutet är ditt efter information om för- och nackdelar.",
+   "answer_start": 374.24,
+   "answer_lang": "ar",
+   "answer_text": "سيقوم الطبيب بإجراء تقييم خلال الاستشارة الأولية في ثلاثة مارس. يمكن الجمع بين الأدوية والعلاج النفسي، ولكن القرار متروك لك بعد فهم الإيجابيات والسلبيات.",
+   "end": 389.12
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 390.62,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكن تقديم العلاج بلغتي الأم؟ لا أستطيع العثور على الكلمات للتعبير عن المشاعر باللغة السويدية.",
+   "answer_start": 406.33,
+   "answer_lang": "sv",
+   "answer_text": "Kan terapin vara på mitt modersmål? På svenska hittar jag inte orden för känslor.",
+   "end": 413.8
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 415.3,
+   "orig_lang": "sv",
+   "orig_text": "Vi bokar tolk till de första samtalen och undersöker om det finns en terapeut som talar ditt språk. Det skriver jag in i remissen.",
+   "answer_start": 433.65,
+   "answer_lang": "ar",
+   "answer_text": "سوف نقوم بحجز مترجم للجلسات القليلة الأولى ونرى ما إذا كان هناك معالج يتحدث لغتك. وسوف أدرجه في خطاب الإحالة.",
+   "end": 445.2
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 446.7,
+   "orig_lang": "ar",
+   "orig_text": "كم مرة في المجموع؟ أردت أن أعرف ما الذي كنت أواجهه.",
+   "answer_start": 457.35,
+   "answer_lang": "sv",
+   "answer_text": "Hur många gånger blir det? Jag vill veta vad jag ger mig in på.",
+   "end": 463.39
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 464.89,
+   "orig_lang": "sv",
+   "orig_text": "Vanligtvis tio till femton sessioner, fyrtiofem minuter en gång i veckan. Därefter utvärderar vi effekten med skattningsskalor för depression och ångest.",
+   "answer_start": 487.6,
+   "answer_lang": "ar",
+   "answer_text": "عادة من عشر إلى خمس عشرة مرة، مرة واحدة في الأسبوع، لمدة خمس وأربعين دقيقة في كل مرة. ثم قمنا بتقييم التأثيرات باستخدام مقاييس الاكتئاب والقلق.",
+   "end": 502.43
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 503.93,
+   "orig_lang": "ar",
+   "orig_text": "حسنًا، أرسل خطاب الإحالة. أريد أن أتحسن، حتى لو استغرق الأمر بعض الوقت.",
+   "answer_start": 518.47,
+   "answer_lang": "sv",
+   "answer_text": "Okej, skicka remissen. Jag vill må bättre, även om det tar tid.",
+   "end": 525.96
+  }
+ ],
+ "duration": 528.27
+}

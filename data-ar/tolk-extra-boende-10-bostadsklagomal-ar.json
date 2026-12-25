@@ -1,0 +1,342 @@
+{
+ "title": "住房10 住房不达标投诉处理",
+ "lang": "ar",
+ "stem": "tolk-extra-boende-10-bostadsklagomal",
+ "domain": "social",
+ "group": "vaxjo-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har anmält klagomål på din lägenhet hos miljö- och hälsoskyddet. Berätta vad som är problemet.",
+   "ar": "أنت تشتكي من شقتك إلى دائرة البيئة وحماية الصحة. قل لي ما هي المشكلة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det är mögel i badrummet och i sovrummet. Min son hostar hela natten och har fått astma. Hyresvärden gör ingenting.",
+   "ar": "كان هناك العفن في الحمام وغرفة النوم. ابني يسعل طوال الليل ويعاني من الربو. المالك لا يفعل شيئا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Mögel och fukt kan vara en olägenhet för hälsan enligt miljöbalken. Har du anmält felet skriftligt till hyresvärden och fått svar?",
+   "ar": "قد يشكل العفن والرطوبة خطراً على الصحة بموجب قانون البيئة. هل أبلغت المالك كتابيًا وتلقيت الرد؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har ringt fem gånger sedan oktober. De säger att de ska skicka någon, men ingen kommer. Hyran är ändå sju tusen åttahundra varje månad.",
+   "ar": "لقد اتصلت خمس مرات منذ أكتوبر. قالوا إنهم سيرسلون شخصًا ما، لكن لم يأت أحد. الإيجار لا يزال سبعة ألفًا وثمانمائة كرونة شهريا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Börja alltid med skriftlig felanmälan via e-post så att det finns dokumenterat. Om värden inte åtgärdar inom skälig tid kan miljöinspektören göra tillsyn och ställa krav med vite.",
+   "ar": "قم دائمًا بالإبلاغ عن الإصلاحات كتابيًا عبر البريد الإلكتروني أولاً واحتفظ بسجل. إذا فشل المالك في التعامل مع الأمر خلال فترة زمنية معقولة، يمكن للمفتش البيئي التفتيش وتقديم طلب مع فرض عقوبة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag hålla inne hyran tills det är fixat? Det känns fel att betala fullt för en sjuk lägenhet.",
+   "ar": "هل يمكنني حجب الإيجار حتى يتم إجراء الإصلاحات؟ ليس من الصواب دفع السعر الكامل لشقة مشكوك فيها."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Att hålla inne hyra på egen hand är riskabelt och kan leda till uppsägning. Däremot kan du deponera en del av hyran hos länsstyrelsen efter beslut, eller ansöka om hyresnedsättning hos hyresnämnden.",
+   "ar": "إن حجب الإيجار بنفسك أمر محفوف بالمخاطر وقد يؤدي إلى إنهاء العقد. ومع ذلك، بعد اتخاذ القرار، يمكنك إيداع جزء من الإيجار في مكتب الإدارة الإقليمي، أو التقدم بطلب إلى مجلس الإيجارات لتخفيض الإيجار."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hyresnämnden... kostar det pengar? Jag har inte råd med advokat.",
+   "ar": "هل مجلس الإيجار... يكلف مالاً؟ لا أستطيع تحمل تكاليف محام."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ansökan till hyresnämnden är gratis och du behöver ingen advokat. Vi kan hjälpa dig att fylla i blanketten och bifoga foton, läkarintyg och dina felanmälningar.",
+   "ar": "التقديم إلى مجلس الإيجار مجاني ولا يتطلب محاميًا. يمكننا مساعدتك في ملء النموذج وإرفاق الصور وملاحظات الطبيب وتاريخ الإصلاح الخاص بك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Temperaturen är också låg, bara sjutton grader i vardagsrummet. Elementen är kalla på ena sidan.",
+   "ar": "كما أن درجة الحرارة منخفضة أيضًا، حيث تبلغ سبعة عشر درجة فقط في غرفة المعيشة. جانب الرادياتير بارد."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Riktvärdet är minst tjugo grader inomhus under uppvärmningssäsongen. Mät temperaturen mitt i rummet under några dagar och skriv ner värdena, det stärker ditt ärende.",
+   "ar": "خلال موسم التدفئة، لا تقل عن عشرون درجة في الداخل هي القيمة المرجعية. إن قياس درجة الحرارة في وسط الغرفة لبضعة أيام وتسجيل القيم سيعزز حالتك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Grannen ovanför har samma mögel. Kan vi klaga tillsammans?",
+   "ar": "الجار في الطابق العلوي لديه نفس القالب. هل يمكننا الشكوى معًا؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, en gemensam anmälan från flera hyresgäster väger tyngre. Hyresgästföreningen kan också stödja er om ni är medlemmar, medlemskapet kostar ungefär nittio kronor i månaden.",
+   "ar": "نعم، الشكاوى المشتركة من عدة مستأجرين لها وزن أكبر. يمكنهم أيضًا دعمك إذا كنت عضوًا في جمعية المستأجرين، وتبلغ رسوم العضوية حوالي تسعين كرونة شهريًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer vid inspektionen? Måste jag vara hemma?",
+   "ar": "ماذا يحدث أثناء التفتيش؟ هل يجب أن أكون في المنزل؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Inspektören bokar tid med dig och hyresvärden, mäter fukt, fotograferar och skriver ett protokoll. Sedan får värden en tidsfrist, ofta fyra till åtta veckor, för att åtgärda bristerna.",
+   "ar": "سيقوم المفتش بتحديد موعد معك ومع مالك العقار لقياس الرطوبة والتقاط الصور وكتابة الملاحظات. يُمنح المالك بعد ذلك مهلة زمنية تتراوح عادة من أربعة إلى ثمانية أسابيع لتصحيح العيوب."
+  },
+  {
+   "speaker": "client",
+   "sv": "Och om de ändå inte gör något? Min son är bara fyra år, han kan inte bo i mögel.",
+   "ar": "ماذا لو أنهم ما زالوا لا يفعلون شيئًا؟ ابني يبلغ من العمر أربعة أعوام فقط ولا يستطيع العيش في العفن."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då kan nämnden besluta om föreläggande med vite, och i allvarliga fall kan bostaden förklaras otjänlig. Parallellt hjälper vi dig att söka annan bostad och dokumenterar barnets hälsosituation.",
+   "ar": "يمكن للمجلس أن يصدر أوامر تصحيحية مع غرامات، وفي الحالات الخطيرة، يعلن أن العقار غير صالح للسكن. وفي الوقت نفسه، نساعدك في العثور على سكن آخر وتسجيل الحالة الصحية لطفلك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag skickar e-post till värden i dag och tar foton med datum. Kan vi boka uppföljning om två veckor?",
+   "ar": "شكرًا. لقد قمت بإرسال بريد إلكتروني إلى المالك اليوم لالتقاط صور مؤرخة. هل يمكننا المتابعة خلال أسبوعين؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, vi ses den tjugoåttonde januari klockan tretton. Ta med kopior på all korrespondens och läkarintyget, så skickar vi in anmälan tillsammans.",
+   "ar": "حسنًا، نراكم الساعة ثلاثة عشر وصفر يوم ثمانية وعشرون يناير. أحضر نسخًا من جميع المراسلات وملاحظات الطبيب وسنقوم بتقديم الشكوى معًا."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har anmält klagomål på din lägenhet hos miljö- och hälsoskyddet. Berätta vad som är problemet.",
+   "answer_start": 16.01,
+   "answer_lang": "ar",
+   "answer_text": "أنت تشتكي من شقتك إلى دائرة البيئة وحماية الصحة. قل لي ما هي المشكلة.",
+   "end": 23.59
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 25.09,
+   "orig_lang": "ar",
+   "orig_text": "كان هناك العفن في الحمام وغرفة النوم. ابني يسعل طوال الليل ويعاني من الربو. المالك لا يفعل شيئا.",
+   "answer_start": 42.76,
+   "answer_lang": "sv",
+   "answer_text": "Det är mögel i badrummet och i sovrummet. Min son hostar hela natten och har fått astma. Hyresvärden gör ingenting.",
+   "end": 54.29
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 55.79,
+   "orig_lang": "sv",
+   "orig_text": "Mögel och fukt kan vara en olägenhet för hälsan enligt miljöbalken. Har du anmält felet skriftligt till hyresvärden och fått svar?",
+   "answer_start": 75.04,
+   "answer_lang": "ar",
+   "answer_text": "قد يشكل العفن والرطوبة خطراً على الصحة بموجب قانون البيئة. هل أبلغت المالك كتابيًا وتلقيت الرد؟",
+   "end": 84.88
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 86.38,
+   "orig_lang": "ar",
+   "orig_text": "لقد اتصلت خمس مرات منذ أكتوبر. قالوا إنهم سيرسلون شخصًا ما، لكن لم يأت أحد. الإيجار لا يزال سبعة ألفًا وثمانمائة كرونة شهريا.",
+   "answer_start": 108.5,
+   "answer_lang": "sv",
+   "answer_text": "Jag har ringt fem gånger sedan oktober. De säger att de ska skicka någon, men ingen kommer. Hyran är ändå sju tusen åttahundra varje månad.",
+   "end": 121.42
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 122.92,
+   "orig_lang": "sv",
+   "orig_text": "Börja alltid med skriftlig felanmälan via e-post så att det finns dokumenterat. Om värden inte åtgärdar inom skälig tid kan miljöinspektören göra tillsyn och ställa krav med vite.",
+   "answer_start": 147.73,
+   "answer_lang": "ar",
+   "answer_text": "قم دائمًا بالإبلاغ عن الإصلاحات كتابيًا عبر البريد الإلكتروني أولاً واحتفظ بسجل. إذا فشل المالك في التعامل مع الأمر خلال فترة زمنية معقولة، يمكن للمفتش البيئي التفتيش وتقديم طلب مع فرض عقوبة.",
+   "end": 165.82
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 167.32,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني حجب الإيجار حتى يتم إجراء الإصلاحات؟ ليس من الصواب دفع السعر الكامل لشقة مشكوك فيها.",
+   "answer_start": 183.36,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag hålla inne hyran tills det är fixat? Det känns fel att betala fullt för en sjuk lägenhet.",
+   "end": 191.57
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 193.07,
+   "orig_lang": "sv",
+   "orig_text": "Att hålla inne hyra på egen hand är riskabelt och kan leda till uppsägning. Däremot kan du deponera en del av hyran hos länsstyrelsen efter beslut, eller ansöka om hyresnedsättning hos hyresnämnden.",
+   "answer_start": 220.14,
+   "answer_lang": "ar",
+   "answer_text": "إن حجب الإيجار بنفسك أمر محفوف بالمخاطر وقد يؤدي إلى إنهاء العقد. ومع ذلك، بعد اتخاذ القرار، يمكنك إيداع جزء من الإيجار في مكتب الإدارة الإقليمي، أو التقدم بطلب إلى مجلس الإيجارات لتخفيض الإيجار.",
+   "end": 238.59
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 240.09,
+   "orig_lang": "ar",
+   "orig_text": "هل مجلس الإيجار... يكلف مالاً؟ لا أستطيع تحمل تكاليف محام.",
+   "answer_start": 254.21,
+   "answer_lang": "sv",
+   "answer_text": "Hyresnämnden... kostar det pengar? Jag har inte råd med advokat.",
+   "end": 260.88
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 262.38,
+   "orig_lang": "sv",
+   "orig_text": "Ansökan till hyresnämnden är gratis och du behöver ingen advokat. Vi kan hjälpa dig att fylla i blanketten och bifoga foton, läkarintyg och dina felanmälningar.",
+   "answer_start": 285.34,
+   "answer_lang": "ar",
+   "answer_text": "التقديم إلى مجلس الإيجار مجاني ولا يتطلب محاميًا. يمكننا مساعدتك في ملء النموذج وإرفاق الصور وملاحظات الطبيب وتاريخ الإصلاح الخاص بك.",
+   "end": 298.66
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 300.16,
+   "orig_lang": "ar",
+   "orig_text": "كما أن درجة الحرارة منخفضة أيضًا، حيث تبلغ سبعة عشر درجة فقط في غرفة المعيشة. جانب الرادياتير بارد.",
+   "answer_start": 318.21,
+   "answer_lang": "sv",
+   "answer_text": "Temperaturen är också låg, bara sjutton grader i vardagsrummet. Elementen är kalla på ena sidan.",
+   "end": 327.34
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 328.84,
+   "orig_lang": "sv",
+   "orig_text": "Riktvärdet är minst tjugo grader inomhus under uppvärmningssäsongen. Mät temperaturen mitt i rummet under några dagar och skriv ner värdena, det stärker ditt ärende.",
+   "answer_start": 351.82,
+   "answer_lang": "ar",
+   "answer_text": "خلال موسم التدفئة، لا تقل عن عشرون درجة في الداخل هي القيمة المرجعية. إن قياس درجة الحرارة في وسط الغرفة لبضعة أيام وتسجيل القيم سيعزز حالتك.",
+   "end": 366.32
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 367.82,
+   "orig_lang": "ar",
+   "orig_text": "الجار في الطابق العلوي لديه نفس القالب. هل يمكننا الشكوى معًا؟",
+   "answer_start": 378.99,
+   "answer_lang": "sv",
+   "answer_text": "Grannen ovanför har samma mögel. Kan vi klaga tillsammans?",
+   "end": 385.81
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 387.31,
+   "orig_lang": "sv",
+   "orig_text": "Ja, en gemensam anmälan från flera hyresgäster väger tyngre. Hyresgästföreningen kan också stödja er om ni är medlemmar, medlemskapet kostar ungefär nittio kronor i månaden.",
+   "answer_start": 413.02,
+   "answer_lang": "ar",
+   "answer_text": "نعم، الشكاوى المشتركة من عدة مستأجرين لها وزن أكبر. يمكنهم أيضًا دعمك إذا كنت عضوًا في جمعية المستأجرين، وتبلغ رسوم العضوية حوالي تسعين كرونة شهريًا.",
+   "end": 428.52
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 430.02,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يحدث أثناء التفتيش؟ هل يجب أن أكون في المنزل؟",
+   "answer_start": 441.05,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer vid inspektionen? Måste jag vara hemma?",
+   "end": 446.67
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 448.17,
+   "orig_lang": "sv",
+   "orig_text": "Inspektören bokar tid med dig och hyresvärden, mäter fukt, fotograferar och skriver ett protokoll. Sedan får värden en tidsfrist, ofta fyra till åtta veckor, för att åtgärda bristerna.",
+   "answer_start": 473.97,
+   "answer_lang": "ar",
+   "answer_text": "سيقوم المفتش بتحديد موعد معك ومع مالك العقار لقياس الرطوبة والتقاط الصور وكتابة الملاحظات. يُمنح المالك بعد ذلك مهلة زمنية تتراوح عادة من أربعة إلى ثمانية أسابيع لتصحيح العيوب.",
+   "end": 491.37
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 492.87,
+   "orig_lang": "ar",
+   "orig_text": "ماذا لو أنهم ما زالوا لا يفعلون شيئًا؟ ابني يبلغ من العمر أربعة أعوام فقط ولا يستطيع العيش في العفن.",
+   "answer_start": 508.25,
+   "answer_lang": "sv",
+   "answer_text": "Och om de ändå inte gör något? Min son är bara fyra år, han kan inte bo i mögel.",
+   "end": 516.41
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 517.91,
+   "orig_lang": "sv",
+   "orig_text": "Då kan nämnden besluta om föreläggande med vite, och i allvarliga fall kan bostaden förklaras otjänlig. Parallellt hjälper vi dig att söka annan bostad och dokumenterar barnets hälsosituation.",
+   "answer_start": 544.0,
+   "answer_lang": "ar",
+   "answer_text": "يمكن للمجلس أن يصدر أوامر تصحيحية مع غرامات، وفي الحالات الخطيرة، يعلن أن العقار غير صالح للسكن. وفي الوقت نفسه، نساعدك في العثور على سكن آخر وتسجيل الحالة الصحية لطفلك.",
+   "end": 561.52
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 563.02,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. لقد قمت بإرسال بريد إلكتروني إلى المالك اليوم لالتقاط صور مؤرخة. هل يمكننا المتابعة خلال أسبوعين؟",
+   "answer_start": 582.33,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag skickar e-post till värden i dag och tar foton med datum. Kan vi boka uppföljning om två veckor?",
+   "end": 592.63
+  },
+  {
+   "turn": 19,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 594.13,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vi ses den tjugoåttonde januari klockan tretton. Ta med kopior på all korrespondens och läkarintyget, så skickar vi in anmälan tillsammans.",
+   "answer_start": 616.23,
+   "answer_lang": "ar",
+   "answer_text": "حسنًا، نراكم الساعة ثلاثة عشر وصفر يوم ثمانية وعشرون يناير. أحضر نسخًا من جميع المراسلات وملاحظات الطبيب وسنقوم بتقديم الشكوى معًا.",
+   "end": 629.7
+  }
+ ],
+ "duration": 632.05
+}

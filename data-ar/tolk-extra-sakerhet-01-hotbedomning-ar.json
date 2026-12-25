@@ -1,0 +1,325 @@
+{
+ "title": "安全与退出团伙 01 威胁评估 hotbedömning",
+ "lang": "ar",
+ "stem": "tolk-extra-sakerhet-01-hotbedomning",
+ "domain": "social",
+ "group": "vaxjo-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen. Jag heter Sara Lindqvist och arbetar som socialsekreterare på stöd- och utredningsenheten. I dag ska vi göra en hotbedömning tillsammans, och allt du berättar dokumenteras i din journal.",
+   "ar": "مرحباً. اسمي سارة ليندكويست وأنا أخصائية اجتماعية في قسم الدعم والتحقيقات. سنقوم اليوم بإجراء تقييم للتهديدات معًا وسيتم تسجيل كل ما تقوله في ملفك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej... Jag är ganska nervös. Jag fick ett hotfullt meddelande i går kväll, klockan tjugotre och fyrtiofem ungefär. De skrev att de vet var jag bor.",
+   "ar": "حسنا...أنا متوتر. الليلة الماضية في حوالي الساعة ثلاثة وعشرون وخمسة وأربعون، تلقيت رسالة نصية تهديدية. لقد كتبوا أنهم يعرفون المكان الذي أعيش فيه."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det låter allvarligt. Kan du beskriva hotet så konkret som möjligt? Vem avsändaren är, om det fanns ett ultimatum, och om vapen eller våld nämndes uttryckligen.",
+   "ar": "هذا يبدو خطيرا. هل يمكنك وصف هذا التهديد على وجه التحديد قدر الإمكان؟ من هو المرسل، هل كان هناك إنذار نهائي، هل كانت هناك أي إشارة صريحة إلى الأسلحة أو العنف."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det var från ett okänt nummer. De kräver femtiotusen kronor senast på fredag den sextonde januari, annars ska de komma hem till mig. Jag har skärmdumpar på mobilen.",
+   "ar": "تم الارسال من رقم مجهول لقد طلبوا خمسين ألف كرونة بحلول يوم الجمعة الموافق ستة عشر يناير على أقصى تقدير، وإلا سيأتون إلى منزلي. لدي لقطات شاشة على هاتفي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra att du sparat bevisen. Radera ingenting. Vi behöver bedöma riskfaktorerna: gärningspersonernas förmåga, tidigare våld, tillgång till vapen och om din adress är känd.",
+   "ar": "لقد حفظت الأدلة بشكل جيد للغاية. لا تحذف أي شيء. نحتاج إلى تقييم عوامل الخطر: قدرات الجاني، والعنف السابق، وإمكانية الوصول إلى الأسلحة، وما إذا كان عنوانك معروفًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "De vet min gamla adress i Araby, men jag flyttade till Teleborg för tre veckor sedan. Fast min bror bor kvar där, så jag är rädd att han drabbas i stället.",
+   "ar": "كانوا يعرفون عنواني القديم في عربي، لكنني انتقلت إلى فورت تايلور منذ ثلاثة أسابيع. لكن أخي لا يزال يعيش هناك، لذا أخشى أن يحدث له شيء بدلاً من ذلك."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då måste vi även göra en skyddsbedömning för din bror och eventuellt kontakta polisen för en personskyddsinsats. Har du gjort en polisanmälan än?",
+   "ar": "ثم يجب علينا أيضًا إجراء تقييم الحماية لأخيك والاتصال بالشرطة لاتخاذ تدابير الحماية الشخصية إذا لزم الأمر. هل أبلغت عن الجريمة؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Nej, jag vågade inte. Om jag anmäler blir det värre, tror jag. De har sagt att tjallare straffas. Men jag kan inte sova, jag kollar dörren hela natten.",
+   "ar": "لا، أنا لا أجرؤ. إذا أبلغت عن ذلك، فسيكون الأمر أسوأ، على ما أعتقد. وقالوا أنه سيتم معاقبة المبلغين عن المخالفات. لكنني لم أستطع النوم وظللت أتفحص الباب طوال الليل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag förstår din rädsla. Samtidigt är en polisanmälan ofta en förutsättning för besöksförbud och för att vi ska kunna bevilja skyddat boende. Vi kan ringa tillsammans härifrån.",
+   "ar": "أنا أفهم خوفك. وفي الوقت نفسه، غالبًا ما يكون الإبلاغ عن جريمة شرطًا أساسيًا للتقدم بطلب حظر الاتصال وللموافقة على الإقامة الوقائية. يمكننا أن نتصل معا من هنا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag får besöksförbud? De bryr sig väl inte om ett papper. Och jag vill inte flytta igen, jag har precis börjat på praktikplatsen.",
+   "ar": "ماذا يحدث إذا حصلت على حظر الاتصال؟ إنهم لا يهتمون بقطعة من الورق. ولم أرغب في الانتقال مرة أخرى، فقد بدأت للتو فترة تدريبي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Besöksförbudet i sig stoppar inte allt, men det ger polisen rätt att ingripa direkt och det stärker din rättsliga ställning. Vi kombinerar det med en säkerhetsplan.",
+   "ar": "حظر الاتصال وحده لن يوقف كل شيء، لكنه يمنح الشرطة الحق في التدخل مباشرة ويعزز موقفك القانوني أيضًا. سنربطها بخطة السلامة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad skulle en säkerhetsplan innehålla? Jag har redan bytt telefonnummer en gång, men de hittade mig ändå via sociala medier.",
+   "ar": "ماذا ستتضمن خطة السلامة؟ لقد قمت بالفعل بتغيير رقم هاتفي مرة واحدة، لكنهم ما زالوا يعثرون علي عبر وسائل التواصل الاجتماعي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi går igenom rutiner: låsta konton, ingen platsdelning, varierade resvägar, trygghetslarm och ett kodord till din bror. Vid akut fara ringer du alltid ett ett två.",
+   "ar": "سنقوم بفرز عاداتنا اليومية: قفل حسابك، عدم مشاركة موقعك، تغيير طرق السفر، طلب المساعدة، والرمز السري الذي اتفقت عليه مع أخيك. في حالة الطوارئ، اتصل دائمًا بواحد، واحد، اثنان."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mitt nya nummer är noll sju tre, ett fyra två, åtta åtta, noll sex. Kan ni skriva det i journalen men inte lämna ut det? Jag litar inte på posten heller.",
+   "ar": "الأعداد الجديدة هي صفر، سبعة، ثلاثة، واحد، أربعة، اثنان، ثمانية، ثمانية، صفر ستة. هل يمكنك وضعها في الملف، لكن لا تقوم بتسريبها؟ أنا لا أثق في البريد أيضًا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Dina uppgifter omfattas av sekretess enligt offentlighets- och sekretesslagen. Vi kan även ansöka om sekretessmarkering hos Skatteverket så att din adress skyddas.",
+   "ar": "معلوماتك محمية بموجب قانون الإفصاح والسرية. يمكننا أيضًا التقدم بطلب للحصول على علامة سرية من مكتب الضرائب لحماية عنوانك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det vore bra. Men hur snabbt kan det gå? Fredagen är om fyra dagar. Jag känner att klockan tickar och jag vet inte vart jag ska ta vägen.",
+   "ar": "هذا عظيم. ولكن ما مدى سرعة القيام بذلك؟ الجمعة بعد أربعة أيام. أشعر أن الوقت يمر ولا أعرف إلى أين أذهب."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag bokar ett uppföljningsmöte på torsdag den femtonde januari klockan tio, och i dag kontaktar jag polisens personsäkerhetsgrupp. Du får mitt direktnummer innan du går.",
+   "ar": "لقد حددت موعدًا لاستشارة المتابعة في الساعة عشرة صباحًا يوم الخميس خمسة عشر يناير. سأتصل بفريق السلامة الشخصية التابع للشرطة اليوم. ستحصل على رقمي المباشر قبل أن تغادر."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Det känns lite bättre att någon tar det på allvar. Jag ska spara allt, låsa mina konton i kväll och ringa min bror och varna honom.",
+   "ar": "شكرًا. أشعر بتحسن قليل أن يأخذ شخص ما هذا على محمل الجد. سأحفظ كل شيء، وأقفل الحساب الليلة، وأتصل بأخي ليحذرني."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen. Jag heter Sara Lindqvist och arbetar som socialsekreterare på stöd- och utredningsenheten. I dag ska vi göra en hotbedömning tillsammans, och allt du berättar dokumenteras i din journal.",
+   "answer_start": 28.45,
+   "answer_lang": "ar",
+   "answer_text": "مرحباً. اسمي سارة ليندكويست وأنا أخصائية اجتماعية في قسم الدعم والتحقيقات. سنقوم اليوم بإجراء تقييم للتهديدات معًا وسيتم تسجيل كل ما تقوله في ملفك.",
+   "end": 44.2
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 45.7,
+   "orig_lang": "ar",
+   "orig_text": "حسنا...أنا متوتر. الليلة الماضية في حوالي الساعة ثلاثة وعشرون وخمسة وأربعون، تلقيت رسالة نصية تهديدية. لقد كتبوا أنهم يعرفون المكان الذي أعيش فيه.",
+   "answer_start": 71.1,
+   "answer_lang": "sv",
+   "answer_text": "Okej... Jag är ganska nervös. Jag fick ett hotfullt meddelande i går kväll, klockan tjugotre och fyrtiofem ungefär. De skrev att de vet var jag bor.",
+   "end": 85.17
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 86.67,
+   "orig_lang": "sv",
+   "orig_text": "Det låter allvarligt. Kan du beskriva hotet så konkret som möjligt? Vem avsändaren är, om det fanns ett ultimatum, och om vapen eller våld nämndes uttryckligen.",
+   "answer_start": 112.65,
+   "answer_lang": "ar",
+   "answer_text": "هذا يبدو خطيرا. هل يمكنك وصف هذا التهديد على وجه التحديد قدر الإمكان؟ من هو المرسل، هل كان هناك إنذار نهائي، هل كانت هناك أي إشارة صريحة إلى الأسلحة أو العنف.",
+   "end": 128.8
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 130.3,
+   "orig_lang": "ar",
+   "orig_text": "تم الارسال من رقم مجهول لقد طلبوا خمسين ألف كرونة بحلول يوم الجمعة الموافق ستة عشر يناير على أقصى تقدير، وإلا سيأتون إلى منزلي. لدي لقطات شاشة على هاتفي.",
+   "answer_start": 153.82,
+   "answer_lang": "sv",
+   "answer_text": "Det var från ett okänt nummer. De kräver femtiotusen kronor senast på fredag den sextonde januari, annars ska de komma hem till mig. Jag har skärmdumpar på mobilen.",
+   "end": 167.85
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 169.35,
+   "orig_lang": "sv",
+   "orig_text": "Bra att du sparat bevisen. Radera ingenting. Vi behöver bedöma riskfaktorerna: gärningspersonernas förmåga, tidigare våld, tillgång till vapen och om din adress är känd.",
+   "answer_start": 196.97,
+   "answer_lang": "ar",
+   "answer_text": "لقد حفظت الأدلة بشكل جيد للغاية. لا تحذف أي شيء. نحتاج إلى تقييم عوامل الخطر: قدرات الجاني، والعنف السابق، وإمكانية الوصول إلى الأسلحة، وما إذا كان عنوانك معروفًا.",
+   "end": 214.37
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 215.87,
+   "orig_lang": "ar",
+   "orig_text": "كانوا يعرفون عنواني القديم في عربي، لكنني انتقلت إلى فورت تايلور منذ ثلاثة أسابيع. لكن أخي لا يزال يعيش هناك، لذا أخشى أن يحدث له شيء بدلاً من ذلك.",
+   "answer_start": 237.99,
+   "answer_lang": "sv",
+   "answer_text": "De vet min gamla adress i Araby, men jag flyttade till Teleborg för tre veckor sedan. Fast min bror bor kvar där, så jag är rädd att han drabbas i stället.",
+   "end": 249.9
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 251.4,
+   "orig_lang": "sv",
+   "orig_text": "Då måste vi även göra en skyddsbedömning för din bror och eventuellt kontakta polisen för en personskyddsinsats. Har du gjort en polisanmälan än?",
+   "answer_start": 271.39,
+   "answer_lang": "ar",
+   "answer_text": "ثم يجب علينا أيضًا إجراء تقييم الحماية لأخيك والاتصال بالشرطة لاتخاذ تدابير الحماية الشخصية إذا لزم الأمر. هل أبلغت عن الجريمة؟",
+   "end": 283.73
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 285.23,
+   "orig_lang": "ar",
+   "orig_text": "لا، أنا لا أجرؤ. إذا أبلغت عن ذلك، فسيكون الأمر أسوأ، على ما أعتقد. وقالوا أنه سيتم معاقبة المبلغين عن المخالفات. لكنني لم أستطع النوم وظللت أتفحص الباب طوال الليل.",
+   "answer_start": 314.93,
+   "answer_lang": "sv",
+   "answer_text": "Nej, jag vågade inte. Om jag anmäler blir det värre, tror jag. De har sagt att tjallare straffas. Men jag kan inte sova, jag kollar dörren hela natten.",
+   "end": 329.14
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 330.64,
+   "orig_lang": "sv",
+   "orig_text": "Jag förstår din rädsla. Samtidigt är en polisanmälan ofta en förutsättning för besöksförbud och för att vi ska kunna bevilja skyddat boende. Vi kan ringa tillsammans härifrån.",
+   "answer_start": 356.49,
+   "answer_lang": "ar",
+   "answer_text": "أنا أفهم خوفك. وفي الوقت نفسه، غالبًا ما يكون الإبلاغ عن جريمة شرطًا أساسيًا للتقدم بطلب حظر الاتصال وللموافقة على الإقامة الوقائية. يمكننا أن نتصل معا من هنا.",
+   "end": 372.81
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 374.31,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يحدث إذا حصلت على حظر الاتصال؟ إنهم لا يهتمون بقطعة من الورق. ولم أرغب في الانتقال مرة أخرى، فقد بدأت للتو فترة تدريبي.",
+   "answer_start": 396.8,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag får besöksförbud? De bryr sig väl inte om ett papper. Och jag vill inte flytta igen, jag har precis börjat på praktikplatsen.",
+   "end": 408.93
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 410.43,
+   "orig_lang": "sv",
+   "orig_text": "Besöksförbudet i sig stoppar inte allt, men det ger polisen rätt att ingripa direkt och det stärker din rättsliga ställning. Vi kombinerar det med en säkerhetsplan.",
+   "answer_start": 432.35,
+   "answer_lang": "ar",
+   "answer_text": "حظر الاتصال وحده لن يوقف كل شيء، لكنه يمنح الشرطة الحق في التدخل مباشرة ويعزز موقفك القانوني أيضًا. سنربطها بخطة السلامة.",
+   "end": 445.5
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 447.0,
+   "orig_lang": "ar",
+   "orig_text": "ماذا ستتضمن خطة السلامة؟ لقد قمت بالفعل بتغيير رقم هاتفي مرة واحدة، لكنهم ما زالوا يعثرون علي عبر وسائل التواصل الاجتماعي.",
+   "answer_start": 467.06,
+   "answer_lang": "sv",
+   "answer_text": "Vad skulle en säkerhetsplan innehålla? Jag har redan bytt telefonnummer en gång, men de hittade mig ändå via sociala medier.",
+   "end": 476.5
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 478.0,
+   "orig_lang": "sv",
+   "orig_text": "Vi går igenom rutiner: låsta konton, ingen platsdelning, varierade resvägar, trygghetslarm och ett kodord till din bror. Vid akut fara ringer du alltid ett ett två.",
+   "answer_start": 503.74,
+   "answer_lang": "ar",
+   "answer_text": "سنقوم بفرز عاداتنا اليومية: قفل حسابك، عدم مشاركة موقعك، تغيير طرق السفر، طلب المساعدة، والرمز السري الذي اتفقت عليه مع أخيك. في حالة الطوارئ، اتصل دائمًا بواحد، واحد، اثنان.",
+   "end": 523.26
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 524.76,
+   "orig_lang": "ar",
+   "orig_text": "الأعداد الجديدة هي صفر، سبعة، ثلاثة، واحد، أربعة، اثنان، ثمانية، ثمانية، صفر ستة. هل يمكنك وضعها في الملف، لكن لا تقوم بتسريبها؟ أنا لا أثق في البريد أيضًا.",
+   "answer_start": 554.98,
+   "answer_lang": "sv",
+   "answer_text": "Mitt nya nummer är noll sju tre, ett fyra två, åtta åtta, noll sex. Kan ni skriva det i journalen men inte lämna ut det? Jag litar inte på posten heller.",
+   "end": 569.69
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 571.19,
+   "orig_lang": "sv",
+   "orig_text": "Dina uppgifter omfattas av sekretess enligt offentlighets- och sekretesslagen. Vi kan även ansöka om sekretessmarkering hos Skatteverket så att din adress skyddas.",
+   "answer_start": 594.61,
+   "answer_lang": "ar",
+   "answer_text": "معلوماتك محمية بموجب قانون الإفصاح والسرية. يمكننا أيضًا التقدم بطلب للحصول على علامة سرية من مكتب الضرائب لحماية عنوانك.",
+   "end": 607.24
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 608.74,
+   "orig_lang": "ar",
+   "orig_text": "هذا عظيم. ولكن ما مدى سرعة القيام بذلك؟ الجمعة بعد أربعة أيام. أشعر أن الوقت يمر ولا أعرف إلى أين أذهب.",
+   "answer_start": 629.6,
+   "answer_lang": "sv",
+   "answer_text": "Det vore bra. Men hur snabbt kan det gå? Fredagen är om fyra dagar. Jag känner att klockan tickar och jag vet inte vart jag ska ta vägen.",
+   "end": 642.39
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 643.89,
+   "orig_lang": "sv",
+   "orig_text": "Jag bokar ett uppföljningsmöte på torsdag den femtonde januari klockan tio, och i dag kontaktar jag polisens personsäkerhetsgrupp. Du får mitt direktnummer innan du går.",
+   "answer_start": 666.8,
+   "answer_lang": "ar",
+   "answer_text": "لقد حددت موعدًا لاستشارة المتابعة في الساعة عشرة صباحًا يوم الخميس خمسة عشر يناير. سأتصل بفريق السلامة الشخصية التابع للشرطة اليوم. ستحصل على رقمي المباشر قبل أن تغادر.",
+   "end": 683.12
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 684.62,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. أشعر بتحسن قليل أن يأخذ شخص ما هذا على محمل الجد. سأحفظ كل شيء، وأقفل الحساب الليلة، وأتصل بأخي ليحذرني.",
+   "answer_start": 706.6,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Det känns lite bättre att någon tar det på allvar. Jag ska spara allt, låsa mina konton i kväll och ringa min bror och varna honom.",
+   "end": 717.74
+  }
+ ],
+ "duration": 720.05
+}

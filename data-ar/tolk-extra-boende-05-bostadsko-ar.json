@@ -1,0 +1,325 @@
+{
+ "title": "住房05 住房排队与等待",
+ "lang": "ar",
+ "stem": "tolk-extra-boende-05-bostadsko",
+ "domain": "social",
+ "group": "vaxjo-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har frågor om bostadskön hos det kommunala bostadsbolaget. Hur länge har du stått i kön?",
+   "ar": "لديك سؤال حول قوائم الانتظار في شركة Council Housing Corporation. منذ متى وأنت تنتظر في الطابور؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "I fyra år, men jag får aldrig någon lägenhet. Varje gång jag anmäler intresse hamnar jag på plats åttio eller sämre.",
+   "ar": "لقد مرت أربع سنوات، لكنني لم أتمكن مطلقًا من الحصول على شقة. وفي كل مرة كنت أتقدم فيها بطلب، كان ترتيبي خارج المركز الثمانين."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kötiden för en tvåa i centrala Växjö är i dag ungefär sex till åtta år. I ytterområden som Araby eller Teleborg kan det gå snabbare, ibland tre till fyra år.",
+   "ar": "ويبلغ طول الطابور الحالي لشراء شقة مكونة من غرفتي نوم في وسط مدينة فاكسيو حوالي ست إلى ثماني سنوات. في المناطق الخارجية مثل عربي أو تيليبورج يمكن أن يكون الأمر أسرع، أحيانًا من ثلاث إلى أربع سنوات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Sex år? Jag bor i andra hand hos en man som tar nio tusen kronor för ett rum. Det är nästan hela min lön.",
+   "ar": "ست سنوات؟ استأجرت غرفة من المالك الثاني مقابل تسعة آلاف كرونة. هذا تقريبا كل راتبي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Andrahandsuthyrning kräver hyresvärdens tillstånd, annars riskerar du att förlora rummet utan uppsägningstid. Har du ett skriftligt kontrakt och betalar du via banken?",
+   "ar": "يتطلب التأجير من الباطن الحصول على إذن من المالك، وإلا فإنك تخاطر بفقدان الغرفة دون فترة إشعار. هل لديك عقد مكتوب؟ الدفع عن طريق البنك؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Inget kontrakt, jag betalar kontant. Han säger att jag måste flytta om jag klagar.",
+   "ar": "لا يوجد عقد، أنا أدفع نقدًا. قال إذا اشتكيت فسأضطر إلى التحرك."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är en osäker situation. Under tiden bör du bredda sökandet: privata hyresvärdar, bostadsförmedlingar i grannkommuner och att uppdatera din köprofil med rätt inkomstuppgifter.",
+   "ar": "وهذا وضع محفوف بالمخاطر للغاية. في الوقت نفسه، يجب عليك توسيع نطاق بحثك: أصحاب العقارات الخاصة، ووكالات الإسكان في المدن المجاورة، وتحديث ملف تعريف قائمة الانتظار الخاص بك بمعلومات الدخل الصحيحة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Måste jag logga in ofta? Jag glömde lösenordet förra året och var borta i månader.",
+   "ar": "هل أحتاج إلى تسجيل الدخول في كثير من الأحيان؟ لقد نسيت كلمة المرور الخاصة بي العام الماضي ولم أسجل الدخول لعدة أشهر."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, du måste förnya din plats i kön minst en gång om året, annars stryks du och förlorar alla köpoäng. Sätt en påminnelse i telefonen, till exempel den första mars varje år.",
+   "ar": "نعم، يجب عليك تجديد مكان الانتظار الخاص بك مرة واحدة على الأقل سنويًا وإلا سيتم إزالتك وستفقد جميع نقاط الانتظار. قم بتعيين تذكير على هاتفك، مثلاً في الأول من مارس من كل عام."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan kommunen ge mig förtur? Jag har två barn och vi bor fyra personer i ett rum.",
+   "ar": "هل يمكن للمدينة أن تعطيني الأولوية؟ لدي طفلان وأربعة منا يتقاسمون الغرفة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Förtur ges bara i särskilda fall, till exempel vid våld i nära relation eller allvarlig sjukdom, och kräver intyg. Trångboddhet i sig ger tyvärr inte förtur enligt riktlinjerna.",
+   "ar": "تُعطى الأولوية فقط في الظروف الاستثنائية، مثل العنف في العلاقة الحميمة أو المرض الخطير، وتتطلب إثباتًا. وبموجب القواعد، فإن اكتظاظ المساكن في حد ذاته لا يشكل للأسف سبباً ذا أولوية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det känns hopplöst. Finns det något annat ni kan göra?",
+   "ar": "إنه شعور ميؤوس منه. هل هناك أي شيء آخر يمكنك القيام به؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi kan skriva ett intyg om din sociala situation som du bifogar ansökningar hos privata värdar. Dessutom finns bostadssociala lägenheter, men de kräver en utredning och att du uppfyller kriterierna för socialt kontrakt.",
+   "ar": "يمكننا كتابة شهادة حول وضعك الاجتماعي وإرفاقها بطلبك إلى مالك خاص. كما توجد شقق إسكان اجتماعي، ولكنها تحتاج إلى مسح وتحتاج إلى استيفاء معايير العقد الاجتماعي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad kostar det att stå i kön? Jag har hört att det är en avgift.",
+   "ar": "كم تكلفة الوقوف في الطابور؟ سمعت أن هناك رسوم."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Köavgiften är tvåhundrafemtio kronor per år. Om du inte betalar i tid förlorar du din plats, så betala direkt när fakturan kommer i januari.",
+   "ar": "رسوم الانتظار هي مائتان وخمسون كرونة سنويا. ستفقد مكانك إذا لم تدفع في الوقت المحدد، لذا ادفع فاتورة شهر يناير بمجرد وصولها."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej. Kan du hjälpa mig att logga in nu och kontrollera att mina uppgifter stämmer?",
+   "ar": "نعم. هل يمكنك مساعدتي في تسجيل الدخول الآن للتأكد من صحة معلوماتي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Självklart. Vi kontrollerar inkomst, antal rum du söker och att du har anmält intresse för alla områden, inte bara centrum. Det ökar dina chanser betydligt.",
+   "ar": "بالتأكيد. نحن نتحقق من الدخل وعدد الغرف التي تبحث عنها، ونتأكد من إبداء الاهتمام في جميع المناطق، وليس فقط وسط المدينة. وهذا سوف يزيد بشكل كبير من فرصك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag ska också söka i Alvesta och Lessebo, pendlingen är okej om hyran är lägre.",
+   "ar": "شكرًا. سأبحث أيضًا في ألفيستا وليسبس، إذا كان الإيجار منخفضًا والتنقل مقبول."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har frågor om bostadskön hos det kommunala bostadsbolaget. Hur länge har du stått i kön?",
+   "answer_start": 15.07,
+   "answer_lang": "ar",
+   "answer_text": "لديك سؤال حول قوائم الانتظار في شركة Council Housing Corporation. منذ متى وأنت تنتظر في الطابور؟",
+   "end": 24.29
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 25.79,
+   "orig_lang": "ar",
+   "orig_text": "لقد مرت أربع سنوات، لكنني لم أتمكن مطلقًا من الحصول على شقة. وفي كل مرة كنت أتقدم فيها بطلب، كان ترتيبي خارج المركز الثمانين.",
+   "answer_start": 47.07,
+   "answer_lang": "sv",
+   "answer_text": "I fyra år, men jag får aldrig någon lägenhet. Varje gång jag anmäler intresse hamnar jag på plats åttio eller sämre.",
+   "end": 56.87
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 58.37,
+   "orig_lang": "sv",
+   "orig_text": "Kötiden för en tvåa i centrala Växjö är i dag ungefär sex till åtta år. I ytterområden som Araby eller Teleborg kan det gå snabbare, ibland tre till fyra år.",
+   "answer_start": 82.24,
+   "answer_lang": "ar",
+   "answer_text": "ويبلغ طول الطابور الحالي لشراء شقة مكونة من غرفتي نوم في وسط مدينة فاكسيو حوالي ست إلى ثماني سنوات. في المناطق الخارجية مثل عربي أو تيليبورج يمكن أن يكون الأمر أسرع، أحيانًا من ثلاث إلى أربع سنوات.",
+   "end": 101.11
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 102.61,
+   "orig_lang": "ar",
+   "orig_text": "ست سنوات؟ استأجرت غرفة من المالك الثاني مقابل تسعة آلاف كرونة. هذا تقريبا كل راتبي.",
+   "answer_start": 120.14,
+   "answer_lang": "sv",
+   "answer_text": "Sex år? Jag bor i andra hand hos en man som tar nio tusen kronor för ett rum. Det är nästan hela min lön.",
+   "end": 130.3
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 131.8,
+   "orig_lang": "sv",
+   "orig_text": "Andrahandsuthyrning kräver hyresvärdens tillstånd, annars riskerar du att förlora rummet utan uppsägningstid. Har du ett skriftligt kontrakt och betalar du via banken?",
+   "answer_start": 154.69,
+   "answer_lang": "ar",
+   "answer_text": "يتطلب التأجير من الباطن الحصول على إذن من المالك، وإلا فإنك تخاطر بفقدان الغرفة دون فترة إشعار. هل لديك عقد مكتوب؟ الدفع عن طريق البنك؟",
+   "end": 169.23
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 170.73,
+   "orig_lang": "ar",
+   "orig_text": "لا يوجد عقد، أنا أدفع نقدًا. قال إذا اشتكيت فسأضطر إلى التحرك.",
+   "answer_start": 183.3,
+   "answer_lang": "sv",
+   "answer_text": "Inget kontrakt, jag betalar kontant. Han säger att jag måste flytta om jag klagar.",
+   "end": 191.47
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 192.97,
+   "orig_lang": "sv",
+   "orig_text": "Det är en osäker situation. Under tiden bör du bredda sökandet: privata hyresvärdar, bostadsförmedlingar i grannkommuner och att uppdatera din köprofil med rätt inkomstuppgifter.",
+   "answer_start": 218.15,
+   "answer_lang": "ar",
+   "answer_text": "وهذا وضع محفوف بالمخاطر للغاية. في الوقت نفسه، يجب عليك توسيع نطاق بحثك: أصحاب العقارات الخاصة، ووكالات الإسكان في المدن المجاورة، وتحديث ملف تعريف قائمة الانتظار الخاص بك بمعلومات الدخل الصحيحة.",
+   "end": 237.06
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 238.56,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج إلى تسجيل الدخول في كثير من الأحيان؟ لقد نسيت كلمة المرور الخاصة بي العام الماضي ولم أسجل الدخول لعدة أشهر.",
+   "answer_start": 256.98,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag logga in ofta? Jag glömde lösenordet förra året och var borta i månader.",
+   "end": 264.45
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 265.95,
+   "orig_lang": "sv",
+   "orig_text": "Ja, du måste förnya din plats i kön minst en gång om året, annars stryks du och förlorar alla köpoäng. Sätt en påminnelse i telefonen, till exempel den första mars varje år.",
+   "answer_start": 291.32,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يجب عليك تجديد مكان الانتظار الخاص بك مرة واحدة على الأقل سنويًا وإلا سيتم إزالتك وستفقد جميع نقاط الانتظار. قم بتعيين تذكير على هاتفك، مثلاً في الأول من مارس من كل عام.",
+   "end": 309.49
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 310.99,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكن للمدينة أن تعطيني الأولوية؟ لدي طفلان وأربعة منا يتقاسمون الغرفة.",
+   "answer_start": 324.36,
+   "answer_lang": "sv",
+   "answer_text": "Kan kommunen ge mig förtur? Jag har två barn och vi bor fyra personer i ett rum.",
+   "end": 331.69
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 333.19,
+   "orig_lang": "sv",
+   "orig_text": "Förtur ges bara i särskilda fall, till exempel vid våld i nära relation eller allvarlig sjukdom, och kräver intyg. Trångboddhet i sig ger tyvärr inte förtur enligt riktlinjerna.",
+   "answer_start": 358.04,
+   "answer_lang": "ar",
+   "answer_text": "تُعطى الأولوية فقط في الظروف الاستثنائية، مثل العنف في العلاقة الحميمة أو المرض الخطير، وتتطلب إثباتًا. وبموجب القواعد، فإن اكتظاظ المساكن في حد ذاته لا يشكل للأسف سبباً ذا أولوية.",
+   "end": 375.32
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 376.82,
+   "orig_lang": "ar",
+   "orig_text": "إنه شعور ميؤوس منه. هل هناك أي شيء آخر يمكنك القيام به؟",
+   "answer_start": 387.94,
+   "answer_lang": "sv",
+   "answer_text": "Det känns hopplöst. Finns det något annat ni kan göra?",
+   "end": 393.9
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 395.4,
+   "orig_lang": "sv",
+   "orig_text": "Vi kan skriva ett intyg om din sociala situation som du bifogar ansökningar hos privata värdar. Dessutom finns bostadssociala lägenheter, men de kräver en utredning och att du uppfyller kriterierna för socialt kontrakt.",
+   "answer_start": 424.14,
+   "answer_lang": "ar",
+   "answer_text": "يمكننا كتابة شهادة حول وضعك الاجتماعي وإرفاقها بطلبك إلى مالك خاص. كما توجد شقق إسكان اجتماعي، ولكنها تحتاج إلى مسح وتحتاج إلى استيفاء معايير العقد الاجتماعي.",
+   "end": 440.2
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 441.7,
+   "orig_lang": "ar",
+   "orig_text": "كم تكلفة الوقوف في الطابور؟ سمعت أن هناك رسوم.",
+   "answer_start": 452.26,
+   "answer_lang": "sv",
+   "answer_text": "Vad kostar det att stå i kön? Jag har hört att det är en avgift.",
+   "end": 458.29
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 459.79,
+   "orig_lang": "sv",
+   "orig_text": "Köavgiften är tvåhundrafemtio kronor per år. Om du inte betalar i tid förlorar du din plats, så betala direkt när fakturan kommer i januari.",
+   "answer_start": 480.86,
+   "answer_lang": "ar",
+   "answer_text": "رسوم الانتظار هي مائتان وخمسون كرونة سنويا. ستفقد مكانك إذا لم تدفع في الوقت المحدد، لذا ادفع فاتورة شهر يناير بمجرد وصولها.",
+   "end": 493.96
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 495.46,
+   "orig_lang": "ar",
+   "orig_text": "نعم. هل يمكنك مساعدتي في تسجيل الدخول الآن للتأكد من صحة معلوماتي؟",
+   "answer_start": 508.69,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Kan du hjälpa mig att logga in nu och kontrollera att mina uppgifter stämmer?",
+   "end": 515.39
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 516.89,
+   "orig_lang": "sv",
+   "orig_text": "Självklart. Vi kontrollerar inkomst, antal rum du söker och att du har anmält intresse för alla områden, inte bara centrum. Det ökar dina chanser betydligt.",
+   "answer_start": 542.36,
+   "answer_lang": "ar",
+   "answer_text": "بالتأكيد. نحن نتحقق من الدخل وعدد الغرف التي تبحث عنها، ونتأكد من إبداء الاهتمام في جميع المناطق، وليس فقط وسط المدينة. وهذا سوف يزيد بشكل كبير من فرصك.",
+   "end": 558.8
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 560.3,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. سأبحث أيضًا في ألفيستا وليسبس، إذا كان الإيجار منخفضًا والتنقل مقبول.",
+   "answer_start": 575.12,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag ska också söka i Alvesta och Lessebo, pendlingen är okej om hyran är lägre.",
+   "end": 583.16
+  }
+ ],
+ "duration": 585.49
+}

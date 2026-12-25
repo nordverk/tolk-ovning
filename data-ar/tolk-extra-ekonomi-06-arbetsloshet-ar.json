@@ -1,0 +1,308 @@
+{
+ "title": "失业救济衔接 arbetslöshet",
+ "lang": "ar",
+ "stem": "tolk-extra-ekonomi-06-arbetsloshet",
+ "domain": "social",
+ "group": "vaxjo-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Din anställning upphör den sista februari. Vi planerar övergången mellan lön, a-kassa och eventuellt försörjningsstöd.",
+   "ar": "تنتهي مهمتك في نهاية شهر فبراير. دعونا نخطط للعلاقة بين الأجور واستحقاقات التأمين ضد البطالة واستحقاقات الكفاف المحتملة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag blev uppsagd på grund av arbetsbrist. Jag har jobbat på fabriken i sex år, det känns overkligt.",
+   "ar": "لقد طردت بسبب نقص الوظائف. عملت في المصنع لمدة ست سنوات وشعرت وكأنني حلم."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Har du fått arbetsgivarintyg och slutlönespecifikation? A-kassan behöver dem för att beräkna din dagpenning.",
+   "ar": "هل حصلت على شهادة صاحب العمل وكعب الراتب النهائي؟ يطلب صندوق التأمين ضد البطالة من هذه المعلومات أن تقوم بحساب بدلك اليومي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Arbetsgivarintyget kom i går. Men jag har semesterdagar kvar, tolv dagar. Påverkar det ersättningen?",
+   "ar": "وصلت شهادة صاحب العمل أمس. ولكن لا يزال لدي اثني عشر يوما من الإجازة السنوية. هل سيؤثر ذلك على المخصصات؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Semesterersättning kan skjuta upp a-kassan, eftersom du anses försörjd under den tiden. Anmäl dig ändå hos Arbetsförmedlingen första arbetslösa dagen.",
+   "ar": "قد يؤدي تعويض الإجازة السنوية إلى تأجيل استحقاقات التأمين ضد البطالة لأن الأرباح تعتبر مكتسبة خلال تلك الفترة. ومع ذلك، يجب عليك التسجيل لدى مكتب العمل في اليوم الأول من البطالة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Första dagen är måndag. Om jag anmäler mig sent, förlorar jag dagar då? Jag är rädd att göra fel.",
+   "ar": "اليوم الأول هو يوم الاثنين. هل سأخسر أيامًا إذا قمت بالتسجيل متأخرًا؟ أخشى أن أرتكب الأخطاء."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, ersättning betalas tidigast från anmälningsdagen. Det finns också sju karensdagar innan dagpenningen börjar betalas ut.",
+   "ar": "نعم، يتم صرف الراتب من تاريخ التسجيل على أقرب تقدير. لا تزال هناك فترة انتظار مدتها سبعة أيام قبل بدء دفع البدلات اليومية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Sju dagar utan pengar... och hyran ska betalas den sista. Kan kommunen hjälpa just den månaden?",
+   "ar": "لا مال لسبعة أيام...يجب دفع الإيجار في نهاية الشهر. هل تستطيع حكومة المدينة المساعدة في ذلك الشهر؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan ansöka om försörjningsstöd för glappet, men slutlönen och semesterersättningen räknas som inkomst den månaden.",
+   "ar": "يمكنك التقدم بطلب للحصول على إعانات المعيشة لسد الفجوة، ولكن الراتب النهائي وتعويض الإجازة السنوية يعتبران دخلاً لذلك الشهر."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag förstår, det är inte så att man får dubbelt. Hur mycket blir a-kassan ungefär? Lönen var trettioett tusen.",
+   "ar": "أفهم أنه لا يمكنك الحصول على أجزاء مزدوجة. كم تبلغ فائدة التأمين ضد البطالة؟ الراتب ثلاثون الف الف."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ersättningen är åttio procent av lönen upp till taket, de första tvåhundra dagarna. Sedan sänks den till sjuttio procent.",
+   "ar": "يكون بدل المائتي يوم الأولى ثمانون بالمائة من الراتب ضمن الحد الأعلى. وانخفضت في وقت لاحق إلى سبعون في المئة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill helst hitta nytt jobb snabbt. Finns det utbildning, typ truckkort eller vårdutbildning?",
+   "ar": "أكثر ما أريده هو العثور على وظيفة جديدة بسرعة. هل هناك تدريب متاح، مثل رخصة رافعة شوكية أو التدريب على التمريض؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Arbetsförmedlingen kan erbjuda arbetsmarknadsutbildning om det ökar dina chanser. Vi samordnar med din handlingsplan här.",
+   "ar": "يمكن لمكاتب التوظيف توفير التدريب لسوق العمل إذا كان ذلك يحسن الفرص. نحن نقوم بالتنسيق مع خطة العمل الخاصة بك هنا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag söker redan jobb, tre ansökningar den här veckan. Men många kräver körkort, jag har bara cykel.",
+   "ar": "أنا أبحث بالفعل عن وظيفة وقد تقدمت بطلب إلى ثلاثة طلبات هذا الأسبوع. لكن الكثير منهم يحتاجون إلى رخصة قيادة وأنا لا أملك سوى دراجة هوائية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Redovisa ansökningarna i aktivitetsrapporten mellan den första och fjortonde. Missad rapport kan ge avstängning från ersättning.",
+   "ar": "الإبلاغ عن التطبيقات في تقارير النشاط بين اليوم الأول والرابع عشر. قد يؤدي عدم وجود تقرير إلى تعليق المزايا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det ska jag komma ihåg. Kan ni skriva datumen på en lapp? Mitt huvud är fullt just nu.",
+   "ar": "سوف أتذكر. هل يمكنك كتابة التاريخ على الورق؟ ذهني مشوش للغاية الآن."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Självklart. Vi gör en tidslinje: anmälan måndag, karens, första utbetalning och uppföljning om tre veckor.",
+   "ar": "بالتأكيد. نقوم بوضع جدول زمني: التسجيل يوم الاثنين، فترة الانتظار، التوزيع الأول، المتابعة بعد ثلاثة أسابيع."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Din anställning upphör den sista februari. Vi planerar övergången mellan lön, a-kassa och eventuellt försörjningsstöd.",
+   "answer_start": 18.58,
+   "answer_lang": "ar",
+   "answer_text": "تنتهي مهمتك في نهاية شهر فبراير. دعونا نخطط للعلاقة بين الأجور واستحقاقات التأمين ضد البطالة واستحقاقات الكفاف المحتملة.",
+   "end": 30.7
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 32.2,
+   "orig_lang": "ar",
+   "orig_text": "لقد طردت بسبب نقص الوظائف. عملت في المصنع لمدة ست سنوات وشعرت وكأنني حلم.",
+   "answer_start": 46.74,
+   "answer_lang": "sv",
+   "answer_text": "Jag blev uppsagd på grund av arbetsbrist. Jag har jobbat på fabriken i sex år, det känns overkligt.",
+   "end": 55.93
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 57.43,
+   "orig_lang": "sv",
+   "orig_text": "Har du fått arbetsgivarintyg och slutlönespecifikation? A-kassan behöver dem för att beräkna din dagpenning.",
+   "answer_start": 74.16,
+   "answer_lang": "ar",
+   "answer_text": "هل حصلت على شهادة صاحب العمل وكعب الراتب النهائي؟ يطلب صندوق التأمين ضد البطالة من هذه المعلومات أن تقوم بحساب بدلك اليومي.",
+   "end": 86.16
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 87.66,
+   "orig_lang": "ar",
+   "orig_text": "وصلت شهادة صاحب العمل أمس. ولكن لا يزال لدي اثني عشر يوما من الإجازة السنوية. هل سيؤثر ذلك على المخصصات؟",
+   "answer_start": 107.86,
+   "answer_lang": "sv",
+   "answer_text": "Arbetsgivarintyget kom i går. Men jag har semesterdagar kvar, tolv dagar. Påverkar det ersättningen?",
+   "end": 118.64
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 120.14,
+   "orig_lang": "sv",
+   "orig_text": "Semesterersättning kan skjuta upp a-kassan, eftersom du anses försörjd under den tiden. Anmäl dig ändå hos Arbetsförmedlingen första arbetslösa dagen.",
+   "answer_start": 142.01,
+   "answer_lang": "ar",
+   "answer_text": "قد يؤدي تعويض الإجازة السنوية إلى تأجيل استحقاقات التأمين ضد البطالة لأن الأرباح تعتبر مكتسبة خلال تلك الفترة. ومع ذلك، يجب عليك التسجيل لدى مكتب العمل في اليوم الأول من البطالة.",
+   "end": 158.47
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 159.97,
+   "orig_lang": "ar",
+   "orig_text": "اليوم الأول هو يوم الاثنين. هل سأخسر أيامًا إذا قمت بالتسجيل متأخرًا؟ أخشى أن أرتكب الأخطاء.",
+   "answer_start": 177.6,
+   "answer_lang": "sv",
+   "answer_text": "Första dagen är måndag. Om jag anmäler mig sent, förlorar jag dagar då? Jag är rädd att göra fel.",
+   "end": 187.56
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 189.06,
+   "orig_lang": "sv",
+   "orig_text": "Ja, ersättning betalas tidigast från anmälningsdagen. Det finns också sju karensdagar innan dagpenningen börjar betalas ut.",
+   "answer_start": 208.88,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يتم صرف الراتب من تاريخ التسجيل على أقرب تقدير. لا تزال هناك فترة انتظار مدتها سبعة أيام قبل بدء دفع البدلات اليومية.",
+   "end": 221.19
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 222.69,
+   "orig_lang": "ar",
+   "orig_text": "لا مال لسبعة أيام...يجب دفع الإيجار في نهاية الشهر. هل تستطيع حكومة المدينة المساعدة في ذلك الشهر؟",
+   "answer_start": 239.8,
+   "answer_lang": "sv",
+   "answer_text": "Sju dagar utan pengar... och hyran ska betalas den sista. Kan kommunen hjälpa just den månaden?",
+   "end": 249.02
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 250.52,
+   "orig_lang": "sv",
+   "orig_text": "Du kan ansöka om försörjningsstöd för glappet, men slutlönen och semesterersättningen räknas som inkomst den månaden.",
+   "answer_start": 266.63,
+   "answer_lang": "ar",
+   "answer_text": "يمكنك التقدم بطلب للحصول على إعانات المعيشة لسد الفجوة، ولكن الراتب النهائي وتعويض الإجازة السنوية يعتبران دخلاً لذلك الشهر.",
+   "end": 278.32
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 279.82,
+   "orig_lang": "ar",
+   "orig_text": "أفهم أنه لا يمكنك الحصول على أجزاء مزدوجة. كم تبلغ فائدة التأمين ضد البطالة؟ الراتب ثلاثون الف الف.",
+   "answer_start": 298.66,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår, det är inte så att man får dubbelt. Hur mycket blir a-kassan ungefär? Lönen var trettioett tusen.",
+   "end": 309.21
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 310.71,
+   "orig_lang": "sv",
+   "orig_text": "Ersättningen är åttio procent av lönen upp till taket, de första tvåhundra dagarna. Sedan sänks den till sjuttio procent.",
+   "answer_start": 328.69,
+   "answer_lang": "ar",
+   "answer_text": "يكون بدل المائتي يوم الأولى ثمانون بالمائة من الراتب ضمن الحد الأعلى. وانخفضت في وقت لاحق إلى سبعون في المئة.",
+   "end": 338.92
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 340.42,
+   "orig_lang": "ar",
+   "orig_text": "أكثر ما أريده هو العثور على وظيفة جديدة بسرعة. هل هناك تدريب متاح، مثل رخصة رافعة شوكية أو التدريب على التمريض؟",
+   "answer_start": 358.56,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill helst hitta nytt jobb snabbt. Finns det utbildning, typ truckkort eller vårdutbildning?",
+   "end": 366.89
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 368.39,
+   "orig_lang": "sv",
+   "orig_text": "Arbetsförmedlingen kan erbjuda arbetsmarknadsutbildning om det ökar dina chanser. Vi samordnar med din handlingsplan här.",
+   "answer_start": 386.38,
+   "answer_lang": "ar",
+   "answer_text": "يمكن لمكاتب التوظيف توفير التدريب لسوق العمل إذا كان ذلك يحسن الفرص. نحن نقوم بالتنسيق مع خطة العمل الخاصة بك هنا.",
+   "end": 397.92
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 399.42,
+   "orig_lang": "ar",
+   "orig_text": "أنا أبحث بالفعل عن وظيفة وقد تقدمت بطلب إلى ثلاثة طلبات هذا الأسبوع. لكن الكثير منهم يحتاجون إلى رخصة قيادة وأنا لا أملك سوى دراجة هوائية.",
+   "answer_start": 420.09,
+   "answer_lang": "sv",
+   "answer_text": "Jag söker redan jobb, tre ansökningar den här veckan. Men många kräver körkort, jag har bara cykel.",
+   "end": 429.15
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 430.65,
+   "orig_lang": "sv",
+   "orig_text": "Redovisa ansökningarna i aktivitetsrapporten mellan den första och fjortonde. Missad rapport kan ge avstängning från ersättning.",
+   "answer_start": 449.74,
+   "answer_lang": "ar",
+   "answer_text": "الإبلاغ عن التطبيقات في تقارير النشاط بين اليوم الأول والرابع عشر. قد يؤدي عدم وجود تقرير إلى تعليق المزايا.",
+   "end": 460.33
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 461.83,
+   "orig_lang": "ar",
+   "orig_text": "سوف أتذكر. هل يمكنك كتابة التاريخ على الورق؟ ذهني مشوش للغاية الآن.",
+   "answer_start": 477.3,
+   "answer_lang": "sv",
+   "answer_text": "Det ska jag komma ihåg. Kan ni skriva datumen på en lapp? Mitt huvud är fullt just nu.",
+   "end": 486.27
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 487.77,
+   "orig_lang": "sv",
+   "orig_text": "Självklart. Vi gör en tidslinje: anmälan måndag, karens, första utbetalning och uppföljning om tre veckor.",
+   "answer_start": 506.78,
+   "answer_lang": "ar",
+   "answer_text": "بالتأكيد. نقوم بوضع جدول زمني: التسجيل يوم الاثنين، فترة الانتظار، التوزيع الأول، المتابعة بعد ثلاثة أسابيع.",
+   "end": 519.16
+  }
+ ],
+ "duration": 521.43
+}

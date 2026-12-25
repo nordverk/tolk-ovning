@@ -1,0 +1,308 @@
+{
+ "title": "银行账户与流水审查 kontoutdrag",
+ "lang": "ar",
+ "stem": "tolk-extra-ekonomi-09-kontoutdrag",
+ "domain": "social",
+ "group": "vaxjo-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "För att pröva ansökan behöver vi kontoutdrag från samtliga konton, även sparkonton och konton utomlands.",
+   "ar": "من أجل مراجعة الطلبات، نطلب بيانات من جميع الحسابات، بما في ذلك حسابات التوفير والحسابات الأجنبية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Varför tre månader bakåt? Jag känner mig övervakad, som om ni tror att jag ljuger.",
+   "ar": "لماذا العودة ثلاثة أشهر؟ أشعر بأنني مراقب، وكأنك تعتقد أنني أكذب."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är standard för alla sökande. Vi kontrollerar inkomster, insättningar och om det finns tillgångar som ska användas först.",
+   "ar": "هذا هو المعيار لجميع المتقدمين. نحن نتحقق من الدخل والإيصالات وما إذا كانت هناك أصول يجب استخدامها أولاً."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det finns en insättning på åtta tusen i oktober. Det var min bror som betalade tillbaka ett gammalt lån.",
+   "ar": "في أكتوبر كان هناك ربح قدره ثمانية ألفًا يوان. لقد كان سداداً لقرض أخي القديم."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då behöver vi en förklaring och helst ett låneavtal eller meddelanden som visar att det var återbetalning, annars räknas det som inkomst.",
+   "ar": "ثم نحتاج إلى توضيح أنه من الأفضل أن يكون لديك اتفاقية قرض أو معلومات تثبت سداده، وإلا فسيتم احتسابه كدخل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi skrev inget avtal, det är familj. Ska jag straffas för det? Det känns orättvist.",
+   "ar": "لم نكتب اتفاقًا، نحن عائلة. هل سأعاقب على هذا؟ إنه شعور غير عادل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Inte straffas, men bevisbördan ligger på sökanden. En skriftlig förklaring från din bror kan räcka för bedömningen.",
+   "ar": "لا توجد عقوبة، ولكن عبء الإثبات يقع على عاتق مقدم الطلب. قد يكون بيان مكتوب من أخيك كافيا للتقييم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har också Swish från vänner, små belopp, femtio, hundra kronor för mat vi delat.",
+   "ar": "كما حصلت أيضًا على تحويلات سويش من الأصدقاء، بمبالغ صغيرة، خمسين أو مائة كرونة، لتقاسم الطعام."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Små Swish som är kostnadsdelning kan vi bortse från om det framgår, men regelbundna insättningar bedöms som inkomst.",
+   "ar": "يمكننا أن نتجاهل الـSwish الصغير الذي يمكن اعتباره مشاركة في النفقات، لكن الإيصالات المنتظمة ستعتبر بمثابة دخل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Och uttag i kontanter, två tusen varje månad? Det är till marknaden, de tar inte kort.",
+   "ar": "والسحب النقدي ألفين في الشهر؟ هذا إلى السوق، ولا يأخذون بطاقات."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kontantuttag ifrågasätts om de är stora eller täta, eftersom vi inte kan se vad pengarna använts till. Spara kvitton framöver.",
+   "ar": "يتم التشكيك في عمليات السحب النقدي الكبيرة أو المتكررة لأننا لا نستطيع رؤية الغرض من الأموال. يرجى حفظ إيصالك لاستخدامه في المستقبل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag sålde min gamla cykel för ett tusen femhundra på nätet. Det syns också, är det ett problem?",
+   "ar": "لقد بعت دراجتي القديمة عبر الإنترنت بمبلغ ألف وخمسمائة. أستطيع أن أرى هذا أيضًا، هل هناك أي مشكلة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Försäljning av personliga tillhörigheter räknas normalt som inkomst den månaden, men enstaka småbelopp påverkar sällan hela beslutet.",
+   "ar": "عادة ما يتم احتساب بيع المتعلقات الشخصية ضمن الدخل الشهري، ولكن نادرا ما يؤثر مبلغ صغير على القرار بأكمله."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det är så mycket papper. Kan jag skicka skärmbilder från bankappen i stället för utskrifter?",
+   "ar": "هناك الكثير من المواد. هل يمكنني إرسال لقطة شاشة لتطبيق الخدمات المصرفية بدلاً من النسخة المطبوعة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Skärmbilder godtas inte alltid eftersom de kan redigeras. Ladda ner kontoutdraget som pdf från internetbanken, med kontonummer synligt.",
+   "ar": "لا يتم قبول لقطات الشاشة دائمًا حيث يمكن تحريرها. يرجى تنزيل كشف الحساب بصيغة PDF من الخدمات المصرفية عبر الإنترنت لتتمكن من رؤية رقم الحساب."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej, jag laddar ner i kväll. Men mitt konto i hemlandet är tomt sedan länge, måste det också med?",
+   "ar": "حسنًا، سأقوم بتنزيله الليلة. لكن الحساب في بلدي الأصلي ظل فارغًا منذ فترة طويلة، فهل لا يزال يتعين علي دفعه؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, även tomma konton ska redovisas, så att utredningen är fullständig. Sedan fattar vi beslut utan dröjsmål.",
+   "ar": "نعم، يجب أيضاً الإعلان عن الحسابات الفارغة حتى يتم استكمال التحقيق. وبعد ذلك سنتخذ القرار في أسرع وقت ممكن."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "För att pröva ansökan behöver vi kontoutdrag från samtliga konton, även sparkonton och konton utomlands.",
+   "answer_start": 14.65,
+   "answer_lang": "ar",
+   "answer_text": "من أجل مراجعة الطلبات، نطلب بيانات من جميع الحسابات، بما في ذلك حسابات التوفير والحسابات الأجنبية.",
+   "end": 24.32
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 25.82,
+   "orig_lang": "ar",
+   "orig_text": "لماذا العودة ثلاثة أشهر؟ أشعر بأنني مراقب، وكأنك تعتقد أنني أكذب.",
+   "answer_start": 38.95,
+   "answer_lang": "sv",
+   "answer_text": "Varför tre månader bakåt? Jag känner mig övervakad, som om ni tror att jag ljuger.",
+   "end": 46.96
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 48.46,
+   "orig_lang": "sv",
+   "orig_text": "Det är standard för alla sökande. Vi kontrollerar inkomster, insättningar och om det finns tillgångar som ska användas först.",
+   "answer_start": 66.81,
+   "answer_lang": "ar",
+   "answer_text": "هذا هو المعيار لجميع المتقدمين. نحن نتحقق من الدخل والإيصالات وما إذا كانت هناك أصول يجب استخدامها أولاً.",
+   "end": 77.92
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 79.42,
+   "orig_lang": "ar",
+   "orig_text": "في أكتوبر كان هناك ربح قدره ثمانية ألفًا يوان. لقد كان سداداً لقرض أخي القديم.",
+   "answer_start": 93.44,
+   "answer_lang": "sv",
+   "answer_text": "Det finns en insättning på åtta tusen i oktober. Det var min bror som betalade tillbaka ett gammalt lån.",
+   "end": 102.06
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 103.56,
+   "orig_lang": "sv",
+   "orig_text": "Då behöver vi en förklaring och helst ett låneavtal eller meddelanden som visar att det var återbetalning, annars räknas det som inkomst.",
+   "answer_start": 120.51,
+   "answer_lang": "ar",
+   "answer_text": "ثم نحتاج إلى توضيح أنه من الأفضل أن يكون لديك اتفاقية قرض أو معلومات تثبت سداده، وإلا فسيتم احتسابه كدخل.",
+   "end": 131.19
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 132.69,
+   "orig_lang": "ar",
+   "orig_text": "لم نكتب اتفاقًا، نحن عائلة. هل سأعاقب على هذا؟ إنه شعور غير عادل.",
+   "answer_start": 147.93,
+   "answer_lang": "sv",
+   "answer_text": "Vi skrev inget avtal, det är familj. Ska jag straffas för det? Det känns orättvist.",
+   "end": 156.96
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 158.46,
+   "orig_lang": "sv",
+   "orig_text": "Inte straffas, men bevisbördan ligger på sökanden. En skriftlig förklaring från din bror kan räcka för bedömningen.",
+   "answer_start": 176.53,
+   "answer_lang": "ar",
+   "answer_text": "لا توجد عقوبة، ولكن عبء الإثبات يقع على عاتق مقدم الطلب. قد يكون بيان مكتوب من أخيك كافيا للتقييم.",
+   "end": 187.29
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 188.79,
+   "orig_lang": "ar",
+   "orig_text": "كما حصلت أيضًا على تحويلات سويش من الأصدقاء، بمبالغ صغيرة، خمسين أو مائة كرونة، لتقاسم الطعام.",
+   "answer_start": 203.84,
+   "answer_lang": "sv",
+   "answer_text": "Jag har också Swish från vänner, små belopp, femtio, hundra kronor för mat vi delat.",
+   "end": 211.43
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 212.93,
+   "orig_lang": "sv",
+   "orig_text": "Små Swish som är kostnadsdelning kan vi bortse från om det framgår, men regelbundna insättningar bedöms som inkomst.",
+   "answer_start": 229.04,
+   "answer_lang": "ar",
+   "answer_text": "يمكننا أن نتجاهل الـSwish الصغير الذي يمكن اعتباره مشاركة في النفقات، لكن الإيصالات المنتظمة ستعتبر بمثابة دخل.",
+   "end": 239.43
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 240.93,
+   "orig_lang": "ar",
+   "orig_text": "والسحب النقدي ألفين في الشهر؟ هذا إلى السوق، ولا يأخذون بطاقات.",
+   "answer_start": 253.78,
+   "answer_lang": "sv",
+   "answer_text": "Och uttag i kontanter, två tusen varje månad? Det är till marknaden, de tar inte kort.",
+   "end": 262.4
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 263.9,
+   "orig_lang": "sv",
+   "orig_text": "Kontantuttag ifrågasätts om de är stora eller täta, eftersom vi inte kan se vad pengarna använts till. Spara kvitton framöver.",
+   "answer_start": 283.62,
+   "answer_lang": "ar",
+   "answer_text": "يتم التشكيك في عمليات السحب النقدي الكبيرة أو المتكررة لأننا لا نستطيع رؤية الغرض من الأموال. يرجى حفظ إيصالك لاستخدامه في المستقبل.",
+   "end": 296.1
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 297.6,
+   "orig_lang": "ar",
+   "orig_text": "لقد بعت دراجتي القديمة عبر الإنترنت بمبلغ ألف وخمسمائة. أستطيع أن أرى هذا أيضًا، هل هناك أي مشكلة؟",
+   "answer_start": 314.43,
+   "answer_lang": "sv",
+   "answer_text": "Jag sålde min gamla cykel för ett tusen femhundra på nätet. Det syns också, är det ett problem?",
+   "end": 323.07
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 324.57,
+   "orig_lang": "sv",
+   "orig_text": "Försäljning av personliga tillhörigheter räknas normalt som inkomst den månaden, men enstaka småbelopp påverkar sällan hela beslutet.",
+   "answer_start": 342.8,
+   "answer_lang": "ar",
+   "answer_text": "عادة ما يتم احتساب بيع المتعلقات الشخصية ضمن الدخل الشهري، ولكن نادرا ما يؤثر مبلغ صغير على القرار بأكمله.",
+   "end": 353.09
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 354.59,
+   "orig_lang": "ar",
+   "orig_text": "هناك الكثير من المواد. هل يمكنني إرسال لقطة شاشة لتطبيق الخدمات المصرفية بدلاً من النسخة المطبوعة؟",
+   "answer_start": 370.95,
+   "answer_lang": "sv",
+   "answer_text": "Det är så mycket papper. Kan jag skicka skärmbilder från bankappen i stället för utskrifter?",
+   "end": 379.04
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 380.54,
+   "orig_lang": "sv",
+   "orig_text": "Skärmbilder godtas inte alltid eftersom de kan redigeras. Ladda ner kontoutdraget som pdf från internetbanken, med kontonummer synligt.",
+   "answer_start": 402.08,
+   "answer_lang": "ar",
+   "answer_text": "لا يتم قبول لقطات الشاشة دائمًا حيث يمكن تحريرها. يرجى تنزيل كشف الحساب بصيغة PDF من الخدمات المصرفية عبر الإنترنت لتتمكن من رؤية رقم الحساب.",
+   "end": 416.48
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 417.98,
+   "orig_lang": "ar",
+   "orig_text": "حسنًا، سأقوم بتنزيله الليلة. لكن الحساب في بلدي الأصلي ظل فارغًا منذ فترة طويلة، فهل لا يزال يتعين علي دفعه؟",
+   "answer_start": 436.68,
+   "answer_lang": "sv",
+   "answer_text": "Okej, jag laddar ner i kväll. Men mitt konto i hemlandet är tomt sedan länge, måste det också med?",
+   "end": 445.28
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 446.78,
+   "orig_lang": "sv",
+   "orig_text": "Ja, även tomma konton ska redovisas, så att utredningen är fullständig. Sedan fattar vi beslut utan dröjsmål.",
+   "answer_start": 465.93,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يجب أيضاً الإعلان عن الحسابات الفارغة حتى يتم استكمال التحقيق. وبعد ذلك سنتخذ القرار في أسرع وقت ممكن.",
+   "end": 477.35
+  }
+ ],
+ "duration": 479.65
+}

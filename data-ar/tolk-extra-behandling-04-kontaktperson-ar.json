@@ -1,0 +1,325 @@
+{
+ "title": "接触人匹配 (Kontaktperson – matchning)",
+ "lang": "ar",
+ "stem": "tolk-extra-behandling-04-kontaktperson",
+ "domain": "social",
+ "group": "vaxjo-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har beviljats insatsen kontaktperson enligt socialtjänstlagen, fyra timmar i veckan under sex månader.",
+   "ar": "بموجب قانون الخدمات الاجتماعية، تمت الموافقة على حصولك على خدمات الاتصال لمدة أربع ساعات أسبوعيًا لمدة ستة أشهر."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad gör en kontaktperson egentligen? Är det som en övervakare som kontrollerar mig?",
+   "ar": "ما الذي يفعله الاتصال بالناس بالضبط؟ هل تشرف علي مثل المشرف؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, kontaktpersonen är ett socialt stöd, någon att träffa regelbundet, göra aktiviteter med och bryta isoleringen tillsammans med.",
+   "ar": "لا، التواصل مع الناس هو دعم اجتماعي، والاجتماع بانتظام وممارسة الأنشطة معًا يمكن أن يساعدك على الخروج من العزلة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har inga vänner kvar. Alla gamla kompisar dricker, och dem måste jag undvika.",
+   "ar": "لم يعد لدي أصدقاء. لقد شرب جميع أصدقائي السابقين وكان علي أن أتجنبهم."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Precis därför är insatsen viktig. Vi matchar utifrån intressen och personlighet. Vad tycker du om att göra på fritiden?",
+   "ar": "ولهذا السبب تعتبر هذه الخدمة مهمة. نحن نتطابق على أساس المصالح والشخصية. ماذا تفعل في وقت فراغك؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Förut fiskade jag mycket och lagade mat. Nu sitter jag mest hemma framför teven.",
+   "ar": "كنت أصطاد السمك وأطبخ كثيرًا. في الوقت الحاضر، يجلس معظم الناس في المنزل ويشاهدون التلفاز."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då söker vi en kontaktperson som gillar friluftsliv. Föredrar du en man eller kvinna, och spelar åldern någon roll?",
+   "ar": "ثم نجد جهة اتصال تحب الأنشطة الخارجية. هل تفضل أن تكون ذكرا أم أنثى؟ هل هناك أي متطلبات للعمر؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "En man i min ålder kanske, runt fyrtio. Någon som förstår hur det är, utan att döma.",
+   "ar": "رجل في نفس عمري تقريبا، في الأربعين من عمره. شخص يفهم وضعي ولا يحكم علي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kontaktpersonen har tystnadsplikt och rapporterar bara till mig om ni uteblir från träffarna eller om något allvarligt händer.",
+   "ar": "يقع على عاتق جهات الاتصال واجب الحفاظ على السرية ولن يقوموا بإبلاغي إلا في حالة تغيبك عن الموعد أو في حالة ظهور موقف خطير."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får han hjälpa mig med praktiska saker, som att gå till myndigheter? Jag blir så stressad av blanketter.",
+   "ar": "هل يمكنه مساعدتي في الأمور العملية، مثل الذهاب إلى المكاتب الحكومية؟ لقد شعرت بالتوتر بمجرد أن رأيت النموذج."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, han kan följa med som stöd, men han är inte god man och hanterar inte din ekonomi. Det är viktigt att rollerna är tydliga.",
+   "ar": "نعم، يمكنه مرافقتك لتقديم الدعم، لكنه ليس وليًا ولا يتولى شؤونك المالية. ومن المهم أن تكون هناك أدوار واضحة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad kostar det? Jag har försörjningsstöd och nästan inga pengar över.",
+   "ar": "كم سيكلف ذلك؟ كنت أعيش على بدل المعيشة ولم يتبق لدي أي أموال تقريبًا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Insatsen är kostnadsfri för dig. Kontaktpersonen får arvode och omkostnadsersättning från kommunen för gemensamma aktiviteter.",
+   "ar": "هذه الخدمة مجانية لك. يتلقى الأشخاص المسؤولون عن الاتصال مكافأة من البلدية ودعمًا لتكاليف الأنشطة المشتركة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tänk om vi inte trivs ihop? Måste jag fortsätta ändå i sex månader?",
+   "ar": "ماذا لو لم نتفق؟ هل يجب علي الاستمرار لمدة ستة أشهر أخرى؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ni träffas först här tillsammans med mig den tjugofjärde januari. Känns det fel kan vi avbryta och söka en ny matchning.",
+   "ar": "ستقابلني أولاً هنا في أربعة وعشرون يناير. إذا لم يكن الأمر مناسبًا، فيمكننا إلغاء المباراة وإعادة المباراة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det låter bra. Jag vill ha någon att ringa när suget kommer på kvällen.",
+   "ar": "ًيبدو جيدا. أردت أن يتصل بي شخص ما عندما تضربني الرغبة الشديدة في تناول الكحول في الليل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kontaktpersonen är inte tillgänglig dygnet runt, men ni bestämmer fasta träfftider, till exempel onsdagar och lördagar eftermiddag.",
+   "ar": "جهة الاتصال غير متاحة على مدار أربعة وعشرون ساعة طوال أيام الأسبوع، ولكن يمكنك الاتفاق على وقت محدد للاجتماع، مثل الأربعاء والسبت بعد الظهر."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej, jag provar. Fiske i vår vore faktiskt något att se fram emot.",
+   "ar": "حسنًا، سأحاول. إن الذهاب لصيد الأسماك في الربيع أمر يستحق التطلع إليه بالفعل."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har beviljats insatsen kontaktperson enligt socialtjänstlagen, fyra timmar i veckan under sex månader.",
+   "answer_start": 14.65,
+   "answer_lang": "ar",
+   "answer_text": "بموجب قانون الخدمات الاجتماعية، تمت الموافقة على حصولك على خدمات الاتصال لمدة أربع ساعات أسبوعيًا لمدة ستة أشهر.",
+   "end": 25.54
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 27.04,
+   "orig_lang": "ar",
+   "orig_text": "ما الذي يفعله الاتصال بالناس بالضبط؟ هل تشرف علي مثل المشرف؟",
+   "answer_start": 39.52,
+   "answer_lang": "sv",
+   "answer_text": "Vad gör en kontaktperson egentligen? Är det som en övervakare som kontrollerar mig?",
+   "end": 47.2
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 48.7,
+   "orig_lang": "sv",
+   "orig_text": "Nej, kontaktpersonen är ett socialt stöd, någon att träffa regelbundet, göra aktiviteter med och bryta isoleringen tillsammans med.",
+   "answer_start": 66.46,
+   "answer_lang": "ar",
+   "answer_text": "لا، التواصل مع الناس هو دعم اجتماعي، والاجتماع بانتظام وممارسة الأنشطة معًا يمكن أن يساعدك على الخروج من العزلة.",
+   "end": 77.45
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 78.95,
+   "orig_lang": "ar",
+   "orig_text": "لم يعد لدي أصدقاء. لقد شرب جميع أصدقائي السابقين وكان علي أن أتجنبهم.",
+   "answer_start": 92.04,
+   "answer_lang": "sv",
+   "answer_text": "Jag har inga vänner kvar. Alla gamla kompisar dricker, och dem måste jag undvika.",
+   "end": 99.53
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 101.03,
+   "orig_lang": "sv",
+   "orig_text": "Precis därför är insatsen viktig. Vi matchar utifrån intressen och personlighet. Vad tycker du om att göra på fritiden?",
+   "answer_start": 122.39,
+   "answer_lang": "ar",
+   "answer_text": "ولهذا السبب تعتبر هذه الخدمة مهمة. نحن نتطابق على أساس المصالح والشخصية. ماذا تفعل في وقت فراغك؟",
+   "end": 133.71
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 135.21,
+   "orig_lang": "ar",
+   "orig_text": "كنت أصطاد السمك وأطبخ كثيرًا. في الوقت الحاضر، يجلس معظم الناس في المنزل ويشاهدون التلفاز.",
+   "answer_start": 151.39,
+   "answer_lang": "sv",
+   "answer_text": "Förut fiskade jag mycket och lagade mat. Nu sitter jag mest hemma framför teven.",
+   "end": 158.93
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 160.43,
+   "orig_lang": "sv",
+   "orig_text": "Då söker vi en kontaktperson som gillar friluftsliv. Föredrar du en man eller kvinna, och spelar åldern någon roll?",
+   "answer_start": 178.18,
+   "answer_lang": "ar",
+   "answer_text": "ثم نجد جهة اتصال تحب الأنشطة الخارجية. هل تفضل أن تكون ذكرا أم أنثى؟ هل هناك أي متطلبات للعمر؟",
+   "end": 189.39
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 190.89,
+   "orig_lang": "ar",
+   "orig_text": "رجل في نفس عمري تقريبا، في الأربعين من عمره. شخص يفهم وضعي ولا يحكم علي.",
+   "answer_start": 204.73,
+   "answer_lang": "sv",
+   "answer_text": "En man i min ålder kanske, runt fyrtio. Någon som förstår hur det är, utan att döma.",
+   "end": 212.82
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 214.32,
+   "orig_lang": "sv",
+   "orig_text": "Kontaktpersonen har tystnadsplikt och rapporterar bara till mig om ni uteblir från träffarna eller om något allvarligt händer.",
+   "answer_start": 229.41,
+   "answer_lang": "ar",
+   "answer_text": "يقع على عاتق جهات الاتصال واجب الحفاظ على السرية ولن يقوموا بإبلاغي إلا في حالة تغيبك عن الموعد أو في حالة ظهور موقف خطير.",
+   "end": 241.0
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 242.5,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنه مساعدتي في الأمور العملية، مثل الذهاب إلى المكاتب الحكومية؟ لقد شعرت بالتوتر بمجرد أن رأيت النموذج.",
+   "answer_start": 260.31,
+   "answer_lang": "sv",
+   "answer_text": "Får han hjälpa mig med praktiska saker, som att gå till myndigheter? Jag blir så stressad av blanketter.",
+   "end": 269.01
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 270.51,
+   "orig_lang": "sv",
+   "orig_text": "Ja, han kan följa med som stöd, men han är inte god man och hanterar inte din ekonomi. Det är viktigt att rollerna är tydliga.",
+   "answer_start": 289.48,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يمكنه مرافقتك لتقديم الدعم، لكنه ليس وليًا ولا يتولى شؤونك المالية. ومن المهم أن تكون هناك أدوار واضحة.",
+   "end": 301.77
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 303.27,
+   "orig_lang": "ar",
+   "orig_text": "كم سيكلف ذلك؟ كنت أعيش على بدل المعيشة ولم يتبق لدي أي أموال تقريبًا.",
+   "answer_start": 316.68,
+   "answer_lang": "sv",
+   "answer_text": "Vad kostar det? Jag har försörjningsstöd och nästan inga pengar över.",
+   "end": 323.37
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 324.87,
+   "orig_lang": "sv",
+   "orig_text": "Insatsen är kostnadsfri för dig. Kontaktpersonen får arvode och omkostnadsersättning från kommunen för gemensamma aktiviteter.",
+   "answer_start": 343.88,
+   "answer_lang": "ar",
+   "answer_text": "هذه الخدمة مجانية لك. يتلقى الأشخاص المسؤولون عن الاتصال مكافأة من البلدية ودعمًا لتكاليف الأنشطة المشتركة.",
+   "end": 354.99
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 356.49,
+   "orig_lang": "ar",
+   "orig_text": "ماذا لو لم نتفق؟ هل يجب علي الاستمرار لمدة ستة أشهر أخرى؟",
+   "answer_start": 368.22,
+   "answer_lang": "sv",
+   "answer_text": "Tänk om vi inte trivs ihop? Måste jag fortsätta ändå i sex månader?",
+   "end": 375.33
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 376.83,
+   "orig_lang": "sv",
+   "orig_text": "Ni träffas först här tillsammans med mig den tjugofjärde januari. Känns det fel kan vi avbryta och söka en ny matchning.",
+   "answer_start": 394.62,
+   "answer_lang": "ar",
+   "answer_text": "ستقابلني أولاً هنا في أربعة وعشرون يناير. إذا لم يكن الأمر مناسبًا، فيمكننا إلغاء المباراة وإعادة المباراة.",
+   "end": 405.93
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 407.43,
+   "orig_lang": "ar",
+   "orig_text": "ًيبدو جيدا. أردت أن يتصل بي شخص ما عندما تضربني الرغبة الشديدة في تناول الكحول في الليل.",
+   "answer_start": 422.44,
+   "answer_lang": "sv",
+   "answer_text": "Det låter bra. Jag vill ha någon att ringa när suget kommer på kvällen.",
+   "end": 428.49
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 429.99,
+   "orig_lang": "sv",
+   "orig_text": "Kontaktpersonen är inte tillgänglig dygnet runt, men ni bestämmer fasta träfftider, till exempel onsdagar och lördagar eftermiddag.",
+   "answer_start": 446.85,
+   "answer_lang": "ar",
+   "answer_text": "جهة الاتصال غير متاحة على مدار أربعة وعشرون ساعة طوال أيام الأسبوع، ولكن يمكنك الاتفاق على وقت محدد للاجتماع، مثل الأربعاء والسبت بعد الظهر.",
+   "end": 459.93
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 461.43,
+   "orig_lang": "ar",
+   "orig_text": "حسنًا، سأحاول. إن الذهاب لصيد الأسماك في الربيع أمر يستحق التطلع إليه بالفعل.",
+   "answer_start": 475.73,
+   "answer_lang": "sv",
+   "answer_text": "Okej, jag provar. Fiske i vår vore faktiskt något att se fram emot.",
+   "end": 483.04
+  }
+ ],
+ "duration": 485.34
+}

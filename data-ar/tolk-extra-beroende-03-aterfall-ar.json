@@ -1,0 +1,325 @@
+{
+ "title": "复发后谈话 (aterfall)",
+ "lang": "ar",
+ "stem": "tolk-extra-beroende-03-aterfall",
+ "domain": "social",
+ "group": "vaxjo-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Tack för att du kom i dag trots att det känns tungt. Ett återfall betyder inte att all behandling har misslyckats, men vi behöver förstå vad som hände.",
+   "ar": "أشكركم على حضوركم اليوم، على الرغم من ثقل قلبي. الانتكاس لا يعني أن جميع العلاجات قد فشلت، ولكن علينا أن نفهم ما يحدث."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag skäms så mycket. Jag var nykter i fyra månader, hundratjugotre dagar, och så förstörde jag allt på en helg.",
+   "ar": "أشعر بالخجل الشديد. لقد توقفت عن الشرب لمدة أربعة أشهر، ومائة وثلاثة وعشرون يومًا، وانتهى بي الأمر بإفساد عطلة نهاية أسبوع واحدة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Berätta från början. När började suget, och vilka varningssignaler märkte du dagarna före återfallet?",
+   "ar": "دعونا نتحدث عن ذلك من البداية. متى بدأ إدمان الكحول؟ ما هي العلامات التحذيرية التي لاحظتها في الأيام التي سبقت الانتكاس؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "På onsdagen fick jag besked om att jag inte fick jobbet. Jag slutade gå på mötena, sov dåligt och tänkte bara på sprit.",
+   "ar": "علمت يوم الأربعاء أنني لم أحصل على الوظيفة. توقفت عن الذهاب إلى الحفلات، ولم أستطع النوم جيدًا، وكان ذهني ممتلئًا بالكحول."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det låter som klassiska risksituationer: besvikelse, isolering och sömnbrist. Vad hände på fredagen när du drack första glaset?",
+   "ar": "يبدو هذا وكأنه سيناريو خطر كلاسيكي: خيبة الأمل، والعزلة، والحرمان من النوم. ماذا حدث عندما تناولت مشروبك الأول يوم الجمعة؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag gick förbi Systembolaget på väg hem. Jag sa till mig själv: bara en öl. Sen blev det sex öl och en flaska vin samma kväll.",
+   "ar": "في طريق عودتي إلى المنزل مررت بمتجر الخمور الذي تديره الدولة. قلت لنفسي: اشرب بيرة واحدة فقط. انتهى بي الأمر بشرب ستة أنواع من البيرة وزجاجة من النبيذ في تلك الليلة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hur mycket drack du totalt under helgen, och fortsatte du på måndagen? Det är viktigt för att bedöma abstinensrisken nu.",
+   "ar": "ما هي الكمية الإجمالية التي شربتها خلال عطلة نهاية الأسبوع؟ هل ستستمر في الشرب يوم الاثنين؟ وهذا مهم لتقييم خطر الانسحاب الآن."
+  },
+  {
+   "speaker": "client",
+   "sv": "Lördag och söndag ungefär en liter vodka sammanlagt. I måndags drack jag tre öl på morgonen för att sluta skaka. I dag har jag inte druckit.",
+   "ar": "حوالي لتر من الفودكا في المجموع يومي السبت والأحد. شربت ثلاثة أنواع من البيرة صباح يوم الاثنين لأتوقف عن المصافحة. لم أشرب اليوم."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hur mår du fysiskt just nu: darrningar, svettningar, illamående, hjärtklappning? Och har du haft självmordstankar efter återfallet?",
+   "ar": "كيف تشعر جسديًا الآن: المصافحة، التعرق، الغثيان، خفقان القلب؟ هل راودتك أفكار انتحارية منذ الانتكاسة؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag skakar lite och mår illa, men inga självmordstankar. Mest skam och ångest. Min dotter vet inte än, hon är femton.",
+   "ar": "لقد اهتزت قليلاً وشعرت بالغثيان، لكن لم يكن لديّ ميول انتحارية. الخجل والقلق بشكل رئيسي. ابنتي لا تعرف ذلك بعد، لكنها في الخامسة عشرة من عمرها."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Skam är vanligt och kan tyvärr leda till fortsatt drickande om man isolerar sig. Vad hjälpte dig att hålla dig nykter under de fyra månaderna?",
+   "ar": "الخجل أمر شائع، وإذا عزل نفسه، يمكن أن يؤدي للأسف إلى الاستمرار في شرب الخمر. ما الذي ساعدك على البقاء متيقظًا خلال تلك الأشهر الأربعة؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Mötena på tisdagar, promenader varje morgon och att ringa min sponsor. Och antabus, jag tog det tre gånger i veckan.",
+   "ar": "اجتماعات يوم الثلاثاء، ونزهات صباحية يومية، ومكالمات هاتفية مع شريك الدعم الخاص بي. و الديسفلفرام الذي أتناوله ثلاث مرات في الأسبوع."
+  },
+  {
+   "speaker": "soc",
+   "sv": "När slutade du med antabus, disulfiram? Många slutar med läkemedlet några veckor före återfallet, ibland omedvetet för att hålla dörren öppen.",
+   "ar": "متى توقفت عن الديسفلفرام؟ يتوقف العديد من الأشخاص عن تناول أدويتهم قبل أسابيع من الانتكاس، وفي بعض الأحيان يتركون لأنفسهم دون وعي مخرجًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "För tre veckor sedan. Jag tänkte att jag klarade mig själv nu. Det var dumt, jag vet det nu.",
+   "ar": "منذ ثلاثة أسابيع. اعتقدت أنني أستطيع أن أفعل ذلك الآن. لقد كان ذلك غبيًا، أعرف ذلك الآن."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi ser det som lärdom, inte som ett misslyckande som person. Jag föreslår tätare kontakt den närmaste månaden, urin- och blodprover samt att återuppta läkemedelsbehandlingen efter läkarbedömning.",
+   "ar": "نحن نرى في هذا درسًا، وليس فشلًا من جانبك. أوصي بالاتصال الوثيق خلال الشهر المقبل، وإجراء اختبارات البول والدم، واستئناف الأدوية بعد التقييم من قبل الطبيب."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ja, jag vill ha mer stöd. Kan vi träffas två gånger i veckan i början? Ensam hemma på kvällarna är svårast.",
+   "ar": "نعم، أريد المزيد من الدعم. هل يمكننا رؤية بعضنا البعض مرتين في الأسبوع في البداية؟ البقاء في المنزل بمفردك في الليل هو الأصعب."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det ordnar vi. Vi bokar måndag och torsdag klockan tretton, och du ringer journumret om suget blir övermäktigt. Vad ska du göra i kväll i stället för att dricka?",
+   "ar": "يمكننا ترتيب ذلك. سنحدد المواعيد الساعة ثلاثة عشر ظهرًا يومي الاثنين والخميس. إذا كان إدمان الكحول لا يمكن السيطرة عليه، يمكنك الاتصال برقم الهاتف المناوب. ماذا ستفعل الليلة بدلا من الشرب؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag ska ringa min sponsor, gå en promenad och äta ordentligt. Och jag ska berätta för min dotter i helgen, ärligt den här gången.",
+   "ar": "أتصل بشركاء الدعم وأذهب للتنزه وتناول الطعام جيدًا. سأخبر ابنتي خلال عطلة نهاية الأسبوع لأكون صادقًا هذه المرة."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Tack för att du kom i dag trots att det känns tungt. Ett återfall betyder inte att all behandling har misslyckats, men vi behöver förstå vad som hände.",
+   "answer_start": 20.17,
+   "answer_lang": "ar",
+   "answer_text": "أشكركم على حضوركم اليوم، على الرغم من ثقل قلبي. الانتكاس لا يعني أن جميع العلاجات قد فشلت، ولكن علينا أن نفهم ما يحدث.",
+   "end": 32.65
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 34.15,
+   "orig_lang": "ar",
+   "orig_text": "أشعر بالخجل الشديد. لقد توقفت عن الشرب لمدة أربعة أشهر، ومائة وثلاثة وعشرون يومًا، وانتهى بي الأمر بإفساد عطلة نهاية أسبوع واحدة.",
+   "answer_start": 55.24,
+   "answer_lang": "sv",
+   "answer_text": "Jag skäms så mycket. Jag var nykter i fyra månader, hundratjugotre dagar, och så förstörde jag allt på en helg.",
+   "end": 64.87
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 66.37,
+   "orig_lang": "sv",
+   "orig_text": "Berätta från början. När började suget, och vilka varningssignaler märkte du dagarna före återfallet?",
+   "answer_start": 83.69,
+   "answer_lang": "ar",
+   "answer_text": "دعونا نتحدث عن ذلك من البداية. متى بدأ إدمان الكحول؟ ما هي العلامات التحذيرية التي لاحظتها في الأيام التي سبقت الانتكاس؟",
+   "end": 96.15
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 97.65,
+   "orig_lang": "ar",
+   "orig_text": "علمت يوم الأربعاء أنني لم أحصل على الوظيفة. توقفت عن الذهاب إلى الحفلات، ولم أستطع النوم جيدًا، وكان ذهني ممتلئًا بالكحول.",
+   "answer_start": 117.24,
+   "answer_lang": "sv",
+   "answer_text": "På onsdagen fick jag besked om att jag inte fick jobbet. Jag slutade gå på mötena, sov dåligt och tänkte bara på sprit.",
+   "end": 126.61
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 128.11,
+   "orig_lang": "sv",
+   "orig_text": "Det låter som klassiska risksituationer: besvikelse, isolering och sömnbrist. Vad hände på fredagen när du drack första glaset?",
+   "answer_start": 148.0,
+   "answer_lang": "ar",
+   "answer_text": "يبدو هذا وكأنه سيناريو خطر كلاسيكي: خيبة الأمل، والعزلة، والحرمان من النوم. ماذا حدث عندما تناولت مشروبك الأول يوم الجمعة؟",
+   "end": 161.13
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 162.63,
+   "orig_lang": "ar",
+   "orig_text": "في طريق عودتي إلى المنزل مررت بمتجر الخمور الذي تديره الدولة. قلت لنفسي: اشرب بيرة واحدة فقط. انتهى بي الأمر بشرب ستة أنواع من البيرة وزجاجة من النبيذ في تلك الليلة.",
+   "answer_start": 189.24,
+   "answer_lang": "sv",
+   "answer_text": "Jag gick förbi Systembolaget på väg hem. Jag sa till mig själv: bara en öl. Sen blev det sex öl och en flaska vin samma kväll.",
+   "end": 201.15
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 202.65,
+   "orig_lang": "sv",
+   "orig_text": "Hur mycket drack du totalt under helgen, och fortsatte du på måndagen? Det är viktigt för att bedöma abstinensrisken nu.",
+   "answer_start": 220.16,
+   "answer_lang": "ar",
+   "answer_text": "ما هي الكمية الإجمالية التي شربتها خلال عطلة نهاية الأسبوع؟ هل ستستمر في الشرب يوم الاثنين؟ وهذا مهم لتقييم خطر الانسحاب الآن.",
+   "end": 233.24
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 234.74,
+   "orig_lang": "ar",
+   "orig_text": "حوالي لتر من الفودكا في المجموع يومي السبت والأحد. شربت ثلاثة أنواع من البيرة صباح يوم الاثنين لأتوقف عن المصافحة. لم أشرب اليوم.",
+   "answer_start": 257.94,
+   "answer_lang": "sv",
+   "answer_text": "Lördag och söndag ungefär en liter vodka sammanlagt. I måndags drack jag tre öl på morgonen för att sluta skaka. I dag har jag inte druckit.",
+   "end": 270.16
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 271.66,
+   "orig_lang": "sv",
+   "orig_text": "Hur mår du fysiskt just nu: darrningar, svettningar, illamående, hjärtklappning? Och har du haft självmordstankar efter återfallet?",
+   "answer_start": 292.59,
+   "answer_lang": "ar",
+   "answer_text": "كيف تشعر جسديًا الآن: المصافحة، التعرق، الغثيان، خفقان القلب؟ هل راودتك أفكار انتحارية منذ الانتكاسة؟",
+   "end": 304.64
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 306.14,
+   "orig_lang": "ar",
+   "orig_text": "لقد اهتزت قليلاً وشعرت بالغثيان، لكن لم يكن لديّ ميول انتحارية. الخجل والقلق بشكل رئيسي. ابنتي لا تعرف ذلك بعد، لكنها في الخامسة عشرة من عمرها.",
+   "answer_start": 331.68,
+   "answer_lang": "sv",
+   "answer_text": "Jag skakar lite och mår illa, men inga självmordstankar. Mest skam och ångest. Min dotter vet inte än, hon är femton.",
+   "end": 343.75
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 345.25,
+   "orig_lang": "sv",
+   "orig_text": "Skam är vanligt och kan tyvärr leda till fortsatt drickande om man isolerar sig. Vad hjälpte dig att hålla dig nykter under de fyra månaderna?",
+   "answer_start": 364.88,
+   "answer_lang": "ar",
+   "answer_text": "الخجل أمر شائع، وإذا عزل نفسه، يمكن أن يؤدي للأسف إلى الاستمرار في شرب الخمر. ما الذي ساعدك على البقاء متيقظًا خلال تلك الأشهر الأربعة؟",
+   "end": 378.35
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 379.85,
+   "orig_lang": "ar",
+   "orig_text": "اجتماعات يوم الثلاثاء، ونزهات صباحية يومية، ومكالمات هاتفية مع شريك الدعم الخاص بي. و الديسفلفرام الذي أتناوله ثلاث مرات في الأسبوع.",
+   "answer_start": 401.36,
+   "answer_lang": "sv",
+   "answer_text": "Mötena på tisdagar, promenader varje morgon och att ringa min sponsor. Och antabus, jag tog det tre gånger i veckan.",
+   "end": 411.37
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 412.87,
+   "orig_lang": "sv",
+   "orig_text": "När slutade du med antabus, disulfiram? Många slutar med läkemedlet några veckor före återfallet, ibland omedvetet för att hålla dörren öppen.",
+   "answer_start": 434.84,
+   "answer_lang": "ar",
+   "answer_text": "متى توقفت عن الديسفلفرام؟ يتوقف العديد من الأشخاص عن تناول أدويتهم قبل أسابيع من الانتكاس، وفي بعض الأحيان يتركون لأنفسهم دون وعي مخرجًا.",
+   "end": 448.49
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 449.99,
+   "orig_lang": "ar",
+   "orig_text": "منذ ثلاثة أسابيع. اعتقدت أنني أستطيع أن أفعل ذلك الآن. لقد كان ذلك غبيًا، أعرف ذلك الآن.",
+   "answer_start": 467.99,
+   "answer_lang": "sv",
+   "answer_text": "För tre veckor sedan. Jag tänkte att jag klarade mig själv nu. Det var dumt, jag vet det nu.",
+   "end": 477.43
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 478.93,
+   "orig_lang": "sv",
+   "orig_text": "Vi ser det som lärdom, inte som ett misslyckande som person. Jag föreslår tätare kontakt den närmaste månaden, urin- och blodprover samt att återuppta läkemedelsbehandlingen efter läkarbedömning.",
+   "answer_start": 505.33,
+   "answer_lang": "ar",
+   "answer_text": "نحن نرى في هذا درسًا، وليس فشلًا من جانبك. أوصي بالاتصال الوثيق خلال الشهر المقبل، وإجراء اختبارات البول والدم، واستئناف الأدوية بعد التقييم من قبل الطبيب.",
+   "end": 519.85
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 521.35,
+   "orig_lang": "ar",
+   "orig_text": "نعم، أريد المزيد من الدعم. هل يمكننا رؤية بعضنا البعض مرتين في الأسبوع في البداية؟ البقاء في المنزل بمفردك في الليل هو الأصعب.",
+   "answer_start": 543.09,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag vill ha mer stöd. Kan vi träffas två gånger i veckan i början? Ensam hemma på kvällarna är svårast.",
+   "end": 553.71
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 555.21,
+   "orig_lang": "sv",
+   "orig_text": "Det ordnar vi. Vi bokar måndag och torsdag klockan tretton, och du ringer journumret om suget blir övermäktigt. Vad ska du göra i kväll i stället för att dricka?",
+   "answer_start": 579.14,
+   "answer_lang": "ar",
+   "answer_text": "يمكننا ترتيب ذلك. سنحدد المواعيد الساعة ثلاثة عشر ظهرًا يومي الاثنين والخميس. إذا كان إدمان الكحول لا يمكن السيطرة عليه، يمكنك الاتصال برقم الهاتف المناوب. ماذا ستفعل الليلة بدلا من الشرب؟",
+   "end": 598.24
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 599.74,
+   "orig_lang": "ar",
+   "orig_text": "أتصل بشركاء الدعم وأذهب للتنزه وتناول الطعام جيدًا. سأخبر ابنتي خلال عطلة نهاية الأسبوع لأكون صادقًا هذه المرة.",
+   "answer_start": 617.97,
+   "answer_lang": "sv",
+   "answer_text": "Jag ska ringa min sponsor, gå en promenad och äta ordentligt. Och jag ska berätta för min dotter i helgen, ärligt den här gången.",
+   "end": 627.97
+  }
+ ],
+ "duration": 630.3
+}

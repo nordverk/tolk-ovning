@@ -1,0 +1,325 @@
+{
+ "title": "门诊治疗计划制定 (Öppenvård – behandlingsplan)",
+ "lang": "ar",
+ "stem": "tolk-extra-behandling-01-oppenvard",
+ "domain": "social",
+ "group": "vaxjo-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till öppenvårdsbehandlingen. I dag ska vi tillsammans upprätta en individuell behandlingsplan utifrån utredningen och dina egna mål.",
+   "ar": "مرحبا بكم في العلاج في العيادات الخارجية. سنعمل اليوم معًا لوضع خطة علاجية شخصية بناءً على استبيان التقييم وأهدافك الخاصة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack... jag är lite nervös. Jag vet inte riktigt vad öppenvård innebär, måste jag sluta dricka helt direkt?",
+   "ar": "شكرا...أنا متوتر قليلا. لست متأكدًا مما يعنيه العلاج في العيادات الخارجية، فهل يجب علي التوقف عن شرب الخمر تمامًا على الفور؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Öppenvård betyder att du bor hemma och kommer hit på bokade tider. Målet är nykterhet, men vi arbetar stegvis med återfallsprevention och motiverande samtal.",
+   "ar": "العلاج في العيادات الخارجية يعني أنك تعيش في المنزل وتأتي بموجب موعد. الهدف هو الرصانة، لكننا سنتقدم من خلال منع الانتكاسات وإجراء المقابلات التحفيزية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag dricker mest på kvällarna, kanske fyra eller fem starköl. På morgonen mår jag illa och har ångest.",
+   "ar": "كنت أشرب معظم الوقت في المساء، ربما أربع أو خمس علب من البيرة القوية. سأشعر بالغثيان والقلق في الصباح."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då föreslår jag samtal två gånger i veckan, tisdagar och fredagar klockan tio, samt provtagning för alkoholmarkören PEth varannan vecka.",
+   "ar": "ثم أوصي بالتحدث مرتين في الأسبوع، الثلاثاء والجمعة في الساعة عشرة صباحًا، بالإضافة إلى اختبار علامة الكحول PEth كل أسبوعين."
+  },
+  {
+   "speaker": "client",
+   "sv": "Två gånger i veckan... det går nog, men fredagar jobbar jag till klockan tolv. Kan vi ta senare?",
+   "ar": "مرتين في الأسبوع... من المفترض أن ينجح ذلك، لكني أعمل حتى الساعة الثانية عشرة من يوم الجمعة. هل يمكن أن يكون في وقت لاحق؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi bokar fredagar klockan tretton trettio i stället. Behandlingen pågår i tolv veckor, och efter sex veckor gör vi en uppföljning av planen.",
+   "ar": "ثم سننقله إلى الجمعة الساعة واحد وثلاثون ظهرًا. يستمر العلاج لمدة اثني عشر أسبوعًا، مع متابعة تقييم البرنامج بعد ستة أسابيع."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag får ett återfall? Blir jag utskriven då? Det är det jag är mest rädd för.",
+   "ar": "ماذا لو انتكست؟ هل سأحرم من العلاج؟ وهذا هو أكثر ما أخشاه."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, ett återfall leder inte till utskrivning. Det är viktigt att du ringer oss samma dag så att vi kan analysera risksituationen och justera stödet.",
+   "ar": "لا، الانتكاس لن يؤدي إلى فقدان الأهلية. من المهم أن تتصل بنا في نفس اليوم حتى نتمكن من تحليل سيناريو المخاطر وتكييف تدابير الدعم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har svårt att sova utan alkohol. Tankarna bara snurrar, särskilt om ekonomin och skulderna.",
+   "ar": "من الصعب علي أن أنام دون أن أشرب الخمر. كانت الأفكار العشوائية تدور في ذهني، وخاصة الاقتصاد والديون."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Sömnproblem och ångest är vanliga abstinenssymtom. Vi remitterar dig till vårdcentralen för bedömning, och du får också lära dig avslappningsövningar här.",
+   "ar": "تعتبر مشاكل النوم والقلق من أعراض الانسحاب الشائعة. ستتم إحالتك إلى مركز صحة مجتمعي للتقييم، حيث ستتعلم أيضًا تمارين الاسترخاء."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min fru säger att hon orkar inte mer om jag inte förändras. Jag vill verkligen, för barnens skull.",
+   "ar": "قالت زوجتي إذا لم أتغير، فلن تتمكن من البقاء على قيد الحياة. أريد حقاً أن أتغير، من أجل الأطفال."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är en stark motivation. Vi erbjuder även anhörigsamtal, där din fru kan få information och stöd. Första träffen är den tjugonde januari.",
+   "ar": "هذا هو حافز قوي. كما نقدم أيضًا مقابلات عائلية حيث يمكن لزوجتك الحصول على المعلومات والدعم. وكان الاجتماع الأول في عشرون يناير."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ska jag skriva under något i dag? Jag vill läsa igenom det hemma först, om det går bra.",
+   "ar": "هل أحتاج إلى التوقيع على أي شيء اليوم؟ إذا كان ذلك ممكنًا، أود أن آخذه إلى المنزل وأنظر إليه بعناية أولاً."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du skriver under samtycke till informationsutbyte mellan socialtjänsten och vården. Behandlingsplanen får du med dig, och vi går igenom den igen nästa vecka.",
+   "ar": "ستحتاج إلى التوقيع على نموذج موافقة للموافقة على تبادل المعلومات بين الخدمات الاجتماعية ومقدم الخدمة الطبية. يمكنك أن تأخذ خطة العلاج معك وسنراجعها معًا في الأسبوع المقبل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej. Och om jag känner starkt sug på helgen, vem ringer jag då?",
+   "ar": "نعم. بمن أتصل إذا كنت أعاني من مشكلة شرب الخمر بشكل خاص خلال عطلة نهاية الأسبوع؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "På vardagar ringer du din behandlare, och på helger finns jourtelefonen med nummer som står på ditt kort. Du kan också använda nödplanen vi har skrivit.",
+   "ar": "اتصل بطبيبك المعالج خلال الأسبوع، وهناك مكالمة في عطلات نهاية الأسبوع، والرقم موجود على بطاقتك. يمكنك أيضًا استخدام خطط الطوارئ التي كتبناها."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, det känns lite lugnare nu. Då ses vi på tisdag klockan tio.",
+   "ar": "شكرًا لك، أشعر براحة أكبر الآن. نراكم صباح يوم الثلاثاء في الساعة العاشرة."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till öppenvårdsbehandlingen. I dag ska vi tillsammans upprätta en individuell behandlingsplan utifrån utredningen och dina egna mål.",
+   "answer_start": 20.45,
+   "answer_lang": "ar",
+   "answer_text": "مرحبا بكم في العلاج في العيادات الخارجية. سنعمل اليوم معًا لوضع خطة علاجية شخصية بناءً على استبيان التقييم وأهدافك الخاصة.",
+   "end": 32.04
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 33.54,
+   "orig_lang": "ar",
+   "orig_text": "شكرا...أنا متوتر قليلا. لست متأكدًا مما يعنيه العلاج في العيادات الخارجية، فهل يجب علي التوقف عن شرب الخمر تمامًا على الفور؟",
+   "answer_start": 53.55,
+   "answer_lang": "sv",
+   "answer_text": "Tack... jag är lite nervös. Jag vet inte riktigt vad öppenvård innebär, måste jag sluta dricka helt direkt?",
+   "end": 62.44
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 63.94,
+   "orig_lang": "sv",
+   "orig_text": "Öppenvård betyder att du bor hemma och kommer hit på bokade tider. Målet är nykterhet, men vi arbetar stegvis med återfallsprevention och motiverande samtal.",
+   "answer_start": 86.85,
+   "answer_lang": "ar",
+   "answer_text": "العلاج في العيادات الخارجية يعني أنك تعيش في المنزل وتأتي بموجب موعد. الهدف هو الرصانة، لكننا سنتقدم من خلال منع الانتكاسات وإجراء المقابلات التحفيزية.",
+   "end": 101.56
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 103.06,
+   "orig_lang": "ar",
+   "orig_text": "كنت أشرب معظم الوقت في المساء، ربما أربع أو خمس علب من البيرة القوية. سأشعر بالغثيان والقلق في الصباح.",
+   "answer_start": 120.83,
+   "answer_lang": "sv",
+   "answer_text": "Jag dricker mest på kvällarna, kanske fyra eller fem starköl. På morgonen mår jag illa och har ångest.",
+   "end": 130.0
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 131.5,
+   "orig_lang": "sv",
+   "orig_text": "Då föreslår jag samtal två gånger i veckan, tisdagar och fredagar klockan tio, samt provtagning för alkoholmarkören PEth varannan vecka.",
+   "answer_start": 151.13,
+   "answer_lang": "ar",
+   "answer_text": "ثم أوصي بالتحدث مرتين في الأسبوع، الثلاثاء والجمعة في الساعة عشرة صباحًا، بالإضافة إلى اختبار علامة الكحول PEth كل أسبوعين.",
+   "end": 162.31
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 163.81,
+   "orig_lang": "ar",
+   "orig_text": "مرتين في الأسبوع... من المفترض أن ينجح ذلك، لكني أعمل حتى الساعة الثانية عشرة من يوم الجمعة. هل يمكن أن يكون في وقت لاحق؟",
+   "answer_start": 185.04,
+   "answer_lang": "sv",
+   "answer_text": "Två gånger i veckan... det går nog, men fredagar jobbar jag till klockan tolv. Kan vi ta senare?",
+   "end": 193.4
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 194.9,
+   "orig_lang": "sv",
+   "orig_text": "Vi bokar fredagar klockan tretton trettio i stället. Behandlingen pågår i tolv veckor, och efter sex veckor gör vi en uppföljning av planen.",
+   "answer_start": 215.26,
+   "answer_lang": "ar",
+   "answer_text": "ثم سننقله إلى الجمعة الساعة واحد وثلاثون ظهرًا. يستمر العلاج لمدة اثني عشر أسبوعًا، مع متابعة تقييم البرنامج بعد ستة أسابيع.",
+   "end": 228.01
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 229.51,
+   "orig_lang": "ar",
+   "orig_text": "ماذا لو انتكست؟ هل سأحرم من العلاج؟ وهذا هو أكثر ما أخشاه.",
+   "answer_start": 243.49,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag får ett återfall? Blir jag utskriven då? Det är det jag är mest rädd för.",
+   "end": 252.57
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 254.07,
+   "orig_lang": "sv",
+   "orig_text": "Nej, ett återfall leder inte till utskrivning. Det är viktigt att du ringer oss samma dag så att vi kan analysera risksituationen och justera stödet.",
+   "answer_start": 275.51,
+   "answer_lang": "ar",
+   "answer_text": "لا، الانتكاس لن يؤدي إلى فقدان الأهلية. من المهم أن تتصل بنا في نفس اليوم حتى نتمكن من تحليل سيناريو المخاطر وتكييف تدابير الدعم.",
+   "end": 288.3
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 289.8,
+   "orig_lang": "ar",
+   "orig_text": "من الصعب علي أن أنام دون أن أشرب الخمر. كانت الأفكار العشوائية تدور في ذهني، وخاصة الاقتصاد والديون.",
+   "answer_start": 306.77,
+   "answer_lang": "sv",
+   "answer_text": "Jag har svårt att sova utan alkohol. Tankarna bara snurrar, särskilt om ekonomin och skulderna.",
+   "end": 316.13
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 317.63,
+   "orig_lang": "sv",
+   "orig_text": "Sömnproblem och ångest är vanliga abstinenssymtom. Vi remitterar dig till vårdcentralen för bedömning, och du får också lära dig avslappningsövningar här.",
+   "answer_start": 338.99,
+   "answer_lang": "ar",
+   "answer_text": "تعتبر مشاكل النوم والقلق من أعراض الانسحاب الشائعة. ستتم إحالتك إلى مركز صحة مجتمعي للتقييم، حيث ستتعلم أيضًا تمارين الاسترخاء.",
+   "end": 352.36
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 353.86,
+   "orig_lang": "ar",
+   "orig_text": "قالت زوجتي إذا لم أتغير، فلن تتمكن من البقاء على قيد الحياة. أريد حقاً أن أتغير، من أجل الأطفال.",
+   "answer_start": 371.25,
+   "answer_lang": "sv",
+   "answer_text": "Min fru säger att hon orkar inte mer om jag inte förändras. Jag vill verkligen, för barnens skull.",
+   "end": 379.77
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 381.27,
+   "orig_lang": "sv",
+   "orig_text": "Det är en stark motivation. Vi erbjuder även anhörigsamtal, där din fru kan få information och stöd. Första träffen är den tjugonde januari.",
+   "answer_start": 404.88,
+   "answer_lang": "ar",
+   "answer_text": "هذا هو حافز قوي. كما نقدم أيضًا مقابلات عائلية حيث يمكن لزوجتك الحصول على المعلومات والدعم. وكان الاجتماع الأول في عشرون يناير.",
+   "end": 418.77
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 420.27,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج إلى التوقيع على أي شيء اليوم؟ إذا كان ذلك ممكنًا، أود أن آخذه إلى المنزل وأنظر إليه بعناية أولاً.",
+   "answer_start": 436.87,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag skriva under något i dag? Jag vill läsa igenom det hemma först, om det går bra.",
+   "end": 443.88
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 445.38,
+   "orig_lang": "sv",
+   "orig_text": "Du skriver under samtycke till informationsutbyte mellan socialtjänsten och vården. Behandlingsplanen får du med dig, och vi går igenom den igen nästa vecka.",
+   "answer_start": 467.25,
+   "answer_lang": "ar",
+   "answer_text": "ستحتاج إلى التوقيع على نموذج موافقة للموافقة على تبادل المعلومات بين الخدمات الاجتماعية ومقدم الخدمة الطبية. يمكنك أن تأخذ خطة العلاج معك وسنراجعها معًا في الأسبوع المقبل.",
+   "end": 483.36
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 484.86,
+   "orig_lang": "ar",
+   "orig_text": "نعم. بمن أتصل إذا كنت أعاني من مشكلة شرب الخمر بشكل خاص خلال عطلة نهاية الأسبوع؟",
+   "answer_start": 499.3,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Och om jag känner starkt sug på helgen, vem ringer jag då?",
+   "end": 505.32
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 506.82,
+   "orig_lang": "sv",
+   "orig_text": "På vardagar ringer du din behandlare, och på helger finns jourtelefonen med nummer som står på ditt kort. Du kan också använda nödplanen vi har skrivit.",
+   "answer_start": 527.55,
+   "answer_lang": "ar",
+   "answer_text": "اتصل بطبيبك المعالج خلال الأسبوع، وهناك مكالمة في عطلات نهاية الأسبوع، والرقم موجود على بطاقتك. يمكنك أيضًا استخدام خطط الطوارئ التي كتبناها.",
+   "end": 542.05
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 543.55,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا لك، أشعر براحة أكبر الآن. نراكم صباح يوم الثلاثاء في الساعة العاشرة.",
+   "answer_start": 558.23,
+   "answer_lang": "sv",
+   "answer_text": "Tack, det känns lite lugnare nu. Då ses vi på tisdag klockan tio.",
+   "end": 565.12
+  }
+ ],
+ "duration": 567.43
+}

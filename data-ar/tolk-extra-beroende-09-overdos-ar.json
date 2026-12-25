@@ -1,0 +1,325 @@
+{
+ "title": "过量/急诊后跟进 (overdos)",
+ "lang": "ar",
+ "stem": "tolk-extra-beroende-09-overdos",
+ "domain": "social",
+ "group": "vaxjo-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Jag är glad att du lever och kunde komma i dag. Du var på akuten i lördags efter en överdos. Kan du berätta vad du minns?",
+   "ar": "أنا سعيد لأنك على قيد الحياة وهنا اليوم. لقد ذهبت إلى غرفة الطوارئ يوم السبت بسبب جرعة زائدة. هل يمكن أن تخبرني ماذا تتذكر؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag minns nästan ingenting. Jag hade tagit oxykodon och druckit alkohol. Min kompis hittade mig blå om läpparna och ringde ambulans.",
+   "ar": "لا أتذكر شيئًا تقريبًا. تناولت أوكسيكودون وشربت الكحول. لاحظ صديقي شفتي الزرقاء واتصل بالإسعاف."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ambulanspersonalen gav dig naloxon, motgiftet mot opioider, eftersom din andning var långsam, det vi kallar andningsdepression. Utan det hade du kunnat dö.",
+   "ar": "أعطاك المسعفون النالوكسون، الترياق الأفيوني، لأن تنفسك كان بطيئًا، وهو ما نسميه اكتئاب الجهاز التنفسي. قد تموت بدونها."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det sa läkaren också. Jag hade varit drogfri i två månader och sen tog jag samma dos som förut, åttio milligram. Det var för mycket.",
+   "ar": "وقال الطبيب ذلك أيضا. لقد توقفت عن المخدرات لمدة شهرين ثم تناولت نفس الجرعة السابقة، ثمانين ملليجرامًا. كثيرة جدًا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Precis, efter ett uppehåll sjunker toleransen kraftigt, så den gamla dosen blir livsfarlig. Kombinerade du med bensodiazepiner eller alkohol den kvällen?",
+   "ar": "وذلك أنه بعد فترة من التوقف ينخفض التسامح بشكل ملحوظ وتصبح الجرعة القديمة قاتلة. هل استخدمت البنزوديازيبينات أو الكحول في نفس الوقت في تلك الليلة؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Alkohol, kanske fyra öl. Och en alprazolam. Jag vet att det är farligt, jag tänkte bara inte. Jag ville bara må bra en kväll.",
+   "ar": "الكحول، حوالي أربعة أنواع من البيرة. وقرص ألبرازولام. كنت أعرف الخطر، ولم أفكر فيه. أريد فقط ليلة واحدة لأشعر بالتحسن."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Blandningen av opioider, alkohol och bensodiazepiner är den vanligaste orsaken till dödlig överdos. Hur mår du psykiskt nu efter händelsen?",
+   "ar": "يعد مزيج المواد الأفيونية والكحول والبنزوديازيبينات هو السبب الأكثر شيوعًا للجرعات الزائدة المميتة. كيف كانت حالتك النفسية بعد الحادثة؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är rädd och skäms. Jag tänker på min mamma, hon vet inte. Jag vill inte dö, jag vill verkligen leva och bli drogfri.",
+   "ar": "شعرت بالخوف والخجل. أفكر في أمي وهي لا تعرف بعد. لم أكن أريد أن أموت، بل أردت حقًا أن أعيش وأتخلص من المخدرات."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är viktigt att höra. Jag vill att du får naloxon att ha hemma, nässpray, och att dina vänner lär sig känna igen överdos: långsam andning, blå läppar, medvetslöshet.",
+   "ar": "من المهم أن نسمع هذا. أتمنى أن يكون لديك رذاذ أنف النالوكسون في المنزل وأن يتعلم أصدقاؤك التعرف على الجرعة الزائدة: التنفس البطيء والشفاه الزرقاء وفقدان الوعي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag få det receptfritt? Och vad gör man, sprutar i näsan och ringer hundra tolv?",
+   "ar": "هل يمكنني الحصول عليه بدون وصفة طبية؟ ماذا تفعل، رشه في الأنف وضرب مائة واثنا عشر؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du får det förskrivet här och vi övar tillsammans. Man ger en dos i ena näsborren, ringer hundra tolv och påbörjar hjärt-lungräddning om personen inte andas normalt.",
+   "ar": "سنصفه لك هنا ونمارسه معًا. أعط جرعة واحدة في فتحة الأنف الواحدة، ثم اتصل بالرقم مائة واثني عشر، وابدأ بالإنعاش القلبي الرئوي إذا كان الشخص لا يتنفس بشكل طبيعي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej. Men jag behöver hjälp att inte börja igen. Suget är starkt varje dag, särskilt på kvällen när jag är ensam.",
+   "ar": "نعم. لكني بحاجة للمساعدة حتى لا أعود. الرغبة قوية كل يوم، وخاصة في الليل عندما أكون وحدي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi kan erbjuda tät öppenvård, urinprov tre gånger i veckan och bedömning för substitutionsbehandling med buprenorfin. Vad tycker du om det?",
+   "ar": "يمكننا تقديم علاج مكثف للمرضى الخارجيين، وإجراء ثلاثة اختبارات بول أسبوعية، وتقييم العلاج البديل بالبوبرينورفين. ماذا تعتقد؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har varit emot det förut, tänkt att det bara byter ett beroende mot ett annat. Men efter lördagen... jag tror jag behöver det.",
+   "ar": "لقد عارضت ذلك من قبل، معتقدًا أنه مجرد نوع مختلف من الاعتماد. لكن بعد يوم السبت...أعتقد أنني بحاجة إليه."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Substitutionsbehandling minskar risken för överdos och död betydligt. Det är medicinsk behandling, inte ett misslyckande. Vi bokar läkartid i morgon klockan nio.",
+   "ar": "يمكن للعلاجات البديلة أن تقلل بشكل كبير من خطر الجرعة الزائدة والوفاة. هذا علاج طبي وليس فشل. لدينا موعد مع الطبيب في الساعة التاسعة صباحًا غدًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "I morgon klockan nio, okej. Ska jag berätta för min mamma? Hon bor i en annan stad, vi pratar varje söndag.",
+   "ar": "غدا في الساعة التاسعة، حسنا. هل يجب أن أخبر والدتي؟ إنها تعيش في مدينة أخرى ونتحدث كل يوم أحد."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det bestämmer du, men stöd från anhöriga hjälper många. Vi gör en säkerhetsplan för i kväll: vem ringer du om suget blir starkt, och var ska du sova?",
+   "ar": "الأمر متروك لك، ولكن دعم الأسرة يمكن أن يكون مفيدًا لكثير من الأشخاص. دعونا نضع خطة أمان لهذه الليلة: بمن تتصل عندما تصابك الرغبة الشديدة؟ أين تنام؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag sover hos min kompis som hittade mig, han är drogfri. Och jag ringer journumret om det blir för mycket. Tack för att ni inte dömer mig.",
+   "ar": "لقد نمت مع صديقي الذي وجدني ولم يكن يتعاطى المخدرات. إذا كان الأمر غير مريح للغاية، سأتصل بالرقم المناوب. شكرا لك على عدم الحكم علي."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag är glad att du lever och kunde komma i dag. Du var på akuten i lördags efter en överdos. Kan du berätta vad du minns?",
+   "answer_start": 19.98,
+   "answer_lang": "ar",
+   "answer_text": "أنا سعيد لأنك على قيد الحياة وهنا اليوم. لقد ذهبت إلى غرفة الطوارئ يوم السبت بسبب جرعة زائدة. هل يمكن أن تخبرني ماذا تتذكر؟",
+   "end": 33.35
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 34.85,
+   "orig_lang": "ar",
+   "orig_text": "لا أتذكر شيئًا تقريبًا. تناولت أوكسيكودون وشربت الكحول. لاحظ صديقي شفتي الزرقاء واتصل بالإسعاف.",
+   "answer_start": 53.6,
+   "answer_lang": "sv",
+   "answer_text": "Jag minns nästan ingenting. Jag hade tagit oxykodon och druckit alkohol. Min kompis hittade mig blå om läpparna och ringde ambulans.",
+   "end": 65.6
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 67.1,
+   "orig_lang": "sv",
+   "orig_text": "Ambulanspersonalen gav dig naloxon, motgiftet mot opioider, eftersom din andning var långsam, det vi kallar andningsdepression. Utan det hade du kunnat dö.",
+   "answer_start": 89.72,
+   "answer_lang": "ar",
+   "answer_text": "أعطاك المسعفون النالوكسون، الترياق الأفيوني، لأن تنفسك كان بطيئًا، وهو ما نسميه اكتئاب الجهاز التنفسي. قد تموت بدونها.",
+   "end": 102.32
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 103.82,
+   "orig_lang": "ar",
+   "orig_text": "وقال الطبيب ذلك أيضا. لقد توقفت عن المخدرات لمدة شهرين ثم تناولت نفس الجرعة السابقة، ثمانين ملليجرامًا. كثيرة جدًا.",
+   "answer_start": 125.56,
+   "answer_lang": "sv",
+   "answer_text": "Det sa läkaren också. Jag hade varit drogfri i två månader och sen tog jag samma dos som förut, åttio milligram. Det var för mycket.",
+   "end": 137.31
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 138.81,
+   "orig_lang": "sv",
+   "orig_text": "Precis, efter ett uppehåll sjunker toleransen kraftigt, så den gamla dosen blir livsfarlig. Kombinerade du med bensodiazepiner eller alkohol den kvällen?",
+   "answer_start": 161.66,
+   "answer_lang": "ar",
+   "answer_text": "وذلك أنه بعد فترة من التوقف ينخفض التسامح بشكل ملحوظ وتصبح الجرعة القديمة قاتلة. هل استخدمت البنزوديازيبينات أو الكحول في نفس الوقت في تلك الليلة؟",
+   "end": 175.75
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 177.25,
+   "orig_lang": "ar",
+   "orig_text": "الكحول، حوالي أربعة أنواع من البيرة. وقرص ألبرازولام. كنت أعرف الخطر، ولم أفكر فيه. أريد فقط ليلة واحدة لأشعر بالتحسن.",
+   "answer_start": 201.99,
+   "answer_lang": "sv",
+   "answer_text": "Alkohol, kanske fyra öl. Och en alprazolam. Jag vet att det är farligt, jag tänkte bara inte. Jag ville bara må bra en kväll.",
+   "end": 214.66
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 216.16,
+   "orig_lang": "sv",
+   "orig_text": "Blandningen av opioider, alkohol och bensodiazepiner är den vanligaste orsaken till dödlig överdos. Hur mår du psykiskt nu efter händelsen?",
+   "answer_start": 237.76,
+   "answer_lang": "ar",
+   "answer_text": "يعد مزيج المواد الأفيونية والكحول والبنزوديازيبينات هو السبب الأكثر شيوعًا للجرعات الزائدة المميتة. كيف كانت حالتك النفسية بعد الحادثة؟",
+   "end": 250.24
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 251.74,
+   "orig_lang": "ar",
+   "orig_text": "شعرت بالخوف والخجل. أفكر في أمي وهي لا تعرف بعد. لم أكن أريد أن أموت، بل أردت حقًا أن أعيش وأتخلص من المخدرات.",
+   "answer_start": 273.11,
+   "answer_lang": "sv",
+   "answer_text": "Jag är rädd och skäms. Jag tänker på min mamma, hon vet inte. Jag vill inte dö, jag vill verkligen leva och bli drogfri.",
+   "end": 284.4
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 285.9,
+   "orig_lang": "sv",
+   "orig_text": "Det är viktigt att höra. Jag vill att du får naloxon att ha hemma, nässpray, och att dina vänner lär sig känna igen överdos: långsam andning, blå läppar, medvetslöshet.",
+   "answer_start": 309.82,
+   "answer_lang": "ar",
+   "answer_text": "من المهم أن نسمع هذا. أتمنى أن يكون لديك رذاذ أنف النالوكسون في المنزل وأن يتعلم أصدقاؤك التعرف على الجرعة الزائدة: التنفس البطيء والشفاه الزرقاء وفقدان الوعي.",
+   "end": 324.34
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 325.84,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني الحصول عليه بدون وصفة طبية؟ ماذا تفعل، رشه في الأنف وضرب مائة واثنا عشر؟",
+   "answer_start": 340.52,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag få det receptfritt? Och vad gör man, sprutar i näsan och ringer hundra tolv?",
+   "end": 348.04
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 349.54,
+   "orig_lang": "sv",
+   "orig_text": "Du får det förskrivet här och vi övar tillsammans. Man ger en dos i ena näsborren, ringer hundra tolv och påbörjar hjärt-lungräddning om personen inte andas normalt.",
+   "answer_start": 372.76,
+   "answer_lang": "ar",
+   "answer_text": "سنصفه لك هنا ونمارسه معًا. أعط جرعة واحدة في فتحة الأنف الواحدة، ثم اتصل بالرقم مائة واثني عشر، وابدأ بالإنعاش القلبي الرئوي إذا كان الشخص لا يتنفس بشكل طبيعي.",
+   "end": 388.98
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 390.48,
+   "orig_lang": "ar",
+   "orig_text": "نعم. لكني بحاجة للمساعدة حتى لا أعود. الرغبة قوية كل يوم، وخاصة في الليل عندما أكون وحدي.",
+   "answer_start": 408.95,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Men jag behöver hjälp att inte börja igen. Suget är starkt varje dag, särskilt på kvällen när jag är ensam.",
+   "end": 419.25
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 420.75,
+   "orig_lang": "sv",
+   "orig_text": "Vi kan erbjuda tät öppenvård, urinprov tre gånger i veckan och bedömning för substitutionsbehandling med buprenorfin. Vad tycker du om det?",
+   "answer_start": 441.17,
+   "answer_lang": "ar",
+   "answer_text": "يمكننا تقديم علاج مكثف للمرضى الخارجيين، وإجراء ثلاثة اختبارات بول أسبوعية، وتقييم العلاج البديل بالبوبرينورفين. ماذا تعتقد؟",
+   "end": 454.1
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 455.6,
+   "orig_lang": "ar",
+   "orig_text": "لقد عارضت ذلك من قبل، معتقدًا أنه مجرد نوع مختلف من الاعتماد. لكن بعد يوم السبت...أعتقد أنني بحاجة إليه.",
+   "answer_start": 473.6,
+   "answer_lang": "sv",
+   "answer_text": "Jag har varit emot det förut, tänkt att det bara byter ett beroende mot ett annat. Men efter lördagen... jag tror jag behöver det.",
+   "end": 483.25
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 484.75,
+   "orig_lang": "sv",
+   "orig_text": "Substitutionsbehandling minskar risken för överdos och död betydligt. Det är medicinsk behandling, inte ett misslyckande. Vi bokar läkartid i morgon klockan nio.",
+   "answer_start": 511.07,
+   "answer_lang": "ar",
+   "answer_text": "يمكن للعلاجات البديلة أن تقلل بشكل كبير من خطر الجرعة الزائدة والوفاة. هذا علاج طبي وليس فشل. لدينا موعد مع الطبيب في الساعة التاسعة صباحًا غدًا.",
+   "end": 526.4
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 527.9,
+   "orig_lang": "ar",
+   "orig_text": "غدا في الساعة التاسعة، حسنا. هل يجب أن أخبر والدتي؟ إنها تعيش في مدينة أخرى ونتحدث كل يوم أحد.",
+   "answer_start": 546.6,
+   "answer_lang": "sv",
+   "answer_text": "I morgon klockan nio, okej. Ska jag berätta för min mamma? Hon bor i en annan stad, vi pratar varje söndag.",
+   "end": 557.6
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 559.1,
+   "orig_lang": "sv",
+   "orig_text": "Det bestämmer du, men stöd från anhöriga hjälper många. Vi gör en säkerhetsplan för i kväll: vem ringer du om suget blir starkt, och var ska du sova?",
+   "answer_start": 581.38,
+   "answer_lang": "ar",
+   "answer_text": "الأمر متروك لك، ولكن دعم الأسرة يمكن أن يكون مفيدًا لكثير من الأشخاص. دعونا نضع خطة أمان لهذه الليلة: بمن تتصل عندما تصابك الرغبة الشديدة؟ أين تنام؟",
+   "end": 597.27
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 598.77,
+   "orig_lang": "ar",
+   "orig_text": "لقد نمت مع صديقي الذي وجدني ولم يكن يتعاطى المخدرات. إذا كان الأمر غير مريح للغاية، سأتصل بالرقم المناوب. شكرا لك على عدم الحكم علي.",
+   "answer_start": 621.87,
+   "answer_lang": "sv",
+   "answer_text": "Jag sover hos min kompis som hittade mig, han är drogfri. Och jag ringer journumret om det blir för mycket. Tack för att ni inte dömer mig.",
+   "end": 633.42
+  }
+ ],
+ "duration": 635.76
+}

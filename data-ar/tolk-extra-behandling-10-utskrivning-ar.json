@@ -1,0 +1,325 @@
+{
+ "title": "出院后康复计划 (Utskrivning och eftervård)",
+ "lang": "ar",
+ "stem": "tolk-extra-behandling-10-utskrivning",
+ "domain": "social",
+ "group": "vaxjo-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du skrivs ut från behandlingshemmet på fredag efter åtta veckors behandling. I dag går vi igenom eftervårdsplanen.",
+   "ar": "بعد ثمانية أسابيع من العلاج، سيتم خروجك من مركز العلاج يوم الجمعة. اليوم سنتناول خطة التعافي للمتابعة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är både glad och rädd. Här inne är det tryggt, men hemma finns alla frestelser igen.",
+   "ar": "كنت سعيدًا وخائفًا. المكان آمن هنا، لكن كل الإغراءات في المنزل موجودة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Eftervården består av öppenvårdssamtal en gång i veckan i sex månader, plus självhjälpsgrupp om du vill.",
+   "ar": "تتضمن متابعة التعافي محادثات أسبوعية للمرضى الخارجيين لمدة ستة أشهر، ومجموعات المساعدة الذاتية، إذا كنت تفضل ذلك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min lägenhet, är den kvar? Hyran har socialtjänsten betalat under tiden, hoppas jag.",
+   "ar": "هل شقتي لا تزال موجودة؟ آمل أن تدفع الخدمات الاجتماعية الإيجار خلال هذا الوقت."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hyran är betald och lägenheten står kvar. Däremot behöver du ansöka om försörjningsstöd på nytt inom fjorton dagar efter utskrivningen.",
+   "ar": "يتم دفع الإيجار ويتم الاحتفاظ بالشقة. ومع ذلك، يتعين عليك تقديم طلب جديد للحصول على بدل المعيشة في غضون أربعة عشر يومًا بعد الخروج من المستشفى."
+  },
+  {
+   "speaker": "client",
+   "sv": "Gamla vänner kommer säkert att höra av sig. Hur säger jag nej utan att bli ensam igen?",
+   "ar": "الأصدقاء القدامى سوف يتصلون بي بالتأكيد. كيف يمكنني أن أقول لا دون أن أشعر بالوحدة مرة أخرى؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi har övat på att tacka nej och du har nya kontakter från behandlingen. Kontaktpersonen träffar du tisdagar och fredagar de första månaderna.",
+   "ar": "نحن نتدرب على قول لا، ويمكنك تكوين صداقات جديدة في العلاج. في الأشهر القليلة الأولى ترى جهات الاتصال الخاصة بك يومي الثلاثاء والجمعة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad gör jag om suget blir starkt en lördagskväll och ingen svarar i telefonen?",
+   "ar": "ماذا علي أن أفعل إذا كنت أشرب الكحول في ليلة السبت ولم يرد أحد على هاتفي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Använd nödplanen: ring jourtelefonen, gå en promenad, ät något och vänta trettio minuter. Suget brukar avta i vågor.",
+   "ar": "استخدم خطة طوارئ: اتصل بالمكالمة الهاتفية، اذهب في نزهة على الأقدام، احصل على شيء لتأكله، انتظر ثلاثين دقيقة. عادة ما ينحسر إدمان الكحول مثل الموجة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har fått en praktikplats på lagret, tjugo timmar i veckan från den första mars.",
+   "ar": "حصلت على تدريب في المستودع ابتداء من واحد مارس عشرين ساعة في الأسبوع."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det ger struktur och nya rutiner. Arbetskonsulenten följer upp praktiken varannan vecka och stöttar vid behov.",
+   "ar": "هذا يمكن أن يخلق عادات روتينية وجديدة. تتم متابعة المواضع كل أسبوعين من قبل مستشار وظيفي، وتقديم الدعم عند الضرورة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Medicinen ska jag fortsätta med, sa läkaren. Men vem förnyar receptet när jag är hemma?",
+   "ar": "قال الطبيب أنه يجب علي الاستمرار في تناول الدواء. ولكن من سيعيد صرف الوصفة الطبية عندما أعود إلى المنزل؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vårdcentralen tar över förskrivningen. Du har tid hos läkaren den tjugosjunde februari klockan elva, och remissen är redan skickad.",
+   "ar": "تتولى مراكز صحة المجتمع وصف الأدوية. لديك موعد مع الطبيب الساعة أحد عشر صباحًا يوم سبعة وعشرون فبراير، وقد تم إرسال خطاب الإحالة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag får ett återfall, måste jag börja om från noll med hela behandlingen då?",
+   "ar": "إذا تعرضت للانتكاسة، فهل يجب أن أبدأ العلاج بالكامل من الصفر؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, men kontakta oss direkt. Ett kort återfall behöver inte bli ett långt missbruk om du söker hjälp i tid. Vi bedömer då behovet av ny insats.",
+   "ar": "لا، ولكن يرجى الاتصال بنا على الفور. لا تتحول الانتكاسات القصيرة بالضرورة إلى إدمان طويل الأمد إذا طلبت المساعدة السريعة. سنقوم بعد ذلك بتقييم ما إذا كانت هناك حاجة إلى تدخل جديد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min dotter vill träffa mig på söndag. Det är första gången på ett halvår, jag är så nervös.",
+   "ar": "ابنتي تريد رؤيتي يوم الأحد. هذه هي المرة الأولى منذ نصف عام وأنا متوتر للغاية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är ett fint tecken på att förtroendet växer. Uppföljningsmöte med socialsekreteraren blir den sjunde mars, då utvärderar vi hela planen.",
+   "ar": "وهذه علامة جيدة على أن الثقة آخذة في النمو. سيتم عقد اجتماع متابعة مع الأخصائي الاجتماعي في سبعة مارس، حيث سنقوم بتقييم الخطة بأكملها."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack för allt stöd. Jag ska ta en dag i taget, som ni har lärt mig.",
+   "ar": "شكرا على كل الدعم. سأتقبل الأمر يومًا بيوم، تمامًا كما علمتني."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du skrivs ut från behandlingshemmet på fredag efter åtta veckors behandling. I dag går vi igenom eftervårdsplanen.",
+   "answer_start": 17.55,
+   "answer_lang": "ar",
+   "answer_text": "بعد ثمانية أسابيع من العلاج، سيتم خروجك من مركز العلاج يوم الجمعة. اليوم سنتناول خطة التعافي للمتابعة.",
+   "end": 28.47
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 29.97,
+   "orig_lang": "ar",
+   "orig_text": "كنت سعيدًا وخائفًا. المكان آمن هنا، لكن كل الإغراءات في المنزل موجودة.",
+   "answer_start": 44.13,
+   "answer_lang": "sv",
+   "answer_text": "Jag är både glad och rädd. Här inne är det tryggt, men hemma finns alla frestelser igen.",
+   "end": 52.14
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 53.64,
+   "orig_lang": "sv",
+   "orig_text": "Eftervården består av öppenvårdssamtal en gång i veckan i sex månader, plus självhjälpsgrupp om du vill.",
+   "answer_start": 68.25,
+   "answer_lang": "ar",
+   "answer_text": "تتضمن متابعة التعافي محادثات أسبوعية للمرضى الخارجيين لمدة ستة أشهر، ومجموعات المساعدة الذاتية، إذا كنت تفضل ذلك.",
+   "end": 80.01
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 81.51,
+   "orig_lang": "ar",
+   "orig_text": "هل شقتي لا تزال موجودة؟ آمل أن تدفع الخدمات الاجتماعية الإيجار خلال هذا الوقت.",
+   "answer_start": 95.67,
+   "answer_lang": "sv",
+   "answer_text": "Min lägenhet, är den kvar? Hyran har socialtjänsten betalat under tiden, hoppas jag.",
+   "end": 103.87
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 105.37,
+   "orig_lang": "sv",
+   "orig_text": "Hyran är betald och lägenheten står kvar. Däremot behöver du ansöka om försörjningsstöd på nytt inom fjorton dagar efter utskrivningen.",
+   "answer_start": 126.34,
+   "answer_lang": "ar",
+   "answer_text": "يتم دفع الإيجار ويتم الاحتفاظ بالشقة. ومع ذلك، يتعين عليك تقديم طلب جديد للحصول على بدل المعيشة في غضون أربعة عشر يومًا بعد الخروج من المستشفى.",
+   "end": 140.72
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 142.22,
+   "orig_lang": "ar",
+   "orig_text": "الأصدقاء القدامى سوف يتصلون بي بالتأكيد. كيف يمكنني أن أقول لا دون أن أشعر بالوحدة مرة أخرى؟",
+   "answer_start": 157.04,
+   "answer_lang": "sv",
+   "answer_text": "Gamla vänner kommer säkert att höra av sig. Hur säger jag nej utan att bli ensam igen?",
+   "end": 164.7
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 166.2,
+   "orig_lang": "sv",
+   "orig_text": "Vi har övat på att tacka nej och du har nya kontakter från behandlingen. Kontaktpersonen träffar du tisdagar och fredagar de första månaderna.",
+   "answer_start": 185.82,
+   "answer_lang": "ar",
+   "answer_text": "نحن نتدرب على قول لا، ويمكنك تكوين صداقات جديدة في العلاج. في الأشهر القليلة الأولى ترى جهات الاتصال الخاصة بك يومي الثلاثاء والجمعة.",
+   "end": 199.02
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 200.52,
+   "orig_lang": "ar",
+   "orig_text": "ماذا علي أن أفعل إذا كنت أشرب الكحول في ليلة السبت ولم يرد أحد على هاتفي؟",
+   "answer_start": 211.78,
+   "answer_lang": "sv",
+   "answer_text": "Vad gör jag om suget blir starkt en lördagskväll och ingen svarar i telefonen?",
+   "end": 217.59
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 219.09,
+   "orig_lang": "sv",
+   "orig_text": "Använd nödplanen: ring jourtelefonen, gå en promenad, ät något och vänta trettio minuter. Suget brukar avta i vågor.",
+   "answer_start": 239.51,
+   "answer_lang": "ar",
+   "answer_text": "استخدم خطة طوارئ: اتصل بالمكالمة الهاتفية، اذهب في نزهة على الأقدام، احصل على شيء لتأكله، انتظر ثلاثين دقيقة. عادة ما ينحسر إدمان الكحول مثل الموجة.",
+   "end": 255.23
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 256.73,
+   "orig_lang": "ar",
+   "orig_text": "حصلت على تدريب في المستودع ابتداء من واحد مارس عشرين ساعة في الأسبوع.",
+   "answer_start": 267.62,
+   "answer_lang": "sv",
+   "answer_text": "Jag har fått en praktikplats på lagret, tjugo timmar i veckan från den första mars.",
+   "end": 273.93
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 275.43,
+   "orig_lang": "sv",
+   "orig_text": "Det ger struktur och nya rutiner. Arbetskonsulenten följer upp praktiken varannan vecka och stöttar vid behov.",
+   "answer_start": 292.58,
+   "answer_lang": "ar",
+   "answer_text": "هذا يمكن أن يخلق عادات روتينية وجديدة. تتم متابعة المواضع كل أسبوعين من قبل مستشار وظيفي، وتقديم الدعم عند الضرورة.",
+   "end": 304.99
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 306.49,
+   "orig_lang": "ar",
+   "orig_text": "قال الطبيب أنه يجب علي الاستمرار في تناول الدواء. ولكن من سيعيد صرف الوصفة الطبية عندما أعود إلى المنزل؟",
+   "answer_start": 322.71,
+   "answer_lang": "sv",
+   "answer_text": "Medicinen ska jag fortsätta med, sa läkaren. Men vem förnyar receptet när jag är hemma?",
+   "end": 330.41
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 331.91,
+   "orig_lang": "sv",
+   "orig_text": "Vårdcentralen tar över förskrivningen. Du har tid hos läkaren den tjugosjunde februari klockan elva, och remissen är redan skickad.",
+   "answer_start": 351.41,
+   "answer_lang": "ar",
+   "answer_text": "تتولى مراكز صحة المجتمع وصف الأدوية. لديك موعد مع الطبيب الساعة أحد عشر صباحًا يوم سبعة وعشرون فبراير، وقد تم إرسال خطاب الإحالة.",
+   "end": 364.29
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 365.79,
+   "orig_lang": "ar",
+   "orig_text": "إذا تعرضت للانتكاسة، فهل يجب أن أبدأ العلاج بالكامل من الصفر؟",
+   "answer_start": 376.86,
+   "answer_lang": "sv",
+   "answer_text": "Om jag får ett återfall, måste jag börja om från noll med hela behandlingen då?",
+   "end": 382.56
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 384.06,
+   "orig_lang": "sv",
+   "orig_text": "Nej, men kontakta oss direkt. Ett kort återfall behöver inte bli ett långt missbruk om du söker hjälp i tid. Vi bedömer då behovet av ny insats.",
+   "answer_start": 408.69,
+   "answer_lang": "ar",
+   "answer_text": "لا، ولكن يرجى الاتصال بنا على الفور. لا تتحول الانتكاسات القصيرة بالضرورة إلى إدمان طويل الأمد إذا طلبت المساعدة السريعة. سنقوم بعد ذلك بتقييم ما إذا كانت هناك حاجة إلى تدخل جديد.",
+   "end": 426.74
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 428.24,
+   "orig_lang": "ar",
+   "orig_text": "ابنتي تريد رؤيتي يوم الأحد. هذه هي المرة الأولى منذ نصف عام وأنا متوتر للغاية.",
+   "answer_start": 442.08,
+   "answer_lang": "sv",
+   "answer_text": "Min dotter vill träffa mig på söndag. Det är första gången på ett halvår, jag är så nervös.",
+   "end": 449.79
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 451.29,
+   "orig_lang": "sv",
+   "orig_text": "Det är ett fint tecken på att förtroendet växer. Uppföljningsmöte med socialsekreteraren blir den sjunde mars, då utvärderar vi hela planen.",
+   "answer_start": 471.38,
+   "answer_lang": "ar",
+   "answer_text": "وهذه علامة جيدة على أن الثقة آخذة في النمو. سيتم عقد اجتماع متابعة مع الأخصائي الاجتماعي في سبعة مارس، حيث سنقوم بتقييم الخطة بأكملها.",
+   "end": 485.3
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 486.8,
+   "orig_lang": "ar",
+   "orig_text": "شكرا على كل الدعم. سأتقبل الأمر يومًا بيوم، تمامًا كما علمتني.",
+   "answer_start": 499.7,
+   "answer_lang": "sv",
+   "answer_text": "Tack för allt stöd. Jag ska ta en dag i taget, som ni har lärt mig.",
+   "end": 506.33
+  }
+ ],
+ "duration": 508.64
+}

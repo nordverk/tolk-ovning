@@ -1,0 +1,325 @@
+{
+ "title": "酒精量与戒断症状细问 (alkohol-abstinens)",
+ "lang": "ar",
+ "stem": "tolk-extra-beroende-01-alkohol-abstinens",
+ "domain": "social",
+ "group": "vaxjo-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen. Jag är socialsekreterare på stöd- och utredningsenheten. Syftet i dag är att kartlägga din alkoholkonsumtion och eventuella abstinensbesvär, så att vi kan bedöma om du behöver medicinsk avgiftning.",
+   "ar": "مرحباً. أنا أخصائي اجتماعي في قسم الدعم والتحقيقات. الغرض من اليوم هو معرفة مقدار ما تشربه وأعراض الانسحاب المحتملة حتى تتمكن من تحديد ما إذا كنت بحاجة إلى علاج طبي للكحول."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack... Jag är lite nervös. Jag dricker varje dag, men jag vet inte om det är så farligt som läkaren sa.",
+   "ar": "شكرا...أنا متوتر قليلا. أنا أشرب الخمر كل يوم، لكني لا أعرف إذا كان الأمر خطيرًا كما يقول الطبيب."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi tar det steg för steg. Hur många standardglas dricker du en vanlig dag? Ett standardglas motsvarar till exempel trettiotre centiliter starköl eller ett glas vin på femton centiliter.",
+   "ar": "دعونا نأخذ الأمر خطوة بخطوة. كم عدد الأكواب القياسية التي تشربها في اليوم العادي؟ ويعادل الكوب القياسي، على سبيل المثال، ثلاثة وثلاثون سنتيلتر من البيرة القوية، أو كأسًا من النبيذ سعة خمسة عشر سنتيلتر."
+  },
+  {
+   "speaker": "client",
+   "sv": "På vardagar kanske åtta till tio starköl, fem komma sex procent. På helgen mer, ibland en hel sjuttio centiliters flaska vodka på två dagar.",
+   "ar": "حوالي ثماني إلى عشر زجاجات من البيرة القوية في يوم العمل عند درجة حرارة خمسة فاصلة ستة درجة مئوية. أكثر في عطلات نهاية الأسبوع، وأحيانًا أشرب زجاجة فودكا كاملة سعة سبعون سنتيلترًا في يومين."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hur länge har du druckit på den nivån? Och när på dagen tar du första glaset för att må bra, det vi kallar återställare?",
+   "ar": "منذ متى وأنت تشرب هذه الكمية؟ في أي وقت من اليوم تتناول أول مشروب مريح لك في اليوم، والذي نسميه \"مشروبك المنعش\"؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Tre, fyra år ungefär. Första ölen direkt när jag vaknar, vid sex på morgonen. Annars skakar händerna så jag knappt kan hålla kaffekoppen.",
+   "ar": "ربما ثلاث أو أربع سنوات. أشرب البيرة الأولى بمجرد أن أستيقظ في السادسة صباحًا. وإلا فإن يدي سوف ترتعش لدرجة أنني لا أستطيع حتى أن أحمل فنجان قهوة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Darrningar på morgonen är ett typiskt abstinenssymtom. Får du också svettningar, hjärtklappning, ångest eller illamående när du inte dricker på några timmar?",
+   "ar": "تعتبر الأيدي المرتعشة في الصباح من أعراض الانسحاب الكلاسيكية. هل مازلت تعاني من التعرق أو خفقان القلب أو القلق أو الغثيان إذا لم تشرب لبضع ساعات؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Ja, allt det där. Hjärtat rusar, jag svettas igenom tröjan och mår illa. Ibland kräks jag på morgonen innan första ölen.",
+   "ar": "نعم كلاهما. كان قلبي ينبض بقوة، وكانت ملابسي مبللة بالعرق، وشعرت بالغثيان. أحيانًا أتقيأ قبل شرب الزجاجة الأولى في الصباح."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Har du någonsin haft abstinenskramper, hallucinationer eller delirium tremens, alltså att du sett eller hört saker som inte finns?",
+   "ar": "هل سبق أن عانيت من تشنجات الانسحاب، أو الهلوسة، أو الهذيان الارتعاشي، حيث ترى أو تسمع أشياء غير موجودة؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Förra sommaren, i juli, försökte jag sluta tvärt. Andra dagen såg jag insekter på väggen och hörde röster. Min syster körde mig till akuten.",
+   "ar": "في الصيف الماضي، في يوليو/تموز، حاولت الإقلاع عن التدخين فجأة. في اليوم التالي رأيت حشرات على الحائط وسمعت أصواتًا. أخذتني أختي إلى غرفة الطوارئ."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är viktig information. Tidigare delirium ökar risken vid nästa abstinens, så du ska absolut inte sluta tvärt på egen hand utan medicinsk övervakning.",
+   "ar": "هذه معلومات مهمة. الهذيان السابق يمكن أن يزيد من خطر الانسحاب في المستقبل، لذلك يجب ألا تتوقف أبدًا عن الشرب فجأة من تلقاء نفسك دون إشراف طبي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Men jag vill sluta. Jag har försökt trappa ner, men efter två dagar utan sprit kan jag inte sova alls, bara två tre timmar per natt.",
+   "ar": "لكني أريد الإقلاع عن التدخين. حاولت التخفيف ببطء، لكن بعد يومين دون شرب الكحول القوي، لم أستطع النوم على الإطلاق ولم أستطع النوم سوى ساعتين أو ثلاث ساعات في الليلة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Sömnstörningar, mardrömmar och starkt alkoholsug är vanliga. På en skala från noll till tio, hur starkt är suget just nu, och när drack du senast?",
+   "ar": "تعد اضطرابات النوم والكوابيس والإدمان الشديد على الكحول أمرًا شائعًا. على مقياس من صفر إلى عشرة، ما مدى قوة إدمانك للكحول الآن؟ متى كانت آخر مرة تناولت فيها مشروبًا؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Suget är kanske sju. Senaste ölen var i morse klockan sju, två stycken, annars hade jag inte klarat bussen hit.",
+   "ar": "إدمان الكحول حوالي سبع نقاط. آخر شيء شربته كان في الساعة السابعة هذا الصباح. شربت زجاجتين، وإلا فلن أتمكن من ركوب الحافلة هنا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Dina senaste blodprover visade förhöjt PEth och CDT samt levervärden över referensintervallet, vilket talar för hög konsumtion de senaste veckorna. Har du fått besked om det?",
+   "ar": "أظهرت اختبارات الدم الأخيرة ارتفاع PEth وCDT، ومؤشرات وظائف الكبد أعلى من النطاقات المرجعية، مما يشير إلى ارتفاع مستويات استهلاك الكحول في الأسابيع الأخيرة. هل حصلت على هذه النتيجة؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Ja, sjuksköterskan ringde i måndags. Hon sa något om levern, men jag förstod inte allt. Jag blev rädd, det var därför jag ringde er.",
+   "ar": "نعم، الممرضة اتصلت يوم الاثنين. لقد قالت شيئًا عن الكبد، لكنني لم أفهم كل شيء. لقد كنت خائفة، ولهذا السبب اتصلت بك."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag föreslår att vi i dag kontaktar beroendeakuten för bedömning av avgiftning med bensodiazepiner under övervakning, och sedan planerar återfallsförebyggande läkemedel som akamprosat eller naltrexon.",
+   "ar": "أوصي بأن نتصل بقسم طوارئ الإدمان اليوم لتقييم انسحاب الكحول تحت الإشراف مع البنزوديازيبينات قبل التخطيط لأدوية الوقاية من الانتكاس مثل الأكامبروسيت أو النالتريكسون."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej... om det är säkrare så. Men kan ni ringa min syster också? Hon har mitt telefonnummer, jag vill inte att hon ska oroa sig i onödan.",
+   "ar": "حسنًا...إذا كان هذا أكثر أمانًا. ولكن هل يمكنك أيضًا الاتصال بأختي؟ لديها رقم هاتفي ولا أريدها أن تقلق دون داع."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen. Jag är socialsekreterare på stöd- och utredningsenheten. Syftet i dag är att kartlägga din alkoholkonsumtion och eventuella abstinensbesvär, så att vi kan bedöma om du behöver medicinsk avgiftning.",
+   "answer_start": 30.28,
+   "answer_lang": "ar",
+   "answer_text": "مرحباً. أنا أخصائي اجتماعي في قسم الدعم والتحقيقات. الغرض من اليوم هو معرفة مقدار ما تشربه وأعراض الانسحاب المحتملة حتى تتمكن من تحديد ما إذا كنت بحاجة إلى علاج طبي للكحول.",
+   "end": 48.16
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 49.66,
+   "orig_lang": "ar",
+   "orig_text": "شكرا...أنا متوتر قليلا. أنا أشرب الخمر كل يوم، لكني لا أعرف إذا كان الأمر خطيرًا كما يقول الطبيب.",
+   "answer_start": 66.96,
+   "answer_lang": "sv",
+   "answer_text": "Tack... Jag är lite nervös. Jag dricker varje dag, men jag vet inte om det är så farligt som läkaren sa.",
+   "end": 75.91
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 77.41,
+   "orig_lang": "sv",
+   "orig_text": "Vi tar det steg för steg. Hur många standardglas dricker du en vanlig dag? Ett standardglas motsvarar till exempel trettiotre centiliter starköl eller ett glas vin på femton centiliter.",
+   "answer_start": 104.67,
+   "answer_lang": "ar",
+   "answer_text": "دعونا نأخذ الأمر خطوة بخطوة. كم عدد الأكواب القياسية التي تشربها في اليوم العادي؟ ويعادل الكوب القياسي، على سبيل المثال، ثلاثة وثلاثون سنتيلتر من البيرة القوية، أو كأسًا من النبيذ سعة خمسة عشر سنتيلتر.",
+   "end": 125.05
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 126.55,
+   "orig_lang": "ar",
+   "orig_text": "حوالي ثماني إلى عشر زجاجات من البيرة القوية في يوم العمل عند درجة حرارة خمسة فاصلة ستة درجة مئوية. أكثر في عطلات نهاية الأسبوع، وأحيانًا أشرب زجاجة فودكا كاملة سعة سبعون سنتيلترًا في يومين.",
+   "answer_start": 154.85,
+   "answer_lang": "sv",
+   "answer_text": "På vardagar kanske åtta till tio starköl, fem komma sex procent. På helgen mer, ibland en hel sjuttio centiliters flaska vodka på två dagar.",
+   "end": 167.26
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 168.76,
+   "orig_lang": "sv",
+   "orig_text": "Hur länge har du druckit på den nivån? Och när på dagen tar du första glaset för att må bra, det vi kallar återställare?",
+   "answer_start": 186.33,
+   "answer_lang": "ar",
+   "answer_text": "منذ متى وأنت تشرب هذه الكمية؟ في أي وقت من اليوم تتناول أول مشروب مريح لك في اليوم، والذي نسميه \"مشروبك المنعش\"؟",
+   "end": 198.3
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 199.8,
+   "orig_lang": "ar",
+   "orig_text": "ربما ثلاث أو أربع سنوات. أشرب البيرة الأولى بمجرد أن أستيقظ في السادسة صباحًا. وإلا فإن يدي سوف ترتعش لدرجة أنني لا أستطيع حتى أن أحمل فنجان قهوة.",
+   "answer_start": 225.48,
+   "answer_lang": "sv",
+   "answer_text": "Tre, fyra år ungefär. Första ölen direkt när jag vaknar, vid sex på morgonen. Annars skakar händerna så jag knappt kan hålla kaffekoppen.",
+   "end": 238.18
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 239.68,
+   "orig_lang": "sv",
+   "orig_text": "Darrningar på morgonen är ett typiskt abstinenssymtom. Får du också svettningar, hjärtklappning, ångest eller illamående när du inte dricker på några timmar?",
+   "answer_start": 261.88,
+   "answer_lang": "ar",
+   "answer_text": "تعتبر الأيدي المرتعشة في الصباح من أعراض الانسحاب الكلاسيكية. هل مازلت تعاني من التعرق أو خفقان القلب أو القلق أو الغثيان إذا لم تشرب لبضع ساعات؟",
+   "end": 275.29
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 276.79,
+   "orig_lang": "ar",
+   "orig_text": "نعم كلاهما. كان قلبي ينبض بقوة، وكانت ملابسي مبللة بالعرق، وشعرت بالغثيان. أحيانًا أتقيأ قبل شرب الزجاجة الأولى في الصباح.",
+   "answer_start": 299.94,
+   "answer_lang": "sv",
+   "answer_text": "Ja, allt det där. Hjärtat rusar, jag svettas igenom tröjan och mår illa. Ibland kräks jag på morgonen innan första ölen.",
+   "end": 312.04
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 313.54,
+   "orig_lang": "sv",
+   "orig_text": "Har du någonsin haft abstinenskramper, hallucinationer eller delirium tremens, alltså att du sett eller hört saker som inte finns?",
+   "answer_start": 330.49,
+   "answer_lang": "ar",
+   "answer_text": "هل سبق أن عانيت من تشنجات الانسحاب، أو الهلوسة، أو الهذيان الارتعاشي، حيث ترى أو تسمع أشياء غير موجودة؟",
+   "end": 340.57
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 342.07,
+   "orig_lang": "ar",
+   "orig_text": "في الصيف الماضي، في يوليو/تموز، حاولت الإقلاع عن التدخين فجأة. في اليوم التالي رأيت حشرات على الحائط وسمعت أصواتًا. أخذتني أختي إلى غرفة الطوارئ.",
+   "answer_start": 367.04,
+   "answer_lang": "sv",
+   "answer_text": "Förra sommaren, i juli, försökte jag sluta tvärt. Andra dagen såg jag insekter på väggen och hörde röster. Min syster körde mig till akuten.",
+   "end": 379.92
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 381.42,
+   "orig_lang": "sv",
+   "orig_text": "Det är viktig information. Tidigare delirium ökar risken vid nästa abstinens, så du ska absolut inte sluta tvärt på egen hand utan medicinsk övervakning.",
+   "answer_start": 403.89,
+   "answer_lang": "ar",
+   "answer_text": "هذه معلومات مهمة. الهذيان السابق يمكن أن يزيد من خطر الانسحاب في المستقبل، لذلك يجب ألا تتوقف أبدًا عن الشرب فجأة من تلقاء نفسك دون إشراف طبي.",
+   "end": 418.12
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 419.62,
+   "orig_lang": "ar",
+   "orig_text": "لكني أريد الإقلاع عن التدخين. حاولت التخفيف ببطء، لكن بعد يومين دون شرب الكحول القوي، لم أستطع النوم على الإطلاق ولم أستطع النوم سوى ساعتين أو ثلاث ساعات في الليلة.",
+   "answer_start": 443.99,
+   "answer_lang": "sv",
+   "answer_text": "Men jag vill sluta. Jag har försökt trappa ner, men efter två dagar utan sprit kan jag inte sova alls, bara två tre timmar per natt.",
+   "end": 454.34
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 455.84,
+   "orig_lang": "sv",
+   "orig_text": "Sömnstörningar, mardrömmar och starkt alkoholsug är vanliga. På en skala från noll till tio, hur starkt är suget just nu, och när drack du senast?",
+   "answer_start": 478.17,
+   "answer_lang": "ar",
+   "answer_text": "تعد اضطرابات النوم والكوابيس والإدمان الشديد على الكحول أمرًا شائعًا. على مقياس من صفر إلى عشرة، ما مدى قوة إدمانك للكحول الآن؟ متى كانت آخر مرة تناولت فيها مشروبًا؟",
+   "end": 494.56
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 496.06,
+   "orig_lang": "ar",
+   "orig_text": "إدمان الكحول حوالي سبع نقاط. آخر شيء شربته كان في الساعة السابعة هذا الصباح. شربت زجاجتين، وإلا فلن أتمكن من ركوب الحافلة هنا.",
+   "answer_start": 519.16,
+   "answer_lang": "sv",
+   "answer_text": "Suget är kanske sju. Senaste ölen var i morse klockan sju, två stycken, annars hade jag inte klarat bussen hit.",
+   "end": 528.67
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 530.17,
+   "orig_lang": "sv",
+   "orig_text": "Dina senaste blodprover visade förhöjt PEth och CDT samt levervärden över referensintervallet, vilket talar för hög konsumtion de senaste veckorna. Har du fått besked om det?",
+   "answer_start": 555.31,
+   "answer_lang": "ar",
+   "answer_text": "أظهرت اختبارات الدم الأخيرة ارتفاع PEth وCDT، ومؤشرات وظائف الكبد أعلى من النطاقات المرجعية، مما يشير إلى ارتفاع مستويات استهلاك الكحول في الأسابيع الأخيرة. هل حصلت على هذه النتيجة؟",
+   "end": 571.7
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 573.2,
+   "orig_lang": "ar",
+   "orig_text": "نعم، الممرضة اتصلت يوم الاثنين. لقد قالت شيئًا عن الكبد، لكنني لم أفهم كل شيء. لقد كنت خائفة، ولهذا السبب اتصلت بك.",
+   "answer_start": 596.26,
+   "answer_lang": "sv",
+   "answer_text": "Ja, sjuksköterskan ringde i måndags. Hon sa något om levern, men jag förstod inte allt. Jag blev rädd, det var därför jag ringde er.",
+   "end": 608.33
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 609.83,
+   "orig_lang": "sv",
+   "orig_text": "Jag föreslår att vi i dag kontaktar beroendeakuten för bedömning av avgiftning med bensodiazepiner under övervakning, och sedan planerar återfallsförebyggande läkemedel som akamprosat eller naltrexon.",
+   "answer_start": 634.94,
+   "answer_lang": "ar",
+   "answer_text": "أوصي بأن نتصل بقسم طوارئ الإدمان اليوم لتقييم انسحاب الكحول تحت الإشراف مع البنزوديازيبينات قبل التخطيط لأدوية الوقاية من الانتكاس مثل الأكامبروسيت أو النالتريكسون.",
+   "end": 648.86
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 650.36,
+   "orig_lang": "ar",
+   "orig_text": "حسنًا...إذا كان هذا أكثر أمانًا. ولكن هل يمكنك أيضًا الاتصال بأختي؟ لديها رقم هاتفي ولا أريدها أن تقلق دون داع.",
+   "answer_start": 670.28,
+   "answer_lang": "sv",
+   "answer_text": "Okej... om det är säkrare så. Men kan ni ringa min syster också? Hon har mitt telefonnummer, jag vill inte att hon ska oroa sig i onödan.",
+   "end": 682.28
+  }
+ ],
+ "duration": 684.61
+}

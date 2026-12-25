@@ -1,0 +1,308 @@
+{
+ "title": "住房04 居住支持计划",
+ "lang": "ar",
+ "stem": "tolk-extra-boende-04-boendestod",
+ "domain": "social",
+ "group": "vaxjo-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har beviljats boendestöd med sex timmar i veckan. I dag ska vi skriva genomförandeplanen och bestämma vad stödet ska innehålla.",
+   "ar": "لقد تمت الموافقة على حصولك على ست ساعات من الدعم السكني أسبوعيًا. سنقوم اليوم بصياغة خطة التنفيذ وتحديد محتوى الدعم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag behöver hjälp med posten och räkningarna. När kuverten samlas på hög får jag panik och öppnar ingenting.",
+   "ar": "أحتاج إلى مساعدة بشأن بريدي وفواتيري. عندما تتراكم المظاريف أشعر بالذعر ولا أجرؤ على فتح أي شيء."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då börjar vi med posthantering varje måndag. Boendestödjaren kommer hem till dig klockan tio och ni går igenom post, räkningar och viktiga datum tillsammans.",
+   "ar": "ثم سنبدأ بمعالجة الرسائل كل يوم اثنين. سيصل أحد موظفي الدعم السكني إلى منزلك في الساعة العاشرة صباحًا وستقومان بمراجعة الرسائل والفواتير والتواريخ المهمة معًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Och städningen... Lägenheten ser förfärlig ut. Hyresvärden har klagat på lukten i trapphuset.",
+   "ar": "والتنظيف...الشقة كانت فظيعة. اشتكى المالك من الرائحة الكريهة في الممر."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi lägger in städning och tvätt på onsdagar, men målet är att du gradvis ska klara det själv med stöd. Det kallas för att träna vardagsrutiner, inte att någon städar åt dig.",
+   "ar": "نقوم بجدولة التنظيف والغسيل في أيام الأربعاء، ولكن الهدف هو أن تتمكن تدريجيًا من القيام بذلك بنفسك مع الدعم. وهذا ما يسمى بالتدريب على العادات اليومية بدلاً من أن يقوم شخص آخر بالتنظيف نيابةً عنك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag förstår. Jag har depression och vissa dagar kommer jag inte ens ur sängen. Då känns allt omöjligt.",
+   "ar": "أرى. أعاني من الاكتئاب وفي بعض الأيام لا أستطيع النهوض من السرير. شعرت أن كل شيء مستحيل حينها."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Därför samordnar vi med psykiatrin och din kontaktperson där. Om du mår sämre ska du ringa boendestödjaren eller psykiatrins jourtelefon, inte bara ställa in besöken.",
+   "ar": "لذلك سوف نقوم بالتنسيق مع قسم الطب النفسي وتواصلك هناك. إذا ساءت حالتك، فاتصل بعامل الدعم السكني أو رقم الاتصال الخاص بالطب النفسي بدلاً من إلغاء الزيارة المنزلية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag inte öppnar dörren när hon kommer? Det har hänt förut med hemtjänsten.",
+   "ar": "ماذا لو لم أفتح الباب عندما تأتي؟ لقد حدث هذا من قبل عندما جاءت الرعاية المنزلية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då ringer hon dig, och om du inte svarar kontaktar hon mig. Vid upprepade uteblivna besök gör vi en ny bedömning av insatsen, men vi avslutar den inte utan samtal med dig först.",
+   "ar": "ستتصل بك وإذا لم ترد عليها ستتصل بي. في حالة فشل عدة زيارات منزلية، فسنعيد تقييم الخدمة ولكننا لن نقوم بإنهائها دون التحدث معك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan hon följa med mig till vårdcentralen också? Jag glömmer alltid vad läkaren säger.",
+   "ar": "هل يمكنها أيضًا مرافقتي إلى مركز صحة المجتمع؟ أنا دائما أنسى ما قاله الطبيب."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, ledsagning till myndigheter och vårdbesök ingår i de sex timmarna. Vi bokar in det i förväg så att tiden räcker till allt.",
+   "ar": "نعم، يتم تضمين المرافقة إلى المكاتب الحكومية والمواعيد الطبية في هذه الساعات الست. سنقوم بالحجز مقدمًا لضمان الوقت الكافي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hyran är sex tusen tvåhundra kronor och den ska betalas den sista varje månad. Kan ni påminna mig?",
+   "ar": "الإيجار ستة ألفًا ومائتان كرونة، يُدفع في اليوم الأخير من كل شهر. هل يمكنك تذكيري؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi sätter upp autogiro för hyran och elen, så dras pengarna automatiskt. Boendestödjaren kontrollerar kontot med dig den tjugofemte varje månad.",
+   "ar": "نقوم بإعداد خصومات تلقائية للإيجار والكهرباء ويتم خصم الأموال تلقائيًا. سيقوم موظفو الدعم المقيمون بفحص حسابك معك في اليوم الخامس والعشرين من كل شهر."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det låter tryggt. Jag vill verkligen behålla lägenheten, jag har bott här i åtta år.",
+   "ar": "يبدو مطمئنا. أريد حقًا الاحتفاظ بهذه الشقة، لقد عشت هنا لمدة ثماني سنوات."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Planen gäller i sex månader och följs upp den femtonde juni. Dina mål är: öppna posten varje vecka, hålla lägenheten i godkänt skick och betala hyran i tid.",
+   "ar": "الخطة صالحة لمدة ستة أشهر وسيتم متابعتها في خمسة عشر يونيو. أهدافك هي: رسائل مفتوحة كل أسبوع، والحفاظ على شقتك نظيفة ومرتبة، ودفع الإيجار في الوقت المحدد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej, jag skriver under. När kommer hon första gången?",
+   "ar": "حسنا، أوقع. متى جاءت لأول مرة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Första besöket är på måndag klockan tio. Hon heter Sara och visar legitimation. Om tiden inte passar ringer du numret på den här lappen senast dagen innan.",
+   "ar": "الزيارة المنزلية الأولى تكون يوم الاثنين الساعة العاشرة صباحا. اسمها سارة وسوف تظهر هويتها. إذا لم يكن الوقت مناسبًا، فاتصل بالرقم الموجود في هذه المذكرة قبل يوم واحد على الأقل."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har beviljats boendestöd med sex timmar i veckan. I dag ska vi skriva genomförandeplanen och bestämma vad stödet ska innehålla.",
+   "answer_start": 18.91,
+   "answer_lang": "ar",
+   "answer_text": "لقد تمت الموافقة على حصولك على ست ساعات من الدعم السكني أسبوعيًا. سنقوم اليوم بصياغة خطة التنفيذ وتحديد محتوى الدعم.",
+   "end": 30.69
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 32.19,
+   "orig_lang": "ar",
+   "orig_text": "أحتاج إلى مساعدة بشأن بريدي وفواتيري. عندما تتراكم المظاريف أشعر بالذعر ولا أجرؤ على فتح أي شيء.",
+   "answer_start": 48.04,
+   "answer_lang": "sv",
+   "answer_text": "Jag behöver hjälp med posten och räkningarna. När kuverten samlas på hög får jag panik och öppnar ingenting.",
+   "end": 56.94
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 58.44,
+   "orig_lang": "sv",
+   "orig_text": "Då börjar vi med posthantering varje måndag. Boendestödjaren kommer hem till dig klockan tio och ni går igenom post, räkningar och viktiga datum tillsammans.",
+   "answer_start": 80.09,
+   "answer_lang": "ar",
+   "answer_text": "ثم سنبدأ بمعالجة الرسائل كل يوم اثنين. سيصل أحد موظفي الدعم السكني إلى منزلك في الساعة العاشرة صباحًا وستقومان بمراجعة الرسائل والفواتير والتواريخ المهمة معًا.",
+   "end": 95.16
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 96.66,
+   "orig_lang": "ar",
+   "orig_text": "والتنظيف...الشقة كانت فظيعة. اشتكى المالك من الرائحة الكريهة في الممر.",
+   "answer_start": 110.68,
+   "answer_lang": "sv",
+   "answer_text": "Och städningen... Lägenheten ser förfärlig ut. Hyresvärden har klagat på lukten i trapphuset.",
+   "end": 120.55
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 122.05,
+   "orig_lang": "sv",
+   "orig_text": "Vi lägger in städning och tvätt på onsdagar, men målet är att du gradvis ska klara det själv med stöd. Det kallas för att träna vardagsrutiner, inte att någon städar åt dig.",
+   "answer_start": 144.52,
+   "answer_lang": "ar",
+   "answer_text": "نقوم بجدولة التنظيف والغسيل في أيام الأربعاء، ولكن الهدف هو أن تتمكن تدريجيًا من القيام بذلك بنفسك مع الدعم. وهذا ما يسمى بالتدريب على العادات اليومية بدلاً من أن يقوم شخص آخر بالتنظيف نيابةً عنك.",
+   "end": 162.71
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 164.21,
+   "orig_lang": "ar",
+   "orig_text": "أرى. أعاني من الاكتئاب وفي بعض الأيام لا أستطيع النهوض من السرير. شعرت أن كل شيء مستحيل حينها.",
+   "answer_start": 181.51,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår. Jag har depression och vissa dagar kommer jag inte ens ur sängen. Då känns allt omöjligt.",
+   "end": 191.31
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 192.81,
+   "orig_lang": "sv",
+   "orig_text": "Därför samordnar vi med psykiatrin och din kontaktperson där. Om du mår sämre ska du ringa boendestödjaren eller psykiatrins jourtelefon, inte bara ställa in besöken.",
+   "answer_start": 215.56,
+   "answer_lang": "ar",
+   "answer_text": "لذلك سوف نقوم بالتنسيق مع قسم الطب النفسي وتواصلك هناك. إذا ساءت حالتك، فاتصل بعامل الدعم السكني أو رقم الاتصال الخاص بالطب النفسي بدلاً من إلغاء الزيارة المنزلية.",
+   "end": 231.11
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 232.61,
+   "orig_lang": "ar",
+   "orig_text": "ماذا لو لم أفتح الباب عندما تأتي؟ لقد حدث هذا من قبل عندما جاءت الرعاية المنزلية.",
+   "answer_start": 246.63,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag inte öppnar dörren när hon kommer? Det har hänt förut med hemtjänsten.",
+   "end": 253.86
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 255.36,
+   "orig_lang": "sv",
+   "orig_text": "Då ringer hon dig, och om du inte svarar kontaktar hon mig. Vid upprepade uteblivna besök gör vi en ny bedömning av insatsen, men vi avslutar den inte utan samtal med dig först.",
+   "answer_start": 279.99,
+   "answer_lang": "ar",
+   "answer_text": "ستتصل بك وإذا لم ترد عليها ستتصل بي. في حالة فشل عدة زيارات منزلية، فسنعيد تقييم الخدمة ولكننا لن نقوم بإنهائها دون التحدث معك.",
+   "end": 293.83
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 295.33,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنها أيضًا مرافقتي إلى مركز صحة المجتمع؟ أنا دائما أنسى ما قاله الطبيب.",
+   "answer_start": 308.51,
+   "answer_lang": "sv",
+   "answer_text": "Kan hon följa med mig till vårdcentralen också? Jag glömmer alltid vad läkaren säger.",
+   "end": 316.02
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 317.52,
+   "orig_lang": "sv",
+   "orig_text": "Ja, ledsagning till myndigheter och vårdbesök ingår i de sex timmarna. Vi bokar in det i förväg så att tiden räcker till allt.",
+   "answer_start": 337.34,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يتم تضمين المرافقة إلى المكاتب الحكومية والمواعيد الطبية في هذه الساعات الست. سنقوم بالحجز مقدمًا لضمان الوقت الكافي.",
+   "end": 349.32
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 350.82,
+   "orig_lang": "ar",
+   "orig_text": "الإيجار ستة ألفًا ومائتان كرونة، يُدفع في اليوم الأخير من كل شهر. هل يمكنك تذكيري؟",
+   "answer_start": 365.64,
+   "answer_lang": "sv",
+   "answer_text": "Hyran är sex tusen tvåhundra kronor och den ska betalas den sista varje månad. Kan ni påminna mig?",
+   "end": 374.62
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 376.12,
+   "orig_lang": "sv",
+   "orig_text": "Vi sätter upp autogiro för hyran och elen, så dras pengarna automatiskt. Boendestödjaren kontrollerar kontot med dig den tjugofemte varje månad.",
+   "answer_start": 397.66,
+   "answer_lang": "ar",
+   "answer_text": "نقوم بإعداد خصومات تلقائية للإيجار والكهرباء ويتم خصم الأموال تلقائيًا. سيقوم موظفو الدعم المقيمون بفحص حسابك معك في اليوم الخامس والعشرين من كل شهر.",
+   "end": 412.16
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 413.66,
+   "orig_lang": "ar",
+   "orig_text": "يبدو مطمئنا. أريد حقًا الاحتفاظ بهذه الشقة، لقد عشت هنا لمدة ثماني سنوات.",
+   "answer_start": 428.67,
+   "answer_lang": "sv",
+   "answer_text": "Det låter tryggt. Jag vill verkligen behålla lägenheten, jag har bott här i åtta år.",
+   "end": 436.06
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 437.56,
+   "orig_lang": "sv",
+   "orig_text": "Planen gäller i sex månader och följs upp den femtonde juni. Dina mål är: öppna posten varje vecka, hålla lägenheten i godkänt skick och betala hyran i tid.",
+   "answer_start": 461.03,
+   "answer_lang": "ar",
+   "answer_text": "الخطة صالحة لمدة ستة أشهر وسيتم متابعتها في خمسة عشر يونيو. أهدافك هي: رسائل مفتوحة كل أسبوع، والحفاظ على شقتك نظيفة ومرتبة، ودفع الإيجار في الوقت المحدد.",
+   "end": 478.12
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 479.62,
+   "orig_lang": "ar",
+   "orig_text": "حسنا، أوقع. متى جاءت لأول مرة؟",
+   "answer_start": 489.01,
+   "answer_lang": "sv",
+   "answer_text": "Okej, jag skriver under. När kommer hon första gången?",
+   "end": 495.23
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 496.73,
+   "orig_lang": "sv",
+   "orig_text": "Första besöket är på måndag klockan tio. Hon heter Sara och visar legitimation. Om tiden inte passar ringer du numret på den här lappen senast dagen innan.",
+   "answer_start": 521.5,
+   "answer_lang": "ar",
+   "answer_text": "الزيارة المنزلية الأولى تكون يوم الاثنين الساعة العاشرة صباحا. اسمها سارة وسوف تظهر هويتها. إذا لم يكن الوقت مناسبًا، فاتصل بالرقم الموجود في هذه المذكرة قبل يوم واحد على الأقل.",
+   "end": 539.21
+  }
+ ],
+ "duration": 541.5
+}
