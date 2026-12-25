@@ -1,0 +1,291 @@
+{
+ "title": "养老住所申请被拒申诉 (Avslag på boendeansökan)",
+ "lang": "ar",
+ "stem": "tolk-soc-aldre-10-boendeansokan-avslag",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Kommunen har avslagit din ansökan om särskilt boende. I dag förklarar jag beslutet och hur du överklagar.",
+   "ar": "لقد رفضت المدينة طلبك للحصول على سكن خاص. اليوم أشرح القرار وكيفية الاستئناف."
+  },
+  {
+   "speaker": "client",
+   "sv": "Varför avslag? Jag är 88 år, ramlar ofta och hemtjänsten räcker inte. Jag förstår inte.",
+   "ar": "لماذا ترفض؟ عمري ثمانية وثمانون عامًا، وأتعرض للسقوط بشكل متكرر، ولا أمتلك خدمات منزلية كافية. لا أفهم."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Motiveringen är att behovet kan tillgodoses med utökad hemtjänst, nattpatrull och trygghetslarm i hemmet.",
+   "ar": "والأساس المنطقي هو أنه يمكن تلبية الطلب في المنزل عن طريق إضافة الخدمات المنزلية والدوريات الليلية وأجهزة الإنذار الأمنية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Men jag är ensam 20 timmar om dygnet och rädd. Räknas inte trygghet?",
+   "ar": "لكنني كنت وحدي عشرين ساعة في اليوم وخائفة. ألا يعتبر ذلك شعوراً بالأمان؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jo, trygghet och social isolering ska vägas in. Det är viktigt att beskriva det konkret i överklagandet.",
+   "ar": "عند الحساب يجب أن تؤخذ في الاعتبار السلامة والعزلة الاجتماعية. من المهم أن تكون محددًا بشأن هذا الأمر في استئنافك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång tid har jag på mig att överklaga, och vart skickar jag det?",
+   "ar": "كم من الوقت لدي للاستئناف وأين يمكنني إرساله؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tre veckor från att du fick beslutet. Överklagandet skickas till kommunen som skickar vidare till förvaltningsrätten.",
+   "ar": "ثلاثة أسابيع من تاريخ استلام القرار. يتم إرسال الشكوى إلى البلدية، التي بدورها تحولها إلى المحكمة الإدارية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Behöver jag advokat? Jag har ingen ork att skriva långa brev på svenska.",
+   "ar": "هل أحتاج إلى محام؟ ليس لدي الطاقة لكتابة رسائل طويلة باللغة السويدية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan få hjälp av anhörig, god man eller juridiskt ombud. Rättshjälp prövas utifrån inkomst.",
+   "ar": "يمكنك الحصول على المساعدة من أحد أفراد العائلة أو الوصي أو الممثل القانوني. يتم تقييم المساعدة القانونية على أساس الدخل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Läkaren skrev ett intyg om demens och fallrisk. Bifogades det verkligen?",
+   "ar": "يكتب الأطباء شهادات حول الخرف ومخاطر السقوط. هل هو حقا تعلق؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Intyget finns i akten. I överklagandet kan vi begära ny medicinsk bedömning och hembesök.",
+   "ar": "والدليل موجود في الأرشيف. يمكننا في الاستئناف أن نطلب إجراء تقييم طبي جديد وزيارة منزلية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Under tiden jag väntar, kan jag få mer hemtjänst så jag inte ramlar igen?",
+   "ar": "هل يمكنني الحصول على المزيد من الخدمات المنزلية أثناء انتظاري حتى لا أقع مرة أخرى؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, vi ansöker parallellt om utökade insatser och korttidsboende vid akut försämring.",
+   "ar": "نعم، يمكننا التقدم بطلب للحصول على خدمات إضافية وإقامة قصيرة الأجل في حالة التدهور الحاد في نفس الوقت."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min dotter skriver överklagandet med mig i helgen. Vad ska stå först?",
+   "ar": "لقد كتبت أنا وابنتي شكوى معًا في عطلات نهاية الأسبوع. ماذا يجب أن تكتب في البداية؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Skriv vilket beslut det gäller, datum, vad du yrkar och varför hemtjänst inte räcker. Bifoga läkarintyget.",
+   "ar": "اكتب القرار الذي تم اتخاذه والتاريخ وطلبك وسبب عدم كفاية الخدمات المنزلية. إرفاق مذكرة الطبيب."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack för att du förklarar. Jag vill bo tryggt mina sista år, inte vara rädd varje natt.",
+   "ar": "شكرا لك على شرحك. أريد أن أعيش براحة البال في سنواتي الأخيرة ولا أريد أن أشعر بالخوف كل ليلة."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen har avslagit din ansökan om särskilt boende. I dag förklarar jag beslutet och hur du överklagar.",
+   "answer_start": 16.9,
+   "answer_lang": "ar",
+   "answer_text": "لقد رفضت المدينة طلبك للحصول على سكن خاص. اليوم أشرح القرار وكيفية الاستئناف.",
+   "end": 25.7
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 27.2,
+   "orig_lang": "ar",
+   "orig_text": "لماذا ترفض؟ عمري ثمانية وثمانون عامًا، وأتعرض للسقوط بشكل متكرر، ولا أمتلك خدمات منزلية كافية. لا أفهم.",
+   "answer_start": 48.24,
+   "answer_lang": "sv",
+   "answer_text": "Varför avslag? Jag är 88 år, ramlar ofta och hemtjänsten räcker inte. Jag förstår inte.",
+   "end": 58.49
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 59.99,
+   "orig_lang": "sv",
+   "orig_text": "Motiveringen är att behovet kan tillgodoses med utökad hemtjänst, nattpatrull och trygghetslarm i hemmet.",
+   "answer_start": 74.65,
+   "answer_lang": "ar",
+   "answer_text": "والأساس المنطقي هو أنه يمكن تلبية الطلب في المنزل عن طريق إضافة الخدمات المنزلية والدوريات الليلية وأجهزة الإنذار الأمنية.",
+   "end": 85.57
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 87.07,
+   "orig_lang": "ar",
+   "orig_text": "لكنني كنت وحدي عشرين ساعة في اليوم وخائفة. ألا يعتبر ذلك شعوراً بالأمان؟",
+   "answer_start": 100.25,
+   "answer_lang": "sv",
+   "answer_text": "Men jag är ensam 20 timmar om dygnet och rädd. Räknas inte trygghet?",
+   "end": 107.36
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 108.86,
+   "orig_lang": "sv",
+   "orig_text": "Jo, trygghet och social isolering ska vägas in. Det är viktigt att beskriva det konkret i överklagandet.",
+   "answer_start": 126.84,
+   "answer_lang": "ar",
+   "answer_text": "عند الحساب يجب أن تؤخذ في الاعتبار السلامة والعزلة الاجتماعية. من المهم أن تكون محددًا بشأن هذا الأمر في استئنافك.",
+   "end": 137.28
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 138.78,
+   "orig_lang": "ar",
+   "orig_text": "كم من الوقت لدي للاستئناف وأين يمكنني إرساله؟",
+   "answer_start": 146.53,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid har jag på mig att överklaga, och vart skickar jag det?",
+   "end": 151.38
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 152.88,
+   "orig_lang": "sv",
+   "orig_text": "Tre veckor från att du fick beslutet. Överklagandet skickas till kommunen som skickar vidare till förvaltningsrätten.",
+   "answer_start": 170.02,
+   "answer_lang": "ar",
+   "answer_text": "ثلاثة أسابيع من تاريخ استلام القرار. يتم إرسال الشكوى إلى البلدية، التي بدورها تحولها إلى المحكمة الإدارية.",
+   "end": 180.54
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 182.04,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج إلى محام؟ ليس لدي الطاقة لكتابة رسائل طويلة باللغة السويدية.",
+   "answer_start": 194.8,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag advokat? Jag har ingen ork att skriva långa brev på svenska.",
+   "end": 202.05
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 203.55,
+   "orig_lang": "sv",
+   "orig_text": "Du kan få hjälp av anhörig, god man eller juridiskt ombud. Rättshjälp prövas utifrån inkomst.",
+   "answer_start": 220.55,
+   "answer_lang": "ar",
+   "answer_text": "يمكنك الحصول على المساعدة من أحد أفراد العائلة أو الوصي أو الممثل القانوني. يتم تقييم المساعدة القانونية على أساس الدخل.",
+   "end": 232.17
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 233.67,
+   "orig_lang": "ar",
+   "orig_text": "يكتب الأطباء شهادات حول الخرف ومخاطر السقوط. هل هو حقا تعلق؟",
+   "answer_start": 246.1,
+   "answer_lang": "sv",
+   "answer_text": "Läkaren skrev ett intyg om demens och fallrisk. Bifogades det verkligen?",
+   "end": 253.9
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 255.4,
+   "orig_lang": "sv",
+   "orig_text": "Intyget finns i akten. I överklagandet kan vi begära ny medicinsk bedömning och hembesök.",
+   "answer_start": 271.24,
+   "answer_lang": "ar",
+   "answer_text": "والدليل موجود في الأرشيف. يمكننا في الاستئناف أن نطلب إجراء تقييم طبي جديد وزيارة منزلية.",
+   "end": 280.65
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 282.15,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني الحصول على المزيد من الخدمات المنزلية أثناء انتظاري حتى لا أقع مرة أخرى؟",
+   "answer_start": 294.68,
+   "answer_lang": "sv",
+   "answer_text": "Under tiden jag väntar, kan jag få mer hemtjänst så jag inte ramlar igen?",
+   "end": 300.06
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 301.56,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vi ansöker parallellt om utökade insatser och korttidsboende vid akut försämring.",
+   "answer_start": 315.33,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يمكننا التقدم بطلب للحصول على خدمات إضافية وإقامة قصيرة الأجل في حالة التدهور الحاد في نفس الوقت.",
+   "end": 325.24
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 326.74,
+   "orig_lang": "ar",
+   "orig_text": "لقد كتبت أنا وابنتي شكوى معًا في عطلات نهاية الأسبوع. ماذا يجب أن تكتب في البداية؟",
+   "answer_start": 340.86,
+   "answer_lang": "sv",
+   "answer_text": "Min dotter skriver överklagandet med mig i helgen. Vad ska stå först?",
+   "end": 347.99
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 349.49,
+   "orig_lang": "sv",
+   "orig_text": "Skriv vilket beslut det gäller, datum, vad du yrkar och varför hemtjänst inte räcker. Bifoga läkarintyget.",
+   "answer_start": 368.27,
+   "answer_lang": "ar",
+   "answer_text": "اكتب القرار الذي تم اتخاذه والتاريخ وطلبك وسبب عدم كفاية الخدمات المنزلية. إرفاق مذكرة الطبيب.",
+   "end": 378.38
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 379.88,
+   "orig_lang": "ar",
+   "orig_text": "شكرا لك على شرحك. أريد أن أعيش براحة البال في سنواتي الأخيرة ولا أريد أن أشعر بالخوف كل ليلة.",
+   "answer_start": 395.49,
+   "answer_lang": "sv",
+   "answer_text": "Tack för att du förklarar. Jag vill bo tryggt mina sista år, inte vara rädd varje natt.",
+   "end": 403.19
+  }
+ ],
+ "duration": 405.43
+}

@@ -1,0 +1,308 @@
+{
+ "title": "留学居留 (Uppehållstillstånd för studier)",
+ "lang": "ar",
+ "stem": "tolk-mig-tillstand-07-studier",
+ "domain": "migration",
+ "group": "migration",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har blivit antagen till ett masterprogram i datavetenskap. Vi går igenom kraven för uppehållstillstånd för studier.",
+   "ar": "لقد تم قبولك في برنامج الماجستير في علوم الكمبيوتر. نقوم بفرز متطلبات الدراسة في الخارج والإقامة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ja, programmet är två år på heltid vid universitetet i Uppsala. Jag har betalat första terminsavgiften.",
+   "ar": "نعم، برنامج بدوام كامل لمدة عامين في جامعة أوبسالا. لقد دفعت رسوم الفصل الدراسي الأول."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du ska visa antagningsbesked, betald studieavgift och pengar för försörjningen under studietiden.",
+   "ar": "سوف تحتاج إلى إظهار إشعار القبول الخاص بك، والرسوم الدراسية المدفوعة ونفقات المعيشة أثناء دراستك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur mycket pengar behöver jag visa per månad?",
+   "ar": "كم من المال تحتاج إلى إظهاره كل شهر؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Försörjningskravet är cirka tio tusen kronor per månad, och pengarna ska finnas på ett konto i ditt namn.",
+   "ar": "تبلغ متطلبات نفقات المعيشة حوالي عشرة ألفًا كرونة شهريًا، ويجب أن تكون الأموال في حساب باسمك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mina föräldrar sponsrar mig. Räcker ett intyg från dem?",
+   "ar": "والدي يدعمونني. فهل يكفي دليلهم؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Pengarna ska vara tillgängliga för dig, helst på ditt eget konto. Ett sponsorintyg ensamt räcker oftast inte.",
+   "ar": "يجب أن يكون المال متاحًا لك، ويفضل أن يكون في حسابك الخاص. عادةً لا يكون إثبات التمويل وحده كافياً."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag arbeta vid sidan av studierna?",
+   "ar": "هل يمكنني العمل أثناء الدراسة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, studenter får arbeta utan särskilt arbetstillstånd, men studierna ska vara huvudsysslan och du ska klara dina poäng.",
+   "ar": "نعم، لا يحتاج الطلاب إلى تصريح عمل خاص للعمل، ولكن يجب أن تكون الدراسة هي النشاط الرئيسي وستحصل على الاعتمادات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad krävs för förlängning till andra året?",
+   "ar": "ما هي متطلبات التمديد في السنة الثانية؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du ska ha gjort godtagbara framsteg, normalt minst femton högskolepoäng första terminen och trettio per läsår, samt fortsatt försörjning.",
+   "ar": "من المتوقع أن تحرز تقدمًا مقبولًا، عادةً ما لا يقل عن خمسة عشر ساعة معتمدة في الفصل الدراسي الأول، وثلاثين ساعة معتمدة لكل عام دراسي، وأن يكون لديك نفقات معيشة مستمرة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan min man följa med mig till Sverige under studierna?",
+   "ar": "هل يمكن لزوجي أن يأتي معي إلى السويد أثناء دراسته؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Make och barn kan ansöka om tillstånd som medföljande familj, om ni visar försörjning även för dem.",
+   "ar": "يمكن للأزواج والأطفال التقدم بطلب للحصول على تصريح عائلي مرافق، بشرط إظهار نفقات معيشتهم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Efter examen vill jag stanna och söka jobb. Är det möjligt?",
+   "ar": "بعد التخرج أريد البقاء والعثور على عمل. هل هذا ممكن؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Efter avslutade studier kan du ansöka om uppehållstillstånd för att söka arbete eller starta företag under upp till ett år.",
+   "ar": "بعد الانتهاء من دراستك، يمكنك التقدم بطلب للحصول على تصريح إقامة لمدة تصل إلى عام واحد للعثور على وظيفة أو بدء عمل تجاري."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag bifogar antagningsbesked, kvitto på avgiften och bankutdrag. När får jag besked?",
+   "ar": "أرفق إشعار القبول وإيصال الدفع وكشف الحساب البنكي. متى سيتم إخطارك؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ansök i god tid före terminsstarten. Handläggningen tar ofta några månader, särskilt under sommaren.",
+   "ar": "برجاء التقديم مسبقا قبل بداية الفصل الدراسي. وعادة ما يستغرق العلاج عدة أشهر، خاصة في فصل الصيف."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har blivit antagen till ett masterprogram i datavetenskap. Vi går igenom kraven för uppehållstillstånd för studier.",
+   "answer_start": 17.55,
+   "answer_lang": "ar",
+   "answer_text": "لقد تم قبولك في برنامج الماجستير في علوم الكمبيوتر. نقوم بفرز متطلبات الدراسة في الخارج والإقامة.",
+   "end": 27.63
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 29.13,
+   "orig_lang": "ar",
+   "orig_text": "نعم، برنامج بدوام كامل لمدة عامين في جامعة أوبسالا. لقد دفعت رسوم الفصل الدراسي الأول.",
+   "answer_start": 45.4,
+   "answer_lang": "sv",
+   "answer_text": "Ja, programmet är två år på heltid vid universitetet i Uppsala. Jag har betalat första terminsavgiften.",
+   "end": 54.88
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 56.38,
+   "orig_lang": "sv",
+   "orig_text": "Du ska visa antagningsbesked, betald studieavgift och pengar för försörjningen under studietiden.",
+   "answer_start": 69.93,
+   "answer_lang": "ar",
+   "answer_text": "سوف تحتاج إلى إظهار إشعار القبول الخاص بك، والرسوم الدراسية المدفوعة ونفقات المعيشة أثناء دراستك.",
+   "end": 79.17
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 80.67,
+   "orig_lang": "ar",
+   "orig_text": "كم من المال تحتاج إلى إظهاره كل شهر؟",
+   "answer_start": 87.44,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket pengar behöver jag visa per månad?",
+   "end": 91.34
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 92.84,
+   "orig_lang": "sv",
+   "orig_text": "Försörjningskravet är cirka tio tusen kronor per månad, och pengarna ska finnas på ett konto i ditt namn.",
+   "answer_start": 106.92,
+   "answer_lang": "ar",
+   "answer_text": "تبلغ متطلبات نفقات المعيشة حوالي عشرة ألفًا كرونة شهريًا، ويجب أن تكون الأموال في حساب باسمك.",
+   "end": 116.38
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 117.88,
+   "orig_lang": "ar",
+   "orig_text": "والدي يدعمونني. فهل يكفي دليلهم؟",
+   "answer_start": 126.75,
+   "answer_lang": "sv",
+   "answer_text": "Mina föräldrar sponsrar mig. Räcker ett intyg från dem?",
+   "end": 133.0
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 134.5,
+   "orig_lang": "sv",
+   "orig_text": "Pengarna ska vara tillgängliga för dig, helst på ditt eget konto. Ett sponsorintyg ensamt räcker oftast inte.",
+   "answer_start": 151.65,
+   "answer_lang": "ar",
+   "answer_text": "يجب أن يكون المال متاحًا لك، ويفضل أن يكون في حسابك الخاص. عادةً لا يكون إثبات التمويل وحده كافياً.",
+   "end": 161.8
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 163.3,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني العمل أثناء الدراسة؟",
+   "answer_start": 169.56,
+   "answer_lang": "sv",
+   "answer_text": "Får jag arbeta vid sidan av studierna?",
+   "end": 173.43
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 174.93,
+   "orig_lang": "sv",
+   "orig_text": "Ja, studenter får arbeta utan särskilt arbetstillstånd, men studierna ska vara huvudsysslan och du ska klara dina poäng.",
+   "answer_start": 190.99,
+   "answer_lang": "ar",
+   "answer_text": "نعم، لا يحتاج الطلاب إلى تصريح عمل خاص للعمل، ولكن يجب أن تكون الدراسة هي النشاط الرئيسي وستحصل على الاعتمادات.",
+   "end": 202.01
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 203.51,
+   "orig_lang": "ar",
+   "orig_text": "ما هي متطلبات التمديد في السنة الثانية؟",
+   "answer_start": 210.79,
+   "answer_lang": "sv",
+   "answer_text": "Vad krävs för förlängning till andra året?",
+   "end": 214.83
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 216.33,
+   "orig_lang": "sv",
+   "orig_text": "Du ska ha gjort godtagbara framsteg, normalt minst femton högskolepoäng första terminen och trettio per läsår, samt fortsatt försörjning.",
+   "answer_start": 234.09,
+   "answer_lang": "ar",
+   "answer_text": "من المتوقع أن تحرز تقدمًا مقبولًا، عادةً ما لا يقل عن خمسة عشر ساعة معتمدة في الفصل الدراسي الأول، وثلاثين ساعة معتمدة لكل عام دراسي، وأن يكون لديك نفقات معيشة مستمرة.",
+   "end": 250.82
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 252.32,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكن لزوجي أن يأتي معي إلى السويد أثناء دراسته؟",
+   "answer_start": 260.63,
+   "answer_lang": "sv",
+   "answer_text": "Kan min man följa med mig till Sverige under studierna?",
+   "end": 264.84
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 266.34,
+   "orig_lang": "sv",
+   "orig_text": "Make och barn kan ansöka om tillstånd som medföljande familj, om ni visar försörjning även för dem.",
+   "answer_start": 279.79,
+   "answer_lang": "ar",
+   "answer_text": "يمكن للأزواج والأطفال التقدم بطلب للحصول على تصريح عائلي مرافق، بشرط إظهار نفقات معيشتهم.",
+   "end": 289.15
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 290.65,
+   "orig_lang": "ar",
+   "orig_text": "بعد التخرج أريد البقاء والعثور على عمل. هل هذا ممكن؟",
+   "answer_start": 301.91,
+   "answer_lang": "sv",
+   "answer_text": "Efter examen vill jag stanna och söka jobb. Är det möjligt?",
+   "end": 308.03
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 309.53,
+   "orig_lang": "sv",
+   "orig_text": "Efter avslutade studier kan du ansöka om uppehållstillstånd för att söka arbete eller starta företag under upp till ett år.",
+   "answer_start": 325.56,
+   "answer_lang": "ar",
+   "answer_text": "بعد الانتهاء من دراستك، يمكنك التقدم بطلب للحصول على تصريح إقامة لمدة تصل إلى عام واحد للعثور على وظيفة أو بدء عمل تجاري.",
+   "end": 337.72
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 339.22,
+   "orig_lang": "ar",
+   "orig_text": "أرفق إشعار القبول وإيصال الدفع وكشف الحساب البنكي. متى سيتم إخطارك؟",
+   "answer_start": 352.35,
+   "answer_lang": "sv",
+   "answer_text": "Jag bifogar antagningsbesked, kvitto på avgiften och bankutdrag. När får jag besked?",
+   "end": 360.74
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 362.24,
+   "orig_lang": "sv",
+   "orig_text": "Ansök i god tid före terminsstarten. Handläggningen tar ofta några månader, särskilt under sommaren.",
+   "answer_start": 379.33,
+   "answer_lang": "ar",
+   "answer_text": "برجاء التقديم مسبقا قبل بداية الفصل الدراسي. وعادة ما يستغرق العلاج عدة أشهر، خاصة في فصل الصيف.",
+   "end": 389.7
+  }
+ ],
+ "duration": 391.96
+}

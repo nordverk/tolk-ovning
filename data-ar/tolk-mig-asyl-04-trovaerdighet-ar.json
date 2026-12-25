@@ -1,0 +1,291 @@
+{
+ "title": "可信度评估 (Trovärdighetsbedömning)",
+ "lang": "ar",
+ "stem": "tolk-mig-asyl-04-trovaerdighet",
+ "domain": "migration",
+ "group": "migration",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Vi behöver reda ut några oklarheter. Vid ansökan sa du att du greps i maj, men i dag sa du juni. Vilket stämmer?",
+   "ar": "علينا توضيح بعض النقاط غير الواضحة. عندما قدمت الطلب، قلت إنه تم القبض عليك في مايو/أيار، لكن اليوم قلت إنه تم القبض عليك في يونيو/حزيران. أيهما صحيح؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Förlåt, jag blandade ihop månaderna. Det var den 18 maj, dagen efter demonstrationen. Jag har svårt med datum när jag är stressad.",
+   "ar": "آسف، لقد أفسدت الشهر. كان ذلك يوم ثمانية عشر مايو/أيار، اليوم الثاني للمظاهرة. من الصعب علي أن أتذكر التواريخ عندما أكون متوترة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är viktigt att du säger till om du inte minns, i stället för att gissa. Berätta mer om häktet, hur såg cellen ut?",
+   "ar": "إذا كنت لا تتذكر، فمن المهم التحدث بدلاً من التخمين. حدثينا عن مركز الاحتجاز، كيف تبدو الزنازين؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Cellen var liten, kanske tre gånger två meter. Det fanns en brits, ingen madrass, och en hink i hörnet. Ljuset var tänt hela natten.",
+   "ar": "وكانت الزنزانة صغيرة، مساحتها حوالي ثلاثة أمتار في مترين. كان هناك سرير خشبي بدون مرتبة ودلو في الزاوية. تبقى الأضواء مضاءة طوال الليل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hur många förhör hölls och vad frågade de om?",
+   "ar": "وبعد عدة استجوابات ماذا سألوا؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Fyra förhör. De ville ha namn på andra aktivister och frågade vem som tryckt flygbladen.",
+   "ar": "أربع مرات. أرادوا أسماء الناشطين الآخرين وسألوا من الذي طبع المنشورات."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du sa tidigare att du reste ut med eget pass, men nu säger du att smugglaren hade passet. Förklara skillnaden.",
+   "ar": "قلت من قبل إنك ستستخدم جواز سفرك الخاص لمغادرة البلاد، لكن الآن تقول إن جواز السفر في يد المهرب. يرجى توضيح هذا الفرق."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag reste ut på mitt eget pass vid gränsen till grannlandet. Sedan tog smugglaren passet i Turkiet och jag fick ett falskt pass till Europa.",
+   "ar": "أستخدم جواز سفري الخاص عند الذهاب إلى الدول المجاورة على الحدود. لاحقًا، أخذ المهرب جواز السفر في تركيا وحصلت أنا على جواز سفر مزور للذهاب إلى أوروبا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Varför berättade du inte om det falska passet vid ansökan?",
+   "ar": "لماذا لم تذكر جواز السفر المزور عند تقديم الطلب؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag var rädd att det skulle vara ett brott i Sverige. Biträdet har förklarat att jag ska berätta allt.",
+   "ar": "أخشى أن هذه جريمة في السويد. وأوضح الوكيل أنني يجب أن أقول كل شيء."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Att använda falska handlingar för att fly kan påverka bedömningen, men det avgörande är om dina skyddsskäl är trovärdiga.",
+   "ar": "قد يؤثر الهروب بمستندات مزورة على التقييم، ولكن الأمر الحاسم هو ما إذا كانت قضيتك للحصول على الحماية ذات مصداقية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag förstår. Finns det något mer ni tycker är oklart i min berättelse?",
+   "ar": "أرى. هل هناك أي شيء آخر لا تفهمه في قصتي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Din resa tog enligt dig sex veckor, men stämplarna visar tre månader. Var var du under mellantiden?",
+   "ar": "أنت تقول أن الرحلة استغرقت ستة أسابيع، لكن الختم يقول ثلاثة أشهر. أين أنت في المنتصف؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi väntade i ett hus utanför Istanbul i fem veckor. Smugglaren sa att vi måste vänta på rätt tillfälle.",
+   "ar": "انتظرنا لمدة خمسة أسابيع في منزل خارج إسطنبول. وقال المهرب إن عليه الانتظار حتى الوقت المناسب."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tack, det förklarar tidslinjen. Om du kommer på fler detaljer kan biträdet skicka in en komplettering inom två veckor.",
+   "ar": "شكرا، وهذا ما يفسر الجدول الزمني. إذا كنت تتذكر المزيد من التفاصيل، فلدى الوكيل أسبوعين لتقديم مواد إضافية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag ska skriva ner allt jag minns hemma och gå igenom det med biträdet.",
+   "ar": "سأكتب كل ما أتذكره وأراجعه مع الوكيل."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vi behöver reda ut några oklarheter. Vid ansökan sa du att du greps i maj, men i dag sa du juni. Vilket stämmer?",
+   "answer_start": 20.55,
+   "answer_lang": "ar",
+   "answer_text": "علينا توضيح بعض النقاط غير الواضحة. عندما قدمت الطلب، قلت إنه تم القبض عليك في مايو/أيار، لكن اليوم قلت إنه تم القبض عليك في يونيو/حزيران. أيهما صحيح؟",
+   "end": 37.51
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 39.01,
+   "orig_lang": "ar",
+   "orig_text": "آسف، لقد أفسدت الشهر. كان ذلك يوم ثمانية عشر مايو/أيار، اليوم الثاني للمظاهرة. من الصعب علي أن أتذكر التواريخ عندما أكون متوترة.",
+   "answer_start": 62.91,
+   "answer_lang": "sv",
+   "answer_text": "Förlåt, jag blandade ihop månaderna. Det var den 18 maj, dagen efter demonstrationen. Jag har svårt med datum när jag är stressad.",
+   "end": 75.83
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 77.33,
+   "orig_lang": "sv",
+   "orig_text": "Det är viktigt att du säger till om du inte minns, i stället för att gissa. Berätta mer om häktet, hur såg cellen ut?",
+   "answer_start": 94.6,
+   "answer_lang": "ar",
+   "answer_text": "إذا كنت لا تتذكر، فمن المهم التحدث بدلاً من التخمين. حدثينا عن مركز الاحتجاز، كيف تبدو الزنازين؟",
+   "end": 105.0
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 106.5,
+   "orig_lang": "ar",
+   "orig_text": "وكانت الزنزانة صغيرة، مساحتها حوالي ثلاثة أمتار في مترين. كان هناك سرير خشبي بدون مرتبة ودلو في الزاوية. تبقى الأضواء مضاءة طوال الليل.",
+   "answer_start": 130.12,
+   "answer_lang": "sv",
+   "answer_text": "Cellen var liten, kanske tre gånger två meter. Det fanns en brits, ingen madrass, och en hink i hörnet. Ljuset var tänt hela natten.",
+   "end": 142.41
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 143.91,
+   "orig_lang": "sv",
+   "orig_text": "Hur många förhör hölls och vad frågade de om?",
+   "answer_start": 151.6,
+   "answer_lang": "ar",
+   "answer_text": "وبعد عدة استجوابات ماذا سألوا؟",
+   "end": 155.25
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 156.75,
+   "orig_lang": "ar",
+   "orig_text": "أربع مرات. أرادوا أسماء الناشطين الآخرين وسألوا من الذي طبع المنشورات.",
+   "answer_start": 169.84,
+   "answer_lang": "sv",
+   "answer_text": "Fyra förhör. De ville ha namn på andra aktivister och frågade vem som tryckt flygbladen.",
+   "end": 177.86
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 179.36,
+   "orig_lang": "sv",
+   "orig_text": "Du sa tidigare att du reste ut med eget pass, men nu säger du att smugglaren hade passet. Förklara skillnaden.",
+   "answer_start": 196.69,
+   "answer_lang": "ar",
+   "answer_text": "قلت من قبل إنك ستستخدم جواز سفرك الخاص لمغادرة البلاد، لكن الآن تقول إن جواز السفر في يد المهرب. يرجى توضيح هذا الفرق.",
+   "end": 208.81
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 210.31,
+   "orig_lang": "ar",
+   "orig_text": "أستخدم جواز سفري الخاص عند الذهاب إلى الدول المجاورة على الحدود. لاحقًا، أخذ المهرب جواز السفر في تركيا وحصلت أنا على جواز سفر مزور للذهاب إلى أوروبا.",
+   "answer_start": 234.21,
+   "answer_lang": "sv",
+   "answer_text": "Jag reste ut på mitt eget pass vid gränsen till grannlandet. Sedan tog smugglaren passet i Turkiet och jag fick ett falskt pass till Europa.",
+   "end": 244.94
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 246.44,
+   "orig_lang": "sv",
+   "orig_text": "Varför berättade du inte om det falska passet vid ansökan?",
+   "answer_start": 255.77,
+   "answer_lang": "ar",
+   "answer_text": "لماذا لم تذكر جواز السفر المزور عند تقديم الطلب؟",
+   "end": 260.64
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 262.14,
+   "orig_lang": "ar",
+   "orig_text": "أخشى أن هذه جريمة في السويد. وأوضح الوكيل أنني يجب أن أقول كل شيء.",
+   "answer_start": 274.62,
+   "answer_lang": "sv",
+   "answer_text": "Jag var rädd att det skulle vara ett brott i Sverige. Biträdet har förklarat att jag ska berätta allt.",
+   "end": 282.71
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 284.21,
+   "orig_lang": "sv",
+   "orig_text": "Att använda falska handlingar för att fly kan påverka bedömningen, men det avgörande är om dina skyddsskäl är trovärdiga.",
+   "answer_start": 299.53,
+   "answer_lang": "ar",
+   "answer_text": "قد يؤثر الهروب بمستندات مزورة على التقييم، ولكن الأمر الحاسم هو ما إذا كانت قضيتك للحصول على الحماية ذات مصداقية.",
+   "end": 310.45
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 311.95,
+   "orig_lang": "ar",
+   "orig_text": "أرى. هل هناك أي شيء آخر لا تفهمه في قصتي؟",
+   "answer_start": 321.29,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår. Finns det något mer ni tycker är oklart i min berättelse?",
+   "end": 327.85
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 329.35,
+   "orig_lang": "sv",
+   "orig_text": "Din resa tog enligt dig sex veckor, men stämplarna visar tre månader. Var var du under mellantiden?",
+   "answer_start": 346.39,
+   "answer_lang": "ar",
+   "answer_text": "أنت تقول أن الرحلة استغرقت ستة أسابيع، لكن الختم يقول ثلاثة أشهر. أين أنت في المنتصف؟",
+   "end": 355.61
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 357.11,
+   "orig_lang": "ar",
+   "orig_text": "انتظرنا لمدة خمسة أسابيع في منزل خارج إسطنبول. وقال المهرب إن عليه الانتظار حتى الوقت المناسب.",
+   "answer_start": 373.71,
+   "answer_lang": "sv",
+   "answer_text": "Vi väntade i ett hus utanför Istanbul i fem veckor. Smugglaren sa att vi måste vänta på rätt tillfälle.",
+   "end": 382.73
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 384.23,
+   "orig_lang": "sv",
+   "orig_text": "Tack, det förklarar tidslinjen. Om du kommer på fler detaljer kan biträdet skicka in en komplettering inom två veckor.",
+   "answer_start": 402.6,
+   "answer_lang": "ar",
+   "answer_text": "شكرا، وهذا ما يفسر الجدول الزمني. إذا كنت تتذكر المزيد من التفاصيل، فلدى الوكيل أسبوعين لتقديم مواد إضافية.",
+   "end": 414.2
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 415.7,
+   "orig_lang": "ar",
+   "orig_text": "سأكتب كل ما أتذكره وأراجعه مع الوكيل.",
+   "answer_start": 422.89,
+   "answer_lang": "sv",
+   "answer_text": "Jag ska skriva ner allt jag minns hemma och gå igenom det med biträdet.",
+   "end": 428.08
+  }
+ ],
+ "duration": 430.3
+}

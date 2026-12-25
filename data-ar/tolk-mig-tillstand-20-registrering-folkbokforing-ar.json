@@ -1,0 +1,308 @@
+{
+ "title": "户籍登记与个人号码 (Registrering och folkbokföring)",
+ "lang": "ar",
+ "stem": "tolk-mig-tillstand-20-registrering-folkbokforing",
+ "domain": "migration",
+ "group": "migration",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har fått uppehållstillstånd i ett år och ska folkbokföra dig hos Skatteverket. Vi går igenom anmälan.",
+   "ar": "بعد حصولك على تصريح إقامة لمدة عام واحد، يجب عليك الذهاب إلى مكتب الضرائب لتسجيل تسجيل أسرتك. نحن فرز الإعلانات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Varför behöver jag folkbokföra mig? Jag har redan UT-kort från Migrationsverket.",
+   "ar": "لماذا تحتاج إلى تسجيل تسجيل أسرتك؟ لدي بالفعل بطاقة الهجرة UT."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Folkbokföringen ger dig personnummer, som behövs för bankkonto, vård, arbete och myndighetskontakter.",
+   "ar": "يمنحك تسجيل الأسرة رقمًا شخصيًا مطلوبًا للحسابات المصرفية وجهات الاتصال الطبية والعملية والحكومية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vilka handlingar ska jag ta med till Skatteverket?",
+   "ar": "ما هي المستندات التي يجب أن أحضرها معي إلى مكتب الضرائب؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Pass, UT-kort, beslut om uppehållstillstånd och hyreskontrakt eller intyg från den du bor hos.",
+   "ar": "جواز السفر وبطاقة UT وقرار تصريح الإقامة وعقد الإيجار أو إثبات المعاشرة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag bor inneboende hos en vän utan eget kontrakt. Går det ändå?",
+   "ar": "أقيم في منزل أحد الأصدقاء وليس لدي عقد خاص بي. هل هو بخير؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, vännen kan skriva ett intyg om att du bor där. Adressen ska vara där du faktiskt sover och vistas.",
+   "ar": "نعم، يمكن لصديق أن يقدم دليلاً على أنك تعيش هناك. يجب أن يكون العنوان هو المكان الذي تنام فيه وتعيش فيه بالفعل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång tid tar det att få personnummer?",
+   "ar": "كم من الوقت يستغرق الحصول على الرقم الشخصي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ofta några veckor. Skatteverket kontrollerar identitet och tillståndstid; tillståndet ska normalt gälla minst ett år.",
+   "ar": "عادة بضعة أسابيع. يتحقق مكتب الضرائب من الهوية ومدة الترخيص؛ عادة ما يكون عمر التراخيص سنة واحدة على الأقل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad är skillnaden mellan personnummer och samordningsnummer?",
+   "ar": "ما الفرق بين الرقم الشخصي والرقم المنسق؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Samordningsnummer ges till den som inte folkbokförs, till exempel asylsökande eller korttidsarbetande. Personnummer kräver folkbokföring.",
+   "ar": "يتم إعطاء أرقام التنسيق للأشخاص غير المسجلين، مثل طالبي اللجوء أو العمال لفترات قصيرة. الرقم الشخصي يتطلب تسجيل الأسرة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Måste jag anmäla om jag flyttar till en annan lägenhet?",
+   "ar": "هل يجب أن أعلن إذا انتقلت إلى شقة أخرى؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, flyttanmälan ska göras till Skatteverket inom en vecka. Post och myndighetsbeslut skickas till folkbokföringsadressen.",
+   "ar": "نعم، قم بالإبلاغ عن انتقالك إلى مكتب الضرائب خلال أسبوع واحد. يتم إرسال البريد والقرارات الحكومية إلى العنوان المسجل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag ID-kort när jag fått personnummer?",
+   "ar": "هل يمكنني التقدم بطلب للحصول على بطاقة الهوية بعد حصولي على رقمي الشخصي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, du kan ansöka om id-kort hos Skatteverket med pass och UT-kort som legitimation.",
+   "ar": "نعم، يمكنك التقدم بطلب للحصول على بطاقة هوية من مكتب الضرائب باستخدام جواز سفرك وبطاقة UT كدليل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag går till Skatteverkets servicekontor i morgon med alla handlingar.",
+   "ar": "سأأخذ جميع المستندات إلى مركز خدمة مكتب الضرائب غدًا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra. Spara personbeviset du får; det behövs hos banken, Arbetsförmedlingen och vårdcentralen.",
+   "ar": "جيد. احتفظ بالشهادة الشخصية التي حصلت عليها؛ سوف تحتاجها البنوك ومكاتب التوظيف والمراكز الطبية."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har fått uppehållstillstånd i ett år och ska folkbokföra dig hos Skatteverket. Vi går igenom anmälan.",
+   "answer_start": 16.47,
+   "answer_lang": "ar",
+   "answer_text": "بعد حصولك على تصريح إقامة لمدة عام واحد، يجب عليك الذهاب إلى مكتب الضرائب لتسجيل تسجيل أسرتك. نحن فرز الإعلانات.",
+   "end": 28.47
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 29.97,
+   "orig_lang": "ar",
+   "orig_text": "لماذا تحتاج إلى تسجيل تسجيل أسرتك؟ لدي بالفعل بطاقة الهجرة UT.",
+   "answer_start": 43.15,
+   "answer_lang": "sv",
+   "answer_text": "Varför behöver jag folkbokföra mig? Jag har redan UT-kort från Migrationsverket.",
+   "end": 50.62
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 52.12,
+   "orig_lang": "sv",
+   "orig_text": "Folkbokföringen ger dig personnummer, som behövs för bankkonto, vård, arbete och myndighetskontakter.",
+   "answer_start": 67.2,
+   "answer_lang": "ar",
+   "answer_text": "يمنحك تسجيل الأسرة رقمًا شخصيًا مطلوبًا للحسابات المصرفية وجهات الاتصال الطبية والعملية والحكومية.",
+   "end": 76.68
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 78.18,
+   "orig_lang": "ar",
+   "orig_text": "ما هي المستندات التي يجب أن أحضرها معي إلى مكتب الضرائب؟",
+   "answer_start": 87.05,
+   "answer_lang": "sv",
+   "answer_text": "Vilka handlingar ska jag ta med till Skatteverket?",
+   "end": 91.1
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 92.6,
+   "orig_lang": "sv",
+   "orig_text": "Pass, UT-kort, beslut om uppehållstillstånd och hyreskontrakt eller intyg från den du bor hos.",
+   "answer_start": 106.93,
+   "answer_lang": "ar",
+   "answer_text": "جواز السفر وبطاقة UT وقرار تصريح الإقامة وعقد الإيجار أو إثبات المعاشرة.",
+   "end": 114.05
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 115.55,
+   "orig_lang": "ar",
+   "orig_text": "أقيم في منزل أحد الأصدقاء وليس لدي عقد خاص بي. هل هو بخير؟",
+   "answer_start": 127.42,
+   "answer_lang": "sv",
+   "answer_text": "Jag bor inneboende hos en vän utan eget kontrakt. Går det ändå?",
+   "end": 134.52
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 136.02,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vännen kan skriva ett intyg om att du bor där. Adressen ska vara där du faktiskt sover och vistas.",
+   "answer_start": 152.62,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يمكن لصديق أن يقدم دليلاً على أنك تعيش هناك. يجب أن يكون العنوان هو المكان الذي تنام فيه وتعيش فيه بالفعل.",
+   "end": 164.26
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 165.76,
+   "orig_lang": "ar",
+   "orig_text": "كم من الوقت يستغرق الحصول على الرقم الشخصي؟",
+   "answer_start": 173.14,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid tar det att få personnummer?",
+   "end": 176.7
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 178.2,
+   "orig_lang": "sv",
+   "orig_text": "Ofta några veckor. Skatteverket kontrollerar identitet och tillståndstid; tillståndet ska normalt gälla minst ett år.",
+   "answer_start": 197.3,
+   "answer_lang": "ar",
+   "answer_text": "عادة بضعة أسابيع. يتحقق مكتب الضرائب من الهوية ومدة الترخيص؛ عادة ما يكون عمر التراخيص سنة واحدة على الأقل.",
+   "end": 208.91
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 210.41,
+   "orig_lang": "ar",
+   "orig_text": "ما الفرق بين الرقم الشخصي والرقم المنسق؟",
+   "answer_start": 217.79,
+   "answer_lang": "sv",
+   "answer_text": "Vad är skillnaden mellan personnummer och samordningsnummer?",
+   "end": 222.71
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 224.21,
+   "orig_lang": "sv",
+   "orig_text": "Samordningsnummer ges till den som inte folkbokförs, till exempel asylsökande eller korttidsarbetande. Personnummer kräver folkbokföring.",
+   "answer_start": 245.38,
+   "answer_lang": "ar",
+   "answer_text": "يتم إعطاء أرقام التنسيق للأشخاص غير المسجلين، مثل طالبي اللجوء أو العمال لفترات قصيرة. الرقم الشخصي يتطلب تسجيل الأسرة.",
+   "end": 257.65
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 259.15,
+   "orig_lang": "ar",
+   "orig_text": "هل يجب أن أعلن إذا انتقلت إلى شقة أخرى؟",
+   "answer_start": 266.57,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag anmäla om jag flyttar till en annan lägenhet?",
+   "end": 271.17
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 272.67,
+   "orig_lang": "sv",
+   "orig_text": "Ja, flyttanmälan ska göras till Skatteverket inom en vecka. Post och myndighetsbeslut skickas till folkbokföringsadressen.",
+   "answer_start": 292.33,
+   "answer_lang": "ar",
+   "answer_text": "نعم، قم بالإبلاغ عن انتقالك إلى مكتب الضرائب خلال أسبوع واحد. يتم إرسال البريد والقرارات الحكومية إلى العنوان المسجل.",
+   "end": 303.95
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 305.45,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني التقدم بطلب للحصول على بطاقة الهوية بعد حصولي على رقمي الشخصي؟",
+   "answer_start": 316.62,
+   "answer_lang": "sv",
+   "answer_text": "Får jag ID-kort när jag fått personnummer?",
+   "end": 320.46
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 321.96,
+   "orig_lang": "sv",
+   "orig_text": "Ja, du kan ansöka om id-kort hos Skatteverket med pass och UT-kort som legitimation.",
+   "answer_start": 335.08,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يمكنك التقدم بطلب للحصول على بطاقة هوية من مكتب الضرائب باستخدام جواز سفرك وبطاقة UT كدليل.",
+   "end": 345.28
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 346.78,
+   "orig_lang": "ar",
+   "orig_text": "سأأخذ جميع المستندات إلى مركز خدمة مكتب الضرائب غدًا.",
+   "answer_start": 356.31,
+   "answer_lang": "sv",
+   "answer_text": "Jag går till Skatteverkets servicekontor i morgon med alla handlingar.",
+   "end": 362.03
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 363.53,
+   "orig_lang": "sv",
+   "orig_text": "Bra. Spara personbeviset du får; det behövs hos banken, Arbetsförmedlingen och vårdcentralen.",
+   "answer_start": 379.87,
+   "answer_lang": "ar",
+   "answer_text": "جيد. احتفظ بالشهادة الشخصية التي حصلت عليها؛ سوف تحتاجها البنوك ومكاتب التوظيف والمراكز الطبية.",
+   "end": 390.19
+  }
+ ],
+ "duration": 392.46
+}

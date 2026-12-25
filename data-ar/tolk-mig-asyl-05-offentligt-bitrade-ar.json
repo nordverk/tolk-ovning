@@ -1,0 +1,308 @@
+{
+ "title": "公设代理人会面 (Möte med offentligt biträde)",
+ "lang": "ar",
+ "stem": "tolk-mig-asyl-05-offentligt-bitrade",
+ "domain": "migration",
+ "group": "migration",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Hej, jag är ditt offentliga biträde. Migrationsverket har förordnat mig och staten betalar, du betalar ingenting.",
+   "ar": "مرحبا، أنا المحامي العام الخاص بك. الهجرة كلفتني على نفقة الدولة وبدون أي تكلفة عليك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Är du anställd av Migrationsverket? Kan jag lita på att du står på min sida?",
+   "ar": "هل أنت موظف في دائرة الهجرة؟ هل يمكنني الوثوق بك لتكون بجانبي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, jag är fristående jurist. Mitt uppdrag är att tillvarata dina intressen, och allt du berättar omfattas av sekretess.",
+   "ar": "لا، أنا محامٍ مستقل. وظيفتي هي حماية مصالحك وكل ما تخبرني به سيظل سريًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad ska du göra konkret i mitt ärende?",
+   "ar": "ماذا ستفعل بالضبط في حالتي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag deltar vid asylutredningen, skriver inlagor, lämnar in bevis och överklagar om du får avslag.",
+   "ar": "أقوم بحضور استفسارات اللجوء، وكتابة الإقرارات، وتقديم الأدلة، وإذا تم رفضك أقوم بالاستئناف."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag byta biträde om jag inte är nöjd med dig?",
+   "ar": "هل يمكنني تغيير الوكلاء إذا لم أكن راضيًا عنك؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, du kan begära byte hos Migrationsverket, men det krävs särskilda skäl, till exempel att förtroendet är brutet.",
+   "ar": "نعم، يمكنك التقدم بطلب إلى إدارة الهجرة للحصول على بديل، ولكنك ستحتاج إلى سبب خاص، مثل انهيار الثقة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har bilder och en kallelse från polisen i telefonen. Hur lämnar vi in dem?",
+   "ar": "لدي الصور وإشعار استدعاء الشرطة على هاتفي. كيف نقدم؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Skicka dem till mig så översätter vi det viktigaste och bifogar till ärendet. Originalen behåller du själv.",
+   "ar": "أرسلها لي وسنقوم بترجمة أهم الأجزاء وإرفاقها بالحالة. احتفظ بالنسخ الأصلية لنفسك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min syster kan vittna om att polisen sökt mig. Hjälper det?",
+   "ar": "يمكن لأختي أن تشهد بأن الشرطة جاءت لرؤيتي. هل كانت مفيدة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ett skriftligt intyg från henne kan stärka berättelsen, särskilt om det är detaljerat och undertecknat med kontaktuppgifter.",
+   "ar": "يمكن للشهادات المكتوبة منها أن تعزز مصداقية القصة، خاصة إذا كانت مفصلة وتتضمن التوقيعات وتفاصيل الاتصال."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång tid tar det innan jag får beslut, tror du?",
+   "ar": "متى تعتقد أنني سوف أتلقى القرار؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det varierar, ofta flera månader. Under tiden ska du bo på anläggningen, gå på SFI om du kan och alltid meddela adressändring.",
+   "ar": "ويختلف الوقت، عادة عدة أشهر. خلال هذه الفترة، من المتوقع أن تعيش في سكن لإعادة التوطين، وأن تحضر دورات اللغة السويدية (SFI) إن أمكن، وأن تبلغ على الفور بتغييرات العنوان."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag får avslag, hur snabbt måste vi överklaga?",
+   "ar": "إذا تم رفضي، ما مدى سرعة الاستئناف؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Överklagandet ska vara inne inom tre veckor från det att du tagit del av beslutet. Därför är det viktigt att du hämtar din post.",
+   "ar": "ويجب تقديم الاستئناف خلال ثلاثة أسابيع من تاريخ استلام القرار. لذلك من المهم أن تحصل على بريدك في الوقت المناسب."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, nu känner jag mig lugnare. När ses vi nästa gång?",
+   "ar": "شكرا لك، أشعر براحة أكبر الآن. متى سنلتقي في المرة القادمة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi ses dagen före asylutredningen och förbereder oss. Ring mig om något nytt händer, till exempel hot mot familjen.",
+   "ar": "التقينا في اليوم السابق للتحقيق في اللجوء للتحضير. إذا حدث شيء جديد، مثل تعرض أحد أفراد العائلة للتهديد، اتصل بي."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, jag är ditt offentliga biträde. Migrationsverket har förordnat mig och staten betalar, du betalar ingenting.",
+   "answer_start": 18.16,
+   "answer_lang": "ar",
+   "answer_text": "مرحبا، أنا المحامي العام الخاص بك. الهجرة كلفتني على نفقة الدولة وبدون أي تكلفة عليك.",
+   "end": 27.85
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 29.35,
+   "orig_lang": "ar",
+   "orig_text": "هل أنت موظف في دائرة الهجرة؟ هل يمكنني الوثوق بك لتكون بجانبي؟",
+   "answer_start": 41.45,
+   "answer_lang": "sv",
+   "answer_text": "Är du anställd av Migrationsverket? Kan jag lita på att du står på min sida?",
+   "end": 48.98
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 50.48,
+   "orig_lang": "sv",
+   "orig_text": "Nej, jag är fristående jurist. Mitt uppdrag är att tillvarata dina intressen, och allt du berättar omfattas av sekretess.",
+   "answer_start": 69.67,
+   "answer_lang": "ar",
+   "answer_text": "لا، أنا محامٍ مستقل. وظيفتي هي حماية مصالحك وكل ما تخبرني به سيظل سريًا.",
+   "end": 79.06
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 80.56,
+   "orig_lang": "ar",
+   "orig_text": "ماذا ستفعل بالضبط في حالتي؟",
+   "answer_start": 86.89,
+   "answer_lang": "sv",
+   "answer_text": "Vad ska du göra konkret i mitt ärende?",
+   "end": 90.71
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 92.21,
+   "orig_lang": "sv",
+   "orig_text": "Jag deltar vid asylutredningen, skriver inlagor, lämnar in bevis och överklagar om du får avslag.",
+   "answer_start": 107.39,
+   "answer_lang": "ar",
+   "answer_text": "أقوم بحضور استفسارات اللجوء، وكتابة الإقرارات، وتقديم الأدلة، وإذا تم رفضك أقوم بالاستئناف.",
+   "end": 116.84
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 118.34,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني تغيير الوكلاء إذا لم أكن راضيًا عنك؟",
+   "answer_start": 126.0,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag byta biträde om jag inte är nöjd med dig?",
+   "end": 129.99
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 131.49,
+   "orig_lang": "sv",
+   "orig_text": "Ja, du kan begära byte hos Migrationsverket, men det krävs särskilda skäl, till exempel att förtroendet är brutet.",
+   "answer_start": 147.93,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يمكنك التقدم بطلب إلى إدارة الهجرة للحصول على بديل، ولكنك ستحتاج إلى سبب خاص، مثل انهيار الثقة.",
+   "end": 158.65
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 160.15,
+   "orig_lang": "ar",
+   "orig_text": "لدي الصور وإشعار استدعاء الشرطة على هاتفي. كيف نقدم؟",
+   "answer_start": 171.08,
+   "answer_lang": "sv",
+   "answer_text": "Jag har bilder och en kallelse från polisen i telefonen. Hur lämnar vi in dem?",
+   "end": 178.58
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 180.08,
+   "orig_lang": "sv",
+   "orig_text": "Skicka dem till mig så översätter vi det viktigaste och bifogar till ärendet. Originalen behåller du själv.",
+   "answer_start": 196.8,
+   "answer_lang": "ar",
+   "answer_text": "أرسلها لي وسنقوم بترجمة أهم الأجزاء وإرفاقها بالحالة. احتفظ بالنسخ الأصلية لنفسك.",
+   "end": 205.8
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 207.3,
+   "orig_lang": "ar",
+   "orig_text": "يمكن لأختي أن تشهد بأن الشرطة جاءت لرؤيتي. هل كانت مفيدة؟",
+   "answer_start": 218.84,
+   "answer_lang": "sv",
+   "answer_text": "Min syster kan vittna om att polisen sökt mig. Hjälper det?",
+   "end": 224.87
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 226.37,
+   "orig_lang": "sv",
+   "orig_text": "Ett skriftligt intyg från henne kan stärka berättelsen, särskilt om det är detaljerat och undertecknat med kontaktuppgifter.",
+   "answer_start": 242.01,
+   "answer_lang": "ar",
+   "answer_text": "يمكن للشهادات المكتوبة منها أن تعزز مصداقية القصة، خاصة إذا كانت مفصلة وتتضمن التوقيعات وتفاصيل الاتصال.",
+   "end": 252.5
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 254.0,
+   "orig_lang": "ar",
+   "orig_text": "متى تعتقد أنني سوف أتلقى القرار؟",
+   "answer_start": 260.31,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid tar det innan jag får beslut, tror du?",
+   "end": 264.59
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 266.09,
+   "orig_lang": "sv",
+   "orig_text": "Det varierar, ofta flera månader. Under tiden ska du bo på anläggningen, gå på SFI om du kan och alltid meddela adressändring.",
+   "answer_start": 285.8,
+   "answer_lang": "ar",
+   "answer_text": "ويختلف الوقت، عادة عدة أشهر. خلال هذه الفترة، من المتوقع أن تعيش في سكن لإعادة التوطين، وأن تحضر دورات اللغة السويدية (SFI) إن أمكن، وأن تبلغ على الفور بتغييرات العنوان.",
+   "end": 303.89
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 305.39,
+   "orig_lang": "ar",
+   "orig_text": "إذا تم رفضي، ما مدى سرعة الاستئناف؟",
+   "answer_start": 313.14,
+   "answer_lang": "sv",
+   "answer_text": "Om jag får avslag, hur snabbt måste vi överklaga?",
+   "end": 318.11
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 319.61,
+   "orig_lang": "sv",
+   "orig_text": "Överklagandet ska vara inne inom tre veckor från det att du tagit del av beslutet. Därför är det viktigt att du hämtar din post.",
+   "answer_start": 338.21,
+   "answer_lang": "ar",
+   "answer_text": "ويجب تقديم الاستئناف خلال ثلاثة أسابيع من تاريخ استلام القرار. لذلك من المهم أن تحصل على بريدك في الوقت المناسب.",
+   "end": 348.96
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 350.46,
+   "orig_lang": "ar",
+   "orig_text": "شكرا لك، أشعر براحة أكبر الآن. متى سنلتقي في المرة القادمة؟",
+   "answer_start": 363.36,
+   "answer_lang": "sv",
+   "answer_text": "Tack, nu känner jag mig lugnare. När ses vi nästa gång?",
+   "end": 369.61
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 371.11,
+   "orig_lang": "sv",
+   "orig_text": "Vi ses dagen före asylutredningen och förbereder oss. Ring mig om något nytt händer, till exempel hot mot familjen.",
+   "answer_start": 389.69,
+   "answer_lang": "ar",
+   "answer_text": "التقينا في اليوم السابق للتحقيق في اللجوء للتحضير. إذا حدث شيء جديد، مثل تعرض أحد أفراد العائلة للتهديد، اتصل بي.",
+   "end": 401.5
+  }
+ ],
+ "duration": 403.78
+}

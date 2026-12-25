@@ -1,0 +1,308 @@
+{
+ "title": "难民旅行证件 (Resedokument för flyktingar)",
+ "lang": "ar",
+ "stem": "tolk-mig-tillstand-13-resedokument",
+ "domain": "migration",
+ "group": "migration",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har flyktingstatus och ansöker om resedokument. Det utfärdas enligt 1951 års Genèvekonvention.",
+   "ar": "لديك وضع اللاجئ وتتقدم بطلب للحصول على وثائق السفر. صدرت هذه الوثيقة وفقا لاتفاقية جنيف لعام ألف وتسعمائة وواحد وخمسون."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag resa till andra länder med resedokumentet som med ett pass?",
+   "ar": "هل يمكنني استخدام وثيقة سفر مثل جواز السفر للسفر إلى بلدان أخرى؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Många länder accepterar det, men vissa kräver visum. Kontrollera alltid destinationslandets regler före resan.",
+   "ar": "تقبلها العديد من الدول، لكن بعضها يتطلب تأشيرة. تحقق دائمًا من لوائح بلد وجهتك قبل السفر."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag resa till mitt hemland med resedokumentet?",
+   "ar": "هل يمكنني استخدام وثائق سفري للعودة إلى وطني؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, resedokumentet gäller inte för resa till hemlandet. En sådan resa kan leda till att flyktingstatusen omprövas.",
+   "ar": "لا، وثيقة السفر غير صالحة للعودة إلى الوطن. وقد يؤدي مثل هذا السفر إلى إعادة النظر في وضع اللاجئ."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur länge gäller resedokumentet?",
+   "ar": "ما هي مدة صلاحية وثائق السفر؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det gäller normalt i fem år, eller så länge uppehållstillståndet gäller om det är kortare.",
+   "ar": "عادة خمس سنوات، أو مدة تصريح الإقامة إذا كانت أقصر."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad behöver jag lämna in vid ansökan?",
+   "ar": "ما الذي يجب علي تقديمه عند التقديم؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ansökningsblankett, foto, ditt UT-kort och avgiften på sjuhundrafemtio kronor. Du lämnar fingeravtryck hos Migrationsverket.",
+   "ar": "نموذج الطلب والصورة وبطاقة UT ورسوم قدرها سبعمائة وخمسون كرونة سويدية. تترك بصمات أصابعك في مكتب الهجرة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har kvar mitt gamla pass från hemlandet. Ska jag lämna in det?",
+   "ar": "لا يزال لدي جواز سفري القديم من بلدي الأصلي. يُقدِّم؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, passet omhändertas när resedokument utfärdas, eftersom du inte ska använda hemlandets pass som flykting.",
+   "ar": "نعم، يتم الاحتفاظ بجواز السفر عند إصدار وثائق السفر لأنه كلاجئ ليس من المفترض أن تستخدم جواز سفر بلدك الأصلي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min dotter är också flykting. Får hon eget resedokument?",
+   "ar": "ابنتي هي أيضا لاجئة. هل لديها وثائق سفر خاصة بها؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, varje person får eget dokument, även barn. Båda vårdnadshavarna ska samtycka för minderåriga.",
+   "ar": "نعم، كل شخص لديه هويته الخاصة، بما في ذلك الأطفال. يحتاج القُصّر إلى موافقة ولي الأمر."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad gör jag om resedokumentet försvinner utomlands?",
+   "ar": "ماذا يجب أن أفعل إذا فقدت وثائق سفري في الخارج؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Anmäl förlusten till polisen och kontakta närmaste svenska ambassad. Du kan få ett provisoriskt pass för hemresan.",
+   "ar": "أبلغ الشرطة عن فقدانها واتصل بأقرب سفارة سويدية. يمكنك الحصول على جواز سفر مؤقت للعودة إلى وطنك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag vill besöka min syster i Kanada nästa år, så jag ansöker nu.",
+   "ar": "شكرًا. أرغب في زيارة أختي في كندا العام المقبل، لذا أقدم الطلب الآن."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kontrollera Kanadas visumkrav för resedokument i god tid. Handläggningen här tar några veckor.",
+   "ar": "تحقق من متطلبات تأشيرة كندا للحصول على وثائق السفر مقدمًا. تستغرق المعالجة هنا عدة أسابيع."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har flyktingstatus och ansöker om resedokument. Det utfärdas enligt 1951 års Genèvekonvention.",
+   "answer_start": 19.09,
+   "answer_lang": "ar",
+   "answer_text": "لديك وضع اللاجئ وتتقدم بطلب للحصول على وثائق السفر. صدرت هذه الوثيقة وفقا لاتفاقية جنيف لعام ألف وتسعمائة وواحد وخمسون.",
+   "end": 31.91
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 33.41,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني استخدام وثيقة سفر مثل جواز السفر للسفر إلى بلدان أخرى؟",
+   "answer_start": 44.44,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag resa till andra länder med resedokumentet som med ett pass?",
+   "end": 49.41
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 50.91,
+   "orig_lang": "sv",
+   "orig_text": "Många länder accepterar det, men vissa kräver visum. Kontrollera alltid destinationslandets regler före resan.",
+   "answer_start": 69.27,
+   "answer_lang": "ar",
+   "answer_text": "تقبلها العديد من الدول، لكن بعضها يتطلب تأشيرة. تحقق دائمًا من لوائح بلد وجهتك قبل السفر.",
+   "end": 79.54
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 81.04,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني استخدام وثائق سفري للعودة إلى وطني؟",
+   "answer_start": 89.07,
+   "answer_lang": "sv",
+   "answer_text": "Får jag resa till mitt hemland med resedokumentet?",
+   "end": 93.47
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 94.97,
+   "orig_lang": "sv",
+   "orig_text": "Nej, resedokumentet gäller inte för resa till hemlandet. En sådan resa kan leda till att flyktingstatusen omprövas.",
+   "answer_start": 114.4,
+   "answer_lang": "ar",
+   "answer_text": "لا، وثيقة السفر غير صالحة للعودة إلى الوطن. وقد يؤدي مثل هذا السفر إلى إعادة النظر في وضع اللاجئ.",
+   "end": 124.67
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 126.17,
+   "orig_lang": "ar",
+   "orig_text": "ما هي مدة صلاحية وثائق السفر؟",
+   "answer_start": 132.75,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge gäller resedokumentet?",
+   "end": 136.45
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 137.95,
+   "orig_lang": "sv",
+   "orig_text": "Det gäller normalt i fem år, eller så länge uppehållstillståndet gäller om det är kortare.",
+   "answer_start": 150.22,
+   "answer_lang": "ar",
+   "answer_text": "عادة خمس سنوات، أو مدة تصريح الإقامة إذا كانت أقصر.",
+   "end": 156.18
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 157.68,
+   "orig_lang": "ar",
+   "orig_text": "ما الذي يجب علي تقديمه عند التقديم؟",
+   "answer_start": 164.36,
+   "answer_lang": "sv",
+   "answer_text": "Vad behöver jag lämna in vid ansökan?",
+   "end": 167.97
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 169.47,
+   "orig_lang": "sv",
+   "orig_text": "Ansökningsblankett, foto, ditt UT-kort och avgiften på sjuhundrafemtio kronor. Du lämnar fingeravtryck hos Migrationsverket.",
+   "answer_start": 190.25,
+   "answer_lang": "ar",
+   "answer_text": "نموذج الطلب والصورة وبطاقة UT ورسوم قدرها سبعمائة وخمسون كرونة سويدية. تترك بصمات أصابعك في مكتب الهجرة.",
+   "end": 202.01
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 203.51,
+   "orig_lang": "ar",
+   "orig_text": "لا يزال لدي جواز سفري القديم من بلدي الأصلي. يُقدِّم؟",
+   "answer_start": 214.58,
+   "answer_lang": "sv",
+   "answer_text": "Jag har kvar mitt gamla pass från hemlandet. Ska jag lämna in det?",
+   "end": 221.1
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 222.6,
+   "orig_lang": "sv",
+   "orig_text": "Ja, passet omhändertas när resedokument utfärdas, eftersom du inte ska använda hemlandets pass som flykting.",
+   "answer_start": 238.38,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يتم الاحتفاظ بجواز السفر عند إصدار وثائق السفر لأنه كلاجئ ليس من المفترض أن تستخدم جواز سفر بلدك الأصلي.",
+   "end": 249.3
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 250.8,
+   "orig_lang": "ar",
+   "orig_text": "ابنتي هي أيضا لاجئة. هل لديها وثائق سفر خاصة بها؟",
+   "answer_start": 261.41,
+   "answer_lang": "sv",
+   "answer_text": "Min dotter är också flykting. Får hon eget resedokument?",
+   "end": 267.78
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 269.28,
+   "orig_lang": "sv",
+   "orig_text": "Ja, varje person får eget dokument, även barn. Båda vårdnadshavarna ska samtycka för minderåriga.",
+   "answer_start": 286.69,
+   "answer_lang": "ar",
+   "answer_text": "نعم، كل شخص لديه هويته الخاصة، بما في ذلك الأطفال. يحتاج القُصّر إلى موافقة ولي الأمر.",
+   "end": 296.46
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 297.96,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يجب أن أفعل إذا فقدت وثائق سفري في الخارج؟",
+   "answer_start": 306.51,
+   "answer_lang": "sv",
+   "answer_text": "Vad gör jag om resedokumentet försvinner utomlands?",
+   "end": 311.24
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 312.74,
+   "orig_lang": "sv",
+   "orig_text": "Anmäl förlusten till polisen och kontakta närmaste svenska ambassad. Du kan få ett provisoriskt pass för hemresan.",
+   "answer_start": 330.54,
+   "answer_lang": "ar",
+   "answer_text": "أبلغ الشرطة عن فقدانها واتصل بأقرب سفارة سويدية. يمكنك الحصول على جواز سفر مؤقت للعودة إلى وطنك.",
+   "end": 341.08
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 342.58,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. أرغب في زيارة أختي في كندا العام المقبل، لذا أقدم الطلب الآن.",
+   "answer_start": 356.09,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag vill besöka min syster i Kanada nästa år, så jag ansöker nu.",
+   "end": 362.67
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 364.17,
+   "orig_lang": "sv",
+   "orig_text": "Kontrollera Kanadas visumkrav för resedokument i god tid. Handläggningen här tar några veckor.",
+   "answer_start": 380.42,
+   "answer_lang": "ar",
+   "answer_text": "تحقق من متطلبات تأشيرة كندا للحصول على وثائق السفر مقدمًا. تستغرق المعالجة هنا عدة أسابيع.",
+   "end": 390.5
+  }
+ ],
+ "duration": 392.77
+}

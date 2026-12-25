@@ -1,0 +1,291 @@
+{
+ "title": "移民瑞典语课程 (SFI – svenska för invandrare)",
+ "lang": "ar",
+ "stem": "tolk-mig-mottagande-04-sfi",
+ "domain": "migration",
+ "group": "migration",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till SFI. Vi ska kartlägga din utbildningsbakgrund och placera dig på rätt studieväg.",
+   "ar": "مرحبا بكم في SFI. نقوم بتقييم خلفيتك التعليمية وترتيب مسار التعلم المناسب."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har gått tolv år i skola i hemlandet och kan engelska, men ingen svenska ännu.",
+   "ar": "ذهبت إلى المدرسة في وطني الأم لمدة اثني عشر عامًا وأستطيع التحدث باللغة الإنجليزية، لكنني لا أعرف اللغة السويدية بعد."
+  },
+  {
+   "speaker": "soc",
+   "sv": "SFI har tre studievägar beroende på utbildningsbakgrund. Du börjar troligen på studieväg tre, kurs C eller D.",
+   "ar": "لدى SFI ثلاثة مسارات تعليمية تعتمد على الخلفية التعليمية. يمكنك البدء بدورات المسار الثالث C أو D."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur många timmar i veckan studerar jag och när är lektionerna?",
+   "ar": "كم عدد ساعات الدراسة في الأسبوع ومتى تكون الفصول؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Undervisningen är minst femton timmar i veckan. Du kan välja dag- eller kvällskurser om du arbetar.",
+   "ar": "مطلوب التدريس لمدة لا تقل عن خمس عشرة ساعة في الأسبوع. إذا كنت تعمل، يمكنك اختيار دروس النهار أو المساء."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur bedöms mina kunskaper? Finns det prov?",
+   "ar": "كيف يتم تقييم معرفتي؟ هل هناك أي امتحانات؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Varje kurs avslutas med nationellt prov i läsning, skrivning, hörförståelse och muntlig färdighet. Du får betyg.",
+   "ar": "تنتهي كل دورة باختبار وطني في القراءة والكتابة والاستماع والتحدث. تحصل على الدرجات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer efter SFI kurs D? Jag vill studera vidare till undersköterska.",
+   "ar": "ماذا بعد دورة SFI D؟ أريد مواصلة الدراسة لأصبح مساعد تمريض."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Efter SFI kan du läsa svenska som andraspråk på grundläggande och gymnasial nivå inom komvux.",
+   "ar": "بعد SFI من الممكن دراسة اللغة السويدية كلغة ثانية في المرحلة الأساسية والثانوية العليا في تعليم الكبار."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har små barn. Finns det barnomsorg under lektionerna?",
+   "ar": "لدي أطفال صغار. هل تتوفر رعاية الأطفال أثناء الدورة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kommunen erbjuder förskola för barnen. Ansök om plats så att du kan delta i undervisningen på heltid.",
+   "ar": "توفر البلديات رياض الأطفال للأطفال. التقدم بطلب للحصول على مكان للانضمام للتدريس بدوام كامل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag missar lektioner på grund av sjukdom?",
+   "ar": "ماذا يحدث إذا تغيبت عن المدرسة بسبب المرض؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Anmäl frånvaro till läraren. Vid längre frånvaro kan du behöva göra uppehåll och börja om i en ny grupp.",
+   "ar": "الإبلاغ عن الغياب للمعلم. قد يتطلب الغياب طويل الأمد مهلة وإعادة البدء بفصل دراسي جديد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag kombinera SFI med praktik på en arbetsplats?",
+   "ar": "هل يمكنني الجمع بين SFI والتدريب في مكان العمل؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, språkpraktik är vanligt inom etableringsprogrammet. Det hjälper dig att öva svenska i vardagen.",
+   "ar": "نعم، التدريب اللغوي شائع في برامج التكامل. يساعدك على ممارسة اللغة السويدية في حياتك اليومية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag börjar på måndag och ska öva svenska varje dag med mina grannar.",
+   "ar": "بدأت ممارسة اللغة السويدية كل يوم يوم الاثنين مع جيراني."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till SFI. Vi ska kartlägga din utbildningsbakgrund och placera dig på rätt studieväg.",
+   "answer_start": 15.63,
+   "answer_lang": "ar",
+   "answer_text": "مرحبا بكم في SFI. نقوم بتقييم خلفيتك التعليمية وترتيب مسار التعلم المناسب.",
+   "end": 24.18
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 25.68,
+   "orig_lang": "ar",
+   "orig_text": "ذهبت إلى المدرسة في وطني الأم لمدة اثني عشر عامًا وأستطيع التحدث باللغة الإنجليزية، لكنني لا أعرف اللغة السويدية بعد.",
+   "answer_start": 42.89,
+   "answer_lang": "sv",
+   "answer_text": "Jag har gått tolv år i skola i hemlandet och kan engelska, men ingen svenska ännu.",
+   "end": 49.4
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 50.9,
+   "orig_lang": "sv",
+   "orig_text": "SFI har tre studievägar beroende på utbildningsbakgrund. Du börjar troligen på studieväg tre, kurs C eller D.",
+   "answer_start": 71.22,
+   "answer_lang": "ar",
+   "answer_text": "لدى SFI ثلاثة مسارات تعليمية تعتمد على الخلفية التعليمية. يمكنك البدء بدورات المسار الثالث C أو D.",
+   "end": 81.56
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 83.06,
+   "orig_lang": "ar",
+   "orig_text": "كم عدد ساعات الدراسة في الأسبوع ومتى تكون الفصول؟",
+   "answer_start": 91.51,
+   "answer_lang": "sv",
+   "answer_text": "Hur många timmar i veckan studerar jag och när är lektionerna?",
+   "end": 96.2
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 97.7,
+   "orig_lang": "sv",
+   "orig_text": "Undervisningen är minst femton timmar i veckan. Du kan välja dag- eller kvällskurser om du arbetar.",
+   "answer_start": 113.96,
+   "answer_lang": "ar",
+   "answer_text": "مطلوب التدريس لمدة لا تقل عن خمس عشرة ساعة في الأسبوع. إذا كنت تعمل، يمكنك اختيار دروس النهار أو المساء.",
+   "end": 124.86
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 126.36,
+   "orig_lang": "ar",
+   "orig_text": "كيف يتم تقييم معرفتي؟ هل هناك أي امتحانات؟",
+   "answer_start": 135.98,
+   "answer_lang": "sv",
+   "answer_text": "Hur bedöms mina kunskaper? Finns det prov?",
+   "end": 141.49
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 142.99,
+   "orig_lang": "sv",
+   "orig_text": "Varje kurs avslutas med nationellt prov i läsning, skrivning, hörförståelse och muntlig färdighet. Du får betyg.",
+   "answer_start": 162.52,
+   "answer_lang": "ar",
+   "answer_text": "تنتهي كل دورة باختبار وطني في القراءة والكتابة والاستماع والتحدث. تحصل على الدرجات.",
+   "end": 171.49
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 172.99,
+   "orig_lang": "ar",
+   "orig_text": "ماذا بعد دورة SFI D؟ أريد مواصلة الدراسة لأصبح مساعد تمريض.",
+   "answer_start": 185.37,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer efter SFI kurs D? Jag vill studera vidare till undersköterska.",
+   "end": 193.83
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 195.33,
+   "orig_lang": "sv",
+   "orig_text": "Efter SFI kan du läsa svenska som andraspråk på grundläggande och gymnasial nivå inom komvux.",
+   "answer_start": 209.81,
+   "answer_lang": "ar",
+   "answer_text": "بعد SFI من الممكن دراسة اللغة السويدية كلغة ثانية في المرحلة الأساسية والثانوية العليا في تعليم الكبار.",
+   "end": 219.24
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 220.74,
+   "orig_lang": "ar",
+   "orig_text": "لدي أطفال صغار. هل تتوفر رعاية الأطفال أثناء الدورة؟",
+   "answer_start": 231.95,
+   "answer_lang": "sv",
+   "answer_text": "Jag har små barn. Finns det barnomsorg under lektionerna?",
+   "end": 237.99
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 239.49,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen erbjuder förskola för barnen. Ansök om plats så att du kan delta i undervisningen på heltid.",
+   "answer_start": 256.3,
+   "answer_lang": "ar",
+   "answer_text": "توفر البلديات رياض الأطفال للأطفال. التقدم بطلب للحصول على مكان للانضمام للتدريس بدوام كامل.",
+   "end": 266.21
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 267.71,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يحدث إذا تغيبت عن المدرسة بسبب المرض؟",
+   "answer_start": 275.88,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag missar lektioner på grund av sjukdom?",
+   "end": 280.25
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 281.75,
+   "orig_lang": "sv",
+   "orig_text": "Anmäl frånvaro till läraren. Vid längre frånvaro kan du behöva göra uppehåll och börja om i en ny grupp.",
+   "answer_start": 298.24,
+   "answer_lang": "ar",
+   "answer_text": "الإبلاغ عن الغياب للمعلم. قد يتطلب الغياب طويل الأمد مهلة وإعادة البدء بفصل دراسي جديد.",
+   "end": 307.77
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 309.27,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني الجمع بين SFI والتدريب في مكان العمل؟",
+   "answer_start": 317.35,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag kombinera SFI med praktik på en arbetsplats?",
+   "end": 322.44
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 323.94,
+   "orig_lang": "sv",
+   "orig_text": "Ja, språkpraktik är vanligt inom etableringsprogrammet. Det hjälper dig att öva svenska i vardagen.",
+   "answer_start": 341.41,
+   "answer_lang": "ar",
+   "answer_text": "نعم، التدريب اللغوي شائع في برامج التكامل. يساعدك على ممارسة اللغة السويدية في حياتك اليومية.",
+   "end": 351.54
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 353.04,
+   "orig_lang": "ar",
+   "orig_text": "بدأت ممارسة اللغة السويدية كل يوم يوم الاثنين مع جيراني.",
+   "answer_start": 362.2,
+   "answer_lang": "sv",
+   "answer_text": "Jag börjar på måndag och ska öva svenska varje dag med mina grannar.",
+   "end": 367.44
+  }
+ ],
+ "duration": 369.65
+}

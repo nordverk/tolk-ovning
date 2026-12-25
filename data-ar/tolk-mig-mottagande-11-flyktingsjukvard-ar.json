@@ -1,0 +1,291 @@
+{
+ "title": "难民医疗权利 (Sjukvård för asylsökande)",
+ "lang": "ar",
+ "stem": "tolk-mig-mottagande-11-flyktingsjukvard",
+ "domain": "migration",
+ "group": "migration",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du frågar vilken sjukvård du har rätt till som asylsökande. Vi går igenom reglerna.",
+   "ar": "تسأل عن العلاج الطبي الذي يحق لك الحصول عليه كطالب لجوء. نحن فرز اللوائح."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har diabetes och behöver insulin varje dag. Får jag medicin här?",
+   "ar": "لدي مرض السكري وأحتاج إلى الأنسولين كل يوم. هل يمكنني الحصول على الدواء هنا؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, vård som inte kan anstå ingår, och nödvändig medicin för kroniska sjukdomar som diabetes omfattas.",
+   "ar": "نعم، يتم تغطية العلاجات التي لا يمكن تأجيلها، وكذلك الأدوية الأساسية للأمراض المزمنة مثل مرض السكري."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad betyder vård som inte kan anstå? Vem bestämmer det?",
+   "ar": "ماذا يعني عدم إمكانية تأجيل العلاج؟ من يقرر؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Läkaren bedömer om vården kan vänta tills du fått tillstånd eller lämnat landet, utan allvarliga följder.",
+   "ar": "يقوم الطبيب بتقييم ما إذا كان العلاج يمكن تأجيله حتى تحصل على إذن أو مغادرة البلاد دون عواقب وخيمة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad betalar jag för läkarbesök och medicin?",
+   "ar": "كم سأدفع مقابل زيارات الطبيب والأدوية؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Patientavgiften är femtio kronor för läkarbesök och högst femtio kronor för receptbelagd medicin per uttag.",
+   "ar": "يتقاضى المريض خمسين كرونة لزيارة الطبيب وبحد أقصى خمسين كرونة لكل وصفة طبية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mina barn då? Min son behöver operera mandlarna.",
+   "ar": "أين الطفل؟ ابني يحتاج إلى إزالة اللوزتين."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Barn som är asylsökande har rätt till fullständig sjuk- och tandvård på samma villkor som barn bosatta i Sverige.",
+   "ar": "يحق لأطفال اللجوء الحصول على علاج طبي وعلاج أسنان شامل بنفس الشروط المطبقة على الأطفال الذين يعيشون في السويد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är gravid i sjätte månaden. Får jag mödravård och föda på sjukhus?",
+   "ar": "أنا حامل في الشهر السادس. هل يمكنني الحصول على رعاية الأمومة والولادة في المستشفى؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, mödrahälsovård, förlossning och vård efter förlossningen ingår i vården som inte kan anstå.",
+   "ar": "نعم، رعاية الأمومة والولادة والرعاية بعد الولادة هي علاجات لا يمكن تأجيلها."
+  },
+  {
+   "speaker": "client",
+   "sv": "Behöver jag visa LMA-kortet när jag söker vård?",
+   "ar": "هل أحتاج إلى إبراز بطاقة LMA الخاصة بي عند طلب العلاج الطبي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, visa LMA-kortet i receptionen så att avgiften blir rätt och regionen kan fakturera Migrationsverket.",
+   "ar": "نعم، قم بتقديم بطاقة LMA الخاصة بك إلى مكتب الاستقبال حتى تكون الرسوم صحيحة وتفرض المنطقة رسوم الهجرة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag tolk vid läkarbesöket? Min svenska räcker inte för medicinska ord.",
+   "ar": "هل يوجد مترجم عند رؤية الطبيب؟ لغتي السويدية ليست جيدة بما يكفي للمفردات الطبية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, vården bokar tolk vid behov, oftast telefontolk. Säg till vid bokningen vilket språk du talar.",
+   "ar": "نعم، تقوم المرافق الطبية بحجز المترجمين الفوريين حسب الحاجة، وعادة ما يكون ذلك عبر الهاتف. أشر إلى اللغة التي تتحدثها عند تحديد موعد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, jag listar mig på vårdcentralen och bokar tid för diabeteskontroll.",
+   "ar": "شكرًا لك، لقد قمت بالتسجيل في المركز الطبي وحجزت موعدًا لإجراء فحص مرض السكري."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du frågar vilken sjukvård du har rätt till som asylsökande. Vi går igenom reglerna.",
+   "answer_start": 14.7,
+   "answer_lang": "ar",
+   "answer_text": "تسأل عن العلاج الطبي الذي يحق لك الحصول عليه كطالب لجوء. نحن فرز اللوائح.",
+   "end": 23.14
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 24.64,
+   "orig_lang": "ar",
+   "orig_text": "لدي مرض السكري وأحتاج إلى الأنسولين كل يوم. هل يمكنني الحصول على الدواء هنا؟",
+   "answer_start": 38.01,
+   "answer_lang": "sv",
+   "answer_text": "Jag har diabetes och behöver insulin varje dag. Får jag medicin här?",
+   "end": 45.21
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 46.71,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vård som inte kan anstå ingår, och nödvändig medicin för kroniska sjukdomar som diabetes omfattas.",
+   "answer_start": 62.17,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يتم تغطية العلاجات التي لا يمكن تأجيلها، وكذلك الأدوية الأساسية للأمراض المزمنة مثل مرض السكري.",
+   "end": 72.21
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 73.71,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يعني عدم إمكانية تأجيل العلاج؟ من يقرر؟",
+   "answer_start": 83.99,
+   "answer_lang": "sv",
+   "answer_text": "Vad betyder vård som inte kan anstå? Vem bestämmer det?",
+   "end": 89.85
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 91.35,
+   "orig_lang": "sv",
+   "orig_text": "Läkaren bedömer om vården kan vänta tills du fått tillstånd eller lämnat landet, utan allvarliga följder.",
+   "answer_start": 105.45,
+   "answer_lang": "ar",
+   "answer_text": "يقوم الطبيب بتقييم ما إذا كان العلاج يمكن تأجيله حتى تحصل على إذن أو مغادرة البلاد دون عواقب وخيمة.",
+   "end": 114.91
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 116.41,
+   "orig_lang": "ar",
+   "orig_text": "كم سأدفع مقابل زيارات الطبيب والأدوية؟",
+   "answer_start": 123.51,
+   "answer_lang": "sv",
+   "answer_text": "Vad betalar jag för läkarbesök och medicin?",
+   "end": 127.69
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 129.19,
+   "orig_lang": "sv",
+   "orig_text": "Patientavgiften är femtio kronor för läkarbesök och högst femtio kronor för receptbelagd medicin per uttag.",
+   "answer_start": 144.27,
+   "answer_lang": "ar",
+   "answer_text": "يتقاضى المريض خمسين كرونة لزيارة الطبيب وبحد أقصى خمسين كرونة لكل وصفة طبية.",
+   "end": 152.22
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 153.72,
+   "orig_lang": "ar",
+   "orig_text": "أين الطفل؟ ابني يحتاج إلى إزالة اللوزتين.",
+   "answer_start": 163.25,
+   "answer_lang": "sv",
+   "answer_text": "Mina barn då? Min son behöver operera mandlarna.",
+   "end": 169.18
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 170.68,
+   "orig_lang": "sv",
+   "orig_text": "Barn som är asylsökande har rätt till fullständig sjuk- och tandvård på samma villkor som barn bosatta i Sverige.",
+   "answer_start": 185.44,
+   "answer_lang": "ar",
+   "answer_text": "يحق لأطفال اللجوء الحصول على علاج طبي وعلاج أسنان شامل بنفس الشروط المطبقة على الأطفال الذين يعيشون في السويد.",
+   "end": 195.3
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 196.8,
+   "orig_lang": "ar",
+   "orig_text": "أنا حامل في الشهر السادس. هل يمكنني الحصول على رعاية الأمومة والولادة في المستشفى؟",
+   "answer_start": 211.06,
+   "answer_lang": "sv",
+   "answer_text": "Jag är gravid i sjätte månaden. Får jag mödravård och föda på sjukhus?",
+   "end": 218.32
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 219.82,
+   "orig_lang": "sv",
+   "orig_text": "Ja, mödrahälsovård, förlossning och vård efter förlossningen ingår i vården som inte kan anstå.",
+   "answer_start": 234.23,
+   "answer_lang": "ar",
+   "answer_text": "نعم، رعاية الأمومة والولادة والرعاية بعد الولادة هي علاجات لا يمكن تأجيلها.",
+   "end": 242.08
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 243.58,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج إلى إبراز بطاقة LMA الخاصة بي عند طلب العلاج الطبي؟",
+   "answer_start": 253.44,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag visa LMA-kortet när jag söker vård?",
+   "end": 257.86
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 259.36,
+   "orig_lang": "sv",
+   "orig_text": "Ja, visa LMA-kortet i receptionen så att avgiften blir rätt och regionen kan fakturera Migrationsverket.",
+   "answer_start": 274.49,
+   "answer_lang": "ar",
+   "answer_text": "نعم، قم بتقديم بطاقة LMA الخاصة بك إلى مكتب الاستقبال حتى تكون الرسوم صحيحة وتفرض المنطقة رسوم الهجرة.",
+   "end": 284.74
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 286.24,
+   "orig_lang": "ar",
+   "orig_text": "هل يوجد مترجم عند رؤية الطبيب؟ لغتي السويدية ليست جيدة بما يكفي للمفردات الطبية.",
+   "answer_start": 300.96,
+   "answer_lang": "sv",
+   "answer_text": "Får jag tolk vid läkarbesöket? Min svenska räcker inte för medicinska ord.",
+   "end": 308.58
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 310.08,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vården bokar tolk vid behov, oftast telefontolk. Säg till vid bokningen vilket språk du talar.",
+   "answer_start": 327.46,
+   "answer_lang": "ar",
+   "answer_text": "نعم، تقوم المرافق الطبية بحجز المترجمين الفوريين حسب الحاجة، وعادة ما يكون ذلك عبر الهاتف. أشر إلى اللغة التي تتحدثها عند تحديد موعد.",
+   "end": 341.31
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 342.81,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا لك، لقد قمت بالتسجيل في المركز الطبي وحجزت موعدًا لإجراء فحص مرض السكري.",
+   "answer_start": 356.04,
+   "answer_lang": "sv",
+   "answer_text": "Tack, jag listar mig på vårdcentralen och bokar tid för diabeteskontroll.",
+   "end": 362.24
+  }
+ ],
+ "duration": 364.45
+}

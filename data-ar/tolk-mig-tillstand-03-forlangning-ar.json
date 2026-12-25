@@ -1,0 +1,308 @@
+{
+ "title": "居留许可延期 (Förlängning av uppehållstillstånd)",
+ "lang": "ar",
+ "stem": "tolk-mig-tillstand-03-forlangning",
+ "domain": "migration",
+ "group": "migration",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Ditt uppehållstillstånd går ut om två månader. Du ska ansöka om förlängning innan det löper ut.",
+   "ar": "تنتهي صلاحية تصريح إقامتك خلال شهرين. يجب عليك التقدم بطلب للحصول على تمديد قبل انتهاء صلاحيته."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag ansöker för sent, efter att tillståndet gått ut?",
+   "ar": "ماذا يحدث إذا تقدمت بطلب متأخر جدًا وانتهت صلاحية رخصتي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då kan du förlora rätten att arbeta under väntetiden och i värsta fall behöva lämna Sverige. Ansök därför i god tid.",
+   "ar": "قد تفقد بعد ذلك حقك في العمل أثناء انتظارك، أو في أسوأ الحالات يُطلب منك مغادرة السويد. لذا يرجى التقديم مقدما."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har tillstånd på grund av anknytning till min fru. Vad ska vi visa vid förlängningen?",
+   "ar": "حصلت على إذن بناءً على علاقتي بزوجتي. ماذا علينا أن نظهر للتمديد؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Att ni fortfarande bor tillsammans, att försörjningskravet är uppfyllt och att förhållandet är seriöst och består.",
+   "ar": "لا تزالان تعيشان معًا، وتلبيان متطلبات الدعم، وتتمتعان بعلاقة جدية ومستمرة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi har fått ett barn och flyttat till större lägenhet. Ska jag anmäla det?",
+   "ar": "كان لدينا أطفال وانتقلنا إلى شقة أكبر. هل تريد أن تعلن ذلك؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, bifoga barnets födelseattest och det nya hyreskontraktet. Ändringar i familjen är viktiga för prövningen.",
+   "ar": "نعم، قم بإرفاق شهادة ميلاد الطفل وعقد الإيجار الجديد. من المهم مراجعة التغييرات العائلية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag resa utomlands medan förlängningen handläggs?",
+   "ar": "هل يمكنني السفر إلى الخارج بينما يكون التأجيل معلقًا؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Om du ansökt i tid får du arbeta vidare, men resor kan bli problematiska utan giltigt UT-kort. Du kan behöva visum för återresa.",
+   "ar": "يمكنك الاستمرار في العمل إذا قمت بتقديم الطلب في الوقت المناسب، ولكن السفر بدون بطاقة UT صالحة قد يكون مشكلة. قد تكون هناك حاجة للحصول على تأشيرة للعودة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång tid tar handläggningen den här gången?",
+   "ar": "كم من الوقت ستستغرق هذه المعالجة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det varierar från några månader till över ett år. Du får ett kvitto på ansökan som du kan visa arbetsgivaren.",
+   "ar": "يمكن أن يختلف هذا من بضعة أشهر إلى أكثر من عام. سوف تتلقى إيصال الطلب لإظهاره لصاحب العمل الخاص بك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag ansöka om permanent tillstånd i stället för förlängning nu?",
+   "ar": "هل يمكنني التقدم بطلب للحصول على ترخيص دائم الآن بدلاً من التمديد؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Efter tre års tillstånd med anknytning kan permanent tillstånd prövas om du kan försörja dig och levt skötsamt. Vi kan pröva båda alternativen.",
+   "ar": "بعد حصولك على تصريح لم شمل الأسرة لمدة ثلاث سنوات، يمكنك المراجعة للحصول على تصريح دائم إذا كنت قادرًا على إعالة نفسك وتتمتع بسلوك جيد. هناك خياران يمكننا مراجعتهما."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag arbetar deltid och studerar SFI på kvällarna. Räcker inkomsten för permanent?",
+   "ar": "عملت بدوام جزئي ودرست SFI في الليل. هل الدخل يكفي للحصول على ترخيص دائم؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Inkomsten ska täcka hyra och normalbelopp för dig. Vi räknar på din faktiska lön, inte på bidrag.",
+   "ar": "يحتاج الدخل لتغطية الإيجار ونفقات المعيشة الأساسية. نحن نحسب على أساس الأجور الفعلية ولا نحسب الدعم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag ansöker elektroniskt i kväll och bifogar lönespecifikationer för de senaste tre månaderna.",
+   "ar": "لقد تقدمت بطلب عبر الإنترنت الليلة وأرفقت قسائم راتبي للأشهر الثلاثة الماضية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Glöm inte att boka tid för foto och fingeravtryck till det nya UT-kortet när du får kallelsen.",
+   "ar": "لا تنس تحديد موعد لالتقاط صورتك وأخذ بصمات أصابعك للحصول على بطاقة UT جديدة عندما تتلقى الاستدعاء."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ditt uppehållstillstånd går ut om två månader. Du ska ansöka om förlängning innan det löper ut.",
+   "answer_start": 15.96,
+   "answer_lang": "ar",
+   "answer_text": "تنتهي صلاحية تصريح إقامتك خلال شهرين. يجب عليك التقدم بطلب للحصول على تمديد قبل انتهاء صلاحيته.",
+   "end": 26.42
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 27.92,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يحدث إذا تقدمت بطلب متأخر جدًا وانتهت صلاحية رخصتي؟",
+   "answer_start": 37.87,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag ansöker för sent, efter att tillståndet gått ut?",
+   "end": 43.66
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 45.16,
+   "orig_lang": "sv",
+   "orig_text": "Då kan du förlora rätten att arbeta under väntetiden och i värsta fall behöva lämna Sverige. Ansök därför i god tid.",
+   "answer_start": 63.33,
+   "answer_lang": "ar",
+   "answer_text": "قد تفقد بعد ذلك حقك في العمل أثناء انتظارك، أو في أسوأ الحالات يُطلب منك مغادرة السويد. لذا يرجى التقديم مقدما.",
+   "end": 74.51
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 76.01,
+   "orig_lang": "ar",
+   "orig_text": "حصلت على إذن بناءً على علاقتي بزوجتي. ماذا علينا أن نظهر للتمديد؟",
+   "answer_start": 89.05,
+   "answer_lang": "sv",
+   "answer_text": "Jag har tillstånd på grund av anknytning till min fru. Vad ska vi visa vid förlängningen?",
+   "end": 96.59
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 98.09,
+   "orig_lang": "sv",
+   "orig_text": "Att ni fortfarande bor tillsammans, att försörjningskravet är uppfyllt och att förhållandet är seriöst och består.",
+   "answer_start": 112.61,
+   "answer_lang": "ar",
+   "answer_text": "لا تزالان تعيشان معًا، وتلبيان متطلبات الدعم، وتتمتعان بعلاقة جدية ومستمرة.",
+   "end": 121.25
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 122.75,
+   "orig_lang": "ar",
+   "orig_text": "كان لدينا أطفال وانتقلنا إلى شقة أكبر. هل تريد أن تعلن ذلك؟",
+   "answer_start": 134.53,
+   "answer_lang": "sv",
+   "answer_text": "Vi har fått ett barn och flyttat till större lägenhet. Ska jag anmäla det?",
+   "end": 141.47
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 142.97,
+   "orig_lang": "sv",
+   "orig_text": "Ja, bifoga barnets födelseattest och det nya hyreskontraktet. Ändringar i familjen är viktiga för prövningen.",
+   "answer_start": 161.33,
+   "answer_lang": "ar",
+   "answer_text": "نعم، قم بإرفاق شهادة ميلاد الطفل وعقد الإيجار الجديد. من المهم مراجعة التغييرات العائلية.",
+   "end": 170.71
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 172.21,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني السفر إلى الخارج بينما يكون التأجيل معلقًا؟",
+   "answer_start": 180.52,
+   "answer_lang": "sv",
+   "answer_text": "Får jag resa utomlands medan förlängningen handläggs?",
+   "end": 185.28
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 186.78,
+   "orig_lang": "sv",
+   "orig_text": "Om du ansökt i tid får du arbeta vidare, men resor kan bli problematiska utan giltigt UT-kort. Du kan behöva visum för återresa.",
+   "answer_start": 207.35,
+   "answer_lang": "ar",
+   "answer_text": "يمكنك الاستمرار في العمل إذا قمت بتقديم الطلب في الوقت المناسب، ولكن السفر بدون بطاقة UT صالحة قد يكون مشكلة. قد تكون هناك حاجة للحصول على تأشيرة للعودة.",
+   "end": 222.18
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 223.68,
+   "orig_lang": "ar",
+   "orig_text": "كم من الوقت ستستغرق هذه المعالجة؟",
+   "answer_start": 230.2,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid tar handläggningen den här gången?",
+   "end": 234.41
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 235.91,
+   "orig_lang": "sv",
+   "orig_text": "Det varierar från några månader till över ett år. Du får ett kvitto på ansökan som du kan visa arbetsgivaren.",
+   "answer_start": 253.48,
+   "answer_lang": "ar",
+   "answer_text": "يمكن أن يختلف هذا من بضعة أشهر إلى أكثر من عام. سوف تتلقى إيصال الطلب لإظهاره لصاحب العمل الخاص بك.",
+   "end": 263.73
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 265.23,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني التقدم بطلب للحصول على ترخيص دائم الآن بدلاً من التمديد؟",
+   "answer_start": 275.51,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag ansöka om permanent tillstånd i stället för förlängning nu?",
+   "end": 280.79
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 282.29,
+   "orig_lang": "sv",
+   "orig_text": "Efter tre års tillstånd med anknytning kan permanent tillstånd prövas om du kan försörja dig och levt skötsamt. Vi kan pröva båda alternativen.",
+   "answer_start": 303.51,
+   "answer_lang": "ar",
+   "answer_text": "بعد حصولك على تصريح لم شمل الأسرة لمدة ثلاث سنوات، يمكنك المراجعة للحصول على تصريح دائم إذا كنت قادرًا على إعالة نفسك وتتمتع بسلوك جيد. هناك خياران يمكننا مراجعتهما.",
+   "end": 320.93
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 322.43,
+   "orig_lang": "ar",
+   "orig_text": "عملت بدوام جزئي ودرست SFI في الليل. هل الدخل يكفي للحصول على ترخيص دائم؟",
+   "answer_start": 337.06,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetar deltid och studerar SFI på kvällarna. Räcker inkomsten för permanent?",
+   "end": 345.48
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 346.98,
+   "orig_lang": "sv",
+   "orig_text": "Inkomsten ska täcka hyra och normalbelopp för dig. Vi räknar på din faktiska lön, inte på bidrag.",
+   "answer_start": 363.25,
+   "answer_lang": "ar",
+   "answer_text": "يحتاج الدخل لتغطية الإيجار ونفقات المعيشة الأساسية. نحن نحسب على أساس الأجور الفعلية ولا نحسب الدعم.",
+   "end": 373.23
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 374.73,
+   "orig_lang": "ar",
+   "orig_text": "لقد تقدمت بطلب عبر الإنترنت الليلة وأرفقت قسائم راتبي للأشهر الثلاثة الماضية.",
+   "answer_start": 387.16,
+   "answer_lang": "sv",
+   "answer_text": "Jag ansöker elektroniskt i kväll och bifogar lönespecifikationer för de senaste tre månaderna.",
+   "end": 394.51
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 396.01,
+   "orig_lang": "sv",
+   "orig_text": "Glöm inte att boka tid för foto och fingeravtryck till det nya UT-kortet när du får kallelsen.",
+   "answer_start": 408.65,
+   "answer_lang": "ar",
+   "answer_text": "لا تنس تحديد موعد لالتقاط صورتك وأخذ بصمات أصابعك للحصول على بطاقة UT جديدة عندما تتلقى الاستدعاء.",
+   "end": 418.52
+  }
+ ],
+ "duration": 420.8
+}

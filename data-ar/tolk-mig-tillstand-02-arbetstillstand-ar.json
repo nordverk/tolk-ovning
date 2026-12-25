@@ -1,0 +1,308 @@
+{
+ "title": "工作许可 (Arbetstillstånd)",
+ "lang": "ar",
+ "stem": "tolk-mig-tillstand-02-arbetstillstand",
+ "domain": "migration",
+ "group": "migration",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har fått ett anställningserbjudande som kock i Stockholm. Vi går igenom kraven för arbetstillstånd.",
+   "ar": "لقد عُرضت عليك وظيفة طاهٍ في ستوكهولم. نقوم بفرز متطلبات تصريح العمل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ja, restaurangen erbjuder heltid och tjugoåtta tusen kronor i månaden. Räcker lönen?",
+   "ar": "نعم، يقدم المطعم وظائف بدوام كامل براتب شهري قدره ثمانية وعشرون ألف كرونة سويدية. هل الراتب كافي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Lönen ska vara minst åttio procent av medianlönen i Sverige och i nivå med kollektivavtal eller praxis i branschen.",
+   "ar": "يبلغ الراتب ثمانون بالمائة على الأقل من متوسط الأجر السويدي ويمكن مقارنته بالاتفاقيات الجماعية أو ممارسات الصناعة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Arbetsgivaren har annonserat tjänsten i tio dagar. Varför krävs det?",
+   "ar": "يعلن أصحاب العمل عن وظائف لمدة عشرة أيام. لماذا هذا مطلوب؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tjänsten ska ha utannonserats i Sverige och EU/EES så att personer här haft möjlighet att söka den.",
+   "ar": "يجب الإعلان عن الوظائف في السويد والاتحاد الأوروبي/المنطقة الاقتصادية الأوروبية لمنح الأشخاص هنا فرصة التقديم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vilka försäkringar ska arbetsgivaren teckna för mig?",
+   "ar": "ما هو التأمين الذي يحتاج صاحب العمل إلى تغطيته بالنسبة لي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Sjukförsäkring, trygghetsförsäkring vid arbetsskada, grupplivförsäkring och tjänstepensionsförsäkring, från första anställningsdagen.",
+   "ar": "التأمين الطبي، وتأمين تعويضات العمال، والتأمين الجماعي على الحياة، وتأمين التقاعد المهني من أول يوم عمل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur länge gäller arbetstillståndet och kan min familj följa med?",
+   "ar": "ما هي مدة صلاحية تصريح العمل وهل يمكن لأفراد عائلتي مرافقتي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tillståndet ges för anställningstiden, högst två år i taget. Make och barn kan få tillstånd som medföljande familj.",
+   "ar": "يتم إصدار التصاريح لفترات عمل تصل إلى عامين في المرة الواحدة. يمكن للأزواج والأطفال الحصول على إذن عائلي مرافق."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag vill byta arbetsgivare efter ett år?",
+   "ar": "ماذا يحدث إذا أردت تغيير جهة العمل بعد عام واحد؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Under de första två åren är tillståndet knutet till yrket och arbetsgivaren. Byte kräver ny ansökan om du byter yrke eller arbetsgivare tidigt.",
+   "ar": "يرتبط الترخيص بالمهنة وصاحب العمل خلال العامين الأولين. إذا قمت بتغيير مهنتك أو أصحاب العمل مبكرًا، فسيلزم تقديم طلب جديد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om restaurangen går i konkurs, måste jag lämna Sverige direkt?",
+   "ar": "إذا أفلس المطعم، هل يجب علي مغادرة السويد على الفور؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du har tre månader på dig att hitta ett nytt arbete och ansöka om nytt tillstånd, om du anmäler dig till Migrationsverket.",
+   "ar": "إذا قمت بإخطار الهجرة، فلديك ثلاثة أشهر للعثور على وظيفة جديدة والتقدم بطلب للحصول على تصريح جديد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Efter fyra år kan jag få permanent tillstånd, har jag hört. Stämmer det?",
+   "ar": "سمعت أن الترخيص الدائم متاح بعد أربع سنوات. هل هذا صحيح؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Efter fyra års arbetstillstånd inom sju år kan du ansöka om permanent tillstånd, om försörjnings- och vandelsvillkoren är uppfyllda.",
+   "ar": "بعد الحصول على تصريح عمل لمدة أربع سنوات في غضون سبع سنوات، يمكنك التقدم بطلب للحصول على تصريح دائم، بشرط استيفاء شروط الدعم والشخصية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Arbetsgivaren skickar ansökan elektroniskt. Jag bifogar passkopia och examensbevis från kockskolan.",
+   "ar": "يقدم أصحاب العمل الطلبات عبر الإنترنت. أرفق نسخة من جواز سفري وشهادة الشيف المدرسية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra. Börja inte arbeta förrän tillståndet är beviljat, annars riskerar både du och arbetsgivaren påföljder.",
+   "ar": "جيد. لا تبدأ العمل حتى تتم الموافقة على التصريح وإلا ستتعرض أنت وصاحب العمل لعقوبات."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har fått ett anställningserbjudande som kock i Stockholm. Vi går igenom kraven för arbetstillstånd.",
+   "answer_start": 15.73,
+   "answer_lang": "ar",
+   "answer_text": "لقد عُرضت عليك وظيفة طاهٍ في ستوكهولم. نقوم بفرز متطلبات تصريح العمل.",
+   "end": 23.77
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 25.27,
+   "orig_lang": "ar",
+   "orig_text": "نعم، يقدم المطعم وظائف بدوام كامل براتب شهري قدره ثمانية وعشرون ألف كرونة سويدية. هل الراتب كافي؟",
+   "answer_start": 43.18,
+   "answer_lang": "sv",
+   "answer_text": "Ja, restaurangen erbjuder heltid och tjugoåtta tusen kronor i månaden. Räcker lönen?",
+   "end": 51.54
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 53.04,
+   "orig_lang": "sv",
+   "orig_text": "Lönen ska vara minst åttio procent av medianlönen i Sverige och i nivå med kollektivavtal eller praxis i branschen.",
+   "answer_start": 67.97,
+   "answer_lang": "ar",
+   "answer_text": "يبلغ الراتب ثمانون بالمائة على الأقل من متوسط الأجر السويدي ويمكن مقارنته بالاتفاقيات الجماعية أو ممارسات الصناعة.",
+   "end": 79.01
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 80.51,
+   "orig_lang": "ar",
+   "orig_text": "يعلن أصحاب العمل عن وظائف لمدة عشرة أيام. لماذا هذا مطلوب؟",
+   "answer_start": 93.04,
+   "answer_lang": "sv",
+   "answer_text": "Arbetsgivaren har annonserat tjänsten i tio dagar. Varför krävs det?",
+   "end": 100.46
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 101.96,
+   "orig_lang": "sv",
+   "orig_text": "Tjänsten ska ha utannonserats i Sverige och EU/EES så att personer här haft möjlighet att söka den.",
+   "answer_start": 117.14,
+   "answer_lang": "ar",
+   "answer_text": "يجب الإعلان عن الوظائف في السويد والاتحاد الأوروبي/المنطقة الاقتصادية الأوروبية لمنح الأشخاص هنا فرصة التقديم.",
+   "end": 126.57
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 128.07,
+   "orig_lang": "ar",
+   "orig_text": "ما هو التأمين الذي يحتاج صاحب العمل إلى تغطيته بالنسبة لي؟",
+   "answer_start": 137.13,
+   "answer_lang": "sv",
+   "answer_text": "Vilka försäkringar ska arbetsgivaren teckna för mig?",
+   "end": 141.65
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 143.15,
+   "orig_lang": "sv",
+   "orig_text": "Sjukförsäkring, trygghetsförsäkring vid arbetsskada, grupplivförsäkring och tjänstepensionsförsäkring, från första anställningsdagen.",
+   "answer_start": 161.31,
+   "answer_lang": "ar",
+   "answer_text": "التأمين الطبي، وتأمين تعويضات العمال، والتأمين الجماعي على الحياة، وتأمين التقاعد المهني من أول يوم عمل.",
+   "end": 171.73
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 173.23,
+   "orig_lang": "ar",
+   "orig_text": "ما هي مدة صلاحية تصريح العمل وهل يمكن لأفراد عائلتي مرافقتي؟",
+   "answer_start": 183.42,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge gäller arbetstillståndet och kan min familj följa med?",
+   "end": 188.44
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 189.94,
+   "orig_lang": "sv",
+   "orig_text": "Tillståndet ges för anställningstiden, högst två år i taget. Make och barn kan få tillstånd som medföljande familj.",
+   "answer_start": 208.53,
+   "answer_lang": "ar",
+   "answer_text": "يتم إصدار التصاريح لفترات عمل تصل إلى عامين في المرة الواحدة. يمكن للأزواج والأطفال الحصول على إذن عائلي مرافق.",
+   "end": 219.72
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 221.22,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يحدث إذا أردت تغيير جهة العمل بعد عام واحد؟",
+   "answer_start": 229.91,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag vill byta arbetsgivare efter ett år?",
+   "end": 234.65
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 236.15,
+   "orig_lang": "sv",
+   "orig_text": "Under de första två åren är tillståndet knutet till yrket och arbetsgivaren. Byte kräver ny ansökan om du byter yrke eller arbetsgivare tidigt.",
+   "answer_start": 257.77,
+   "answer_lang": "ar",
+   "answer_text": "يرتبط الترخيص بالمهنة وصاحب العمل خلال العامين الأولين. إذا قمت بتغيير مهنتك أو أصحاب العمل مبكرًا، فسيلزم تقديم طلب جديد.",
+   "end": 270.46
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 271.96,
+   "orig_lang": "ar",
+   "orig_text": "إذا أفلس المطعم، هل يجب علي مغادرة السويد على الفور؟",
+   "answer_start": 281.3,
+   "answer_lang": "sv",
+   "answer_text": "Om restaurangen går i konkurs, måste jag lämna Sverige direkt?",
+   "end": 286.51
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 288.01,
+   "orig_lang": "sv",
+   "orig_text": "Du har tre månader på dig att hitta ett nytt arbete och ansöka om nytt tillstånd, om du anmäler dig till Migrationsverket.",
+   "answer_start": 303.47,
+   "answer_lang": "ar",
+   "answer_text": "إذا قمت بإخطار الهجرة، فلديك ثلاثة أشهر للعثور على وظيفة جديدة والتقدم بطلب للحصول على تصريح جديد.",
+   "end": 313.6
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 315.1,
+   "orig_lang": "ar",
+   "orig_text": "سمعت أن الترخيص الدائم متاح بعد أربع سنوات. هل هذا صحيح؟",
+   "answer_start": 327.16,
+   "answer_lang": "sv",
+   "answer_text": "Efter fyra år kan jag få permanent tillstånd, har jag hört. Stämmer det?",
+   "end": 334.0
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 335.5,
+   "orig_lang": "sv",
+   "orig_text": "Efter fyra års arbetstillstånd inom sju år kan du ansöka om permanent tillstånd, om försörjnings- och vandelsvillkoren är uppfyllda.",
+   "answer_start": 352.93,
+   "answer_lang": "ar",
+   "answer_text": "بعد الحصول على تصريح عمل لمدة أربع سنوات في غضون سبع سنوات، يمكنك التقدم بطلب للحصول على تصريح دائم، بشرط استيفاء شروط الدعم والشخصية.",
+   "end": 365.84
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 367.34,
+   "orig_lang": "ar",
+   "orig_text": "يقدم أصحاب العمل الطلبات عبر الإنترنت. أرفق نسخة من جواز سفري وشهادة الشيف المدرسية.",
+   "answer_start": 382.21,
+   "answer_lang": "sv",
+   "answer_text": "Arbetsgivaren skickar ansökan elektroniskt. Jag bifogar passkopia och examensbevis från kockskolan.",
+   "end": 392.06
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 393.56,
+   "orig_lang": "sv",
+   "orig_text": "Bra. Börja inte arbeta förrän tillståndet är beviljat, annars riskerar både du och arbetsgivaren påföljder.",
+   "answer_start": 410.5,
+   "answer_lang": "ar",
+   "answer_text": "جيد. لا تبدأ العمل حتى تتم الموافقة على التصريح وإلا ستتعرض أنت وصاحب العمل لعقوبات.",
+   "end": 420.08
+  }
+ ],
+ "duration": 422.34
+}

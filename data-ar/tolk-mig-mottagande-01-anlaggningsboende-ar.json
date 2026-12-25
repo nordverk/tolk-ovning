@@ -1,0 +1,291 @@
+{
+ "title": "安置住所 (Anläggningsboende för asylsökande)",
+ "lang": "ar",
+ "stem": "tolk-mig-mottagande-01-anlaggningsboende",
+ "domain": "migration",
+ "group": "migration",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till anläggningsboendet. Du ska dela rum med en annan asylsökande och kök och badrum är gemensamma.",
+   "ar": "مرحبا بكم في السكن إعادة التوطين. تتشارك الغرفة مع طالب لجوء آخر، ويتم مشاركة المطبخ والحمام."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag låsa in mina saker? Jag har passkopior och mediciner i väskan.",
+   "ar": "هل يمكنني قفل الأشياء؟ وكانت الحقيبة تحتوي على نسخة من جواز السفر والدواء."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du får ett låsbart skåp. Värdesaker ansvarar du själv för, så förvara dem i skåpet och lås alltid.",
+   "ar": "لديك خزانة قابلة للقفل. الأشياء الثمينة هي مسؤوليتك الخاصة ويجب الاحتفاظ بها في خزانة ومقفلة في جميع الأوقات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Serveras mat här eller ska jag laga själv?",
+   "ar": "هل يتم تقديم الوجبات هنا أم أنك تطبخ وجباتك بنفسك؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "På det här boendet lagar ni mat själva i det gemensamma köket. Dagersättningen är därför högre, sjuttioen kronor per dag.",
+   "ar": "يمكنك في مكان الإقامة هذا طهي وجبات الطعام الخاصة بك في مطبخ مشترك. ولذلك كان البدل اليومي أعلى عند واحد وسبعين كرونة في اليوم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vilka regler gäller på boendet? Får jag ha besök av vänner?",
+   "ar": "ما هي قواعد الإقامة؟ هل يمكن للأصدقاء الزيارة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Besök är tillåtet dagtid i besöksrummet. Det ska vara tyst efter klockan tio på kvällen och rökning sker utomhus.",
+   "ar": "يمكن استقبال الزوار في غرفة الزيارة خلال النهار. حافظ على الهدوء بعد الساعة عشرة مساءً وقم بالتدخين في الخارج."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill flytta till min kusin i en annan stad i stället. Får jag det?",
+   "ar": "أريد أن أعيش مع ابن عمي في مدينة أخرى. ربما أنا؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan ordna eget boende, men då måste du meddela Migrationsverket ny adress och du får ingen hyresersättning.",
+   "ar": "يمكنك ترتيب السكن الخاص بك، ولكن يجب عليك إخطار مكتب الهجرة بعنوانك الجديد ولن يكون هناك أي دعم للإيجار."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur får jag post och kallelser från Migrationsverket?",
+   "ar": "كيف أتلقى استدعاءًا عبر البريد واستدعاءًا من دائرة الهجرة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Posten delas ut vid receptionen varje vardag. Det är viktigt att du hämtar den, eftersom kallelser och beslut skickas dit.",
+   "ar": "يتم توزيع البريد في مكتب الاستقبال كل يوم عمل. تأكد من استلامه لأن هذا هو المكان الذي يذهب إليه الاستدعاء والقرار."
+  },
+  {
+   "speaker": "client",
+   "sv": "Finns det tvättmaskin och internet på boendet?",
+   "ar": "هل يوجد غسالة وانترنت في السكن؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tvättstugan bokas på listan i korridoren. Trådlöst internet finns i dagrummet.",
+   "ar": "غرفة الغسيل محجوزة في قائمة الردهة. يوجد واي فاي في الصالة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag blir sjuk eller känner mig otrygg på boendet, vem pratar jag med?",
+   "ar": "مع من أتحدث إذا مرضت أو شعرت بعدم الأمان في المكان الذي أعيش فيه؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Prata med boendepersonalen eller mottagningsenheten. Vid akuta hot ringer du polisen på etthundraelfa.",
+   "ar": "تحدث إلى موظفي الإقامة أو قسم القبول. للتهديدات العاجلة، اتصل بالرقم مائة واثنا عشر للاتصال بالشرطة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack för informationen. Jag ska köpa mat i dag och lära känna min rumskamrat.",
+   "ar": "شكرا على المعلومات. اشتريت طعامًا اليوم وتعرفت على زملائي في الغرفة."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till anläggningsboendet. Du ska dela rum med en annan asylsökande och kök och badrum är gemensamma.",
+   "answer_start": 17.32,
+   "answer_lang": "ar",
+   "answer_text": "مرحبا بكم في السكن إعادة التوطين. تتشارك الغرفة مع طالب لجوء آخر، ويتم مشاركة المطبخ والحمام.",
+   "end": 27.76
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 29.26,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني قفل الأشياء؟ وكانت الحقيبة تحتوي على نسخة من جواز السفر والدواء.",
+   "answer_start": 42.39,
+   "answer_lang": "sv",
+   "answer_text": "Får jag låsa in mina saker? Jag har passkopior och mediciner i väskan.",
+   "end": 49.51
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 51.01,
+   "orig_lang": "sv",
+   "orig_text": "Du får ett låsbart skåp. Värdesaker ansvarar du själv för, så förvara dem i skåpet och lås alltid.",
+   "answer_start": 68.05,
+   "answer_lang": "ar",
+   "answer_text": "لديك خزانة قابلة للقفل. الأشياء الثمينة هي مسؤوليتك الخاصة ويجب الاحتفاظ بها في خزانة ومقفلة في جميع الأوقات.",
+   "end": 79.79
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 81.29,
+   "orig_lang": "ar",
+   "orig_text": "هل يتم تقديم الوجبات هنا أم أنك تطبخ وجباتك بنفسك؟",
+   "answer_start": 90.35,
+   "answer_lang": "sv",
+   "answer_text": "Serveras mat här eller ska jag laga själv?",
+   "end": 94.55
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 96.05,
+   "orig_lang": "sv",
+   "orig_text": "På det här boendet lagar ni mat själva i det gemensamma köket. Dagersättningen är därför högre, sjuttioen kronor per dag.",
+   "answer_start": 114.74,
+   "answer_lang": "ar",
+   "answer_text": "يمكنك في مكان الإقامة هذا طهي وجبات الطعام الخاصة بك في مطبخ مشترك. ولذلك كان البدل اليومي أعلى عند واحد وسبعين كرونة في اليوم.",
+   "end": 127.2
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 128.7,
+   "orig_lang": "ar",
+   "orig_text": "ما هي قواعد الإقامة؟ هل يمكن للأصدقاء الزيارة؟",
+   "answer_start": 138.93,
+   "answer_lang": "sv",
+   "answer_text": "Vilka regler gäller på boendet? Får jag ha besök av vänner?",
+   "end": 145.44
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 146.94,
+   "orig_lang": "sv",
+   "orig_text": "Besök är tillåtet dagtid i besöksrummet. Det ska vara tyst efter klockan tio på kvällen och rökning sker utomhus.",
+   "answer_start": 165.72,
+   "answer_lang": "ar",
+   "answer_text": "يمكن استقبال الزوار في غرفة الزيارة خلال النهار. حافظ على الهدوء بعد الساعة عشرة مساءً وقم بالتدخين في الخارج.",
+   "end": 176.16
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 177.66,
+   "orig_lang": "ar",
+   "orig_text": "أريد أن أعيش مع ابن عمي في مدينة أخرى. ربما أنا؟",
+   "answer_start": 187.94,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill flytta till min kusin i en annan stad i stället. Får jag det?",
+   "end": 194.73
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 196.23,
+   "orig_lang": "sv",
+   "orig_text": "Du kan ordna eget boende, men då måste du meddela Migrationsverket ny adress och du får ingen hyresersättning.",
+   "answer_start": 211.32,
+   "answer_lang": "ar",
+   "answer_text": "يمكنك ترتيب السكن الخاص بك، ولكن يجب عليك إخطار مكتب الهجرة بعنوانك الجديد ولن يكون هناك أي دعم للإيجار.",
+   "end": 221.72
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 223.22,
+   "orig_lang": "ar",
+   "orig_text": "كيف أتلقى استدعاءًا عبر البريد واستدعاءًا من دائرة الهجرة؟",
+   "answer_start": 232.24,
+   "answer_lang": "sv",
+   "answer_text": "Hur får jag post och kallelser från Migrationsverket?",
+   "end": 236.95
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 238.45,
+   "orig_lang": "sv",
+   "orig_text": "Posten delas ut vid receptionen varje vardag. Det är viktigt att du hämtar den, eftersom kallelser och beslut skickas dit.",
+   "answer_start": 257.18,
+   "answer_lang": "ar",
+   "answer_text": "يتم توزيع البريد في مكتب الاستقبال كل يوم عمل. تأكد من استلامه لأن هذا هو المكان الذي يذهب إليه الاستدعاء والقرار.",
+   "end": 268.24
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 269.74,
+   "orig_lang": "ar",
+   "orig_text": "هل يوجد غسالة وانترنت في السكن؟",
+   "answer_start": 276.46,
+   "answer_lang": "sv",
+   "answer_text": "Finns det tvättmaskin och internet på boendet?",
+   "end": 280.72
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 282.22,
+   "orig_lang": "sv",
+   "orig_text": "Tvättstugan bokas på listan i korridoren. Trådlöst internet finns i dagrummet.",
+   "answer_start": 296.87,
+   "answer_lang": "ar",
+   "answer_text": "غرفة الغسيل محجوزة في قائمة الردهة. يوجد واي فاي في الصالة.",
+   "end": 303.56
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 305.06,
+   "orig_lang": "ar",
+   "orig_text": "مع من أتحدث إذا مرضت أو شعرت بعدم الأمان في المكان الذي أعيش فيه؟",
+   "answer_start": 314.87,
+   "answer_lang": "sv",
+   "answer_text": "Om jag blir sjuk eller känner mig otrygg på boendet, vem pratar jag med?",
+   "end": 320.3
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 321.8,
+   "orig_lang": "sv",
+   "orig_text": "Prata med boendepersonalen eller mottagningsenheten. Vid akuta hot ringer du polisen på etthundraelfa.",
+   "answer_start": 339.22,
+   "answer_lang": "ar",
+   "answer_text": "تحدث إلى موظفي الإقامة أو قسم القبول. للتهديدات العاجلة، اتصل بالرقم مائة واثنا عشر للاتصال بالشرطة.",
+   "end": 349.73
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 351.23,
+   "orig_lang": "ar",
+   "orig_text": "شكرا على المعلومات. اشتريت طعامًا اليوم وتعرفت على زملائي في الغرفة.",
+   "answer_start": 363.94,
+   "answer_lang": "sv",
+   "answer_text": "Tack för informationen. Jag ska köpa mat i dag och lära känna min rumskamrat.",
+   "end": 371.33
+  }
+ ],
+ "duration": 373.56
+}

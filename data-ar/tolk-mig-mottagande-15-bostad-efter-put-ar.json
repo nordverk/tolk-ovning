@@ -1,0 +1,291 @@
+{
+ "title": "永久居留后住房 (Bostad efter permanent uppehållstillstånd)",
+ "lang": "ar",
+ "stem": "tolk-mig-mottagande-15-bostad-efter-put",
+ "domain": "migration",
+ "group": "migration",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har permanent uppehållstillstånd och bor i kommunens genomgångsbostad. Vi pratar om långsiktig bostad.",
+   "ar": "لديك تصريح إقامة دائمة وتعيش في سكن مؤقت في البلدية. نحن نتحدث عن السكن طويل الأجل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur länge får vi bo kvar i genomgångsbostaden?",
+   "ar": "إلى متى يمكننا العيش في السكن الانتقالي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kontraktet gäller oftast två till fyra år. Under tiden ska du söka egen bostad aktivt.",
+   "ar": "وتستمر العقود عادة ما بين سنتين وأربع سنوات. خلال هذه الفترة، يجب أن تبحث بنشاط عن السكن الخاص بك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur fungerar bostadskön? Jag har ställt mig i kö hos det kommunala bostadsbolaget.",
+   "ar": "كيف تعمل طوابير السكن؟ لقد وقفت في الطابور أمام شركة الإسكان بالمدينة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kötiden räknas från registreringen. Du samlar ködagar och söker lägenheter som passar familjens storlek.",
+   "ar": "يبدأ وقت الانتظار من التسجيل. تتراكم أيام الانتظار للعثور على شقة مناسبة لحجم عائلتك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kötiden är flera år i vår stad. Finns det andra vägar till bostad?",
+   "ar": "مدينتنا لديها طوابير لعدة سنوات. هل هناك خيارات سكنية أخرى؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Sök hos privata hyresvärdar, bostadsförmedlingar och via kontakter. Var försiktig med oseriösa erbjudanden och betala aldrig för ett kontrakt.",
+   "ar": "انظر إلى أصحاب العقارات الخاصة ووكالات الإسكان ومن خلال العلاقات. كن حذرًا من عروض الأسعار غير المنتظمة ولا تدفع أبدًا مقابل العقد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad krävs för att få ett förstahandskontrakt?",
+   "ar": "ما الذي يتطلبه الأمر للحصول على عقد مباشر؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Fast inkomst, inga hyresskulder och goda referenser. Hyresvärden gör kreditupplysning.",
+   "ar": "دخل مستقر، لا يوجد ديون إيجارية، وتوصيات جيدة. يقوم المالك بفحص الائتمان."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag hyr i andra hand, vad ska jag tänka på?",
+   "ar": "ما الذي يجب علي الانتباه إليه إذا قمت بالتأجير من الباطن؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Andrahandsuthyrning kräver hyresvärdens tillstånd. Skriv alltid kontrakt och betala hyran via banken så det finns kvitto.",
+   "ar": "يتطلب التأجير من الباطن الحصول على إذن المالك. تأكد من توقيع عقد ودفع الإيجار من خلال أحد البنوك حتى تحصل على إيصال."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan vi få bostadsbidrag även när jag börjat arbeta?",
+   "ar": "هل لا يزال بإمكاني الحصول على بدل السكن بعد أن أبدأ العمل؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, bostadsbidrag prövas utifrån inkomst, hyra och antal barn. Anmäl inkomständringar till Försäkringskassan.",
+   "ar": "نعم، تتم مراجعة بدل السكن على أساس الدخل والإيجار وعدد الأطفال. الإبلاغ عن تغييرات الدخل إلى مكتب الضمان الاجتماعي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi sparar till en insats för bostadsrätt på sikt, men hyresrätt är målet först.",
+   "ar": "نحن نقوم بالادخار من أجل الدفعة الأولى لشراء منزل مستقبلي، ولكننا نهدف إلى الاستئجار أولاً."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är klokt. Fortsätt söka bostäder varje vecka och dokumentera sökandet för kommunen.",
+   "ar": "هذا أمر معقول. مواصلة البحث عن السكن وتوثيق عملية البحث مع البلدة كل أسبوع."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack för råden. Jag registrerar mig hos fler hyresvärdar i dag.",
+   "ar": "شكرا على الاقتراح. لقد قمت بتسجيل الوصول مع المزيد من أصحاب العقارات اليوم."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har permanent uppehållstillstånd och bor i kommunens genomgångsbostad. Vi pratar om långsiktig bostad.",
+   "answer_start": 17.18,
+   "answer_lang": "ar",
+   "answer_text": "لديك تصريح إقامة دائمة وتعيش في سكن مؤقت في البلدية. نحن نتحدث عن السكن طويل الأجل.",
+   "end": 26.82
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 28.32,
+   "orig_lang": "ar",
+   "orig_text": "إلى متى يمكننا العيش في السكن الانتقالي؟",
+   "answer_start": 35.04,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge får vi bo kvar i genomgångsbostaden?",
+   "end": 39.51
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 41.01,
+   "orig_lang": "sv",
+   "orig_text": "Kontraktet gäller oftast två till fyra år. Under tiden ska du söka egen bostad aktivt.",
+   "answer_start": 56.98,
+   "answer_lang": "ar",
+   "answer_text": "وتستمر العقود عادة ما بين سنتين وأربع سنوات. خلال هذه الفترة، يجب أن تبحث بنشاط عن السكن الخاص بك.",
+   "end": 68.04
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 69.54,
+   "orig_lang": "ar",
+   "orig_text": "كيف تعمل طوابير السكن؟ لقد وقفت في الطابور أمام شركة الإسكان بالمدينة.",
+   "answer_start": 82.44,
+   "answer_lang": "sv",
+   "answer_text": "Hur fungerar bostadskön? Jag har ställt mig i kö hos det kommunala bostadsbolaget.",
+   "end": 90.49
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 91.99,
+   "orig_lang": "sv",
+   "orig_text": "Kötiden räknas från registreringen. Du samlar ködagar och söker lägenheter som passar familjens storlek.",
+   "answer_start": 110.1,
+   "answer_lang": "ar",
+   "answer_text": "يبدأ وقت الانتظار من التسجيل. تتراكم أيام الانتظار للعثور على شقة مناسبة لحجم عائلتك.",
+   "end": 119.44
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 120.94,
+   "orig_lang": "ar",
+   "orig_text": "مدينتنا لديها طوابير لعدة سنوات. هل هناك خيارات سكنية أخرى؟",
+   "answer_start": 133.0,
+   "answer_lang": "sv",
+   "answer_text": "Kötiden är flera år i vår stad. Finns det andra vägar till bostad?",
+   "end": 140.61
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 142.11,
+   "orig_lang": "sv",
+   "orig_text": "Sök hos privata hyresvärdar, bostadsförmedlingar och via kontakter. Var försiktig med oseriösa erbjudanden och betala aldrig för ett kontrakt.",
+   "answer_start": 163.19,
+   "answer_lang": "ar",
+   "answer_text": "انظر إلى أصحاب العقارات الخاصة ووكالات الإسكان ومن خلال العلاقات. كن حذرًا من عروض الأسعار غير المنتظمة ولا تدفع أبدًا مقابل العقد.",
+   "end": 175.28
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 176.78,
+   "orig_lang": "ar",
+   "orig_text": "ما الذي يتطلبه الأمر للحصول على عقد مباشر؟",
+   "answer_start": 184.72,
+   "answer_lang": "sv",
+   "answer_text": "Vad krävs för att få ett förstahandskontrakt?",
+   "end": 188.66
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 190.16,
+   "orig_lang": "sv",
+   "orig_text": "Fast inkomst, inga hyresskulder och goda referenser. Hyresvärden gör kreditupplysning.",
+   "answer_start": 206.46,
+   "answer_lang": "ar",
+   "answer_text": "دخل مستقر، لا يوجد ديون إيجارية، وتوصيات جيدة. يقوم المالك بفحص الائتمان.",
+   "end": 215.67
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 217.17,
+   "orig_lang": "ar",
+   "orig_text": "ما الذي يجب علي الانتباه إليه إذا قمت بالتأجير من الباطن؟",
+   "answer_start": 226.09,
+   "answer_lang": "sv",
+   "answer_text": "Om jag hyr i andra hand, vad ska jag tänka på?",
+   "end": 230.32
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 231.82,
+   "orig_lang": "sv",
+   "orig_text": "Andrahandsuthyrning kräver hyresvärdens tillstånd. Skriv alltid kontrakt och betala hyran via banken så det finns kvitto.",
+   "answer_start": 250.41,
+   "answer_lang": "ar",
+   "answer_text": "يتطلب التأجير من الباطن الحصول على إذن المالك. تأكد من توقيع عقد ودفع الإيجار من خلال أحد البنوك حتى تحصل على إيصال.",
+   "end": 261.64
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 263.14,
+   "orig_lang": "ar",
+   "orig_text": "هل لا يزال بإمكاني الحصول على بدل السكن بعد أن أبدأ العمل؟",
+   "answer_start": 272.34,
+   "answer_lang": "sv",
+   "answer_text": "Kan vi få bostadsbidrag även när jag börjat arbeta?",
+   "end": 276.9
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 278.4,
+   "orig_lang": "sv",
+   "orig_text": "Ja, bostadsbidrag prövas utifrån inkomst, hyra och antal barn. Anmäl inkomständringar till Försäkringskassan.",
+   "answer_start": 298.03,
+   "answer_lang": "ar",
+   "answer_text": "نعم، تتم مراجعة بدل السكن على أساس الدخل والإيجار وعدد الأطفال. الإبلاغ عن تغييرات الدخل إلى مكتب الضمان الاجتماعي.",
+   "end": 309.57
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 311.07,
+   "orig_lang": "ar",
+   "orig_text": "نحن نقوم بالادخار من أجل الدفعة الأولى لشراء منزل مستقبلي، ولكننا نهدف إلى الاستئجار أولاً.",
+   "answer_start": 325.33,
+   "answer_lang": "sv",
+   "answer_text": "Vi sparar till en insats för bostadsrätt på sikt, men hyresrätt är målet först.",
+   "end": 332.37
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 333.87,
+   "orig_lang": "sv",
+   "orig_text": "Det är klokt. Fortsätt söka bostäder varje vecka och dokumentera sökandet för kommunen.",
+   "answer_start": 348.8,
+   "answer_lang": "ar",
+   "answer_text": "هذا أمر معقول. مواصلة البحث عن السكن وتوثيق عملية البحث مع البلدة كل أسبوع.",
+   "end": 357.25
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 358.75,
+   "orig_lang": "ar",
+   "orig_text": "شكرا على الاقتراح. لقد قمت بتسجيل الوصول مع المزيد من أصحاب العقارات اليوم.",
+   "answer_start": 372.63,
+   "answer_lang": "sv",
+   "answer_text": "Tack för råden. Jag registrerar mig hos fler hyresvärdar i dag.",
+   "end": 379.31
+  }
+ ],
+ "duration": 381.57
+}

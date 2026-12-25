@@ -1,0 +1,291 @@
+{
+ "title": "融入计划 (Etableringsplan hos Arbetsförmedlingen)",
+ "lang": "ar",
+ "stem": "tolk-mig-mottagande-03-etableringsplan",
+ "domain": "migration",
+ "group": "migration",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till Arbetsförmedlingen. Vi ska upprätta din etableringsplan för de kommande två åren.",
+   "ar": "مرحبا بكم في مكتب التوظيف. سوف نقوم بتطوير خطة التكامل الخاصة بك على مدى العامين المقبلين."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad innehåller etableringsprogrammet? Jag vill lära mig svenska och hitta arbete snabbt.",
+   "ar": "ماذا يتضمن برنامج التكامل؟ أريد أن أتعلم اللغة السويدية وأن أجد عملاً في أسرع وقت ممكن."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Planen innehåller SFI, samhällsorientering och arbetsförberedande insatser som praktik eller validering av din utbildning.",
+   "ar": "تشمل البرامج اللغة السويدية للمهاجرين (SFI) ودورات التكامل الاجتماعي وإجراءات الإعداد للعمل مثل التدريب الداخلي أو التحقق من المؤهلات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har arbetat som lärare i hemlandet i åtta år. Kan jag arbeta som lärare här?",
+   "ar": "لقد كنت مدرسًا في وطني الأم لمدة ثماني سنوات. هل يمكنني أن أكون مدرسًا هنا؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Din utbildning ska bedömas av Universitets- och högskolerådet. Under tiden kan du göra praktik på en skola och läsa svenska.",
+   "ar": "يتم تقييم مؤهلاتك الأكاديمية من قبل لجنة الجامعة والتعليم العالي. خلال هذه الفترة، يمكنك إجراء تدريب في المدرسة وتعلم اللغة السويدية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur mycket etableringsersättning får jag under programmet?",
+   "ar": "ما مقدار بدل الاندماج الذي سأحصل عليه خلال البرنامج؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Etableringsersättningen är trehundraåtta kronor per dag, fem dagar i veckan, om du deltar på heltid enligt planen.",
+   "ar": "إذا تم التخطيط للمشاركة بدوام كامل، فإن بدل الاندماج هو ثلاثمائة وثمانية كرونة سويدية في اليوم، خمسة أيام في الأسبوع."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag blir sjuk eller måste vara hemma med sjukt barn?",
+   "ar": "ماذا يحدث إذا مرضت أو اضطررت للبقاء في المنزل لرعاية طفل مريض؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Anmäl frånvaro till Arbetsförmedlingen och Försäkringskassan. Ersättningen kan minskas vid ogiltig frånvaro.",
+   "ar": "الإبلاغ عن الغياب إلى إدارة العمل والضمان الاجتماعي. قد يتم تخفيض فوائد الغياب بدون عذر."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag arbeta deltid samtidigt som jag deltar i programmet?",
+   "ar": "هل يمكنني العمل بدوام جزئي أثناء المشاركة في البرنامج؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, arbete uppmuntras. Inkomsten kan påverka ersättningen, så anmäl anställningen till oss och Försäkringskassan.",
+   "ar": "نعم، يتم تشجيع العمل. قد يؤثر الدخل على البدلات، يرجى الإعلان عن التوظيف لنا ولإدارة الضمان الاجتماعي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur följs planen upp? Träffas vi regelbundet?",
+   "ar": "كيف تخطط للمتابعة؟ هل نلتقي بانتظام؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi har uppföljningssamtal var tredje månad och justerar planen efter dina framsteg i svenska och praktik.",
+   "ar": "نقوم بمتابعة المقابلات كل ثلاثة أشهر ونقوم بتعديل الخطة بناءً على تقدم اللغة السويدية والتدريب الداخلي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer efter två år om jag ännu inte har arbete?",
+   "ar": "ماذا يحدث إذا لم يكن لدي وظيفة بعد عامين؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då kan du fortsätta i jobb- och utvecklingsgarantin eller andra insatser. Målet är att du ska vara redo för arbetsmarknaden.",
+   "ar": "وفي ذلك الوقت، يمكنك الاستمرار في المشاركة في ضمانات التوظيف والتنمية أو غيرها من التدابير. الهدف هو إعدادك لدخول سوق العمل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag skriver under planen i dag och börjar SFI nästa måndag.",
+   "ar": "لقد وقعت على الخطة اليوم لبدء SFI يوم الاثنين المقبل."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till Arbetsförmedlingen. Vi ska upprätta din etableringsplan för de kommande två åren.",
+   "answer_start": 15.58,
+   "answer_lang": "ar",
+   "answer_text": "مرحبا بكم في مكتب التوظيف. سوف نقوم بتطوير خطة التكامل الخاصة بك على مدى العامين المقبلين.",
+   "end": 24.85
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 26.35,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يتضمن برنامج التكامل؟ أريد أن أتعلم اللغة السويدية وأن أجد عملاً في أسرع وقت ممكن.",
+   "answer_start": 41.64,
+   "answer_lang": "sv",
+   "answer_text": "Vad innehåller etableringsprogrammet? Jag vill lära mig svenska och hitta arbete snabbt.",
+   "end": 49.56
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 51.06,
+   "orig_lang": "sv",
+   "orig_text": "Planen innehåller SFI, samhällsorientering och arbetsförberedande insatser som praktik eller validering av din utbildning.",
+   "answer_start": 68.54,
+   "answer_lang": "ar",
+   "answer_text": "تشمل البرامج اللغة السويدية للمهاجرين (SFI) ودورات التكامل الاجتماعي وإجراءات الإعداد للعمل مثل التدريب الداخلي أو التحقق من المؤهلات.",
+   "end": 81.28
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 82.78,
+   "orig_lang": "ar",
+   "orig_text": "لقد كنت مدرسًا في وطني الأم لمدة ثماني سنوات. هل يمكنني أن أكون مدرسًا هنا؟",
+   "answer_start": 96.8,
+   "answer_lang": "sv",
+   "answer_text": "Jag har arbetat som lärare i hemlandet i åtta år. Kan jag arbeta som lärare här?",
+   "end": 105.13
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 106.63,
+   "orig_lang": "sv",
+   "orig_text": "Din utbildning ska bedömas av Universitets- och högskolerådet. Under tiden kan du göra praktik på en skola och läsa svenska.",
+   "answer_start": 125.69,
+   "answer_lang": "ar",
+   "answer_text": "يتم تقييم مؤهلاتك الأكاديمية من قبل لجنة الجامعة والتعليم العالي. خلال هذه الفترة، يمكنك إجراء تدريب في المدرسة وتعلم اللغة السويدية.",
+   "end": 138.92
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 140.42,
+   "orig_lang": "ar",
+   "orig_text": "ما مقدار بدل الاندماج الذي سأحصل عليه خلال البرنامج؟",
+   "answer_start": 149.62,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket etableringsersättning får jag under programmet?",
+   "end": 154.21
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 155.71,
+   "orig_lang": "sv",
+   "orig_text": "Etableringsersättningen är trehundraåtta kronor per dag, fem dagar i veckan, om du deltar på heltid enligt planen.",
+   "answer_start": 171.86,
+   "answer_lang": "ar",
+   "answer_text": "إذا تم التخطيط للمشاركة بدوام كامل، فإن بدل الاندماج هو ثلاثمائة وثمانية كرونة سويدية في اليوم، خمسة أيام في الأسبوع.",
+   "end": 183.17
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 184.67,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يحدث إذا مرضت أو اضطررت للبقاء في المنزل لرعاية طفل مريض؟",
+   "answer_start": 194.86,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag blir sjuk eller måste vara hemma med sjukt barn?",
+   "end": 199.69
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 201.19,
+   "orig_lang": "sv",
+   "orig_text": "Anmäl frånvaro till Arbetsförmedlingen och Försäkringskassan. Ersättningen kan minskas vid ogiltig frånvaro.",
+   "answer_start": 218.7,
+   "answer_lang": "ar",
+   "answer_text": "الإبلاغ عن الغياب إلى إدارة العمل والضمان الاجتماعي. قد يتم تخفيض فوائد الغياب بدون عذر.",
+   "end": 227.68
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 229.18,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني العمل بدوام جزئي أثناء المشاركة في البرنامج؟",
+   "answer_start": 238.38,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag arbeta deltid samtidigt som jag deltar i programmet?",
+   "end": 243.45
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 244.95,
+   "orig_lang": "sv",
+   "orig_text": "Ja, arbete uppmuntras. Inkomsten kan påverka ersättningen, så anmäl anställningen till oss och Försäkringskassan.",
+   "answer_start": 263.54,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يتم تشجيع العمل. قد يؤثر الدخل على البدلات، يرجى الإعلان عن التوظيف لنا ولإدارة الضمان الاجتماعي.",
+   "end": 273.95
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 275.45,
+   "orig_lang": "ar",
+   "orig_text": "كيف تخطط للمتابعة؟ هل نلتقي بانتظام؟",
+   "answer_start": 284.61,
+   "answer_lang": "sv",
+   "answer_text": "Hur följs planen upp? Träffas vi regelbundet?",
+   "end": 290.76
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 292.26,
+   "orig_lang": "sv",
+   "orig_text": "Vi har uppföljningssamtal var tredje månad och justerar planen efter dina framsteg i svenska och praktik.",
+   "answer_start": 306.87,
+   "answer_lang": "ar",
+   "answer_text": "نقوم بمتابعة المقابلات كل ثلاثة أشهر ونقوم بتعديل الخطة بناءً على تقدم اللغة السويدية والتدريب الداخلي.",
+   "end": 316.83
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 318.33,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يحدث إذا لم يكن لدي وظيفة بعد عامين؟",
+   "answer_start": 325.85,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer efter två år om jag ännu inte har arbete?",
+   "end": 330.49
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 331.99,
+   "orig_lang": "sv",
+   "orig_text": "Då kan du fortsätta i jobb- och utvecklingsgarantin eller andra insatser. Målet är att du ska vara redo för arbetsmarknaden.",
+   "answer_start": 350.39,
+   "answer_lang": "ar",
+   "answer_text": "وفي ذلك الوقت، يمكنك الاستمرار في المشاركة في ضمانات التوظيف والتنمية أو غيرها من التدابير. الهدف هو إعدادك لدخول سوق العمل.",
+   "end": 362.41
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 363.91,
+   "orig_lang": "ar",
+   "orig_text": "لقد وقعت على الخطة اليوم لبدء SFI يوم الاثنين المقبل.",
+   "answer_start": 373.67,
+   "answer_lang": "sv",
+   "answer_text": "Jag skriver under planen i dag och börjar SFI nästa måndag.",
+   "end": 379.08
+  }
+ ],
+ "duration": 381.31
+}

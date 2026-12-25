@@ -1,0 +1,308 @@
+{
+ "title": "永久居留 (Permanent uppehållstillstånd)",
+ "lang": "ar",
+ "stem": "tolk-mig-tillstand-04-permanent-uppehall",
+ "domain": "migration",
+ "group": "migration",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har haft tidsbegränsat uppehållstillstånd i tre år och ansöker nu om permanent uppehållstillstånd, PUT.",
+   "ar": "لقد حصلت على تصريح إقامة مؤقتة لمدة ثلاث سنوات وتتقدم الآن بطلب للحصول على تصريح إقامة دائمة (PUT)."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad är fördelen med permanent jämfört med att förlänga varje gång?",
+   "ar": "ما هي فوائد الدوام مقارنة بكل امتداد؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "PUT gäller utan tidsbegränsning så länge du bor i Sverige. Du behöver inte ansöka om förlängning, men UT-kortet förnyas vart femte år.",
+   "ar": "إن اختبار PUT صالح إلى أجل غير مسمى طالما أنك تعيش في السويد. ليست هناك حاجة لتقديم طلب للحصول على تمديد، ولكن يتم تجديد بطاقة UT كل خمس سنوات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vilka krav ställs på mig för att få permanent tillstånd?",
+   "ar": "ما هي المتطلبات بالنسبة لي للحصول على ترخيص دائم؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du ska kunna försörja dig genom arbete eller eget företag, ha levt skötsamt och ha haft tillstånd i minst tre år.",
+   "ar": "يجب أن تكون قادرًا على إعالة نفسك من خلال العمل أو العمل الحر، وأن تكون حسن السلوك وأن تكون حاصلاً على ترخيص لمدة ثلاث سنوات على الأقل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag arbetar heltid på ett lager sedan två år. Räknas det som försörjning?",
+   "ar": "لقد عملت بدوام كامل في أحد المستودعات لمدة عامين. فهل يعتبر هذا قرباناً؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, en varaktig anställning med tillräcklig lön uppfyller försörjningskravet. Vi kontrollerar anställningsform och inkomst.",
+   "ar": "نعم، العمل الدائم ذو الدخل الكافي يلبي متطلبات الدعم. نحن نتحقق من نماذج التوظيف والدخل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad menas med att ha levt skötsamt? Jag har en parkeringsbot från förra året.",
+   "ar": "ماذا يعني أن تكون حسن التصرف؟ كان لدي تذكرة وقوف السيارات في العام الماضي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Parkeringsböter påverkar normalt inte. Det handlar om brottslighet och misskötsel, till exempel våldsbrott eller upprepade brott.",
+   "ar": "تذاكر وقوف السيارات عادة لا يهم. يشير إلى الجريمة والسلوك السيئ، مثل الجرائم العنيفة أو تكرار الإجرام."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag får PUT, kan jag resa fritt och bo utomlands ett tag?",
+   "ar": "إذا حصلت على PUT، هل يمكنني السفر بحرية والعيش في الخارج لفترة من الوقت؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan resa, men om du bor utomlands mer än ett år kan tillståndet återkallas. Anmäl längre utlandsvistelse till Migrationsverket.",
+   "ar": "يمكنك السفر، ولكن قد يتم إلغاء إذنك إذا كنت تعيش في الخارج لأكثر من عام. يرجى إبلاغ مكتب الهجرة إذا كنت تنوي السفر إلى الخارج لفترة طويلة من الزمن."
+  },
+  {
+   "speaker": "client",
+   "sv": "Är PUT samma sak som medborgarskap? Får jag rösta i riksdagsvalet?",
+   "ar": "هل PUT هو نفس المواطنة؟ هل يمكنني التصويت في الانتخابات البرلمانية؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, PUT ger inte rösträtt till riksdagen och inget svenskt pass. Medborgarskap ansöker du om separat efter längre hemvist.",
+   "ar": "لا، لا يمنح حزب PUT البرلمان حقوق التصويت، كما أنه لا يملك جواز سفر سويديًا. يجب تقديم طلب الحصول على الجنسية بشكل منفصل بعد الإقامة لفترة أطول."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag inte uppfyller försörjningskravet ännu?",
+   "ar": "ماذا يحدث إذا لم أتمكن من تلبية متطلبات الدعم؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då kan du få förlängt tidsbegränsat tillstånd i stället och ansöka om PUT senare när inkomsten är tillräcklig.",
+   "ar": "وبهذه الطريقة يمكنك الحصول على تصريح مؤقت ممتد ومن ثم التقدم بطلب للحصول على PUT عندما يكون دخلك كافيًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag bifogar anställningsbevis, lönespecifikationer och hyreskontrakt. När får jag besked?",
+   "ar": "لقد أرفقت إثبات التوظيف، وقسائم الدفع، وعقد الإيجار. متى سيتم إخطارك؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Handläggningstiden är ofta flera månader. Under tiden gäller ditt nuvarande tillstånd om du ansökt i tid.",
+   "ar": "وقت المعالجة عادة عدة أشهر. خلال هذه الفترة، إذا تم تقديم طلب للحصول عليه في الوقت المناسب، فسيظل الترخيص الحالي ساريًا."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har haft tidsbegränsat uppehållstillstånd i tre år och ansöker nu om permanent uppehållstillstånd, PUT.",
+   "answer_start": 14.84,
+   "answer_lang": "ar",
+   "answer_text": "لقد حصلت على تصريح إقامة مؤقتة لمدة ثلاث سنوات وتتقدم الآن بطلب للحصول على تصريح إقامة دائمة (PUT).",
+   "end": 25.64
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 27.14,
+   "orig_lang": "ar",
+   "orig_text": "ما هي فوائد الدوام مقارنة بكل امتداد؟",
+   "answer_start": 34.33,
+   "answer_lang": "sv",
+   "answer_text": "Vad är fördelen med permanent jämfört med att förlänga varje gång?",
+   "end": 39.5
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 41.0,
+   "orig_lang": "sv",
+   "orig_text": "PUT gäller utan tidsbegränsning så länge du bor i Sverige. Du behöver inte ansöka om förlängning, men UT-kortet förnyas vart femte år.",
+   "answer_start": 61.83,
+   "answer_lang": "ar",
+   "answer_text": "إن اختبار PUT صالح إلى أجل غير مسمى طالما أنك تعيش في السويد. ليست هناك حاجة لتقديم طلب للحصول على تمديد، ولكن يتم تجديد بطاقة UT كل خمس سنوات.",
+   "end": 76.85
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 78.35,
+   "orig_lang": "ar",
+   "orig_text": "ما هي المتطلبات بالنسبة لي للحصول على ترخيص دائم؟",
+   "answer_start": 86.9,
+   "answer_lang": "sv",
+   "answer_text": "Vilka krav ställs på mig för att få permanent tillstånd?",
+   "end": 91.6
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 93.1,
+   "orig_lang": "sv",
+   "orig_text": "Du ska kunna försörja dig genom arbete eller eget företag, ha levt skötsamt och ha haft tillstånd i minst tre år.",
+   "answer_start": 108.76,
+   "answer_lang": "ar",
+   "answer_text": "يجب أن تكون قادرًا على إعالة نفسك من خلال العمل أو العمل الحر، وأن تكون حسن السلوك وأن تكون حاصلاً على ترخيص لمدة ثلاث سنوات على الأقل.",
+   "end": 121.14
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 122.64,
+   "orig_lang": "ar",
+   "orig_text": "لقد عملت بدوام كامل في أحد المستودعات لمدة عامين. فهل يعتبر هذا قرباناً؟",
+   "answer_start": 136.66,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetar heltid på ett lager sedan två år. Räknas det som försörjning?",
+   "end": 144.03
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 145.53,
+   "orig_lang": "sv",
+   "orig_text": "Ja, en varaktig anställning med tillräcklig lön uppfyller försörjningskravet. Vi kontrollerar anställningsform och inkomst.",
+   "answer_start": 165.01,
+   "answer_lang": "ar",
+   "answer_text": "نعم، العمل الدائم ذو الدخل الكافي يلبي متطلبات الدعم. نحن نتحقق من نماذج التوظيف والدخل.",
+   "end": 174.59
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 176.09,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يعني أن تكون حسن التصرف؟ كان لدي تذكرة وقوف السيارات في العام الماضي.",
+   "answer_start": 189.36,
+   "answer_lang": "sv",
+   "answer_text": "Vad menas med att ha levt skötsamt? Jag har en parkeringsbot från förra året.",
+   "end": 196.79
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 198.29,
+   "orig_lang": "sv",
+   "orig_text": "Parkeringsböter påverkar normalt inte. Det handlar om brottslighet och misskötsel, till exempel våldsbrott eller upprepade brott.",
+   "answer_start": 217.68,
+   "answer_lang": "ar",
+   "answer_text": "تذاكر وقوف السيارات عادة لا يهم. يشير إلى الجريمة والسلوك السيئ، مثل الجرائم العنيفة أو تكرار الإجرام.",
+   "end": 228.05
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 229.55,
+   "orig_lang": "ar",
+   "orig_text": "إذا حصلت على PUT، هل يمكنني السفر بحرية والعيش في الخارج لفترة من الوقت؟",
+   "answer_start": 241.61,
+   "answer_lang": "sv",
+   "answer_text": "Om jag får PUT, kan jag resa fritt och bo utomlands ett tag?",
+   "end": 247.33
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 248.83,
+   "orig_lang": "sv",
+   "orig_text": "Du kan resa, men om du bor utomlands mer än ett år kan tillståndet återkallas. Anmäl längre utlandsvistelse till Migrationsverket.",
+   "answer_start": 269.99,
+   "answer_lang": "ar",
+   "answer_text": "يمكنك السفر، ولكن قد يتم إلغاء إذنك إذا كنت تعيش في الخارج لأكثر من عام. يرجى إبلاغ مكتب الهجرة إذا كنت تنوي السفر إلى الخارج لفترة طويلة من الزمن.",
+   "end": 284.46
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 285.96,
+   "orig_lang": "ar",
+   "orig_text": "هل PUT هو نفس المواطنة؟ هل يمكنني التصويت في الانتخابات البرلمانية؟",
+   "answer_start": 297.88,
+   "answer_lang": "sv",
+   "answer_text": "Är PUT samma sak som medborgarskap? Får jag rösta i riksdagsvalet?",
+   "end": 305.63
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 307.13,
+   "orig_lang": "sv",
+   "orig_text": "Nej, PUT ger inte rösträtt till riksdagen och inget svenskt pass. Medborgarskap ansöker du om separat efter längre hemvist.",
+   "answer_start": 327.32,
+   "answer_lang": "ar",
+   "answer_text": "لا، لا يمنح حزب PUT البرلمان حقوق التصويت، كما أنه لا يملك جواز سفر سويديًا. يجب تقديم طلب الحصول على الجنسية بشكل منفصل بعد الإقامة لفترة أطول.",
+   "end": 342.44
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 343.94,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يحدث إذا لم أتمكن من تلبية متطلبات الدعم؟",
+   "answer_start": 352.35,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag inte uppfyller försörjningskravet ännu?",
+   "end": 357.01
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 358.51,
+   "orig_lang": "sv",
+   "orig_text": "Då kan du få förlängt tidsbegränsat tillstånd i stället och ansöka om PUT senare när inkomsten är tillräcklig.",
+   "answer_start": 374.06,
+   "answer_lang": "ar",
+   "answer_text": "وبهذه الطريقة يمكنك الحصول على تصريح مؤقت ممتد ومن ثم التقدم بطلب للحصول على PUT عندما يكون دخلك كافيًا.",
+   "end": 384.76
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 386.26,
+   "orig_lang": "ar",
+   "orig_text": "لقد أرفقت إثبات التوظيف، وقسائم الدفع، وعقد الإيجار. متى سيتم إخطارك؟",
+   "answer_start": 401.03,
+   "answer_lang": "sv",
+   "answer_text": "Jag bifogar anställningsbevis, lönespecifikationer och hyreskontrakt. När får jag besked?",
+   "end": 409.96
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 411.46,
+   "orig_lang": "sv",
+   "orig_text": "Handläggningstiden är ofta flera månader. Under tiden gäller ditt nuvarande tillstånd om du ansökt i tid.",
+   "answer_start": 428.04,
+   "answer_lang": "ar",
+   "answer_text": "وقت المعالجة عادة عدة أشهر. خلال هذه الفترة، إذا تم تقديم طلب للحصول عليه في الوقت المناسب، فسيظل الترخيص الحالي ساريًا.",
+   "end": 440.64
+  }
+ ],
+ "duration": 442.92
+}

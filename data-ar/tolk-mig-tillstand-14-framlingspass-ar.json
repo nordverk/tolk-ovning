@@ -1,0 +1,291 @@
+{
+ "title": "外国人护照 (Främlingspass)",
+ "lang": "ar",
+ "stem": "tolk-mig-tillstand-14-framlingspass",
+ "domain": "migration",
+ "group": "migration",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har uppehållstillstånd men kan inte få pass från ditt hemland. Då kan främlingspass bli aktuellt.",
+   "ar": "لديك تصريح إقامة ولكن لا يمكنك الحصول على جواز سفر لبلدك الأصلي. قد يكون جواز سفر هذا الأجنبي قابلاً للتطبيق."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ambassaden vägrar utfärda pass eftersom jag inte gjort militärtjänst. Jag behöver resa för mitt arbete.",
+   "ar": "رفضت السفارة إصدار جواز سفر لأنني لم أكمل الخدمة العسكرية. أحتاج للسفر للعمل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Främlingspass utfärdas bara om det finns särskilda skäl och du inte kan få hemlandspass trots försök.",
+   "ar": "لا يتم إصدار جوازات السفر الأجنبية إلا في حالة وجود أسباب خاصة وعدم قدرتك على الحصول على جواز سفر لبلدك الأصلي رغم المحاولة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vilka bevis ska jag visa på att ambassaden sagt nej?",
+   "ar": "ما هي الأدلة التي يجب علي إظهارها لإثبات رفض السفارة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Skriftligt avslag från ambassaden eller dokumentation av dina försök, till exempel brev och besöksanteckningar.",
+   "ar": "رفض كتابي من السفارة أو سجلات محاولاتك مثل الرسائل وسجلات الزيارة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag resa till hemlandet med främlingspass?",
+   "ar": "هل يمكنني استخدام جواز سفر أجنبي للعودة إلى بلدي الأصلي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Främlingspasset kan begränsas så att det inte gäller för hemlandet. Det framgår av passets giltighetsområde.",
+   "ar": "قد يكون لجوازات السفر الأجنبية قيود لا تنطبق على البلد الأصلي. وهذا ما ورد في صلاحية جواز السفر."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur länge gäller främlingspasset och vad kostar det?",
+   "ar": "ما هي مدة صلاحية جواز السفر الأجنبي وكم تكلفته؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Normalt tre år och avgiften är sjuhundrafemtio kronor. Giltigheten kan kopplas till uppehållstillståndet.",
+   "ar": "عادة ثلاث سنوات، الرسوم سبعمائة وخمسون كرونة. يمكن ربط فترة الصلاحية بتصريح الإقامة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Accepterar andra länder främlingspass för visum?",
+   "ar": "هل تقبل الدول الأخرى جوازات السفر الأجنبية لطلب التأشيرة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Många gör det, men reglerna varierar. Vissa länder kräver visum även om svenska medborgare är visumfria.",
+   "ar": "تقبله العديد من الدول، لكن اللوائح تختلف. تتطلب بعض الدول تأشيرة على الرغم من إعفاء المواطنين السويديين من متطلبات التأشيرة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag senare får hemlandspass, vad händer med främlingspasset?",
+   "ar": "ماذا يحدث لجواز سفر الأجنبي إذا حصلت لاحقًا على جواز سفر من بلدي الأصلي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då ska främlingspasset lämnas tillbaka till Migrationsverket. Du får inte ha båda samtidigt.",
+   "ar": "وينبغي بعد ذلك إعادة جواز سفر الأجنبي إلى مكتب الهجرة. لا يمكنك الاحتفاظ بهما في نفس الوقت."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag bifogar ambassadens avslag och intyg från arbetsgivaren om tjänsteresorna.",
+   "ar": "لقد أرفقت خطاب رفض السفارة وشهادة صاحب العمل بخصوص رحلة العمل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra. Handläggningen tar några veckor. Boka inga resor förrän passet är utfärdat.",
+   "ar": "جيد. تستغرق المعالجة عدة أسابيع. لا تحجز رحلة قبل إصدار جواز سفرك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Då väntar jag med att boka tjänsteresan och meddelar min chef om handläggningstiden.",
+   "ar": "ثم أؤجل حجز رحلة العمل وأبلغ المدير بوقت المعالجة."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har uppehållstillstånd men kan inte få pass från ditt hemland. Då kan främlingspass bli aktuellt.",
+   "answer_start": 15.73,
+   "answer_lang": "ar",
+   "answer_text": "لديك تصريح إقامة ولكن لا يمكنك الحصول على جواز سفر لبلدك الأصلي. قد يكون جواز سفر هذا الأجنبي قابلاً للتطبيق.",
+   "end": 27.01
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 28.51,
+   "orig_lang": "ar",
+   "orig_text": "رفضت السفارة إصدار جواز سفر لأنني لم أكمل الخدمة العسكرية. أحتاج للسفر للعمل.",
+   "answer_start": 43.42,
+   "answer_lang": "sv",
+   "answer_text": "Ambassaden vägrar utfärda pass eftersom jag inte gjort militärtjänst. Jag behöver resa för mitt arbete.",
+   "end": 52.19
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 53.69,
+   "orig_lang": "sv",
+   "orig_text": "Främlingspass utfärdas bara om det finns särskilda skäl och du inte kan få hemlandspass trots försök.",
+   "answer_start": 67.36,
+   "answer_lang": "ar",
+   "answer_text": "لا يتم إصدار جوازات السفر الأجنبية إلا في حالة وجود أسباب خاصة وعدم قدرتك على الحصول على جواز سفر لبلدك الأصلي رغم المحاولة.",
+   "end": 79.19
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 80.69,
+   "orig_lang": "ar",
+   "orig_text": "ما هي الأدلة التي يجب علي إظهارها لإثبات رفض السفارة؟",
+   "answer_start": 89.85,
+   "answer_lang": "sv",
+   "answer_text": "Vilka bevis ska jag visa på att ambassaden sagt nej?",
+   "end": 94.61
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 96.11,
+   "orig_lang": "sv",
+   "orig_text": "Skriftligt avslag från ambassaden eller dokumentation av dina försök, till exempel brev och besöksanteckningar.",
+   "answer_start": 111.75,
+   "answer_lang": "ar",
+   "answer_text": "رفض كتابي من السفارة أو سجلات محاولاتك مثل الرسائل وسجلات الزيارة.",
+   "end": 118.56
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 120.06,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني استخدام جواز سفر أجنبي للعودة إلى بلدي الأصلي؟",
+   "answer_start": 129.26,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag resa till hemlandet med främlingspass?",
+   "end": 133.22
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 134.72,
+   "orig_lang": "sv",
+   "orig_text": "Främlingspasset kan begränsas så att det inte gäller för hemlandet. Det framgår av passets giltighetsområde.",
+   "answer_start": 151.73,
+   "answer_lang": "ar",
+   "answer_text": "قد يكون لجوازات السفر الأجنبية قيود لا تنطبق على البلد الأصلي. وهذا ما ورد في صلاحية جواز السفر.",
+   "end": 161.66
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 163.16,
+   "orig_lang": "ar",
+   "orig_text": "ما هي مدة صلاحية جواز السفر الأجنبي وكم تكلفته؟",
+   "answer_start": 172.13,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge gäller främlingspasset och vad kostar det?",
+   "end": 176.31
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 177.81,
+   "orig_lang": "sv",
+   "orig_text": "Normalt tre år och avgiften är sjuhundrafemtio kronor. Giltigheten kan kopplas till uppehållstillståndet.",
+   "answer_start": 195.09,
+   "answer_lang": "ar",
+   "answer_text": "عادة ثلاث سنوات، الرسوم سبعمائة وخمسون كرونة. يمكن ربط فترة الصلاحية بتصريح الإقامة.",
+   "end": 204.96
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 206.46,
+   "orig_lang": "ar",
+   "orig_text": "هل تقبل الدول الأخرى جوازات السفر الأجنبية لطلب التأشيرة؟",
+   "answer_start": 216.08,
+   "answer_lang": "sv",
+   "answer_text": "Accepterar andra länder främlingspass för visum?",
+   "end": 220.89
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 222.39,
+   "orig_lang": "sv",
+   "orig_text": "Många gör det, men reglerna varierar. Vissa länder kräver visum även om svenska medborgare är visumfria.",
+   "answer_start": 240.47,
+   "answer_lang": "ar",
+   "answer_text": "تقبله العديد من الدول، لكن اللوائح تختلف. تتطلب بعض الدول تأشيرة على الرغم من إعفاء المواطنين السويديين من متطلبات التأشيرة.",
+   "end": 252.88
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 254.38,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يحدث لجواز سفر الأجنبي إذا حصلت لاحقًا على جواز سفر من بلدي الأصلي؟",
+   "answer_start": 266.39,
+   "answer_lang": "sv",
+   "answer_text": "Om jag senare får hemlandspass, vad händer med främlingspasset?",
+   "end": 271.84
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 273.34,
+   "orig_lang": "sv",
+   "orig_text": "Då ska främlingspasset lämnas tillbaka till Migrationsverket. Du får inte ha båda samtidigt.",
+   "answer_start": 289.5,
+   "answer_lang": "ar",
+   "answer_text": "وينبغي بعد ذلك إعادة جواز سفر الأجنبي إلى مكتب الهجرة. لا يمكنك الاحتفاظ بهما في نفس الوقت.",
+   "end": 298.96
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 300.46,
+   "orig_lang": "ar",
+   "orig_text": "لقد أرفقت خطاب رفض السفارة وشهادة صاحب العمل بخصوص رحلة العمل.",
+   "answer_start": 311.21,
+   "answer_lang": "sv",
+   "answer_text": "Jag bifogar ambassadens avslag och intyg från arbetsgivaren om tjänsteresorna.",
+   "end": 318.05
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 319.55,
+   "orig_lang": "sv",
+   "orig_text": "Bra. Handläggningen tar några veckor. Boka inga resor förrän passet är utfärdat.",
+   "answer_start": 336.42,
+   "answer_lang": "ar",
+   "answer_text": "جيد. تستغرق المعالجة عدة أسابيع. لا تحجز رحلة قبل إصدار جواز سفرك.",
+   "end": 345.59
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 347.09,
+   "orig_lang": "ar",
+   "orig_text": "ثم أؤجل حجز رحلة العمل وأبلغ المدير بوقت المعالجة.",
+   "answer_start": 356.25,
+   "answer_lang": "sv",
+   "answer_text": "Då väntar jag med att boka tjänsteresan och meddelar min chef om handläggningstiden.",
+   "end": 362.35
+  }
+ ],
+ "duration": 364.57
+}

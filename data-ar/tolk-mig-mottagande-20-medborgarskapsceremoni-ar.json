@@ -1,0 +1,291 @@
+{
+ "title": "公民仪式 (Medborgarskapsceremoni)",
+ "lang": "ar",
+ "stem": "tolk-mig-mottagande-20-medborgarskapsceremoni",
+ "domain": "migration",
+ "group": "migration",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Grattis till det svenska medborgarskapet! Kommunen bjuder in dig till medborgarskapsceremonin på nationaldagen.",
+   "ar": "تهانينا على حصولك على الجنسية السويدية! تدعوك المدينة للمشاركة في احتفال مدني في الرابع من يوليو."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack! Jag har väntat i många år på den här dagen. Vad händer på ceremonin?",
+   "ar": "شكرًا! لقد كنت أنتظر هذا اليوم لسنوات عديدة. ماذا يوجد في الحفل؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kommunalrådet håller tal, ni får ett minnesbevis och vi sjunger nationalsången tillsammans. Anhöriga är välkomna.",
+   "ar": "ألقى أعضاء مجلس المدينة كلمات، وحصلتم على شهادات تذكارية، وغنينا النشيد الوطني معًا. الأقارب مدعوون للحضور."
+  },
+  {
+   "speaker": "client",
+   "sv": "Är ceremonin obligatorisk för att medborgarskapet ska gälla?",
+   "ar": "هل الحفل ضروري لتكون الجنسية صالحة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, medborgarskapet gäller från Migrationsverkets beslut. Ceremonin är en högtidlig välkomst till det svenska samhället.",
+   "ar": "لا، المواطنة فعالة بقرار من دائرة الهجرة. يعد الحفل بمثابة ترحيب كبير في المجتمع السويدي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad kan jag göra nu som medborgare som jag inte kunde förut?",
+   "ar": "كمواطن، هل يمكنني الآن أن أفعل أشياء لم أتمكن من فعلها من قبل؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du får rösta i riksdagsvalet, ansöka om svenskt pass och kan inte utvisas ur Sverige.",
+   "ar": "يمكنك التصويت في الانتخابات البرلمانية، والتقدم بطلب للحصول على جواز سفر سويدي، ولا يمكن ترحيلك من السويد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Behåller jag mitt gamla medborgarskap också?",
+   "ar": "هل أحتفظ أيضاً بجنسيتي الأصلية؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Sverige tillåter dubbelt medborgarskap. Kontrollera ditt andra lands regler om du reser dit.",
+   "ar": "السويد تسمح بالجنسية المزدوجة. إذا كنت مسافرًا إلى بلد آخر، فتحقق من لوائحه."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mina barn blev också medborgare. Får de vara med på ceremonin?",
+   "ar": "يصبح الأطفال أيضًا مواطنين. هل يمكنهم حضور الحفل؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, hela familjen är inbjuden. Barnen får också minnesbevis och det serveras fika efteråt.",
+   "ar": "نعم، جميع أفراد الأسرة مدعوون. كما تم توزيع شهادات تذكارية على الأطفال وتقديم المرطبات بعد ذلك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill ansöka om pass direkt. Var gör jag det?",
+   "ar": "أريد التقدم بطلب للحصول على جواز سفر على الفور. أين تفعل ذلك؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hos polisen. Ta med Migrationsverkets beslut och legitimation, så utfärdas passet inom några veckor.",
+   "ar": "في مركز الشرطة. قم بإحضار قرار الهجرة وبطاقة الهوية، وسيتم إصدار جواز السفر الخاص بك في غضون أسابيع قليلة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det känns stort att äntligen vara svensk medborgare efter alla år av väntan och studier.",
+   "ar": "إنه شعور عظيم أن تصبح أخيرًا مواطنًا سويديًا بعد سنوات من الانتظار والدراسة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi är glada att välkomna dig. Anmäl dig till ceremonin senast nästa vecka så vi vet hur många som kommer.",
+   "ar": "يسعدنا أن نرحب بكم. سجل لحضور الحفل قبل الأسبوع المقبل حتى تعرف عدد الأشخاص الذين سيحضرون هناك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag anmäler hela familjen i dag och ser fram emot nationaldagen.",
+   "ar": "لقد قمت بالتسجيل مع عائلتي بأكملها اليوم تحسبا لليوم الوطني."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Grattis till det svenska medborgarskapet! Kommunen bjuder in dig till medborgarskapsceremonin på nationaldagen.",
+   "answer_start": 16.94,
+   "answer_lang": "ar",
+   "answer_text": "تهانينا على حصولك على الجنسية السويدية! تدعوك المدينة للمشاركة في احتفال مدني في الرابع من يوليو.",
+   "end": 26.54
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 28.04,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا! لقد كنت أنتظر هذا اليوم لسنوات عديدة. ماذا يوجد في الحفل؟",
+   "answer_start": 43.42,
+   "answer_lang": "sv",
+   "answer_text": "Tack! Jag har väntat i många år på den här dagen. Vad händer på ceremonin?",
+   "end": 51.63
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 53.13,
+   "orig_lang": "sv",
+   "orig_text": "Kommunalrådet håller tal, ni får ett minnesbevis och vi sjunger nationalsången tillsammans. Anhöriga är välkomna.",
+   "answer_start": 71.3,
+   "answer_lang": "ar",
+   "answer_text": "ألقى أعضاء مجلس المدينة كلمات، وحصلتم على شهادات تذكارية، وغنينا النشيد الوطني معًا. الأقارب مدعوون للحضور.",
+   "end": 83.45
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 84.95,
+   "orig_lang": "ar",
+   "orig_text": "هل الحفل ضروري لتكون الجنسية صالحة؟",
+   "answer_start": 92.09,
+   "answer_lang": "sv",
+   "answer_text": "Är ceremonin obligatorisk för att medborgarskapet ska gälla?",
+   "end": 97.28
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 98.78,
+   "orig_lang": "sv",
+   "orig_text": "Nej, medborgarskapet gäller från Migrationsverkets beslut. Ceremonin är en högtidlig välkomst till det svenska samhället.",
+   "answer_start": 118.89,
+   "answer_lang": "ar",
+   "answer_text": "لا، المواطنة فعالة بقرار من دائرة الهجرة. يعد الحفل بمثابة ترحيب كبير في المجتمع السويدي.",
+   "end": 128.92
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 130.42,
+   "orig_lang": "ar",
+   "orig_text": "كمواطن، هل يمكنني الآن أن أفعل أشياء لم أتمكن من فعلها من قبل؟",
+   "answer_start": 140.51,
+   "answer_lang": "sv",
+   "answer_text": "Vad kan jag göra nu som medborgare som jag inte kunde förut?",
+   "end": 145.15
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 146.65,
+   "orig_lang": "sv",
+   "orig_text": "Du får rösta i riksdagsvalet, ansöka om svenskt pass och kan inte utvisas ur Sverige.",
+   "answer_start": 159.9,
+   "answer_lang": "ar",
+   "answer_text": "يمكنك التصويت في الانتخابات البرلمانية، والتقدم بطلب للحصول على جواز سفر سويدي، ولا يمكن ترحيلك من السويد.",
+   "end": 170.39
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 171.89,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتفظ أيضاً بجنسيتي الأصلية؟",
+   "answer_start": 178.39,
+   "answer_lang": "sv",
+   "answer_text": "Behåller jag mitt gamla medborgarskap också?",
+   "end": 182.31
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 183.81,
+   "orig_lang": "sv",
+   "orig_text": "Sverige tillåter dubbelt medborgarskap. Kontrollera ditt andra lands regler om du reser dit.",
+   "answer_start": 199.21,
+   "answer_lang": "ar",
+   "answer_text": "السويد تسمح بالجنسية المزدوجة. إذا كنت مسافرًا إلى بلد آخر، فتحقق من لوائحه.",
+   "end": 208.28
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 209.78,
+   "orig_lang": "ar",
+   "orig_text": "يصبح الأطفال أيضًا مواطنين. هل يمكنهم حضور الحفل؟",
+   "answer_start": 220.67,
+   "answer_lang": "sv",
+   "answer_text": "Mina barn blev också medborgare. Får de vara med på ceremonin?",
+   "end": 227.3
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 228.8,
+   "orig_lang": "sv",
+   "orig_text": "Ja, hela familjen är inbjuden. Barnen får också minnesbevis och det serveras fika efteråt.",
+   "answer_start": 245.24,
+   "answer_lang": "ar",
+   "answer_text": "نعم، جميع أفراد الأسرة مدعوون. كما تم توزيع شهادات تذكارية على الأطفال وتقديم المرطبات بعد ذلك.",
+   "end": 255.92
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 257.42,
+   "orig_lang": "ar",
+   "orig_text": "أريد التقدم بطلب للحصول على جواز سفر على الفور. أين تفعل ذلك؟",
+   "answer_start": 270.04,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill ansöka om pass direkt. Var gör jag det?",
+   "end": 275.66
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 277.16,
+   "orig_lang": "sv",
+   "orig_text": "Hos polisen. Ta med Migrationsverkets beslut och legitimation, så utfärdas passet inom några veckor.",
+   "answer_start": 294.49,
+   "answer_lang": "ar",
+   "answer_text": "في مركز الشرطة. قم بإحضار قرار الهجرة وبطاقة الهوية، وسيتم إصدار جواز السفر الخاص بك في غضون أسابيع قليلة.",
+   "end": 305.46
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 306.96,
+   "orig_lang": "ar",
+   "orig_text": "إنه شعور عظيم أن تصبح أخيرًا مواطنًا سويديًا بعد سنوات من الانتظار والدراسة.",
+   "answer_start": 318.55,
+   "answer_lang": "sv",
+   "answer_text": "Det känns stort att äntligen vara svensk medborgare efter alla år av väntan och studier.",
+   "end": 325.2
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 326.7,
+   "orig_lang": "sv",
+   "orig_text": "Vi är glada att välkomna dig. Anmäl dig till ceremonin senast nästa vecka så vi vet hur många som kommer.",
+   "answer_start": 343.14,
+   "answer_lang": "ar",
+   "answer_text": "يسعدنا أن نرحب بكم. سجل لحضور الحفل قبل الأسبوع المقبل حتى تعرف عدد الأشخاص الذين سيحضرون هناك.",
+   "end": 353.29
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 354.79,
+   "orig_lang": "ar",
+   "orig_text": "لقد قمت بالتسجيل مع عائلتي بأكملها اليوم تحسبا لليوم الوطني.",
+   "answer_start": 364.88,
+   "answer_lang": "sv",
+   "answer_text": "Jag anmäler hela familjen i dag och ser fram emot nationaldagen.",
+   "end": 370.38
+  }
+ ],
+ "duration": 372.61
+}

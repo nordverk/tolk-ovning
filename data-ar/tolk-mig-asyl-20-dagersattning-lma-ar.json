@@ -1,0 +1,308 @@
+{
+ "title": "每日津贴与 LMA (Dagersättning enligt LMA)",
+ "lang": "ar",
+ "stem": "tolk-mig-asyl-20-dagersattning-lma",
+ "domain": "migration",
+ "group": "migration",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "I dag ska vi gå igenom din dagersättning. Du bor på anläggning där mat ingår, så ersättningen är lägre.",
+   "ar": "اليوم نقوم بفرز بدلك اليومي. أنت تعيش في سكن إعادة التوطين مع وجبات الطعام، وبالتالي فإن الراتب أقل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur mycket får jag per dag? Jag behöver köpa hygienartiklar och busskort.",
+   "ar": "كم أحصل على كل يوم؟ أحتاج لشراء منتجات النظافة وتذكرة الحافلة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "En ensamstående vuxen på anläggning med mat får tjugofyra kronor per dag. Utan mat på boendet är det sjuttioen kronor.",
+   "ar": "أربعة وعشرون كرونة يوميًا لشخص بالغ يعيش في سكن مع وجبات الطعام. الإقامة بدون وجبات واحد وسبعون كرونة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det är inte mycket. Får jag extra pengar till vinterkläder till mitt barn?",
+   "ar": "هذا ليس كثيرا. هل يمكنني الحصول على أموال إضافية لشراء ملابس أطفالي الشتوية؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan ansöka om särskilt bidrag för nödvändiga utgifter, till exempel vinterkläder, glasögon eller barnvagn. Beslutet prövas individuellt.",
+   "ar": "يمكنك التقدم بطلب للحصول على منح خاصة لتغطية النفقات الأساسية مثل الملابس الشتوية أو النظارات أو عربة الأطفال. تتم مراجعة القرارات على أساس كل حالة على حدة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur betalas pengarna ut? Jag har inget svenskt bankkonto.",
+   "ar": "كيف يتم توزيع الأموال؟ ليس لدي حساب بنكي سويدي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ersättningen sätts in på ditt LMA-kort, som fungerar som ett betalkort i affärer. Kontanter kan tas ut i vissa butiker.",
+   "ar": "يتم تحميل المخصصات على بطاقة LMA الخاصة بك، والتي يمكن استخدامها كبطاقة دفع في المتاجر. تقبل بعض المتاجر الدفع نقدًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har fått ett deltidsjobb på ett lager. Påverkar lönen dagersättningen?",
+   "ar": "حصلت على وظيفة بدوام جزئي في أحد المستودعات. هل يؤثر الراتب على البدل اليومي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, du ska anmäla inkomsten till Migrationsverket. Dagersättningen minskas eller upphör beroende på hur mycket du tjänar.",
+   "ar": "نعم، عليك أن تعلن عن دخلك للهجرة. اعتمادا على مقدار الدخل، يتم تخفيض البدل أو إيقافه."
+  },
+  {
+   "speaker": "client",
+   "sv": "Måste jag betala för läkarbesök och medicin som asylsökande?",
+   "ar": "كطالب لجوء، هل يجب علي دفع تكاليف العلاج الطبي والأدوية؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du betalar en låg patientavgift, femtio kronor för läkarbesök, och högst femtio kronor för receptbelagd medicin.",
+   "ar": "أنت تدفع رسومًا منخفضة للمريض، خمسون كرونة لزيارة الطبيب وما يصل إلى خمسين كرونة للوصفات الطبية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer med ersättningen om jag flyttar till egen lägenhet hos en vän?",
+   "ar": "ماذا يحدث لمخصصاتي إذا انتقلت إلى شقة أحد الأصدقاء؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då får du högre dagersättning eftersom mat inte ingår, men ingen ersättning för hyran. Meddela alltid adressändring.",
+   "ar": "وبهذه الطريقة يكون البدل أعلى لأنه لا يشمل الوجبات، ولكن لا يوجد دعم للإيجار. تأكد من إخطارنا بأي تغيير في العنوان."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min dotter fyller arton nästa månad. Ändras hennes ersättning då?",
+   "ar": "ستبلغ ابنتي الثامنة عشرة الشهر المقبل. فهل يتغير بدلها؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, hon räknas då som vuxen och får vuxenbelopp, men hon ska också anmäla sig som arbetssökande om hon kan arbeta.",
+   "ar": "نعم، ستحصل بعد ذلك على معدل البالغين، ولكن سيتعين عليها أيضًا التسجيل كباحثة عن عمل إذا كانت قادرة على العمل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, nu förstår jag systemet bättre. Var lämnar jag ansökan om särskilt bidrag?",
+   "ar": "شكرا، أنا أفهم النظام بشكل أفضل الآن. أين يجب أن أقدم طلب الدعم الخاص؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Lämna blanketten till mottagningsenheten här, med kvitton eller prisuppgifter. Beslut kommer inom några veckor.",
+   "ar": "أرسل النموذج إلى قسم الاستلام هنا مع معلومات الاستلام أو التسعير. سيتم اتخاذ القرار في غضون أسابيع."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I dag ska vi gå igenom din dagersättning. Du bor på anläggning där mat ingår, så ersättningen är lägre.",
+   "answer_start": 16.1,
+   "answer_lang": "ar",
+   "answer_text": "اليوم نقوم بفرز بدلك اليومي. أنت تعيش في سكن إعادة التوطين مع وجبات الطعام، وبالتالي فإن الراتب أقل.",
+   "end": 26.73
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 28.23,
+   "orig_lang": "ar",
+   "orig_text": "كم أحصل على كل يوم؟ أحتاج لشراء منتجات النظافة وتذكرة الحافلة.",
+   "answer_start": 40.85,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket får jag per dag? Jag behöver köpa hygienartiklar och busskort.",
+   "end": 47.64
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 49.14,
+   "orig_lang": "sv",
+   "orig_text": "En ensamstående vuxen på anläggning med mat får tjugofyra kronor per dag. Utan mat på boendet är det sjuttioen kronor.",
+   "answer_start": 67.32,
+   "answer_lang": "ar",
+   "answer_text": "أربعة وعشرون كرونة يوميًا لشخص بالغ يعيش في سكن مع وجبات الطعام. الإقامة بدون وجبات واحد وسبعون كرونة.",
+   "end": 78.77
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 80.27,
+   "orig_lang": "ar",
+   "orig_text": "هذا ليس كثيرا. هل يمكنني الحصول على أموال إضافية لشراء ملابس أطفالي الشتوية؟",
+   "answer_start": 93.97,
+   "answer_lang": "sv",
+   "answer_text": "Det är inte mycket. Får jag extra pengar till vinterkläder till mitt barn?",
+   "end": 100.4
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 101.9,
+   "orig_lang": "sv",
+   "orig_text": "Du kan ansöka om särskilt bidrag för nödvändiga utgifter, till exempel vinterkläder, glasögon eller barnvagn. Beslutet prövas individuellt.",
+   "answer_start": 124.11,
+   "answer_lang": "ar",
+   "answer_text": "يمكنك التقدم بطلب للحصول على منح خاصة لتغطية النفقات الأساسية مثل الملابس الشتوية أو النظارات أو عربة الأطفال. تتم مراجعة القرارات على أساس كل حالة على حدة.",
+   "end": 139.64
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 141.14,
+   "orig_lang": "ar",
+   "orig_text": "كيف يتم توزيع الأموال؟ ليس لدي حساب بنكي سويدي.",
+   "answer_start": 151.51,
+   "answer_lang": "sv",
+   "answer_text": "Hur betalas pengarna ut? Jag har inget svenskt bankkonto.",
+   "end": 158.04
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 159.54,
+   "orig_lang": "sv",
+   "orig_text": "Ersättningen sätts in på ditt LMA-kort, som fungerar som ett betalkort i affärer. Kontanter kan tas ut i vissa butiker.",
+   "answer_start": 178.32,
+   "answer_lang": "ar",
+   "answer_text": "يتم تحميل المخصصات على بطاقة LMA الخاصة بك، والتي يمكن استخدامها كبطاقة دفع في المتاجر. تقبل بعض المتاجر الدفع نقدًا.",
+   "end": 190.56
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 192.06,
+   "orig_lang": "ar",
+   "orig_text": "حصلت على وظيفة بدوام جزئي في أحد المستودعات. هل يؤثر الراتب على البدل اليومي؟",
+   "answer_start": 206.22,
+   "answer_lang": "sv",
+   "answer_text": "Jag har fått ett deltidsjobb på ett lager. Påverkar lönen dagersättningen?",
+   "end": 213.55
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 215.05,
+   "orig_lang": "sv",
+   "orig_text": "Ja, du ska anmäla inkomsten till Migrationsverket. Dagersättningen minskas eller upphör beroende på hur mycket du tjänar.",
+   "answer_start": 233.56,
+   "answer_lang": "ar",
+   "answer_text": "نعم، عليك أن تعلن عن دخلك للهجرة. اعتمادا على مقدار الدخل، يتم تخفيض البدل أو إيقافه.",
+   "end": 243.42
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 244.92,
+   "orig_lang": "ar",
+   "orig_text": "كطالب لجوء، هل يجب علي دفع تكاليف العلاج الطبي والأدوية؟",
+   "answer_start": 254.78,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag betala för läkarbesök och medicin som asylsökande?",
+   "end": 260.19
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 261.69,
+   "orig_lang": "sv",
+   "orig_text": "Du betalar en låg patientavgift, femtio kronor för läkarbesök, och högst femtio kronor för receptbelagd medicin.",
+   "answer_start": 278.26,
+   "answer_lang": "ar",
+   "answer_text": "أنت تدفع رسومًا منخفضة للمريض، خمسون كرونة لزيارة الطبيب وما يصل إلى خمسين كرونة للوصفات الطبية.",
+   "end": 288.1
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 289.6,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يحدث لمخصصاتي إذا انتقلت إلى شقة أحد الأصدقاء؟",
+   "answer_start": 298.66,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer med ersättningen om jag flyttar till egen lägenhet hos en vän?",
+   "end": 304.16
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 305.66,
+   "orig_lang": "sv",
+   "orig_text": "Då får du högre dagersättning eftersom mat inte ingår, men ingen ersättning för hyran. Meddela alltid adressändring.",
+   "answer_start": 324.44,
+   "answer_lang": "ar",
+   "answer_text": "وبهذه الطريقة يكون البدل أعلى لأنه لا يشمل الوجبات، ولكن لا يوجد دعم للإيجار. تأكد من إخطارنا بأي تغيير في العنوان.",
+   "end": 336.51
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 338.01,
+   "orig_lang": "ar",
+   "orig_text": "ستبلغ ابنتي الثامنة عشرة الشهر المقبل. فهل يتغير بدلها؟",
+   "answer_start": 349.97,
+   "answer_lang": "sv",
+   "answer_text": "Min dotter fyller arton nästa månad. Ändras hennes ersättning då?",
+   "end": 357.09
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 358.59,
+   "orig_lang": "sv",
+   "orig_text": "Ja, hon räknas då som vuxen och får vuxenbelopp, men hon ska också anmäla sig som arbetssökande om hon kan arbeta.",
+   "answer_start": 374.6,
+   "answer_lang": "ar",
+   "answer_text": "نعم، ستحصل بعد ذلك على معدل البالغين، ولكن سيتعين عليها أيضًا التسجيل كباحثة عن عمل إذا كانت قادرة على العمل.",
+   "end": 386.0
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 387.5,
+   "orig_lang": "ar",
+   "orig_text": "شكرا، أنا أفهم النظام بشكل أفضل الآن. أين يجب أن أقدم طلب الدعم الخاص؟",
+   "answer_start": 401.29,
+   "answer_lang": "sv",
+   "answer_text": "Tack, nu förstår jag systemet bättre. Var lämnar jag ansökan om särskilt bidrag?",
+   "end": 409.41
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 410.91,
+   "orig_lang": "sv",
+   "orig_text": "Lämna blanketten till mottagningsenheten här, med kvitton eller prisuppgifter. Beslut kommer inom några veckor.",
+   "answer_start": 428.32,
+   "answer_lang": "ar",
+   "answer_text": "أرسل النموذج إلى قسم الاستلام هنا مع معلومات الاستلام أو التسعير. سيتم اتخاذ القرار في غضون أسابيع.",
+   "end": 437.97
+  }
+ ],
+ "duration": 440.24
+}

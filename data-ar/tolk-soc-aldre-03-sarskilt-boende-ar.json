@@ -1,0 +1,291 @@
+{
+ "title": "申请特殊养老住所 (Särskilt boende – ansökan)",
+ "lang": "ar",
+ "stem": "tolk-soc-aldre-03-sarskilt-boende",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har ansökt om särskilt boende. I dag går vi igenom varför hemtjänsten inte längre räcker till.",
+   "ar": "لقد تقدمت بطلب للحصول على سكن خاص للتقاعد. اليوم ننظر إلى لماذا لم تعد الخدمات المنزلية كافية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Efter stroken i januari kan jag inte gå själv. Jag sitter i rullstol och behöver hjälp dygnet runt.",
+   "ar": "لم أعد أستطيع المشي بمفردي بعد إصابتي بجلطة دماغية في يناير/كانون الثاني. أنا على كرسي متحرك وأحتاج إلى مساعدة على مدار الساعة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hemtjänsten kommer sex gånger per dygn och nattpatrullen två gånger. Ändå har du fallit tre gånger.",
+   "ar": "تأتي الخدمات المنزلية ست مرات يوميًا، مع دوريتين ليليتين. ومع ذلك فقد سقطت ثلاث مرات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ja, en gång låg jag på golvet i två timmar innan larmet fungerade. Jag är rädd på natten.",
+   "ar": "نعم، لقد استلقيت ذات مرة على الأرض لمدة ساعتين قبل أن يعمل المنبه. أنا خائف في الليل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "På ett vård- och omsorgsboende finns personal dygnet runt, sjuksköterska och rehab. Du får ett eget rum med badrum.",
+   "ar": "يتوفر طاقم العمل والممرضات وخدمات إعادة التأهيل في دور رعاية المسنين على مدار الساعة. سيكون لديك غرفة واحدة مع حمام."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag ta med mina egna möbler och foton? Och kan min fru bo med mig?",
+   "ar": "هل يمكنني إحضار الأثاث والصور الخاصة بي؟ هل يمكن لزوجتي أن تعيش معي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Möbler får du ta med. Parboende kan beviljas om ni bott varaktigt tillsammans, även om frun inte har eget behov.",
+   "ar": "يمكنك إحضار الأثاث. إذا كنتما تعيشان معًا لفترة طويلة، فيمكن الموافقة على العيش معًا كزوج وزوجة حتى لو لم تكن لزوجتك أي احتياجات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hon är 79 och frisk, men hon orkar inte lyfta mig. Hon gråter varje kväll.",
+   "ar": "تبلغ من العمر تسعة وسبعين عامًا وتتمتع بصحة جيدة، لكنها لا تستطيع أن تحتضنني. إنها تبكي كل ليلة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi utreder bådas situation. Handläggningen tar cirka fyra veckor och beslutet kan överklagas till förvaltningsrätten.",
+   "ar": "سننظر في كلتا الحالتين. تستغرق المعالجة حوالي أربعة أسابيع ويمكن استئناف القرار أمام المحكمة الإدارية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång är kön? Jag har hört att man kan vänta ett halvår.",
+   "ar": "كم من الوقت يستغرق الانتظار؟ سمعت أن الأمر قد يستغرق نصف عام."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kommunen ska verkställa beslutet inom tre månader. Om det dröjer måste vi rapportera till IVO.",
+   "ar": "وعلى البلديات تنفيذ القرار خلال ثلاثة أشهر. إذا كان هناك تأخير، يجب علينا إبلاغ IVO بذلك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer med vår lägenhet och hyran under tiden?",
+   "ar": "ماذا سيحدث لشقتنا والإيجار خلال هذه الفترة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Säg inte upp lägenheten förrän du fått ett erbjudande. Avgift för boendet beräknas efter inkomst, med förbehållsbelopp.",
+   "ar": "لا تقم بإلغاء عقد الإيجار قبل تلقي عرض الإقامة. يتم احتساب تكاليف الإقامة على أساس الدخل ويتم الاحتفاظ بمبلغ المعيشة الأساسي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill helst bo nära centrum så frun kan hälsa på varje dag.",
+   "ar": "أود أن أعيش بالقرب من وسط المدينة حتى تتمكن زوجتي من زيارتي كل يوم."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi noterar önskemålet, men erbjudandet beror på lediga platser. Du kan tacka nej en gång utan att förlora beslutet.",
+   "ar": "لقد لاحظنا الرغبة، ولكن العرض رهن التوفر. ويجوز لك الرفض مرة واحدة دون فقدان الأهلية للقرار."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Då väntar vi på beslutet och förbereder oss mentalt för flytten.",
+   "ar": "شكرًا. ثم ننتظر القرار ونستعد ذهنيا لهذه الخطوة."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har ansökt om särskilt boende. I dag går vi igenom varför hemtjänsten inte längre räcker till.",
+   "answer_start": 15.77,
+   "answer_lang": "ar",
+   "answer_text": "لقد تقدمت بطلب للحصول على سكن خاص للتقاعد. اليوم ننظر إلى لماذا لم تعد الخدمات المنزلية كافية.",
+   "end": 25.88
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 27.38,
+   "orig_lang": "ar",
+   "orig_text": "لم أعد أستطيع المشي بمفردي بعد إصابتي بجلطة دماغية في يناير/كانون الثاني. أنا على كرسي متحرك وأحتاج إلى مساعدة على مدار الساعة.",
+   "answer_start": 48.0,
+   "answer_lang": "sv",
+   "answer_text": "Efter stroken i januari kan jag inte gå själv. Jag sitter i rullstol och behöver hjälp dygnet runt.",
+   "end": 56.28
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 57.78,
+   "orig_lang": "sv",
+   "orig_text": "Hemtjänsten kommer sex gånger per dygn och nattpatrullen två gånger. Ändå har du fallit tre gånger.",
+   "answer_start": 73.99,
+   "answer_lang": "ar",
+   "answer_text": "تأتي الخدمات المنزلية ست مرات يوميًا، مع دوريتين ليليتين. ومع ذلك فقد سقطت ثلاث مرات.",
+   "end": 84.12
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 85.62,
+   "orig_lang": "ar",
+   "orig_text": "نعم، لقد استلقيت ذات مرة على الأرض لمدة ساعتين قبل أن يعمل المنبه. أنا خائف في الليل.",
+   "answer_start": 101.33,
+   "answer_lang": "sv",
+   "answer_text": "Ja, en gång låg jag på golvet i två timmar innan larmet fungerade. Jag är rädd på natten.",
+   "end": 109.61
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 111.11,
+   "orig_lang": "sv",
+   "orig_text": "På ett vård- och omsorgsboende finns personal dygnet runt, sjuksköterska och rehab. Du får ett eget rum med badrum.",
+   "answer_start": 129.76,
+   "answer_lang": "ar",
+   "answer_text": "يتوفر طاقم العمل والممرضات وخدمات إعادة التأهيل في دور رعاية المسنين على مدار الساعة. سيكون لديك غرفة واحدة مع حمام.",
+   "end": 141.97
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 143.47,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني إحضار الأثاث والصور الخاصة بي؟ هل يمكن لزوجتي أن تعيش معي؟",
+   "answer_start": 155.81,
+   "answer_lang": "sv",
+   "answer_text": "Får jag ta med mina egna möbler och foton? Och kan min fru bo med mig?",
+   "end": 162.7
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 164.2,
+   "orig_lang": "sv",
+   "orig_text": "Möbler får du ta med. Parboende kan beviljas om ni bott varaktigt tillsammans, även om frun inte har eget behov.",
+   "answer_start": 182.42,
+   "answer_lang": "ar",
+   "answer_text": "يمكنك إحضار الأثاث. إذا كنتما تعيشان معًا لفترة طويلة، فيمكن الموافقة على العيش معًا كزوج وزوجة حتى لو لم تكن لزوجتك أي احتياجات.",
+   "end": 195.93
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 197.43,
+   "orig_lang": "ar",
+   "orig_text": "تبلغ من العمر تسعة وسبعين عامًا وتتمتع بصحة جيدة، لكنها لا تستطيع أن تحتضنني. إنها تبكي كل ليلة.",
+   "answer_start": 214.07,
+   "answer_lang": "sv",
+   "answer_text": "Hon är 79 och frisk, men hon orkar inte lyfta mig. Hon gråter varje kväll.",
+   "end": 221.98
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 223.48,
+   "orig_lang": "sv",
+   "orig_text": "Vi utreder bådas situation. Handläggningen tar cirka fyra veckor och beslutet kan överklagas till förvaltningsrätten.",
+   "answer_start": 242.21,
+   "answer_lang": "ar",
+   "answer_text": "سننظر في كلتا الحالتين. تستغرق المعالجة حوالي أربعة أسابيع ويمكن استئناف القرار أمام المحكمة الإدارية.",
+   "end": 252.58
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 254.08,
+   "orig_lang": "ar",
+   "orig_text": "كم من الوقت يستغرق الانتظار؟ سمعت أن الأمر قد يستغرق نصف عام.",
+   "answer_start": 265.95,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång är kön? Jag har hört att man kan vänta ett halvår.",
+   "end": 272.22
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 273.72,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen ska verkställa beslutet inom tre månader. Om det dröjer måste vi rapportera till IVO.",
+   "answer_start": 289.45,
+   "answer_lang": "ar",
+   "answer_text": "وعلى البلديات تنفيذ القرار خلال ثلاثة أشهر. إذا كان هناك تأخير، يجب علينا إبلاغ IVO بذلك.",
+   "end": 299.32
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 300.82,
+   "orig_lang": "ar",
+   "orig_text": "ماذا سيحدث لشقتنا والإيجار خلال هذه الفترة؟",
+   "answer_start": 308.85,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer med vår lägenhet och hyran under tiden?",
+   "end": 313.31
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 314.81,
+   "orig_lang": "sv",
+   "orig_text": "Säg inte upp lägenheten förrän du fått ett erbjudande. Avgift för boendet beräknas efter inkomst, med förbehållsbelopp.",
+   "answer_start": 333.75,
+   "answer_lang": "ar",
+   "answer_text": "لا تقم بإلغاء عقد الإيجار قبل تلقي عرض الإقامة. يتم احتساب تكاليف الإقامة على أساس الدخل ويتم الاحتفاظ بمبلغ المعيشة الأساسي.",
+   "end": 345.7
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 347.2,
+   "orig_lang": "ar",
+   "orig_text": "أود أن أعيش بالقرب من وسط المدينة حتى تتمكن زوجتي من زيارتي كل يوم.",
+   "answer_start": 358.32,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill helst bo nära centrum så frun kan hälsa på varje dag.",
+   "end": 363.24
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 364.74,
+   "orig_lang": "sv",
+   "orig_text": "Vi noterar önskemålet, men erbjudandet beror på lediga platser. Du kan tacka nej en gång utan att förlora beslutet.",
+   "answer_start": 384.14,
+   "answer_lang": "ar",
+   "answer_text": "لقد لاحظنا الرغبة، ولكن العرض رهن التوفر. ويجوز لك الرفض مرة واحدة دون فقدان الأهلية للقرار.",
+   "end": 394.48
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 395.98,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. ثم ننتظر القرار ونستعد ذهنيا لهذه الخطوة.",
+   "answer_start": 406.96,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Då väntar vi på beslutet och förbereder oss mentalt för flytten.",
+   "end": 413.61
+  }
+ ],
+ "duration": 415.85
+}

@@ -1,0 +1,308 @@
+{
+ "title": "口译开场与保密 (Öppning och sekretess – tolkteknik)",
+ "lang": "ar",
+ "stem": "tolk-soc-allman-01-oppning-sekretess",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen. Tolken presenterar sig först och förklarar sekretess och hur samtalet går till.",
+   "ar": "مرحباً. يقدم المترجم نفسه ويشرح السرية وكيف ستسير المحادثة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är nervös för att berätta privata saker. Vem får veta vad jag säger här?",
+   "ar": "لقد كنت متوترة بشأن قول أشياء شخصية. من سيعرف ما أتحدث عنه هنا؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tolken har tystnadsplikt och är opartisk. Allt som sägs översätts, tala direkt till varandra i jag-form.",
+   "ar": "يحافظ المترجمون على السرية والحيادية. تتم ترجمة جميع الكلمات، والتحدث مباشرة مع بعضها البعض في أول شخص."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ska jag prata långa stycken eller korta meningar? Jag vill berätta hela min historia.",
+   "ar": "هل يجب أن أتحدث في فقرات طويلة أم جمل قصيرة؟ أريد أن أقول التاريخ كله."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tala i korta avsnitt och pausa för tolkning. Tolken kan be om förtydligande om något är oklart.",
+   "ar": "تحدث بفقرات قصيرة وتوقف للترجمة الفورية. إذا كان الأمر غير واضح، يمكن للمترجم أن يطلب التوضيح."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag inte förstår en fråga, kan jag be tolken förklara?",
+   "ar": "إذا لم تفهم السؤال، هل يمكنك أن تطلب من المترجم أن يشرحه؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tolken översätter frågan igen, men förklarar inte innehållet själv. Be mig omformulera om det behövs.",
+   "ar": "يقوم المترجم بإعادة ترجمة السؤال ولكنه لا يفسر المحتوى بنفسه. واسمحوا لي أن أعيد الصياغة إذا لزم الأمر."
+  },
+  {
+   "speaker": "client",
+   "sv": "Anteckningar som tolken skriver, vad händer med dem efter mötet?",
+   "ar": "ماذا تفعل بالملاحظات التي كتبها المترجم بعد الاجتماع؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Anteckningar förstörs efter uppdraget enligt tolketiken. Inga uppgifter sparas av tolken.",
+   "ar": "يتم إتلاف الملاحظات بعد المهمة بما يتوافق مع أخلاقيات المترجم. المترجم لا يحفظ المعلومات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min son vill tolka åt mig i stället. Han känner familjen och språket.",
+   "ar": "ابني يريد أن يترجم لي. يفهم العائلة واللغة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Anhöriga ska inte tolka i myndighetsärenden på grund av opartiskhet och sekretess. Professionell tolk används.",
+   "ar": "ولا ينبغي للأقارب أن يترجموا في المسائل الحكومية بسبب الحياد والسرية. استخدم مترجمين محترفين."
+  },
+  {
+   "speaker": "client",
+   "sv": "Telefontolk eller på plats, vad är bäst för känsliga samtal?",
+   "ar": "الترجمة الهاتفية أم الترجمة الفورية الشخصية، أيهما أفضل للمحادثات الحساسة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vid känsliga samtal rekommenderas platstolk för kroppsspråk och trygghet. Du kan önska kön på tolk.",
+   "ar": "بالنسبة للمحادثات الحساسة، يوصى بأن يقوم مترجم فوري في الموقع بمراقبة لغة الجسد من أجل السلامة. يمكنك أن ترغب في جنس المترجم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, nu förstår jag reglerna. Jag berättar lugnt och pausar ofta.",
+   "ar": "شكرا، الآن فهمت القواعد. أتحدث بهدوء مع توقفات متكررة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra. Vi börjar med dina frågor, sedan går vi igenom beslutet steg för steg.",
+   "ar": "نعم. نبدأ بأسئلتك ثم نقوم بفرز القرار خطوة بخطوة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag känner mig tryggare när sekretessen är tydlig från start.",
+   "ar": "أشعر براحة أكبر عندما تكون السرية واضحة منذ البداية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är syftet med inledningen. Säg till om tempot är för snabbt under samtalet.",
+   "ar": "وهذا هو الهدف من الفتح. من فضلك قل لي إذا كنت تتحدث بسرعة كبيرة."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen. Tolken presenterar sig först och förklarar sekretess och hur samtalet går till.",
+   "answer_start": 14.65,
+   "answer_lang": "ar",
+   "answer_text": "مرحباً. يقدم المترجم نفسه ويشرح السرية وكيف ستسير المحادثة.",
+   "end": 22.14
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 23.64,
+   "orig_lang": "ar",
+   "orig_text": "لقد كنت متوترة بشأن قول أشياء شخصية. من سيعرف ما أتحدث عنه هنا؟",
+   "answer_start": 36.12,
+   "answer_lang": "sv",
+   "answer_text": "Jag är nervös för att berätta privata saker. Vem får veta vad jag säger här?",
+   "end": 43.08
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 44.58,
+   "orig_lang": "sv",
+   "orig_text": "Tolken har tystnadsplikt och är opartisk. Allt som sägs översätts, tala direkt till varandra i jag-form.",
+   "answer_start": 62.15,
+   "answer_lang": "ar",
+   "answer_text": "يحافظ المترجمون على السرية والحيادية. تتم ترجمة جميع الكلمات، والتحدث مباشرة مع بعضها البعض في أول شخص.",
+   "end": 73.45
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 74.95,
+   "orig_lang": "ar",
+   "orig_text": "هل يجب أن أتحدث في فقرات طويلة أم جمل قصيرة؟ أريد أن أقول التاريخ كله.",
+   "answer_start": 88.22,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag prata långa stycken eller korta meningar? Jag vill berätta hela min historia.",
+   "end": 95.68
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 97.18,
+   "orig_lang": "sv",
+   "orig_text": "Tala i korta avsnitt och pausa för tolkning. Tolken kan be om förtydligande om något är oklart.",
+   "answer_start": 113.09,
+   "answer_lang": "ar",
+   "answer_text": "تحدث بفقرات قصيرة وتوقف للترجمة الفورية. إذا كان الأمر غير واضح، يمكن للمترجم أن يطلب التوضيح.",
+   "end": 123.7
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 125.2,
+   "orig_lang": "ar",
+   "orig_text": "إذا لم تفهم السؤال، هل يمكنك أن تطلب من المترجم أن يشرحه؟",
+   "answer_start": 135.2,
+   "answer_lang": "sv",
+   "answer_text": "Om jag inte förstår en fråga, kan jag be tolken förklara?",
+   "end": 140.02
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 141.52,
+   "orig_lang": "sv",
+   "orig_text": "Tolken översätter frågan igen, men förklarar inte innehållet själv. Be mig omformulera om det behövs.",
+   "answer_start": 158.58,
+   "answer_lang": "ar",
+   "answer_text": "يقوم المترجم بإعادة ترجمة السؤال ولكنه لا يفسر المحتوى بنفسه. واسمحوا لي أن أعيد الصياغة إذا لزم الأمر.",
+   "end": 169.1
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 170.6,
+   "orig_lang": "ar",
+   "orig_text": "ماذا تفعل بالملاحظات التي كتبها المترجم بعد الاجتماع؟",
+   "answer_start": 179.47,
+   "answer_lang": "sv",
+   "answer_text": "Anteckningar som tolken skriver, vad händer med dem efter mötet?",
+   "end": 185.17
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 186.67,
+   "orig_lang": "sv",
+   "orig_text": "Anteckningar förstörs efter uppdraget enligt tolketiken. Inga uppgifter sparas av tolken.",
+   "answer_start": 202.46,
+   "answer_lang": "ar",
+   "answer_text": "يتم إتلاف الملاحظات بعد المهمة بما يتوافق مع أخلاقيات المترجم. المترجم لا يحفظ المعلومات.",
+   "end": 211.99
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 213.49,
+   "orig_lang": "ar",
+   "orig_text": "ابني يريد أن يترجم لي. يفهم العائلة واللغة.",
+   "answer_start": 223.3,
+   "answer_lang": "sv",
+   "answer_text": "Min son vill tolka åt mig i stället. Han känner familjen och språket.",
+   "end": 230.55
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 232.05,
+   "orig_lang": "sv",
+   "orig_text": "Anhöriga ska inte tolka i myndighetsärenden på grund av opartiskhet och sekretess. Professionell tolk används.",
+   "answer_start": 249.94,
+   "answer_lang": "ar",
+   "answer_text": "ولا ينبغي للأقارب أن يترجموا في المسائل الحكومية بسبب الحياد والسرية. استخدم مترجمين محترفين.",
+   "end": 259.69
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 261.19,
+   "orig_lang": "ar",
+   "orig_text": "الترجمة الهاتفية أم الترجمة الفورية الشخصية، أيهما أفضل للمحادثات الحساسة؟",
+   "answer_start": 273.9,
+   "answer_lang": "sv",
+   "answer_text": "Telefontolk eller på plats, vad är bäst för känsliga samtal?",
+   "end": 279.57
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 281.07,
+   "orig_lang": "sv",
+   "orig_text": "Vid känsliga samtal rekommenderas platstolk för kroppsspråk och trygghet. Du kan önska kön på tolk.",
+   "answer_start": 298.02,
+   "answer_lang": "ar",
+   "answer_text": "بالنسبة للمحادثات الحساسة، يوصى بأن يقوم مترجم فوري في الموقع بمراقبة لغة الجسد من أجل السلامة. يمكنك أن ترغب في جنس المترجم.",
+   "end": 310.91
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 312.41,
+   "orig_lang": "ar",
+   "orig_text": "شكرا، الآن فهمت القواعد. أتحدث بهدوء مع توقفات متكررة.",
+   "answer_start": 324.84,
+   "answer_lang": "sv",
+   "answer_text": "Tack, nu förstår jag reglerna. Jag berättar lugnt och pausar ofta.",
+   "end": 331.81
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 333.31,
+   "orig_lang": "sv",
+   "orig_text": "Bra. Vi börjar med dina frågor, sedan går vi igenom beslutet steg för steg.",
+   "answer_start": 347.26,
+   "answer_lang": "ar",
+   "answer_text": "نعم. نبدأ بأسئلتك ثم نقوم بفرز القرار خطوة بخطوة.",
+   "end": 354.12
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 355.62,
+   "orig_lang": "ar",
+   "orig_text": "أشعر براحة أكبر عندما تكون السرية واضحة منذ البداية.",
+   "answer_start": 364.78,
+   "answer_lang": "sv",
+   "answer_text": "Jag känner mig tryggare när sekretessen är tydlig från start.",
+   "end": 369.75
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 371.25,
+   "orig_lang": "sv",
+   "orig_text": "Det är syftet med inledningen. Säg till om tempot är för snabbt under samtalet.",
+   "answer_start": 385.68,
+   "answer_lang": "ar",
+   "answer_text": "وهذا هو الهدف من الفتح. من فضلك قل لي إذا كنت تتحدث بسرعة كبيرة.",
+   "end": 393.38
+  }
+ ],
+ "duration": 395.65
+}

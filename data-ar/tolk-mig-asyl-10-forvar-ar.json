@@ -1,0 +1,308 @@
+{
+ "title": "拘留 (Förvar)",
+ "lang": "ar",
+ "stem": "tolk-mig-asyl-10-forvar",
+ "domain": "migration",
+ "group": "migration",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Migrationsverket har beslutat att ta dig i förvar. Det betyder att du ska vistas på förvaret i Märsta tills vidare.",
+   "ar": "قررت دائرة الهجرة احتجازك. وهذا يعني أنك ستقيم في مركز احتجاز مارستا في الوقت الحالي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Varför? Jag har inte begått något brott. Jag har bara fått avslag på asylansökan.",
+   "ar": "لماذا؟ لم أرتكب أي جريمة. لقد تم رفض طلب اللجوء الخاص بي للتو."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Förvar är inte ett straff. Det används när det finns risk att du håller dig undan verkställigheten av utvisningen.",
+   "ar": "الاعتقال ليس عقابا. يتم استخدامه عندما يكون هناك خطر من تجنب تنفيذ الإخلاء."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur länge kan jag sitta här? Får jag träffa min advokat?",
+   "ar": "كم من الوقت يمكن أن يتم احتجازي؟ هل يمكنني رؤية المحامي الخاص بي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Beslutet omprövas regelbundet, som huvudregel varannan vecka. Du har rätt till offentligt biträde och att ringa samtal.",
+   "ar": "تتم مراجعة القرار بانتظام، من حيث المبدأ مرة واحدة كل أسبوعين. لديك الحق في الحصول على محامٍ عام وإجراء مكالمة هاتفية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag missade ett återvändandesamtal för att jag var sjuk. Är det därför?",
+   "ar": "فاتني مقابلة الترحيل بسبب المرض. هل هو بسبب هذا؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du har också uteblivit från två anmälningstillfällen utan att meddela dig. Det bedöms som avvikanderisk.",
+   "ar": "لقد فاتك أيضًا تسجيلين بدون عذر. تم تقييم هذا على أنه خطر الطيران."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag överklaga förvarsbeslutet?",
+   "ar": "هل يمكنني استئناف قرار الاعتقال؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, till migrationsdomstolen. Biträdet kan hjälpa dig att överklaga och begära att du i stället ställs under uppsikt.",
+   "ar": "نعم، يمكنك الاستئناف أمام محكمة الهجرة. يمكن للمحامي مساعدتك في الاستئناف وطلب تغيير الإقامة الخاضعة للإشراف."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad betyder uppsikt? Får jag bo på anläggningen då?",
+   "ar": "ماذا تعني الإقامة تحت الإشراف؟ هل يمكنني العيش في سكن إعادة التوطين؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Uppsikt innebär att du anmäler dig hos polisen eller Migrationsverket vissa dagar i veckan och bor på angiven adress.",
+   "ar": "الإقامة تحت الإشراف تعني أنك تقوم بإبلاغ الشرطة أو مكتب الهجرة في أيام معينة من الأسبوع وتعيش في عنوان محدد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag besök av vänner och kan jag använda min telefon?",
+   "ar": "هل يمكن للأصدقاء زيارتي؟ هل يمكنني استخدام هاتفي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Besök bokas i förväg och telefon får användas på avdelningen vissa tider. Personalen informerar om rutinerna.",
+   "ar": "يجب حجز الزيارات مسبقًا، ويمكن استخدام الهواتف المحمولة في منطقة الجناح خلال الوقت المحدد. سيقوم الموظفون بإبلاغك باللوائح."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag mår dåligt psykiskt av att sitta inlåst. Finns det läkare här?",
+   "ar": "إن الحبس يجعلني أشعر بعدم الراحة نفسياً. هل يوجد طبيب هنا؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det finns sjuksköterska på förvaret och du kan begära läkarsamtal. Säg till personalen om du mår akut dåligt.",
+   "ar": "قم باحتجاز جميع الممرضات ويمكنك أن تطلب التحدث إلى الطبيب. إذا كنت تشعر بتوعك حاد، أخبر الموظفين."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill överklaga och lova att anmäla mig varje dag om jag släpps.",
+   "ar": "أريد أن أستأنف وأتعهد بتقديم تقرير كل يوم إذا تم إطلاق سراحي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag antecknar det och kontaktar ditt biträde i dag. Du får beslutet skriftligt med tolköversättning av huvudpunkterna.",
+   "ar": "سأقوم بتدوين ملاحظة للاتصال بوكيلك اليوم. سوف تتلقى القرار كتابيًا، مع ترجمة النص الرئيسي."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Migrationsverket har beslutat att ta dig i förvar. Det betyder att du ska vistas på förvaret i Märsta tills vidare.",
+   "answer_start": 17.83,
+   "answer_lang": "ar",
+   "answer_text": "قررت دائرة الهجرة احتجازك. وهذا يعني أنك ستقيم في مركز احتجاز مارستا في الوقت الحالي.",
+   "end": 26.74
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 28.24,
+   "orig_lang": "ar",
+   "orig_text": "لماذا؟ لم أرتكب أي جريمة. لقد تم رفض طلب اللجوء الخاص بي للتو.",
+   "answer_start": 43.15,
+   "answer_lang": "sv",
+   "answer_text": "Varför? Jag har inte begått något brott. Jag har bara fått avslag på asylansökan.",
+   "end": 51.87
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 53.37,
+   "orig_lang": "sv",
+   "orig_text": "Förvar är inte ett straff. Det används när det finns risk att du håller dig undan verkställigheten av utvisningen.",
+   "answer_start": 69.89,
+   "answer_lang": "ar",
+   "answer_text": "الاعتقال ليس عقابا. يتم استخدامه عندما يكون هناك خطر من تجنب تنفيذ الإخلاء.",
+   "end": 78.32
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 79.82,
+   "orig_lang": "ar",
+   "orig_text": "كم من الوقت يمكن أن يتم احتجازي؟ هل يمكنني رؤية المحامي الخاص بي؟",
+   "answer_start": 91.83,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge kan jag sitta här? Får jag träffa min advokat?",
+   "end": 97.79
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 99.29,
+   "orig_lang": "sv",
+   "orig_text": "Beslutet omprövas regelbundet, som huvudregel varannan vecka. Du har rätt till offentligt biträde och att ringa samtal.",
+   "answer_start": 118.48,
+   "answer_lang": "ar",
+   "answer_text": "تتم مراجعة القرار بانتظام، من حيث المبدأ مرة واحدة كل أسبوعين. لديك الحق في الحصول على محامٍ عام وإجراء مكالمة هاتفية.",
+   "end": 131.06
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 132.56,
+   "orig_lang": "ar",
+   "orig_text": "فاتني مقابلة الترحيل بسبب المرض. هل هو بسبب هذا؟",
+   "answer_start": 143.63,
+   "answer_lang": "sv",
+   "answer_text": "Jag missade ett återvändandesamtal för att jag var sjuk. Är det därför?",
+   "end": 150.39
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 151.89,
+   "orig_lang": "sv",
+   "orig_text": "Du har också uteblivit från två anmälningstillfällen utan att meddela dig. Det bedöms som avvikanderisk.",
+   "answer_start": 169.12,
+   "answer_lang": "ar",
+   "answer_text": "لقد فاتك أيضًا تسجيلين بدون عذر. تم تقييم هذا على أنه خطر الطيران.",
+   "end": 176.87
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 178.37,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني استئناف قرار الاعتقال؟",
+   "answer_start": 184.73,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag överklaga förvarsbeslutet?",
+   "end": 188.81
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 190.31,
+   "orig_lang": "sv",
+   "orig_text": "Ja, till migrationsdomstolen. Biträdet kan hjälpa dig att överklaga och begära att du i stället ställs under uppsikt.",
+   "answer_start": 209.05,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يمكنك الاستئناف أمام محكمة الهجرة. يمكن للمحامي مساعدتك في الاستئناف وطلب تغيير الإقامة الخاضعة للإشراف.",
+   "end": 220.62
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 222.12,
+   "orig_lang": "ar",
+   "orig_text": "ماذا تعني الإقامة تحت الإشراف؟ هل يمكنني العيش في سكن إعادة التوطين؟",
+   "answer_start": 234.46,
+   "answer_lang": "sv",
+   "answer_text": "Vad betyder uppsikt? Får jag bo på anläggningen då?",
+   "end": 240.41
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 241.91,
+   "orig_lang": "sv",
+   "orig_text": "Uppsikt innebär att du anmäler dig hos polisen eller Migrationsverket vissa dagar i veckan och bor på angiven adress.",
+   "answer_start": 257.0,
+   "answer_lang": "ar",
+   "answer_text": "الإقامة تحت الإشراف تعني أنك تقوم بإبلاغ الشرطة أو مكتب الهجرة في أيام معينة من الأسبوع وتعيش في عنوان محدد.",
+   "end": 267.54
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 269.04,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكن للأصدقاء زيارتي؟ هل يمكنني استخدام هاتفي؟",
+   "answer_start": 279.79,
+   "answer_lang": "sv",
+   "answer_text": "Får jag besök av vänner och kan jag använda min telefon?",
+   "end": 284.4
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 285.9,
+   "orig_lang": "sv",
+   "orig_text": "Besök bokas i förväg och telefon får användas på avdelningen vissa tider. Personalen informerar om rutinerna.",
+   "answer_start": 303.75,
+   "answer_lang": "ar",
+   "answer_text": "يجب حجز الزيارات مسبقًا، ويمكن استخدام الهواتف المحمولة في منطقة الجناح خلال الوقت المحدد. سيقوم الموظفون بإبلاغك باللوائح.",
+   "end": 316.15
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 317.65,
+   "orig_lang": "ar",
+   "orig_text": "إن الحبس يجعلني أشعر بعدم الراحة نفسياً. هل يوجد طبيب هنا؟",
+   "answer_start": 329.15,
+   "answer_lang": "sv",
+   "answer_text": "Jag mår dåligt psykiskt av att sitta inlåst. Finns det läkare här?",
+   "end": 335.83
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 337.33,
+   "orig_lang": "sv",
+   "orig_text": "Det finns sjuksköterska på förvaret och du kan begära läkarsamtal. Säg till personalen om du mår akut dåligt.",
+   "answer_start": 354.6,
+   "answer_lang": "ar",
+   "answer_text": "قم باحتجاز جميع الممرضات ويمكنك أن تطلب التحدث إلى الطبيب. إذا كنت تشعر بتوعك حاد، أخبر الموظفين.",
+   "end": 365.38
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 366.88,
+   "orig_lang": "ar",
+   "orig_text": "أريد أن أستأنف وأتعهد بتقديم تقرير كل يوم إذا تم إطلاق سراحي.",
+   "answer_start": 376.74,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill överklaga och lova att anmäla mig varje dag om jag släpps.",
+   "end": 382.02
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 383.52,
+   "orig_lang": "sv",
+   "orig_text": "Jag antecknar det och kontaktar ditt biträde i dag. Du får beslutet skriftligt med tolköversättning av huvudpunkterna.",
+   "answer_start": 401.65,
+   "answer_lang": "ar",
+   "answer_text": "سأقوم بتدوين ملاحظة للاتصال بوكيلك اليوم. سوف تتلقى القرار كتابيًا، مع ترجمة النص الرئيسي.",
+   "end": 411.54
+  }
+ ],
+ "duration": 413.81
+}

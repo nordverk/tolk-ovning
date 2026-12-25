@@ -1,0 +1,291 @@
+{
+ "title": "健康检查 (Hälsoundersökning för asylsökande och nyanlända)",
+ "lang": "ar",
+ "stem": "tolk-mig-mottagande-10-halsoundersokning",
+ "domain": "migration",
+ "group": "migration",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till hälsoundersökningen. Den är avgiftsfri för asylsökande och nyanlända och frivillig.",
+   "ar": "مرحبا بكم في الفحص الصحي. إنه مجاني وطوعي لطالبي اللجوء والمهاجرين الجدد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad ska ni undersöka? Jag känner mig frisk men har ont i en tand.",
+   "ar": "ماذا تحقق؟ أشعر بصحة جيدة ولكن لدي ألم في الأسنان."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi pratar om din hälsa, tidigare sjukdomar, vaccinationer och tar prover för till exempel tuberkulos och hepatit.",
+   "ar": "نتحدث عن صحتك، والظروف الموجودة مسبقًا، واللقاحات، واختبار أشياء مثل السل والتهاب الكبد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vaccinerades som barn men har inget vaccinationskort. Vad gör vi?",
+   "ar": "لقد تم تطعيمي عندما كنت طفلاً ولكن لم يكن لدي بطاقة التطعيم. ما يجب القيام به؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi erbjuder kompletterande vaccinationer enligt det svenska programmet, särskilt för barn och unga.",
+   "ar": "نقوم بتوفير اللقاحات التكميلية حسب البرنامج السويدي وخاصة للأطفال والمراهقين."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag berätta om psykiska besvär också? Jag sover dåligt och har mardrömmar.",
+   "ar": "هل أستطيع أن أتحدث أيضاً عن الضيق النفسي؟ لا أنام جيدًا وأعاني من الكوابيس."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, det är viktigt. Vi kan remittera dig till psykiatrin eller en samtalsmottagning för traumatiserade flyktingar.",
+   "ar": "نعم، هذا مهم. يمكننا إحالتك إلى عيادة استشارية للأمراض النفسية أو الصدمات النفسية للاجئين."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer med provsvaren? Får Migrationsverket veta om jag är sjuk?",
+   "ar": "ماذا سيحدث لنتائج الاختبار؟ هل ستعرف الهجرة أنني مريض؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Svaren omfattas av sekretess i vården. Migrationsverket får inte dina journaluppgifter utan ditt samtycke.",
+   "ar": "تخضع النتائج للسرية الطبية. لن تتمكن إدارة الهجرة من الوصول إلى سجلاتك الطبية دون موافقتك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min dotter behöver glasögon och min son har hostat i tre veckor. Kan de undersökas?",
+   "ar": "ابنتي تحتاج إلى نظارات وابني يعاني من السعال لمدة ثلاثة أسابيع. هل يمكنهم التحقق من ذلك؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Barn erbjuds hälsoundersökning och fullständig sjukvård på samma villkor som barn bosatta i Sverige.",
+   "ar": "يتلقى الأطفال فحوصات صحية ورعاية طبية شاملة بنفس الشروط التي يحصل عليها الأطفال الذين يعيشون في السويد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tandvärken då? Får jag gå till tandläkaren som asylsökande?",
+   "ar": "ماذا عن ألم الأسنان؟ هل يمكنني رؤية طبيب أسنان كطالب لجوء؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du har rätt till akut tandvård som inte kan vänta. Vi remitterar dig till folktandvården för bedömning.",
+   "ar": "لديك الحق في علاج أسنان طارئ لا يمكنه الانتظار. نحن نحيلك إلى تقييم طب الأسنان العام."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. När får jag provsvaren och kallelse till vaccination?",
+   "ar": "شكرًا. متى سأحصل على نتائج الاختبار واستدعاء اللقاح؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Svaren kommer inom två veckor och vi ringer med tolk om något behöver följas upp.",
+   "ar": "وستكون النتائج متاحة في غضون أسبوعين. إذا كنت بحاجة إلى متابعة، فسوف نتصل بمترجم فوري."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag tar med barnens vaccinationskort och min medicinlista till nästa besök.",
+   "ar": "أحضر بطاقة لقاح طفلي وقائمة الأدوية الخاصة بي إلى موعدي التالي."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till hälsoundersökningen. Den är avgiftsfri för asylsökande och nyanlända och frivillig.",
+   "answer_start": 16.52,
+   "answer_lang": "ar",
+   "answer_text": "مرحبا بكم في الفحص الصحي. إنه مجاني وطوعي لطالبي اللجوء والمهاجرين الجدد.",
+   "end": 24.68
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 26.18,
+   "orig_lang": "ar",
+   "orig_text": "ماذا تحقق؟ أشعر بصحة جيدة ولكن لدي ألم في الأسنان.",
+   "answer_start": 37.21,
+   "answer_lang": "sv",
+   "answer_text": "Vad ska ni undersöka? Jag känner mig frisk men har ont i en tand.",
+   "end": 43.74
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 45.24,
+   "orig_lang": "sv",
+   "orig_text": "Vi pratar om din hälsa, tidigare sjukdomar, vaccinationer och tar prover för till exempel tuberkulos och hepatit.",
+   "answer_start": 61.68,
+   "answer_lang": "ar",
+   "answer_text": "نتحدث عن صحتك، والظروف الموجودة مسبقًا، واللقاحات، واختبار أشياء مثل السل والتهاب الكبد.",
+   "end": 70.95
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 72.45,
+   "orig_lang": "ar",
+   "orig_text": "لقد تم تطعيمي عندما كنت طفلاً ولكن لم يكن لدي بطاقة التطعيم. ما يجب القيام به؟",
+   "answer_start": 86.05,
+   "answer_lang": "sv",
+   "answer_text": "Jag vaccinerades som barn men har inget vaccinationskort. Vad gör vi?",
+   "end": 93.04
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 94.54,
+   "orig_lang": "sv",
+   "orig_text": "Vi erbjuder kompletterande vaccinationer enligt det svenska programmet, särskilt för barn och unga.",
+   "answer_start": 108.21,
+   "answer_lang": "ar",
+   "answer_text": "نقوم بتوفير اللقاحات التكميلية حسب البرنامج السويدي وخاصة للأطفال والمراهقين.",
+   "end": 115.92
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 117.42,
+   "orig_lang": "ar",
+   "orig_text": "هل أستطيع أن أتحدث أيضاً عن الضيق النفسي؟ لا أنام جيدًا وأعاني من الكوابيس.",
+   "answer_start": 130.51,
+   "answer_lang": "sv",
+   "answer_text": "Får jag berätta om psykiska besvär också? Jag sover dåligt och har mardrömmar.",
+   "end": 138.07
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 139.57,
+   "orig_lang": "sv",
+   "orig_text": "Ja, det är viktigt. Vi kan remittera dig till psykiatrin eller en samtalsmottagning för traumatiserade flyktingar.",
+   "answer_start": 156.81,
+   "answer_lang": "ar",
+   "answer_text": "نعم، هذا مهم. يمكننا إحالتك إلى عيادة استشارية للأمراض النفسية أو الصدمات النفسية للاجئين.",
+   "end": 167.08
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 168.58,
+   "orig_lang": "ar",
+   "orig_text": "ماذا سيحدث لنتائج الاختبار؟ هل ستعرف الهجرة أنني مريض؟",
+   "answer_start": 180.36,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer med provsvaren? Får Migrationsverket veta om jag är sjuk?",
+   "end": 187.56
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 189.06,
+   "orig_lang": "sv",
+   "orig_text": "Svaren omfattas av sekretess i vården. Migrationsverket får inte dina journaluppgifter utan ditt samtycke.",
+   "answer_start": 206.44,
+   "answer_lang": "ar",
+   "answer_text": "تخضع النتائج للسرية الطبية. لن تتمكن إدارة الهجرة من الوصول إلى سجلاتك الطبية دون موافقتك.",
+   "end": 216.26
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 217.76,
+   "orig_lang": "ar",
+   "orig_text": "ابنتي تحتاج إلى نظارات وابني يعاني من السعال لمدة ثلاثة أسابيع. هل يمكنهم التحقق من ذلك؟",
+   "answer_start": 232.72,
+   "answer_lang": "sv",
+   "answer_text": "Min dotter behöver glasögon och min son har hostat i tre veckor. Kan de undersökas?",
+   "end": 240.71
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 242.21,
+   "orig_lang": "sv",
+   "orig_text": "Barn erbjuds hälsoundersökning och fullständig sjukvård på samma villkor som barn bosatta i Sverige.",
+   "answer_start": 255.76,
+   "answer_lang": "ar",
+   "answer_text": "يتلقى الأطفال فحوصات صحية ورعاية طبية شاملة بنفس الشروط التي يحصل عليها الأطفال الذين يعيشون في السويد.",
+   "end": 265.65
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 267.15,
+   "orig_lang": "ar",
+   "orig_text": "ماذا عن ألم الأسنان؟ هل يمكنني رؤية طبيب أسنان كطالب لجوء؟",
+   "answer_start": 278.65,
+   "answer_lang": "sv",
+   "answer_text": "Tandvärken då? Får jag gå till tandläkaren som asylsökande?",
+   "end": 285.04
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 286.54,
+   "orig_lang": "sv",
+   "orig_text": "Du har rätt till akut tandvård som inte kan vänta. Vi remitterar dig till folktandvården för bedömning.",
+   "answer_start": 302.83,
+   "answer_lang": "ar",
+   "answer_text": "لديك الحق في علاج أسنان طارئ لا يمكنه الانتظار. نحن نحيلك إلى تقييم طب الأسنان العام.",
+   "end": 311.76
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 313.26,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. متى سأحصل على نتائج الاختبار واستدعاء اللقاح؟",
+   "answer_start": 324.29,
+   "answer_lang": "sv",
+   "answer_text": "Tack. När får jag provsvaren och kallelse till vaccination?",
+   "end": 330.25
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 331.75,
+   "orig_lang": "sv",
+   "orig_text": "Svaren kommer inom två veckor och vi ringer med tolk om något behöver följas upp.",
+   "answer_start": 343.22,
+   "answer_lang": "ar",
+   "answer_text": "وستكون النتائج متاحة في غضون أسبوعين. إذا كنت بحاجة إلى متابعة، فسوف نتصل بمترجم فوري.",
+   "end": 353.59
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 355.09,
+   "orig_lang": "ar",
+   "orig_text": "أحضر بطاقة لقاح طفلي وقائمة الأدوية الخاصة بي إلى موعدي التالي.",
+   "answer_start": 365.51,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar med barnens vaccinationskort och min medicinlista till nästa besök.",
+   "end": 371.32
+  }
+ ],
+ "duration": 373.55
+}

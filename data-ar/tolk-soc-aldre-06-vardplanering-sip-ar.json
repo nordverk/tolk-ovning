@@ -1,0 +1,291 @@
+{
+ "title": "出院协调与个人计划SIP (Vårdplanering och SIP)",
+ "lang": "ar",
+ "stem": "tolk-soc-aldre-06-vardplanering-sip",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkomna till vårdplaneringen. Din mamma är medicinskt färdigbehandlad och ska skrivas ut på fredag.",
+   "ar": "مرحبًا بكم في اجتماع تخطيط الرعاية. أكملت والدتك العلاج الطبي وخرجت من المستشفى يوم الجمعة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hon opererade höften för fem dagar sedan. Hon kan ännu inte gå till toaletten själv.",
+   "ar": "لقد خضعت لعملية جراحية في الورك منذ خمسة أيام. وما زالت لا تستطيع الذهاب إلى المرحاض بمفردها."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Regionen ansvarar för rehabilitering och kommunen för hemtjänst. Vi gör en samordnad individuell plan, SIP.",
+   "ar": "المناطق مسؤولة عن إعادة التأهيل والبلديات مسؤولة عن الخدمات المنزلية. نقوم بتطوير خطة فردية منسقة، تُعرف باسم SIP."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vem bestämmer vad hon behöver hemma? Lägenheten är på tredje våningen utan hiss.",
+   "ar": "ومن يقرر ما تحتاجه في المنزل؟ الشقة في الطابق الثالث ولا يوجد مصعد."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Arbetsterapeuten gör hembesök i morgon: duschstol, toalettförhöjning, rollator och eventuellt trapphiss.",
+   "ar": "زيارة منزلية لأخصائي العلاج الوظيفي غدًا: كرسي الاستحمام، ورافعة المرحاض، والمشاية، وربما مصعد الدرج."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag arbetar dagtid och kan inte vara hos henne hela tiden. Hon behöver hjälp även på natten.",
+   "ar": "أعمل أثناء النهار ولا أستطيع البقاء معها طوال الوقت. كما أنها تحتاج إلى المساعدة في الليل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi beviljar hemtjänst fyra gånger per dygn i två veckor, sedan ny bedömning. Nattpatrull ingår.",
+   "ar": "نعتمد أربع خدمات منزلية يوميًا لمدة أسبوعين ثم نعيد التقييم. بما في ذلك الدورية الليلية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Medicinerna har ändrats. Hon har fått blodförtunnande och smärtstillande. Vem ger dem?",
+   "ar": "تغير الدواء. تناولت مضادات التخثر ومسكنات الألم. من يطعمها؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hemsjukvården tar över läkemedelshanteringen första veckan. Dosett och läkemedelslista skickas med hem.",
+   "ar": "تتولى الرعاية الصحية المنزلية إدارة الأدوية في الأسبوع الأول. علبة حبوب منع الحمل وقائمة الأدوية سوف تذهب معها إلى المنزل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om hon får feber eller såret blir rött? Vart ringer vi?",
+   "ar": "ماذا لو كانت مصابة بالحمى أو كان الجرح أحمر؟ من نتصل؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ring vårdcentralen dagtid och 1177 på kvällen. Vid akut försämring ringer ni 112.",
+   "ar": "نتصل بالمركز الصحي خلال النهار وألف ومائة وسبعة وسبعون ليلاً. ضرب مائة واثنا عشر للتفاقم الحاد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Sjukgymnasten sa att hon ska träna varje dag. Kommer någon hem och tränar med henne?",
+   "ar": "قال أخصائي العلاج الطبيعي إنها يجب أن تتدرب كل يوم. هل سيأتي أحد إلى المنزل ليتدرب معها؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, hemrehab två gånger i veckan i tre veckor, med träningsprogram på kinesiska med bilder.",
+   "ar": "نعم التأهيل المنزلي متاح مرتين في الأسبوع لمدة ثلاثة أسابيع والخطة التدريبية متوفرة باللغة الصينية وبالصور."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan utskrivningen vänta till måndag så jag hinner förbereda hemma?",
+   "ar": "هل يمكنني الانتظار حتى يوم الاثنين حتى أخرج من المستشفى؟ بهذه الطريقة لدي الوقت للاستعداد في المنزل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kommunen har tre dagar på sig efter utskrivningsklar. Vi siktar på måndag om hembesöket visar att det behövs.",
+   "ar": "لدى البلدية ثلاثة أيام للتحضير بمجرد أن يصبح الخروج جاهزًا. إذا تبين أن الزيارة المنزلية ضرورية، فإننا نسعى جاهدين ليوم الاثنين."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Skriv planen tydligt med telefonnummer, så alla syskon vet vem som gör vad.",
+   "ar": "شكرًا. يرجى كتابة خططك بوضوح وإدراج أرقام الهواتف حتى يعرف جميع الأشقاء من يفعل ماذا."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkomna till vårdplaneringen. Din mamma är medicinskt färdigbehandlad och ska skrivas ut på fredag.",
+   "answer_start": 15.87,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا بكم في اجتماع تخطيط الرعاية. أكملت والدتك العلاج الطبي وخرجت من المستشفى يوم الجمعة.",
+   "end": 25.01
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 26.51,
+   "orig_lang": "ar",
+   "orig_text": "لقد خضعت لعملية جراحية في الورك منذ خمسة أيام. وما زالت لا تستطيع الذهاب إلى المرحاض بمفردها.",
+   "answer_start": 42.59,
+   "answer_lang": "sv",
+   "answer_text": "Hon opererade höften för fem dagar sedan. Hon kan ännu inte gå till toaletten själv.",
+   "end": 50.46
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 51.96,
+   "orig_lang": "sv",
+   "orig_text": "Regionen ansvarar för rehabilitering och kommunen för hemtjänst. Vi gör en samordnad individuell plan, SIP.",
+   "answer_start": 70.8,
+   "answer_lang": "ar",
+   "answer_text": "المناطق مسؤولة عن إعادة التأهيل والبلديات مسؤولة عن الخدمات المنزلية. نقوم بتطوير خطة فردية منسقة، تُعرف باسم SIP.",
+   "end": 82.99
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 84.49,
+   "orig_lang": "ar",
+   "orig_text": "ومن يقرر ما تحتاجه في المنزل؟ الشقة في الطابق الثالث ولا يوجد مصعد.",
+   "answer_start": 97.44,
+   "answer_lang": "sv",
+   "answer_text": "Vem bestämmer vad hon behöver hemma? Lägenheten är på tredje våningen utan hiss.",
+   "end": 105.24
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 106.74,
+   "orig_lang": "sv",
+   "orig_text": "Arbetsterapeuten gör hembesök i morgon: duschstol, toalettförhöjning, rollator och eventuellt trapphiss.",
+   "answer_start": 122.81,
+   "answer_lang": "ar",
+   "answer_text": "زيارة منزلية لأخصائي العلاج الوظيفي غدًا: كرسي الاستحمام، ورافعة المرحاض، والمشاية، وربما مصعد الدرج.",
+   "end": 133.37
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 134.87,
+   "orig_lang": "ar",
+   "orig_text": "أعمل أثناء النهار ولا أستطيع البقاء معها طوال الوقت. كما أنها تحتاج إلى المساعدة في الليل.",
+   "answer_start": 149.5,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetar dagtid och kan inte vara hos henne hela tiden. Hon behöver hjälp även på natten.",
+   "end": 157.26
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 158.76,
+   "orig_lang": "sv",
+   "orig_text": "Vi beviljar hemtjänst fyra gånger per dygn i två veckor, sedan ny bedömning. Nattpatrull ingår.",
+   "answer_start": 175.1,
+   "answer_lang": "ar",
+   "answer_text": "نعتمد أربع خدمات منزلية يوميًا لمدة أسبوعين ثم نعيد التقييم. بما في ذلك الدورية الليلية.",
+   "end": 184.89
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 186.39,
+   "orig_lang": "ar",
+   "orig_text": "تغير الدواء. تناولت مضادات التخثر ومسكنات الألم. من يطعمها؟",
+   "answer_start": 200.55,
+   "answer_lang": "sv",
+   "answer_text": "Medicinerna har ändrats. Hon har fått blodförtunnande och smärtstillande. Vem ger dem?",
+   "end": 209.93
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 211.43,
+   "orig_lang": "sv",
+   "orig_text": "Hemsjukvården tar över läkemedelshanteringen första veckan. Dosett och läkemedelslista skickas med hem.",
+   "answer_start": 228.56,
+   "answer_lang": "ar",
+   "answer_text": "تتولى الرعاية الصحية المنزلية إدارة الأدوية في الأسبوع الأول. علبة حبوب منع الحمل وقائمة الأدوية سوف تذهب معها إلى المنزل.",
+   "end": 240.3
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 241.8,
+   "orig_lang": "ar",
+   "orig_text": "ماذا لو كانت مصابة بالحمى أو كان الجرح أحمر؟ من نتصل؟",
+   "answer_start": 252.83,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om hon får feber eller såret blir rött? Vart ringer vi?",
+   "end": 259.74
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 261.24,
+   "orig_lang": "sv",
+   "orig_text": "Ring vårdcentralen dagtid och 1177 på kvällen. Vid akut försämring ringer ni 112.",
+   "answer_start": 278.44,
+   "answer_lang": "ar",
+   "answer_text": "نتصل بالمركز الصحي خلال النهار وألف ومائة وسبعة وسبعون ليلاً. ضرب مائة واثنا عشر للتفاقم الحاد.",
+   "end": 288.83
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 290.33,
+   "orig_lang": "ar",
+   "orig_text": "قال أخصائي العلاج الطبيعي إنها يجب أن تتدرب كل يوم. هل سيأتي أحد إلى المنزل ليتدرب معها؟",
+   "answer_start": 305.15,
+   "answer_lang": "sv",
+   "answer_text": "Sjukgymnasten sa att hon ska träna varje dag. Kommer någon hem och tränar med henne?",
+   "end": 312.45
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 313.95,
+   "orig_lang": "sv",
+   "orig_text": "Ja, hemrehab två gånger i veckan i tre veckor, med träningsprogram på kinesiska med bilder.",
+   "answer_start": 328.42,
+   "answer_lang": "ar",
+   "answer_text": "نعم التأهيل المنزلي متاح مرتين في الأسبوع لمدة ثلاثة أسابيع والخطة التدريبية متوفرة باللغة الصينية وبالصور.",
+   "end": 338.77
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 340.27,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني الانتظار حتى يوم الاثنين حتى أخرج من المستشفى؟ بهذه الطريقة لدي الوقت للاستعداد في المنزل.",
+   "answer_start": 356.91,
+   "answer_lang": "sv",
+   "answer_text": "Kan utskrivningen vänta till måndag så jag hinner förbereda hemma?",
+   "end": 362.06
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 363.56,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen har tre dagar på sig efter utskrivningsklar. Vi siktar på måndag om hembesöket visar att det behövs.",
+   "answer_start": 381.12,
+   "answer_lang": "ar",
+   "answer_text": "لدى البلدية ثلاثة أيام للتحضير بمجرد أن يصبح الخروج جاهزًا. إذا تبين أن الزيارة المنزلية ضرورية، فإننا نسعى جاهدين ليوم الاثنين.",
+   "end": 394.01
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 395.51,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. يرجى كتابة خططك بوضوح وإدراج أرقام الهواتف حتى يعرف جميع الأشقاء من يفعل ماذا.",
+   "answer_start": 411.22,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Skriv planen tydligt med telefonnummer, så alla syskon vet vem som gör vad.",
+   "end": 418.76
+  }
+ ],
+ "duration": 420.98
+}

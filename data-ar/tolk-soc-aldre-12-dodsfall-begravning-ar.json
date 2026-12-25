@@ -1,0 +1,291 @@
+{
+ "title": "亲人去世与葬礼事务 (Dödsfall och begravning)",
+ "lang": "ar",
+ "stem": "tolk-soc-aldre-12-dodsfall-begravning",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Jag beklagar sorgen. Din make avled i går kväll på boendet, lugnt och utan smärta.",
+   "ar": "أرجو التعازي. لقد توفي زوجك بسلام ودون ألم في منزله الليلة الماضية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag hann hålla hans hand. Vad måste jag göra nu med alla papper?",
+   "ar": "شكرًا. مسكت لمصافحته. ماذا أفعل بكل الملفات الآن؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Boendet meddelar Skatteverket och läkaren utfärdar dödsbevis. Du kontaktar en begravningsbyrå för planering.",
+   "ar": "يتم إخطار محل الإقامة لمصلحة الضرائب ويصدر الطبيب شهادة الوفاة. عليك الاتصال بشركة الجنازة لاتخاذ الترتيبات اللازمة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han ville kremeras och askan spridas i havet. Är det tillåtet i Sverige?",
+   "ar": "كان يرغب في حرق جثته ونثر رماده في البحر. هل مسموح به في السويد؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kremering är vanligt. Askspridning kräver tillstånd från länsstyrelsen och ska ske på lämplig plats.",
+   "ar": "حرق الجثث أمر شائع. يتطلب نثر الرماد الحصول على إذن من المقاطعة ويجب أن يتم في مكان مناسب."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi är buddhister. Kan vi ha en ceremoni med munk och rökelse på begravningsbyrån?",
+   "ar": "نحن بوذيون. هل يجوز إقامة مراسم الرهبان والبخور في شركة جنائزية؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, begravningsbyrån ordnar lokal och ni väljer ceremoni. Begravningsavgiften täcker gravplats och krematorium.",
+   "ar": "نعم، ستقوم شركة الجنازة بترتيب المكان وسيكون الحفل من اختيارك. تغطي رسوم الجنازة المقبرة ومحرقة الجثث."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur snabbt måste begravningen ske? Barnen ska flyga hit från Kina och Kanada.",
+   "ar": "متى يجب أن تتم الجنازة؟ يأتي الأطفال بالطائرة من الصين وكندا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kremering eller gravsättning ska ske inom en månad efter dödsfallet, om inte Skatteverket ger anstånd.",
+   "ar": "يجب أن يتم حرق الجثة أو دفنها خلال شهر واحد من الوفاة، ما لم تمنح إدارة الإيرادات تمديدًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer med hans rum på boendet och sakerna? Jag orkar inte tömma allt nu.",
+   "ar": "ماذا يحدث لغرفته وممتلكاته في السكن؟ ليس لدي الطاقة لتفريغ كل شيء الآن."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Rummet ska tömmas inom två veckor, men vi kan hjälpa till och förvara saker kort tid. Avgift debiteras till dödsdagen.",
+   "ar": "يجب أن يتم إخلاء الغرفة خلال أسبوعين، ولكن يمكننا المساعدة وتخزين العناصر لفترة قصيرة من الزمن. يتم احتساب الرسوم حتى تاريخ الوفاة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bouppteckning har jag hört om. När ska den göras och vem hjälper mig?",
+   "ar": "لقد سمعت عن جرد العقارات. متى سيتم ذلك ومن سيساعدني؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bouppteckning görs inom tre månader och registreras hos Skatteverket. Begravningsbyrån eller jurist kan hjälpa.",
+   "ar": "يتم الانتهاء من جرد العقارات خلال ثلاثة أشهر وتسجيلها لدى مأمورية الضرائب. يمكن لشركة الجنازة أو المحامي المساعدة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hans pension och bankkonton då? Jag vet inte alla lösenord.",
+   "ar": "وماذا عن معاشه التقاعدي وحساباته المصرفية؟ أنا لا أعرف كل كلمات المرور."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Pensionsmyndigheten stoppar utbetalningen. Banken spärrar konton tills bouppteckningen är klar, men räkningar kan betalas.",
+   "ar": "توقف مكتب التقاعد عن الدفع. قام البنك بتجميد الحساب حتى الانتهاء من جرد التركة، ولكن يمكن دفع الفاتورة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack för lugnet. Jag ringer barnen i kväll och så träffar vi begravningsbyrån på torsdag med tolk.",
+   "ar": "شكرا لسلامك. سأتصل بالأطفال الليلة وأحضر مترجمًا لرؤية شركة الجنازة يوم الخميس."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag beklagar sorgen. Din make avled i går kväll på boendet, lugnt och utan smärta.",
+   "answer_start": 15.26,
+   "answer_lang": "ar",
+   "answer_text": "أرجو التعازي. لقد توفي زوجك بسلام ودون ألم في منزله الليلة الماضية.",
+   "end": 23.03
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 24.53,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. مسكت لمصافحته. ماذا أفعل بكل الملفات الآن؟",
+   "answer_start": 37.85,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag hann hålla hans hand. Vad måste jag göra nu med alla papper?",
+   "end": 45.2
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 46.7,
+   "orig_lang": "sv",
+   "orig_text": "Boendet meddelar Skatteverket och läkaren utfärdar dödsbevis. Du kontaktar en begravningsbyrå för planering.",
+   "answer_start": 65.19,
+   "answer_lang": "ar",
+   "answer_text": "يتم إخطار محل الإقامة لمصلحة الضرائب ويصدر الطبيب شهادة الوفاة. عليك الاتصال بشركة الجنازة لاتخاذ الترتيبات اللازمة.",
+   "end": 76.57
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 78.07,
+   "orig_lang": "ar",
+   "orig_text": "كان يرغب في حرق جثته ونثر رماده في البحر. هل مسموح به في السويد؟",
+   "answer_start": 90.83,
+   "answer_lang": "sv",
+   "answer_text": "Han ville kremeras och askan spridas i havet. Är det tillåtet i Sverige?",
+   "end": 98.22
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 99.72,
+   "orig_lang": "sv",
+   "orig_text": "Kremering är vanligt. Askspridning kräver tillstånd från länsstyrelsen och ska ske på lämplig plats.",
+   "answer_start": 115.38,
+   "answer_lang": "ar",
+   "answer_text": "حرق الجثث أمر شائع. يتطلب نثر الرماد الحصول على إذن من المقاطعة ويجب أن يتم في مكان مناسب.",
+   "end": 125.34
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 126.84,
+   "orig_lang": "ar",
+   "orig_text": "نحن بوذيون. هل يجوز إقامة مراسم الرهبان والبخور في شركة جنائزية؟",
+   "answer_start": 139.79,
+   "answer_lang": "sv",
+   "answer_text": "Vi är buddhister. Kan vi ha en ceremoni med munk och rökelse på begravningsbyrån?",
+   "end": 147.52
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 149.02,
+   "orig_lang": "sv",
+   "orig_text": "Ja, begravningsbyrån ordnar lokal och ni väljer ceremoni. Begravningsavgiften täcker gravplats och krematorium.",
+   "answer_start": 167.33,
+   "answer_lang": "ar",
+   "answer_text": "نعم، ستقوم شركة الجنازة بترتيب المكان وسيكون الحفل من اختيارك. تغطي رسوم الجنازة المقبرة ومحرقة الجثث.",
+   "end": 178.78
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 180.28,
+   "orig_lang": "ar",
+   "orig_text": "متى يجب أن تتم الجنازة؟ يأتي الأطفال بالطائرة من الصين وكندا.",
+   "answer_start": 192.43,
+   "answer_lang": "sv",
+   "answer_text": "Hur snabbt måste begravningen ske? Barnen ska flyga hit från Kina och Kanada.",
+   "end": 199.99
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 201.49,
+   "orig_lang": "sv",
+   "orig_text": "Kremering eller gravsättning ska ske inom en månad efter dödsfallet, om inte Skatteverket ger anstånd.",
+   "answer_start": 215.88,
+   "answer_lang": "ar",
+   "answer_text": "يجب أن يتم حرق الجثة أو دفنها خلال شهر واحد من الوفاة، ما لم تمنح إدارة الإيرادات تمديدًا.",
+   "end": 224.71
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 226.21,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يحدث لغرفته وممتلكاته في السكن؟ ليس لدي الطاقة لتفريغ كل شيء الآن.",
+   "answer_start": 239.91,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer med hans rum på boendet och sakerna? Jag orkar inte tömma allt nu.",
+   "end": 247.14
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 248.64,
+   "orig_lang": "sv",
+   "orig_text": "Rummet ska tömmas inom två veckor, men vi kan hjälpa till och förvara saker kort tid. Avgift debiteras till dödsdagen.",
+   "answer_start": 267.79,
+   "answer_lang": "ar",
+   "answer_text": "يجب أن يتم إخلاء الغرفة خلال أسبوعين، ولكن يمكننا المساعدة وتخزين العناصر لفترة قصيرة من الزمن. يتم احتساب الرسوم حتى تاريخ الوفاة.",
+   "end": 281.37
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 282.87,
+   "orig_lang": "ar",
+   "orig_text": "لقد سمعت عن جرد العقارات. متى سيتم ذلك ومن سيساعدني؟",
+   "answer_start": 294.51,
+   "answer_lang": "sv",
+   "answer_text": "Bouppteckning har jag hört om. När ska den göras och vem hjälper mig?",
+   "end": 301.19
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 302.69,
+   "orig_lang": "sv",
+   "orig_text": "Bouppteckning görs inom tre månader och registreras hos Skatteverket. Begravningsbyrån eller jurist kan hjälpa.",
+   "answer_start": 320.71,
+   "answer_lang": "ar",
+   "answer_text": "يتم الانتهاء من جرد العقارات خلال ثلاثة أشهر وتسجيلها لدى مأمورية الضرائب. يمكن لشركة الجنازة أو المحامي المساعدة.",
+   "end": 332.16
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 333.66,
+   "orig_lang": "ar",
+   "orig_text": "وماذا عن معاشه التقاعدي وحساباته المصرفية؟ أنا لا أعرف كل كلمات المرور.",
+   "answer_start": 346.7,
+   "answer_lang": "sv",
+   "answer_text": "Hans pension och bankkonton då? Jag vet inte alla lösenord.",
+   "end": 353.49
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 354.99,
+   "orig_lang": "sv",
+   "orig_text": "Pensionsmyndigheten stoppar utbetalningen. Banken spärrar konton tills bouppteckningen är klar, men räkningar kan betalas.",
+   "answer_start": 374.67,
+   "answer_lang": "ar",
+   "answer_text": "توقف مكتب التقاعد عن الدفع. قام البنك بتجميد الحساب حتى الانتهاء من جرد التركة، ولكن يمكن دفع الفاتورة.",
+   "end": 385.35
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 386.85,
+   "orig_lang": "ar",
+   "orig_text": "شكرا لسلامك. سأتصل بالأطفال الليلة وأحضر مترجمًا لرؤية شركة الجنازة يوم الخميس.",
+   "answer_start": 402.65,
+   "answer_lang": "sv",
+   "answer_text": "Tack för lugnet. Jag ringer barnen i kväll och så träffar vi begravningsbyrån på torsdag med tolk.",
+   "end": 410.88
+  }
+ ],
+ "duration": 413.12
+}

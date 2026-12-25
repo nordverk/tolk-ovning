@@ -1,0 +1,308 @@
+{
+ "title": "三：住房需求与 Bostad först",
+ "lang": "ar",
+ "stem": "tolk-ovning-03-boende-bostad-forst",
+ "domain": "social",
+ "group": "basis",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Nu ska vi prata om boende. Du sa att du sover hos en kompis ibland och på akutboendet ibland. Hur länge har du varit utan egen bostad?",
+   "ar": "الآن عن السكن. لقد قلت أنك تنام أحيانًا مع الأصدقاء وأحيانًا في أماكن إقامة الطوارئ. منذ متى وأنت بلا مكان خاص بك؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Sen i augusti. Jag blev vräkt från min lägenhet i Araby. Hyran var sex tusen fyra hundra femtio kronor i månaden, jag klarade inte det.",
+   "ar": "ابتداء من أغسطس. لقد طردت من شقة العربي. الإيجار هو ستة ألفًا وأربعمائة وخمسون كرونة شهريًا ولا أستطيع تحمله."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Blev du vräkt på grund av hyresskulder, eller var det något annat också?",
+   "ar": "هل تم طردك بسبب سداد الإيجار أم كان هناك سبب آخر؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Skulder, tre månader. Och grannarna klagade på störningar. Jag skäms, men… det var mycket festande då.",
+   "ar": "متأخرات الإيجار، ثلاثة أشهر. كما اشتكى الجيران من أنني كنت مصدر إزعاج. لقد شعرت بالخجل، ولكن... لقد احتفلت وشربت كثيرًا في ذلك الوقت."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hur många nätter i veckan sover du på akutboendet nu? Och känner du dig trygg där?",
+   "ar": "كم ليلة في الأسبوع تنام حاليًا في أماكن الإقامة الطارئة؟ هل تشعر بالأمان هناك؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Kanske fyra nätter. Resten hos kompisen, men hans tjej vill inte ha mig där längre. På akutboendet blir man väckt klockan sju och måste ut klockan åtta. Det är jobbigt, speciellt på vintern.",
+   "ar": "حوالي أربع ليال. وفي أحيان أخرى كنت في منزل أحد الأصدقاء، لكن صديقته لم تكن تريدني أن أعيش هناك بعد الآن. تتطلب الإقامة في حالات الطوارئ مكالمة إيقاظ في الساعة السابعة صباحًا ويجب الخروج في الساعة الثامنة. إنه أمر غير مريح للغاية، خاصة في فصل الشتاء."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag förstår. Det finns en insats som heter Bostad först. Tanken är att du först får en egen lägenhet med kontrakt, och sedan får du stöd med andra saker, till exempel beroende och ekonomi. Man behöver alltså inte vara nykter först.",
+   "ar": "أفهم. هناك إجراء يسمى Bostad först، أو الإسكان أولاً. الفكرة هي أن نمنحك شقتك الخاصة بعقد أولاً، ثم ندعمك في مجالات أخرى، مثل الإدمان والشؤون المالية. بمعنى آخر، ليست هناك حاجة للتوقف عن الشرب أولاً."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vänta, menar du allvar? Jag får en lägenhet fast jag dricker? Det låter för bra för att vara sant.",
+   "ar": "انتظر، هل أنت جاد؟ هل يمكنني الحصول على شقة إذا شربت؟ يبدو الأمر جيدًا جدًا لدرجة يصعب تصديقها."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, det är så det fungerar. Men det finns villkor: du ska betala hyran, sköta lägenheten och ha regelbunden kontakt med ett boendeteam, ungefär två gånger i veckan i början.",
+   "ar": "نعم، هذه هي الطريقة التي تعمل بها. ولكن هناك شروط: أن تدفع الإيجار، وتحافظ على شقتك، وأن تكون على اتصال منتظم مع فريق دعم الإسكان، ربما مرتين في الأسبوع للبدء."
+  },
+  {
+   "speaker": "client",
+   "sv": "Två gånger i veckan… vad gör de då? Kontrollerar de mig?",
+   "ar": "مرتين في الأسبوع...ماذا يفعلون؟ تتجسس علي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, de stöttar dig i vardagen: räkningar, matinköp, kontakt med vården. Det kallas boendestöd. Du bestämmer tillsammans med dem vad ni ska jobba med.",
+   "ar": "لا، إنهم يدعمونك في الحياة اليومية: دفع الفواتير، وشراء الطعام، والاتصال بمقدمي الخدمات الطبية. وهذا ما يسمى الدعم السكني. عليك أن تقرر معهم ما يجب التعامل معه."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej. Men hur lång tid tar det? Jag har hört att kön är jättelång.",
+   "ar": "حسنًا. ولكن إلى متى؟ سمعت أن قائمة الانتظار كانت طويلة للغاية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Just nu är väntetiden ungefär tre till sex månader. Under tiden kan vi ansöka om akutboende i längre perioder, så att du slipper söka plats varje kväll.",
+   "ar": "وتتراوح فترة الانتظار الحالية بين ثلاثة وستة أشهر. خلال هذا الوقت، يمكننا التقدم بطلب للحصول على إقامة طارئة لفترة أطول حتى لا تضطر إلى البحث عن سرير كل ليلة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tre till sex månader… det är länge när man sover ute ibland. Men det är bättre än ingenting, antar jag.",
+   "ar": "من ثلاثة إلى ستة أشهر... أحيانًا تكون هذه فترة طويلة بالنسبة للأشخاص الذين ينامون في الخارج. لكن هذا أفضل من لا شيء، على ما أعتقد."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag vet. Och det är viktigt att du håller kontakten med oss under väntetiden. Om du försvinner i flera veckor kan du förlora din plats i kön.",
+   "ar": "أنا أعرف. ومن المهم أن تظل على اتصال معنا أثناء الانتظار. إذا اختفيت لأسابيع، فقد تفقد مكانك في الطابور."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag ska försöka. Men min mobil är trasig, batteriet dör hela tiden.",
+   "ar": "أنا أبذل قصارى جهدي. لكن هاتفي معطل والبطارية فارغة دائمًا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då skriver vi ner nästa tid på papper också. Och du kan alltid komma till receptionen på måndagar mellan klockan nio och elva om du behöver nå oss.",
+   "ar": "ثم دعونا نكتب في المرة القادمة على الورق. إذا كنت تريد رؤيتنا، يمكنك أيضًا الحضور إلى مكتب الاستقبال من الساعة تسعة إلى أحد عشر صباحًا كل يوم اثنين."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Nu ska vi prata om boende. Du sa att du sover hos en kompis ibland och på akutboendet ibland. Hur länge har du varit utan egen bostad?",
+   "answer_start": 22.37,
+   "answer_lang": "ar",
+   "answer_text": "الآن عن السكن. لقد قلت أنك تنام أحيانًا مع الأصدقاء وأحيانًا في أماكن إقامة الطوارئ. منذ متى وأنت بلا مكان خاص بك؟",
+   "end": 34.75
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 36.25,
+   "orig_lang": "ar",
+   "orig_text": "ابتداء من أغسطس. لقد طردت من شقة العربي. الإيجار هو ستة ألفًا وأربعمائة وخمسون كرونة شهريًا ولا أستطيع تحمله.",
+   "answer_start": 57.43,
+   "answer_lang": "sv",
+   "answer_text": "Sen i augusti. Jag blev vräkt från min lägenhet i Araby. Hyran var sex tusen fyra hundra femtio kronor i månaden, jag klarade inte det.",
+   "end": 70.23
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 71.73,
+   "orig_lang": "sv",
+   "orig_text": "Blev du vräkt på grund av hyresskulder, eller var det något annat också?",
+   "answer_start": 82.19,
+   "answer_lang": "ar",
+   "answer_text": "هل تم طردك بسبب سداد الإيجار أم كان هناك سبب آخر؟",
+   "end": 87.54
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 89.04,
+   "orig_lang": "ar",
+   "orig_text": "متأخرات الإيجار، ثلاثة أشهر. كما اشتكى الجيران من أنني كنت مصدر إزعاج. لقد شعرت بالخجل، ولكن... لقد احتفلت وشربت كثيرًا في ذلك الوقت.",
+   "answer_start": 115.37,
+   "answer_lang": "sv",
+   "answer_text": "Skulder, tre månader. Och grannarna klagade på störningar. Jag skäms, men… det var mycket festande då.",
+   "end": 126.12
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 127.62,
+   "orig_lang": "sv",
+   "orig_text": "Hur många nätter i veckan sover du på akutboendet nu? Och känner du dig trygg där?",
+   "answer_start": 141.17,
+   "answer_lang": "ar",
+   "answer_text": "كم ليلة في الأسبوع تنام حاليًا في أماكن الإقامة الطارئة؟ هل تشعر بالأمان هناك؟",
+   "end": 149.09
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 150.59,
+   "orig_lang": "ar",
+   "orig_text": "حوالي أربع ليال. وفي أحيان أخرى كنت في منزل أحد الأصدقاء، لكن صديقته لم تكن تريدني أن أعيش هناك بعد الآن. تتطلب الإقامة في حالات الطوارئ مكالمة إيقاظ في الساعة السابعة صباحًا ويجب الخروج في الساعة الثامنة. إنه أمر غير مريح للغاية، خاصة في فصل الشتاء.",
+   "answer_start": 187.06,
+   "answer_lang": "sv",
+   "answer_text": "Kanske fyra nätter. Resten hos kompisen, men hans tjej vill inte ha mig där längre. På akutboendet blir man väckt klockan sju och måste ut klockan åtta. Det är jobbigt, speciellt på vintern.",
+   "end": 203.24
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 204.74,
+   "orig_lang": "sv",
+   "orig_text": "Jag förstår. Det finns en insats som heter Bostad först. Tanken är att du först får en egen lägenhet med kontrakt, och sedan får du stöd med andra saker, till exempel beroende och ekonomi. Man behöver alltså inte vara nykter först.",
+   "answer_start": 238.66,
+   "answer_lang": "ar",
+   "answer_text": "أفهم. هناك إجراء يسمى Bostad först، أو الإسكان أولاً. الفكرة هي أن نمنحك شقتك الخاصة بعقد أولاً، ثم ندعمك في مجالات أخرى، مثل الإدمان والشؤون المالية. بمعنى آخر، ليست هناك حاجة للتوقف عن الشرب أولاً.",
+   "end": 260.69
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 262.19,
+   "orig_lang": "ar",
+   "orig_text": "انتظر، هل أنت جاد؟ هل يمكنني الحصول على شقة إذا شربت؟ يبدو الأمر جيدًا جدًا لدرجة يصعب تصديقها.",
+   "answer_start": 281.5,
+   "answer_lang": "sv",
+   "answer_text": "Vänta, menar du allvar? Jag får en lägenhet fast jag dricker? Det låter för bra för att vara sant.",
+   "end": 291.83
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 293.33,
+   "orig_lang": "sv",
+   "orig_text": "Ja, det är så det fungerar. Men det finns villkor: du ska betala hyran, sköta lägenheten och ha regelbunden kontakt med ett boendeteam, ungefär två gånger i veckan i början.",
+   "answer_start": 318.51,
+   "answer_lang": "ar",
+   "answer_text": "نعم، هذه هي الطريقة التي تعمل بها. ولكن هناك شروط: أن تدفع الإيجار، وتحافظ على شقتك، وأن تكون على اتصال منتظم مع فريق دعم الإسكان، ربما مرتين في الأسبوع للبدء.",
+   "end": 335.43
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 336.93,
+   "orig_lang": "ar",
+   "orig_text": "مرتين في الأسبوع...ماذا يفعلون؟ تتجسس علي؟",
+   "answer_start": 347.54,
+   "answer_lang": "sv",
+   "answer_text": "Två gånger i veckan… vad gör de då? Kontrollerar de mig?",
+   "end": 353.78
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 355.28,
+   "orig_lang": "sv",
+   "orig_text": "Nej, de stöttar dig i vardagen: räkningar, matinköp, kontakt med vården. Det kallas boendestöd. Du bestämmer tillsammans med dem vad ni ska jobba med.",
+   "answer_start": 380.67,
+   "answer_lang": "ar",
+   "answer_text": "لا، إنهم يدعمونك في الحياة اليومية: دفع الفواتير، وشراء الطعام، والاتصال بمقدمي الخدمات الطبية. وهذا ما يسمى الدعم السكني. عليك أن تقرر معهم ما يجب التعامل معه.",
+   "end": 397.71
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 399.21,
+   "orig_lang": "ar",
+   "orig_text": "حسنًا. ولكن إلى متى؟ سمعت أن قائمة الانتظار كانت طويلة للغاية.",
+   "answer_start": 413.84,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Men hur lång tid tar det? Jag har hört att kön är jättelång.",
+   "end": 421.69
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 423.19,
+   "orig_lang": "sv",
+   "orig_text": "Just nu är väntetiden ungefär tre till sex månader. Under tiden kan vi ansöka om akutboende i längre perioder, så att du slipper söka plats varje kväll.",
+   "answer_start": 445.3,
+   "answer_lang": "ar",
+   "answer_text": "وتتراوح فترة الانتظار الحالية بين ثلاثة وستة أشهر. خلال هذا الوقت، يمكننا التقدم بطلب للحصول على إقامة طارئة لفترة أطول حتى لا تضطر إلى البحث عن سرير كل ليلة.",
+   "end": 460.87
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 462.37,
+   "orig_lang": "ar",
+   "orig_text": "من ثلاثة إلى ستة أشهر... أحيانًا تكون هذه فترة طويلة بالنسبة للأشخاص الذين ينامون في الخارج. لكن هذا أفضل من لا شيء، على ما أعتقد.",
+   "answer_start": 484.96,
+   "answer_lang": "sv",
+   "answer_text": "Tre till sex månader… det är länge när man sover ute ibland. Men det är bättre än ingenting, antar jag.",
+   "end": 493.1
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 494.6,
+   "orig_lang": "sv",
+   "orig_text": "Jag vet. Och det är viktigt att du håller kontakten med oss under väntetiden. Om du försvinner i flera veckor kan du förlora din plats i kön.",
+   "answer_start": 515.86,
+   "answer_lang": "ar",
+   "answer_text": "أنا أعرف. ومن المهم أن تظل على اتصال معنا أثناء الانتظار. إذا اختفيت لأسابيع، فقد تفقد مكانك في الطابور.",
+   "end": 527.21
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 528.71,
+   "orig_lang": "ar",
+   "orig_text": "أنا أبذل قصارى جهدي. لكن هاتفي معطل والبطارية فارغة دائمًا.",
+   "answer_start": 540.63,
+   "answer_lang": "sv",
+   "answer_text": "Jag ska försöka. Men min mobil är trasig, batteriet dör hela tiden.",
+   "end": 548.31
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 549.81,
+   "orig_lang": "sv",
+   "orig_text": "Då skriver vi ner nästa tid på papper också. Och du kan alltid komma till receptionen på måndagar mellan klockan nio och elva om du behöver nå oss.",
+   "answer_start": 569.91,
+   "answer_lang": "ar",
+   "answer_text": "ثم دعونا نكتب في المرة القادمة على الورق. إذا كنت تريد رؤيتنا، يمكنك أيضًا الحضور إلى مكتب الاستقبال من الساعة تسعة إلى أحد عشر صباحًا كل يوم اثنين.",
+   "end": 583.83
+  }
+ ],
+ "duration": 586.1
+}

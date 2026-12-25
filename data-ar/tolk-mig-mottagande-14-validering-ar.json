@@ -1,0 +1,291 @@
+{
+ "title": "学历与职业技能验证 (Validering av utbildning och yrkeskunskaper)",
+ "lang": "ar",
+ "stem": "tolk-mig-mottagande-14-validering",
+ "domain": "migration",
+ "group": "migration",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har en universitetsexamen i ekonomi från hemlandet. Vi ska ansöka om bedömning hos Universitets- och högskolerådet, UHR.",
+   "ar": "لديك شهادة جامعية في الاقتصاد من بلدك الأصلي. نحن نتقدم بطلب للحصول على تقييم من لجنة الجامعات والتعليم العالي (UHR)."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad innebär bedömningen? Får jag en svensk examen?",
+   "ar": "ماذا يعني التقييم؟ هل أحصل على شهادة سويدية؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "UHR jämför din utbildning med svensk utbildning och utfärdar ett utlåtande som du visar arbetsgivare.",
+   "ar": "تقوم UHR بمقارنة مؤهلاتك الأكاديمية مع المؤهلات السويدية وتصدر لك خطاب رأي لتقديمه إلى صاحب العمل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vilka handlingar behöver jag skicka in?",
+   "ar": "ما هي المستندات التي يجب تقديمها؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Examensbevis och betygsutdrag på originalspråk och översatta till svenska eller engelska av auktoriserad översättare.",
+   "ar": "الشهادات والنصوص الأصلية مع ترجمة باللغة السويدية أو الإنجليزية بواسطة مترجم معتمد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mina original förstördes när vi flydde. Finns det någon annan väg?",
+   "ar": "تم تدمير الأصل أثناء الهروب. هل هناك طرق أخرى؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "UHR kan göra en beskrivning av utbildningen utifrån intervju och andra bevis om handlingar saknas av godtagbara skäl.",
+   "ar": "إذا كانت الوثائق مفقودة لأسباب مقبولة، فقد تصف UHR المؤهلات الأكاديمية بناءً على المقابلات والأدلة الأخرى."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har också arbetat som bokförare i fem år. Kan yrkeskunskaper valideras?",
+   "ar": "عملت أيضًا كمحاسب لمدة خمس سنوات. هل يمكن التحقق من المهارات المهنية؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, validering av yrkeskunskaper sker genom Arbetsförmedlingen och branschorganisationer, ofta med praktiska prov.",
+   "ar": "نعم، يتم التحقق من المهارات المهنية من خلال مكاتب التوظيف والمنظمات الصناعية، وغالبًا ما يتم ذلك من خلال اختبارات عملية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Behöver jag komplettera med svenska kurser för att arbeta som ekonom här?",
+   "ar": "هل أحتاج إلى استكمال الدورات السويدية لكي أصبح خبيرًا اقتصاديًا هنا؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ofta behövs kurser i svensk redovisning och skatterätt samt goda kunskaper i svenska. Komvux och yrkeshögskolan har utbildningar.",
+   "ar": "عادة ما تكون هناك حاجة إلى دورات في المحاسبة السويدية وقانون الضرائب واللغة السويدية الجيدة. هناك دورات في تعليم الكبار والتعليم العالي المهني."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång tid tar UHR:s bedömning och kostar den något?",
+   "ar": "ما هي المدة التي يستغرقها تقييم UHR وهل هناك رسوم؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bedömningen är avgiftsfri och tar ofta några månader. Under tiden fortsätter du SFI och praktik.",
+   "ar": "التقييمات مجانية وعادة ما تستغرق بضعة أشهر. استمر في SFI والتدريب خلال هذا الوقت."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag skickar in ansökan digitalt i dag med de kopior jag har kvar.",
+   "ar": "لقد قدمت طلبي عبر الإنترنت اليوم وأرفقت النسخ المتبقية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Under tiden kan du också gå en kort kurs i svensk bokföring för att stärka din ansökan.",
+   "ar": "خلال هذه الفترة، يمكنك أيضًا الالتحاق بدورة قصيرة في مسك الدفاتر السويدية لتعزيز طلبك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det gör jag gärna. Jag anmäler mig till kursen och fortsätter öva svenska varje dag.",
+   "ar": "أحب أن. لقد قمت بالتسجيل في الفصول الدراسية واستمرت في ممارسة اللغة السويدية كل يوم."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har en universitetsexamen i ekonomi från hemlandet. Vi ska ansöka om bedömning hos Universitets- och högskolerådet, UHR.",
+   "answer_start": 20.17,
+   "answer_lang": "ar",
+   "answer_text": "لديك شهادة جامعية في الاقتصاد من بلدك الأصلي. نحن نتقدم بطلب للحصول على تقييم من لجنة الجامعات والتعليم العالي (UHR).",
+   "end": 31.98
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 33.48,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يعني التقييم؟ هل أحصل على شهادة سويدية؟",
+   "answer_start": 43.2,
+   "answer_lang": "sv",
+   "answer_text": "Vad innebär bedömningen? Får jag en svensk examen?",
+   "end": 49.23
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 50.73,
+   "orig_lang": "sv",
+   "orig_text": "UHR jämför din utbildning med svensk utbildning och utfärdar ett utlåtande som du visar arbetsgivare.",
+   "answer_start": 63.84,
+   "answer_lang": "ar",
+   "answer_text": "تقوم UHR بمقارنة مؤهلاتك الأكاديمية مع المؤهلات السويدية وتصدر لك خطاب رأي لتقديمه إلى صاحب العمل.",
+   "end": 73.63
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 75.13,
+   "orig_lang": "ar",
+   "orig_text": "ما هي المستندات التي يجب تقديمها؟",
+   "answer_start": 81.76,
+   "answer_lang": "sv",
+   "answer_text": "Vilka handlingar behöver jag skicka in?",
+   "end": 85.14
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 86.64,
+   "orig_lang": "sv",
+   "orig_text": "Examensbevis och betygsutdrag på originalspråk och översatta till svenska eller engelska av auktoriserad översättare.",
+   "answer_start": 102.95,
+   "answer_lang": "ar",
+   "answer_text": "الشهادات والنصوص الأصلية مع ترجمة باللغة السويدية أو الإنجليزية بواسطة مترجم معتمد.",
+   "end": 111.21
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 112.71,
+   "orig_lang": "ar",
+   "orig_text": "تم تدمير الأصل أثناء الهروب. هل هناك طرق أخرى؟",
+   "answer_start": 122.9,
+   "answer_lang": "sv",
+   "answer_text": "Mina original förstördes när vi flydde. Finns det någon annan väg?",
+   "end": 129.75
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 131.25,
+   "orig_lang": "sv",
+   "orig_text": "UHR kan göra en beskrivning av utbildningen utifrån intervju och andra bevis om handlingar saknas av godtagbara skäl.",
+   "answer_start": 146.74,
+   "answer_lang": "ar",
+   "answer_text": "إذا كانت الوثائق مفقودة لأسباب مقبولة، فقد تصف UHR المؤهلات الأكاديمية بناءً على المقابلات والأدلة الأخرى.",
+   "end": 156.49
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 157.99,
+   "orig_lang": "ar",
+   "orig_text": "عملت أيضًا كمحاسب لمدة خمس سنوات. هل يمكن التحقق من المهارات المهنية؟",
+   "answer_start": 171.36,
+   "answer_lang": "sv",
+   "answer_text": "Jag har också arbetat som bokförare i fem år. Kan yrkeskunskaper valideras?",
+   "end": 179.52
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 181.02,
+   "orig_lang": "sv",
+   "orig_text": "Ja, validering av yrkeskunskaper sker genom Arbetsförmedlingen och branschorganisationer, ofta med praktiska prov.",
+   "answer_start": 197.56,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يتم التحقق من المهارات المهنية من خلال مكاتب التوظيف والمنظمات الصناعية، وغالبًا ما يتم ذلك من خلال اختبارات عملية.",
+   "end": 209.03
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 210.53,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج إلى استكمال الدورات السويدية لكي أصبح خبيرًا اقتصاديًا هنا؟",
+   "answer_start": 220.86,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag komplettera med svenska kurser för att arbeta som ekonom här?",
+   "end": 226.34
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 227.84,
+   "orig_lang": "sv",
+   "orig_text": "Ofta behövs kurser i svensk redovisning och skatterätt samt goda kunskaper i svenska. Komvux och yrkeshögskolan har utbildningar.",
+   "answer_start": 248.11,
+   "answer_lang": "ar",
+   "answer_text": "عادة ما تكون هناك حاجة إلى دورات في المحاسبة السويدية وقانون الضرائب واللغة السويدية الجيدة. هناك دورات في تعليم الكبار والتعليم العالي المهني.",
+   "end": 261.26
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 262.76,
+   "orig_lang": "ar",
+   "orig_text": "ما هي المدة التي يستغرقها تقييم UHR وهل هناك رسوم؟",
+   "answer_start": 271.54,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid tar UHR:s bedömning och kostar den något?",
+   "end": 276.42
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 277.92,
+   "orig_lang": "sv",
+   "orig_text": "Bedömningen är avgiftsfri och tar ofta några månader. Under tiden fortsätter du SFI och praktik.",
+   "answer_start": 294.44,
+   "answer_lang": "ar",
+   "answer_text": "التقييمات مجانية وعادة ما تستغرق بضعة أشهر. استمر في SFI والتدريب خلال هذا الوقت.",
+   "end": 303.52
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 305.02,
+   "orig_lang": "ar",
+   "orig_text": "لقد قدمت طلبي عبر الإنترنت اليوم وأرفقت النسخ المتبقية.",
+   "answer_start": 315.02,
+   "answer_lang": "sv",
+   "answer_text": "Jag skickar in ansökan digitalt i dag med de kopior jag har kvar.",
+   "end": 320.33
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 321.83,
+   "orig_lang": "sv",
+   "orig_text": "Under tiden kan du också gå en kort kurs i svensk bokföring för att stärka din ansökan.",
+   "answer_start": 333.68,
+   "answer_lang": "ar",
+   "answer_text": "خلال هذه الفترة، يمكنك أيضًا الالتحاق بدورة قصيرة في مسك الدفاتر السويدية لتعزيز طلبك.",
+   "end": 342.46
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 343.96,
+   "orig_lang": "ar",
+   "orig_text": "أحب أن. لقد قمت بالتسجيل في الفصول الدراسية واستمرت في ممارسة اللغة السويدية كل يوم.",
+   "answer_start": 359.43,
+   "answer_lang": "sv",
+   "answer_text": "Det gör jag gärna. Jag anmäler mig till kursen och fortsätter öva svenska varje dag.",
+   "end": 366.84
+  }
+ ],
+ "duration": 369.06
+}

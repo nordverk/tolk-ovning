@@ -1,0 +1,308 @@
+{
+ "title": "瑞典公民身份申请 (Ansökan om svenskt medborgarskap)",
+ "lang": "ar",
+ "stem": "tolk-mig-tillstand-05-medborgarskap",
+ "domain": "migration",
+ "group": "migration",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du ansöker om svenskt medborgarskap. Vi går igenom kraven för naturalisation.",
+   "ar": "يمكنك التقدم بطلب للحصول على الجنسية السويدية. نقوم بفرز متطلبات التجنس."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har bott i Sverige i sex år och har permanent uppehållstillstånd sedan två år. Räcker det?",
+   "ar": "لقد عشت في السويد لمدة ست سنوات وحصلت على إقامة دائمة لمدة عامين. هل يكفي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Huvudregeln är fem års hemvist i Sverige, permanent uppehållstillstånd och styrkt identitet.",
+   "ar": "القواعد الأساسية هي الإقامة لمدة خمس سنوات في السويد، وتصريح الإقامة الدائمة وتأكيد الهوية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min identitet är styrkt med pass från hemlandet. Behöver jag lämna in passet?",
+   "ar": "تم تأكيد هويتي بجواز سفر بلدي الأصلي. هل أحتاج إلى تقديم جواز سفري؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du ska visa passet i original och bifoga kopior av alla sidor med stämplar. Identiteten måste vara klarlagd.",
+   "ar": "سوف تحتاج إلى تقديم جواز سفرك الأصلي وإرفاق نسخ من جميع صفحات الطوابع. يجب أن تكون الهوية واضحة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad menas med hederligt levnadssätt? Jag har skulder hos Kronofogden från en gammal telefonräkning.",
+   "ar": "ماذا يعني أن تكون حسن التصرف؟ لدي دين في كرونوفوغدن من فاتورة هاتف قديمة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Skulder och brott kan leda till väntetid. Enstaka mindre skulder som du betalar av behöver inte hindra, men vi gör en helhetsbedömning.",
+   "ar": "قد تؤدي الديون والجريمة إلى فترات انتظار. إن الديون الصغيرة الفردية التي تقوم بسدادها لا تشكل بالضرورة عائقًا، ولكننا نقوم بالتقييم الشامل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Måste jag säga upp mitt gamla medborgarskap om jag blir svensk?",
+   "ar": "إذا أصبحت مواطنًا سويديًا، هل يجب أن أتخلى عن جنسيتي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Sverige tillåter dubbelt medborgarskap. Om ditt hemland tillåter det kan du behålla båda.",
+   "ar": "السويد تسمح بالجنسية المزدوجة. يمكنك الاحتفاظ بكليهما إذا كان بلدك يسمح بذلك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång tid tar handläggningen och vad kostar ansökan?",
+   "ar": "ما هي المدة التي تستغرقها المعالجة وما هي تكلفة التقديم؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ansökningsavgiften är ettusenfemhundra kronor för vuxna. Handläggningstiden kan vara ett till två år.",
+   "ar": "رسوم الطلب للبالغين هي ألف وخمسمائة كرونة. قد تكون مدة المعالجة سنة إلى سنتين."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag svenskt pass direkt när medborgarskapet beviljas?",
+   "ar": "هل أحصل على جواز سفر سويدي مباشرة بعد الموافقة على الجنسية؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du ansöker om pass hos polisen efter beslutet. Du får också rösträtt och kan delta i medborgarskapsceremonin i kommunen.",
+   "ar": "بعد اتخاذ القرار، يمكنك التقدم بطلب للحصول على جواز سفر من الشرطة. يمكنك أيضًا الحصول على حق التصويت والمشاركة في الاحتفالات المدنية بالمدينة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan mina barn bli svenska samtidigt som jag?",
+   "ar": "هل يمكن لطفلي أن يصبح مواطنًا سويديًا في نفس الوقت الذي أعيش فيه؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Barn under arton år kan ingå i din ansökan om de bor hos dig och har permanent tillstånd.",
+   "ar": "يمكن تضمين الأطفال الذين تقل أعمارهم عن ثمانية عشر عامًا في طلبك إذا كانوا يعيشون معك ولديهم إذن دائم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har betalat av skulden nu och bifogar kvitto. Jag hoppas få bli svensk medborgare.",
+   "ar": "لقد سددت الدين وأرفقت الإيصالات. أريد أن أصبح مواطناً سويدياً."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra, det stärker ansökan. Meddela oss om du reser utomlands länge eller om familjeförhållandena ändras under handläggningen.",
+   "ar": "حسنًا، هذا يقوي التطبيق. يرجى إعلامنا إذا كنت في الخارج لفترة طويلة من الزمن أو إذا تغير وضع عائلتك خلال فترة المعالجة."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du ansöker om svenskt medborgarskap. Vi går igenom kraven för naturalisation.",
+   "answer_start": 14.79,
+   "answer_lang": "ar",
+   "answer_text": "يمكنك التقدم بطلب للحصول على الجنسية السويدية. نقوم بفرز متطلبات التجنس.",
+   "end": 23.31
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 24.81,
+   "orig_lang": "ar",
+   "orig_text": "لقد عشت في السويد لمدة ست سنوات وحصلت على إقامة دائمة لمدة عامين. هل يكفي؟",
+   "answer_start": 39.3,
+   "answer_lang": "sv",
+   "answer_text": "Jag har bott i Sverige i sex år och har permanent uppehållstillstånd sedan två år. Räcker det?",
+   "end": 47.29
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 48.79,
+   "orig_lang": "sv",
+   "orig_text": "Huvudregeln är fem års hemvist i Sverige, permanent uppehållstillstånd och styrkt identitet.",
+   "answer_start": 62.62,
+   "answer_lang": "ar",
+   "answer_text": "القواعد الأساسية هي الإقامة لمدة خمس سنوات في السويد، وتصريح الإقامة الدائمة وتأكيد الهوية.",
+   "end": 71.6
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 73.1,
+   "orig_lang": "ar",
+   "orig_text": "تم تأكيد هويتي بجواز سفر بلدي الأصلي. هل أحتاج إلى تقديم جواز سفري؟",
+   "answer_start": 85.95,
+   "answer_lang": "sv",
+   "answer_text": "Min identitet är styrkt med pass från hemlandet. Behöver jag lämna in passet?",
+   "end": 93.8
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 95.3,
+   "orig_lang": "sv",
+   "orig_text": "Du ska visa passet i original och bifoga kopior av alla sidor med stämplar. Identiteten måste vara klarlagd.",
+   "answer_start": 112.82,
+   "answer_lang": "ar",
+   "answer_text": "سوف تحتاج إلى تقديم جواز سفرك الأصلي وإرفاق نسخ من جميع صفحات الطوابع. يجب أن تكون الهوية واضحة.",
+   "end": 123.14
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 124.64,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يعني أن تكون حسن التصرف؟ لدي دين في كرونوفوغدن من فاتورة هاتف قديمة.",
+   "answer_start": 138.01,
+   "answer_lang": "sv",
+   "answer_text": "Vad menas med hederligt levnadssätt? Jag har skulder hos Kronofogden från en gammal telefonräkning.",
+   "end": 146.47
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 147.97,
+   "orig_lang": "sv",
+   "orig_text": "Skulder och brott kan leda till väntetid. Enstaka mindre skulder som du betalar av behöver inte hindra, men vi gör en helhetsbedömning.",
+   "answer_start": 168.0,
+   "answer_lang": "ar",
+   "answer_text": "قد تؤدي الديون والجريمة إلى فترات انتظار. إن الديون الصغيرة الفردية التي تقوم بسدادها لا تشكل بالضرورة عائقًا، ولكننا نقوم بالتقييم الشامل.",
+   "end": 181.39
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 182.89,
+   "orig_lang": "ar",
+   "orig_text": "إذا أصبحت مواطنًا سويديًا، هل يجب أن أتخلى عن جنسيتي؟",
+   "answer_start": 192.09,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag säga upp mitt gamla medborgarskap om jag blir svensk?",
+   "end": 197.11
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 198.61,
+   "orig_lang": "sv",
+   "orig_text": "Sverige tillåter dubbelt medborgarskap. Om ditt hemland tillåter det kan du behålla båda.",
+   "answer_start": 213.88,
+   "answer_lang": "ar",
+   "answer_text": "السويد تسمح بالجنسية المزدوجة. يمكنك الاحتفاظ بكليهما إذا كان بلدك يسمح بذلك.",
+   "end": 222.86
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 224.36,
+   "orig_lang": "ar",
+   "orig_text": "ما هي المدة التي تستغرقها المعالجة وما هي تكلفة التقديم؟",
+   "answer_start": 233.8,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid tar handläggningen och vad kostar ansökan?",
+   "end": 238.51
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 240.01,
+   "orig_lang": "sv",
+   "orig_text": "Ansökningsavgiften är ettusenfemhundra kronor för vuxna. Handläggningstiden kan vara ett till två år.",
+   "answer_start": 257.19,
+   "answer_lang": "ar",
+   "answer_text": "رسوم الطلب للبالغين هي ألف وخمسمائة كرونة. قد تكون مدة المعالجة سنة إلى سنتين.",
+   "end": 265.93
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 267.43,
+   "orig_lang": "ar",
+   "orig_text": "هل أحصل على جواز سفر سويدي مباشرة بعد الموافقة على الجنسية؟",
+   "answer_start": 277.57,
+   "answer_lang": "sv",
+   "answer_text": "Får jag svenskt pass direkt när medborgarskapet beviljas?",
+   "end": 282.78
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 284.28,
+   "orig_lang": "sv",
+   "orig_text": "Du ansöker om pass hos polisen efter beslutet. Du får också rösträtt och kan delta i medborgarskapsceremonin i kommunen.",
+   "answer_start": 303.48,
+   "answer_lang": "ar",
+   "answer_text": "بعد اتخاذ القرار، يمكنك التقدم بطلب للحصول على جواز سفر من الشرطة. يمكنك أيضًا الحصول على حق التصويت والمشاركة في الاحتفالات المدنية بالمدينة.",
+   "end": 317.31
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 318.81,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكن لطفلي أن يصبح مواطنًا سويديًا في نفس الوقت الذي أعيش فيه؟",
+   "answer_start": 328.85,
+   "answer_lang": "sv",
+   "answer_text": "Kan mina barn bli svenska samtidigt som jag?",
+   "end": 332.71
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 334.21,
+   "orig_lang": "sv",
+   "orig_text": "Barn under arton år kan ingå i din ansökan om de bor hos dig och har permanent tillstånd.",
+   "answer_start": 347.27,
+   "answer_lang": "ar",
+   "answer_text": "يمكن تضمين الأطفال الذين تقل أعمارهم عن ثمانية عشر عامًا في طلبك إذا كانوا يعيشون معك ولديهم إذن دائم.",
+   "end": 356.99
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 358.49,
+   "orig_lang": "ar",
+   "orig_text": "لقد سددت الدين وأرفقت الإيصالات. أريد أن أصبح مواطناً سويدياً.",
+   "answer_start": 370.64,
+   "answer_lang": "sv",
+   "answer_text": "Jag har betalat av skulden nu och bifogar kvitto. Jag hoppas få bli svensk medborgare.",
+   "end": 378.85
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 380.35,
+   "orig_lang": "sv",
+   "orig_text": "Bra, det stärker ansökan. Meddela oss om du reser utomlands länge eller om familjeförhållandena ändras under handläggningen.",
+   "answer_start": 399.37,
+   "answer_lang": "ar",
+   "answer_text": "حسنًا، هذا يقوي التطبيق. يرجى إعلامنا إذا كنت في الخارج لفترة طويلة من الزمن أو إذا تغير وضع عائلتك خلال فترة المعالجة.",
+   "end": 411.77
+  }
+ ],
+ "duration": 414.04
+}

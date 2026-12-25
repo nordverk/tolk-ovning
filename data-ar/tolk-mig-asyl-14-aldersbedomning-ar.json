@@ -1,0 +1,291 @@
+{
+ "title": "年龄评估 (Åldersbedömning)",
+ "lang": "ar",
+ "stem": "tolk-mig-asyl-14-aldersbedomning",
+ "domain": "migration",
+ "group": "migration",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har uppgett att du är sjutton år, men Migrationsverket bedömer att din ålder är oklar. Därför erbjuds du medicinsk åldersbedömning.",
+   "ar": "أنت تدعي أن عمرك سبعة عشر عامًا، لكن دائرة الهجرة ترى أن عمرك غير واضح. ولذلك يتم تزويدك بتقييم طبي للعمر."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har ingen födelseattest, den förstördes i kriget. Men jag vet att jag är född 2009.",
+   "ar": "ليس لدي شهادة ميلاد، لقد دمرت في الحرب. لكني أعلم أنني ولدت في عام ألفان وتسعة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bedömningen görs av Rättsmedicinalverket och består av röntgen av visdomständer och magnetkamera av knäleden.",
+   "ar": "تم إجراء التقييم من قبل مكتب الطب الشرعي وشمل الأشعة السينية لضرس العقل والتصوير بالرنين المغناطيسي للركبة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Gör undersökningarna ont? Är strålningen farlig?",
+   "ar": "هل الامتحان مؤلم؟ هل الإشعاع خطير؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Röntgen ger en mycket liten stråldos och magnetkameran är smärtfri, men du måste ligga stilla i cirka tjugo minuter.",
+   "ar": "جرعة الأشعة السينية صغيرة، والتصوير بالرنين المغناطيسي غير مؤلم، ولكن يجب عليك الاستلقاء دون حراك لمدة عشرين دقيقة تقريبًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Måste jag göra bedömningen? Vad händer om jag säger nej?",
+   "ar": "هل يجب علي إجراء تقييم؟ ماذا يحدث إذا قلت لا؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Den är frivillig, men om du avstår kan Migrationsverket ändå bedöma dig som vuxen utifrån annan information.",
+   "ar": "يعد هذا أمرًا طوعيًا، ولكن إذا تنازلت عنه، فلا يزال بإمكان إدارة الهجرة اعتبارك شخصًا بالغًا بناءً على معلومات أخرى."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur säkert är resultatet? Kan det visa fel ålder?",
+   "ar": "ما مدى دقة النتائج؟ هل سيتم عرض العمر الخطأ؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Metoden har felmarginaler. Resultatet uttrycks som sannolikhet för att du är över eller under arton år.",
+   "ar": "هذه الطريقة لها هامش من الخطأ. يتم التعبير عن النتائج على أنها احتمالية أن يكون عمرك أكبر أو أقل من ثمانية عشر عامًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om ni bedömer mig som vuxen, förlorar jag boendet och den gode mannen?",
+   "ar": "إذا أعلنت أنني شخص بالغ، فهل سأفقد محامي إقامتي والوصاية؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, då behandlas du som vuxen i asylprocessen och flyttar till vuxenboende. Beslutet kan överklagas tillsammans med asylbeslutet.",
+   "ar": "نعم، سيتم معاملتك كشخص بالغ أثناء إجراءات اللجوء وستنتقل إلى مكان إقامة للبالغين. ويمكن استئناف هذا القرار مع قرار اللجوء."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min lärare säger att jag ser ung ut. Kan skolan skriva något?",
+   "ar": "يقول أستاذي إنني أبدو شابًا. هل تستطيع المدرسة كتابة شيء ما؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Utlåtanden från skola och boendepersonal kan bifogas, men den medicinska bedömningen väger tungt.",
+   "ar": "يمكن إرفاق آراء موظفي المدرسة والسكن، لكن التقييمات الطبية لها أهمية كبيرة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag går med på undersökningen. När får jag tid och vem följer med mig?",
+   "ar": "أنا أوافق على التفتيش. متى يجب علي تحديد موعد ومن سيرافقني؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du får kallelse inom två veckor. Din gode man följer med och tolk bokas till sjukhuset.",
+   "ar": "سوف تتلقى استدعاء في غضون أسبوعين. سوف يرافقك وكيل الوصاية، وسوف تطلب المستشفى مترجمًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag hoppas resultatet visar att jag talar sanning om min ålder.",
+   "ar": "شكرًا. آمل أن يتضح أنني كنت أقول الحقيقة بشأن عمري."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har uppgett att du är sjutton år, men Migrationsverket bedömer att din ålder är oklar. Därför erbjuds du medicinsk åldersbedömning.",
+   "answer_start": 20.12,
+   "answer_lang": "ar",
+   "answer_text": "أنت تدعي أن عمرك سبعة عشر عامًا، لكن دائرة الهجرة ترى أن عمرك غير واضح. ولذلك يتم تزويدك بتقييم طبي للعمر.",
+   "end": 32.34
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 33.84,
+   "orig_lang": "ar",
+   "orig_text": "ليس لدي شهادة ميلاد، لقد دمرت في الحرب. لكني أعلم أنني ولدت في عام ألفان وتسعة.",
+   "answer_start": 48.38,
+   "answer_lang": "sv",
+   "answer_text": "Jag har ingen födelseattest, den förstördes i kriget. Men jag vet att jag är född 2009.",
+   "end": 57.29
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 58.79,
+   "orig_lang": "sv",
+   "orig_text": "Bedömningen görs av Rättsmedicinalverket och består av röntgen av visdomständer och magnetkamera av knäleden.",
+   "answer_start": 73.91,
+   "answer_lang": "ar",
+   "answer_text": "تم إجراء التقييم من قبل مكتب الطب الشرعي وشمل الأشعة السينية لضرس العقل والتصوير بالرنين المغناطيسي للركبة.",
+   "end": 83.71
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 85.21,
+   "orig_lang": "ar",
+   "orig_text": "هل الامتحان مؤلم؟ هل الإشعاع خطير؟",
+   "answer_start": 94.13,
+   "answer_lang": "sv",
+   "answer_text": "Gör undersökningarna ont? Är strålningen farlig?",
+   "end": 100.26
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 101.76,
+   "orig_lang": "sv",
+   "orig_text": "Röntgen ger en mycket liten stråldos och magnetkameran är smärtfri, men du måste ligga stilla i cirka tjugo minuter.",
+   "answer_start": 117.2,
+   "answer_lang": "ar",
+   "answer_text": "جرعة الأشعة السينية صغيرة، والتصوير بالرنين المغناطيسي غير مؤلم، ولكن يجب عليك الاستلقاء دون حراك لمدة عشرين دقيقة تقريبًا.",
+   "end": 129.35
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 130.85,
+   "orig_lang": "ar",
+   "orig_text": "هل يجب علي إجراء تقييم؟ ماذا يحدث إذا قلت لا؟",
+   "answer_start": 141.04,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag göra bedömningen? Vad händer om jag säger nej?",
+   "end": 146.82
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 148.32,
+   "orig_lang": "sv",
+   "orig_text": "Den är frivillig, men om du avstår kan Migrationsverket ändå bedöma dig som vuxen utifrån annan information.",
+   "answer_start": 164.21,
+   "answer_lang": "ar",
+   "answer_text": "يعد هذا أمرًا طوعيًا، ولكن إذا تنازلت عنه، فلا يزال بإمكان إدارة الهجرة اعتبارك شخصًا بالغًا بناءً على معلومات أخرى.",
+   "end": 175.25
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 176.75,
+   "orig_lang": "ar",
+   "orig_text": "ما مدى دقة النتائج؟ هل سيتم عرض العمر الخطأ؟",
+   "answer_start": 187.31,
+   "answer_lang": "sv",
+   "answer_text": "Hur säkert är resultatet? Kan det visa fel ålder?",
+   "end": 193.65
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 195.15,
+   "orig_lang": "sv",
+   "orig_text": "Metoden har felmarginaler. Resultatet uttrycks som sannolikhet för att du är över eller under arton år.",
+   "answer_start": 212.9,
+   "answer_lang": "ar",
+   "answer_text": "هذه الطريقة لها هامش من الخطأ. يتم التعبير عن النتائج على أنها احتمالية أن يكون عمرك أكبر أو أقل من ثمانية عشر عامًا.",
+   "end": 224.32
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 225.82,
+   "orig_lang": "ar",
+   "orig_text": "إذا أعلنت أنني شخص بالغ، فهل سأفقد محامي إقامتي والوصاية؟",
+   "answer_start": 236.01,
+   "answer_lang": "sv",
+   "answer_text": "Om ni bedömer mig som vuxen, förlorar jag boendet och den gode mannen?",
+   "end": 241.92
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 243.42,
+   "orig_lang": "sv",
+   "orig_text": "Ja, då behandlas du som vuxen i asylprocessen och flyttar till vuxenboende. Beslutet kan överklagas tillsammans med asylbeslutet.",
+   "answer_start": 264.3,
+   "answer_lang": "ar",
+   "answer_text": "نعم، سيتم معاملتك كشخص بالغ أثناء إجراءات اللجوء وستنتقل إلى مكان إقامة للبالغين. ويمكن استئناف هذا القرار مع قرار اللجوء.",
+   "end": 277.5
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 279.0,
+   "orig_lang": "ar",
+   "orig_text": "يقول أستاذي إنني أبدو شابًا. هل تستطيع المدرسة كتابة شيء ما؟",
+   "answer_start": 290.82,
+   "answer_lang": "sv",
+   "answer_text": "Min lärare säger att jag ser ung ut. Kan skolan skriva något?",
+   "end": 297.41
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 298.91,
+   "orig_lang": "sv",
+   "orig_text": "Utlåtanden från skola och boendepersonal kan bifogas, men den medicinska bedömningen väger tungt.",
+   "answer_start": 313.62,
+   "answer_lang": "ar",
+   "answer_text": "يمكن إرفاق آراء موظفي المدرسة والسكن، لكن التقييمات الطبية لها أهمية كبيرة.",
+   "end": 321.63
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 323.13,
+   "orig_lang": "ar",
+   "orig_text": "أنا أوافق على التفتيش. متى يجب علي تحديد موعد ومن سيرافقني؟",
+   "answer_start": 335.0,
+   "answer_lang": "sv",
+   "answer_text": "Jag går med på undersökningen. När får jag tid och vem följer med mig?",
+   "end": 341.75
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 343.25,
+   "orig_lang": "sv",
+   "orig_text": "Du får kallelse inom två veckor. Din gode man följer med och tolk bokas till sjukhuset.",
+   "answer_start": 358.75,
+   "answer_lang": "ar",
+   "answer_text": "سوف تتلقى استدعاء في غضون أسبوعين. سوف يرافقك وكيل الوصاية، وسوف تطلب المستشفى مترجمًا.",
+   "end": 368.52
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 370.02,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. آمل أن يتضح أنني كنت أقول الحقيقة بشأن عمري.",
+   "answer_start": 380.81,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag hoppas resultatet visar att jag talar sanning om min ålder.",
+   "end": 387.19
+  }
+ ],
+ "duration": 389.41
+}

@@ -1,0 +1,321 @@
+{
+ "title": "社区门诊：荨麻疹与食物过敏 (Vårdcentral – nässelfeber och matallergi)",
+ "lang": "ar",
+ "stem": "tolk-med-vardcentral-30-nasselfeber-matallergi",
+ "priority": 30,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du sökte akut för nässelfeber i går kväll. Berätta vad som hände.",
+   "ar": "مرحبًا، راجعت الطوارئ الليلة الماضية بسبب الشرى. أخبرني ماذا حدث."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Efter middagen med räkor och nötter fick jag kliande röda upphöjningar över hela kroppen inom en halvtimme. Läpparna svullnade lite.",
+   "ar": "بعد أكل الروبيان والمكسرات على العشاء، ظهرت خلال نصف ساعة بثور حمراء مثيرة للحكة في كل الجسم. تورمت شفتاي قليلًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Fick du svårt att andas, heshet, yrsel eller magsmärtor? Tog du någon medicin, och vad hjälpte?",
+   "ar": "هل لديك صعوبة تنفس أو بحة صوت أو دوخة أو ألم بطن؟ ما الدواء الذي تناولته؟ ما الذي نفع؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ingen andnöd, men det kliade fruktansvärt. Jag tog cetirizin tio milligram och det la sig efter några timmar. I dag är huden nästan normal.",
+   "ar": "لا صعوبة تنفس، لكن الحكة شديدة. تناولت عشرة مليغرامات سيتيريزين واختفت بعد ساعات. اليوم الجلد طبيعي تقريبًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har det hänt förut? Har du astma, eksem eller pollenallergi, och tål du jordnötter annars?",
+   "ar": "هل حدث هذا من قبل؟ هل لديك ربو أو إكزيما أو حساسية حبوب لقاح؟ هل تستطيع أكل الفول السوداني عادة؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Förra sommaren fick jag klåda i munnen av hasselnötter. Jag har lindrig pollenallergi på våren men ingen astma.",
+   "ar": "في الصيف الماضي حكني فمي عند أكل البندق. لدي حساسية حبوب لقاح خفيفة في الربيع، لكن لا ربو."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det kan vara matallergi, men nässelfeber kan också utlösas av infektion, stress eller värktabletter som ibuprofen. Tog du något sådant?",
+   "ar": "قد تكون حساسية طعام، لكن الشرى قد تثيره أيضًا العدوى أو التوتر أو مسكنات مثل الإيبوبروفين. هل تناولت دواءً كهذا؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tog ibuprofen mot huvudvärk samma eftermiddag. Spelar det roll?",
+   "ar": "تناولت الإيبوبروفين بعد الظهر ذلك اليوم للصداع. هل له علاقة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, NSAID-preparat kan förvärra nässelfeber. Vi tar blodprov för specifikt IgE mot räkor, hasselnöt och jordnöt, men provet måste tolkas tillsammans med historien.",
+   "ar": "نعم، مضادات الالتهاب غير الستيرويدية قد تزيد الشرى سوءًا. سنفحص في الدم الغلوبولين المناعي هاء النوعي للروبيان والبندق والفول السوداني، لكن النتيجة يجب تفسيرها مع القصة المرضية."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag undvika alla nötter och skaldjur tills svaret kommer? Det blir svårt på restaurang.",
+   "ar": "هل أتجنب كل المكسرات والمحار قبل النتيجة؟ صعب في المطاعم."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Undvik räkor och hasselnötter tills vi vet mer, läs innehållsförteckningar och fråga på restaurang. Du behöver inte undvika allt annat utan anledning.",
+   "ar": "حتى تتضح الصورة تجنب الروبيان والبندق، واقرأ قوائم المكونات واسأل في المطاعم. لا سبب لتجنب كل الأطعمة الأخرى."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag en adrenalinspruta, en EpiPen? Jag har läst om anafylaxi.",
+   "ar": "هل أحتاج إلى قلم أدرينالين؟ قرأت عن الصدمة التحسسية."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Eftersom läpparna svullnade skriver jag ut adrenalinpenna för säkerhets skull och visar hur den används i låret. Ring alltid 112 efter att du använt den.",
+   "ar": "لأن شفتيك تورمتا، سأصف لك احتياطًا قلم أدرينالين وأعلمك الحقن في الفخذ. بعد الاستخدام اتصل دائمًا برقم واحد واحد اثنين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur länge håller pennan, och ska jag ha den med mig överallt?",
+   "ar": "كم صلاحية القلم؟ هل أحمله معي دائمًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Den håller ungefär ett år; kontrollera utgångsdatumet och förvara den i rumstemperatur. Ha den med dig, särskilt vid måltider ute, och informera familjen.",
+   "ar": "الصلاحية حوالي سنة؛ انتبه لتاريخ الانتهاء واحفظه في حرارة الغرفة. احمله معك، خاصة عند الأكل خارج المنزل، وأخبر العائلة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När får jag provsvaren, och behöver jag remiss till allergimottagningen?",
+   "ar": "متى تظهر نتائج التحاليل؟ هل أحتاج إلى إحالة لعيادة الحساسية؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Svaren kommer inom två veckor och jag ringer dig den sjätte februari. Vid positivt prov eller osäkerhet remitterar jag till allergimottagningen för pricktest och rådgivning.",
+   "ar": "تظهر النتيجة خلال أسبوعين وسأتصل بك في السادس من شباط. إذا كانت إيجابية أو غير مؤكدة، سأحوّلك إلى عيادة الحساسية لاختبار وخز الجلد والمشورة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Jag hämtar pennan på apoteket och övar med träningsversionen hemma.",
+   "ar": "شكرًا. سأستلم القلم من الصيدلية وأتدرب بالنسخة التدريبية في المنزل."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du sökte akut för nässelfeber i går kväll. Berätta vad som hände.",
+   "answer_start": 13.85,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا، راجعت الطوارئ الليلة الماضية بسبب الشرى. أخبرني ماذا حدث.",
+   "end": 21.39
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 22.89,
+   "orig_lang": "ar",
+   "orig_text": "بعد أكل الروبيان والمكسرات على العشاء، ظهرت خلال نصف ساعة بثور حمراء مثيرة للحكة في كل الجسم. تورمت شفتاي قليلًا.",
+   "answer_start": 42.53,
+   "answer_lang": "sv",
+   "answer_text": "Efter middagen med räkor och nötter fick jag kliande röda upphöjningar över hela kroppen inom en halvtimme. Läpparna svullnade lite.",
+   "end": 52.71
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 54.21,
+   "orig_lang": "sv",
+   "orig_text": "Fick du svårt att andas, heshet, yrsel eller magsmärtor? Tog du någon medicin, och vad hjälpte?",
+   "answer_start": 71.59,
+   "answer_lang": "ar",
+   "answer_text": "هل لديك صعوبة تنفس أو بحة صوت أو دوخة أو ألم بطن؟ ما الدواء الذي تناولته؟ ما الذي نفع؟",
+   "end": 82.07
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 83.57,
+   "orig_lang": "ar",
+   "orig_text": "لا صعوبة تنفس، لكن الحكة شديدة. تناولت عشرة مليغرامات سيتيريزين واختفت بعد ساعات. اليوم الجلد طبيعي تقريبًا.",
+   "answer_start": 104.94,
+   "answer_lang": "sv",
+   "answer_text": "Ingen andnöd, men det kliade fruktansvärt. Jag tog cetirizin tio milligram och det la sig efter några timmar. I dag är huden nästan normal.",
+   "end": 118.02
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 119.52,
+   "orig_lang": "sv",
+   "orig_text": "Har det hänt förut? Har du astma, eksem eller pollenallergi, och tål du jordnötter annars?",
+   "answer_start": 135.17,
+   "answer_lang": "ar",
+   "answer_text": "هل حدث هذا من قبل؟ هل لديك ربو أو إكزيما أو حساسية حبوب لقاح؟ هل تستطيع أكل الفول السوداني عادة؟",
+   "end": 146.16
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 147.66,
+   "orig_lang": "ar",
+   "orig_text": "في الصيف الماضي حكني فمي عند أكل البندق. لدي حساسية حبوب لقاح خفيفة في الربيع، لكن لا ربو.",
+   "answer_start": 164.07,
+   "answer_lang": "sv",
+   "answer_text": "Förra sommaren fick jag klåda i munnen av hasselnötter. Jag har lindrig pollenallergi på våren men ingen astma.",
+   "end": 173.34
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 174.84,
+   "orig_lang": "sv",
+   "orig_text": "Det kan vara matallergi, men nässelfeber kan också utlösas av infektion, stress eller värktabletter som ibuprofen. Tog du något sådant?",
+   "answer_start": 196.28,
+   "answer_lang": "ar",
+   "answer_text": "قد تكون حساسية طعام، لكن الشرى قد تثيره أيضًا العدوى أو التوتر أو مسكنات مثل الإيبوبروفين. هل تناولت دواءً كهذا؟",
+   "end": 208.09
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 209.59,
+   "orig_lang": "ar",
+   "orig_text": "تناولت الإيبوبروفين بعد الظهر ذلك اليوم للصداع. هل له علاقة؟",
+   "answer_start": 221.32,
+   "answer_lang": "sv",
+   "answer_text": "Jag tog ibuprofen mot huvudvärk samma eftermiddag. Spelar det roll?",
+   "end": 228.28
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 229.78,
+   "orig_lang": "sv",
+   "orig_text": "Ja, NSAID-preparat kan förvärra nässelfeber. Vi tar blodprov för specifikt IgE mot räkor, hasselnöt och jordnöt, men provet måste tolkas tillsammans med historien.",
+   "answer_start": 256.01,
+   "answer_lang": "ar",
+   "answer_text": "نعم، مضادات الالتهاب غير الستيرويدية قد تزيد الشرى سوءًا. سنفحص في الدم الغلوبولين المناعي هاء النوعي للروبيان والبندق والفول السوداني، لكن النتيجة يجب تفسيرها مع القصة المرضية.",
+   "end": 272.33
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 273.83,
+   "orig_lang": "ar",
+   "orig_text": "هل أتجنب كل المكسرات والمحار قبل النتيجة؟ صعب في المطاعم.",
+   "answer_start": 285.93,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag undvika alla nötter och skaldjur tills svaret kommer? Det blir svårt på restaurang.",
+   "end": 293.67
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 295.17,
+   "orig_lang": "sv",
+   "orig_text": "Undvik räkor och hasselnötter tills vi vet mer, läs innehållsförteckningar och fråga på restaurang. Du behöver inte undvika allt annat utan anledning.",
+   "answer_start": 316.62,
+   "answer_lang": "ar",
+   "answer_text": "حتى تتضح الصورة تجنب الروبيان والبندق، واقرأ قوائم المكونات واسأل في المطاعم. لا سبب لتجنب كل الأطعمة الأخرى.",
+   "end": 328.14
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 329.64,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج إلى قلم أدرينالين؟ قرأت عن الصدمة التحسسية.",
+   "answer_start": 340.57,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag en adrenalinspruta, en EpiPen? Jag har läst om anafylaxi.",
+   "end": 348.94
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 350.44,
+   "orig_lang": "sv",
+   "orig_text": "Eftersom läpparna svullnade skriver jag ut adrenalinpenna för säkerhets skull och visar hur den används i låret. Ring alltid 112 efter att du använt den.",
+   "answer_start": 371.64,
+   "answer_lang": "ar",
+   "answer_text": "لأن شفتيك تورمتا، سأصف لك احتياطًا قلم أدرينالين وأعلمك الحقن في الفخذ. بعد الاستخدام اتصل دائمًا برقم واحد واحد اثنين.",
+   "end": 383.88
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 385.38,
+   "orig_lang": "ar",
+   "orig_text": "كم صلاحية القلم؟ هل أحمله معي دائمًا؟",
+   "answer_start": 394.21,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge håller pennan, och ska jag ha den med mig överallt?",
+   "end": 398.94
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 400.44,
+   "orig_lang": "sv",
+   "orig_text": "Den håller ungefär ett år; kontrollera utgångsdatumet och förvara den i rumstemperatur. Ha den med dig, särskilt vid måltider ute, och informera familjen.",
+   "answer_start": 424.0,
+   "answer_lang": "ar",
+   "answer_text": "الصلاحية حوالي سنة؛ انتبه لتاريخ الانتهاء واحفظه في حرارة الغرفة. احمله معك، خاصة عند الأكل خارج المنزل، وأخبر العائلة.",
+   "end": 436.6
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 438.1,
+   "orig_lang": "ar",
+   "orig_text": "متى تظهر نتائج التحاليل؟ هل أحتاج إلى إحالة لعيادة الحساسية؟",
+   "answer_start": 449.78,
+   "answer_lang": "sv",
+   "answer_text": "När får jag provsvaren, och behöver jag remiss till allergimottagningen?",
+   "end": 455.25
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 456.75,
+   "orig_lang": "sv",
+   "orig_text": "Svaren kommer inom två veckor och jag ringer dig den sjätte februari. Vid positivt prov eller osäkerhet remitterar jag till allergimottagningen för pricktest och rådgivning.",
+   "answer_start": 480.22,
+   "answer_lang": "ar",
+   "answer_text": "تظهر النتيجة خلال أسبوعين وسأتصل بك في السادس من شباط. إذا كانت إيجابية أو غير مؤكدة، سأحوّلك إلى عيادة الحساسية لاختبار وخز الجلد والمشورة.",
+   "end": 494.36
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 495.86,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. سأستلم القلم من الصيدلية وأتدرب بالنسخة التدريبية في المنزل.",
+   "answer_start": 509.04,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag hämtar pennan på apoteket och övar med träningsversionen hemma.",
+   "end": 515.84
+  }
+ ],
+ "duration": 518.17
+}

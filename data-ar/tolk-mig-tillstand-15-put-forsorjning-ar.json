@@ -1,0 +1,308 @@
+{
+ "title": "永久居留供养要求 (Försörjningskrav för permanent uppehållstillstånd)",
+ "lang": "ar",
+ "stem": "tolk-mig-tillstand-15-put-forsorjning",
+ "domain": "migration",
+ "group": "migration",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Vi ska räkna på om din inkomst räcker för permanent uppehållstillstånd. Berätta om arbete och bostad.",
+   "ar": "نحن نحسب ما إذا كان دخلك كافيا للإقامة الدائمة. الحديث عن الوظائف والسكن."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag arbetar heltid i hemtjänsten och tjänar tjugosex tusen kronor i månaden före skatt. Hyran är sjutusen.",
+   "ar": "أعمل بدوام كامل في مجال الرعاية المنزلية وأحصل على راتب شهري قدره ستة وعشرون ألفًا كرونة قبل الضرائب. الإيجار سبعة آلاف."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Försörjningskravet innebär att lönen efter skatt ska täcka hyran plus ett normalbelopp för levnadskostnader.",
+   "ar": "ويعني شرط الدعم أن الراتب بعد خصم الضرائب يحتاج إلى تغطية الإيجار بالإضافة إلى نفقات المعيشة الأساسية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur stort är normalbeloppet för en ensamstående?",
+   "ar": "ما هي نفقات المعيشة الأساسية للفرد الواحد؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det följer Kronofogdens förbehållsbelopp, drygt sex tusen kronor per månad för ensamstående, plus tillägg för barn.",
+   "ar": "بعد حساب المبلغ المحتجز في Kronofogden، يبلغ المبلغ أكثر من ستة آلاف كرونة شهريًا للشخص الواحد، بالإضافة إلى الأطفال."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har ett barn på tio år som bor hos mig varannan vecka. Räknas barnet med?",
+   "ar": "لدي طفل يبلغ من العمر عشر سنوات يعيش معي كل أسبوعين. هل يحسب الأطفال؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, normalbeloppet ökar för barn i hushållet. Vi tar hänsyn till barnbidrag och underhåll i beräkningen.",
+   "ar": "نعم، إذا كان لدى الأسرة أطفال، فإن نفقات المعيشة الأساسية سترتفع. نحن نأخذ في الاعتبار بدل الطفل ومدفوعات الصيانة في حساباتنا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Räknas a-kassa eller sjukpenning som försörjning?",
+   "ar": "هل يعتبر التأمين ضد البطالة أو الإعانات المرضية بمثابة دعم؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Huvudregeln är inkomst av arbete eller eget företag. Tillfälliga ersättningar räknas normalt inte som varaktig försörjning.",
+   "ar": "القاعدة الأساسية هي الدخل من العمل أو العمل الحر. عادةً لا يتم احتساب المزايا المؤقتة كدعم طويل الأجل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min anställning är tillsvidare men jag har provanställning de första sex månaderna. Är det ett problem?",
+   "ar": "كان عملي بموجب عقد دائم مع فترة اختبار للأشهر الستة الأولى. هل لديك سؤال؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Provanställning kan godtas om anställningen bedöms varaktig. Vi tittar på anställningsbevis och arbetsgivarens uppgifter.",
+   "ar": "تكون فترة الاختبار مقبولة إذا تم تقييم التوظيف على أنه دائم. نحن ننظر إلى التحقق من التوظيف ومعلومات صاحب العمل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om inkomsten precis understiger kravet?",
+   "ar": "ماذا يحدث إذا كان دخلك أقل بقليل من المطلوب؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då beviljas inte permanent tillstånd ännu, men du kan få förlängt tidsbegränsat tillstånd och ansöka igen senare.",
+   "ar": "وفي هذه الحالة، لن يتم منح ترخيص دائم، ولكن يمكن الحصول على ترخيص مؤقت ممتد وتقديم طلب للحصول عليه لاحقًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag kan ta extra pass på helgerna för att öka inkomsten. Hjälper det?",
+   "ar": "يمكنني العمل لساعات إضافية في عطلات نهاية الأسبوع لزيادة دخلي. هل كانت مفيدة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, om den högre inkomsten är varaktig och visas i lönespecifikationer. Tillfälliga extrapass en enda månad räcker sällan.",
+   "ar": "نعم، إذا كان الدخل المرتفع مستدامًا وموضحًا في قسائم الراتب. نادراً ما يكون شهر واحد من العمل الإضافي المؤقت كافياً."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag bifogar anställningsbevis, tre lönespecifikationer och hyreskontrakt för beräkningen.",
+   "ar": "أرفق إثبات التوظيف وثلاثة قسائم دفع وعقد الإيجار للحساب."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra. Vi återkommer om komplettering behövs. Fortsätt arbeta som vanligt under handläggningen.",
+   "ar": "جيد. سوف نتصل بك إذا كانت هناك حاجة إلى معلومات إضافية. العمل كالمعتاد أثناء المعالجة."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vi ska räkna på om din inkomst räcker för permanent uppehållstillstånd. Berätta om arbete och bostad.",
+   "answer_start": 16.61,
+   "answer_lang": "ar",
+   "answer_text": "نحن نحسب ما إذا كان دخلك كافيا للإقامة الدائمة. الحديث عن الوظائف والسكن.",
+   "end": 24.7
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 26.2,
+   "orig_lang": "ar",
+   "orig_text": "أعمل بدوام كامل في مجال الرعاية المنزلية وأحصل على راتب شهري قدره ستة وعشرون ألفًا كرونة قبل الضرائب. الإيجار سبعة آلاف.",
+   "answer_start": 45.93,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetar heltid i hemtjänsten och tjänar tjugosex tusen kronor i månaden före skatt. Hyran är sjutusen.",
+   "end": 55.78
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 57.28,
+   "orig_lang": "sv",
+   "orig_text": "Försörjningskravet innebär att lönen efter skatt ska täcka hyran plus ett normalbelopp för levnadskostnader.",
+   "answer_start": 71.37,
+   "answer_lang": "ar",
+   "answer_text": "ويعني شرط الدعم أن الراتب بعد خصم الضرائب يحتاج إلى تغطية الإيجار بالإضافة إلى نفقات المعيشة الأساسية.",
+   "end": 80.13
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 81.63,
+   "orig_lang": "ar",
+   "orig_text": "ما هي نفقات المعيشة الأساسية للفرد الواحد؟",
+   "answer_start": 89.62,
+   "answer_lang": "sv",
+   "answer_text": "Hur stort är normalbeloppet för en ensamstående?",
+   "end": 94.23
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 95.73,
+   "orig_lang": "sv",
+   "orig_text": "Det följer Kronofogdens förbehållsbelopp, drygt sex tusen kronor per månad för ensamstående, plus tillägg för barn.",
+   "answer_start": 111.52,
+   "answer_lang": "ar",
+   "answer_text": "بعد حساب المبلغ المحتجز في Kronofogden، يبلغ المبلغ أكثر من ستة آلاف كرونة شهريًا للشخص الواحد، بالإضافة إلى الأطفال.",
+   "end": 122.15
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 123.65,
+   "orig_lang": "ar",
+   "orig_text": "لدي طفل يبلغ من العمر عشر سنوات يعيش معي كل أسبوعين. هل يحسب الأطفال؟",
+   "answer_start": 136.74,
+   "answer_lang": "sv",
+   "answer_text": "Jag har ett barn på tio år som bor hos mig varannan vecka. Räknas barnet med?",
+   "end": 144.02
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 145.52,
+   "orig_lang": "sv",
+   "orig_text": "Ja, normalbeloppet ökar för barn i hushållet. Vi tar hänsyn till barnbidrag och underhåll i beräkningen.",
+   "answer_start": 163.59,
+   "answer_lang": "ar",
+   "answer_text": "نعم، إذا كان لدى الأسرة أطفال، فإن نفقات المعيشة الأساسية سترتفع. نحن نأخذ في الاعتبار بدل الطفل ومدفوعات الصيانة في حساباتنا.",
+   "end": 176.41
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 177.91,
+   "orig_lang": "ar",
+   "orig_text": "هل يعتبر التأمين ضد البطالة أو الإعانات المرضية بمثابة دعم؟",
+   "answer_start": 187.72,
+   "answer_lang": "sv",
+   "answer_text": "Räknas a-kassa eller sjukpenning som försörjning?",
+   "end": 192.47
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 193.97,
+   "orig_lang": "sv",
+   "orig_text": "Huvudregeln är inkomst av arbete eller eget företag. Tillfälliga ersättningar räknas normalt inte som varaktig försörjning.",
+   "answer_start": 213.93,
+   "answer_lang": "ar",
+   "answer_text": "القاعدة الأساسية هي الدخل من العمل أو العمل الحر. عادةً لا يتم احتساب المزايا المؤقتة كدعم طويل الأجل.",
+   "end": 224.03
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 225.53,
+   "orig_lang": "ar",
+   "orig_text": "كان عملي بموجب عقد دائم مع فترة اختبار للأشهر الستة الأولى. هل لديك سؤال؟",
+   "answer_start": 239.46,
+   "answer_lang": "sv",
+   "answer_text": "Min anställning är tillsvidare men jag har provanställning de första sex månaderna. Är det ett problem?",
+   "end": 247.89
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 249.39,
+   "orig_lang": "sv",
+   "orig_text": "Provanställning kan godtas om anställningen bedöms varaktig. Vi tittar på anställningsbevis och arbetsgivarens uppgifter.",
+   "answer_start": 268.45,
+   "answer_lang": "ar",
+   "answer_text": "تكون فترة الاختبار مقبولة إذا تم تقييم التوظيف على أنه دائم. نحن ننظر إلى التحقق من التوظيف ومعلومات صاحب العمل.",
+   "end": 279.63
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 281.13,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يحدث إذا كان دخلك أقل بقليل من المطلوب؟",
+   "answer_start": 289.07,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om inkomsten precis understiger kravet?",
+   "end": 293.95
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 295.45,
+   "orig_lang": "sv",
+   "orig_text": "Då beviljas inte permanent tillstånd ännu, men du kan få förlängt tidsbegränsat tillstånd och ansöka igen senare.",
+   "answer_start": 311.32,
+   "answer_lang": "ar",
+   "answer_text": "وفي هذه الحالة، لن يتم منح ترخيص دائم، ولكن يمكن الحصول على ترخيص مؤقت ممتد وتقديم طلب للحصول عليه لاحقًا.",
+   "end": 322.7
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 324.2,
+   "orig_lang": "ar",
+   "orig_text": "يمكنني العمل لساعات إضافية في عطلات نهاية الأسبوع لزيادة دخلي. هل كانت مفيدة؟",
+   "answer_start": 338.13,
+   "answer_lang": "sv",
+   "answer_text": "Jag kan ta extra pass på helgerna för att öka inkomsten. Hjälper det?",
+   "end": 344.69
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 346.19,
+   "orig_lang": "sv",
+   "orig_text": "Ja, om den högre inkomsten är varaktig och visas i lönespecifikationer. Tillfälliga extrapass en enda månad räcker sällan.",
+   "answer_start": 366.65,
+   "answer_lang": "ar",
+   "answer_text": "نعم، إذا كان الدخل المرتفع مستدامًا وموضحًا في قسائم الراتب. نادراً ما يكون شهر واحد من العمل الإضافي المؤقت كافياً.",
+   "end": 378.45
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 379.95,
+   "orig_lang": "ar",
+   "orig_text": "أرفق إثبات التوظيف وثلاثة قسائم دفع وعقد الإيجار للحساب.",
+   "answer_start": 389.48,
+   "answer_lang": "sv",
+   "answer_text": "Jag bifogar anställningsbevis, tre lönespecifikationer och hyreskontrakt för beräkningen.",
+   "end": 397.11
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 398.61,
+   "orig_lang": "sv",
+   "orig_text": "Bra. Vi återkommer om komplettering behövs. Fortsätt arbeta som vanligt under handläggningen.",
+   "answer_start": 416.56,
+   "answer_lang": "ar",
+   "answer_text": "جيد. سوف نتصل بك إذا كانت هناك حاجة إلى معلومات إضافية. العمل كالمعتاد أثناء المعالجة.",
+   "end": 427.02
+  }
+ ],
+ "duration": 429.3
+}

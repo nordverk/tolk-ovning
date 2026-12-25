@@ -1,0 +1,308 @@
+{
+ "title": "市镇安置分配 (Kommunplacering enligt bosättningslagen)",
+ "lang": "ar",
+ "stem": "tolk-mig-mottagande-02-kommunplacering",
+ "domain": "migration",
+ "group": "migration",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har fått permanent uppehållstillstånd och ska anvisas till en kommun för bosättning enligt bosättningslagen.",
+   "ar": "عندما تحصل على تصريح إقامة دائمة، سيتم تكليفك بالاستقرار في إحدى البلديات وفقًا لقانون التسوية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag välja själv vilken kommun jag ska bo i? Min bror bor i Stockholm.",
+   "ar": "هل يمكنني اختيار المدينة التي سأعيش فيها؟ أخي يعيش في ستوكهولم."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Migrationsverket anvisar kommun utifrån arbetsmarknad, bostäder och familjeband. Egna önskemål kan framföras men garanteras inte.",
+   "ar": "تقوم دائرة الهجرة بتخصيص البلديات على أساس سوق العمل والإسكان والعلاقات الأسرية. يمكن تحقيق الرغبات ولكن ليس مضمونًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag tackar nej till kommunen ni anvisar?",
+   "ar": "ماذا يحدث إذا رفضت البلدية التي قمت بتعيينها؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då får du ordna bostad själv och kan förlora rätten till etableringsinsatser och bosättningsstöd genom kommunen.",
+   "ar": "إذا قمت بعد ذلك بترتيب السكن الخاص بك، فقد تفقد الحق في الحصول على تدابير الاندماج ودعم الاستقرار من خلال البلدية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång tid har jag på mig att flytta från anläggningen?",
+   "ar": "كم من الوقت سيستغرق الأمر بالنسبة لي للخروج من سكن إعادة التوطين؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kommunen ska ta emot dig inom två månader från anvisningen. Du får besked om adress och inflyttningsdatum.",
+   "ar": "يجب أن تستقبلك البلدية خلال شهرين من التعيين. سيتم إعلامك بعنوانك وتاريخ انتقالك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad för slags bostad får jag i kommunen?",
+   "ar": "ما نوع السكن الذي أحصل عليه في المدينة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kommunen ordnar en bostad, ofta en hyreslägenhet med eget kontrakt eller genomgångsbostad den första tiden.",
+   "ar": "تقوم البلدية بترتيب السكن، وعادةً ما يتم استئجار الشقق بعقود خاصة أو سكن انتقالي أولي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vem hjälper mig med det praktiska när jag kommer till kommunen?",
+   "ar": "من سيساعدني في الأمور العملية عندما أصل إلى المدينة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kommunens integrationsenhet möter dig, hjälper med folkbokföring, bank, skola för barnen och kontakt med Arbetsförmedlingen.",
+   "ar": "قسم التكامل في البلدية يرحب بكم ويساعدكم في تسجيل الأسرة، والخدمات المصرفية، ومدارس الأطفال، والاتصال بمكتب العمل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har arbetat som snickare. Finns det jobb i den anvisade kommunen?",
+   "ar": "عملت نجارا. هل توجد وظائف في البلديات المخصصة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Anvisningen tar hänsyn till arbetsmarknaden. Arbetsförmedlingen kartlägger din erfarenhet för etableringsplanen.",
+   "ar": "التخصيص يأخذ في الاعتبار سوق العمل. تقوم وكالة التوظيف بتقييم خبرتك ووضع خطة للتكامل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan min familj som kommer senare bo i samma kommun?",
+   "ar": "هل يمكن لأفراد الأسرة الذين يصلون لاحقًا العيش في نفس المدينة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, familjen bosätts normalt hos dig. Meddela kommunen när familjen fått tillstånd så bostaden kan anpassas.",
+   "ar": "نعم، عادة ما يعيش أفراد العائلة معك. عندما تتم الموافقة على الأسرة، سيتم إخطار المدينة حتى يمكن تعديل السكن."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag accepterar anvisningen och börjar packa. När får jag nycklarna?",
+   "ar": "لقد قبلت المهمة وبدأت في التعبئة. متى سأحصل على المفاتيح؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nycklarna får du vid ankomsten till kommunen. Resan dit bokas och betalas av Migrationsverket.",
+   "ar": "احصل على المفتاح عند وصولك إلى المدينة. يتم حجز الرحلة إلى هناك ودفع تكاليفها من قبل مكتب الهجرة."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har fått permanent uppehållstillstånd och ska anvisas till en kommun för bosättning enligt bosättningslagen.",
+   "answer_start": 13.99,
+   "answer_lang": "ar",
+   "answer_text": "عندما تحصل على تصريح إقامة دائمة، سيتم تكليفك بالاستقرار في إحدى البلديات وفقًا لقانون التسوية.",
+   "end": 23.23
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 24.73,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني اختيار المدينة التي سأعيش فيها؟ أخي يعيش في ستوكهولم.",
+   "answer_start": 36.37,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag välja själv vilken kommun jag ska bo i? Min bror bor i Stockholm.",
+   "end": 43.38
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 44.88,
+   "orig_lang": "sv",
+   "orig_text": "Migrationsverket anvisar kommun utifrån arbetsmarknad, bostäder och familjeband. Egna önskemål kan framföras men garanteras inte.",
+   "answer_start": 66.66,
+   "answer_lang": "ar",
+   "answer_text": "تقوم دائرة الهجرة بتخصيص البلديات على أساس سوق العمل والإسكان والعلاقات الأسرية. يمكن تحقيق الرغبات ولكن ليس مضمونًا.",
+   "end": 78.35
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 79.85,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يحدث إذا رفضت البلدية التي قمت بتعيينها؟",
+   "answer_start": 88.26,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag tackar nej till kommunen ni anvisar?",
+   "end": 92.78
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 94.28,
+   "orig_lang": "sv",
+   "orig_text": "Då får du ordna bostad själv och kan förlora rätten till etableringsinsatser och bosättningsstöd genom kommunen.",
+   "answer_start": 108.84,
+   "answer_lang": "ar",
+   "answer_text": "إذا قمت بعد ذلك بترتيب السكن الخاص بك، فقد تفقد الحق في الحصول على تدابير الاندماج ودعم الاستقرار من خلال البلدية.",
+   "end": 119.16
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 120.66,
+   "orig_lang": "ar",
+   "orig_text": "كم من الوقت سيستغرق الأمر بالنسبة لي للخروج من سكن إعادة التوطين؟",
+   "answer_start": 130.56,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid har jag på mig att flytta från anläggningen?",
+   "end": 134.87
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 136.37,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen ska ta emot dig inom två månader från anvisningen. Du får besked om adress och inflyttningsdatum.",
+   "answer_start": 153.7,
+   "answer_lang": "ar",
+   "answer_text": "يجب أن تستقبلك البلدية خلال شهرين من التعيين. سيتم إعلامك بعنوانك وتاريخ انتقالك.",
+   "end": 162.77
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 164.27,
+   "orig_lang": "ar",
+   "orig_text": "ما نوع السكن الذي أحصل عليه في المدينة؟",
+   "answer_start": 171.04,
+   "answer_lang": "sv",
+   "answer_text": "Vad för slags bostad får jag i kommunen?",
+   "end": 174.76
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 176.26,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen ordnar en bostad, ofta en hyreslägenhet med eget kontrakt eller genomgångsbostad den första tiden.",
+   "answer_start": 191.54,
+   "answer_lang": "ar",
+   "answer_text": "تقوم البلدية بترتيب السكن، وعادةً ما يتم استئجار الشقق بعقود خاصة أو سكن انتقالي أولي.",
+   "end": 200.63
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 202.13,
+   "orig_lang": "ar",
+   "orig_text": "من سيساعدني في الأمور العملية عندما أصل إلى المدينة؟",
+   "answer_start": 210.4,
+   "answer_lang": "sv",
+   "answer_text": "Vem hjälper mig med det praktiska när jag kommer till kommunen?",
+   "end": 214.56
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 216.06,
+   "orig_lang": "sv",
+   "orig_text": "Kommunens integrationsenhet möter dig, hjälper med folkbokföring, bank, skola för barnen och kontakt med Arbetsförmedlingen.",
+   "answer_start": 233.43,
+   "answer_lang": "ar",
+   "answer_text": "قسم التكامل في البلدية يرحب بكم ويساعدكم في تسجيل الأسرة، والخدمات المصرفية، ومدارس الأطفال، والاتصال بمكتب العمل.",
+   "end": 244.78
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 246.28,
+   "orig_lang": "ar",
+   "orig_text": "عملت نجارا. هل توجد وظائف في البلديات المخصصة؟",
+   "answer_start": 257.45,
+   "answer_lang": "sv",
+   "answer_text": "Jag har arbetat som snickare. Finns det jobb i den anvisade kommunen?",
+   "end": 264.58
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 266.08,
+   "orig_lang": "sv",
+   "orig_text": "Anvisningen tar hänsyn till arbetsmarknaden. Arbetsförmedlingen kartlägger din erfarenhet för etableringsplanen.",
+   "answer_start": 284.02,
+   "answer_lang": "ar",
+   "answer_text": "التخصيص يأخذ في الاعتبار سوق العمل. تقوم وكالة التوظيف بتقييم خبرتك ووضع خطة للتكامل.",
+   "end": 293.19
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 294.69,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكن لأفراد الأسرة الذين يصلون لاحقًا العيش في نفس المدينة؟",
+   "answer_start": 304.5,
+   "answer_lang": "sv",
+   "answer_text": "Kan min familj som kommer senare bo i samma kommun?",
+   "end": 309.07
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 310.57,
+   "orig_lang": "sv",
+   "orig_text": "Ja, familjen bosätts normalt hos dig. Meddela kommunen när familjen fått tillstånd så bostaden kan anpassas.",
+   "answer_start": 328.59,
+   "answer_lang": "ar",
+   "answer_text": "نعم، عادة ما يعيش أفراد العائلة معك. عندما تتم الموافقة على الأسرة، سيتم إخطار المدينة حتى يمكن تعديل السكن.",
+   "end": 340.35
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 341.85,
+   "orig_lang": "ar",
+   "orig_text": "لقد قبلت المهمة وبدأت في التعبئة. متى سأحصل على المفاتيح؟",
+   "answer_start": 353.53,
+   "answer_lang": "sv",
+   "answer_text": "Jag accepterar anvisningen och börjar packa. När får jag nycklarna?",
+   "end": 360.28
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 361.78,
+   "orig_lang": "sv",
+   "orig_text": "Nycklarna får du vid ankomsten till kommunen. Resan dit bokas och betalas av Migrationsverket.",
+   "answer_start": 378.22,
+   "answer_lang": "ar",
+   "answer_text": "احصل على المفتاح عند وصولك إلى المدينة. يتم حجز الرحلة إلى هناك ودفع تكاليفها من قبل مكتب الهجرة.",
+   "end": 387.98
+  }
+ ],
+ "duration": 390.25
+}

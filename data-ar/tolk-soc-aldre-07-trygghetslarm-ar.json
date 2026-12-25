@@ -1,0 +1,291 @@
+{
+ "title": "安全报警器安装 (Trygghetslarm)",
+ "lang": "ar",
+ "stem": "tolk-soc-aldre-07-trygghetslarm",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "I dag installerar vi trygghetslarmet. Du bär larmknappen runt halsen eller handleden dygnet runt.",
+   "ar": "اليوم نقوم بتركيب أجهزة الإنذار الأمنية. ترتدي زر التنبيه حول رقبتك أو معصمك طوال اليوم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer när jag trycker? Jag hör dåligt och är rädd att inte förstå svaren.",
+   "ar": "ماذا يحدث عندما اضغط عليه؟ أعاني من صعوبة في السمع وأخشى أنني لن أفهم الإجابة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Larmet går till larmcentralen som pratar genom högtalaren. Om du inte svarar skickas hemtjänstpersonal hem.",
+   "ar": "سيتم استقبال التنبيه من خلال مركز الإنذار والتحدث معك من خلال مكبر الصوت. إذا لم تقم بالرد، سيتم إرسال موظفي الخدمة المنزلية إلى باب منزلك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag föll förra månaden och låg länge. Mobiltelefonen låg i köket.",
+   "ar": "لقد سقطت الشهر الماضي واستلقيت لفترة طويلة. الهاتف في المطبخ."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Därför är knappen viktig även i duschen, den är vattentät. Vi testar larmet tillsammans nu.",
+   "ar": "لذا فإن الزر مهم أيضًا أثناء الاستحمام، فهو مقاوم للماء. دعونا نختبر ذلك معًا الآن."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kostar det extra om jag larmar av misstag? Jag vill inte besvära i onödan.",
+   "ar": "هل هناك أي رسوم إضافية إذا قمت بتقديم بلاغ كاذب؟ لا أريد أن أسبب مشاكل بدون سبب."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, hellre ett larm för mycket än ett för lite. Avgiften är 250 kronor i månaden och ingår i högkostnadsskyddet.",
+   "ar": "لا، سيكون من الأفضل الإفراط في الإبلاغ بدلاً من التقليل من التقرير. تبلغ الرسوم مائتان وخمسون كرونة سويدية شهريًا وتغطيها حماية الحد الأقصى للرسوم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Personalen behöver nyckel. Jag är orolig för inbrott om nyckeln försvinner.",
+   "ar": "سيحتاج الموظفون إلى المفاتيح. أشعر بالقلق من أن فقدان مفاتيحي سيؤدي إلى اقتحام المنزل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi använder digitalt lås med personlig kod och logg. Ingen fysisk nyckel förvaras hos oss.",
+   "ar": "نحن نستخدم الأقفال الرقمية مع الرموز والسجلات الشخصية. نحن لا نحتفظ بالمفاتيح المادية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan larmet kopplas till rökdetektor och falldetektor? Jag glömmer ibland spisen.",
+   "ar": "هل يمكن توصيل جهاز الإنذار بأجهزة كشف الدخان وأجهزة كشف السقوط؟ أحيانًا أنسى الموقد."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, vi kan lägga till brandlarm och spisvakt. Falldetektor kräver särskild bedömning.",
+   "ar": "نعم، يمكننا إضافة إنذار الحريق ومراقبة الموقد. تتطلب أجهزة كشف السقوط تقييمًا متخصصًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min dotter vill bli kontaktperson. Ringer ni henne också?",
+   "ar": "ابنتي تريد أن تكون جهة اتصال. هل ستتصل بها أيضاً؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi ringer först dig, sedan personal vid behov, och dottern enligt överenskommelsen i journalen.",
+   "ar": "سوف نتصل بك أولاً، ونرسل موظفين إذا لزم الأمر، ونبلغ ابنتك كما هو متفق عليه في السجل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur vet jag att batteriet fungerar? Jag ser dåligt på små lampor.",
+   "ar": "كيف أعرف أن البطارية سليمة؟ لا أستطيع رؤية الضوء الصغير بوضوح."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Larmcentralen får automatisk signal om batteriet är lågt. Vi byter det vid hembesök.",
+   "ar": "سيتلقى مركز الإنذار إشارة تلقائيًا عندما تكون البطارية منخفضة. تم استبداله خلال زيارتنا المنزلية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bra. Nu vågar jag bo kvar hemma lite längre. Tack för att ni förklarade långsamt.",
+   "ar": "نعم. الآن أجرؤ على البقاء في المنزل لفترة من الوقت. شكرا لك على الشرح ببطء."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I dag installerar vi trygghetslarmet. Du bär larmknappen runt halsen eller handleden dygnet runt.",
+   "answer_start": 15.87,
+   "answer_lang": "ar",
+   "answer_text": "اليوم نقوم بتركيب أجهزة الإنذار الأمنية. ترتدي زر التنبيه حول رقبتك أو معصمك طوال اليوم.",
+   "end": 25.39
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 26.89,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يحدث عندما اضغط عليه؟ أعاني من صعوبة في السمع وأخشى أنني لن أفهم الإجابة.",
+   "answer_start": 40.21,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer när jag trycker? Jag hör dåligt och är rädd att inte förstå svaren.",
+   "end": 47.25
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 48.75,
+   "orig_lang": "sv",
+   "orig_text": "Larmet går till larmcentralen som pratar genom högtalaren. Om du inte svarar skickas hemtjänstpersonal hem.",
+   "answer_start": 66.12,
+   "answer_lang": "ar",
+   "answer_text": "سيتم استقبال التنبيه من خلال مركز الإنذار والتحدث معك من خلال مكبر الصوت. إذا لم تقم بالرد، سيتم إرسال موظفي الخدمة المنزلية إلى باب منزلك.",
+   "end": 79.73
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 81.23,
+   "orig_lang": "ar",
+   "orig_text": "لقد سقطت الشهر الماضي واستلقيت لفترة طويلة. الهاتف في المطبخ.",
+   "answer_start": 93.61,
+   "answer_lang": "sv",
+   "answer_text": "Jag föll förra månaden och låg länge. Mobiltelefonen låg i köket.",
+   "end": 101.02
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 102.52,
+   "orig_lang": "sv",
+   "orig_text": "Därför är knappen viktig även i duschen, den är vattentät. Vi testar larmet tillsammans nu.",
+   "answer_start": 118.62,
+   "answer_lang": "ar",
+   "answer_text": "لذا فإن الزر مهم أيضًا أثناء الاستحمام، فهو مقاوم للماء. دعونا نختبر ذلك معًا الآن.",
+   "end": 128.1
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 129.6,
+   "orig_lang": "ar",
+   "orig_text": "هل هناك أي رسوم إضافية إذا قمت بتقديم بلاغ كاذب؟ لا أريد أن أسبب مشاكل بدون سبب.",
+   "answer_start": 144.23,
+   "answer_lang": "sv",
+   "answer_text": "Kostar det extra om jag larmar av misstag? Jag vill inte besvära i onödan.",
+   "end": 151.53
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 153.03,
+   "orig_lang": "sv",
+   "orig_text": "Nej, hellre ett larm för mycket än ett för lite. Avgiften är 250 kronor i månaden och ingår i högkostnadsskyddet.",
+   "answer_start": 172.93,
+   "answer_lang": "ar",
+   "answer_text": "لا، سيكون من الأفضل الإفراط في الإبلاغ بدلاً من التقليل من التقرير. تبلغ الرسوم مائتان وخمسون كرونة سويدية شهريًا وتغطيها حماية الحد الأقصى للرسوم.",
+   "end": 187.28
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 188.78,
+   "orig_lang": "ar",
+   "orig_text": "سيحتاج الموظفون إلى المفاتيح. أشعر بالقلق من أن فقدان مفاتيحي سيؤدي إلى اقتحام المنزل.",
+   "answer_start": 203.6,
+   "answer_lang": "sv",
+   "answer_text": "Personalen behöver nyckel. Jag är orolig för inbrott om nyckeln försvinner.",
+   "end": 210.94
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 212.44,
+   "orig_lang": "sv",
+   "orig_text": "Vi använder digitalt lås med personlig kod och logg. Ingen fysisk nyckel förvaras hos oss.",
+   "answer_start": 228.15,
+   "answer_lang": "ar",
+   "answer_text": "نحن نستخدم الأقفال الرقمية مع الرموز والسجلات الشخصية. نحن لا نحتفظ بالمفاتيح المادية.",
+   "end": 237.0
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 238.5,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكن توصيل جهاز الإنذار بأجهزة كشف الدخان وأجهزة كشف السقوط؟ أحيانًا أنسى الموقد.",
+   "answer_start": 253.41,
+   "answer_lang": "sv",
+   "answer_text": "Kan larmet kopplas till rökdetektor och falldetektor? Jag glömmer ibland spisen.",
+   "end": 261.53
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 263.03,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vi kan lägga till brandlarm och spisvakt. Falldetektor kräver särskild bedömning.",
+   "answer_start": 277.78,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يمكننا إضافة إنذار الحريق ومراقبة الموقد. تتطلب أجهزة كشف السقوط تقييمًا متخصصًا.",
+   "end": 288.02
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 289.52,
+   "orig_lang": "ar",
+   "orig_text": "ابنتي تريد أن تكون جهة اتصال. هل ستتصل بها أيضاً؟",
+   "answer_start": 300.27,
+   "answer_lang": "sv",
+   "answer_text": "Min dotter vill bli kontaktperson. Ringer ni henne också?",
+   "end": 306.27
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 307.77,
+   "orig_lang": "sv",
+   "orig_text": "Vi ringer först dig, sedan personal vid behov, och dottern enligt överenskommelsen i journalen.",
+   "answer_start": 320.94,
+   "answer_lang": "ar",
+   "answer_text": "سوف نتصل بك أولاً، ونرسل موظفين إذا لزم الأمر، ونبلغ ابنتك كما هو متفق عليه في السجل.",
+   "end": 330.56
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 332.06,
+   "orig_lang": "ar",
+   "orig_text": "كيف أعرف أن البطارية سليمة؟ لا أستطيع رؤية الضوء الصغير بوضوح.",
+   "answer_start": 343.88,
+   "answer_lang": "sv",
+   "answer_text": "Hur vet jag att batteriet fungerar? Jag ser dåligt på små lampor.",
+   "end": 350.62
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 352.12,
+   "orig_lang": "sv",
+   "orig_text": "Larmcentralen får automatisk signal om batteriet är lågt. Vi byter det vid hembesök.",
+   "answer_start": 367.61,
+   "answer_lang": "ar",
+   "answer_text": "سيتلقى مركز الإنذار إشارة تلقائيًا عندما تكون البطارية منخفضة. تم استبداله خلال زيارتنا المنزلية.",
+   "end": 377.88
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 379.38,
+   "orig_lang": "ar",
+   "orig_text": "نعم. الآن أجرؤ على البقاء في المنزل لفترة من الوقت. شكرا لك على الشرح ببطء.",
+   "answer_start": 395.56,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Nu vågar jag bo kvar hemma lite längre. Tack för att ni förklarade långsamt.",
+   "end": 403.97
+  }
+ ],
+ "duration": 406.22
+}

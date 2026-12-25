@@ -1,0 +1,291 @@
+{
+ "title": "养老援助评估面谈 (Biståndshandläggning – äldreomsorg)",
+ "lang": "ar",
+ "stem": "tolk-soc-aldre-01-bistandshandlaggning",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen. Jag är biståndshandläggare och ska utreda ditt behov av stöd enligt socialtjänstlagen. Tolken har tystnadsplikt.",
+   "ar": "مرحباً. أنا مُقيِّم مساعدة وسأقوم بالتحقيق في الدعم الذي تحتاجه بموجب قانون الخدمات الاجتماعية. يقع على عاتق المترجمين واجب الحفاظ على السرية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag är 82 år och bor ensam. Sedan jag föll i badrummet i mars vågar jag inte duscha själv.",
+   "ar": "شكرًا. عمري اثنان وثمانون عامًا وأعيش وحدي. منذ أن سقطت في الحمام في شهر مارس، أصبحت أخشى أن أستحم وحدي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Berätta hur en vanlig dag ser ut. Vad klarar du själv och vad behöver du hjälp med?",
+   "ar": "من فضلك أخبرنا عن يوم نموذجي بالنسبة لك. ما الذي يمكنك فعله بنفسك وما الذي تحتاج إلى المساعدة فيه؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag kan klä på mig långsamt, men knappar är svåra. Att laga mat och städa orkar jag inte längre.",
+   "ar": "أستطيع أن أرتدي ملابسي ببطء، لكن زرر الأزرار أمر صعب. لم تعد لدي طاقة للطهي والتنظيف."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Har du hemtjänst i dag, eller hjälper din dotter dig med inköp och tvätt?",
+   "ar": "هل لديكم خدمات منزلية الآن؟ أو هل تساعدك ابنتك في التسوق والغسيل؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Dottern bor i Växjö och arbetar heltid. Hon handlar varannan vecka, men det räcker inte.",
+   "ar": "تعيش الابنة في Växjö وتعمل بدوام كامل. إنها تقوم بالتسوق مرة كل أسبوعين، لكن هذا ليس كافياً."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi bedömer behovet individuellt: personlig omvårdnad, serviceinsatser och trygghet. Målet är att du ska kunna bo kvar hemma.",
+   "ar": "يتم تقييم الاحتياجات على أساس كل حالة على حدة: الرعاية الشخصية والتدبير المنزلي والأمن. الهدف هو أن تستمر في العيش في منزلك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill absolut bo kvar. Lägenheten har hiss och jag har bott här i trettio år.",
+   "ar": "أود بشدة أن أستمر في العيش هنا. تحتوي الشقة على مصعد وأنا أعيش هنا منذ ثلاثين عامًا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag föreslår hemtjänst morgon och kväll, dusch två gånger i veckan samt städning varannan vecka. Hur låter det?",
+   "ar": "وأوصي بتقديم الخدمات المنزلية في الصباح والمساء، والاستحمام مرتين في الأسبوع، والتنظيف كل أسبوعين. ماذا تعتقد؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Det låter bra, men jag vill helst ha samma personal, särskilt vid duschning. Jag är blyg.",
+   "ar": "يبدو الأمر جيدًا، لكني أرغب في محاولة استخدام نفس الطاقم، خاصة في الحمامات. أنا خجول نسبيا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi försöker ordna kontinuitet med en fast omsorgskontakt. Beslutet skickas hem inom två veckor och kan överklagas.",
+   "ar": "سنحاول أن تكون لدينا اتصالات رعاية متسقة لضمان الاستمرارية. سيتم إرسال القرار إلى منزلك في غضون أسبوعين ويمكنك الاستئناف."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad kostar det? Min pension är 14 200 kronor i månaden före skatt.",
+   "ar": "كم الأجرة؟ معاشي التقاعدي هو أربعة عشر ألفًا ومائتان كرونة شهريًا قبل الضريبة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Avgiften beräknas utifrån inkomst och förbehållsbelopp, så du behåller pengar till hyra och levnadskostnader. Högkostnadsskyddet gäller.",
+   "ar": "يتم احتساب الرسوم على أساس الدخل والاحتفاظ، مما يضمن أن لديك أموالًا متبقية للإيجار ونفقات المعيشة. تنطبق حماية سقف الرسوم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag blir sämre, kan jag få mer hjälp då, även på natten?",
+   "ar": "إذا ساءت حالتي، هل يمكنني الحصول على المزيد من المساعدة، بما في ذلك في الليل؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, då gör vi en ny bedömning. Det finns nattpatrull och trygghetslarm. Ring mig om behovet förändras.",
+   "ar": "نعم، سوف نقوم بإعادة التقييم في ذلك الوقت. هناك دوريات ليلية وأجهزة إنذار أمنية. من فضلك اتصل بي إذا تغيرت احتياجاتك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, det känns tryggt. Skriv gärna ner ditt telefonnummer med stora siffror.",
+   "ar": "شكرا لك، هذا يجعلني أشعر براحة أكبر. يرجى كتابة رقم هاتفك بأعداد كبيرة."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen. Jag är biståndshandläggare och ska utreda ditt behov av stöd enligt socialtjänstlagen. Tolken har tystnadsplikt.",
+   "answer_start": 21.11,
+   "answer_lang": "ar",
+   "answer_text": "مرحباً. أنا مُقيِّم مساعدة وسأقوم بالتحقيق في الدعم الذي تحتاجه بموجب قانون الخدمات الاجتماعية. يقع على عاتق المترجمين واجب الحفاظ على السرية.",
+   "end": 35.82
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 37.32,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. عمري اثنان وثمانون عامًا وأعيش وحدي. منذ أن سقطت في الحمام في شهر مارس، أصبحت أخشى أن أستحم وحدي.",
+   "answer_start": 57.19,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag är 82 år och bor ensam. Sedan jag föll i badrummet i mars vågar jag inte duscha själv.",
+   "end": 67.2
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 68.7,
+   "orig_lang": "sv",
+   "orig_text": "Berätta hur en vanlig dag ser ut. Vad klarar du själv och vad behöver du hjälp med?",
+   "answer_start": 81.91,
+   "answer_lang": "ar",
+   "answer_text": "من فضلك أخبرنا عن يوم نموذجي بالنسبة لك. ما الذي يمكنك فعله بنفسك وما الذي تحتاج إلى المساعدة فيه؟",
+   "end": 92.09
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 93.59,
+   "orig_lang": "ar",
+   "orig_text": "أستطيع أن أرتدي ملابسي ببطء، لكن زرر الأزرار أمر صعب. لم تعد لدي طاقة للطهي والتنظيف.",
+   "answer_start": 109.39,
+   "answer_lang": "sv",
+   "answer_text": "Jag kan klä på mig långsamt, men knappar är svåra. Att laga mat och städa orkar jag inte längre.",
+   "end": 118.2
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 119.7,
+   "orig_lang": "sv",
+   "orig_text": "Har du hemtjänst i dag, eller hjälper din dotter dig med inköp och tvätt?",
+   "answer_start": 130.43,
+   "answer_lang": "ar",
+   "answer_text": "هل لديكم خدمات منزلية الآن؟ أو هل تساعدك ابنتك في التسوق والغسيل؟",
+   "end": 138.16
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 139.66,
+   "orig_lang": "ar",
+   "orig_text": "تعيش الابنة في Växjö وتعمل بدوام كامل. إنها تقوم بالتسوق مرة كل أسبوعين، لكن هذا ليس كافياً.",
+   "answer_start": 155.79,
+   "answer_lang": "sv",
+   "answer_text": "Dottern bor i Växjö och arbetar heltid. Hon handlar varannan vecka, men det räcker inte.",
+   "end": 164.22
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 165.72,
+   "orig_lang": "sv",
+   "orig_text": "Vi bedömer behovet individuellt: personlig omvårdnad, serviceinsatser och trygghet. Målet är att du ska kunna bo kvar hemma.",
+   "answer_start": 185.99,
+   "answer_lang": "ar",
+   "answer_text": "يتم تقييم الاحتياجات على أساس كل حالة على حدة: الرعاية الشخصية والتدبير المنزلي والأمن. الهدف هو أن تستمر في العيش في منزلك.",
+   "end": 198.11
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 199.61,
+   "orig_lang": "ar",
+   "orig_text": "أود بشدة أن أستمر في العيش هنا. تحتوي الشقة على مصعد وأنا أعيش هنا منذ ثلاثين عامًا.",
+   "answer_start": 213.91,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill absolut bo kvar. Lägenheten har hiss och jag har bott här i trettio år.",
+   "end": 221.39
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 222.89,
+   "orig_lang": "sv",
+   "orig_text": "Jag föreslår hemtjänst morgon och kväll, dusch två gånger i veckan samt städning varannan vecka. Hur låter det?",
+   "answer_start": 239.98,
+   "answer_lang": "ar",
+   "answer_text": "وأوصي بتقديم الخدمات المنزلية في الصباح والمساء، والاستحمام مرتين في الأسبوع، والتنظيف كل أسبوعين. ماذا تعتقد؟",
+   "end": 251.21
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 252.71,
+   "orig_lang": "ar",
+   "orig_text": "يبدو الأمر جيدًا، لكني أرغب في محاولة استخدام نفس الطاقم، خاصة في الحمامات. أنا خجول نسبيا.",
+   "answer_start": 269.92,
+   "answer_lang": "sv",
+   "answer_text": "Det låter bra, men jag vill helst ha samma personal, särskilt vid duschning. Jag är blyg.",
+   "end": 277.65
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 279.15,
+   "orig_lang": "sv",
+   "orig_text": "Vi försöker ordna kontinuitet med en fast omsorgskontakt. Beslutet skickas hem inom två veckor och kan överklagas.",
+   "answer_start": 297.65,
+   "answer_lang": "ar",
+   "answer_text": "سنحاول أن تكون لدينا اتصالات رعاية متسقة لضمان الاستمرارية. سيتم إرسال القرار إلى منزلك في غضون أسبوعين ويمكنك الاستئناف.",
+   "end": 310.44
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 311.94,
+   "orig_lang": "ar",
+   "orig_text": "كم الأجرة؟ معاشي التقاعدي هو أربعة عشر ألفًا ومائتان كرونة شهريًا قبل الضريبة.",
+   "answer_start": 325.82,
+   "answer_lang": "sv",
+   "answer_text": "Vad kostar det? Min pension är 14 200 kronor i månaden före skatt.",
+   "end": 333.75
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 335.25,
+   "orig_lang": "sv",
+   "orig_text": "Avgiften beräknas utifrån inkomst och förbehållsbelopp, så du behåller pengar till hyra och levnadskostnader. Högkostnadsskyddet gäller.",
+   "answer_start": 355.7,
+   "answer_lang": "ar",
+   "answer_text": "يتم احتساب الرسوم على أساس الدخل والاحتفاظ، مما يضمن أن لديك أموالًا متبقية للإيجار ونفقات المعيشة. تنطبق حماية سقف الرسوم.",
+   "end": 368.33
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 369.83,
+   "orig_lang": "ar",
+   "orig_text": "إذا ساءت حالتي، هل يمكنني الحصول على المزيد من المساعدة، بما في ذلك في الليل؟",
+   "answer_start": 382.03,
+   "answer_lang": "sv",
+   "answer_text": "Om jag blir sämre, kan jag få mer hjälp då, även på natten?",
+   "end": 386.91
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 388.41,
+   "orig_lang": "sv",
+   "orig_text": "Ja, då gör vi en ny bedömning. Det finns nattpatrull och trygghetslarm. Ring mig om behovet förändras.",
+   "answer_start": 407.09,
+   "answer_lang": "ar",
+   "answer_text": "نعم، سوف نقوم بإعادة التقييم في ذلك الوقت. هناك دوريات ليلية وأجهزة إنذار أمنية. من فضلك اتصل بي إذا تغيرت احتياجاتك.",
+   "end": 420.34
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 421.84,
+   "orig_lang": "ar",
+   "orig_text": "شكرا لك، هذا يجعلني أشعر براحة أكبر. يرجى كتابة رقم هاتفك بأعداد كبيرة.",
+   "answer_start": 436.05,
+   "answer_lang": "sv",
+   "answer_text": "Tack, det känns tryggt. Skriv gärna ner ditt telefonnummer med stora siffror.",
+   "end": 443.32
+  }
+ ],
+ "duration": 445.56
+}

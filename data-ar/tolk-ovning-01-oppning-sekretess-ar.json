@@ -1,0 +1,308 @@
+{
+ "title": "一：开场与保密说明",
+ "lang": "ar",
+ "stem": "tolk-ovning-01-oppning-sekretess",
+ "domain": "social",
+ "group": "basis",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Hej och välkommen. Jag heter Anna Lindqvist och jag är socialsekreterare här på stöd- och utredningsenheten.",
+   "ar": "أهلا ومرحبا بكم. اسمي آنا ليندكفيست وأنا أخصائية اجتماعية في قسم الدعم والتحقيقات هنا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hej… tack. Förlåt att jag blev sen, bussen… ja, den kom inte.",
+   "ar": "مرحبا... شكرا لك. آسف لتأخري، الحافلة...حسنًا، لم تأت."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är ingen fara. Det här är Xi, som är tolk i kinesiska i dag. Allt som sägs här tolkar han, både det du säger och det jag säger.",
+   "ar": "لا يهم. هذا هو شي، المترجم الصيني اليوم. يمكنه ترجمة كل ما يقال هنا. ما تقوله هو نفس ما أقول."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej. Men… kommer det här att stanna mellan oss? Jag vill inte att min familj får veta allt.",
+   "ar": "حسنًا. لكن... هل ستبقى هذه الكلمات بيننا فقط؟ لا أريد لعائلتي أن تعرف كل شيء."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi har sekretess, alltså tystnadsplikt. Det betyder att vi inte får berätta för utomstående vad du säger här. Tolken har också tystnadsplikt.",
+   "ar": "لدينا التزام بالسرية، أي أننا لا نستطيع إخبار الغرباء. وهذا يعني أن ما تقوله هنا، لا يمكننا أن نقول للغرباء. وعلى المترجمين الفوريين أيضًا واجب الحفاظ على السرية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Och om jag säger något om… ja, om droger eller så? Går det till polisen då?",
+   "ar": "فماذا لو تحدثت عن... حسنًا، المخدرات أو شيء من هذا القبيل؟ هل ستبلغ الشرطة بذلك؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, i regel inte. Sekretessen gäller även då. Det finns några undantag, till exempel om någon är i akut fara, men då berättar jag det för dig först.",
+   "ar": "لا، عموما لا. تنطبق السرية في هذه الحالة أيضًا. هناك بعض الاستثناءات، مثل أن يكون شخص ما في خطر وشيك، لكنني سأخبرك بذلك أولاً."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mm, okej. Det känns lite bättre.",
+   "ar": "حسنا، حسنا. شعور أفضل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "I dag ska vi prata om din situation: boende, ekonomi och hälsa. Det kallas för en utredning. Vi ska tillsammans se vilken hjälp du kan få. Det tar ungefär en och en halv timme, och vi kan ta en paus i mitten.",
+   "ar": "سنتحدث اليوم عن وضعك: السكن، والتمويل، والصحة. وهذا ما يسمى utredning، أو تقييم التحقيق. دعونا نرى ما هي المساعدة التي يمكنك الحصول عليها. يستغرق حوالي ساعة ونصف، مع استراحة بينهما."
+  },
+  {
+   "speaker": "client",
+   "sv": "En och en halv timme? Det är länge. Jag har inte sovit så bra i natt.",
+   "ar": "ساعة ونصف؟ هذا طويل جدًا. لم أنم جيدًا الليلة الماضية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag förstår. Säg till om du behöver en paus eller vatten. Först vill jag bara kontrollera: du är född den 14 mars 1988, stämmer det?",
+   "ar": "أفهم. فقط قل إذا كنت بحاجة إلى الراحة أو شرب الماء. دعونا نتحقق أولاً: لقد ولدت في أربعة عشر مارس ألف وتسعمائة وثمانية وثمانون، أليس كذلك؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Ja, det stämmer. Och mitt telefonnummer är noll sju tre, fyra fem sex, sju åtta nio noll.",
+   "ar": "نعم هذا صحيح. رقم هاتفي هو ثلاثة وسبعون وأربعمائة وستة وخمسون وثمانية وسبعون وتسعون."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tack. Och just nu, var bor du någonstans? Har du en adress där du kan ta emot post?",
+   "ar": "شكرًا. إذن أين تعيش الآن؟ هل هناك عنوان يمكنني من خلاله استلام البريد؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Alltså… det är lite komplicerat. Jag sover hos en kompis ibland, ibland på akutboendet. Posten går till min syster.",
+   "ar": "حسنًا...الأمر معقد بعض الشيء. أحيانًا أنام مع أصدقائي، وأحيانًا في أماكن إقامة الطوارئ. تم إرسال الرسالة إلى أختي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Okej, det ska vi prata mer om strax. Du får gärna avbryta mig om något är oklart. Och det är viktigt att du svarar ärligt, även om det känns jobbigt. Vi är här för att hjälpa, inte för att döma.",
+   "ar": "حسنًا، لنتحدث عن هذا بالتفصيل قريبًا. إذا كان هناك أي شيء غير واضح، فلا تتردد في مقاطعتي. الشيء المهم هو أن تجيب بصدق، حتى لو كنت تشعر بعدم الارتياح. نحن هنا لمساعدتك، وليس للحكم عليك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag ska försöka. Det är bara… det är mycket skam i det här, förstår du?",
+   "ar": "سأبذل قصارى جهدي. إنه فقط... إنه أمر محرج، هل تعلم؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det förstår jag, och du är inte ensam om att känna så. Ska vi börja med hur en vanlig dag ser ut för dig just nu?",
+   "ar": "أفهم ذلك، وأنت لست الوحيد الذي يشعر بهذه الطريقة. لنبدأ بما هو عليه اليوم العادي بالنسبة لك الآن، أليس كذلك؟"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej och välkommen. Jag heter Anna Lindqvist och jag är socialsekreterare här på stöd- och utredningsenheten.",
+   "answer_start": 16.85,
+   "answer_lang": "ar",
+   "answer_text": "أهلا ومرحبا بكم. اسمي آنا ليندكفيست وأنا أخصائية اجتماعية في قسم الدعم والتحقيقات هنا.",
+   "end": 26.33
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 27.83,
+   "orig_lang": "ar",
+   "orig_text": "مرحبا... شكرا لك. آسف لتأخري، الحافلة...حسنًا، لم تأت.",
+   "answer_start": 43.21,
+   "answer_lang": "sv",
+   "answer_text": "Hej… tack. Förlåt att jag blev sen, bussen… ja, den kom inte.",
+   "end": 49.82
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 51.32,
+   "orig_lang": "sv",
+   "orig_text": "Det är ingen fara. Det här är Xi, som är tolk i kinesiska i dag. Allt som sägs här tolkar han, både det du säger och det jag säger.",
+   "answer_start": 73.04,
+   "answer_lang": "ar",
+   "answer_text": "لا يهم. هذا هو شي، المترجم الصيني اليوم. يمكنه ترجمة كل ما يقال هنا. ما تقوله هو نفس ما أقول.",
+   "end": 85.64
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 87.14,
+   "orig_lang": "ar",
+   "orig_text": "حسنًا. لكن... هل ستبقى هذه الكلمات بيننا فقط؟ لا أريد لعائلتي أن تعرف كل شيء.",
+   "answer_start": 105.23,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Men… kommer det här att stanna mellan oss? Jag vill inte att min familj får veta allt.",
+   "end": 113.71
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 115.21,
+   "orig_lang": "sv",
+   "orig_text": "Vi har sekretess, alltså tystnadsplikt. Det betyder att vi inte får berätta för utomstående vad du säger här. Tolken har också tystnadsplikt.",
+   "answer_start": 138.54,
+   "answer_lang": "ar",
+   "answer_text": "لدينا التزام بالسرية، أي أننا لا نستطيع إخبار الغرباء. وهذا يعني أن ما تقوله هنا، لا يمكننا أن نقول للغرباء. وعلى المترجمين الفوريين أيضًا واجب الحفاظ على السرية.",
+   "end": 155.22
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 156.72,
+   "orig_lang": "ar",
+   "orig_text": "فماذا لو تحدثت عن... حسنًا، المخدرات أو شيء من هذا القبيل؟ هل ستبلغ الشرطة بذلك؟",
+   "answer_start": 173.78,
+   "answer_lang": "sv",
+   "answer_text": "Och om jag säger något om… ja, om droger eller så? Går det till polisen då?",
+   "end": 180.82
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 182.32,
+   "orig_lang": "sv",
+   "orig_text": "Nej, i regel inte. Sekretessen gäller även då. Det finns några undantag, till exempel om någon är i akut fara, men då berättar jag det för dig först.",
+   "answer_start": 206.63,
+   "answer_lang": "ar",
+   "answer_text": "لا، عموما لا. تنطبق السرية في هذه الحالة أيضًا. هناك بعض الاستثناءات، مثل أن يكون شخص ما في خطر وشيك، لكنني سأخبرك بذلك أولاً.",
+   "end": 221.51
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 223.01,
+   "orig_lang": "ar",
+   "orig_text": "حسنا، حسنا. شعور أفضل.",
+   "answer_start": 231.84,
+   "answer_lang": "sv",
+   "answer_text": "Mm, okej. Det känns lite bättre.",
+   "end": 237.41
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 238.91,
+   "orig_lang": "sv",
+   "orig_text": "I dag ska vi prata om din situation: boende, ekonomi och hälsa. Det kallas för en utredning. Vi ska tillsammans se vilken hjälp du kan få. Det tar ungefär en och en halv timme, och vi kan ta en paus i mitten.",
+   "answer_start": 272.06,
+   "answer_lang": "ar",
+   "answer_text": "سنتحدث اليوم عن وضعك: السكن، والتمويل، والصحة. وهذا ما يسمى utredning، أو تقييم التحقيق. دعونا نرى ما هي المساعدة التي يمكنك الحصول عليها. يستغرق حوالي ساعة ونصف، مع استراحة بينهما.",
+   "end": 292.7
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 294.2,
+   "orig_lang": "ar",
+   "orig_text": "ساعة ونصف؟ هذا طويل جدًا. لم أنم جيدًا الليلة الماضية.",
+   "answer_start": 307.99,
+   "answer_lang": "sv",
+   "answer_text": "En och en halv timme? Det är länge. Jag har inte sovit så bra i natt.",
+   "end": 315.74
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 317.24,
+   "orig_lang": "sv",
+   "orig_text": "Jag förstår. Säg till om du behöver en paus eller vatten. Först vill jag bara kontrollera: du är född den 14 mars 1988, stämmer det?",
+   "answer_start": 340.85,
+   "answer_lang": "ar",
+   "answer_text": "أفهم. فقط قل إذا كنت بحاجة إلى الراحة أو شرب الماء. دعونا نتحقق أولاً: لقد ولدت في أربعة عشر مارس ألف وتسعمائة وثمانية وثمانون، أليس كذلك؟",
+   "end": 356.36
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 357.86,
+   "orig_lang": "ar",
+   "orig_text": "نعم هذا صحيح. رقم هاتفي هو ثلاثة وسبعون وأربعمائة وستة وخمسون وثمانية وسبعون وتسعون.",
+   "answer_start": 373.71,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det stämmer. Och mitt telefonnummer är noll sju tre, fyra fem sex, sju åtta nio noll.",
+   "end": 383.36
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 384.86,
+   "orig_lang": "sv",
+   "orig_text": "Tack. Och just nu, var bor du någonstans? Har du en adress där du kan ta emot post?",
+   "answer_start": 401.96,
+   "answer_lang": "ar",
+   "answer_text": "شكرًا. إذن أين تعيش الآن؟ هل هناك عنوان يمكنني من خلاله استلام البريد؟",
+   "end": 410.65
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 412.15,
+   "orig_lang": "ar",
+   "orig_text": "حسنًا...الأمر معقد بعض الشيء. أحيانًا أنام مع أصدقائي، وأحيانًا في أماكن إقامة الطوارئ. تم إرسال الرسالة إلى أختي.",
+   "answer_start": 432.96,
+   "answer_lang": "sv",
+   "answer_text": "Alltså… det är lite komplicerat. Jag sover hos en kompis ibland, ibland på akutboendet. Posten går till min syster.",
+   "end": 444.5
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 446.0,
+   "orig_lang": "sv",
+   "orig_text": "Okej, det ska vi prata mer om strax. Du får gärna avbryta mig om något är oklart. Och det är viktigt att du svarar ärligt, även om det känns jobbigt. Vi är här för att hjälpa, inte för att döma.",
+   "answer_start": 476.59,
+   "answer_lang": "ar",
+   "answer_text": "حسنًا، لنتحدث عن هذا بالتفصيل قريبًا. إذا كان هناك أي شيء غير واضح، فلا تتردد في مقاطعتي. الشيء المهم هو أن تجيب بصدق، حتى لو كنت تشعر بعدم الارتياح. نحن هنا لمساعدتك، وليس للحكم عليك.",
+   "end": 497.64
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 499.14,
+   "orig_lang": "ar",
+   "orig_text": "سأبذل قصارى جهدي. إنه فقط... إنه أمر محرج، هل تعلم؟",
+   "answer_start": 513.02,
+   "answer_lang": "sv",
+   "answer_text": "Jag ska försöka. Det är bara… det är mycket skam i det här, förstår du?",
+   "end": 519.79
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 521.29,
+   "orig_lang": "sv",
+   "orig_text": "Det förstår jag, och du är inte ensam om att känna så. Ska vi börja med hur en vanlig dag ser ut för dig just nu?",
+   "answer_start": 537.83,
+   "answer_lang": "ar",
+   "answer_text": "أفهم ذلك، وأنت لست الوحيد الذي يشعر بهذه الطريقة. لنبدأ بما هو عليه اليوم العادي بالنسبة لك الآن، أليس كذلك؟",
+   "end": 549.47
+  }
+ ],
+ "duration": 551.73
+}

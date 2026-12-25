@@ -1,0 +1,291 @@
+{
+ "title": "DNA 分析 (DNA-analys i anknytningsärende)",
+ "lang": "ar",
+ "stem": "tolk-mig-tillstand-18-dna-analys",
+ "domain": "migration",
+ "group": "migration",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Ni ansöker om tillstånd för ditt barn, men födelseattest saknas. Därför erbjuds ni DNA-analys.",
+   "ar": "تقدمت بطلب للحصول على إذن لطفلك، لكن ليس لديك شهادة ميلاد. ولذلك يتم توفير تحليل الحمض النووي لك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Är DNA-testet obligatoriskt? Jag är säker på att han är min son.",
+   "ar": "هل اختبار الحمض النووي إجباري؟ أنا متأكد من أنه ابني."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är frivilligt, men utan handlingar eller DNA kan släktskapet vara svårt att styrka och ansökan kan avslås.",
+   "ar": "وهذا أمر طوعي، ولكن بدون الوثائق أو الحمض النووي، يصعب إثبات القرابة ويمكن رفض الطلبات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur går provtagningen till och gör det ont för barnet?",
+   "ar": "كيف يتم أخذ العينة وهل سيؤذي الطفل؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ett prov tas med bomullspinne på insidan av kinden, både på dig i Sverige och på barnet hos ambassaden. Det är smärtfritt.",
+   "ar": "استخدم قطعة قطن لأخذ عينة من داخل خدك. أنت في السويد وطفلك موجود في السفارة. غير مؤلم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vem betalar för analysen?",
+   "ar": "من يدفع ثمن التحليل؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Migrationsverket betalar DNA-analysen när den erbjuds i anknytningsärenden. Ni betalar resan till provtagningen själva.",
+   "ar": "تدفع الهجرة عندما يتم إجراء تحليل الحمض النووي في حالات لم شمل الأسرة. أنت تدفع تكاليف النقل الخاصة بك لأخذ العينات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur säkert är resultatet och hur lång tid tar det?",
+   "ar": "ما مدى دقة النتائج وكم تستغرق من الوقت؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Analysen visar med mycket hög sannolikhet om släktskap föreligger. Svaret kommer oftast inom några veckor.",
+   "ar": "يظهر التحليل باحتمال كبير جدًا ما إذا كانت هناك علاقة قرابة. الرد عادة في غضون بضعة أسابيع."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om DNA visar att jag inte är biologisk förälder, men jag har uppfostrat honom?",
+   "ar": "ماذا لو أظهر الحمض النووي أنني لست الوالد البيولوجي، لكنني قمت بتربيته؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då prövas om det finns annan anknytning, till exempel att barnet ingår i hushållsgemenskap. Det är en svårare bedömning.",
+   "ar": "وسيتم بعد ذلك فحص ما إذا كانت هناك روابط أخرى، مثل انتماء الطفل إلى مجتمع عائلي. وهذا أصعب للتقييم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan DNA användas också för syskon eller föräldrar till vuxna?",
+   "ar": "هل يمكن استخدام الحمض النووي أيضًا مع الأشقاء أو الوالدين البالغين؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, men för andra släktingar än barn krävs särskilda beroendeförhållanden för tillstånd, oavsett DNA-resultat.",
+   "ar": "نعم، ولكن بالنسبة للأقارب غير الأطفال، يتطلب الإذن تبعية خاصة بغض النظر عن نتائج الحمض النووي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi går med på provtagningen. Var och när ska jag lämna mitt prov?",
+   "ar": "اتفقنا على العينة. أين ومتى أترك عينتي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du får kallelse till en vårdcentral här i Sverige och barnet kallas till ambassaden. Ta med legitimation för er båda.",
+   "ar": "سوف تتلقى استدعاء من المركز الطبي السويدي وسيتم استدعاء الطفل إلى السفارة. إحضار الهوية لكلا منكما."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag hoppas testet hjälper min son att komma hit snart.",
+   "ar": "شكرًا. آمل أن يساعد الاختبار ابني على الوصول إلى هنا في أقرب وقت ممكن."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ni ansöker om tillstånd för ditt barn, men födelseattest saknas. Därför erbjuds ni DNA-analys.",
+   "answer_start": 17.36,
+   "answer_lang": "ar",
+   "answer_text": "تقدمت بطلب للحصول على إذن لطفلك، لكن ليس لديك شهادة ميلاد. ولذلك يتم توفير تحليل الحمض النووي لك.",
+   "end": 28.33
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 29.83,
+   "orig_lang": "ar",
+   "orig_text": "هل اختبار الحمض النووي إجباري؟ أنا متأكد من أنه ابني.",
+   "answer_start": 40.39,
+   "answer_lang": "sv",
+   "answer_text": "Är DNA-testet obligatoriskt? Jag är säker på att han är min son.",
+   "end": 47.69
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 49.19,
+   "orig_lang": "sv",
+   "orig_text": "Det är frivilligt, men utan handlingar eller DNA kan släktskapet vara svårt att styrka och ansökan kan avslås.",
+   "answer_start": 64.93,
+   "answer_lang": "ar",
+   "answer_text": "وهذا أمر طوعي، ولكن بدون الوثائق أو الحمض النووي، يصعب إثبات القرابة ويمكن رفض الطلبات.",
+   "end": 74.12
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 75.62,
+   "orig_lang": "ar",
+   "orig_text": "كيف يتم أخذ العينة وهل سيؤذي الطفل؟",
+   "answer_start": 82.67,
+   "answer_lang": "sv",
+   "answer_text": "Hur går provtagningen till och gör det ont för barnet?",
+   "end": 87.23
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 88.73,
+   "orig_lang": "sv",
+   "orig_text": "Ett prov tas med bomullspinne på insidan av kinden, både på dig i Sverige och på barnet hos ambassaden. Det är smärtfritt.",
+   "answer_start": 107.05,
+   "answer_lang": "ar",
+   "answer_text": "استخدم قطعة قطن لأخذ عينة من داخل خدك. أنت في السويد وطفلك موجود في السفارة. غير مؤلم.",
+   "end": 117.42
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 118.92,
+   "orig_lang": "ar",
+   "orig_text": "من يدفع ثمن التحليل؟",
+   "answer_start": 124.77,
+   "answer_lang": "sv",
+   "answer_text": "Vem betalar för analysen?",
+   "end": 128.28
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 129.78,
+   "orig_lang": "sv",
+   "orig_text": "Migrationsverket betalar DNA-analysen när den erbjuds i anknytningsärenden. Ni betalar resan till provtagningen själva.",
+   "answer_start": 149.3,
+   "answer_lang": "ar",
+   "answer_text": "تدفع الهجرة عندما يتم إجراء تحليل الحمض النووي في حالات لم شمل الأسرة. أنت تدفع تكاليف النقل الخاصة بك لأخذ العينات.",
+   "end": 160.68
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 162.18,
+   "orig_lang": "ar",
+   "orig_text": "ما مدى دقة النتائج وكم تستغرق من الوقت؟",
+   "answer_start": 169.79,
+   "answer_lang": "sv",
+   "answer_text": "Hur säkert är resultatet och hur lång tid tar det?",
+   "end": 174.31
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 175.81,
+   "orig_lang": "sv",
+   "orig_text": "Analysen visar med mycket hög sannolikhet om släktskap föreligger. Svaret kommer oftast inom några veckor.",
+   "answer_start": 193.55,
+   "answer_lang": "ar",
+   "answer_text": "يظهر التحليل باحتمال كبير جدًا ما إذا كانت هناك علاقة قرابة. الرد عادة في غضون بضعة أسابيع.",
+   "end": 202.89
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 204.39,
+   "orig_lang": "ar",
+   "orig_text": "ماذا لو أظهر الحمض النووي أنني لست الوالد البيولوجي، لكنني قمت بتربيته؟",
+   "answer_start": 215.84,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om DNA visar att jag inte är biologisk förälder, men jag har uppfostrat honom?",
+   "end": 222.59
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 224.09,
+   "orig_lang": "sv",
+   "orig_text": "Då prövas om det finns annan anknytning, till exempel att barnet ingår i hushållsgemenskap. Det är en svårare bedömning.",
+   "answer_start": 242.44,
+   "answer_lang": "ar",
+   "answer_text": "وسيتم بعد ذلك فحص ما إذا كانت هناك روابط أخرى، مثل انتماء الطفل إلى مجتمع عائلي. وهذا أصعب للتقييم.",
+   "end": 253.22
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 254.72,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكن استخدام الحمض النووي أيضًا مع الأشقاء أو الوالدين البالغين؟",
+   "answer_start": 265.28,
+   "answer_lang": "sv",
+   "answer_text": "Kan DNA användas också för syskon eller föräldrar till vuxna?",
+   "end": 270.83
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 272.33,
+   "orig_lang": "sv",
+   "orig_text": "Ja, men för andra släktingar än barn krävs särskilda beroendeförhållanden för tillstånd, oavsett DNA-resultat.",
+   "answer_start": 288.95,
+   "answer_lang": "ar",
+   "answer_text": "نعم، ولكن بالنسبة للأقارب غير الأطفال، يتطلب الإذن تبعية خاصة بغض النظر عن نتائج الحمض النووي.",
+   "end": 298.82
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 300.32,
+   "orig_lang": "ar",
+   "orig_text": "اتفقنا على العينة. أين ومتى أترك عينتي؟",
+   "answer_start": 309.62,
+   "answer_lang": "sv",
+   "answer_text": "Vi går med på provtagningen. Var och när ska jag lämna mitt prov?",
+   "end": 316.01
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 317.51,
+   "orig_lang": "sv",
+   "orig_text": "Du får kallelse till en vårdcentral här i Sverige och barnet kallas till ambassaden. Ta med legitimation för er båda.",
+   "answer_start": 335.07,
+   "answer_lang": "ar",
+   "answer_text": "سوف تتلقى استدعاء من المركز الطبي السويدي وسيتم استدعاء الطفل إلى السفارة. إحضار الهوية لكلا منكما.",
+   "end": 345.0
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 346.5,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. آمل أن يساعد الاختبار ابني على الوصول إلى هنا في أقرب وقت ممكن.",
+   "answer_start": 359.49,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag hoppas testet hjälper min son att komma hit snart.",
+   "end": 365.43
+  }
+ ],
+ "duration": 367.66
+}

@@ -1,0 +1,291 @@
+{
+ "title": "撤销居留许可 (Återkallelse av uppehållstillstånd)",
+ "lang": "ar",
+ "stem": "tolk-mig-tillstand-11-aterkallelse",
+ "domain": "migration",
+ "group": "migration",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Migrationsverket överväger att återkalla ditt permanenta uppehållstillstånd. Du har rätt att yttra dig innan beslut.",
+   "ar": "تدرس الهجرة إلغاء تصريح إقامتك الدائمة. لديك الحق في التعبير عن رأيك قبل اتخاذ القرار."
+  },
+  {
+   "speaker": "client",
+   "sv": "Varför? Jag har bott i Sverige i tio år och arbetar heltid.",
+   "ar": "لماذا؟ عشت في السويد لمدة عشر سنوات وعملت بدوام كامل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Enligt folkbokföringen har du varit bosatt utomlands i över två år. Permanent tillstånd kan återkallas om du flyttat från Sverige.",
+   "ar": "وفقًا لتسجيل أسرتك، فإنك تعيش في الخارج لأكثر من عامين. يمكن إلغاء التصريح الدائم إذا انتقلت خارج السويد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag arbetade i Norge i två år men behöll lägenheten här och kom hem varje månad.",
+   "ar": "عملت في النرويج لمدة عامين ولكني احتفظت بشقة هنا وأعود إلى المنزل كل شهر."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då ska du visa det med hyreskontrakt, elräkningar och resebevis. Det avgörande är var du faktiskt är bosatt.",
+   "ar": "وفي هذه الحالة، ستحتاج إلى إثبات ذلك من خلال عقد الإيجار وفاتورة الكهرباء ووثائق السفر. الأمر الحاسم هو المكان الذي تعيش فيه بالفعل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan tillstånd också återkallas om man lämnat felaktiga uppgifter vid ansökan?",
+   "ar": "هل سيتم إلغاء رخصتي إذا قدمت معلومات غير صحيحة عند التقديم؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, om tillståndet beviljats på grund av oriktiga uppgifter eller medvetet förtigande kan det återkallas.",
+   "ar": "نعم، يمكن إلغاء الإذن إذا كان مبنياً على معلومات غير صحيحة أو إخفاء الموافقة بشكل متعمد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer med min familj om mitt tillstånd återkallas?",
+   "ar": "ماذا يحدث لعائلتي إذا تم إلغاء إذني؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Familjemedlemmarnas tillstånd prövas var för sig, men deras anknytning till Sverige vägs in i bedömningen.",
+   "ar": "تتم مراجعة أذونات أفراد الأسرة بشكل منفصل، ولكن يتم أخذ علاقاتهم بالسويد في الاعتبار في التقييم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag stanna i Sverige medan ärendet prövas?",
+   "ar": "هل يمكنني البقاء في السويد بينما تكون حالتي قيد المراجعة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du får vistas här tills beslutet vunnit laga kraft. Beslut om återkallelse kan överklagas till migrationsdomstolen.",
+   "ar": "يمكنك البقاء هنا حتى يصبح القرار ساري المفعول. ويمكن استئناف قرار الإلغاء أمام محكمة الهجرة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång tid har jag på mig att svara på ert brev?",
+   "ar": "كم من الوقت لدي للرد على رسالتك؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du har tre veckor på dig att yttra dig. Ett juridiskt ombud kan hjälpa dig, men staten betalar normalt inte i återkallelseärenden.",
+   "ar": "لديك ثلاثة أسابيع لتقديم قضيتك. يمكن أن يساعدك التمثيل القانوني، لكن الولاية عادة لا تغطي تكلفة رفض القضية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag ska samla bevis på att jag bott här: hyresavier, vårdcentralbesök och barnens skolnärvaro.",
+   "ar": "أقوم بجمع إثبات الإقامة: إيصالات الإيجار، وزيارات المركز الطبي، والسجلات المدرسية للأطفال."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra. Om tillståndet ändå återkallas kan du ansöka om nytt tillstånd på annan grund, till exempel arbete eller anknytning.",
+   "ar": "جيد. إذا استمر إلغاء إذنك، فيمكنك التقدم بطلب للحصول على إذن جديد لأسباب أخرى، مثل العمل أو الروابط العائلية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack för informationen. Jag svarar skriftligt inom fristen.",
+   "ar": "شكرا على المعلومات. سأرد كتابيًا خلال الموعد النهائي."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Migrationsverket överväger att återkalla ditt permanenta uppehållstillstånd. Du har rätt att yttra dig innan beslut.",
+   "answer_start": 17.55,
+   "answer_lang": "ar",
+   "answer_text": "تدرس الهجرة إلغاء تصريح إقامتك الدائمة. لديك الحق في التعبير عن رأيك قبل اتخاذ القرار.",
+   "end": 26.43
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 27.93,
+   "orig_lang": "ar",
+   "orig_text": "لماذا؟ عشت في السويد لمدة عشر سنوات وعملت بدوام كامل.",
+   "answer_start": 39.85,
+   "answer_lang": "sv",
+   "answer_text": "Varför? Jag har bott i Sverige i tio år och arbetar heltid.",
+   "end": 46.48
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 47.98,
+   "orig_lang": "sv",
+   "orig_text": "Enligt folkbokföringen har du varit bosatt utomlands i över två år. Permanent tillstånd kan återkallas om du flyttat från Sverige.",
+   "answer_start": 68.02,
+   "answer_lang": "ar",
+   "answer_text": "وفقًا لتسجيل أسرتك، فإنك تعيش في الخارج لأكثر من عامين. يمكن إلغاء التصريح الدائم إذا انتقلت خارج السويد.",
+   "end": 78.51
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 80.01,
+   "orig_lang": "ar",
+   "orig_text": "عملت في النرويج لمدة عامين ولكني احتفظت بشقة هنا وأعود إلى المنزل كل شهر.",
+   "answer_start": 91.93,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetade i Norge i två år men behöll lägenheten här och kom hem varje månad.",
+   "end": 98.35
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 99.85,
+   "orig_lang": "sv",
+   "orig_text": "Då ska du visa det med hyreskontrakt, elräkningar och resebevis. Det avgörande är var du faktiskt är bosatt.",
+   "answer_start": 117.82,
+   "answer_lang": "ar",
+   "answer_text": "وفي هذه الحالة، ستحتاج إلى إثبات ذلك من خلال عقد الإيجار وفاتورة الكهرباء ووثائق السفر. الأمر الحاسم هو المكان الذي تعيش فيه بالفعل.",
+   "end": 130.42
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 131.92,
+   "orig_lang": "ar",
+   "orig_text": "هل سيتم إلغاء رخصتي إذا قدمت معلومات غير صحيحة عند التقديم؟",
+   "answer_start": 141.64,
+   "answer_lang": "sv",
+   "answer_text": "Kan tillstånd också återkallas om man lämnat felaktiga uppgifter vid ansökan?",
+   "end": 147.69
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 149.19,
+   "orig_lang": "sv",
+   "orig_text": "Ja, om tillståndet beviljats på grund av oriktiga uppgifter eller medvetet förtigande kan det återkallas.",
+   "answer_start": 163.95,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يمكن إلغاء الإذن إذا كان مبنياً على معلومات غير صحيحة أو إخفاء الموافقة بشكل متعمد.",
+   "end": 173.04
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 174.54,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يحدث لعائلتي إذا تم إلغاء إذني؟",
+   "answer_start": 181.64,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer med min familj om mitt tillstånd återkallas?",
+   "end": 186.42
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 187.92,
+   "orig_lang": "sv",
+   "orig_text": "Familjemedlemmarnas tillstånd prövas var för sig, men deras anknytning till Sverige vägs in i bedömningen.",
+   "answer_start": 202.21,
+   "answer_lang": "ar",
+   "answer_text": "تتم مراجعة أذونات أفراد الأسرة بشكل منفصل، ولكن يتم أخذ علاقاتهم بالسويد في الاعتبار في التقييم.",
+   "end": 211.42
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 212.92,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني البقاء في السويد بينما تكون حالتي قيد المراجعة؟",
+   "answer_start": 221.79,
+   "answer_lang": "sv",
+   "answer_text": "Får jag stanna i Sverige medan ärendet prövas?",
+   "end": 226.12
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 227.62,
+   "orig_lang": "sv",
+   "orig_text": "Du får vistas här tills beslutet vunnit laga kraft. Beslut om återkallelse kan överklagas till migrationsdomstolen.",
+   "answer_start": 246.36,
+   "answer_lang": "ar",
+   "answer_text": "يمكنك البقاء هنا حتى يصبح القرار ساري المفعول. ويمكن استئناف قرار الإلغاء أمام محكمة الهجرة.",
+   "end": 255.91
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 257.41,
+   "orig_lang": "ar",
+   "orig_text": "كم من الوقت لدي للرد على رسالتك؟",
+   "answer_start": 263.93,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid har jag på mig att svara på ert brev?",
+   "end": 267.86
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 269.36,
+   "orig_lang": "sv",
+   "orig_text": "Du har tre veckor på dig att yttra dig. Ett juridiskt ombud kan hjälpa dig, men staten betalar normalt inte i återkallelseärenden.",
+   "answer_start": 288.97,
+   "answer_lang": "ar",
+   "answer_text": "لديك ثلاثة أسابيع لتقديم قضيتك. يمكن أن يساعدك التمثيل القانوني، لكن الولاية عادة لا تغطي تكلفة رفض القضية.",
+   "end": 300.69
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 302.19,
+   "orig_lang": "ar",
+   "orig_text": "أقوم بجمع إثبات الإقامة: إيصالات الإيجار، وزيارات المركز الطبي، والسجلات المدرسية للأطفال.",
+   "answer_start": 318.04,
+   "answer_lang": "sv",
+   "answer_text": "Jag ska samla bevis på att jag bott här: hyresavier, vårdcentralbesök och barnens skolnärvaro.",
+   "end": 325.92
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 327.42,
+   "orig_lang": "sv",
+   "orig_text": "Bra. Om tillståndet ändå återkallas kan du ansöka om nytt tillstånd på annan grund, till exempel arbete eller anknytning.",
+   "answer_start": 345.86,
+   "answer_lang": "ar",
+   "answer_text": "جيد. إذا استمر إلغاء إذنك، فيمكنك التقدم بطلب للحصول على إذن جديد لأسباب أخرى، مثل العمل أو الروابط العائلية.",
+   "end": 357.55
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 359.05,
+   "orig_lang": "ar",
+   "orig_text": "شكرا على المعلومات. سأرد كتابيًا خلال الموعد النهائي.",
+   "answer_start": 370.31,
+   "answer_lang": "sv",
+   "answer_text": "Tack för informationen. Jag svarar skriftligt inom fristen.",
+   "end": 376.82
+  }
+ ],
+ "duration": 379.04
+}

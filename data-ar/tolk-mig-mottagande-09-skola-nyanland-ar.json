@@ -1,0 +1,291 @@
+{
+ "title": "新移民儿童入学 (Skola för nyanlända elever)",
+ "lang": "ar",
+ "stem": "tolk-mig-mottagande-09-skola-nyanland",
+ "domain": "migration",
+ "group": "migration",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till skolan. Din dotter ska börja i förberedelseklass medan vi kartlägger hennes kunskaper.",
+   "ar": "مرحبا بكم في المدرسة. ستبدأ ابنتي في الصف التحضيري بينما نقوم بتقييم معرفتها."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hon gick i femte klass i hemlandet och är duktig i matematik. Ska hon gå om ett år?",
+   "ar": "إنها في الصف الخامس في وطنها الأم وهي جيدة جدًا في الرياضيات. هل تريد أن تكرر سنة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kartläggningen visar hennes kunskaper i olika ämnen. Målet är att hon så snart som möjligt går i vanlig klass.",
+   "ar": "وأظهر التقييم معرفتها في مواضيع مختلفة. الهدف هو الدخول إلى الفصول الدراسية العادية في أسرع وقت ممكن."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur länge brukar elever gå i förberedelseklass?",
+   "ar": "ما هي المدة التي يقضيها الطلاب عادة في الصفوف التحضيرية؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Högst två år, men många går över tidigare i ämnen där de är starka, till exempel matematik och idrott.",
+   "ar": "الحد الأقصى هو عامين، لكن العديد من الطلاب يتحولون مبكرًا في مواد قوية مثل الرياضيات والتربية البدنية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får hon undervisning på sitt modersmål också?",
+   "ar": "هل تتلقى أيضًا التعليم بلغتها الأم؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, hon har rätt till modersmålsundervisning och studiehandledning på modersmålet i olika ämnen.",
+   "ar": "نعم، لها الحق في تلقي التعليم باللغة الأم والتعليم في دراسات اللغة الأم في مختلف المواد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur går det med svenska språket? Hon kan bara några ord ännu.",
+   "ar": "ماذا عن السويدية؟ إنها لا تعرف سوى بضع كلمات."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hon läser svenska som andraspråk med anpassad undervisning. Barn lär sig ofta snabbt genom kamrater och lek.",
+   "ar": "تدرس تدريس اللغة السويدية التكيفية. غالبًا ما يتعلم الأطفال بسرعة من خلال أقرانهم واللعب."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad ska hon ha med sig till skolan? Kostar lunch och böcker något?",
+   "ar": "ماذا ستأخذها إلى المدرسة؟ هل هناك رسوم على الغداء والكتب؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Skolan är avgiftsfri inklusive lunch och läromedel. Hon behöver inneskor och gymnastikkläder.",
+   "ar": "المدرسة مجانية وتشمل الغداء والكتب المدرسية. إنها تحتاج إلى أحذية داخلية وملابس رياضية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur får vi föräldrar information om hur det går för henne?",
+   "ar": "كيف نعرف نحن الآباء عن حالتها؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi har utvecklingssamtal varje termin med tolk. Läraren skickar också information via skolans app.",
+   "ar": "لدينا مقابلات لتطوير المترجم في كل فصل دراسي. يرسل المعلمون أيضًا رسائل عبر تطبيقات المدرسة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hon är lite blyg men längtar efter kompisar. Finns det fritidsaktiviteter?",
+   "ar": "إنها خجولة بعض الشيء ولكنها تتوق للأصدقاء. هل هناك أي أنشطة خارج المنهج؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Skolan har fritidshem efter lektionerna och kommunen erbjuder gratis idrott och musik för nyanlända barn.",
+   "ar": "يوجد في المدارس مراكز رعاية ما بعد المدرسة، وتوفر المدن الرياضة والموسيقى مجانًا للأطفال المهاجرين الجدد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, vi kommer på måndag morgon med hennes betyg från hemlandet översatta.",
+   "ar": "شكرًا لك، سنحضر لها النسخة المترجمة من وطنها الأم صباح يوم الاثنين."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till skolan. Din dotter ska börja i förberedelseklass medan vi kartlägger hennes kunskaper.",
+   "answer_start": 15.91,
+   "answer_lang": "ar",
+   "answer_text": "مرحبا بكم في المدرسة. ستبدأ ابنتي في الصف التحضيري بينما نقوم بتقييم معرفتها.",
+   "end": 24.43
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 25.93,
+   "orig_lang": "ar",
+   "orig_text": "إنها في الصف الخامس في وطنها الأم وهي جيدة جدًا في الرياضيات. هل تريد أن تكرر سنة؟",
+   "answer_start": 39.95,
+   "answer_lang": "sv",
+   "answer_text": "Hon gick i femte klass i hemlandet och är duktig i matematik. Ska hon gå om ett år?",
+   "end": 48.14
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 49.64,
+   "orig_lang": "sv",
+   "orig_text": "Kartläggningen visar hennes kunskaper i olika ämnen. Målet är att hon så snart som möjligt går i vanlig klass.",
+   "answer_start": 67.2,
+   "answer_lang": "ar",
+   "answer_text": "وأظهر التقييم معرفتها في مواضيع مختلفة. الهدف هو الدخول إلى الفصول الدراسية العادية في أسرع وقت ممكن.",
+   "end": 77.4
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 78.9,
+   "orig_lang": "ar",
+   "orig_text": "ما هي المدة التي يقضيها الطلاب عادة في الصفوف التحضيرية؟",
+   "answer_start": 87.82,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge brukar elever gå i förberedelseklass?",
+   "end": 92.43
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 93.93,
+   "orig_lang": "sv",
+   "orig_text": "Högst två år, men många går över tidigare i ämnen där de är starka, till exempel matematik och idrott.",
+   "answer_start": 109.2,
+   "answer_lang": "ar",
+   "answer_text": "الحد الأقصى هو عامين، لكن العديد من الطلاب يتحولون مبكرًا في مواد قوية مثل الرياضيات والتربية البدنية.",
+   "end": 119.07
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 120.57,
+   "orig_lang": "ar",
+   "orig_text": "هل تتلقى أيضًا التعليم بلغتها الأم؟",
+   "answer_start": 127.02,
+   "answer_lang": "sv",
+   "answer_text": "Får hon undervisning på sitt modersmål också?",
+   "end": 131.22
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 132.72,
+   "orig_lang": "sv",
+   "orig_text": "Ja, hon har rätt till modersmålsundervisning och studiehandledning på modersmålet i olika ämnen.",
+   "answer_start": 147.06,
+   "answer_lang": "ar",
+   "answer_text": "نعم، لها الحق في تلقي التعليم باللغة الأم والتعليم في دراسات اللغة الأم في مختلف المواد.",
+   "end": 154.88
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 156.38,
+   "orig_lang": "ar",
+   "orig_text": "ماذا عن السويدية؟ إنها لا تعرف سوى بضع كلمات.",
+   "answer_start": 166.1,
+   "answer_lang": "sv",
+   "answer_text": "Hur går det med svenska språket? Hon kan bara några ord ännu.",
+   "end": 172.35
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 173.85,
+   "orig_lang": "sv",
+   "orig_text": "Hon läser svenska som andraspråk med anpassad undervisning. Barn lär sig ofta snabbt genom kamrater och lek.",
+   "answer_start": 191.35,
+   "answer_lang": "ar",
+   "answer_text": "تدرس تدريس اللغة السويدية التكيفية. غالبًا ما يتعلم الأطفال بسرعة من خلال أقرانهم واللعب.",
+   "end": 200.91
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 202.41,
+   "orig_lang": "ar",
+   "orig_text": "ماذا ستأخذها إلى المدرسة؟ هل هناك رسوم على الغداء والكتب؟",
+   "answer_start": 213.81,
+   "answer_lang": "sv",
+   "answer_text": "Vad ska hon ha med sig till skolan? Kostar lunch och böcker något?",
+   "end": 220.2
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 221.7,
+   "orig_lang": "sv",
+   "orig_text": "Skolan är avgiftsfri inklusive lunch och läromedel. Hon behöver inneskor och gymnastikkläder.",
+   "answer_start": 238.65,
+   "answer_lang": "ar",
+   "answer_text": "المدرسة مجانية وتشمل الغداء والكتب المدرسية. إنها تحتاج إلى أحذية داخلية وملابس رياضية.",
+   "end": 248.54
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 250.04,
+   "orig_lang": "ar",
+   "orig_text": "كيف نعرف نحن الآباء عن حالتها؟",
+   "answer_start": 256.3,
+   "answer_lang": "sv",
+   "answer_text": "Hur får vi föräldrar information om hur det går för henne?",
+   "end": 260.84
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 262.34,
+   "orig_lang": "sv",
+   "orig_text": "Vi har utvecklingssamtal varje termin med tolk. Läraren skickar också information via skolans app.",
+   "answer_start": 278.97,
+   "answer_lang": "ar",
+   "answer_text": "لدينا مقابلات لتطوير المترجم في كل فصل دراسي. يرسل المعلمون أيضًا رسائل عبر تطبيقات المدرسة.",
+   "end": 288.85
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 290.35,
+   "orig_lang": "ar",
+   "orig_text": "إنها خجولة بعض الشيء ولكنها تتوق للأصدقاء. هل هناك أي أنشطة خارج المنهج؟",
+   "answer_start": 303.2,
+   "answer_lang": "sv",
+   "answer_text": "Hon är lite blyg men längtar efter kompisar. Finns det fritidsaktiviteter?",
+   "end": 310.62
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 312.12,
+   "orig_lang": "sv",
+   "orig_text": "Skolan har fritidshem efter lektionerna och kommunen erbjuder gratis idrott och musik för nyanlända barn.",
+   "answer_start": 326.64,
+   "answer_lang": "ar",
+   "answer_text": "يوجد في المدارس مراكز رعاية ما بعد المدرسة، وتوفر المدن الرياضة والموسيقى مجانًا للأطفال المهاجرين الجدد.",
+   "end": 336.34
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 337.84,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا لك، سنحضر لها النسخة المترجمة من وطنها الأم صباح يوم الاثنين.",
+   "answer_start": 349.29,
+   "answer_lang": "sv",
+   "answer_text": "Tack, vi kommer på måndag morgon med hennes betyg från hemlandet översatta.",
+   "end": 355.03
+  }
+ ],
+ "duration": 357.28
+}

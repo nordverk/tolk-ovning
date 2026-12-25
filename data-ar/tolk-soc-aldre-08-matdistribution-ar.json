@@ -1,0 +1,291 @@
+{
+ "title": "送餐服务与营养 (Matdistribution)",
+ "lang": "ar",
+ "stem": "tolk-soc-aldre-08-matdistribution",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har beviljats matdistribution. Matlådor levereras måndag, onsdag och fredag mellan tio och tolv.",
+   "ar": "لقد تمت الموافقة على خدمة توصيل الطعام. يتم تسليم صناديق الوجبات بين الساعة عشرة صباحًا واثنا عشر ظهرًا أيام الاثنين والأربعاء والجمعة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har dålig aptit sedan min man dog. Jag lagar bara te och smörgås.",
+   "ar": "لقد كانت شهيتي سيئة منذ وفاة زوجي. أنا فقط أصنع الشاي والسندويشات."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är viktigt med protein för musklerna. Dietisten föreslår energirik kost och näringsdryck.",
+   "ar": "البروتين مهم للعضلات. يوصي خبراء التغذية باتباع نظام غذائي عالي الطاقة والمشروبات المغذية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag äter inte stark mat och magen tål inte mjölk. Finns det kinesisk mat?",
+   "ar": "أنا لا آكل الطعام الحار ومعدتي لا تتحمل الحليب. هل يوجد أي طعام صيني؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi har specialkost: laktosfri, mild och vegetarisk. Kinesiska rätter finns ibland på menyn, till exempel wok.",
+   "ar": "لدينا وجبات خاصة: خالية من اللاكتوز، خفيفة ونباتية. هناك أطباق صينية عرضية في القائمة، مثل البطاطس المقلية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur värmer jag maten? Mikrovågsugnen är svår med alla knappar.",
+   "ar": "كيف أقوم بتسخين الطعام؟ يحتوي الميكروويف على عدد كبير جدًا من الأزرار ويصعب استخدامه."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Personalen kan värma och servera vid lunchbesöket om du vill. Vi sätter en enkel markering på knappen.",
+   "ar": "إذا كنت ترغب في ذلك، يمكن للموظفين تسخينه وتقديمه أثناء زيارتك في منتصف النهار. نضع علامة بسيطة على الزر."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad kostar varje matlåda? Pensionen räcker knappt till hyran.",
+   "ar": "كم تبلغ تكلفة كل علبة وجبة؟ معاش التقاعد لا يكاد يكفي لدفع الإيجار."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Matlådan kostar 72 kronor, men avgiften prövas mot ditt förbehållsbelopp. Du kan avbeställa dagen före.",
+   "ar": "تبلغ تكلفة صناديق الوجبات اثنين وسبعين كرونة، ولكن ستتم مراجعة التكلفة بناءً على مبلغ الحجز الخاص بك. يمكنك الإلغاء قبل يوم واحد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har gått ner fem kilo på tre månader. Kläderna hänger på mig.",
+   "ar": "لقد فقدت خمسة كيلوغرامات في ثلاثة أشهر. الملابس فضفاضة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ofrivillig viktnedgång ska utredas. Vi bokar tid på vårdcentralen och väger dig varje månad.",
+   "ar": "فقدان الوزن غير الطوعي يتطلب التحقيق. نقوم بتحديد مواعيد في المركز الصحي وإجراء قياسات شهرية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tänderna gör ont när jag tuggar. Kanske därför äter jag mindre.",
+   "ar": "ألم في الأسنان عند المضغ. ربما آكل أقل بسبب ذلك."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan ha rätt till nödvändig tandvård med samma avgift som sjukvård. Vi hjälper dig ansöka hos regionen.",
+   "ar": "قد يحق لك الحصول على علاج الأسنان اللازم بنفس تكلفة الرعاية الطبية. نحن نساعدك على التقدم إلى المنطقة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag äta tillsammans med andra ibland? Det är ensamt vid köksbordet.",
+   "ar": "هل يمكنني أحيانًا تناول الطعام مع الآخرين؟ إنه وحيد على مائدة العشاء."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Seniorrestaurangen på träffpunkten serverar lunch vardagar. Färdtjänst kan bokas dit.",
+   "ar": "تفتح غرفة طعام كبار السن في مركز الأنشطة أبوابها لتناول طعام الغداء خلال أيام الأسبوع. يمكن حجز وسائل النقل الخاصة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det låter trevligt. Jag provar matlådorna en månad och ser om vikten går upp.",
+   "ar": "ًيبدو جيدا. سأجرب علبة الوجبة لمدة شهر أولاً لمعرفة ما إذا كان الوزن سيعود أم لا."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har beviljats matdistribution. Matlådor levereras måndag, onsdag och fredag mellan tio och tolv.",
+   "answer_start": 17.18,
+   "answer_lang": "ar",
+   "answer_text": "لقد تمت الموافقة على خدمة توصيل الطعام. يتم تسليم صناديق الوجبات بين الساعة عشرة صباحًا واثنا عشر ظهرًا أيام الاثنين والأربعاء والجمعة.",
+   "end": 30.16
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 31.66,
+   "orig_lang": "ar",
+   "orig_text": "لقد كانت شهيتي سيئة منذ وفاة زوجي. أنا فقط أصنع الشاي والسندويشات.",
+   "answer_start": 45.12,
+   "answer_lang": "sv",
+   "answer_text": "Jag har dålig aptit sedan min man dog. Jag lagar bara te och smörgås.",
+   "end": 52.08
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 53.58,
+   "orig_lang": "sv",
+   "orig_text": "Det är viktigt med protein för musklerna. Dietisten föreslår energirik kost och näringsdryck.",
+   "answer_start": 69.09,
+   "answer_lang": "ar",
+   "answer_text": "البروتين مهم للعضلات. يوصي خبراء التغذية باتباع نظام غذائي عالي الطاقة والمشروبات المغذية.",
+   "end": 78.69
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 80.19,
+   "orig_lang": "ar",
+   "orig_text": "أنا لا آكل الطعام الحار ومعدتي لا تتحمل الحليب. هل يوجد أي طعام صيني؟",
+   "answer_start": 93.32,
+   "answer_lang": "sv",
+   "answer_text": "Jag äter inte stark mat och magen tål inte mjölk. Finns det kinesisk mat?",
+   "end": 100.84
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 102.34,
+   "orig_lang": "sv",
+   "orig_text": "Vi har specialkost: laktosfri, mild och vegetarisk. Kinesiska rätter finns ibland på menyn, till exempel wok.",
+   "answer_start": 122.49,
+   "answer_lang": "ar",
+   "answer_text": "لدينا وجبات خاصة: خالية من اللاكتوز، خفيفة ونباتية. هناك أطباق صينية عرضية في القائمة، مثل البطاطس المقلية.",
+   "end": 134.82
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 136.32,
+   "orig_lang": "ar",
+   "orig_text": "كيف أقوم بتسخين الطعام؟ يحتوي الميكروويف على عدد كبير جدًا من الأزرار ويصعب استخدامه.",
+   "answer_start": 150.62,
+   "answer_lang": "sv",
+   "answer_text": "Hur värmer jag maten? Mikrovågsugnen är svår med alla knappar.",
+   "end": 157.47
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 158.97,
+   "orig_lang": "sv",
+   "orig_text": "Personalen kan värma och servera vid lunchbesöket om du vill. Vi sätter en enkel markering på knappen.",
+   "answer_start": 175.74,
+   "answer_lang": "ar",
+   "answer_text": "إذا كنت ترغب في ذلك، يمكن للموظفين تسخينه وتقديمه أثناء زيارتك في منتصف النهار. نضع علامة بسيطة على الزر.",
+   "end": 187.41
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 188.91,
+   "orig_lang": "ar",
+   "orig_text": "كم تبلغ تكلفة كل علبة وجبة؟ معاش التقاعد لا يكاد يكفي لدفع الإيجار.",
+   "answer_start": 201.72,
+   "answer_lang": "sv",
+   "answer_text": "Vad kostar varje matlåda? Pensionen räcker knappt till hyran.",
+   "end": 208.59
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 210.09,
+   "orig_lang": "sv",
+   "orig_text": "Matlådan kostar 72 kronor, men avgiften prövas mot ditt förbehållsbelopp. Du kan avbeställa dagen före.",
+   "answer_start": 228.96,
+   "answer_lang": "ar",
+   "answer_text": "تبلغ تكلفة صناديق الوجبات اثنين وسبعين كرونة، ولكن ستتم مراجعة التكلفة بناءً على مبلغ الحجز الخاص بك. يمكنك الإلغاء قبل يوم واحد.",
+   "end": 242.13
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 243.63,
+   "orig_lang": "ar",
+   "orig_text": "لقد فقدت خمسة كيلوغرامات في ثلاثة أشهر. الملابس فضفاضة.",
+   "answer_start": 255.31,
+   "answer_lang": "sv",
+   "answer_text": "Jag har gått ner fem kilo på tre månader. Kläderna hänger på mig.",
+   "end": 261.92
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 263.42,
+   "orig_lang": "sv",
+   "orig_text": "Ofrivillig viktnedgång ska utredas. Vi bokar tid på vårdcentralen och väger dig varje månad.",
+   "answer_start": 279.29,
+   "answer_lang": "ar",
+   "answer_text": "فقدان الوزن غير الطوعي يتطلب التحقيق. نقوم بتحديد مواعيد في المركز الصحي وإجراء قياسات شهرية.",
+   "end": 289.2
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 290.7,
+   "orig_lang": "ar",
+   "orig_text": "ألم في الأسنان عند المضغ. ربما آكل أقل بسبب ذلك.",
+   "answer_start": 302.1,
+   "answer_lang": "sv",
+   "answer_text": "Tänderna gör ont när jag tuggar. Kanske därför äter jag mindre.",
+   "end": 308.52
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 310.02,
+   "orig_lang": "sv",
+   "orig_text": "Du kan ha rätt till nödvändig tandvård med samma avgift som sjukvård. Vi hjälper dig ansöka hos regionen.",
+   "answer_start": 326.77,
+   "answer_lang": "ar",
+   "answer_text": "قد يحق لك الحصول على علاج الأسنان اللازم بنفس تكلفة الرعاية الطبية. نحن نساعدك على التقدم إلى المنطقة.",
+   "end": 336.85
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 338.35,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني أحيانًا تناول الطعام مع الآخرين؟ إنه وحيد على مائدة العشاء.",
+   "answer_start": 350.45,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag äta tillsammans med andra ibland? Det är ensamt vid köksbordet.",
+   "end": 357.47
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 358.97,
+   "orig_lang": "sv",
+   "orig_text": "Seniorrestaurangen på träffpunkten serverar lunch vardagar. Färdtjänst kan bokas dit.",
+   "answer_start": 374.43,
+   "answer_lang": "ar",
+   "answer_text": "تفتح غرفة طعام كبار السن في مركز الأنشطة أبوابها لتناول طعام الغداء خلال أيام الأسبوع. يمكن حجز وسائل النقل الخاصة.",
+   "end": 385.76
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 387.26,
+   "orig_lang": "ar",
+   "orig_text": "ًيبدو جيدا. سأجرب علبة الوجبة لمدة شهر أولاً لمعرفة ما إذا كان الوزن سيعود أم لا.",
+   "answer_start": 402.17,
+   "answer_lang": "sv",
+   "answer_text": "Det låter trevligt. Jag provar matlådorna en månad och ser om vikten går upp.",
+   "end": 409.68
+  }
+ ],
+ "duration": 411.91
+}
