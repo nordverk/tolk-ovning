@@ -1,0 +1,321 @@
+{
+ "title": "老年医学：跌倒事故 (Geriatrik – fallolycka)",
+ "lang": "ar",
+ "stem": "tolk-med-geriatrik-02-fallolycka",
+ "priority": 95,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du kom in med ambulans efter ett fall hemma i natt. Kan du berätta vad som hände?",
+   "ar": "أُحضرت بسيارة إسعاف بعد سقوط في المنزل الليلة الماضية. هل تخبرني ماذا حدث؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag gick upp för att gå på toaletten klockan tre. Det svartnade för ögonen och jag föll mot badkarskanten.",
+   "ar": "نهضت في الثالثة فجرًا إلى الحمام. اسودت عيناي وسقطت وارتطمت بحافة حوض الاستحمام."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du slagit i huvudet, och tar du blodförtunnande läkemedel?",
+   "ar": "هل ضربت رأسك؟ هل تتناول مضاد تخثر؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har en bula i pannan och tar apixaban fem milligram två gånger om dagen för förmaksflimmer.",
+   "ar": "لدي تورم في الجبهة وأتناول أبيكسابان خمسة مليغرامات مرتين يوميًا للرجفان الأذيني."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då gör vi en datortomografi av hjärnan för att utesluta blödning, och röntgen av höften och handleden eftersom du har ont där.",
+   "ar": "سنجري تصويرًا مقطعيًا للرأس لاستبعاد نزف وأشعة ورك ومعصم لأنك تتألم هناك."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Höften gör ont med sju av tio, men jag kan röra benet lite. Har jag brutit något?",
+   "ar": "ألم الورك سبعة من عشرة لكن أستطيع تحريك الساق قليلًا. هل كسرت؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Röntgen visar ingen höftfraktur, bara en kraftig stukning och blåmärken. Handleden är inte heller bruten.",
+   "ar": "الأشعة تظهر لا كسر ورك فقط التواء شديد وكدمة. المعصم أيضًا لا كسر."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det var skönt. Jag var rädd för en operation och att aldrig komma hem igen.",
+   "ar": "هذا رائع. خفت العملية وألا أعود إلى المنزل أبدًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi tar blodprover, EKG och blodtryck liggande och stående. Ditt blodvärde är lågt, nittioåtta, vilket kan bidra till yrsel.",
+   "ar": "سنفحص الدم وتخطيط قلب وضغط مستلقيًا وواقفًا. هيموغلوبينك منخفض ثمانية وتسعون وقد يسبب دوخة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tar zopiklon för att sova. Kan den ha gjort mig vinglig?",
+   "ar": "أتناول زوبيكلون للنوم. هل يجعل مشيي غير ثابت؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, sömnmedel ökar fallrisken hos äldre. Vi trappar ner den långsamt och ser över alla läkemedel som sänker blodtrycket.",
+   "ar": "نعم المنومات تزيد خطر سقوط كبار السن. سنخفضه ونوقفه ببطء ونراجع كل أدوية خفض الضغط."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag bor ensam i en tvåa på tredje våningen utan hiss. Trapporna är tunga.",
+   "ar": "أعيش وحدي في شقة غرفتين بالطابق الثالث دون مصعد. الدرج مرهق جدًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Fysioterapeuten provar ut en rollator och tränar trappgång med dig. Kommunen kan installera trygghetslarm och handtag i badrummet.",
+   "ar": "أخصائية العلاج الطبيعي ستجهز مشاية وتتدرب على الدرج. البلدية تستطيع تركيب إنذار طوارئ ومقابض حمام."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag undersökas för benskörhet? Min syster bröt lårbenshalsen förra året.",
+   "ar": "هل أحتاج فحص هشاشة عظام؟ أختي كسرت عنق عظم الفخذ العام الماضي."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, efter ett fall med låg energi gör vi bentäthetsmätning, DEXA, och kontrollerar D-vitamin och kalcium.",
+   "ar": "نعم بعد سقوط طاقة منخفضة نجري قياس كثافة عظم ونفحص فيتامين دال والكالسيوم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När får jag åka hem?",
+   "ar": "متى أستطيع العودة إلى المنزل؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om datortomografin är normal och du kan gå med rollatorn får du åka hem i morgon med hemtjänst den första veckan.",
+   "ar": "إذا كان التصوير المقطعي طبيعيًا وتستطيع المشي بمشاية غدًا إلى المنزل مع خدمة منزلية الأسبوع الأول."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Jag ska tända lampan och sitta en stund på sängkanten innan jag går upp på natten.",
+   "ar": "شكرًا. ليلًا قبل النهوض سأضيء النور وأجلس على حافة السرير قليلًا."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du kom in med ambulans efter ett fall hemma i natt. Kan du berätta vad som hände?",
+   "answer_start": 13.53,
+   "answer_lang": "ar",
+   "answer_text": "أُحضرت بسيارة إسعاف بعد سقوط في المنزل الليلة الماضية. هل تخبرني ماذا حدث؟",
+   "end": 21.64
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 23.14,
+   "orig_lang": "ar",
+   "orig_text": "نهضت في الثالثة فجرًا إلى الحمام. اسودت عيناي وسقطت وارتطمت بحافة حوض الاستحمام.",
+   "answer_start": 37.63,
+   "answer_lang": "sv",
+   "answer_text": "Jag gick upp för att gå på toaletten klockan tre. Det svartnade för ögonen och jag föll mot badkarskanten.",
+   "end": 46.2
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 47.7,
+   "orig_lang": "sv",
+   "orig_text": "Har du slagit i huvudet, och tar du blodförtunnande läkemedel?",
+   "answer_start": 57.73,
+   "answer_lang": "ar",
+   "answer_text": "هل ضربت رأسك؟ هل تتناول مضاد تخثر؟",
+   "end": 62.8
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 64.3,
+   "orig_lang": "ar",
+   "orig_text": "لدي تورم في الجبهة وأتناول أبيكسابان خمسة مليغرامات مرتين يوميًا للرجفان الأذيني.",
+   "answer_start": 77.01,
+   "answer_lang": "sv",
+   "answer_text": "Jag har en bula i pannan och tar apixaban fem milligram två gånger om dagen för förmaksflimmer.",
+   "end": 84.0
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 85.5,
+   "orig_lang": "sv",
+   "orig_text": "Då gör vi en datortomografi av hjärnan för att utesluta blödning, och röntgen av höften och handleden eftersom du har ont där.",
+   "answer_start": 101.84,
+   "answer_lang": "ar",
+   "answer_text": "سنجري تصويرًا مقطعيًا للرأس لاستبعاد نزف وأشعة ورك ومعصم لأنك تتألم هناك.",
+   "end": 110.05
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 111.55,
+   "orig_lang": "ar",
+   "orig_text": "ألم الورك سبعة من عشرة لكن أستطيع تحريك الساق قليلًا. هل كسرت؟",
+   "answer_start": 124.08,
+   "answer_lang": "sv",
+   "answer_text": "Höften gör ont med sju av tio, men jag kan röra benet lite. Har jag brutit något?",
+   "end": 132.07
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 133.57,
+   "orig_lang": "sv",
+   "orig_text": "Röntgen visar ingen höftfraktur, bara en kraftig stukning och blåmärken. Handleden är inte heller bruten.",
+   "answer_start": 150.77,
+   "answer_lang": "ar",
+   "answer_text": "الأشعة تظهر لا كسر ورك فقط التواء شديد وكدمة. المعصم أيضًا لا كسر.",
+   "end": 158.81
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 160.31,
+   "orig_lang": "ar",
+   "orig_text": "هذا رائع. خفت العملية وألا أعود إلى المنزل أبدًا.",
+   "answer_start": 170.68,
+   "answer_lang": "sv",
+   "answer_text": "Det var skönt. Jag var rädd för en operation och att aldrig komma hem igen.",
+   "end": 177.33
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 178.83,
+   "orig_lang": "sv",
+   "orig_text": "Vi tar blodprover, EKG och blodtryck liggande och stående. Ditt blodvärde är lågt, nittioåtta, vilket kan bidra till yrsel.",
+   "answer_start": 199.91,
+   "answer_lang": "ar",
+   "answer_text": "سنفحص الدم وتخطيط قلب وضغط مستلقيًا وواقفًا. هيموغلوبينك منخفض ثمانية وتسعون وقد يسبب دوخة.",
+   "end": 210.3
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 211.8,
+   "orig_lang": "ar",
+   "orig_text": "أتناول زوبيكلون للنوم. هل يجعل مشيي غير ثابت؟",
+   "answer_start": 222.22,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar zopiklon för att sova. Kan den ha gjort mig vinglig?",
+   "end": 228.13
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 229.63,
+   "orig_lang": "sv",
+   "orig_text": "Ja, sömnmedel ökar fallrisken hos äldre. Vi trappar ner den långsamt och ser över alla läkemedel som sänker blodtrycket.",
+   "answer_start": 249.48,
+   "answer_lang": "ar",
+   "answer_text": "نعم المنومات تزيد خطر سقوط كبار السن. سنخفضه ونوقفه ببطء ونراجع كل أدوية خفض الضغط.",
+   "end": 259.54
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 261.04,
+   "orig_lang": "ar",
+   "orig_text": "أعيش وحدي في شقة غرفتين بالطابق الثالث دون مصعد. الدرج مرهق جدًا.",
+   "answer_start": 273.75,
+   "answer_lang": "sv",
+   "answer_text": "Jag bor ensam i en tvåa på tredje våningen utan hiss. Trapporna är tunga.",
+   "end": 281.43
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 282.93,
+   "orig_lang": "sv",
+   "orig_text": "Fysioterapeuten provar ut en rollator och tränar trappgång med dig. Kommunen kan installera trygghetslarm och handtag i badrummet.",
+   "answer_start": 302.47,
+   "answer_lang": "ar",
+   "answer_text": "أخصائية العلاج الطبيعي ستجهز مشاية وتتدرب على الدرج. البلدية تستطيع تركيب إنذار طوارئ ومقابض حمام.",
+   "end": 313.46
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 314.96,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج فحص هشاشة عظام؟ أختي كسرت عنق عظم الفخذ العام الماضي.",
+   "answer_start": 327.34,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag undersökas för benskörhet? Min syster bröt lårbenshalsen förra året.",
+   "end": 335.63
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 337.13,
+   "orig_lang": "sv",
+   "orig_text": "Ja, efter ett fall med låg energi gör vi bentäthetsmätning, DEXA, och kontrollerar D-vitamin och kalcium.",
+   "answer_start": 354.7,
+   "answer_lang": "ar",
+   "answer_text": "نعم بعد سقوط طاقة منخفضة نجري قياس كثافة عظم ونفحص فيتامين دال والكالسيوم.",
+   "end": 362.5
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 364.0,
+   "orig_lang": "ar",
+   "orig_text": "متى أستطيع العودة إلى المنزل؟",
+   "answer_start": 370.36,
+   "answer_lang": "sv",
+   "answer_text": "När får jag åka hem?",
+   "end": 373.32
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 374.82,
+   "orig_lang": "sv",
+   "orig_text": "Om datortomografin är normal och du kan gå med rollatorn får du åka hem i morgon med hemtjänst den första veckan.",
+   "answer_start": 389.24,
+   "answer_lang": "ar",
+   "answer_text": "إذا كان التصوير المقطعي طبيعيًا وتستطيع المشي بمشاية غدًا إلى المنزل مع خدمة منزلية الأسبوع الأول.",
+   "end": 398.07
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 399.57,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. ليلًا قبل النهوض سأضيء النور وأجلس على حافة السرير قليلًا.",
+   "answer_start": 411.86,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag ska tända lampan och sitta en stund på sängkanten innan jag går upp på natten.",
+   "end": 418.88
+  }
+ ],
+ "duration": 421.2
+}

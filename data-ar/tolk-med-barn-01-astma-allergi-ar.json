@@ -1,0 +1,321 @@
+{
+ "title": "儿科：儿童哮喘与过敏 (Barnmedicin – astma och allergi)",
+ "lang": "ar",
+ "stem": "tolk-med-barn-01-astma-allergi",
+ "priority": 85,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Din son är sex år och har hostat och pipit i bröstet flera gånger. Berätta om senaste anfallet.",
+   "ar": "ابنك عمره ست سنوات ولديه سعال وصفير صدر مرات كثيرة. أخبريني عن آخر نوبة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Förra veckan vaknade han klockan tre på natten, andades snabbt och det pep när han andades ut. Vi åkte till akuten.",
+   "ar": "الأسبوع الماضي استيقظ في الثالثة ليلًا يتنفس بسرعة ويصفر عند الزفير. ذهبنا إلى الطوارئ."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Spirometrin i dag visar FEV1 sjuttioåtta procent av förväntat, som förbättrades tolv procent efter luftrörsvidgande. Det talar för astma.",
+   "ar": "اليوم الحجم الزفيري القسري ثمانية وسبعون بالمائة من المتوقع ويتحسن اثني عشر بالمائة بعد موسع قصبات. يشير إلى ربو."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Han har också eksem och blir snorig varje vår. Kan allergi utlösa astman?",
+   "ar": "لديه إكزيما أيضًا وسيلان أنف كل ربيع. هل تستطيع الحساسية إثارة الربو؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, blodprovet visar höga IgE mot björkpollen och kvalster. Pollen, förkylning och ansträngning är vanliga triggers hos barn.",
+   "ar": "نعم، تحاليل الدم تظهر غلوبولينًا مناعيًا هاء عاليًا لحبوب لقاح البتولا وعث الغبار. حبوب اللقاح والبرد والرياضة محفزات شائعة لدى الأطفال."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka inhalatorer ska han ha varje dag, och vilken är bara vid behov?",
+   "ar": "أي أجهزة استنشاق يوميًا وأيها عند الحاجة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Budesonid tvåhundra mikrogram morgon och kväll är förebyggande. Salbutamol är akutmedicinen vid pip och hosta, max åtta puffar per dygn hemma.",
+   "ar": "بوديزونيد مائتا ميكروغرام صباحًا ومساءً وقائي. سالبيوتامول دواء إسعاف عند صفير وسعال، في المنزل ثماني بخات يوميًا كحد أقصى."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Han har svårt att koordinera inhalatorn. Ska vi använda spacer, andningsbehållare?",
+   "ar": "يجد صعوبة في تنسيق جهاز الاستنشاق. هل نستخدم حجرة استنشاق؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, alltid spacer vid hans ålder. Skaka, ett puff i taget, fem lugna andetag. Skölj munnen efter budesonid för att undvika svamp.",
+   "ar": "نعم في عمره دائمًا حجرة استنشاق. رجّي، بخة واحدة في كل مرة، خمسة أنفاس هادئة. بعد البوديزونيد تمضمض للوقاية من الفطر."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Påverkar kortisoninhalationen hans tillväxt om han använder den i flera år?",
+   "ar": "إذا استخدم سنوات هل يؤثر كورتيزون الاستنشاق في النمو؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid den här dosen är effekten mycket liten, ungefär en halv centimeter första året, och vi följer längd och vikt var sjätte månad.",
+   "ar": "بهذه الجرعة التأثير صغير، حوالي نصف سنتيمتر في السنة الأولى، ونراقب الطول والوزن كل ستة أشهر."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad ska förskolan och skolan göra om han får ett anfall på idrotten?",
+   "ar": "إذا حدثت نوبة في حصة الرياضة ماذا تفعل الروضة والمدرسة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi skriver en astmaplan: ge två puffar salbutamol via spacer, upprepa efter tio minuter, ring er och 112 om läpparna blir blå eller han inte orkar prata.",
+   "ar": "سنكتب خطة ربو: بختا سالبيوتامول بحجرة الاستنشاق وتكرار بعد عشر دقائق، وإذا ازرقت الشفاه أو لم يستطع الكلام اتصال بكم وبرقم واحد واحد اثنين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver vi ta bort mattor och tvätta sängkläderna varmt mot kvalster?",
+   "ar": "هل نزيل السجاد ونغسل الفراش بماء ساخن ضد عث الغبار؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tvätta sängkläder i sextio grader varje vecka och vädra sovrummet. Att ta bort husdjur rekommenderar vi bara om symtomen tydligt kopplas till djuret.",
+   "ar": "اغسلي الفراش أسبوعيًا على ستين درجة وهوّي غرفة النوم. إزالة حيوان أليف تنصح فقط إذا ارتبطت الأعراض به بوضوح."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan han få allergivaccination, immunterapi, mot pollen?",
+   "ar": "هل يمكنه علاج إزالة تحسس حبوب اللقاح؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Från cirka fem års ålder kan tablettimmunterapi övervägas om mediciner inte räcker. Behandlingen pågår tre år och minskar symtomen långsiktigt.",
+   "ar": "من حوالي خمس سنوات إذا لم يكفِ الدواء يمكن التفكير في إزالة تحسس تحت اللسان. العلاج يستمر ثلاث سنوات ويخفف الأعراض طويلًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, då hämtar vi spacern på apoteket i dag och lämnar astmaplanen till skolan i morgon.",
+   "ar": "شكرًا، سنستلم حجرة الاستنشاق من الصيدلية اليوم ونعطي خطة الربو للمدرسة غدًا إذن."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Din son är sex år och har hostat och pipit i bröstet flera gånger. Berätta om senaste anfallet.",
+   "answer_start": 16.47,
+   "answer_lang": "ar",
+   "answer_text": "ابنك عمره ست سنوات ولديه سعال وصفير صدر مرات كثيرة. أخبريني عن آخر نوبة.",
+   "end": 25.57
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 27.07,
+   "orig_lang": "ar",
+   "orig_text": "الأسبوع الماضي استيقظ في الثالثة ليلًا يتنفس بسرعة ويصفر عند الزفير. ذهبنا إلى الطوارئ.",
+   "answer_start": 42.64,
+   "answer_lang": "sv",
+   "answer_text": "Förra veckan vaknade han klockan tre på natten, andades snabbt och det pep när han andades ut. Vi åkte till akuten.",
+   "end": 52.27
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 53.77,
+   "orig_lang": "sv",
+   "orig_text": "Spirometrin i dag visar FEV1 sjuttioåtta procent av förväntat, som förbättrades tolv procent efter luftrörsvidgande. Det talar för astma.",
+   "answer_start": 75.63,
+   "answer_lang": "ar",
+   "answer_text": "اليوم الحجم الزفيري القسري ثمانية وسبعون بالمائة من المتوقع ويتحسن اثني عشر بالمائة بعد موسع قصبات. يشير إلى ربو.",
+   "end": 87.73
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 89.23,
+   "orig_lang": "ar",
+   "orig_text": "لديه إكزيما أيضًا وسيلان أنف كل ربيع. هل تستطيع الحساسية إثارة الربو؟",
+   "answer_start": 102.46,
+   "answer_lang": "sv",
+   "answer_text": "Han har också eksem och blir snorig varje vår. Kan allergi utlösa astman?",
+   "end": 110.33
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 111.83,
+   "orig_lang": "sv",
+   "orig_text": "Ja, blodprovet visar höga IgE mot björkpollen och kvalster. Pollen, förkylning och ansträngning är vanliga triggers hos barn.",
+   "answer_start": 133.1,
+   "answer_lang": "ar",
+   "answer_text": "نعم، تحاليل الدم تظهر غلوبولينًا مناعيًا هاء عاليًا لحبوب لقاح البتولا وعث الغبار. حبوب اللقاح والبرد والرياضة محفزات شائعة لدى الأطفال.",
+   "end": 146.61
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 148.11,
+   "orig_lang": "ar",
+   "orig_text": "أي أجهزة استنشاق يوميًا وأيها عند الحاجة؟",
+   "answer_start": 155.67,
+   "answer_lang": "sv",
+   "answer_text": "Vilka inhalatorer ska han ha varje dag, och vilken är bara vid behov?",
+   "end": 161.44
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 162.94,
+   "orig_lang": "sv",
+   "orig_text": "Budesonid tvåhundra mikrogram morgon och kväll är förebyggande. Salbutamol är akutmedicinen vid pip och hosta, max åtta puffar per dygn hemma.",
+   "answer_start": 184.86,
+   "answer_lang": "ar",
+   "answer_text": "بوديزونيد مائتا ميكروغرام صباحًا ومساءً وقائي. سالبيوتامول دواء إسعاف عند صفير وسعال، في المنزل ثماني بخات يوميًا كحد أقصى.",
+   "end": 197.65
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 199.15,
+   "orig_lang": "ar",
+   "orig_text": "يجد صعوبة في تنسيق جهاز الاستنشاق. هل نستخدم حجرة استنشاق؟",
+   "answer_start": 211.44,
+   "answer_lang": "sv",
+   "answer_text": "Han har svårt att koordinera inhalatorn. Ska vi använda spacer, andningsbehållare?",
+   "end": 219.73
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 221.23,
+   "orig_lang": "sv",
+   "orig_text": "Ja, alltid spacer vid hans ålder. Skaka, ett puff i taget, fem lugna andetag. Skölj munnen efter budesonid för att undvika svamp.",
+   "answer_start": 245.99,
+   "answer_lang": "ar",
+   "answer_text": "نعم في عمره دائمًا حجرة استنشاق. رجّي، بخة واحدة في كل مرة، خمسة أنفاس هادئة. بعد البوديزونيد تمضمض للوقاية من الفطر.",
+   "end": 259.98
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 261.48,
+   "orig_lang": "ar",
+   "orig_text": "إذا استخدم سنوات هل يؤثر كورتيزون الاستنشاق في النمو؟",
+   "answer_start": 270.5,
+   "answer_lang": "sv",
+   "answer_text": "Påverkar kortisoninhalationen hans tillväxt om han använder den i flera år?",
+   "end": 277.06
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 278.56,
+   "orig_lang": "sv",
+   "orig_text": "Vid den här dosen är effekten mycket liten, ungefär en halv centimeter första året, och vi följer längd och vikt var sjätte månad.",
+   "answer_start": 295.74,
+   "answer_lang": "ar",
+   "answer_text": "بهذه الجرعة التأثير صغير، حوالي نصف سنتيمتر في السنة الأولى، ونراقب الطول والوزن كل ستة أشهر.",
+   "end": 305.2
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 306.7,
+   "orig_lang": "ar",
+   "orig_text": "إذا حدثت نوبة في حصة الرياضة ماذا تفعل الروضة والمدرسة؟",
+   "answer_start": 316.23,
+   "answer_lang": "sv",
+   "answer_text": "Vad ska förskolan och skolan göra om han får ett anfall på idrotten?",
+   "end": 321.56
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 323.06,
+   "orig_lang": "sv",
+   "orig_text": "Vi skriver en astmaplan: ge två puffar salbutamol via spacer, upprepa efter tio minuter, ring er och 112 om läpparna blir blå eller han inte orkar prata.",
+   "answer_start": 344.88,
+   "answer_lang": "ar",
+   "answer_text": "سنكتب خطة ربو: بختا سالبيوتامول بحجرة الاستنشاق وتكرار بعد عشر دقائق، وإذا ازرقت الشفاه أو لم يستطع الكلام اتصال بكم وبرقم واحد واحد اثنين.",
+   "end": 358.37
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 359.87,
+   "orig_lang": "ar",
+   "orig_text": "هل نزيل السجاد ونغسل الفراش بماء ساخن ضد عث الغبار؟",
+   "answer_start": 369.45,
+   "answer_lang": "sv",
+   "answer_text": "Behöver vi ta bort mattor och tvätta sängkläderna varmt mot kvalster?",
+   "end": 374.91
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 376.41,
+   "orig_lang": "sv",
+   "orig_text": "Tvätta sängkläder i sextio grader varje vecka och vädra sovrummet. Att ta bort husdjur rekommenderar vi bara om symtomen tydligt kopplas till djuret.",
+   "answer_start": 397.79,
+   "answer_lang": "ar",
+   "answer_text": "اغسلي الفراش أسبوعيًا على ستين درجة وهوّي غرفة النوم. إزالة حيوان أليف تنصح فقط إذا ارتبطت الأعراض به بوضوح.",
+   "end": 408.93
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 410.43,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنه علاج إزالة تحسس حبوب اللقاح؟",
+   "answer_start": 417.67,
+   "answer_lang": "sv",
+   "answer_text": "Kan han få allergivaccination, immunterapi, mot pollen?",
+   "end": 423.26
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 424.76,
+   "orig_lang": "sv",
+   "orig_text": "Från cirka fem års ålder kan tablettimmunterapi övervägas om mediciner inte räcker. Behandlingen pågår tre år och minskar symtomen långsiktigt.",
+   "answer_start": 446.73,
+   "answer_lang": "ar",
+   "answer_text": "من حوالي خمس سنوات إذا لم يكفِ الدواء يمكن التفكير في إزالة تحسس تحت اللسان. العلاج يستمر ثلاث سنوات ويخفف الأعراض طويلًا.",
+   "end": 459.12
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 460.62,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا، سنستلم حجرة الاستنشاق من الصيدلية اليوم ونعطي خطة الربو للمدرسة غدًا إذن.",
+   "answer_start": 474.13,
+   "answer_lang": "sv",
+   "answer_text": "Tack, då hämtar vi spacern på apoteket i dag och lämnar astmaplanen till skolan i morgon.",
+   "end": 480.83
+  }
+ ],
+ "duration": 483.15
+}

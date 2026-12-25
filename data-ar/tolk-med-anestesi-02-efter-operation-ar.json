@@ -1,0 +1,321 @@
+{
+ "title": "麻醉科：术后疼痛与恢复 (Anestesi – postoperativ smärta och återhämtning)",
+ "lang": "ar",
+ "stem": "tolk-med-anestesi-02-efter-operation",
+ "priority": 101,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du är på uppvakningsavdelningen efter tarmoperationen. Hur ont har du på en skala från noll till tio?",
+   "ar": "أنت في غرفة الإفاقة بعد عملية أمعاء. كم الألم من صفر إلى عشرة؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Sju av tio i såret, och jag mår illa. Det känns som att jag måste kräkas.",
+   "ar": "ألم الجرح سبعة من عشرة وأشعر بغثيان وكأنني سأتقيأ."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag ger ondansetron mot illamåendet och morfin i små doser intravenöst. Epiduralkatetern i ryggen ska också lindra smärtan.",
+   "ar": "سأعطي أوندانسيترون ضد الغثيان وجرعة مورفين صغيرة وريديًا. قسطرة فوق الجافية في الظهر تخفف الألم أيضًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Benen känns tunga och domnade. Är det normalt med epiduralen?",
+   "ar": "ساقاي ثقيلتان ومتنملتان. هل هذا طبيعي مع تخدير فوق الجافية؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, bedövningen kan ge tyngdkänsla i benen några timmar. Vi kontrollerar blodtrycket var femtonde minut eftersom det kan sjunka.",
+   "ar": "نعم التخدير قد يجعل الساقين ثقيلتين ساعات. نقيس ضغط الدم كل خمس عشرة دقيقة لأنه قد ينخفض."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är så törstig och munnen är torr. Får jag dricka vatten?",
+   "ar": "أنا عطشان جدًا وفمي جاف. هل أستطيع شرب ماء؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du får små klunkar vatten nu när du är vaken och kan svälja. Tarmarna behöver komma igång innan du äter fast föda.",
+   "ar": "أنت مستيقظ وتستطيع البلع ويمكنك شرب ماء برشفات صغيرة الآن. قبل طعام صلب تحتاج الأمعاء استعادة حركتها."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har inte kissat sedan operationen. Blåsan känns full.",
+   "ar": "لم أتبول بعد العملية. مثانتي تبدو ممتلئة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Urinretention är vanligt efter narkos och morfin. Vi skannar blåsan; vid över fyrahundra milliliter sätter vi en tillfällig kateter.",
+   "ar": "احتباس البول بعد تخدير ومورفين شائع جدًا. سنمسح المثانة بالموجات؛ فوق أربعمائة مليلتر نضع قسطرة بولية مؤقتة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Dränaget på magen har röd vätska. Är det blod?",
+   "ar": "أنبوب تصريف البطن فيه سائل أحمر. هل هو دم؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Lite blodtillblandad vätska första dygnet är normalt. Vi mäter mängden varje timme och kontaktar kirurgen om den ökar snabbt.",
+   "ar": "كمية صغيرة سائل دموي في اليوم الأول طبيعية. نقيس الكمية كل ساعة وإذا ازدادت بسرعة نتواصل مع الجراح."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag gå upp ur sängen? Jag är rädd att såret ska spricka.",
+   "ar": "متى أنهض من السرير؟ أخاف انفتاح الجرح."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tidig mobilisering minskar risken för blodpropp och lunginflammation. Sjukgymnasten hjälper dig att sitta och stå redan i kväll; såret håller med stygn och agraffer.",
+   "ar": "حركة مبكرة تقلل خطر جلطة والتهاب رئوي. أخصائية العلاج الطبيعي ستساعدك الليلة على الجلوس والوقوف؛ الجرح مثبت بغرز ودبابيس جلد."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag blodförtunnande sprutor också?",
+   "ar": "هل أحصل على حقن مضاد تخثر أيضًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, fragmin en gång om dagen i magfettet som trombosprofylax, plus stödstrumpor tills du går ordentligt.",
+   "ar": "نعم دالتيبارين مرة يوميًا في دهن البطن للوقاية من جلطة وجوارب مرنة حتى تستطيع المشي جيدًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur länge stannar jag på uppvaket?",
+   "ar": "كم أبقى في غرفة الإفاقة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "När smärtan är under fyra, illamåendet borta och blodtrycket stabilt flyttas du till vårdavdelningen, oftast efter två till fyra timmar.",
+   "ar": "عندما يكون الألم أقل من أربعة ويختفي الغثيان ويستقر ضغط الدم تنتقل إلى الجناح عادة بعد ساعتين إلى أربع ساعات."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Illamåendet är redan bättre och smärtan är nere på fyra.",
+   "ar": "شكرًا الغثيان أفضل بالفعل والألم انخفض إلى أربعة."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du är på uppvakningsavdelningen efter tarmoperationen. Hur ont har du på en skala från noll till tio?",
+   "answer_start": 16.75,
+   "answer_lang": "ar",
+   "answer_text": "أنت في غرفة الإفاقة بعد عملية أمعاء. كم الألم من صفر إلى عشرة؟",
+   "end": 23.91
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 25.41,
+   "orig_lang": "ar",
+   "orig_text": "ألم الجرح سبعة من عشرة وأشعر بغثيان وكأنني سأتقيأ.",
+   "answer_start": 34.57,
+   "answer_lang": "sv",
+   "answer_text": "Sju av tio i såret, och jag mår illa. Det känns som att jag måste kräkas.",
+   "end": 42.13
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 43.63,
+   "orig_lang": "sv",
+   "orig_text": "Jag ger ondansetron mot illamåendet och morfin i små doser intravenöst. Epiduralkatetern i ryggen ska också lindra smärtan.",
+   "answer_start": 63.96,
+   "answer_lang": "ar",
+   "answer_text": "سأعطي أوندانسيترون ضد الغثيان وجرعة مورفين صغيرة وريديًا. قسطرة فوق الجافية في الظهر تخفف الألم أيضًا.",
+   "end": 74.74
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 76.24,
+   "orig_lang": "ar",
+   "orig_text": "ساقاي ثقيلتان ومتنملتان. هل هذا طبيعي مع تخدير فوق الجافية؟",
+   "answer_start": 88.53,
+   "answer_lang": "sv",
+   "answer_text": "Benen känns tunga och domnade. Är det normalt med epiduralen?",
+   "end": 95.42
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 96.92,
+   "orig_lang": "sv",
+   "orig_text": "Ja, bedövningen kan ge tyngdkänsla i benen några timmar. Vi kontrollerar blodtrycket var femtonde minut eftersom det kan sjunka.",
+   "answer_start": 117.34,
+   "answer_lang": "ar",
+   "answer_text": "نعم التخدير قد يجعل الساقين ثقيلتين ساعات. نقيس ضغط الدم كل خمس عشرة دقيقة لأنه قد ينخفض.",
+   "end": 127.44
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 128.94,
+   "orig_lang": "ar",
+   "orig_text": "أنا عطشان جدًا وفمي جاف. هل أستطيع شرب ماء؟",
+   "answer_start": 138.8,
+   "answer_lang": "sv",
+   "answer_text": "Jag är så törstig och munnen är torr. Får jag dricka vatten?",
+   "end": 144.69
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 146.19,
+   "orig_lang": "sv",
+   "orig_text": "Du får små klunkar vatten nu när du är vaken och kan svälja. Tarmarna behöver komma igång innan du äter fast föda.",
+   "answer_start": 163.69,
+   "answer_lang": "ar",
+   "answer_text": "أنت مستيقظ وتستطيع البلع ويمكنك شرب ماء برشفات صغيرة الآن. قبل طعام صلب تحتاج الأمعاء استعادة حركتها.",
+   "end": 174.71
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 176.21,
+   "orig_lang": "ar",
+   "orig_text": "لم أتبول بعد العملية. مثانتي تبدو ممتلئة.",
+   "answer_start": 186.3,
+   "answer_lang": "sv",
+   "answer_text": "Jag har inte kissat sedan operationen. Blåsan känns full.",
+   "end": 192.23
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 193.73,
+   "orig_lang": "sv",
+   "orig_text": "Urinretention är vanligt efter narkos och morfin. Vi skannar blåsan; vid över fyrahundra milliliter sätter vi en tillfällig kateter.",
+   "answer_start": 214.48,
+   "answer_lang": "ar",
+   "answer_text": "احتباس البول بعد تخدير ومورفين شائع جدًا. سنمسح المثانة بالموجات؛ فوق أربعمائة مليلتر نضع قسطرة بولية مؤقتة.",
+   "end": 226.6
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 228.1,
+   "orig_lang": "ar",
+   "orig_text": "أنبوب تصريف البطن فيه سائل أحمر. هل هو دم؟",
+   "answer_start": 238.19,
+   "answer_lang": "sv",
+   "answer_text": "Dränaget på magen har röd vätska. Är det blod?",
+   "end": 244.01
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 245.51,
+   "orig_lang": "sv",
+   "orig_text": "Lite blodtillblandad vätska första dygnet är normalt. Vi mäter mängden varje timme och kontaktar kirurgen om den ökar snabbt.",
+   "answer_start": 264.69,
+   "answer_lang": "ar",
+   "answer_text": "كمية صغيرة سائل دموي في اليوم الأول طبيعية. نقيس الكمية كل ساعة وإذا ازدادت بسرعة نتواصل مع الجراح.",
+   "end": 275.61
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 277.11,
+   "orig_lang": "ar",
+   "orig_text": "متى أنهض من السرير؟ أخاف انفتاح الجرح.",
+   "answer_start": 286.87,
+   "answer_lang": "sv",
+   "answer_text": "När ska jag gå upp ur sängen? Jag är rädd att såret ska spricka.",
+   "end": 292.94
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 294.44,
+   "orig_lang": "sv",
+   "orig_text": "Tidig mobilisering minskar risken för blodpropp och lunginflammation. Sjukgymnasten hjälper dig att sitta och stå redan i kväll; såret håller med stygn och agraffer.",
+   "answer_start": 316.85,
+   "answer_lang": "ar",
+   "answer_text": "حركة مبكرة تقلل خطر جلطة والتهاب رئوي. أخصائية العلاج الطبيعي ستساعدك الليلة على الجلوس والوقوف؛ الجرح مثبت بغرز ودبابيس جلد.",
+   "end": 331.09
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 332.59,
+   "orig_lang": "ar",
+   "orig_text": "هل أحصل على حقن مضاد تخثر أيضًا؟",
+   "answer_start": 339.11,
+   "answer_lang": "sv",
+   "answer_text": "Får jag blodförtunnande sprutor också?",
+   "end": 342.79
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 344.29,
+   "orig_lang": "sv",
+   "orig_text": "Ja, fragmin en gång om dagen i magfettet som trombosprofylax, plus stödstrumpor tills du går ordentligt.",
+   "answer_start": 360.13,
+   "answer_lang": "ar",
+   "answer_text": "نعم دالتيبارين مرة يوميًا في دهن البطن للوقاية من جلطة وجوارب مرنة حتى تستطيع المشي جيدًا.",
+   "end": 368.99
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 370.49,
+   "orig_lang": "ar",
+   "orig_text": "كم أبقى في غرفة الإفاقة؟",
+   "answer_start": 376.61,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge stannar jag på uppvaket?",
+   "end": 380.14
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 381.64,
+   "orig_lang": "sv",
+   "orig_text": "När smärtan är under fyra, illamåendet borta och blodtrycket stabilt flyttas du till vårdavdelningen, oftast efter två till fyra timmar.",
+   "answer_start": 399.77,
+   "answer_lang": "ar",
+   "answer_text": "عندما يكون الألم أقل من أربعة ويختفي الغثيان ويستقر ضغط الدم تنتقل إلى الجناح عادة بعد ساعتين إلى أربع ساعات.",
+   "end": 410.35
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 411.85,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا الغثيان أفضل بالفعل والألم انخفض إلى أربعة.",
+   "answer_start": 420.4,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Illamåendet är redan bättre och smärtan är nere på fyra.",
+   "end": 426.79
+  }
+ ],
+ "duration": 429.1
+}

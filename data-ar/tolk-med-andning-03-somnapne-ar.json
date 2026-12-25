@@ -1,0 +1,321 @@
+{
+ "title": "呼吸专科：睡眠呼吸暂停 (Sömnmottagning – sömnapné)",
+ "lang": "ar",
+ "stem": "tolk-med-andning-03-somnapne",
+ "priority": 50,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Din partner beskriver höga snarkningar och andningsuppehåll. Hur trött är du dagtid, till exempel vid bilkörning?",
+   "ar": "يقول شريكك إن شخيرك عالٍ ويتوقف تنفسك. كم نعاسك نهارًا، مثلًا عند القيادة؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag somnar framför teven varje kväll och har nickat till vid ratten två gånger. Jag vaknar med huvudvärk och torr mun.",
+   "ar": "أنام أمام التلفاز كل مساء وغفوت عند القيادة مرتين. أستيقظ بصداع وفم جاف."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Sömnregistreringen visar AHI 34, alltså 34 apnéer och hypopnéer per timme. Över 30 klassas som svår sömnapné.",
+   "ar": "تظهر مراقبة النوم مؤشر انقطاع النفس أربعة وثلاثين، أي أربعًا وثلاثين مرة توقف ونقص تنفس في الساعة. فوق ثلاثين يعني انقطاع نفس شديدًا أثناء النوم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Syret sjönk visst till 78 procent. Är det farligt för hjärtat?",
+   "ar": "يبدو أن تشبع الأكسجين انخفض إلى ثمانية وسبعين بالمائة. هل هذا خطير على القلب؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, obehandlad apné ökar risken för högt blodtryck, förmaksflimmer, stroke och trafikolyckor. Ditt blodtryck är 148 genom 92.",
+   "ar": "نعم، انقطاع النفس غير المعالج يزيد خطر ارتفاع الضغط والرجفان الأذيني والسكتة وحوادث المرور. ضغط دمك مائة وثمانية وأربعون على اثنين وتسعين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag väger 102 kilo och är 175 centimeter. Hjälper det att gå ner i vikt?",
+   "ar": "وزني مائة واثنان كيلوغرام وطولي مائة وخمسة وسبعون سنتيمترًا. هل إنقاص الوزن يساعد؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "BMI är 33. En viktnedgång på tio procent kan minska AHI betydligt, men vid svår apné börjar vi CPAP direkt.",
+   "ar": "مؤشر كتلة الجسم ثلاثة وثلاثون. إنقاص عشرة بالمائة من الوزن قد يخفض المؤشر بشكل واضح، لكن مع انقطاع شديد نبدأ مباشرة بجهاز الضغط الإيجابي المستمر."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad är CPAP? Jag är rädd att inte kunna sova med mask.",
+   "ar": "ما هذا الجهاز؟ أخاف ألا أنام بالقناع."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "En apparat blåser luft med övertryck, här inställt på 9 centimeter vatten, via näsmask och håller luftvägen öppen. De flesta vänjer sig på två till fyra veckor.",
+   "ar": "يدفع الجهاز الهواء بضغط إيجابي عبر قناع أنفي، مضبوطًا هنا على تسعة سنتيمترات ماء، ليبقي مجرى الهواء مفتوحًا. معظم الناس يتكيفون خلال أسبوعين إلى أربعة أسابيع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Måste jag använda den hela natten varje natt, även på resa?",
+   "ar": "هل يجب استخدامه كل ليلة طوال الليل، وفي السفر أيضًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Målet är minst fyra timmar per natt, helst hela natten. Apparaten väger 1,3 kilo och får tas som handbagage med intyg.",
+   "ar": "الهدف أربع ساعات على الأقل كل ليلة، ويفضل طوال الليل. وزن الجهاز كيلوغرام وثلاثة أعشار، وبشهادة يمكن حمله في المقصورة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag dricker två öl på kvällen för att somna. Ska jag sluta?",
+   "ar": "أشرب زجاجتي بيرة مساءً للمساعدة على النوم. هل أتوقف؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Alkohol och sömntabletter förvärrar apnén. Undvik alkohol tre timmar före sänggåendet och sov helst på sidan.",
+   "ar": "الكحول والمنومات تزيد انقطاع النفس سوءًا. تجنب الكحول قبل النوم بثلاث ساعات ويفضل النوم على الجانب."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag köra bil i mitt arbete som chaufför innan behandlingen fungerar?",
+   "ar": "قبل أن يعمل العلاج، هل أستطيع القيادة في عملي سائقًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid uttalad dagtrötthet kan körförbud bli aktuellt tills CPAP använts effektivt i minst fyra veckor. Vi bedömer och dokumenterar detta.",
+   "ar": "إذا كان النعاس النهاري واضحًا، قد تُمنع القيادة حتى استخدام الجهاز بفعالية أربعة أسابيع على الأقل. سنقيم وندوّن."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur följer ni upp om masken läcker eller näsan blir torr?",
+   "ar": "إذا تسرب القناع أو جف الأنف، كيف تتابعون؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Apparaten skickar data om användning och läckage. Vi ringer efter en vecka, justerar fuktaren och provar annan mask vid behov.",
+   "ar": "يرسل الجهاز بيانات الاستخدام والتسرب. سنتصل بعد أسبوع ونعدل المرطب ونغير القناع عند الحاجة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då provar jag CPAP från i natt och för dagbok över tröttheten.",
+   "ar": "سأبدأ تجربة الجهاز الليلة إذن وأسجل النعاس."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Din partner beskriver höga snarkningar och andningsuppehåll. Hur trött är du dagtid, till exempel vid bilkörning?",
+   "answer_start": 17.88,
+   "answer_lang": "ar",
+   "answer_text": "يقول شريكك إن شخيرك عالٍ ويتوقف تنفسك. كم نعاسك نهارًا، مثلًا عند القيادة؟",
+   "end": 26.85
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 28.35,
+   "orig_lang": "ar",
+   "orig_text": "أنام أمام التلفاز كل مساء وغفوت عند القيادة مرتين. أستيقظ بصداع وفم جاف.",
+   "answer_start": 42.75,
+   "answer_lang": "sv",
+   "answer_text": "Jag somnar framför teven varje kväll och har nickat till vid ratten två gånger. Jag vaknar med huvudvärk och torr mun.",
+   "end": 52.19
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 53.69,
+   "orig_lang": "sv",
+   "orig_text": "Sömnregistreringen visar AHI 34, alltså 34 apnéer och hypopnéer per timme. Över 30 klassas som svår sömnapné.",
+   "answer_start": 75.04,
+   "answer_lang": "ar",
+   "answer_text": "تظهر مراقبة النوم مؤشر انقطاع النفس أربعة وثلاثين، أي أربعًا وثلاثين مرة توقف ونقص تنفس في الساعة. فوق ثلاثين يعني انقطاع نفس شديدًا أثناء النوم.",
+   "end": 89.77
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 91.27,
+   "orig_lang": "ar",
+   "orig_text": "يبدو أن تشبع الأكسجين انخفض إلى ثمانية وسبعين بالمائة. هل هذا خطير على القلب؟",
+   "answer_start": 104.5,
+   "answer_lang": "sv",
+   "answer_text": "Syret sjönk visst till 78 procent. Är det farligt för hjärtat?",
+   "end": 111.47
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 112.97,
+   "orig_lang": "sv",
+   "orig_text": "Ja, obehandlad apné ökar risken för högt blodtryck, förmaksflimmer, stroke och trafikolyckor. Ditt blodtryck är 148 genom 92.",
+   "answer_start": 137.31,
+   "answer_lang": "ar",
+   "answer_text": "نعم، انقطاع النفس غير المعالج يزيد خطر ارتفاع الضغط والرجفان الأذيني والسكتة وحوادث المرور. ضغط دمك مائة وثمانية وأربعون على اثنين وتسعين.",
+   "end": 151.25
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 152.75,
+   "orig_lang": "ar",
+   "orig_text": "وزني مائة واثنان كيلوغرام وطولي مائة وخمسة وسبعون سنتيمترًا. هل إنقاص الوزن يساعد؟",
+   "answer_start": 167.43,
+   "answer_lang": "sv",
+   "answer_text": "Jag väger 102 kilo och är 175 centimeter. Hjälper det att gå ner i vikt?",
+   "end": 175.88
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 177.38,
+   "orig_lang": "sv",
+   "orig_text": "BMI är 33. En viktnedgång på tio procent kan minska AHI betydligt, men vid svår apné börjar vi CPAP direkt.",
+   "answer_start": 197.01,
+   "answer_lang": "ar",
+   "answer_text": "مؤشر كتلة الجسم ثلاثة وثلاثون. إنقاص عشرة بالمائة من الوزن قد يخفض المؤشر بشكل واضح، لكن مع انقطاع شديد نبدأ مباشرة بجهاز الضغط الإيجابي المستمر.",
+   "end": 211.81
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 213.31,
+   "orig_lang": "ar",
+   "orig_text": "ما هذا الجهاز؟ أخاف ألا أنام بالقناع.",
+   "answer_start": 222.56,
+   "answer_lang": "sv",
+   "answer_text": "Vad är CPAP? Jag är rädd att inte kunna sova med mask.",
+   "end": 228.23
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 229.73,
+   "orig_lang": "sv",
+   "orig_text": "En apparat blåser luft med övertryck, här inställt på 9 centimeter vatten, via näsmask och håller luftvägen öppen. De flesta vänjer sig på två till fyra veckor.",
+   "answer_start": 253.33,
+   "answer_lang": "ar",
+   "answer_text": "يدفع الجهاز الهواء بضغط إيجابي عبر قناع أنفي، مضبوطًا هنا على تسعة سنتيمترات ماء، ليبقي مجرى الهواء مفتوحًا. معظم الناس يتكيفون خلال أسبوعين إلى أربعة أسابيع.",
+   "end": 269.14
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 270.64,
+   "orig_lang": "ar",
+   "orig_text": "هل يجب استخدامه كل ليلة طوال الليل، وفي السفر أيضًا؟",
+   "answer_start": 279.75,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag använda den hela natten varje natt, även på resa?",
+   "end": 284.77
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 286.27,
+   "orig_lang": "sv",
+   "orig_text": "Målet är minst fyra timmar per natt, helst hela natten. Apparaten väger 1,3 kilo och får tas som handbagage med intyg.",
+   "answer_start": 306.03,
+   "answer_lang": "ar",
+   "answer_text": "الهدف أربع ساعات على الأقل كل ليلة، ويفضل طوال الليل. وزن الجهاز كيلوغرام وثلاثة أعشار، وبشهادة يمكن حمله في المقصورة.",
+   "end": 319.04
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 320.54,
+   "orig_lang": "ar",
+   "orig_text": "أشرب زجاجتي بيرة مساءً للمساعدة على النوم. هل أتوقف؟",
+   "answer_start": 331.99,
+   "answer_lang": "sv",
+   "answer_text": "Jag dricker två öl på kvällen för att somna. Ska jag sluta?",
+   "end": 337.97
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 339.47,
+   "orig_lang": "sv",
+   "orig_text": "Alkohol och sömntabletter förvärrar apnén. Undvik alkohol tre timmar före sänggåendet och sov helst på sidan.",
+   "answer_start": 357.55,
+   "answer_lang": "ar",
+   "answer_text": "الكحول والمنومات تزيد انقطاع النفس سوءًا. تجنب الكحول قبل النوم بثلاث ساعات ويفضل النوم على الجانب.",
+   "end": 367.82
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 369.32,
+   "orig_lang": "ar",
+   "orig_text": "قبل أن يعمل العلاج، هل أستطيع القيادة في عملي سائقًا؟",
+   "answer_start": 377.91,
+   "answer_lang": "sv",
+   "answer_text": "Får jag köra bil i mitt arbete som chaufför innan behandlingen fungerar?",
+   "end": 383.73
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 385.23,
+   "orig_lang": "sv",
+   "orig_text": "Vid uttalad dagtrötthet kan körförbud bli aktuellt tills CPAP använts effektivt i minst fyra veckor. Vi bedömer och dokumenterar detta.",
+   "answer_start": 406.17,
+   "answer_lang": "ar",
+   "answer_text": "إذا كان النعاس النهاري واضحًا، قد تُمنع القيادة حتى استخدام الجهاز بفعالية أربعة أسابيع على الأقل. سنقيم وندوّن.",
+   "end": 417.69
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 419.19,
+   "orig_lang": "ar",
+   "orig_text": "إذا تسرب القناع أو جف الأنف، كيف تتابعون؟",
+   "answer_start": 427.18,
+   "answer_lang": "sv",
+   "answer_text": "Hur följer ni upp om masken läcker eller näsan blir torr?",
+   "end": 432.2
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 433.7,
+   "orig_lang": "sv",
+   "orig_text": "Apparaten skickar data om användning och läckage. Vi ringer efter en vecka, justerar fuktaren och provar annan mask vid behov.",
+   "answer_start": 452.9,
+   "answer_lang": "ar",
+   "answer_text": "يرسل الجهاز بيانات الاستخدام والتسرب. سنتصل بعد أسبوع ونعدل المرطب ونغير القناع عند الحاجة.",
+   "end": 462.5
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 464.0,
+   "orig_lang": "ar",
+   "orig_text": "سأبدأ تجربة الجهاز الليلة إذن وأسجل النعاس.",
+   "answer_start": 472.45,
+   "answer_lang": "sv",
+   "answer_text": "Då provar jag CPAP från i natt och för dagbok över tröttheten.",
+   "end": 477.87
+  }
+ ],
+ "duration": 480.18
+}

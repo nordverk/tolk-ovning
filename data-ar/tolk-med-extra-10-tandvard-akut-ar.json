@@ -1,0 +1,321 @@
+{
+ "title": "急性牙科：牙痛、肿胀与拔牙/根管 (Tandvård akut – tandvärk, svullnad och behandling)",
+ "lang": "ar",
+ "stem": "tolk-med-extra-10-tandvard-akut",
+ "priority": 122,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, välkommen till akuttandvården. Du har tandvärk sedan i går. Var sitter smärtan och hur stark är den?",
+   "ar": "مرحبًا أهلًا بك طب أسنان حاد. ألم سن منذ أمس. أين ألم وكم شدته؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Nere till höger, en kindtand. Det dunkar hela natten och jag kunde inte sova. Kallt vatten hjälper en stund, varmt gör värre.",
+   "ar": "ضرس أسفل أيمن. طوال ليل ينبض ولا أستطيع نومًا. ماء بارد يخفف مؤقتًا وماء ساخن يزيد سوءًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det kan tyda på inflammation i tandnerven. Har du svullnad, feber eller svårt att öppna munnen och svälja?",
+   "ar": "قد يشير التهاب عصب سن. هل لديك تورم أو حمى أو صعوبة فتح فم وبلع؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kinden är lite svullen och jag har trettioåtta i feber. Jag kan öppna munnen, men det gör ont att bita ihop.",
+   "ar": "خد متورم قليلًا وحمى ثمانٍ وثلاثون درجة. أستطيع فتح فم لكن عض مؤلم."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi tar en röntgenbild för att se roten och om det finns en infektion runt rotspetsen. Är du allergisk mot någon medicin eller bedövning?",
+   "ar": "سنصور أشعة رؤية جذر سن وعدوى حول قمة جذر. هل لديك حساسية أدوية أو تخدير؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Röntgen visar djup karies in till nerven och en infektion vid roten. Alternativen är rotbehandling för att rädda tanden eller att dra ut den.",
+   "ar": "أشعة تظهر تسوسًا عميقًا حتى عصب وعدوى جذر. خيار علاج قناة جذر حفظ سن أو خلع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad är skillnaden i pris och hållbarhet? Jag vill helst behålla tanden.",
+   "ar": "ما فرق سعر ودوام؟ أفضل حفظ سن."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Rotbehandling tar flera besök och kostar mer, och tanden kan senare behöva en krona. Utdragning är billigare och snabbare, men du förlorar tanden och kan senare behöva implantat eller bro.",
+   "ar": "علاج قناة جذر يحتاج زيارات كثيرة وتكلفة أعلى وبعدها قد تاج. خلع أرخص وأسرع لكن تفقد سنًا وقد زرعة أو جسر لاحقًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag något tandvårdsstöd, och kan jag få en kostnadsberäkning först?",
+   "ar": "هل لدي دعم طب أسنان؟ هل تقدير تكلفة أولًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, du har rätt till en skriftlig kostnadsberäkning. Det statliga tandvårdsstödet med högkostnadsskydd kan minska din kostnad beroende på åtgärd och referenspris.",
+   "ar": "نعم لك حق تقدير تكلفة مكتوب. حماية تكلفة طب أسنان عالية وطنية تستطيع خفض تكلفة وفق علاج وسعر مرجعي."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag antibiotika för svullnaden?",
+   "ar": "هل تورم يحتاج مضادًا حيويًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Antibiotika ersätter inte tandbehandling, men vid feber och spridd svullnad kan det behövas som komplement. Det viktigaste är att dränera eller behandla orsaken i tanden.",
+   "ar": "مضاد حيوي لا يعوض علاج أسنان لكن عند حمى وانتشار تورم قد مكمل. أهم تصريف أو علاج سبب داخل سن."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Efteråt, vad kan jag ta mot smärtan och vad ska jag undvika?",
+   "ar": "بعدها ماذا آخذ ألمًا وماذا أتجنب؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Paracetamol, eventuellt kombinerat med ibuprofen om du tål det och det passar med dina andra mediciner. Undvik att tugga på den sidan, och skölj försiktigt med ljummet saltvatten efter ett dygn.",
+   "ar": "باراسيتامول وإذا تتحمل ومتوافق أدوية أخرى يمكن جمع إيبوبروفين. تجنب مضغ ذلك جانب وبعد يوم مضمضة ماء ملح دافئ بلطف."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag söka akut igen?",
+   "ar": "متى مراجعة طارئة مجددًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om svullnaden ökar, du får svårt att andas eller svälja, febern stiger eller smärtan inte går att lindra ska du kontakta akuttandvården eller akutmottagningen direkt.",
+   "ar": "إذا ازداد تورم أو صعوبة تنفس وبلع أو ارتفعت حمى أو ألم لا يخف تواصل فورًا طب أسنان حادًا أو طوارئ."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag väljer rotbehandling om tanden går att rädda. Kan vi börja i dag för att lindra smärtan?",
+   "ar": "إذا حفظ سن ممكن أختار علاج قناة جذر. هل تستطيع بدء تخفيف ألم اليوم؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, i dag öppnar vi tanden, tar bort den inflammerade nerven och lägger ett tillfälligt förband. Nästa besök slutför vi rotfyllningen och planerar kronan.",
+   "ar": "نعم اليوم نفتح لبًا ونزيل عصبًا ملتهبًا ونضع ختمًا مؤقتًا. مرة تالية نكمل حشو قناة جذر ونخطط تاجًا."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, välkommen till akuttandvården. Du har tandvärk sedan i går. Var sitter smärtan och hur stark är den?",
+   "answer_start": 19.42,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا أهلًا بك طب أسنان حاد. ألم سن منذ أمس. أين ألم وكم شدته؟",
+   "end": 27.87
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 29.37,
+   "orig_lang": "ar",
+   "orig_text": "ضرس أسفل أيمن. طوال ليل ينبض ولا أستطيع نومًا. ماء بارد يخفف مؤقتًا وماء ساخن يزيد سوءًا.",
+   "answer_start": 47.37,
+   "answer_lang": "sv",
+   "answer_text": "Nere till höger, en kindtand. Det dunkar hela natten och jag kunde inte sova. Kallt vatten hjälper en stund, varmt gör värre.",
+   "end": 59.18
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 60.68,
+   "orig_lang": "sv",
+   "orig_text": "Det kan tyda på inflammation i tandnerven. Har du svullnad, feber eller svårt att öppna munnen och svälja?",
+   "answer_start": 77.92,
+   "answer_lang": "ar",
+   "answer_text": "قد يشير التهاب عصب سن. هل لديك تورم أو حمى أو صعوبة فتح فم وبلع؟",
+   "end": 85.69
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 87.19,
+   "orig_lang": "ar",
+   "orig_text": "خد متورم قليلًا وحمى ثمانٍ وثلاثون درجة. أستطيع فتح فم لكن عض مؤلم.",
+   "answer_start": 100.23,
+   "answer_lang": "sv",
+   "answer_text": "Kinden är lite svullen och jag har trettioåtta i feber. Jag kan öppna munnen, men det gör ont att bita ihop.",
+   "end": 109.16
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 110.66,
+   "orig_lang": "sv",
+   "orig_text": "Vi tar en röntgenbild för att se roten och om det finns en infektion runt rotspetsen. Är du allergisk mot någon medicin eller bedövning?",
+   "answer_start": 130.66,
+   "answer_lang": "ar",
+   "answer_text": "سنصور أشعة رؤية جذر سن وعدوى حول قمة جذر. هل لديك حساسية أدوية أو تخدير؟",
+   "end": 139.9
+  },
+  {
+   "turn": 6,
+   "speaker": "doctor",
+   "direction": "ar->sv",
+   "start": 141.4,
+   "orig_lang": "ar",
+   "orig_text": "أشعة تظهر تسوسًا عميقًا حتى عصب وعدوى جذر. خيار علاج قناة جذر حفظ سن أو خلع.",
+   "answer_start": 159.73,
+   "answer_lang": "sv",
+   "answer_text": "Röntgen visar djup karies in till nerven och en infektion vid roten. Alternativen är rotbehandling för att rädda tanden eller att dra ut den.",
+   "end": 169.86
+  },
+  {
+   "turn": 7,
+   "speaker": "patient",
+   "direction": "sv->ar",
+   "start": 171.36,
+   "orig_lang": "sv",
+   "orig_text": "Vad är skillnaden i pris och hållbarhet? Jag vill helst behålla tanden.",
+   "answer_start": 185.37,
+   "answer_lang": "ar",
+   "answer_text": "ما فرق سعر ودوام؟ أفضل حفظ سن.",
+   "end": 189.81
+  },
+  {
+   "turn": 8,
+   "speaker": "doctor",
+   "direction": "ar->sv",
+   "start": 191.31,
+   "orig_lang": "ar",
+   "orig_text": "علاج قناة جذر يحتاج زيارات كثيرة وتكلفة أعلى وبعدها قد تاج. خلع أرخص وأسرع لكن تفقد سنًا وقد زرعة أو جسر لاحقًا.",
+   "answer_start": 216.19,
+   "answer_lang": "sv",
+   "answer_text": "Rotbehandling tar flera besök och kostar mer, och tanden kan senare behöva en krona. Utdragning är billigare och snabbare, men du förlorar tanden och kan senare behöva implantat eller bro.",
+   "end": 229.3
+  },
+  {
+   "turn": 9,
+   "speaker": "patient",
+   "direction": "sv->ar",
+   "start": 230.8,
+   "orig_lang": "sv",
+   "orig_text": "Får jag något tandvårdsstöd, och kan jag få en kostnadsberäkning först?",
+   "answer_start": 241.62,
+   "answer_lang": "ar",
+   "answer_text": "هل لدي دعم طب أسنان؟ هل تقدير تكلفة أولًا؟",
+   "end": 246.42
+  },
+  {
+   "turn": 10,
+   "speaker": "doctor",
+   "direction": "ar->sv",
+   "start": 247.92,
+   "orig_lang": "ar",
+   "orig_text": "نعم لك حق تقدير تكلفة مكتوب. حماية تكلفة طب أسنان عالية وطنية تستطيع خفض تكلفة وفق علاج وسعر مرجعي.",
+   "answer_start": 271.3,
+   "answer_lang": "sv",
+   "answer_text": "Ja, du har rätt till en skriftlig kostnadsberäkning. Det statliga tandvårdsstödet med högkostnadsskydd kan minska din kostnad beroende på åtgärd och referenspris.",
+   "end": 282.75
+  },
+  {
+   "turn": 11,
+   "speaker": "patient",
+   "direction": "sv->ar",
+   "start": 284.25,
+   "orig_lang": "sv",
+   "orig_text": "Behöver jag antibiotika för svullnaden?",
+   "answer_start": 292.5,
+   "answer_lang": "ar",
+   "answer_text": "هل تورم يحتاج مضادًا حيويًا؟",
+   "end": 295.31
+  },
+  {
+   "turn": 12,
+   "speaker": "doctor",
+   "direction": "ar->sv",
+   "start": 296.81,
+   "orig_lang": "ar",
+   "orig_text": "مضاد حيوي لا يعوض علاج أسنان لكن عند حمى وانتشار تورم قد مكمل. أهم تصريف أو علاج سبب داخل سن.",
+   "answer_start": 317.95,
+   "answer_lang": "sv",
+   "answer_text": "Antibiotika ersätter inte tandbehandling, men vid feber och spridd svullnad kan det behövas som komplement. Det viktigaste är att dränera eller behandla orsaken i tanden.",
+   "end": 329.76
+  },
+  {
+   "turn": 13,
+   "speaker": "patient",
+   "direction": "sv->ar",
+   "start": 331.26,
+   "orig_lang": "sv",
+   "orig_text": "Efteråt, vad kan jag ta mot smärtan och vad ska jag undvika?",
+   "answer_start": 340.96,
+   "answer_lang": "ar",
+   "answer_text": "بعدها ماذا آخذ ألمًا وماذا أتجنب؟",
+   "end": 344.2
+  },
+  {
+   "turn": 14,
+   "speaker": "doctor",
+   "direction": "ar->sv",
+   "start": 345.7,
+   "orig_lang": "ar",
+   "orig_text": "باراسيتامول وإذا تتحمل ومتوافق أدوية أخرى يمكن جمع إيبوبروفين. تجنب مضغ ذلك جانب وبعد يوم مضمضة ماء ملح دافئ بلطف.",
+   "answer_start": 371.38,
+   "answer_lang": "sv",
+   "answer_text": "Paracetamol, eventuellt kombinerat med ibuprofen om du tål det och det passar med dina andra mediciner. Undvik att tugga på den sidan, och skölj försiktigt med ljummet saltvatten efter ett dygn.",
+   "end": 384.7
+  },
+  {
+   "turn": 15,
+   "speaker": "patient",
+   "direction": "sv->ar",
+   "start": 386.2,
+   "orig_lang": "sv",
+   "orig_text": "När ska jag söka akut igen?",
+   "answer_start": 392.74,
+   "answer_lang": "ar",
+   "answer_text": "متى مراجعة طارئة مجددًا؟",
+   "end": 395.48
+  },
+  {
+   "turn": 16,
+   "speaker": "doctor",
+   "direction": "ar->sv",
+   "start": 396.98,
+   "orig_lang": "ar",
+   "orig_text": "إذا ازداد تورم أو صعوبة تنفس وبلع أو ارتفعت حمى أو ألم لا يخف تواصل فورًا طب أسنان حادًا أو طوارئ.",
+   "answer_start": 416.1,
+   "answer_lang": "sv",
+   "answer_text": "Om svullnaden ökar, du får svårt att andas eller svälja, febern stiger eller smärtan inte går att lindra ska du kontakta akuttandvården eller akutmottagningen direkt.",
+   "end": 426.7
+  },
+  {
+   "turn": 17,
+   "speaker": "patient",
+   "direction": "sv->ar",
+   "start": 428.2,
+   "orig_lang": "sv",
+   "orig_text": "Jag väljer rotbehandling om tanden går att rädda. Kan vi börja i dag för att lindra smärtan?",
+   "answer_start": 444.4,
+   "answer_lang": "ar",
+   "answer_text": "إذا حفظ سن ممكن أختار علاج قناة جذر. هل تستطيع بدء تخفيف ألم اليوم؟",
+   "end": 450.93
+  },
+  {
+   "turn": 18,
+   "speaker": "doctor",
+   "direction": "ar->sv",
+   "start": 452.43,
+   "orig_lang": "ar",
+   "orig_text": "نعم اليوم نفتح لبًا ونزيل عصبًا ملتهبًا ونضع ختمًا مؤقتًا. مرة تالية نكمل حشو قناة جذر ونخطط تاجًا.",
+   "answer_start": 474.92,
+   "answer_lang": "sv",
+   "answer_text": "Ja, i dag öppnar vi tanden, tar bort den inflammerade nerven och lägger ett tillfälligt förband. Nästa besök slutför vi rotfyllningen och planerar kronan.",
+   "end": 486.29
+  }
+ ],
+ "duration": 488.61
+}

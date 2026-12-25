@@ -1,0 +1,304 @@
+{
+ "title": "急诊：头部外伤与脑震荡 (Akuten – skallskada och hjärnskakning)",
+ "lang": "ar",
+ "stem": "tolk-med-akuten-05-hjarnskakning",
+ "priority": 35,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du cyklade omkull och slog i huvudet. Bar du hjälm och var du avsvimmad?",
+   "ar": "مرحبًا، سقطت عن الدراجة وضربت رأسك. هل كنت ترتدي خوذة؟ هل فقدت الوعي؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag hade hjälm, men den sprack. Jag tror jag var borta några sekunder. Nu har jag huvudvärk och mår illa.",
+   "ar": "كنت أرتدي خوذة لكنها تشققت. أظن أنني غبت ثواني. الآن رأسي يؤلم وأشعر بالغثيان."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du kräkts, haft kramper eller läcker det klar vätska ur näsan eller örat?",
+   "ar": "هل تقيأت أو تشنجت؟ هل يخرج سائل صافٍ من الأنف أو الأذن؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag kräktes en gång i ambulansen. Ingen vätska, men det ringer i höger öra.",
+   "ar": "تقيأت مرة في سيارة الإسعاف. لا سائل، لكن طنين في أذني اليمنى."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Minns du själva olyckan och vad som hände efteråt? Vilken dag är det i dag?",
+   "ar": "هل تتذكر الحادث نفسه وما بعده؟ ما اليوم من الأسبوع؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag minns bromsen låste sig, sedan vaknade jag på asfalten. Det är lördag, tror jag. Jag känner mig lite förvirrad.",
+   "ar": "أتذكر أن الفرامل انغلقت، ثم استيقظت على الأسفلت. اليوم السبت أظن. أشعر بتشوش قليل."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Pupillerna är lika stora och reagerar på ljus, du rör alla extremiteter och Glasgow coma scale är femton. Det är betryggande.",
+   "ar": "الحدقتان متساويتان وتستجيبان للضوء، والأطراف تتحرك، ومقياس غلاسكو للغيبوبة خمس عشرة نقطة. هذا مطمئن."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag röntga hjärnan?",
+   "ar": "هل أحتاج إلى تصوير للدماغ؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Med kräkning, kort medvetslöshet och minneslucka uppfyller du kriterier för datortomografi av skallen. Tar du blodförtunnande medicin?",
+   "ar": "مع القيء وفقدان الوعي القصير وفجوة الذاكرة، تنطبق عليك معايير التصوير المقطعي للرأس. هل تتناول مضادات تخثر؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Nej, bara blodtrycksmedicin. Jag drack två öl tidigare i kväll, spelar det roll?",
+   "ar": "لا، دواء ضغط الدم فقط. شربت كأسي بيرة في وقت أبكر الليلة، هل يؤثر ذلك؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Alkohol kan försvåra bedömningen, så vi observerar dig minst sex timmar och gör upprepade neurologiska kontroller.",
+   "ar": "الكحول يجعل التقييم أصعب، لذلك سنراقب ست ساعات على الأقل ونكرر الفحص العصبي."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag sova hemma i natt om allt ser bra ut?",
+   "ar": "إذا كان كل شيء طبيعيًا، هل يمكنني النوم في المنزل الليلة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om datortomografin är normal och du mår bättre kan du åka hem, men någon vuxen ska vara hos dig första natten och väcka dig en gång.",
+   "ar": "إذا كان التصوير المقطعي طبيعيًا وتحسنت، يمكنك العودة، لكن في الليلة الأولى يجب أن يكون شخص بالغ بجانبك ويوقظك مرة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka symtom ska jag vara uppmärksam på?",
+   "ar": "ما الأعراض التي أنتبه إليها؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tilltagande huvudvärk, upprepade kräkningar, sluddrigt tal, svaghet i arm eller ben, kramper eller att du blir svår att väcka. Då ringer du 112 direkt.",
+   "ar": "ازدياد الصداع، أو قيء متكرر، أو كلام متثاقل، أو ضعف ذراع أو ساق، أو تشنج، أو صعوبة إيقاظ. عندها اتصل فورًا برقم واحد واحد اثنين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur länge ska jag vila från jobbet och träning?",
+   "ar": "كم أرتاح من العمل والرياضة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Undvik skärmar och ansträngning ett till två dygn, sedan öka gradvis. Ingen kontaktsport på minst en vecka och sjukskrivning tre dagar till att börja med.",
+   "ar": "تجنب الشاشات والإجهاد يومًا إلى يومين ثم زد تدريجيًا. لا رياضة احتكاكية لأسبوع على الأقل، وإجازة مرضية ثلاثة أيام أولًا."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du cyklade omkull och slog i huvudet. Bar du hjälm och var du avsvimmad?",
+   "answer_start": 13.9,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا، سقطت عن الدراجة وضربت رأسك. هل كنت ترتدي خوذة؟ هل فقدت الوعي؟",
+   "end": 23.07
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 24.57,
+   "orig_lang": "ar",
+   "orig_text": "كنت أرتدي خوذة لكنها تشققت. أظن أنني غبت ثواني. الآن رأسي يؤلم وأشعر بالغثيان.",
+   "answer_start": 41.12,
+   "answer_lang": "sv",
+   "answer_text": "Jag hade hjälm, men den sprack. Jag tror jag var borta några sekunder. Nu har jag huvudvärk och mår illa.",
+   "end": 51.34
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 52.84,
+   "orig_lang": "sv",
+   "orig_text": "Har du kräkts, haft kramper eller läcker det klar vätska ur näsan eller örat?",
+   "answer_start": 64.57,
+   "answer_lang": "ar",
+   "answer_text": "هل تقيأت أو تشنجت؟ هل يخرج سائل صافٍ من الأنف أو الأذن؟",
+   "end": 71.31
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 72.81,
+   "orig_lang": "ar",
+   "orig_text": "تقيأت مرة في سيارة الإسعاف. لا سائل، لكن طنين في أذني اليمنى.",
+   "answer_start": 86.04,
+   "answer_lang": "sv",
+   "answer_text": "Jag kräktes en gång i ambulansen. Ingen vätska, men det ringer i höger öra.",
+   "end": 93.94
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 95.44,
+   "orig_lang": "sv",
+   "orig_text": "Minns du själva olyckan och vad som hände efteråt? Vilken dag är det i dag?",
+   "answer_start": 108.65,
+   "answer_lang": "ar",
+   "answer_text": "هل تتذكر الحادث نفسه وما بعده؟ ما اليوم من الأسبوع؟",
+   "end": 114.75
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 116.25,
+   "orig_lang": "ar",
+   "orig_text": "أتذكر أن الفرامل انغلقت، ثم استيقظت على الأسفلت. اليوم السبت أظن. أشعر بتشوش قليل.",
+   "answer_start": 133.83,
+   "answer_lang": "sv",
+   "answer_text": "Jag minns bromsen låste sig, sedan vaknade jag på asfalten. Det är lördag, tror jag. Jag känner mig lite förvirrad.",
+   "end": 144.68
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 146.18,
+   "orig_lang": "sv",
+   "orig_text": "Pupillerna är lika stora och reagerar på ljus, du rör alla extremiteter och Glasgow coma scale är femton. Det är betryggande.",
+   "answer_start": 166.32,
+   "answer_lang": "ar",
+   "answer_text": "الحدقتان متساويتان وتستجيبان للضوء، والأطراف تتحرك، ومقياس غلاسكو للغيبوبة خمس عشرة نقطة. هذا مطمئن.",
+   "end": 178.15
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 179.65,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج إلى تصوير للدماغ؟",
+   "answer_start": 185.86,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag röntga hjärnan?",
+   "end": 188.8
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 190.3,
+   "orig_lang": "sv",
+   "orig_text": "Med kräkning, kort medvetslöshet och minneslucka uppfyller du kriterier för datortomografi av skallen. Tar du blodförtunnande medicin?",
+   "answer_start": 211.92,
+   "answer_lang": "ar",
+   "answer_text": "مع القيء وفقدان الوعي القصير وفجوة الذاكرة، تنطبق عليك معايير التصوير المقطعي للرأس. هل تتناول مضادات تخثر؟",
+   "end": 223.03
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 224.53,
+   "orig_lang": "ar",
+   "orig_text": "لا، دواء ضغط الدم فقط. شربت كأسي بيرة في وقت أبكر الليلة، هل يؤثر ذلك؟",
+   "answer_start": 239.21,
+   "answer_lang": "sv",
+   "answer_text": "Nej, bara blodtrycksmedicin. Jag drack två öl tidigare i kväll, spelar det roll?",
+   "end": 247.5
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 249.0,
+   "orig_lang": "sv",
+   "orig_text": "Alkohol kan försvåra bedömningen, så vi observerar dig minst sex timmar och gör upprepade neurologiska kontroller.",
+   "answer_start": 264.16,
+   "answer_lang": "ar",
+   "answer_text": "الكحول يجعل التقييم أصعب، لذلك سنراقب ست ساعات على الأقل ونكرر الفحص العصبي.",
+   "end": 272.11
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 273.61,
+   "orig_lang": "ar",
+   "orig_text": "إذا كان كل شيء طبيعيًا، هل يمكنني النوم في المنزل الليلة؟",
+   "answer_start": 282.72,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag sova hemma i natt om allt ser bra ut?",
+   "end": 286.99
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 288.49,
+   "orig_lang": "sv",
+   "orig_text": "Om datortomografin är normal och du mår bättre kan du åka hem, men någon vuxen ska vara hos dig första natten och väcka dig en gång.",
+   "answer_start": 304.75,
+   "answer_lang": "ar",
+   "answer_text": "إذا كان التصوير المقطعي طبيعيًا وتحسنت، يمكنك العودة، لكن في الليلة الأولى يجب أن يكون شخص بالغ بجانبك ويوقظك مرة.",
+   "end": 316.27
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 317.77,
+   "orig_lang": "ar",
+   "orig_text": "ما الأعراض التي أنتبه إليها؟",
+   "answer_start": 323.84,
+   "answer_lang": "sv",
+   "answer_text": "Vilka symtom ska jag vara uppmärksam på?",
+   "end": 327.73
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 329.23,
+   "orig_lang": "sv",
+   "orig_text": "Tilltagande huvudvärk, upprepade kräkningar, sluddrigt tal, svaghet i arm eller ben, kramper eller att du blir svår att väcka. Då ringer du 112 direkt.",
+   "answer_start": 353.96,
+   "answer_lang": "ar",
+   "answer_text": "ازدياد الصداع، أو قيء متكرر، أو كلام متثاقل، أو ضعف ذراع أو ساق، أو تشنج، أو صعوبة إيقاظ. عندها اتصل فورًا برقم واحد واحد اثنين.",
+   "end": 368.45
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 369.95,
+   "orig_lang": "ar",
+   "orig_text": "كم أرتاح من العمل والرياضة؟",
+   "answer_start": 376.16,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge ska jag vila från jobbet och träning?",
+   "end": 380.07
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 381.57,
+   "orig_lang": "sv",
+   "orig_text": "Undvik skärmar och ansträngning ett till två dygn, sedan öka gradvis. Ingen kontaktsport på minst en vecka och sjukskrivning tre dagar till att börja med.",
+   "answer_start": 403.31,
+   "answer_lang": "ar",
+   "answer_text": "تجنب الشاشات والإجهاد يومًا إلى يومين ثم زد تدريجيًا. لا رياضة احتكاكية لأسبوع على الأقل، وإجازة مرضية ثلاثة أيام أولًا.",
+   "end": 415.91
+  }
+ ],
+ "duration": 418.19
+}

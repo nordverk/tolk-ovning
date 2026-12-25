@@ -1,0 +1,304 @@
+{
+ "title": "急诊：中风症状与FAST评估 (Akuten – strokesymtom, FAST)",
+ "lang": "ar",
+ "stem": "tolk-med-akuten-06-stroke-symtom",
+ "priority": 36,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, ambulansen larmade om misstänkt stroke. När sågs du senast helt frisk och normal?",
+   "ar": "مرحبًا، أبلغت سيارة الإسعاف عن اشتباه سكتة دماغية. متى كنت طبيعيًا تمامًا آخر مرة؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Klockan halv åtta i morse åt jag frukost som vanligt. Vid åtta hängde munnen och höger arm blev svag.",
+   "ar": "في السابعة والنصف هذا الصباح أكلت الإفطار طبيعيًا. في الثامنة اعوج فمي وضعفت ذراعي اليمنى."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är avgörande, för trombolys kan ges inom fyra och en halv timme. Kan du le, lyfta båda armarna och säga en enkel mening?",
+   "ar": "هذا حاسم، لأن دواء إذابة الجلطة يمكن إعطاؤه خلال أربع ساعات ونصف. هل تستطيع الابتسام ورفع الذراعين وقول جملة بسيطة؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Höger arm sjunker ner och orden kommer fel. Jag förstår vad du säger men hittar inte orden.",
+   "ar": "ذراعي اليمنى تسقط والكلمات لا تخرج صحيحة. أفهم ما تقول لكن لا أجد الكلمات."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det stämmer med FAST: ansikte, arm och tal påverkat, tid att larma. Vi gör datortomografi av hjärnan direkt för att utesluta blödning.",
+   "ar": "هذا يتوافق مع علامات السكتة: الوجه والذراع والكلام متأثرة، ويجب الإنذار فورًا. سنجري تصويرًا مقطعيًا للدماغ فورًا لاستبعاد النزف."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är det en propp eller en blödning?",
+   "ar": "هل هي جلطة أم نزف؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det vet vi efter röntgen. Blodtrycket är hundraåttiofem över hundrafem och blodsockret sju komma två, så lågt socker förklarar det inte.",
+   "ar": "سنعرف بعد التصوير. ضغط الدم مائة وخمسة وثمانون على مائة وخمسة، وسكر الدم سبعة واثنان من عشرة، فانخفاض السكر لا يفسر الأمر."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har förmaksflimmer och tar apixaban. Senaste dosen tog jag i går kväll.",
+   "ar": "لدي رجفان أذيني وأتناول الأبيكسابان. آخر جرعة كانت الليلة الماضية."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det påverkar om vi kan ge propplösande läkemedel, trombolys. Strokejouren bedömer tillsammans med röntgenläkaren om trombektomi, att dra ut proppen via kateter, är möjlig.",
+   "ar": "هذا يؤثر في إمكانية إعطاء دواء إذابة الجلطة. سيقيم طبيب السكتة المناوب مع طبيب الأشعة إمكانية استئصال الجلطة، أي سحبها بقسطرة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kommer jag att kunna prata och gå igen?",
+   "ar": "هل سأستطيع الكلام والمشي مجددًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det beror på hur stor skadan är och hur snabbt blodflödet återställs. Vi poängsätter symtomen med NIHSS, just nu nio poäng.",
+   "ar": "يعتمد على حجم الضرر وسرعة عودة تدفق الدم. نستخدم مقياس شدة السكتة، وهو الآن تسع نقاط."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag känner domningar i höger ben också, men ingen huvudvärk.",
+   "ar": "ساقي اليمنى متنملة أيضًا، لكن لا صداع."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ingen huvudvärk talar mer för propp än blödning, men bara röntgen avgör. Du ska inte äta eller dricka förrän vi testat sväljningen.",
+   "ar": "غياب الصداع يشير إلى جلطة أكثر من نزف، لكن التصوير وحده يحسم. لا أكل ولا شرب قبل اختبار البلع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Varför testar ni sväljningen?",
+   "ar": "لماذا اختبار البلع؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid stroke är risken stor att mat hamnar i luftvägarna och ger lunginflammation. Logopeden hjälper oss senare.",
+   "ar": "في السكتة يدخل الطعام بسهولة إلى مجرى الهواء ويسبب التهابًا رئويًا. ستساعدنا أخصائية النطق لاحقًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min man är på väg hit. Får han vara med när ni berättar resultatet?",
+   "ar": "زوجي في الطريق. هل يمكنه الحضور عند إبلاغكم النتيجة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Absolut. Vi kör dig till röntgen nu, sedan till strokeavdelningen för övervakning av blodtryck, puls och neurologi varje kvart i början.",
+   "ar": "بالتأكيد. سنأخذك الآن إلى التصوير ثم إلى جناح السكتة، ونراقب في البداية ضغط الدم والنبض والحالة العصبية كل خمس عشرة دقيقة."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, ambulansen larmade om misstänkt stroke. När sågs du senast helt frisk och normal?",
+   "answer_start": 15.73,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا، أبلغت سيارة الإسعاف عن اشتباه سكتة دماغية. متى كنت طبيعيًا تمامًا آخر مرة؟",
+   "end": 25.06
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 26.56,
+   "orig_lang": "ar",
+   "orig_text": "في السابعة والنصف هذا الصباح أكلت الإفطار طبيعيًا. في الثامنة اعوج فمي وضعفت ذراعي اليمنى.",
+   "answer_start": 42.03,
+   "answer_lang": "sv",
+   "answer_text": "Klockan halv åtta i morse åt jag frukost som vanligt. Vid åtta hängde munnen och höger arm blev svag.",
+   "end": 51.17
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 52.67,
+   "orig_lang": "sv",
+   "orig_text": "Det är avgörande, för trombolys kan ges inom fyra och en halv timme. Kan du le, lyfta båda armarna och säga en enkel mening?",
+   "answer_start": 72.37,
+   "answer_lang": "ar",
+   "answer_text": "هذا حاسم، لأن دواء إذابة الجلطة يمكن إعطاؤه خلال أربع ساعات ونصف. هل تستطيع الابتسام ورفع الذراعين وقول جملة بسيطة؟",
+   "end": 84.61
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 86.11,
+   "orig_lang": "ar",
+   "orig_text": "ذراعي اليمنى تسقط والكلمات لا تخرج صحيحة. أفهم ما تقول لكن لا أجد الكلمات.",
+   "answer_start": 99.9,
+   "answer_lang": "sv",
+   "answer_text": "Höger arm sjunker ner och orden kommer fel. Jag förstår vad du säger men hittar inte orden.",
+   "end": 107.68
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 109.18,
+   "orig_lang": "sv",
+   "orig_text": "Det stämmer med FAST: ansikte, arm och tal påverkat, tid att larma. Vi gör datortomografi av hjärnan direkt för att utesluta blödning.",
+   "answer_start": 131.05,
+   "answer_lang": "ar",
+   "answer_text": "هذا يتوافق مع علامات السكتة: الوجه والذراع والكلام متأثرة، ويجب الإنذار فورًا. سنجري تصويرًا مقطعيًا للدماغ فورًا لاستبعاد النزف.",
+   "end": 144.13
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 145.63,
+   "orig_lang": "ar",
+   "orig_text": "هل هي جلطة أم نزف؟",
+   "answer_start": 151.63,
+   "answer_lang": "sv",
+   "answer_text": "Är det en propp eller en blödning?",
+   "end": 154.78
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 156.28,
+   "orig_lang": "sv",
+   "orig_text": "Det vet vi efter röntgen. Blodtrycket är hundraåttiofem över hundrafem och blodsockret sju komma två, så lågt socker förklarar det inte.",
+   "answer_start": 175.99,
+   "answer_lang": "ar",
+   "answer_text": "سنعرف بعد التصوير. ضغط الدم مائة وخمسة وثمانون على مائة وخمسة، وسكر الدم سبعة واثنان من عشرة، فانخفاض السكر لا يفسر الأمر.",
+   "end": 189.65
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 191.15,
+   "orig_lang": "ar",
+   "orig_text": "لدي رجفان أذيني وأتناول الأبيكسابان. آخر جرعة كانت الليلة الماضية.",
+   "answer_start": 203.96,
+   "answer_lang": "sv",
+   "answer_text": "Jag har förmaksflimmer och tar apixaban. Senaste dosen tog jag i går kväll.",
+   "end": 211.4
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 212.9,
+   "orig_lang": "sv",
+   "orig_text": "Det påverkar om vi kan ge propplösande läkemedel, trombolys. Strokejouren bedömer tillsammans med röntgenläkaren om trombektomi, att dra ut proppen via kateter, är möjlig.",
+   "answer_start": 237.86,
+   "answer_lang": "ar",
+   "answer_text": "هذا يؤثر في إمكانية إعطاء دواء إذابة الجلطة. سيقيم طبيب السكتة المناوب مع طبيب الأشعة إمكانية استئصال الجلطة، أي سحبها بقسطرة.",
+   "end": 250.61
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 252.11,
+   "orig_lang": "ar",
+   "orig_text": "هل سأستطيع الكلام والمشي مجددًا؟",
+   "answer_start": 258.88,
+   "answer_lang": "sv",
+   "answer_text": "Kommer jag att kunna prata och gå igen?",
+   "end": 262.41
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 263.91,
+   "orig_lang": "sv",
+   "orig_text": "Det beror på hur stor skadan är och hur snabbt blodflödet återställs. Vi poängsätter symtomen med NIHSS, just nu nio poäng.",
+   "answer_start": 282.69,
+   "answer_lang": "ar",
+   "answer_text": "يعتمد على حجم الضرر وسرعة عودة تدفق الدم. نستخدم مقياس شدة السكتة، وهو الآن تسع نقاط.",
+   "end": 292.68
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 294.18,
+   "orig_lang": "ar",
+   "orig_text": "ساقي اليمنى متنملة أيضًا، لكن لا صداع.",
+   "answer_start": 302.03,
+   "answer_lang": "sv",
+   "answer_text": "Jag känner domningar i höger ben också, men ingen huvudvärk.",
+   "end": 307.51
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 309.01,
+   "orig_lang": "sv",
+   "orig_text": "Ingen huvudvärk talar mer för propp än blödning, men bara röntgen avgör. Du ska inte äta eller dricka förrän vi testat sväljningen.",
+   "answer_start": 329.09,
+   "answer_lang": "ar",
+   "answer_text": "غياب الصداع يشير إلى جلطة أكثر من نزف، لكن التصوير وحده يحسم. لا أكل ولا شرب قبل اختبار البلع.",
+   "end": 339.27
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 340.77,
+   "orig_lang": "ar",
+   "orig_text": "لماذا اختبار البلع؟",
+   "answer_start": 346.5,
+   "answer_lang": "sv",
+   "answer_text": "Varför testar ni sväljningen?",
+   "end": 349.93
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 351.43,
+   "orig_lang": "sv",
+   "orig_text": "Vid stroke är risken stor att mat hamnar i luftvägarna och ger lunginflammation. Logopeden hjälper oss senare.",
+   "answer_start": 368.44,
+   "answer_lang": "ar",
+   "answer_text": "في السكتة يدخل الطعام بسهولة إلى مجرى الهواء ويسبب التهابًا رئويًا. ستساعدنا أخصائية النطق لاحقًا.",
+   "end": 378.57
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 380.07,
+   "orig_lang": "ar",
+   "orig_text": "زوجي في الطريق. هل يمكنه الحضور عند إبلاغكم النتيجة؟",
+   "answer_start": 390.68,
+   "answer_lang": "sv",
+   "answer_text": "Min man är på väg hit. Får han vara med när ni berättar resultatet?",
+   "end": 397.53
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 399.03,
+   "orig_lang": "sv",
+   "orig_text": "Absolut. Vi kör dig till röntgen nu, sedan till strokeavdelningen för övervakning av blodtryck, puls och neurologi varje kvart i början.",
+   "answer_start": 419.81,
+   "answer_lang": "ar",
+   "answer_text": "بالتأكيد. سنأخذك الآن إلى التصوير ثم إلى جناح السكتة، ونراقب في البداية ضغط الدم والنبض والحالة العصبية كل خمس عشرة دقيقة.",
+   "end": 431.93
+  }
+ ],
+ "duration": 434.19
+}

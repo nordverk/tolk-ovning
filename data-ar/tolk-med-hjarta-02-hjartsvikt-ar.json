@@ -1,0 +1,321 @@
+{
+ "title": "心脏专科：心力衰竭 (Hjärtmottagning – hjärtsvikt)",
+ "lang": "ar",
+ "stem": "tolk-med-hjarta-02-hjartsvikt",
+ "priority": 46,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du remitteras för andfåddhet och svullna ben. Berätta hur vardagen fungerar nu jämfört med för ett halvår sedan.",
+   "ar": "أُحلت بسبب ضيق النفس وتورم الساقين. أخبرني كيف نشاطك اليومي الآن مقارنة قبل نصف سنة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Förr gick jag tre kilometer utan paus. Nu blir jag andfådd efter hundra meter och måste sova med tre kuddar.",
+   "ar": "كنت أمشي ثلاثة كيلومترات دون راحة. الآن ألهث بعد مائة متر وأنام على ثلاث وسائد."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vaknar du på natten av andnöd? Har vikten ökat snabbt, och hur mycket vätska dricker du per dygn?",
+   "ar": "هل تستيقظ ليلًا بسبب صعوبة التنفس؟ هل ازداد وزنك بسرعة؟ كم تشرب يوميًا؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, två gånger i veckan vaknar jag och måste sitta upp. Jag har gått upp fyra kilo på tio dagar och dricker cirka två liter.",
+   "ar": "نعم، أستيقظ مرتين أسبوعيًا ويجب أن أجلس. ازداد وزني أربعة كيلوغرامات في عشرة أيام وأشرب حوالي لترين يوميًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ultraljudet visar att vänster kammares ejektionsfraktion är 32 procent, normalt över 50. Det betyder nedsatt pumpförmåga, alltså hjärtsvikt.",
+   "ar": "تظهر الموجات فوق الصوتية أن الكسر القذفي للبطين الأيسر اثنان وثلاثون بالمائة، والطبيعي فوق خمسين بالمائة. هذا يعني ضعف وظيفة الضخ، أي قصور القلب."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är det därför benen svullnar ända upp till knäna på kvällen?",
+   "ar": "لذلك تتورم ساقاي مساءً حتى الركبتين؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, vätska samlas i kroppen. NT-proBNP var 2 400, kreatinin 118 och kalium 4,6. Vi måste avlasta hjärtat och minska vätskan.",
+   "ar": "نعم، يتجمع السائل في الجسم. الببتيد الدماغي ألفان وأربعمائة، والكرياتينين مائة وثمانية عشر، والبوتاسيوم أربعة وستة أعشار. يجب تخفيف الحمل عن القلب وإخراج السائل الزائد."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tar redan furosemid 40 milligram, men jag måste springa på toaletten hela förmiddagen.",
+   "ar": "أتناول بالفعل الفوروسيميد أربعين مليغرامًا، لكن أركض إلى الحمام طوال الصباح."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi höjer till 40 milligram morgon och lunch i fem dagar, sedan återgår vi till en dos. Väg dig varje morgon och ring om vikten ökar mer än två kilo på tre dagar.",
+   "ar": "سنغيره إلى أربعين مليغرامًا صباحًا وعند الغداء لخمسة أيام، ثم نعود إلى مرة واحدة. زِن نفسك كل صباح واتصل إذا ازداد الوزن أكثر من كيلوغرامين في ثلاثة أيام."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det mediciner som förbättrar hjärtats funktion på lång sikt?",
+   "ar": "هل توجد أدوية تحسن وظيفة القلب على المدى الطويل؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, fyra läkemedelsgrupper: betablockerare, ACE-hämmare eller ARNI, mineralokortikoidantagonist och SGLT2-hämmare. Vi trappar upp långsamt varannan vecka.",
+   "ar": "نعم، أربع مجموعات: حاصرات بيتا، ومثبطات الإنزيم المحول أو مثبطات مستقبلات الأنجيوتنسين والنيبريليسين، ومضادات مستقبلات القشرانيات المعدنية، ومثبطات الناقل المشترك للصوديوم والغلوكوز. نزيد الجرعة ببطء كل أسبوعين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Mitt blodtryck brukar vara lågt, runt 105 genom 65. Tål jag det?",
+   "ar": "ضغط دمي منخفض عادة، حوالي مائة وخمسة على خمسة وستين. هل أتحملها؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi kontrollerar blodtryck, njurfunktion och kalium en vecka efter varje ändring. Res dig långsamt och meddela yrsel eller svimning.",
+   "ar": "بعد أسبوع من كل تعديل نفحص ضغط الدم ووظائف الكلى والبوتاسيوم. انهض ببطء وأخبرنا عند الدوخة أو الإغماء."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur mycket salt och vätska får jag ta? Jag älskar sill och ost.",
+   "ar": "كم ملحًا آكل وكم ماء أشرب؟ أحب الرنجة والجبن كثيرًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Begränsa vätskan till en och en halv liter per dygn och undvik extra salt. Alkohol bör du avstå helt tills vi vet orsaken.",
+   "ar": "حدد السوائل بلتر ونصف يوميًا وتجنب الملح الإضافي. لا كحول إطلاقًا قبل معرفة السبب."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag en pacemaker eller operation?",
+   "ar": "هل أحتاج إلى منظم ضربات قلب أو عملية؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Först utreder vi kranskärlen och rytmen med långtids-EKG. Om ejektionsfraktionen förblir under 35 procent trots medicin kan en implanterbar defibrillator övervägas.",
+   "ar": "أولًا نفحص الشرايين التاجية ونظم القلب بتخطيط طويل الأمد. إذا بقي الكسر القذفي تحت خمسة وثلاثين بالمائة رغم الدواء، يمكن التفكير في مزيل رجفان قابل للزرع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då börjar jag med daglig vägning och vätskelista redan i kväll.",
+   "ar": "سأبدأ الليلة بوزن نفسي يوميًا وتسجيل السوائل."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du remitteras för andfåddhet och svullna ben. Berätta hur vardagen fungerar nu jämfört med för ett halvår sedan.",
+   "answer_start": 17.18,
+   "answer_lang": "ar",
+   "answer_text": "أُحلت بسبب ضيق النفس وتورم الساقين. أخبرني كيف نشاطك اليومي الآن مقارنة قبل نصف سنة.",
+   "end": 26.39
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 27.89,
+   "orig_lang": "ar",
+   "orig_text": "كنت أمشي ثلاثة كيلومترات دون راحة. الآن ألهث بعد مائة متر وأنام على ثلاث وسائد.",
+   "answer_start": 42.01,
+   "answer_lang": "sv",
+   "answer_text": "Förr gick jag tre kilometer utan paus. Nu blir jag andfådd efter hundra meter och måste sova med tre kuddar.",
+   "end": 51.23
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 52.73,
+   "orig_lang": "sv",
+   "orig_text": "Vaknar du på natten av andnöd? Har vikten ökat snabbt, och hur mycket vätska dricker du per dygn?",
+   "answer_start": 68.33,
+   "answer_lang": "ar",
+   "answer_text": "هل تستيقظ ليلًا بسبب صعوبة التنفس؟ هل ازداد وزنك بسرعة؟ كم تشرب يوميًا؟",
+   "end": 77.57
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 79.07,
+   "orig_lang": "ar",
+   "orig_text": "نعم، أستيقظ مرتين أسبوعيًا ويجب أن أجلس. ازداد وزني أربعة كيلوغرامات في عشرة أيام وأشرب حوالي لترين يوميًا.",
+   "answer_start": 98.29,
+   "answer_lang": "sv",
+   "answer_text": "Ja, två gånger i veckan vaknar jag och måste sitta upp. Jag har gått upp fyra kilo på tio dagar och dricker cirka två liter.",
+   "end": 108.09
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 109.59,
+   "orig_lang": "sv",
+   "orig_text": "Ultraljudet visar att vänster kammares ejektionsfraktion är 32 procent, normalt över 50. Det betyder nedsatt pumpförmåga, alltså hjärtsvikt.",
+   "answer_start": 132.25,
+   "answer_lang": "ar",
+   "answer_text": "تظهر الموجات فوق الصوتية أن الكسر القذفي للبطين الأيسر اثنان وثلاثون بالمائة، والطبيعي فوق خمسين بالمائة. هذا يعني ضعف وظيفة الضخ، أي قصور القلب.",
+   "end": 146.33
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 147.83,
+   "orig_lang": "ar",
+   "orig_text": "لذلك تتورم ساقاي مساءً حتى الركبتين؟",
+   "answer_start": 155.3,
+   "answer_lang": "sv",
+   "answer_text": "Är det därför benen svullnar ända upp till knäna på kvällen?",
+   "end": 160.13
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 161.63,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vätska samlas i kroppen. NT-proBNP var 2 400, kreatinin 118 och kalium 4,6. Vi måste avlasta hjärtat och minska vätskan.",
+   "answer_start": 189.2,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يتجمع السائل في الجسم. الببتيد الدماغي ألفان وأربعمائة، والكرياتينين مائة وثمانية عشر، والبوتاسيوم أربعة وستة أعشار. يجب تخفيف الحمل عن القلب وإخراج السائل الزائد.",
+   "end": 207.01
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 208.51,
+   "orig_lang": "ar",
+   "orig_text": "أتناول بالفعل الفوروسيميد أربعين مليغرامًا، لكن أركض إلى الحمام طوال الصباح.",
+   "answer_start": 220.57,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar redan furosemid 40 milligram, men jag måste springa på toaletten hela förmiddagen.",
+   "end": 227.42
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 228.92,
+   "orig_lang": "sv",
+   "orig_text": "Vi höjer till 40 milligram morgon och lunch i fem dagar, sedan återgår vi till en dos. Väg dig varje morgon och ring om vikten ökar mer än två kilo på tre dagar.",
+   "answer_start": 252.09,
+   "answer_lang": "ar",
+   "answer_text": "سنغيره إلى أربعين مليغرامًا صباحًا وعند الغداء لخمسة أيام، ثم نعود إلى مرة واحدة. زِن نفسك كل صباح واتصل إذا ازداد الوزن أكثر من كيلوغرامين في ثلاثة أيام.",
+   "end": 267.28
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 268.78,
+   "orig_lang": "ar",
+   "orig_text": "هل توجد أدوية تحسن وظيفة القلب على المدى الطويل؟",
+   "answer_start": 277.14,
+   "answer_lang": "sv",
+   "answer_text": "Finns det mediciner som förbättrar hjärtats funktion på lång sikt?",
+   "end": 282.37
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 283.87,
+   "orig_lang": "sv",
+   "orig_text": "Ja, fyra läkemedelsgrupper: betablockerare, ACE-hämmare eller ARNI, mineralokortikoidantagonist och SGLT2-hämmare. Vi trappar upp långsamt varannan vecka.",
+   "answer_start": 310.8,
+   "answer_lang": "ar",
+   "answer_text": "نعم، أربع مجموعات: حاصرات بيتا، ومثبطات الإنزيم المحول أو مثبطات مستقبلات الأنجيوتنسين والنيبريليسين، ومضادات مستقبلات القشرانيات المعدنية، ومثبطات الناقل المشترك للصوديوم والغلوكوز. نزيد الجرعة ببطء كل أسبوعين.",
+   "end": 332.26
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 333.76,
+   "orig_lang": "ar",
+   "orig_text": "ضغط دمي منخفض عادة، حوالي مائة وخمسة على خمسة وستين. هل أتحملها؟",
+   "answer_start": 346.66,
+   "answer_lang": "sv",
+   "answer_text": "Mitt blodtryck brukar vara lågt, runt 105 genom 65. Tål jag det?",
+   "end": 354.87
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 356.37,
+   "orig_lang": "sv",
+   "orig_text": "Vi kontrollerar blodtryck, njurfunktion och kalium en vecka efter varje ändring. Res dig långsamt och meddela yrsel eller svimning.",
+   "answer_start": 376.6,
+   "answer_lang": "ar",
+   "answer_text": "بعد أسبوع من كل تعديل نفحص ضغط الدم ووظائف الكلى والبوتاسيوم. انهض ببطء وأخبرنا عند الدوخة أو الإغماء.",
+   "end": 386.9
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 388.4,
+   "orig_lang": "ar",
+   "orig_text": "كم ملحًا آكل وكم ماء أشرب؟ أحب الرنجة والجبن كثيرًا.",
+   "answer_start": 399.43,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket salt och vätska får jag ta? Jag älskar sill och ost.",
+   "end": 405.97
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 407.47,
+   "orig_lang": "sv",
+   "orig_text": "Begränsa vätskan till en och en halv liter per dygn och undvik extra salt. Alkohol bör du avstå helt tills vi vet orsaken.",
+   "answer_start": 426.05,
+   "answer_lang": "ar",
+   "answer_text": "حدد السوائل بلتر ونصف يوميًا وتجنب الملح الإضافي. لا كحول إطلاقًا قبل معرفة السبب.",
+   "end": 434.95
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 436.45,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج إلى منظم ضربات قلب أو عملية؟",
+   "answer_start": 443.64,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag en pacemaker eller operation?",
+   "end": 447.74
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 449.24,
+   "orig_lang": "sv",
+   "orig_text": "Först utreder vi kranskärlen och rytmen med långtids-EKG. Om ejektionsfraktionen förblir under 35 procent trots medicin kan en implanterbar defibrillator övervägas.",
+   "answer_start": 474.4,
+   "answer_lang": "ar",
+   "answer_text": "أولًا نفحص الشرايين التاجية ونظم القلب بتخطيط طويل الأمد. إذا بقي الكسر القذفي تحت خمسة وثلاثين بالمائة رغم الدواء، يمكن التفكير في مزيل رجفان قابل للزرع.",
+   "end": 489.23
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 490.73,
+   "orig_lang": "ar",
+   "orig_text": "سأبدأ الليلة بوزن نفسي يوميًا وتسجيل السوائل.",
+   "answer_start": 499.09,
+   "answer_lang": "sv",
+   "answer_text": "Då börjar jag med daglig vägning och vätskelista redan i kväll.",
+   "end": 503.87
+  }
+ ],
+ "duration": 506.2
+}

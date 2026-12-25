@@ -1,0 +1,321 @@
+{
+ "title": "血液科：血栓与抗凝治疗 (Hematologi – blodpropp och antikoagulation)",
+ "lang": "ar",
+ "stem": "tolk-med-hematologi-02-blodpropp",
+ "priority": 67,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du sökte för svullen vänster vad och andfåddhet. Ultraljud visar djup ventrombos och datortomografi visar lungemboli i en segmentartär.",
+   "ar": "جئت بسبب تورم الساق اليسرى وضيق نفس. تظهر الموجات فوق الصوتية خثرة وريدية عميقة ويظهر التصوير المقطعي صمة في شريان رئوي."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är 61 år och flög tio timmar förra veckan. Är det farligt? Syresättningen var 93 procent.",
+   "ar": "عمري واحد وستون وطرت عشر ساعات الأسبوع الماضي. هل هذا خطير؟ تشبع الأكسجين ثلاثة وتسعون بالمائة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är allvarligt men du är cirkulatoriskt stabil. Blodtryck 132 över 80, puls 96, troponin lätt förhöjt. Vi startar antikoagulation direkt.",
+   "ar": "خطير لكن الدورة الدموية مستقرة. ضغط الدم مائة واثنان وثلاثون على ثمانين والنبض ستة وتسعون والتروبونين مرتفع قليلًا. سنبدأ مضاد التخثر فورًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilken medicin får jag och hur länge?",
+   "ar": "أي دواء وكم المدة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Apixaban tio milligram två gånger dagligen i sju dagar, sedan fem milligram två gånger dagligen. Minst tre till sex månader, därefter omprövar vi.",
+   "ar": "أبيكسابان عشرة مليغرامات مرتين يوميًا سبعة أيام، ثم خمسة مليغرامات مرتين يوميًا. ثلاثة إلى ستة أشهر على الأقل ثم نقيم مجددًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Varför inte warfarin som min far hade?",
+   "ar": "لماذا لا الوارفارين الذي استخدمه والدي؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Direkta orala antikoagulantia har färre interaktioner och kräver inga INR-kontroller. Vid svår njursvikt eller antifosfolipidsyndrom kan warfarin ändå vara bättre.",
+   "ar": "مضادات التخثر الفموية المباشرة تفاعلاتها أقل ولا تحتاج فحص نسبة التخثر. مع فشل كلوي شديد أو متلازمة أضداد الفوسفوليبيد قد يكون الوارفارين أفضل."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka blödningssymtom ska jag vara uppmärksam på?",
+   "ar": "ما أعراض النزف التي أنتبه إليها؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blod i urin eller avföring, svart avföring, ovanliga blåmärken, näsblod över tio minuter eller svår huvudvärk. Undvik NSAID och alkohol i stora mängder.",
+   "ar": "دم في البول أو البراز، أو براز أسود، أو كدمات غير عادية، أو نزف أنف أكثر من عشر دقائق، أو صداع شديد. تجنب مضادات الالتهاب غير الستيرويدية والكحول الكثير."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag undersökas för cancer eller ärftlig trombofili?",
+   "ar": "هل يلزم فحص سرطان أو قابلية خثار وراثية؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi gör åldersanpassad cancerutredning med prover och röntgen vid symtom. Trombofiliprov tas inte rutinmässigt eftersom det sällan ändrar behandlingen.",
+   "ar": "سنجري فحص سرطان مناسبًا للعمر وتحاليل وتصويرًا عند وجود أعراض. فحص قابلية الخثار لا يجري روتينيًا لأنه نادرًا ما يغير العلاج."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag använder östrogenplåster. Ska jag sluta?",
+   "ar": "أستخدم لصقة إستروجين. هل أوقفها؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, östrogen ökar trombosrisken och bör sättas ut. Diskutera alternativ mot klimakteriebesvär med gynekolog.",
+   "ar": "نعم، الإستروجين يزيد خطر الخثرة ويجب إيقافه. ناقشي مع طبيبة النساء بدائل أعراض سن اليأس."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När kan jag flyga igen?",
+   "ar": "متى أستطيع الطيران مجددًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Undvik långflygningar första månaden. Därefter rörelse varje timme, vätska och kompression. Ta medicinen exakt var tolfte timme.",
+   "ar": "تجنب الرحلات الطويلة في الشهر الأول. بعدها تحرك كل ساعة واشرب ماء والبس جوارب ضاغطة. تناول الدواء بدقة كل اثنتي عشرة ساعة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer om jag glömmer en dos?",
+   "ar": "ماذا إذا نسيت جرعة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ta den så snart du minns samma dag, ta aldrig dubbel dos nästa gång. Vid upprepade missar ökar risken för ny propp.",
+   "ar": "تناولها بأسرع ما يمكن عندما تتذكر في اليوم نفسه، ولا جرعة مضاعفة في المرة التالية أبدًا. النسيان المتكرر يزيد خطر خثرة جديدة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag förstår, jag sätter larm på mobilen.",
+   "ar": "فهمت، سأضبط منبه هاتف."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du sökte för svullen vänster vad och andfåddhet. Ultraljud visar djup ventrombos och datortomografi visar lungemboli i en segmentartär.",
+   "answer_start": 21.39,
+   "answer_lang": "ar",
+   "answer_text": "جئت بسبب تورم الساق اليسرى وضيق نفس. تظهر الموجات فوق الصوتية خثرة وريدية عميقة ويظهر التصوير المقطعي صمة في شريان رئوي.",
+   "end": 34.08
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 35.58,
+   "orig_lang": "ar",
+   "orig_text": "عمري واحد وستون وطرت عشر ساعات الأسبوع الماضي. هل هذا خطير؟ تشبع الأكسجين ثلاثة وتسعون بالمائة.",
+   "answer_start": 54.0,
+   "answer_lang": "sv",
+   "answer_text": "Jag är 61 år och flög tio timmar förra veckan. Är det farligt? Syresättningen var 93 procent.",
+   "end": 64.57
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 66.07,
+   "orig_lang": "sv",
+   "orig_text": "Det är allvarligt men du är cirkulatoriskt stabil. Blodtryck 132 över 80, puls 96, troponin lätt förhöjt. Vi startar antikoagulation direkt.",
+   "answer_start": 94.1,
+   "answer_lang": "ar",
+   "answer_text": "خطير لكن الدورة الدموية مستقرة. ضغط الدم مائة واثنان وثلاثون على ثمانين والنبض ستة وتسعون والتروبونين مرتفع قليلًا. سنبدأ مضاد التخثر فورًا.",
+   "end": 109.51
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 111.01,
+   "orig_lang": "ar",
+   "orig_text": "أي دواء وكم المدة؟",
+   "answer_start": 116.84,
+   "answer_lang": "sv",
+   "answer_text": "Vilken medicin får jag och hur länge?",
+   "end": 120.81
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 122.31,
+   "orig_lang": "sv",
+   "orig_text": "Apixaban tio milligram två gånger dagligen i sju dagar, sedan fem milligram två gånger dagligen. Minst tre till sex månader, därefter omprövar vi.",
+   "answer_start": 144.68,
+   "answer_lang": "ar",
+   "answer_text": "أبيكسابان عشرة مليغرامات مرتين يوميًا سبعة أيام، ثم خمسة مليغرامات مرتين يوميًا. ثلاثة إلى ستة أشهر على الأقل ثم نقيم مجددًا.",
+   "end": 158.1
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 159.6,
+   "orig_lang": "ar",
+   "orig_text": "لماذا لا الوارفارين الذي استخدمه والدي؟",
+   "answer_start": 166.6,
+   "answer_lang": "sv",
+   "answer_text": "Varför inte warfarin som min far hade?",
+   "end": 170.3
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 171.8,
+   "orig_lang": "sv",
+   "orig_text": "Direkta orala antikoagulantia har färre interaktioner och kräver inga INR-kontroller. Vid svår njursvikt eller antifosfolipidsyndrom kan warfarin ändå vara bättre.",
+   "answer_start": 196.38,
+   "answer_lang": "ar",
+   "answer_text": "مضادات التخثر الفموية المباشرة تفاعلاتها أقل ولا تحتاج فحص نسبة التخثر. مع فشل كلوي شديد أو متلازمة أضداد الفوسفوليبيد قد يكون الوارفارين أفضل.",
+   "end": 210.81
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 212.31,
+   "orig_lang": "ar",
+   "orig_text": "ما أعراض النزف التي أنتبه إليها؟",
+   "answer_start": 218.59,
+   "answer_lang": "sv",
+   "answer_text": "Vilka blödningssymtom ska jag vara uppmärksam på?",
+   "end": 222.97
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 224.47,
+   "orig_lang": "sv",
+   "orig_text": "Blod i urin eller avföring, svart avföring, ovanliga blåmärken, näsblod över tio minuter eller svår huvudvärk. Undvik NSAID och alkohol i stora mängder.",
+   "answer_start": 250.83,
+   "answer_lang": "ar",
+   "answer_text": "دم في البول أو البراز، أو براز أسود، أو كدمات غير عادية، أو نزف أنف أكثر من عشر دقائق، أو صداع شديد. تجنب مضادات الالتهاب غير الستيرويدية والكحول الكثير.",
+   "end": 266.67
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 268.17,
+   "orig_lang": "ar",
+   "orig_text": "هل يلزم فحص سرطان أو قابلية خثار وراثية؟",
+   "answer_start": 276.25,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag undersökas för cancer eller ärftlig trombofili?",
+   "end": 281.44
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 282.94,
+   "orig_lang": "sv",
+   "orig_text": "Vi gör åldersanpassad cancerutredning med prover och röntgen vid symtom. Trombofiliprov tas inte rutinmässigt eftersom det sällan ändrar behandlingen.",
+   "answer_start": 304.94,
+   "answer_lang": "ar",
+   "answer_text": "سنجري فحص سرطان مناسبًا للعمر وتحاليل وتصويرًا عند وجود أعراض. فحص قابلية الخثار لا يجري روتينيًا لأنه نادرًا ما يغير العلاج.",
+   "end": 317.69
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 319.19,
+   "orig_lang": "ar",
+   "orig_text": "أستخدم لصقة إستروجين. هل أوقفها؟",
+   "answer_start": 328.25,
+   "answer_lang": "sv",
+   "answer_text": "Jag använder östrogenplåster. Ska jag sluta?",
+   "end": 334.11
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 335.61,
+   "orig_lang": "sv",
+   "orig_text": "Ja, östrogen ökar trombosrisken och bör sättas ut. Diskutera alternativ mot klimakteriebesvär med gynekolog.",
+   "answer_start": 355.37,
+   "answer_lang": "ar",
+   "answer_text": "نعم، الإستروجين يزيد خطر الخثرة ويجب إيقافه. ناقشي مع طبيبة النساء بدائل أعراض سن اليأس.",
+   "end": 365.48
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 366.98,
+   "orig_lang": "ar",
+   "orig_text": "متى أستطيع الطيران مجددًا؟",
+   "answer_start": 373.1,
+   "answer_lang": "sv",
+   "answer_text": "När kan jag flyga igen?",
+   "end": 375.89
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 377.39,
+   "orig_lang": "sv",
+   "orig_text": "Undvik långflygningar första månaden. Därefter rörelse varje timme, vätska och kompression. Ta medicinen exakt var tolfte timme.",
+   "answer_start": 400.14,
+   "answer_lang": "ar",
+   "answer_text": "تجنب الرحلات الطويلة في الشهر الأول. بعدها تحرك كل ساعة واشرب ماء والبس جوارب ضاغطة. تناول الدواء بدقة كل اثنتي عشرة ساعة.",
+   "end": 413.32
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 414.82,
+   "orig_lang": "ar",
+   "orig_text": "ماذا إذا نسيت جرعة؟",
+   "answer_start": 420.65,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag glömmer en dos?",
+   "end": 424.18
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 425.68,
+   "orig_lang": "sv",
+   "orig_text": "Ta den så snart du minns samma dag, ta aldrig dubbel dos nästa gång. Vid upprepade missar ökar risken för ny propp.",
+   "answer_start": 443.57,
+   "answer_lang": "ar",
+   "answer_text": "تناولها بأسرع ما يمكن عندما تتذكر في اليوم نفسه، ولا جرعة مضاعفة في المرة التالية أبدًا. النسيان المتكرر يزيد خطر خثرة جديدة.",
+   "end": 456.58
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 458.08,
+   "orig_lang": "ar",
+   "orig_text": "فهمت، سأضبط منبه هاتف.",
+   "answer_start": 464.56,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår, jag sätter larm på mobilen.",
+   "end": 468.47
+  }
+ ],
+ "duration": 470.79
+}

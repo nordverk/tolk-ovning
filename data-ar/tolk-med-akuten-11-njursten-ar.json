@@ -1,0 +1,304 @@
+{
+ "title": "急诊：肾结石绞痛 (Akuten – njurstensanfall)",
+ "lang": "ar",
+ "stem": "tolk-med-akuten-11-njursten",
+ "priority": 41,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du har svår smärta i sidan. Beskriv smärtan och var den strålar.",
+   "ar": "مرحبًا، لديك ألم شديد في الخاصرة. صف الألم ومكان انتشاره."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det kommer i vågor från höger flank ner mot ljumsken. Det är den värsta smärta jag haft, tio av tio. Jag kan inte ligga still.",
+   "ar": "يأتي الألم على موجات من الظهر الأيمن إلى الأسفل نحو الأربية. إنه أشد ألم عرفته، عشرة من عشرة. لا أستطيع البقاء مستلقيًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du illamående, kräkningar eller blod i urinen? Kan du kissa normalt?",
+   "ar": "هل لديك غثيان أو قيء أو دم في البول؟ هل تتبول طبيعيًا؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag mår illa och kräktes en gång. Urinen är rosa. Jag kissar små skvättar ofta.",
+   "ar": "أشعر بالغثيان وتقيأت مرة. البول وردي. أتبول كثيرًا بكميات صغيرة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du feber eller frossa? Det är viktigt, för sten med infektion är akut farligt.",
+   "ar": "هل لديك حمى أو قشعريرة؟ هذا مهم، لأن الحصاة مع العدوى خطيرة بشكل حاد."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ingen feber, trettiosju komma fyra. Jag har haft njursten en gång för fem år sedan.",
+   "ar": "لا حمى، سبعٌ وثلاثون درجة وأربعة أعشار. أصبت بحصاة كلى مرة قبل خمس سنوات."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det här låter som njurstensanfall, njurkolik. Vi ger diklofenak som stolpiller eller injektion, det hjälper bäst vid sten, plus morfin vid behov.",
+   "ar": "يبدو مغصًا كلويًا بسبب حصاة. سنعطي تحميلة ديكلوفيناك أو حقنة، وهي الأكثر فعالية للحصاة، والمورفين عند الحاجة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tål inte diklofenak, jag får magkatarr. Finns det annat?",
+   "ar": "لا أتحمل الديكلوفيناك، يسبب لي التهاب معدة. هل يوجد بديل؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då ger vi paracetamol och morfin i stället och läkemedel mot illamående. Vi tar urinprov, blodprover med kreatinin och lågdos datortomografi av urinvägarna.",
+   "ar": "إذن الباراسيتامول والمورفين مع دواء ضد القيء. سنفحص البول وكرياتينين الدم ونجري تصويرًا مقطعيًا منخفض الجرعة للمسالك البولية."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad visar datortomografin?",
+   "ar": "ماذا يظهر التصوير المقطعي؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Stenens storlek och läge och om njuren är svullen av stopp, hydronefros. Stenar under fem millimeter passerar oftast själva.",
+   "ar": "حجم الحصاة ومكانها، وهل الكلية متورمة بسبب الانسداد، أي موه الكلية. الحصوات أصغر من خمسة مليمترات تخرج عادة وحدها."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min sten förra gången var fyra millimeter och kom ut efter tre dagar. Jag silade urinen.",
+   "ar": "في المرة الماضية كانت حصاتي أربعة مليمترات وخرجت بعد ثلاثة أيام. صفّيت البول."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Bra, sila urinen den här gången också så vi kan analysera stenen. Den här gången är stenen sex millimeter i urinledaren.",
+   "ar": "جيد، صفِّ البول هذه المرة أيضًا لتحليل الحصاة. هذه المرة الحصاة في الحالب وستة مليمترات."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver den opereras bort?",
+   "ar": "هل يجب إزالتها بعملية؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Sex millimeter kan passera men tar längre tid. Urologen bedömer om du behöver stötvågsbehandling eller ureteroskopi, särskilt om smärtan inte släpper.",
+   "ar": "ستة مليمترات قد تخرج لكنها تستغرق وقتًا أطول. سيقيم طبيب المسالك الحاجة إلى تفتيت بالموجات الصادمة من خارج الجسم أو منظار حالب، خاصة إذا لم يخف الألم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag söka igen akut?",
+   "ar": "متى أعود إلى الطوارئ؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid feber över trettioåtta och fem, frossa, om du inte kan kissa, kräks så du inte får i dig medicin eller smärtan blir okontrollerbar. Då kan det behövas avlastning med kateter i njuren.",
+   "ar": "عند حمى فوق ثمانٍ وثلاثين درجة ونصف، أو قشعريرة، أو عدم القدرة على التبول، أو قيء يمنع الدواء، أو ألم لا يمكن السيطرة عليه. عندها قد يلزم أنبوب تصريف للكلية."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du har svår smärta i sidan. Beskriv smärtan och var den strålar.",
+   "answer_start": 13.34,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا، لديك ألم شديد في الخاصرة. صف الألم ومكان انتشاره.",
+   "end": 20.39
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 21.89,
+   "orig_lang": "ar",
+   "orig_text": "يأتي الألم على موجات من الظهر الأيمن إلى الأسفل نحو الأربية. إنه أشد ألم عرفته، عشرة من عشرة. لا أستطيع البقاء مستلقيًا.",
+   "answer_start": 43.68,
+   "answer_lang": "sv",
+   "answer_text": "Det kommer i vågor från höger flank ner mot ljumsken. Det är den värsta smärta jag haft, tio av tio. Jag kan inte ligga still.",
+   "end": 54.78
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 56.28,
+   "orig_lang": "sv",
+   "orig_text": "Har du illamående, kräkningar eller blod i urinen? Kan du kissa normalt?",
+   "answer_start": 70.5,
+   "answer_lang": "ar",
+   "answer_text": "هل لديك غثيان أو قيء أو دم في البول؟ هل تتبول طبيعيًا؟",
+   "end": 77.2
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 78.7,
+   "orig_lang": "ar",
+   "orig_text": "أشعر بالغثيان وتقيأت مرة. البول وردي. أتبول كثيرًا بكميات صغيرة.",
+   "answer_start": 93.89,
+   "answer_lang": "sv",
+   "answer_text": "Jag mår illa och kräktes en gång. Urinen är rosa. Jag kissar små skvättar ofta.",
+   "end": 103.16
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 104.66,
+   "orig_lang": "sv",
+   "orig_text": "Har du feber eller frossa? Det är viktigt, för sten med infektion är akut farligt.",
+   "answer_start": 119.32,
+   "answer_lang": "ar",
+   "answer_text": "هل لديك حمى أو قشعريرة؟ هذا مهم، لأن الحصاة مع العدوى خطيرة بشكل حاد.",
+   "end": 127.52
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 129.02,
+   "orig_lang": "ar",
+   "orig_text": "لا حمى، سبعٌ وثلاثون درجة وأربعة أعشار. أصبت بحصاة كلى مرة قبل خمس سنوات.",
+   "answer_start": 143.84,
+   "answer_lang": "sv",
+   "answer_text": "Ingen feber, trettiosju komma fyra. Jag har haft njursten en gång för fem år sedan.",
+   "end": 152.22
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 153.72,
+   "orig_lang": "sv",
+   "orig_text": "Det här låter som njurstensanfall, njurkolik. Vi ger diklofenak som stolpiller eller injektion, det hjälper bäst vid sten, plus morfin vid behov.",
+   "answer_start": 176.52,
+   "answer_lang": "ar",
+   "answer_text": "يبدو مغصًا كلويًا بسبب حصاة. سنعطي تحميلة ديكلوفيناك أو حقنة، وهي الأكثر فعالية للحصاة، والمورفين عند الحاجة.",
+   "end": 188.36
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 189.86,
+   "orig_lang": "ar",
+   "orig_text": "لا أتحمل الديكلوفيناك، يسبب لي التهاب معدة. هل يوجد بديل؟",
+   "answer_start": 202.71,
+   "answer_lang": "sv",
+   "answer_text": "Jag tål inte diklofenak, jag får magkatarr. Finns det annat?",
+   "end": 209.87
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 211.37,
+   "orig_lang": "sv",
+   "orig_text": "Då ger vi paracetamol och morfin i stället och läkemedel mot illamående. Vi tar urinprov, blodprover med kreatinin och lågdos datortomografi av urinvägarna.",
+   "answer_start": 235.9,
+   "answer_lang": "ar",
+   "answer_text": "إذن الباراسيتامول والمورفين مع دواء ضد القيء. سنفحص البول وكرياتينين الدم ونجري تصويرًا مقطعيًا منخفض الجرعة للمسالك البولية.",
+   "end": 248.19
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 249.69,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يظهر التصوير المقطعي؟",
+   "answer_start": 255.9,
+   "answer_lang": "sv",
+   "answer_text": "Vad visar datortomografin?",
+   "end": 259.21
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 260.71,
+   "orig_lang": "sv",
+   "orig_text": "Stenens storlek och läge och om njuren är svullen av stopp, hydronefros. Stenar under fem millimeter passerar oftast själva.",
+   "answer_start": 281.47,
+   "answer_lang": "ar",
+   "answer_text": "حجم الحصاة ومكانها، وهل الكلية متورمة بسبب الانسداد، أي موه الكلية. الحصوات أصغر من خمسة مليمترات تخرج عادة وحدها.",
+   "end": 294.45
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 295.95,
+   "orig_lang": "ar",
+   "orig_text": "في المرة الماضية كانت حصاتي أربعة مليمترات وخرجت بعد ثلاثة أيام. صفّيت البول.",
+   "answer_start": 310.63,
+   "answer_lang": "sv",
+   "answer_text": "Min sten förra gången var fyra millimeter och kom ut efter tre dagar. Jag silade urinen.",
+   "end": 319.35
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 320.85,
+   "orig_lang": "sv",
+   "orig_text": "Bra, sila urinen den här gången också så vi kan analysera stenen. Den här gången är stenen sex millimeter i urinledaren.",
+   "answer_start": 340.88,
+   "answer_lang": "ar",
+   "answer_text": "جيد، صفِّ البول هذه المرة أيضًا لتحليل الحصاة. هذه المرة الحصاة في الحالب وستة مليمترات.",
+   "end": 350.46
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 351.96,
+   "orig_lang": "ar",
+   "orig_text": "هل يجب إزالتها بعملية؟",
+   "answer_start": 357.84,
+   "answer_lang": "sv",
+   "answer_text": "Behöver den opereras bort?",
+   "end": 361.1
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 362.6,
+   "orig_lang": "sv",
+   "orig_text": "Sex millimeter kan passera men tar längre tid. Urologen bedömer om du behöver stötvågsbehandling eller ureteroskopi, särskilt om smärtan inte släpper.",
+   "answer_start": 385.65,
+   "answer_lang": "ar",
+   "answer_text": "ستة مليمترات قد تخرج لكنها تستغرق وقتًا أطول. سيقيم طبيب المسالك الحاجة إلى تفتيت بالموجات الصادمة من خارج الجسم أو منظار حالب، خاصة إذا لم يخف الألم.",
+   "end": 400.41
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 401.91,
+   "orig_lang": "ar",
+   "orig_text": "متى أعود إلى الطوارئ؟",
+   "answer_start": 407.55,
+   "answer_lang": "sv",
+   "answer_text": "När ska jag söka igen akut?",
+   "end": 410.89
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 412.39,
+   "orig_lang": "sv",
+   "orig_text": "Vid feber över trettioåtta och fem, frossa, om du inte kan kissa, kräks så du inte får i dig medicin eller smärtan blir okontrollerbar. Då kan det behövas avlastning med kateter i njuren.",
+   "answer_start": 439.22,
+   "answer_lang": "ar",
+   "answer_text": "عند حمى فوق ثمانٍ وثلاثين درجة ونصف، أو قشعريرة، أو عدم القدرة على التبول، أو قيء يمنع الدواء، أو ألم لا يمكن السيطرة عليه. عندها قد يلزم أنبوب تصريف للكلية.",
+   "end": 455.73
+  }
+ ],
+ "duration": 458.02
+}

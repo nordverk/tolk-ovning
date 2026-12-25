@@ -1,0 +1,304 @@
+{
+ "title": "急诊：精神急症与自杀风险评估 (Akuten – psykisk kris, suicidriskbedömning)",
+ "lang": "ar",
+ "stem": "tolk-med-akuten-13-psykisk-kris",
+ "priority": 43,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, tack för att du kom hit. Jag är läkare på akuten. Kan du berätta vad som gjorde att du sökte i kväll?",
+   "ar": "مرحبًا، شكرًا لمجيئك هنا. أنا طبيبة الطوارئ. هل تخبرني لماذا جئت الليلة؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag orkar inte mer. Jag har inte sovit på tre nätter och tankarna bara snurrar. I kväll kände jag att alla skulle ha det bättre utan mig.",
+   "ar": "لا أستطيع الاستمرار. لم أنم ثلاث ليالٍ وأفكاري تدور. الليلة أشعر أن الجميع سيكونون أفضل دوني."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det låter väldigt tungt, och det var modigt att söka hjälp. Har du haft tankar på att ta ditt liv?",
+   "ar": "يبدو هذا ثقيلًا جدًا، وطلبك المساعدة شجاع. هل راودتك أفكار إنهاء حياتك؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, nästan varje dag den senaste månaden. I dag tänkte jag på hur jag skulle göra det.",
+   "ar": "نعم، كل يوم تقريبًا في الشهر الأخير. اليوم فكرت كيف أفعل ذلك."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du en konkret plan och tillgång till medel, till exempel tabletter eller vapen? Har du bestämt tidpunkt?",
+   "ar": "هل لديك خطة ووسيلة محددة، مثل أقراص أو سلاح؟ هل قررت الوقت؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har sparat sömntabletter hemma, kanske trettio stycken. Jag hade tänkt i natt, men min syster ringde och jag åkte hit i stället.",
+   "ar": "خزنت منومات في المنزل، حوالي ثلاثين قرصًا. كنت سأفعلها الليلة، لكن أختي اتصلت فجئت إلى هنا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tack för att du berättar så ärligt. Har du försökt skada dig själv tidigare eller gjort något i dag?",
+   "ar": "شكرًا لصراحتك معي. هل حاولت إيذاء نفسك من قبل؟ هل فعلت شيئًا اليوم؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "För fem år sedan tog jag en överdos och låg på sjukhus. I dag har jag inte tagit något, bara druckit två glas vin.",
+   "ar": "قبل خمس سنوات تناولت جرعة زائدة وبقيت في المستشفى. اليوم لم آخذ أقراصًا، شربت كأسي كحول فقط."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vad har hänt i livet på sistone, och vem har du stöd av?",
+   "ar": "ماذا حدث في حياتك مؤخرًا؟ من يدعمك؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min partner lämnade mig för två månader sedan och jag har skulder. Min syster bryr sig, och min katt behöver mig.",
+   "ar": "تركني شريكي قبل شهرين ولدي ديون. أختي تهتم بي وقطتي تحتاجني."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Systern och katten låter som viktiga skäl att leva. På en skala, hur stark är viljan att leva jämfört med viljan att dö just nu?",
+   "ar": "أختك وقطتك تبدوان سببين مهمين للعيش. الآن كم قوة رغبتك في العيش مقارنة برغبة الموت؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "En del av mig vill leva, annars vore jag inte här. Men jag litar inte på mig själv i natt om jag går hem ensam.",
+   "ar": "جزء مني يريد العيش، وإلا لما كنت هنا. لكن لا أثق بنفسي إذا عدت وحدي الليلة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då ska du inte vara ensam i natt. Jag föreslår frivillig inläggning på psykiatrisk avdelning för skydd, sömn och bedömning. Hur känns det?",
+   "ar": "إذن لا يجب أن تكون وحدك الليلة. أقترح دخولًا طوعيًا إلى جناح الطب النفسي للحماية والنوم والتقييم. كيف تشعر حيال ذلك؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är rädd för att bli inlåst, men jag förstår att jag behöver hjälp. Får jag ringa min syster?",
+   "ar": "أخاف أن أُحبس، لكن أفهم أنني أحتاج مساعدة. هل يمكنني الاتصال بأختي؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, och hon kan komma hit. Frivillig vård betyder att vi planerar tillsammans. Om risken blir akut och du vill lämna kan lagen om psykiatrisk tvångsvård, LPT, bli aktuell, men målet är frivillighet.",
+   "ar": "نعم، ويمكنها المجيء أيضًا. العلاج الطوعي يعني التخطيط معًا. إذا كان الخطر حادًا وأردت المغادرة، قد ينطبق قانون العلاج النفسي القسري، لكن الهدف هو الطوعية."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag lämna tabletterna hemma? Kan systern hämta dem?",
+   "ar": "هل أترك الأقراص في المنزل؟ هل تستطيع أختي أخذها؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, vi gör en säkerhetsplan: systern tar hand om tabletterna, du får krisnummer och vi bokar tät uppföljning. Här på akuten stannar personal hos dig och du får inte lämna ensam.",
+   "ar": "نعم، سنضع خطة أمان: أختك تحفظ الأقراص، وتحصل على أرقام الأزمات، ونرتب متابعة قريبة. هنا في الطوارئ يبقى الموظفون معك ولا يمكنك المغادرة وحدك."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, tack för att du kom hit. Jag är läkare på akuten. Kan du berätta vad som gjorde att du sökte i kväll?",
+   "answer_start": 18.21,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا، شكرًا لمجيئك هنا. أنا طبيبة الطوارئ. هل تخبرني لماذا جئت الليلة؟",
+   "end": 27.25
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 28.75,
+   "orig_lang": "ar",
+   "orig_text": "لا أستطيع الاستمرار. لم أنم ثلاث ليالٍ وأفكاري تدور. الليلة أشعر أن الجميع سيكونون أفضل دوني.",
+   "answer_start": 46.98,
+   "answer_lang": "sv",
+   "answer_text": "Jag orkar inte mer. Jag har inte sovit på tre nätter och tankarna bara snurrar. I kväll kände jag att alla skulle ha det bättre utan mig.",
+   "end": 58.41
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 59.91,
+   "orig_lang": "sv",
+   "orig_text": "Det låter väldigt tungt, och det var modigt att söka hjälp. Har du haft tankar på att ta ditt liv?",
+   "answer_start": 75.01,
+   "answer_lang": "ar",
+   "answer_text": "يبدو هذا ثقيلًا جدًا، وطلبك المساعدة شجاع. هل راودتك أفكار إنهاء حياتك؟",
+   "end": 83.5
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 85.0,
+   "orig_lang": "ar",
+   "orig_text": "نعم، كل يوم تقريبًا في الشهر الأخير. اليوم فكرت كيف أفعل ذلك.",
+   "answer_start": 97.9,
+   "answer_lang": "sv",
+   "answer_text": "Ja, nästan varje dag den senaste månaden. I dag tänkte jag på hur jag skulle göra det.",
+   "end": 105.44
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 106.94,
+   "orig_lang": "sv",
+   "orig_text": "Har du en konkret plan och tillgång till medel, till exempel tabletter eller vapen? Har du bestämt tidpunkt?",
+   "answer_start": 124.41,
+   "answer_lang": "ar",
+   "answer_text": "هل لديك خطة ووسيلة محددة، مثل أقراص أو سلاح؟ هل قررت الوقت؟",
+   "end": 132.09
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 133.59,
+   "orig_lang": "ar",
+   "orig_text": "خزنت منومات في المنزل، حوالي ثلاثين قرصًا. كنت سأفعلها الليلة، لكن أختي اتصلت فجئت إلى هنا.",
+   "answer_start": 150.8,
+   "answer_lang": "sv",
+   "answer_text": "Jag har sparat sömntabletter hemma, kanske trettio stycken. Jag hade tänkt i natt, men min syster ringde och jag åkte hit i stället.",
+   "end": 160.93
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 162.43,
+   "orig_lang": "sv",
+   "orig_text": "Tack för att du berättar så ärligt. Har du försökt skada dig själv tidigare eller gjort något i dag?",
+   "answer_start": 177.61,
+   "answer_lang": "ar",
+   "answer_text": "شكرًا لصراحتك معي. هل حاولت إيذاء نفسك من قبل؟ هل فعلت شيئًا اليوم؟",
+   "end": 186.03
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 187.53,
+   "orig_lang": "ar",
+   "orig_text": "قبل خمس سنوات تناولت جرعة زائدة وبقيت في المستشفى. اليوم لم آخذ أقراصًا، شربت كأسي كحول فقط.",
+   "answer_start": 204.5,
+   "answer_lang": "sv",
+   "answer_text": "För fem år sedan tog jag en överdos och låg på sjukhus. I dag har jag inte tagit något, bara druckit två glas vin.",
+   "end": 214.18
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 215.68,
+   "orig_lang": "sv",
+   "orig_text": "Vad har hänt i livet på sistone, och vem har du stöd av?",
+   "answer_start": 224.48,
+   "answer_lang": "ar",
+   "answer_text": "ماذا حدث في حياتك مؤخرًا؟ من يدعمك؟",
+   "end": 229.74
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 231.24,
+   "orig_lang": "ar",
+   "orig_text": "تركني شريكي قبل شهرين ولدي ديون. أختي تهتم بي وقطتي تحتاجني.",
+   "answer_start": 243.48,
+   "answer_lang": "sv",
+   "answer_text": "Min partner lämnade mig för två månader sedan och jag har skulder. Min syster bryr sig, och min katt behöver mig.",
+   "end": 253.02
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 254.52,
+   "orig_lang": "sv",
+   "orig_text": "Systern och katten låter som viktiga skäl att leva. På en skala, hur stark är viljan att leva jämfört med viljan att dö just nu?",
+   "answer_start": 273.77,
+   "answer_lang": "ar",
+   "answer_text": "أختك وقطتك تبدوان سببين مهمين للعيش. الآن كم قوة رغبتك في العيش مقارنة برغبة الموت؟",
+   "end": 283.59
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 285.09,
+   "orig_lang": "ar",
+   "orig_text": "جزء مني يريد العيش، وإلا لما كنت هنا. لكن لا أثق بنفسي إذا عدت وحدي الليلة.",
+   "answer_start": 298.93,
+   "answer_lang": "sv",
+   "answer_text": "En del av mig vill leva, annars vore jag inte här. Men jag litar inte på mig själv i natt om jag går hem ensam.",
+   "end": 307.89
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 309.39,
+   "orig_lang": "sv",
+   "orig_text": "Då ska du inte vara ensam i natt. Jag föreslår frivillig inläggning på psykiatrisk avdelning för skydd, sömn och bedömning. Hur känns det?",
+   "answer_start": 331.76,
+   "answer_lang": "ar",
+   "answer_text": "إذن لا يجب أن تكون وحدك الليلة. أقترح دخولًا طوعيًا إلى جناح الطب النفسي للحماية والنوم والتقييم. كيف تشعر حيال ذلك؟",
+   "end": 344.27
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 345.77,
+   "orig_lang": "ar",
+   "orig_text": "أخاف أن أُحبس، لكن أفهم أنني أحتاج مساعدة. هل يمكنني الاتصال بأختي؟",
+   "answer_start": 359.04,
+   "answer_lang": "sv",
+   "answer_text": "Jag är rädd för att bli inlåst, men jag förstår att jag behöver hjälp. Får jag ringa min syster?",
+   "end": 366.71
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 368.21,
+   "orig_lang": "sv",
+   "orig_text": "Ja, och hon kan komma hit. Frivillig vård betyder att vi planerar tillsammans. Om risken blir akut och du vill lämna kan lagen om psykiatrisk tvångsvård, LPT, bli aktuell, men målet är frivillighet.",
+   "answer_start": 399.44,
+   "answer_lang": "ar",
+   "answer_text": "نعم، ويمكنها المجيء أيضًا. العلاج الطوعي يعني التخطيط معًا. إذا كان الخطر حادًا وأردت المغادرة، قد ينطبق قانون العلاج النفسي القسري، لكن الهدف هو الطوعية.",
+   "end": 415.81
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 417.31,
+   "orig_lang": "ar",
+   "orig_text": "هل أترك الأقراص في المنزل؟ هل تستطيع أختي أخذها؟",
+   "answer_start": 427.45,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag lämna tabletterna hemma? Kan systern hämta dem?",
+   "end": 433.69
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 435.19,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vi gör en säkerhetsplan: systern tar hand om tabletterna, du får krisnummer och vi bokar tät uppföljning. Här på akuten stannar personal hos dig och du får inte lämna ensam.",
+   "answer_start": 459.55,
+   "answer_lang": "ar",
+   "answer_text": "نعم، سنضع خطة أمان: أختك تحفظ الأقراص، وتحصل على أرقام الأزمات، ونرتب متابعة قريبة. هنا في الطوارئ يبقى الموظفون معك ولا يمكنك المغادرة وحدك.",
+   "end": 475.34
+  }
+ ],
+ "duration": 477.6
+}

@@ -1,0 +1,321 @@
+{
+ "title": "呼吸专科：哮喘 (Lungmottagning – astma)",
+ "lang": "ar",
+ "stem": "tolk-med-andning-01-astma",
+ "priority": 48,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Välkommen till lungmottagningen. Du har astma sedan barndomen; hur ofta har du symtom och nattliga uppvaknanden nu?",
+   "ar": "أهلًا بك في عيادة الجهاز التنفسي. لديك ربو منذ الطفولة؛ كم تكرار الأعراض والاستيقاظ الليلي الآن؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag hostar nästan varje natt och använder Ventoline fyra till fem gånger i veckan. Pollen och kall luft förvärrar det.",
+   "ar": "أسعل كل ليلة تقريبًا وأستخدم الفنتولين أربع إلى خمس مرات أسبوعيًا. حبوب اللقاح والهواء البارد يزيدانه سوءًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Spirometrin visar FEV1 68 procent av förväntat, med 16 procents förbättring efter luftrörsvidgande. Det bekräftar reversibel obstruktion.",
+   "ar": "تظهر وظائف الرئة أن الحجم الزفيري القسري في الثانية ثمانية وستون بالمائة من المتوقع ويتحسن ستة عشر بالمائة بعد موسع القصبات. هذا يؤكد انسداد مجرى هواء قابلًا للعكس."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tar Symbicort en inhalation morgon och kväll, men ibland glömmer jag kvällsdosen.",
+   "ar": "أستنشق السيمبيكورت مرة صباحًا ومساءً، لكن أنسى جرعة المساء أحيانًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kontrollera inhalationstekniken: andas ut, slut tätt om munstycket och andas in kraftigt. Skölj munnen efteråt för att undvika svamp.",
+   "ar": "لنتحقق من تقنية الاستنشاق: ازفر أولًا، وأحكم الشفتين على القطعة الفموية، واستنشق بقوة. بعدها تمضمض للوقاية من عدوى فطرية."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är det farligt att behöva akutinhalatorn så ofta?",
+   "ar": "هل الحاجة إلى جهاز الإسعاف بهذا التكرار خطيرة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, mer än två gånger i veckan tyder på otillräcklig kontroll. Vi ökar Symbicort till två inhalationer två gånger dagligen i tre månader.",
+   "ar": "نعم، أكثر من مرتين أسبوعيًا يعني ضبطًا سيئًا. سنرفع السيمبيكورت إلى بختين مرتين يوميًا لثلاثة أشهر."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag fick prednisolon 30 milligram i fem dagar på akuten förra månaden. Kan jag få en egen plan?",
+   "ar": "الشهر الماضي أعطتني الطوارئ بريدنيزولون ثلاثين مليغرامًا لخمسة أيام. هل يمكنني الحصول على خطة عمل خاصة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, en skriftlig astmaplan med grön, gul och röd zon utifrån PEF. Din bästa PEF är 420 liter per minut.",
+   "ar": "نعم، خطة ربو مكتوبة بمناطق خضراء وصفراء وحمراء حسب ذروة تدفق الزفير. أفضل قيمة لديك أربعمائة وعشرون لترًا في الدقيقة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag söka akut i stället för att vänta hemma?",
+   "ar": "متى أذهب إلى الطوارئ بدل الانتظار في المنزل؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om PEF är under 250, om du inte kan tala hela meningar eller om akutmedicinen inte hjälper inom tjugo minuter, ring 112.",
+   "ar": "إذا كانت ذروة التدفق تحت مائتين وخمسين، أو لم تستطع الكلام بجمل كاملة، أو لم ينفع دواء الإسعاف خلال عشرين دقيقة، اتصل برقم واحد واحد اثنين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har också hösnuva och eksem. Spelar allergin roll?",
+   "ar": "لدي أيضًا حمى قش وإكزيما. هل للحساسية تأثير؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blodprovet visar förhöjda eosinofiler, 0,45, och allergi mot björk och katt. Nasal steroid och antihistamin kan förbättra kontrollen.",
+   "ar": "تحاليل الدم تظهر ارتفاع الخلايا الحمضية إلى صفر فاصلة خمسة وأربعين وحساسية للبتولا والقطط. كورتيزون الأنف ومضاد الهيستامين قد يحسنان الضبط."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag träna löpning, eller skadar det lungorna?",
+   "ar": "هل يمكنني الجري للرياضة، هل يضر الرئتين؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Träning rekommenderas. Ta en inhalation 15 minuter före vid behov, värm upp långsamt och undvik hård träning vid infektion.",
+   "ar": "الرياضة موصى بها. عند الحاجة استنشق مرة قبل خمس عشرة دقيقة، وأحمِ ببطء، وتجنب الجهد الشديد أثناء العدوى."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag influensa- och pneumokockvaccin?",
+   "ar": "هل أحتاج إلى لقاح الإنفلونزا والمكورات الرئوية؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, influensavaccin varje höst och pneumokockvaccin enligt schema. Vi ses om sex veckor med symtomdagbok och PEF-mätningar.",
+   "ar": "نعم، لقاح إنفلونزا كل خريف ولقاح مكورات رئوية وفق البرنامج. مراجعة بعد ستة أسابيع مع مذكرة أعراض وسجل ذروة التدفق."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då ställer jag larm för kvällsdosen och skriver upp varje Ventoline-dos.",
+   "ar": "سأضبط منبهًا لجرعة المساء وأسجل كل استخدام للفنتولين إذن."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till lungmottagningen. Du har astma sedan barndomen; hur ofta har du symtom och nattliga uppvaknanden nu?",
+   "answer_start": 17.97,
+   "answer_lang": "ar",
+   "answer_text": "أهلًا بك في عيادة الجهاز التنفسي. لديك ربو منذ الطفولة؛ كم تكرار الأعراض والاستيقاظ الليلي الآن؟",
+   "end": 27.52
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 29.02,
+   "orig_lang": "ar",
+   "orig_text": "أسعل كل ليلة تقريبًا وأستخدم الفنتولين أربع إلى خمس مرات أسبوعيًا. حبوب اللقاح والهواء البارد يزيدانه سوءًا.",
+   "answer_start": 47.16,
+   "answer_lang": "sv",
+   "answer_text": "Jag hostar nästan varje natt och använder Ventoline fyra till fem gånger i veckan. Pollen och kall luft förvärrar det.",
+   "end": 56.69
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 58.19,
+   "orig_lang": "sv",
+   "orig_text": "Spirometrin visar FEV1 68 procent av förväntat, med 16 procents förbättring efter luftrörsvidgande. Det bekräftar reversibel obstruktion.",
+   "answer_start": 81.61,
+   "answer_lang": "ar",
+   "answer_text": "تظهر وظائف الرئة أن الحجم الزفيري القسري في الثانية ثمانية وستون بالمائة من المتوقع ويتحسن ستة عشر بالمائة بعد موسع القصبات. هذا يؤكد انسداد مجرى هواء قابلًا للعكس.",
+   "end": 97.54
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 99.04,
+   "orig_lang": "ar",
+   "orig_text": "أستنشق السيمبيكورت مرة صباحًا ومساءً، لكن أنسى جرعة المساء أحيانًا.",
+   "answer_start": 110.49,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar Symbicort en inhalation morgon och kväll, men ibland glömmer jag kvällsdosen.",
+   "end": 117.27
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 118.77,
+   "orig_lang": "sv",
+   "orig_text": "Kontrollera inhalationstekniken: andas ut, slut tätt om munstycket och andas in kraftigt. Skölj munnen efteråt för att undvika svamp.",
+   "answer_start": 140.39,
+   "answer_lang": "ar",
+   "answer_text": "لنتحقق من تقنية الاستنشاق: ازفر أولًا، وأحكم الشفتين على القطعة الفموية، واستنشق بقوة. بعدها تمضمض للوقاية من عدوى فطرية.",
+   "end": 153.83
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 155.33,
+   "orig_lang": "ar",
+   "orig_text": "هل الحاجة إلى جهاز الإسعاف بهذا التكرار خطيرة؟",
+   "answer_start": 163.6,
+   "answer_lang": "sv",
+   "answer_text": "Är det farligt att behöva akutinhalatorn så ofta?",
+   "end": 168.06
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 169.56,
+   "orig_lang": "sv",
+   "orig_text": "Ja, mer än två gånger i veckan tyder på otillräcklig kontroll. Vi ökar Symbicort till två inhalationer två gånger dagligen i tre månader.",
+   "answer_start": 190.65,
+   "answer_lang": "ar",
+   "answer_text": "نعم، أكثر من مرتين أسبوعيًا يعني ضبطًا سيئًا. سنرفع السيمبيكورت إلى بختين مرتين يوميًا لثلاثة أشهر.",
+   "end": 201.28
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 202.78,
+   "orig_lang": "ar",
+   "orig_text": "الشهر الماضي أعطتني الطوارئ بريدنيزولون ثلاثين مليغرامًا لخمسة أيام. هل يمكنني الحصول على خطة عمل خاصة؟",
+   "answer_start": 219.33,
+   "answer_lang": "sv",
+   "answer_text": "Jag fick prednisolon 30 milligram i fem dagar på akuten förra månaden. Kan jag få en egen plan?",
+   "end": 228.33
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 229.83,
+   "orig_lang": "sv",
+   "orig_text": "Ja, en skriftlig astmaplan med grön, gul och röd zon utifrån PEF. Din bästa PEF är 420 liter per minut.",
+   "answer_start": 251.42,
+   "answer_lang": "ar",
+   "answer_text": "نعم، خطة ربو مكتوبة بمناطق خضراء وصفراء وحمراء حسب ذروة تدفق الزفير. أفضل قيمة لديك أربعمائة وعشرون لترًا في الدقيقة.",
+   "end": 264.34
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 265.84,
+   "orig_lang": "ar",
+   "orig_text": "متى أذهب إلى الطوارئ بدل الانتظار في المنزل؟",
+   "answer_start": 273.26,
+   "answer_lang": "sv",
+   "answer_text": "När ska jag söka akut i stället för att vänta hemma?",
+   "end": 277.54
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 279.04,
+   "orig_lang": "sv",
+   "orig_text": "Om PEF är under 250, om du inte kan tala hela meningar eller om akutmedicinen inte hjälper inom tjugo minuter, ring 112.",
+   "answer_start": 298.86,
+   "answer_lang": "ar",
+   "answer_text": "إذا كانت ذروة التدفق تحت مائتين وخمسين، أو لم تستطع الكلام بجمل كاملة، أو لم ينفع دواء الإسعاف خلال عشرين دقيقة، اتصل برقم واحد واحد اثنين.",
+   "end": 312.52
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 314.02,
+   "orig_lang": "ar",
+   "orig_text": "لدي أيضًا حمى قش وإكزيما. هل للحساسية تأثير؟",
+   "answer_start": 324.39,
+   "answer_lang": "sv",
+   "answer_text": "Jag har också hösnuva och eksem. Spelar allergin roll?",
+   "end": 330.99
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 332.49,
+   "orig_lang": "sv",
+   "orig_text": "Blodprovet visar förhöjda eosinofiler, 0,45, och allergi mot björk och katt. Nasal steroid och antihistamin kan förbättra kontrollen.",
+   "answer_start": 355.54,
+   "answer_lang": "ar",
+   "answer_text": "تحاليل الدم تظهر ارتفاع الخلايا الحمضية إلى صفر فاصلة خمسة وأربعين وحساسية للبتولا والقطط. كورتيزون الأنف ومضاد الهيستامين قد يحسنان الضبط.",
+   "end": 368.98
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 370.48,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني الجري للرياضة، هل يضر الرئتين؟",
+   "answer_start": 378.56,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag träna löpning, eller skadar det lungorna?",
+   "end": 383.06
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 384.56,
+   "orig_lang": "sv",
+   "orig_text": "Träning rekommenderas. Ta en inhalation 15 minuter före vid behov, värm upp långsamt och undvik hård träning vid infektion.",
+   "answer_start": 404.4,
+   "answer_lang": "ar",
+   "answer_text": "الرياضة موصى بها. عند الحاجة استنشق مرة قبل خمس عشرة دقيقة، وأحمِ ببطء، وتجنب الجهد الشديد أثناء العدوى.",
+   "end": 415.75
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 417.25,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج إلى لقاح الإنفلونزا والمكورات الرئوية؟",
+   "answer_start": 425.56,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag influensa- och pneumokockvaccin?",
+   "end": 429.8
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 431.3,
+   "orig_lang": "sv",
+   "orig_text": "Ja, influensavaccin varje höst och pneumokockvaccin enligt schema. Vi ses om sex veckor med symtomdagbok och PEF-mätningar.",
+   "answer_start": 452.56,
+   "answer_lang": "ar",
+   "answer_text": "نعم، لقاح إنفلونزا كل خريف ولقاح مكورات رئوية وفق البرنامج. مراجعة بعد ستة أسابيع مع مذكرة أعراض وسجل ذروة التدفق.",
+   "end": 465.83
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 467.33,
+   "orig_lang": "ar",
+   "orig_text": "سأضبط منبهًا لجرعة المساء وأسجل كل استخدام للفنتولين إذن.",
+   "answer_start": 477.42,
+   "answer_lang": "sv",
+   "answer_text": "Då ställer jag larm för kvällsdosen och skriver upp varje Ventoline-dos.",
+   "end": 483.21
+  }
+ ],
+ "duration": 485.52
+}

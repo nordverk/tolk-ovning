@@ -1,0 +1,304 @@
+{
+ "title": "急诊：出血、黑便与呕血 (Akuten – blödning, melena och hematemes)",
+ "lang": "ar",
+ "stem": "tolk-med-akuten-10-blodning",
+ "priority": 40,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du kom in för att du kräktes blod. Hur mycket och hur såg det ut?",
+   "ar": "مرحبًا، أُحضرت بسبب قيء دموي. كم الكمية؟ كيف يبدو؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ungefär tre deciliter, mörkrött med klumpar, som kaffesump. Sedan blev jag yr och kallsvettig.",
+   "ar": "حوالي ثلاثمائة مليلتر، أحمر غامق مع كتل، كرواسب القهوة. ثم شعرت بالدوخة وعرق بارد."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har avföringen varit svart och tjärliknande? Har du ont i magen?",
+   "ar": "هل البراز أسود كالقطران؟ هل لديك ألم بطن؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, svart avföring i två dagar. Det värker högt upp i magen, särskilt på natten.",
+   "ar": "نعم، براز أسود منذ يومين. ألم أعلى البطن خاصة ليلًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blodtrycket är hundra över sextiofem och pulsen hundratolv när du ligger. Vi sätter två grova infarter och tar blodprover inklusive blodgrupp och bastest.",
+   "ar": "ضغط الدم مستلقيًا مائة على خمسة وستين والنبض مائة واثنا عشر. سنفتح خطين وريديين واسعين ونأخذ تحاليل دم تشمل فصيلة الدم والمطابقة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tar jag mediciner som kan orsaka det här? Jag äter ibuprofen mot ryggvärk varje dag.",
+   "ar": "هل يمكن أن يكون دوائي سبب هذا؟ أتناول الإيبوبروفين يوميًا لألم الظهر."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, antiinflammatoriska läkemedel som ibuprofen ökar risken för magsår och blödning kraftigt. Tar du blodförtunnande eller kortison också?",
+   "ar": "نعم، مضادات الالتهاب مثل الإيبوبروفين تزيد كثيرًا خطر نزف قرحة المعدة. هل تتناول مضادات تخثر أو كورتيزون أيضًا؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tar acetylsalicylsyra sjuttiofem milligram efter en hjärtinfarkt för tre år sedan.",
+   "ar": "أتناول الأسبرين خمسة وسبعين مليغرامًا بعد احتشاء عضلة القلب قبل ثلاث سنوات."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hemoglobinet är nittioåtta, lågt. Vi ger blodtransfusion om det sjunker ytterligare eller du blir instabil, och hög dos syrahämmande läkemedel i dropp.",
+   "ar": "الهيموغلوبين ثمانية وتسعون، منخفض. إذا انخفض أكثر أو أصبحت غير مستقر، سننقل دمًا ونعطي وريديًا جرعة كبيرة من مثبط الحمض."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver ni titta ner i magen med kamera?",
+   "ar": "هل تحتاجون إلى النظر داخل المعدة بكاميرا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, gastroskopi inom tjugofyra timmar, snabbare om blödningen fortsätter. Då kan vi stoppa blödningen med clips eller injektion.",
+   "ar": "نعم، منظار معدة خلال أربعٍ وعشرين ساعة، وأسرع إذا استمر النزف. عندها يمكن إيقافه بمشابك أو حقن."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag dricker alkohol nästan varje dag, kanske fyra öl. Spelar det roll?",
+   "ar": "أشرب الكحول كل يوم تقريبًا، حوالي أربع كؤوس بيرة. هل يؤثر ذلك؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det kan ge åderbråck i matstrupen, varicer, som blöder kraftigt. Därför frågar vi och undersöker levern med prover och ultraljud.",
+   "ar": "قد يسبب دوالي المريء ونزفًا كبيرًا. لذلك نسأل ونفحص الكبد بالتحاليل والموجات فوق الصوتية."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer om blödningen inte går att stoppa?",
+   "ar": "ماذا إذا لم يتوقف النزف؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då kan röntgenläkaren stänga kärlet via kateter eller kirurgen operera. Men de flesta blödningar stoppas vid gastroskopin.",
+   "ar": "يمكن لطبيب الأشعة إغلاق الوعاء بقسطرة، أو عملية جراحية. لكن معظم النزف يتوقف أثناء منظار المعدة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag sluta med ibuprofen för gott?",
+   "ar": "هل أوقف الإيبوبروفين نهائيًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, undvik det och diskutera alternativ för ryggen. Acetylsalicylsyran pausar vi tillfälligt i samråd med kardiologen.",
+   "ar": "نعم، تجنبه وناقش بدائل ألم الظهر. الأسبرين يوقف مؤقتًا بالتشاور مع طبيب القلب."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du kom in för att du kräktes blod. Hur mycket och hur såg det ut?",
+   "answer_start": 12.92,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا، أُحضرت بسبب قيء دموي. كم الكمية؟ كيف يبدو؟",
+   "end": 20.86
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 22.36,
+   "orig_lang": "ar",
+   "orig_text": "حوالي ثلاثمائة مليلتر، أحمر غامق مع كتل، كرواسب القهوة. ثم شعرت بالدوخة وعرق بارد.",
+   "answer_start": 38.77,
+   "answer_lang": "sv",
+   "answer_text": "Ungefär tre deciliter, mörkrött med klumpar, som kaffesump. Sedan blev jag yr och kallsvettig.",
+   "end": 48.57
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 50.07,
+   "orig_lang": "sv",
+   "orig_text": "Har avföringen varit svart och tjärliknande? Har du ont i magen?",
+   "answer_start": 63.13,
+   "answer_lang": "ar",
+   "answer_text": "هل البراز أسود كالقطران؟ هل لديك ألم بطن؟",
+   "end": 68.53
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 70.03,
+   "orig_lang": "ar",
+   "orig_text": "نعم، براز أسود منذ يومين. ألم أعلى البطن خاصة ليلًا.",
+   "answer_start": 82.23,
+   "answer_lang": "sv",
+   "answer_text": "Ja, svart avföring i två dagar. Det värker högt upp i magen, särskilt på natten.",
+   "end": 90.78
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 92.28,
+   "orig_lang": "sv",
+   "orig_text": "Blodtrycket är hundra över sextiofem och pulsen hundratolv när du ligger. Vi sätter två grova infarter och tar blodprover inklusive blodgrupp och bastest.",
+   "answer_start": 115.17,
+   "answer_lang": "ar",
+   "answer_text": "ضغط الدم مستلقيًا مائة على خمسة وستين والنبض مائة واثنا عشر. سنفتح خطين وريديين واسعين ونأخذ تحاليل دم تشمل فصيلة الدم والمطابقة.",
+   "end": 129.05
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 130.55,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكن أن يكون دوائي سبب هذا؟ أتناول الإيبوبروفين يوميًا لألم الظهر.",
+   "answer_start": 143.5,
+   "answer_lang": "sv",
+   "answer_text": "Tar jag mediciner som kan orsaka det här? Jag äter ibuprofen mot ryggvärk varje dag.",
+   "end": 151.36
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 152.86,
+   "orig_lang": "sv",
+   "orig_text": "Ja, antiinflammatoriska läkemedel som ibuprofen ökar risken för magsår och blödning kraftigt. Tar du blodförtunnande eller kortison också?",
+   "answer_start": 175.46,
+   "answer_lang": "ar",
+   "answer_text": "نعم، مضادات الالتهاب مثل الإيبوبروفين تزيد كثيرًا خطر نزف قرحة المعدة. هل تتناول مضادات تخثر أو كورتيزون أيضًا؟",
+   "end": 187.22
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 188.72,
+   "orig_lang": "ar",
+   "orig_text": "أتناول الأسبرين خمسة وسبعين مليغرامًا بعد احتشاء عضلة القلب قبل ثلاث سنوات.",
+   "answer_start": 200.82,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar acetylsalicylsyra sjuttiofem milligram efter en hjärtinfarkt för tre år sedan.",
+   "end": 207.62
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 209.12,
+   "orig_lang": "sv",
+   "orig_text": "Hemoglobinet är nittioåtta, lågt. Vi ger blodtransfusion om det sjunker ytterligare eller du blir instabil, och hög dos syrahämmande läkemedel i dropp.",
+   "answer_start": 231.61,
+   "answer_lang": "ar",
+   "answer_text": "الهيموغلوبين ثمانية وتسعون، منخفض. إذا انخفض أكثر أو أصبحت غير مستقر، سننقل دمًا ونعطي وريديًا جرعة كبيرة من مثبط الحمض.",
+   "end": 244.83
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 246.33,
+   "orig_lang": "ar",
+   "orig_text": "هل تحتاجون إلى النظر داخل المعدة بكاميرا؟",
+   "answer_start": 253.75,
+   "answer_lang": "sv",
+   "answer_text": "Behöver ni titta ner i magen med kamera?",
+   "end": 257.7
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 259.2,
+   "orig_lang": "sv",
+   "orig_text": "Ja, gastroskopi inom tjugofyra timmar, snabbare om blödningen fortsätter. Då kan vi stoppa blödningen med clips eller injektion.",
+   "answer_start": 279.99,
+   "answer_lang": "ar",
+   "answer_text": "نعم، منظار معدة خلال أربعٍ وعشرين ساعة، وأسرع إذا استمر النزف. عندها يمكن إيقافه بمشابك أو حقن.",
+   "end": 290.98
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 292.48,
+   "orig_lang": "ar",
+   "orig_text": "أشرب الكحول كل يوم تقريبًا، حوالي أربع كؤوس بيرة. هل يؤثر ذلك؟",
+   "answer_start": 305.75,
+   "answer_lang": "sv",
+   "answer_text": "Jag dricker alkohol nästan varje dag, kanske fyra öl. Spelar det roll?",
+   "end": 313.02
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 314.52,
+   "orig_lang": "sv",
+   "orig_text": "Det kan ge åderbråck i matstrupen, varicer, som blöder kraftigt. Därför frågar vi och undersöker levern med prover och ultraljud.",
+   "answer_start": 335.2,
+   "answer_lang": "ar",
+   "answer_text": "قد يسبب دوالي المريء ونزفًا كبيرًا. لذلك نسأل ونفحص الكبد بالتحاليل والموجات فوق الصوتية.",
+   "end": 344.61
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 346.11,
+   "orig_lang": "ar",
+   "orig_text": "ماذا إذا لم يتوقف النزف؟",
+   "answer_start": 352.37,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om blödningen inte går att stoppa?",
+   "end": 356.5
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 358.0,
+   "orig_lang": "sv",
+   "orig_text": "Då kan röntgenläkaren stänga kärlet via kateter eller kirurgen operera. Men de flesta blödningar stoppas vid gastroskopin.",
+   "answer_start": 377.11,
+   "answer_lang": "ar",
+   "answer_text": "يمكن لطبيب الأشعة إغلاق الوعاء بقسطرة، أو عملية جراحية. لكن معظم النزف يتوقف أثناء منظار المعدة.",
+   "end": 387.91
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 389.41,
+   "orig_lang": "ar",
+   "orig_text": "هل أوقف الإيبوبروفين نهائيًا؟",
+   "answer_start": 395.65,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag sluta med ibuprofen för gott?",
+   "end": 399.56
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 401.06,
+   "orig_lang": "sv",
+   "orig_text": "Ja, undvik det och diskutera alternativ för ryggen. Acetylsalicylsyran pausar vi tillfälligt i samråd med kardiologen.",
+   "answer_start": 420.41,
+   "answer_lang": "ar",
+   "answer_text": "نعم، تجنبه وناقش بدائل ألم الظهر. الأسبرين يوقف مؤقتًا بالتشاور مع طبيب القلب.",
+   "end": 429.36
+  }
+ ],
+ "duration": 431.63
+}

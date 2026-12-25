@@ -1,0 +1,304 @@
+{
+ "title": "老年医学：多病共存与多重用药 (Geriatrik – multisjukdom och polyfarmaci)",
+ "lang": "ar",
+ "stem": "tolk-med-geriatrik-01-multisjukdom",
+ "priority": 94,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Välkommen till geriatriska mottagningen. Vi ska göra en läkemedelsgenomgång eftersom du tar elva olika läkemedel.",
+   "ar": "أهلًا بك في عيادة طب الشيخوخة. تتناول أحد عشر دواءً مختلفًا فسنراجع الأدوية."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är åttiofyra år och har hjärtsvikt, diabetes typ två, högt blodtryck och förmaksflimmer. Ibland blir jag yr när jag reser mig.",
+   "ar": "عمري أربعة وثمانون ولدي قصور قلب وسكري نوع ثانٍ وارتفاع ضغط ورجفان أذيني. أحيانًا أشعر بالدوخة عند النهوض."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Yrseln kan bero på blodtrycksfall när du står upp, så kallad ortostatism. Blodtrycket var hundrafyrtioåtta över åttiotvå liggande och hundratjugotvå över sjuttio stående.",
+   "ar": "الدوخة قد تكون انخفاض ضغط عند الوقوف أي انخفاض ضغط انتصابي. ضغطك مستلقيًا مائة وثمانية وأربعون على اثنين وثمانين وواقفًا مائة واثنان وعشرون على سبعين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har också gått ner fyra kilo på tre månader fastän jag inte försöker banta. Aptiten är dålig.",
+   "ar": "فقدت أربعة كيلوغرامات في ثلاثة أشهر رغم أنني لا أنقص الوزن. شهيتي سيئة أيضًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ofrivillig viktnedgång måste utredas. Ditt HbA1c är femtioåtta och njurfunktionen, eGFR, är trettioåtta, så vissa doser behöver anpassas.",
+   "ar": "نقص وزن غير مقصود يجب بحث سببه. هيموغلوبينك السكري ثمانية وخمسون ومعدل ترشيح الكلى ثمانية وثلاثون فبعض جرعات الأدوية تحتاج تعديلًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tar ibuprofen nästan varje dag mot knäsmärtan. Är det farligt med mina andra mediciner?",
+   "ar": "أتناول الإيبوبروفين كل يوم تقريبًا لألم الركبة. هل هو خطير مع أدويتي الأخرى؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, NSAID som ibuprofen kan försämra hjärtsvikt och njurar och öka blödningsrisken tillsammans med apixaban. Vi sätter ut det och provar paracetamol och sjukgymnastik i stället.",
+   "ar": "نعم مضادات الالتهاب غير الستيرويدية مثل الإيبوبروفين قد تزيد قصور القلب وضرر الكلى سوءًا ومع الأبيكسابان تزيد خطر النزف. سنوقفه ونستخدم الباراسيتامول والعلاج الطبيعي بدلًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag glömmer ibland morgondosen och tar ibland dubbelt på kvällen för säkerhets skull.",
+   "ar": "أحيانًا أنسى جرعة الصباح وأحيانًا آخذ جرعة مضاعفة مساءً احتياطًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Att ta dubbel dos är riskabelt, särskilt med blodförtunnande och hjärtmediciner. Jag föreslår dosdispensering i påsar, ApoDos, så att varje tillfälle är förpackat.",
+   "ar": "جرعة مضاعفة خطيرة خاصة مضاد التخثر وأدوية القلب. أقترح أكياس جرعات مقسمة من الصيدلية أدوية كل تناول معبأة مسبقًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min dotter hjälper mig med inköp, men hon arbetar heltid och kan inte komma varje dag.",
+   "ar": "ابنتي تساعدني في التسوق لكن تعمل بدوام كامل ولا تستطيع المجيء كل يوم."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då ansöker vi om hemtjänst två gånger om dagen för läkemedel och måltider, och en arbetsterapeut ser över fallriskerna hemma.",
+   "ar": "سنطلب خدمة منزلية مرتين يوميًا للمساعدة في الدواء والوجبات وأخصائية علاج وظيفي لفحص خطر السقوط في المنزل."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag känner mig också nedstämd och sover dåligt, men jag vill inte ha fler tabletter.",
+   "ar": "مزاجي منخفض أيضًا وأنـام سيئًا لكن لا أريد أقراصًا أكثر."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi gör en depressionsskattning och en minnestest i dag. Sömntabletter undviker vi hos äldre eftersom de ökar risken för fall och förvirring.",
+   "ar": "اليوم سنجري تقييم اكتئاب واختبار ذاكرة. يجب تجنب المنومات لدى كبار السن لأنها تزيد خطر السقوط والتشوش."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer om jag blir akut sämre, till exempel andfådd på natten?",
+   "ar": "ماذا إذا ساءت حالتي حادًا مثل ضيق نفس ليلًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid andnöd, bröstsmärta eller snabb viktuppgång på två kilo på tre dagar ska du ringa 1177 eller 112. Det kan vara vätska i lungorna.",
+   "ar": "عند صعوبة تنفس أو ألم صدر أو زيادة وزن سريعة كيلوغرامين في ثلاثة أيام اتصل برقم واحد واحد سبعة سبعة أو واحد واحد اثنين. قد يكون سائلًا في الرئتين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Så planen är färre mediciner, påsar från apoteket och hjälp hemma?",
+   "ar": "الخطة إذن تقليل أدوية وأكياس مقسمة من الصيدلية ومساعدة في المنزل؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Precis. Vi minskar blodtrycksmedicinen, kontrollerar prover om två veckor och träffas igen om en månad tillsammans med din dotter.",
+   "ar": "بالضبط. سنخفض جرعة دواء ضغط الدم ونعيد التحاليل بعد أسبوعين ونلتقي بعد شهر مع ابنتك."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till geriatriska mottagningen. Vi ska göra en läkemedelsgenomgång eftersom du tar elva olika läkemedel.",
+   "answer_start": 17.92,
+   "answer_lang": "ar",
+   "answer_text": "أهلًا بك في عيادة طب الشيخوخة. تتناول أحد عشر دواءً مختلفًا فسنراجع الأدوية.",
+   "end": 26.3
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 27.8,
+   "orig_lang": "ar",
+   "orig_text": "عمري أربعة وثمانون ولدي قصور قلب وسكري نوع ثانٍ وارتفاع ضغط ورجفان أذيني. أحيانًا أشعر بالدوخة عند النهوض.",
+   "answer_start": 45.94,
+   "answer_lang": "sv",
+   "answer_text": "Jag är åttiofyra år och har hjärtsvikt, diabetes typ två, högt blodtryck och förmaksflimmer. Ibland blir jag yr när jag reser mig.",
+   "end": 57.08
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 58.58,
+   "orig_lang": "sv",
+   "orig_text": "Yrseln kan bero på blodtrycksfall när du står upp, så kallad ortostatism. Blodtrycket var hundrafyrtioåtta över åttiotvå liggande och hundratjugotvå över sjuttio stående.",
+   "answer_start": 82.09,
+   "answer_lang": "ar",
+   "answer_text": "الدوخة قد تكون انخفاض ضغط عند الوقوف أي انخفاض ضغط انتصابي. ضغطك مستلقيًا مائة وثمانية وأربعون على اثنين وثمانين وواقفًا مائة واثنان وعشرون على سبعين.",
+   "end": 96.75
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 98.25,
+   "orig_lang": "ar",
+   "orig_text": "فقدت أربعة كيلوغرامات في ثلاثة أشهر رغم أنني لا أنقص الوزن. شهيتي سيئة أيضًا.",
+   "answer_start": 112.65,
+   "answer_lang": "sv",
+   "answer_text": "Jag har också gått ner fyra kilo på tre månader fastän jag inte försöker banta. Aptiten är dålig.",
+   "end": 121.08
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 122.58,
+   "orig_lang": "sv",
+   "orig_text": "Ofrivillig viktnedgång måste utredas. Ditt HbA1c är femtioåtta och njurfunktionen, eGFR, är trettioåtta, så vissa doser behöver anpassas.",
+   "answer_start": 146.64,
+   "answer_lang": "ar",
+   "answer_text": "نقص وزن غير مقصود يجب بحث سببه. هيموغلوبينك السكري ثمانية وخمسون ومعدل ترشيح الكلى ثمانية وثلاثون فبعض جرعات الأدوية تحتاج تعديلًا.",
+   "end": 160.54
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 162.04,
+   "orig_lang": "ar",
+   "orig_text": "أتناول الإيبوبروفين كل يوم تقريبًا لألم الركبة. هل هو خطير مع أدويتي الأخرى؟",
+   "answer_start": 175.31,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar ibuprofen nästan varje dag mot knäsmärtan. Är det farligt med mina andra mediciner?",
+   "end": 183.73
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 185.23,
+   "orig_lang": "sv",
+   "orig_text": "Ja, NSAID som ibuprofen kan försämra hjärtsvikt och njurar och öka blödningsrisken tillsammans med apixaban. Vi sätter ut det och provar paracetamol och sjukgymnastik i stället.",
+   "answer_start": 212.05,
+   "answer_lang": "ar",
+   "answer_text": "نعم مضادات الالتهاب غير الستيرويدية مثل الإيبوبروفين قد تزيد قصور القلب وضرر الكلى سوءًا ومع الأبيكسابان تزيد خطر النزف. سنوقفه ونستخدم الباراسيتامول والعلاج الطبيعي بدلًا.",
+   "end": 228.03
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 229.53,
+   "orig_lang": "ar",
+   "orig_text": "أحيانًا أنسى جرعة الصباح وأحيانًا آخذ جرعة مضاعفة مساءً احتياطًا.",
+   "answer_start": 240.56,
+   "answer_lang": "sv",
+   "answer_text": "Jag glömmer ibland morgondosen och tar ibland dubbelt på kvällen för säkerhets skull.",
+   "end": 246.71
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 248.21,
+   "orig_lang": "sv",
+   "orig_text": "Att ta dubbel dos är riskabelt, särskilt med blodförtunnande och hjärtmediciner. Jag föreslår dosdispensering i påsar, ApoDos, så att varje tillfälle är förpackat.",
+   "answer_start": 273.3,
+   "answer_lang": "ar",
+   "answer_text": "جرعة مضاعفة خطيرة خاصة مضاد التخثر وأدوية القلب. أقترح أكياس جرعات مقسمة من الصيدلية أدوية كل تناول معبأة مسبقًا.",
+   "end": 286.46
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 287.96,
+   "orig_lang": "ar",
+   "orig_text": "ابنتي تساعدني في التسوق لكن تعمل بدوام كامل ولا تستطيع المجيء كل يوم.",
+   "answer_start": 298.89,
+   "answer_lang": "sv",
+   "answer_text": "Min dotter hjälper mig med inköp, men hon arbetar heltid och kan inte komma varje dag.",
+   "end": 305.41
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 306.91,
+   "orig_lang": "sv",
+   "orig_text": "Då ansöker vi om hemtjänst två gånger om dagen för läkemedel och måltider, och en arbetsterapeut ser över fallriskerna hemma.",
+   "answer_start": 323.53,
+   "answer_lang": "ar",
+   "answer_text": "سنطلب خدمة منزلية مرتين يوميًا للمساعدة في الدواء والوجبات وأخصائية علاج وظيفي لفحص خطر السقوط في المنزل.",
+   "end": 334.04
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 335.54,
+   "orig_lang": "ar",
+   "orig_text": "مزاجي منخفض أيضًا وأنـام سيئًا لكن لا أريد أقراصًا أكثر.",
+   "answer_start": 344.74,
+   "answer_lang": "sv",
+   "answer_text": "Jag känner mig också nedstämd och sover dåligt, men jag vill inte ha fler tabletter.",
+   "end": 350.65
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 352.15,
+   "orig_lang": "sv",
+   "orig_text": "Vi gör en depressionsskattning och en minnestest i dag. Sömntabletter undviker vi hos äldre eftersom de ökar risken för fall och förvirring.",
+   "answer_start": 371.86,
+   "answer_lang": "ar",
+   "answer_text": "اليوم سنجري تقييم اكتئاب واختبار ذاكرة. يجب تجنب المنومات لدى كبار السن لأنها تزيد خطر السقوط والتشوش.",
+   "end": 382.59
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 384.09,
+   "orig_lang": "ar",
+   "orig_text": "ماذا إذا ساءت حالتي حادًا مثل ضيق نفس ليلًا؟",
+   "answer_start": 391.94,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag blir akut sämre, till exempel andfådd på natten?",
+   "end": 397.39
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 398.89,
+   "orig_lang": "sv",
+   "orig_text": "Vid andnöd, bröstsmärta eller snabb viktuppgång på två kilo på tre dagar ska du ringa 1177 eller 112. Det kan vara vätska i lungorna.",
+   "answer_start": 420.9,
+   "answer_lang": "ar",
+   "answer_text": "عند صعوبة تنفس أو ألم صدر أو زيادة وزن سريعة كيلوغرامين في ثلاثة أيام اتصل برقم واحد واحد سبعة سبعة أو واحد واحد اثنين. قد يكون سائلًا في الرئتين.",
+   "end": 435.13
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 436.63,
+   "orig_lang": "ar",
+   "orig_text": "الخطة إذن تقليل أدوية وأكياس مقسمة من الصيدلية ومساعدة في المنزل؟",
+   "answer_start": 447.84,
+   "answer_lang": "sv",
+   "answer_text": "Så planen är färre mediciner, påsar från apoteket och hjälp hemma?",
+   "end": 454.19
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 455.69,
+   "orig_lang": "sv",
+   "orig_text": "Precis. Vi minskar blodtrycksmedicinen, kontrollerar prover om två veckor och träffas igen om en månad tillsammans med din dotter.",
+   "answer_start": 475.08,
+   "answer_lang": "ar",
+   "answer_text": "بالضبط. سنخفض جرعة دواء ضغط الدم ونعيد التحاليل بعد أسبوعين ونلتقي بعد شهر مع ابنتك.",
+   "end": 484.75
+  }
+ ],
+ "duration": 487.02
+}

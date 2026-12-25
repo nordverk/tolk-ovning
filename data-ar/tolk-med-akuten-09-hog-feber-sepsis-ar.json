@@ -1,0 +1,304 @@
+{
+ "title": "急诊：高烧怀疑脓毒症 (Akuten – hög feber, misstänkt sepsis)",
+ "lang": "ar",
+ "stem": "tolk-med-akuten-09-hog-feber-sepsis",
+ "priority": 39,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du har hög feber och frossa. Hur hög har temperaturen varit hemma och hur länge?",
+   "ar": "مرحبًا، لديك حمى عالية وقشعريرة. كم كانت الحرارة في المنزل ومنذ متى؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Trettionio komma åtta sedan i går kväll. Jag skakar så tänderna skallrar och känner mig väldigt sjuk.",
+   "ar": "منذ الليلة الماضية تسعٌ وثلاثون درجة وثمانية أعشار. أرتجف حتى تصطك أسناني وأشعر بمرض شديد."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du hosta, ont när du kissar, magsmärta, sår eller stel nacke och huvudvärk?",
+   "ar": "هل لديك سعال أو ألم عند التبول أو ألم بطن أو جرح أو تيبس رقبة وصداع؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det svider när jag kissar och det värker i ryggen på höger sida. Urinen luktar starkt.",
+   "ar": "حرقة عند التبول وألم في الظهر الأيمن. رائحة البول قوية جدًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Temperaturen här är trettionio komma fem, blodtrycket nittiofem över sextio, pulsen hundraarton och andningsfrekvensen tjugofyra. Det oroar mig för sepsis.",
+   "ar": "هنا الحرارة تسعٌ وثلاثون درجة ونصف، وضغط الدم خمسة وتسعون على ستين، والنبض مائة وثمانية عشر، ومعدل التنفس أربعة وعشرون. أنا قلق من الإنتان."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad är sepsis? Är det blodförgiftning?",
+   "ar": "ما الإنتان؟ هل هو تسمم الدم؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, det är när infektionen påverkar hela kroppen och blodtrycket sjunker. Vi tar blododlingar och urinodling, laktat och ger antibiotika inom en timme.",
+   "ar": "نعم، العدوى تؤثر في الجسم كله وينخفض ضغط الدم. سنأخذ مزرعة دم ومزرعة بول ونفحص اللاكتات ونعطي مضادًا حيويًا خلال ساعة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är allergisk mot penicillin, jag fick andnöd en gång.",
+   "ar": "لدي حساسية من البنسلين، ومرة حدثت لي صعوبة تنفس."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Viktigt att veta, då väljer vi ett annat antibiotikum och övervakar dig noga. Har du diabetes eller nedsatt immunförsvar?",
+   "ar": "هذا مهم، سنختار مضادًا حيويًا آخر ونراقب عن قرب. هل لديك سكري أو ضعف مناعة؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Diabetes typ två. Jag tar metformin och insulin vid behov.",
+   "ar": "سكري من النوع الثاني. أتناول الميتفورمين وأحقن الإنسولين عند الحاجة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Laktat är tre komma två, vilket visar att vävnaderna får för lite syre. Du får en liter dropp snabbt och syrgas.",
+   "ar": "اللاكتات ثلاثة واثنان من عشرة، ما يعني أن الأنسجة ينقصها الأكسجين. ستحصل على لتر سوائل بسرعة وأكسجين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kommer jag att behöva intensivvård?",
+   "ar": "هل أحتاج إلى العناية المركزة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi bedömer efter vätska och antibiotika. Om blodtrycket inte stiger eller du blir förvirrad kopplar vi in intensivvården tidigt.",
+   "ar": "نقيم بعد السوائل والمضاد الحيوي. إذا لم يرتفع الضغط أو أصبحت مشوشًا، نتواصل مبكرًا مع العناية المركزة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag känner mig yr när jag sitter upp och kissar nästan ingenting.",
+   "ar": "أشعر بالدوخة عند الجلوس ولم أتبول تقريبًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Lite urin kan tyda på att njurarna påverkas. Vi sätter urinkateter för att mäta timurin och följer blodprover tätt.",
+   "ar": "قلة البول قد تشير إلى تأثر الكليتين. سنضع قسطرة بولية لقياس البول كل ساعة ونعيد تحاليل الدم عن قرب."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är det njurbäckeninflammation då?",
+   "ar": "هل هو التهاب حويضة وكلية؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Troligen, alltså infektion som gått från urinblåsan upp till njuren och vidare till blodet. Ultraljud av njurarna görs för att utesluta stopp i urinvägarna.",
+   "ar": "على الأرجح صعدت العدوى من المثانة إلى الكلية ثم إلى الدم. سنجري موجات فوق صوتية للكليتين لاستبعاد انسداد مجرى البول."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du har hög feber och frossa. Hur hög har temperaturen varit hemma och hur länge?",
+   "answer_start": 14.98,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا، لديك حمى عالية وقشعريرة. كم كانت الحرارة في المنزل ومنذ متى؟",
+   "end": 22.87
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 24.37,
+   "orig_lang": "ar",
+   "orig_text": "منذ الليلة الماضية تسعٌ وثلاثون درجة وثمانية أعشار. أرتجف حتى تصطك أسناني وأشعر بمرض شديد.",
+   "answer_start": 40.55,
+   "answer_lang": "sv",
+   "answer_text": "Trettionio komma åtta sedan i går kväll. Jag skakar så tänderna skallrar och känner mig väldigt sjuk.",
+   "end": 49.24
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 50.74,
+   "orig_lang": "sv",
+   "orig_text": "Har du hosta, ont när du kissar, magsmärta, sår eller stel nacke och huvudvärk?",
+   "answer_start": 64.28,
+   "answer_lang": "ar",
+   "answer_text": "هل لديك سعال أو ألم عند التبول أو ألم بطن أو جرح أو تيبس رقبة وصداع؟",
+   "end": 71.72
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 73.22,
+   "orig_lang": "ar",
+   "orig_text": "حرقة عند التبول وألم في الظهر الأيمن. رائحة البول قوية جدًا.",
+   "answer_start": 85.7,
+   "answer_lang": "sv",
+   "answer_text": "Det svider när jag kissar och det värker i ryggen på höger sida. Urinen luktar starkt.",
+   "end": 93.57
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 95.07,
+   "orig_lang": "sv",
+   "orig_text": "Temperaturen här är trettionio komma fem, blodtrycket nittiofem över sextio, pulsen hundraarton och andningsfrekvensen tjugofyra. Det oroar mig för sepsis.",
+   "answer_start": 118.12,
+   "answer_lang": "ar",
+   "answer_text": "هنا الحرارة تسعٌ وثلاثون درجة ونصف، وضغط الدم خمسة وتسعون على ستين، والنبض مائة وثمانية عشر، ومعدل التنفس أربعة وعشرون. أنا قلق من الإنتان.",
+   "end": 133.94
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 135.44,
+   "orig_lang": "ar",
+   "orig_text": "ما الإنتان؟ هل هو تسمم الدم؟",
+   "answer_start": 143.43,
+   "answer_lang": "sv",
+   "answer_text": "Vad är sepsis? Är det blodförgiftning?",
+   "end": 148.47
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 149.97,
+   "orig_lang": "sv",
+   "orig_text": "Ja, det är när infektionen påverkar hela kroppen och blodtrycket sjunker. Vi tar blododlingar och urinodling, laktat och ger antibiotika inom en timme.",
+   "answer_start": 172.97,
+   "answer_lang": "ar",
+   "answer_text": "نعم، العدوى تؤثر في الجسم كله وينخفض ضغط الدم. سنأخذ مزرعة دم ومزرعة بول ونفحص اللاكتات ونعطي مضادًا حيويًا خلال ساعة.",
+   "end": 186.29
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 187.79,
+   "orig_lang": "ar",
+   "orig_text": "لدي حساسية من البنسلين، ومرة حدثت لي صعوبة تنفس.",
+   "answer_start": 198.07,
+   "answer_lang": "sv",
+   "answer_text": "Jag är allergisk mot penicillin, jag fick andnöd en gång.",
+   "end": 203.3
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 204.8,
+   "orig_lang": "sv",
+   "orig_text": "Viktigt att veta, då väljer vi ett annat antibiotikum och övervakar dig noga. Har du diabetes eller nedsatt immunförsvar?",
+   "answer_start": 224.15,
+   "answer_lang": "ar",
+   "answer_text": "هذا مهم، سنختار مضادًا حيويًا آخر ونراقب عن قرب. هل لديك سكري أو ضعف مناعة؟",
+   "end": 233.44
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 234.94,
+   "orig_lang": "ar",
+   "orig_text": "سكري من النوع الثاني. أتناول الميتفورمين وأحقن الإنسولين عند الحاجة.",
+   "answer_start": 247.7,
+   "answer_lang": "sv",
+   "answer_text": "Diabetes typ två. Jag tar metformin och insulin vid behov.",
+   "end": 254.61
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 256.11,
+   "orig_lang": "sv",
+   "orig_text": "Laktat är tre komma två, vilket visar att vävnaderna får för lite syre. Du får en liter dropp snabbt och syrgas.",
+   "answer_start": 274.62,
+   "answer_lang": "ar",
+   "answer_text": "اللاكتات ثلاثة واثنان من عشرة، ما يعني أن الأنسجة ينقصها الأكسجين. ستحصل على لتر سوائل بسرعة وأكسجين.",
+   "end": 285.59
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 287.09,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج إلى العناية المركزة؟",
+   "answer_start": 293.37,
+   "answer_lang": "sv",
+   "answer_text": "Kommer jag att behöva intensivvård?",
+   "end": 296.89
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 298.39,
+   "orig_lang": "sv",
+   "orig_text": "Vi bedömer efter vätska och antibiotika. Om blodtrycket inte stiger eller du blir förvirrad kopplar vi in intensivvården tidigt.",
+   "answer_start": 318.19,
+   "answer_lang": "ar",
+   "answer_text": "نقيم بعد السوائل والمضاد الحيوي. إذا لم يرتفع الضغط أو أصبحت مشوشًا، نتواصل مبكرًا مع العناية المركزة.",
+   "end": 329.04
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 330.54,
+   "orig_lang": "ar",
+   "orig_text": "أشعر بالدوخة عند الجلوس ولم أتبول تقريبًا.",
+   "answer_start": 338.24,
+   "answer_lang": "sv",
+   "answer_text": "Jag känner mig yr när jag sitter upp och kissar nästan ingenting.",
+   "end": 342.93
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 344.43,
+   "orig_lang": "sv",
+   "orig_text": "Lite urin kan tyda på att njurarna påverkas. Vi sätter urinkateter för att mäta timurin och följer blodprover tätt.",
+   "answer_start": 363.68,
+   "answer_lang": "ar",
+   "answer_text": "قلة البول قد تشير إلى تأثر الكليتين. سنضع قسطرة بولية لقياس البول كل ساعة ونعيد تحاليل الدم عن قرب.",
+   "end": 374.53
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 376.03,
+   "orig_lang": "ar",
+   "orig_text": "هل هو التهاب حويضة وكلية؟",
+   "answer_start": 382.15,
+   "answer_lang": "sv",
+   "answer_text": "Är det njurbäckeninflammation då?",
+   "end": 385.54
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 387.04,
+   "orig_lang": "sv",
+   "orig_text": "Troligen, alltså infektion som gått från urinblåsan upp till njuren och vidare till blodet. Ultraljud av njurarna görs för att utesluta stopp i urinvägarna.",
+   "answer_start": 410.31,
+   "answer_lang": "ar",
+   "answer_text": "على الأرجح صعدت العدوى من المثانة إلى الكلية ثم إلى الدم. سنجري موجات فوق صوتية للكليتين لاستبعاد انسداد مجرى البول.",
+   "end": 421.97
+  }
+ ],
+ "duration": 424.23
+}

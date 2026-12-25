@@ -1,0 +1,291 @@
+{
+ "title": "儿童讯问 Förhör med barn",
+ "lang": "ar",
+ "stem": "tolk-jur-polis-05-barnforhor",
+ "domain": "legal",
+ "group": "legal",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "God dag. Ärendet gäller ett förhör med ditt tolvåriga barn, som kan ha bevittnat våld hemma. Jag kommer att ställa frågor och förklara vad som händer steg för steg. Säg till om något är oklart.",
+   "ar": "مرحبًا. تتضمن هذه الحالة استجواب طفلك البالغ من العمر اثني عشر عامًا، والذي ربما يكون قد شهد العنف في المنزل. سأطرح الأسئلة وأشرح خطوة بخطوة ما سيحدث بعد ذلك. من فضلك قل لي إذا كان هناك أي شيء غير واضح."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mitt barn har varit tyst och rädd sedan förra veckan. Jag vill inte att förhöret ska göra henne ännu mer orolig.",
+   "ar": "كان طفلي صامتًا وخائفًا منذ الأسبوع الماضي. لم أكن أريد أن يزعجها الاستجواب أكثر."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kan du berätta mer detaljerat: när hände det, var befann du dig, och vilka andra personer var inblandade? Det är viktigt att skilja på vad du själv såg och vad andra har berättat.",
+   "ar": "هل يمكنك الخوض في مزيد من التفاصيل: متى حدث ذلك، وأين كنت، ومن كان متورطًا أيضًا؟ من المهم التمييز بين ما تراه بعينك وما يقوله لك الآخرون."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det var den artonde november, ungefär klockan tjugo. Jag minns det tydligt eftersom jag ringde min syster direkt efteråt. Hon kan bekräfta tidpunkten.",
+   "ar": "كانت الساعة حوالي الساعة الثامنة مساء يوم ثمانية عشر نوفمبر. أتذكر ذلك بوضوح لأنني اتصلت بأختي بعد ذلك مباشرة. يمكنها تأكيد الوقت."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Den rättsliga grunden finns främst i RB, SoL. Det betyder att vi måste pröva omständigheterna noggrant och att beslutet ska motiveras skriftligt.",
+   "ar": "الأساس القانوني هو بشكل رئيسي في RB، SoL. وهذا يعني أنه يجب علينا مراجعة الوضع بعناية ويجب أن تكون القرارات مكتوبة مع الأسباب."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång tid tar det här? Jag sover dåligt och tänker på ärendet hela tiden. Min familj frågar varje dag vad som händer.",
+   "ar": "كم من الوقت سيستغرق هذا؟ لم أستطع النوم جيدًا وفكرت في الأمر طوال اليوم. يسأل أفراد العائلة كل يوم كيف تسير الأمور."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag förstår oron. Nästa steg är att polisen går igenom underlaget, hör berörda personer och därefter fattar beslut eller lämnar ärendet vidare. Du kommer att få besked skriftligt.",
+   "ar": "أنا أفهم مخاوفك. والخطوة التالية هي قيام الشرطة بمراجعة المواد والاستماع إلى المعنيين ثم اتخاذ قرار أو تسليم القضية. سيتم إخطارك كتابيًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad kostar det för mig? Jag har hört belopp som sextiotvå tusen kronor, men jag vet inte om det gäller mig eller motparten.",
+   "ar": "كم أحتاج أن أدفع؟ سمعت أن هناك مبلغًا مثل اثنان وستون ألف كرونة، لكن لا أعرف إذا كان لي أو للطرف الآخر."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kostnaden beror på ärendets utgång och på reglerna om avgifter och ersättning. I vissa fall kan rättshjälp, försäkring eller staten stå för kostnaden. Vi kontrollerar det innan något krav skickas till dig.",
+   "ar": "وتعتمد الرسوم على نتيجة القضية والقواعد المتعلقة بالرسوم والتعويضات. في بعض الحالات، قد تغطي المساعدة القانونية أو التأمين أو الدولة التكاليف. سوف نقوم بالتحقق من أي طلب دفع قبل إرساله إليك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har tagit med barnets trygghetsperson och information om skola och hälsa. Räcker det, eller behöver ni original och översättningar också?",
+   "ar": "أحضر معلومات عن رفاق طفلي الموثوق بهم، بالإضافة إلى المعلومات المدرسية والصحية. فهل هذه كافية، أم أنك تحتاج أيضًا إلى أصول وترجمات؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är bra underlag. Lämna kopior i dag och behåll originalen tills vi ber om dem. Handlingar på andra språk ska som regel översättas, och översättningen ska vara korrekt och fullständig.",
+   "ar": "المواد جيدة. أرسل النسخة اليوم واحتفظ بالأصل حتى نطلبه. غالبًا ما تتطلب المستندات المكتوبة باللغات الأخرى ترجمة، ويجب أن تكون الترجمة دقيقة وكاملة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det här påverkar hela familjen. Barnen märker att jag är stressad, och jag har svårt att koncentrera mig på jobbet.",
+   "ar": "وهذا يؤثر على الأسرة بأكملها. لاحظ أطفالي أنني متوتر وأنني أواجه صعوبة في التركيز في العمل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "När det gäller utgången: förhöret hålls av en särskilt utbildad förhörsledare, spelas in på video och socialtjänsten kan närvara. Inget är avgjort i förväg, och bedömningen bygger på bevisningen och de uppgifter som kommer fram.",
+   "ar": "فيما يتعلق بالنتائج: يتم إجراء الاستجوابات من قبل محققين مدربين تدريباً خاصاً، ويتم تسجيلها بالفيديو، ويمكن أن تشمل موظفي الخدمات الاجتماعية. لا يوجد شيء محدد مسبقًا وتستند التقييمات إلى الأدلة والمعلومات المقدمة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag inte är nöjd med beslutet, kan jag överklaga då? Hur gör jag och hur lång tid har jag på mig?",
+   "ar": "هل يمكنني الاستئناف إذا لم أكن راضيًا عن القرار؟ كيف أفعل هذا وإلى متى؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "I de flesta fall kan beslutet överklagas inom tre veckor från den dag du fick del av det. Överklagandet ska vara skriftligt, ange vilket beslut det gäller och varför du anser att det är fel. Anvisningar följer med beslutet.",
+   "ar": "في معظم الحالات، يمكنك الاستئناف خلال ثلاثة أسابيع من تاريخ استلام القرار. يجب أن يكون الاستئناف كتابيًا، مع ذكر القرار الذي تم اتخاذه ولماذا تعتقد أنه كان خاطئًا. سيكون خطاب القرار مصحوبًا بالتعليمات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Då sammanfattar jag: jag lämnar barnets trygghetsperson och information om skola och hälsa i dag, väntar på skriftligt besked och kontaktar er om något ändras. Stämmer det?",
+   "ar": "اسمحوا لي أن ألخص: اليوم أقدم معلومات مرافقي الطفل الموثوق بهم، وكذلك الحالة المدرسية والصحية، وأنتظر الإخطار الكتابي. إذا كان هناك أي تغييرات، سأتصل بك. هل هذا صحيح؟"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "God dag. Ärendet gäller ett förhör med ditt tolvåriga barn, som kan ha bevittnat våld hemma. Jag kommer att ställa frågor och förklara vad som händer steg för steg. Säg till om något är oklart.",
+   "answer_start": 29.3,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا. تتضمن هذه الحالة استجواب طفلك البالغ من العمر اثني عشر عامًا، والذي ربما يكون قد شهد العنف في المنزل. سأطرح الأسئلة وأشرح خطوة بخطوة ما سيحدث بعد ذلك. من فضلك قل لي إذا كان هناك أي شيء غير واضح.",
+   "end": 50.47
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 51.97,
+   "orig_lang": "ar",
+   "orig_text": "كان طفلي صامتًا وخائفًا منذ الأسبوع الماضي. لم أكن أريد أن يزعجها الاستجواب أكثر.",
+   "answer_start": 65.9,
+   "answer_lang": "sv",
+   "answer_text": "Mitt barn har varit tyst och rädd sedan förra veckan. Jag vill inte att förhöret ska göra henne ännu mer orolig.",
+   "end": 74.57
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 76.07,
+   "orig_lang": "sv",
+   "orig_text": "Kan du berätta mer detaljerat: när hände det, var befann du dig, och vilka andra personer var inblandade? Det är viktigt att skilja på vad du själv såg och vad andra har berättat.",
+   "answer_start": 99.2,
+   "answer_lang": "ar",
+   "answer_text": "هل يمكنك الخوض في مزيد من التفاصيل: متى حدث ذلك، وأين كنت، ومن كان متورطًا أيضًا؟ من المهم التمييز بين ما تراه بعينك وما يقوله لك الآخرون.",
+   "end": 113.55
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 115.05,
+   "orig_lang": "ar",
+   "orig_text": "كانت الساعة حوالي الساعة الثامنة مساء يوم ثمانية عشر نوفمبر. أتذكر ذلك بوضوح لأنني اتصلت بأختي بعد ذلك مباشرة. يمكنها تأكيد الوقت.",
+   "answer_start": 138.01,
+   "answer_lang": "sv",
+   "answer_text": "Det var den artonde november, ungefär klockan tjugo. Jag minns det tydligt eftersom jag ringde min syster direkt efteråt. Hon kan bekräfta tidpunkten.",
+   "end": 151.1
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 152.6,
+   "orig_lang": "sv",
+   "orig_text": "Den rättsliga grunden finns främst i RB, SoL. Det betyder att vi måste pröva omständigheterna noggrant och att beslutet ska motiveras skriftligt.",
+   "answer_start": 173.94,
+   "answer_lang": "ar",
+   "answer_text": "الأساس القانوني هو بشكل رئيسي في RB، SoL. وهذا يعني أنه يجب علينا مراجعة الوضع بعناية ويجب أن تكون القرارات مكتوبة مع الأسباب.",
+   "end": 187.43
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 188.93,
+   "orig_lang": "ar",
+   "orig_text": "كم من الوقت سيستغرق هذا؟ لم أستطع النوم جيدًا وفكرت في الأمر طوال اليوم. يسأل أفراد العائلة كل يوم كيف تسير الأمور.",
+   "answer_start": 208.85,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid tar det här? Jag sover dåligt och tänker på ärendet hela tiden. Min familj frågar varje dag vad som händer.",
+   "end": 220.21
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 221.71,
+   "orig_lang": "sv",
+   "orig_text": "Jag förstår oron. Nästa steg är att polisen går igenom underlaget, hör berörda personer och därefter fattar beslut eller lämnar ärendet vidare. Du kommer att få besked skriftligt.",
+   "answer_start": 249.0,
+   "answer_lang": "ar",
+   "answer_text": "أنا أفهم مخاوفك. والخطوة التالية هي قيام الشرطة بمراجعة المواد والاستماع إلى المعنيين ثم اتخاذ قرار أو تسليم القضية. سيتم إخطارك كتابيًا.",
+   "end": 263.54
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 265.04,
+   "orig_lang": "ar",
+   "orig_text": "كم أحتاج أن أدفع؟ سمعت أن هناك مبلغًا مثل اثنان وستون ألف كرونة، لكن لا أعرف إذا كان لي أو للطرف الآخر.",
+   "answer_start": 282.9,
+   "answer_lang": "sv",
+   "answer_text": "Vad kostar det för mig? Jag har hört belopp som sextiotvå tusen kronor, men jag vet inte om det gäller mig eller motparten.",
+   "end": 292.07
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 293.57,
+   "orig_lang": "sv",
+   "orig_text": "Kostnaden beror på ärendets utgång och på reglerna om avgifter och ersättning. I vissa fall kan rättshjälp, försäkring eller staten stå för kostnaden. Vi kontrollerar det innan något krav skickas till dig.",
+   "answer_start": 322.84,
+   "answer_lang": "ar",
+   "answer_text": "وتعتمد الرسوم على نتيجة القضية والقواعد المتعلقة بالرسوم والتعويضات. في بعض الحالات، قد تغطي المساعدة القانونية أو التأمين أو الدولة التكاليف. سوف نقوم بالتحقق من أي طلب دفع قبل إرساله إليك.",
+   "end": 341.68
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 343.18,
+   "orig_lang": "ar",
+   "orig_text": "أحضر معلومات عن رفاق طفلي الموثوق بهم، بالإضافة إلى المعلومات المدرسية والصحية. فهل هذه كافية، أم أنك تحتاج أيضًا إلى أصول وترجمات؟",
+   "answer_start": 364.74,
+   "answer_lang": "sv",
+   "answer_text": "Jag har tagit med barnets trygghetsperson och information om skola och hälsa. Räcker det, eller behöver ni original och översättningar också?",
+   "end": 375.83
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 377.33,
+   "orig_lang": "sv",
+   "orig_text": "Det är bra underlag. Lämna kopior i dag och behåll originalen tills vi ber om dem. Handlingar på andra språk ska som regel översättas, och översättningen ska vara korrekt och fullständig.",
+   "answer_start": 404.63,
+   "answer_lang": "ar",
+   "answer_text": "المواد جيدة. أرسل النسخة اليوم واحتفظ بالأصل حتى نطلبه. غالبًا ما تتطلب المستندات المكتوبة باللغات الأخرى ترجمة، ويجب أن تكون الترجمة دقيقة وكاملة.",
+   "end": 420.13
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 421.63,
+   "orig_lang": "ar",
+   "orig_text": "وهذا يؤثر على الأسرة بأكملها. لاحظ أطفالي أنني متوتر وأنني أواجه صعوبة في التركيز في العمل.",
+   "answer_start": 436.87,
+   "answer_lang": "sv",
+   "answer_text": "Det här påverkar hela familjen. Barnen märker att jag är stressad, och jag har svårt att koncentrera mig på jobbet.",
+   "end": 445.92
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 447.42,
+   "orig_lang": "sv",
+   "orig_text": "När det gäller utgången: förhöret hålls av en särskilt utbildad förhörsledare, spelas in på video och socialtjänsten kan närvara. Inget är avgjort i förväg, och bedömningen bygger på bevisningen och de uppgifter som kommer fram.",
+   "answer_start": 476.78,
+   "answer_lang": "ar",
+   "answer_text": "فيما يتعلق بالنتائج: يتم إجراء الاستجوابات من قبل محققين مدربين تدريباً خاصاً، ويتم تسجيلها بالفيديو، ويمكن أن تشمل موظفي الخدمات الاجتماعية. لا يوجد شيء محدد مسبقًا وتستند التقييمات إلى الأدلة والمعلومات المقدمة.",
+   "end": 497.59
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 499.09,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني الاستئناف إذا لم أكن راضيًا عن القرار؟ كيف أفعل هذا وإلى متى؟",
+   "answer_start": 511.29,
+   "answer_lang": "sv",
+   "answer_text": "Om jag inte är nöjd med beslutet, kan jag överklaga då? Hur gör jag och hur lång tid har jag på mig?",
+   "end": 519.88
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 521.38,
+   "orig_lang": "sv",
+   "orig_text": "I de flesta fall kan beslutet överklagas inom tre veckor från den dag du fick del av det. Överklagandet ska vara skriftligt, ange vilket beslut det gäller och varför du anser att det är fel. Anvisningar följer med beslutet.",
+   "answer_start": 552.34,
+   "answer_lang": "ar",
+   "answer_text": "في معظم الحالات، يمكنك الاستئناف خلال ثلاثة أسابيع من تاريخ استلام القرار. يجب أن يكون الاستئناف كتابيًا، مع ذكر القرار الذي تم اتخاذه ولماذا تعتقد أنه كان خاطئًا. سيكون خطاب القرار مصحوبًا بالتعليمات.",
+   "end": 572.19
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 573.69,
+   "orig_lang": "ar",
+   "orig_text": "اسمحوا لي أن ألخص: اليوم أقدم معلومات مرافقي الطفل الموثوق بهم، وكذلك الحالة المدرسية والصحية، وأنتظر الإخطار الكتابي. إذا كان هناك أي تغييرات، سأتصل بك. هل هذا صحيح؟",
+   "answer_start": 603.02,
+   "answer_lang": "sv",
+   "answer_text": "Då sammanfattar jag: jag lämnar barnets trygghetsperson och information om skola och hälsa i dag, väntar på skriftligt besked och kontaktar er om något ändras. Stämmer det?",
+   "end": 616.05
+  }
+ ],
+ "duration": 618.28
+}

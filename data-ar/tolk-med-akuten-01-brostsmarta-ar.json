@@ -1,0 +1,304 @@
+{
+ "title": "急诊：胸痛排查心梗 (Akuten – bröstsmärta, misstänkt hjärtinfarkt)",
+ "lang": "ar",
+ "stem": "tolk-med-akuten-01-brostsmarta",
+ "priority": 31,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, jag är läkare här på akutmottagningen. Du kom in med ambulans för bröstsmärta. Kan du berätta exakt var det gör ont?",
+   "ar": "مرحبًا، أنا طبيب هنا في قسم الطوارئ. لقد وصلت بسيارة الإسعاف بسبب ألم في الصدر. هل يمكنك أن تخبرني بالضبط أين يؤلمك؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det trycker mitt i bröstet, som ett band. Smärtan strålar ut i vänster arm och upp mot käken.",
+   "ar": "إنه ضغط في وسط صدري، كأنه حزام. ينتشر الألم إلى ذراعي اليسرى وإلى الفك."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "När började det, och hur stark är smärtan på en skala från noll till tio?",
+   "ar": "متى بدأ الألم، وما مدى شدته على مقياس من صفر إلى عشرة؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det började för ungefär fyrtiofem minuter sedan när jag gick uppför trappan. Nu är det åtta av tio.",
+   "ar": "بدأ قبل حوالي خمس وأربعين دقيقة عندما كنت أصعد الدرج. الآن هو ثمانية من عشرة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Är du kallsvettig, illamående eller andfådd? Har du haft liknande smärta tidigare?",
+   "ar": "هل تعرق عرقًا باردًا، أو تشعر بالغثيان أو ضيق في التنفس؟ هل عانيت من ألم مماثل من قبل؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, jag svettas och mår illa. Jag har haft kärlkramp förut, men aldrig så här länge. Nitroglycerinsprayen hjälpte inte.",
+   "ar": "نعم، أنا أتعرق وأشعر بالغثيان. عانيت من الذبحة الصدرية من قبل، لكن ليس لهذه المدة الطويلة أبدًا. لم يساعد بخاخ النيتروغليسرين."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi har redan tagit ett EKG som visar förändringar som kan tyda på hjärtinfarkt. Vi tar blodprover, bland annat troponin, och kopplar dig till hjärtövervakning.",
+   "ar": "لقد أجرينا بالفعل تخطيطًا للقلب يُظهر تغيرات قد تشير إلى احتشاء عضلة القلب. سنأخذ عينات دم، منها التروبونين، وسنوصلك بجهاز مراقبة القلب."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är det allvarligt, doktorn? Kommer jag att överleva?",
+   "ar": "هل الأمر خطير يا دكتور؟ هل سأنجو؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är allvarligt, men du är på rätt plats och vi agerar snabbt. Du får acetylsalicylsyra trehundra milligram att tugga och blodförtunnande behandling.",
+   "ar": "إنه خطير، لكنك في المكان الصحيح ونحن نتصرف بسرعة. ستحصل على ثلاثمائة مليغرام من حمض الأسيتيل ساليسيليك للمضغ، وعلاجًا مميعًا للدم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tar redan metoprolol och simvastatin. Jag är allergisk mot penicillin, jag får utslag.",
+   "ar": "أنا أتناول بالفعل ميتوبرولول وسيمفاستاتين. لدي حساسية من البنسلين، يظهر لدي طفح جلدي."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tack, det noterar jag. Blodtrycket är hundrafemtiofem över nittio och pulsen nittiotvå. Har du diabetes eller högt blodtryck sedan tidigare?",
+   "ar": "شكرًا، سأدوّن ذلك. ضغط دمك مائة وخمسة وخمسون على تسعين، ونبضك اثنان وتسعون. هل لديك سكري أو ارتفاع في ضغط الدم من قبل؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, båda. Jag rökte i tjugo år men slutade för fem år sedan.",
+   "ar": "نعم، كلاهما. دخنت لمدة عشرين عامًا لكنني أقلعت قبل خمس سنوات."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi ger morfin mot smärtan och syrgas om syremättnaden sjunker. Kardiologen är på väg, och troligen behöver du en kranskärlsröntgen, en angiografi, direkt.",
+   "ar": "سنعطيك المورفين للألم والأكسجين إذا انخفض تشبع الأكسجين. طبيب القلب في الطريق، وربما تحتاج إلى تصوير الأوعية التاجية مباشرة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer vid den undersökningen? Gör det ont?",
+   "ar": "ماذا يحدث في هذا الفحص؟ هل يؤلم؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Via handleden för vi in en tunn kateter till hjärtat och sprutar kontrast. Om ett kärl är tilltäppt öppnar vi det med ballong och sätter in ett stent. Du är vaken men får lugnande.",
+   "ar": "عبر المعصم ندخل قسطرة رفيعة إلى القلب ونحقن مادة التباين. إذا كان أحد الأوعية مسدودًا، نفتحه بالبالون ونضع دعامة. ستكون مستيقظًا لكنك ستحصل على مهدئ."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Okej, gör vad som behövs. Ska jag ringa min fru först?",
+   "ar": "حسنًا، افعلوا ما يلزم. هل يجب أن أتصل بزوجتي أولًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, gör det kort. Sedan kör vi dig direkt till labbet. Varje minut räknas för hjärtmuskeln, så vi väntar inte på provsvaren.",
+   "ar": "نعم، اجعل المكالمة قصيرة. ثم سنأخذك مباشرة إلى المختبر. كل دقيقة مهمة لعضلة القلب، لذلك لن ننتظر نتائج الفحوصات."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, jag är läkare här på akutmottagningen. Du kom in med ambulans för bröstsmärta. Kan du berätta exakt var det gör ont?",
+   "answer_start": 21.06,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا، أنا طبيب هنا في قسم الطوارئ. لقد وصلت بسيارة الإسعاف بسبب ألم في الصدر. هل يمكنك أن تخبرني بالضبط أين يؤلمك؟",
+   "end": 33.9
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 35.4,
+   "orig_lang": "ar",
+   "orig_text": "إنه ضغط في وسط صدري، كأنه حزام. ينتشر الألم إلى ذراعي اليسرى وإلى الفك.",
+   "answer_start": 49.61,
+   "answer_lang": "sv",
+   "answer_text": "Det trycker mitt i bröstet, som ett band. Smärtan strålar ut i vänster arm och upp mot käken.",
+   "end": 58.54
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 60.04,
+   "orig_lang": "sv",
+   "orig_text": "När började det, och hur stark är smärtan på en skala från noll till tio?",
+   "answer_start": 71.19,
+   "answer_lang": "ar",
+   "answer_text": "متى بدأ الألم، وما مدى شدته على مقياس من صفر إلى عشرة؟",
+   "end": 77.19
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 78.69,
+   "orig_lang": "ar",
+   "orig_text": "بدأ قبل حوالي خمس وأربعين دقيقة عندما كنت أصعد الدرج. الآن هو ثمانية من عشرة.",
+   "answer_start": 92.9,
+   "answer_lang": "sv",
+   "answer_text": "Det började för ungefär fyrtiofem minuter sedan när jag gick uppför trappan. Nu är det åtta av tio.",
+   "end": 101.18
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 102.68,
+   "orig_lang": "sv",
+   "orig_text": "Är du kallsvettig, illamående eller andfådd? Har du haft liknande smärta tidigare?",
+   "answer_start": 117.68,
+   "answer_lang": "ar",
+   "answer_text": "هل تعرق عرقًا باردًا، أو تشعر بالغثيان أو ضيق في التنفس؟ هل عانيت من ألم مماثل من قبل؟",
+   "end": 126.89
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 128.39,
+   "orig_lang": "ar",
+   "orig_text": "نعم، أنا أتعرق وأشعر بالغثيان. عانيت من الذبحة الصدرية من قبل، لكن ليس لهذه المدة الطويلة أبدًا. لم يساعد بخاخ النيتروغليسرين.",
+   "answer_start": 151.54,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag svettas och mår illa. Jag har haft kärlkramp förut, men aldrig så här länge. Nitroglycerinsprayen hjälpte inte.",
+   "end": 163.23
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 164.73,
+   "orig_lang": "sv",
+   "orig_text": "Vi har redan tagit ett EKG som visar förändringar som kan tyda på hjärtinfarkt. Vi tar blodprover, bland annat troponin, och kopplar dig till hjärtövervakning.",
+   "answer_start": 187.35,
+   "answer_lang": "ar",
+   "answer_text": "لقد أجرينا بالفعل تخطيطًا للقلب يُظهر تغيرات قد تشير إلى احتشاء عضلة القلب. سنأخذ عينات دم، منها التروبونين، وسنوصلك بجهاز مراقبة القلب.",
+   "end": 201.77
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 203.27,
+   "orig_lang": "ar",
+   "orig_text": "هل الأمر خطير يا دكتور؟ هل سأنجو؟",
+   "answer_start": 212.47,
+   "answer_lang": "sv",
+   "answer_text": "Är det allvarligt, doktorn? Kommer jag att överleva?",
+   "end": 218.5
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 220.0,
+   "orig_lang": "sv",
+   "orig_text": "Det är allvarligt, men du är på rätt plats och vi agerar snabbt. Du får acetylsalicylsyra trehundra milligram att tugga och blodförtunnande behandling.",
+   "answer_start": 242.05,
+   "answer_lang": "ar",
+   "answer_text": "إنه خطير، لكنك في المكان الصحيح ونحن نتصرف بسرعة. ستحصل على ثلاثمائة مليغرام من حمض الأسيتيل ساليسيليك للمضغ، وعلاجًا مميعًا للدم.",
+   "end": 255.3
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 256.8,
+   "orig_lang": "ar",
+   "orig_text": "أنا أتناول بالفعل ميتوبرولول وسيمفاستاتين. لدي حساسية من البنسلين، يظهر لدي طفح جلدي.",
+   "answer_start": 273.07,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar redan metoprolol och simvastatin. Jag är allergisk mot penicillin, jag får utslag.",
+   "end": 282.07
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 283.57,
+   "orig_lang": "sv",
+   "orig_text": "Tack, det noterar jag. Blodtrycket är hundrafemtiofem över nittio och pulsen nittiotvå. Har du diabetes eller högt blodtryck sedan tidigare?",
+   "answer_start": 307.04,
+   "answer_lang": "ar",
+   "answer_text": "شكرًا، سأدوّن ذلك. ضغط دمك مائة وخمسة وخمسون على تسعين، ونبضك اثنان وتسعون. هل لديك سكري أو ارتفاع في ضغط الدم من قبل؟",
+   "end": 321.15
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 322.65,
+   "orig_lang": "ar",
+   "orig_text": "نعم، كلاهما. دخنت لمدة عشرين عامًا لكنني أقلعت قبل خمس سنوات.",
+   "answer_start": 335.88,
+   "answer_lang": "sv",
+   "answer_text": "Ja, båda. Jag rökte i tjugo år men slutade för fem år sedan.",
+   "end": 343.08
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 344.58,
+   "orig_lang": "sv",
+   "orig_text": "Vi ger morfin mot smärtan och syrgas om syremättnaden sjunker. Kardiologen är på väg, och troligen behöver du en kranskärlsröntgen, en angiografi, direkt.",
+   "answer_start": 368.19,
+   "answer_lang": "ar",
+   "answer_text": "سنعطيك المورفين للألم والأكسجين إذا انخفض تشبع الأكسجين. طبيب القلب في الطريق، وربما تحتاج إلى تصوير الأوعية التاجية مباشرة.",
+   "end": 380.45
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 381.95,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يحدث في هذا الفحص؟ هل يؤلم؟",
+   "answer_start": 391.06,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer vid den undersökningen? Gör det ont?",
+   "end": 396.63
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 398.13,
+   "orig_lang": "sv",
+   "orig_text": "Via handleden för vi in en tunn kateter till hjärtat och sprutar kontrast. Om ett kärl är tilltäppt öppnar vi det med ballong och sätter in ett stent. Du är vaken men får lugnande.",
+   "answer_start": 424.78,
+   "answer_lang": "ar",
+   "answer_text": "عبر المعصم ندخل قسطرة رفيعة إلى القلب ونحقن مادة التباين. إذا كان أحد الأوعية مسدودًا، نفتحه بالبالون ونضع دعامة. ستكون مستيقظًا لكنك ستحصل على مهدئ.",
+   "end": 441.46
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 442.96,
+   "orig_lang": "ar",
+   "orig_text": "حسنًا، افعلوا ما يلزم. هل يجب أن أتصل بزوجتي أولًا؟",
+   "answer_start": 454.5,
+   "answer_lang": "sv",
+   "answer_text": "Okej, gör vad som behövs. Ska jag ringa min fru först?",
+   "end": 460.84
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 462.34,
+   "orig_lang": "sv",
+   "orig_text": "Ja, gör det kort. Sedan kör vi dig direkt till labbet. Varje minut räknas för hjärtmuskeln, så vi väntar inte på provsvaren.",
+   "answer_start": 484.58,
+   "answer_lang": "ar",
+   "answer_text": "نعم، اجعل المكالمة قصيرة. ثم سنأخذك مباشرة إلى المختبر. كل دقيقة مهمة لعضلة القلب، لذلك لن ننتظر نتائج الفحوصات.",
+   "end": 498.6
+  }
+ ],
+ "duration": 500.89
+}

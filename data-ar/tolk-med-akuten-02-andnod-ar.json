@@ -1,0 +1,304 @@
+{
+ "title": "急诊：呼吸困难与哮喘发作 (Akuten – andnöd, astmaanfall)",
+ "lang": "ar",
+ "stem": "tolk-med-akuten-02-andnod",
+ "priority": 32,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, jag ser att du har svårt att andas. Orkar du prata i hela meningar, eller bara några ord åt gången?",
+   "ar": "مرحبًا، أرى أنك تجد صعوبة في التنفس. هل تستطيع الكلام بجمل كاملة أم بضع كلمات فقط في كل مرة؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Bara... några ord. Det piper... i bröstet. Astman... har blivit värre sedan i går.",
+   "ar": "بضع كلمات فقط. في صدري صفير. الربو ازداد سوءًا منذ أمس."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Syremättnaden är nittioen procent på luft och andningsfrekvensen tjugoåtta per minut. Vi ger syrgas via grimma och inhalation med salbutamol direkt.",
+   "ar": "تشبع الأكسجين على الهواء واحد وتسعون بالمائة ومعدل التنفس ثمانية وعشرون في الدقيقة. سنعطي الأكسجين عبر قنية أنفية والسالبيوتامول بالاستنشاق فورًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har tagit Ventoline åtta gånger hemma, men det hjälper bara en liten stund.",
+   "ar": "استخدمت الفنتولين ثماني مرات في المنزل، لكنه ينفع وقتًا قصيرًا فقط."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du feber, hosta med slem eller ont i bröstet? Vad brukar utlösa dina anfall?",
+   "ar": "هل لديك حمى أو سعال مع بلغم أو ألم صدر؟ ما الذي يثير نوباتك عادة؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har trettioåtta och två i feber och hostar gult slem. Förkylning brukar utlösa det, och kall luft.",
+   "ar": "حرارتي ثمانٍ وثلاثون درجة وعُشران وأسعل بلغمًا أصفر. البرد يثيرها عادة، والهواء البارد أيضًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag lyssnar på lungorna. Det hörs pipande ljud överallt och utandningen är förlängd. Vilka mediciner tar du dagligen?",
+   "ar": "سأستمع إلى الرئتين. يوجد صفير في كل مكان والزفير مطوّل. ما الأدوية التي تتناولها يوميًا؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Pulmicort morgon och kväll, och Oxis. Men jag glömmer ibland den förebyggande inhalatorn.",
+   "ar": "بوديزونيد صباحًا ومساءً وفورموتيرول. لكن أنسى أحيانًا جهاز الاستنشاق الوقائي."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du får också kortison, betametason åtta tabletter, och ipratropium i inhalationen. Vi tar blodgas och röntgen av lungorna för att utesluta lunginflammation.",
+   "ar": "ستحصل أيضًا على كورتيزون، ثمانية أقراص بيتاميثازون، ونضيف الإبراتروبيوم إلى الاستنشاق. سنأخذ غازات دم ونصور الصدر بالأشعة لاستبعاد الالتهاب الرئوي."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Blir jag inlagd? Jag bor ensam med min sexåriga son.",
+   "ar": "هل أحتاج إلى البقاء في المستشفى؟ أعيش وحدي مع ابني ذي الست سنوات."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Troligen minst över natten för observation, eftersom du inte svarade på behandling hemma. Vi hjälper dig att ordna barnvakt via kuratorn om det behövs.",
+   "ar": "على الأرجح مراقبة ليلة على الأقل، لأنك لم تستجب للعلاج في المنزل. عند الحاجة نساعد عبر الأخصائية الاجتماعية في ترتيب رعاية الطفل."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det känns redan lite lättare. Hur länge sitter jag med masken?",
+   "ar": "أشعر بتحسن قليل بالفعل. كم أبقي القناع؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tio till femton minuter per inhalation, sedan mäter vi igen. Målet är syremättnad minst nittiofyra procent och att du kan prata obehindrat.",
+   "ar": "كل استنشاق عشر إلى خمس عشرة دقيقة، ثم نقيس مجددًا. الهدف تشبع أكسجين أربعة وتسعون بالمائة على الأقل وأن تتكلم بسلاسة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Förra året låg jag på intensivvårdsavdelningen för astma. Jag är rädd att det ska bli så igen.",
+   "ar": "العام الماضي بقيت في العناية المركزة بسبب الربو. أخاف أن يتكرر ذلك."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är viktig information. Vi sätter en lägre tröskel för att kalla narkosläkaren och förbereder intensivvård om du försämras. Säg till direkt om det blir tyngre att andas.",
+   "ar": "هذه معلومة مهمة. سنخفض عتبة استدعاء طبيب التخدير ونجهز العناية المركزة إذا ساءت حالتك. أخبرنا فورًا إذا ازداد جهد التنفس."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Kan jag få en handlingsplan skriftligt den här gången?",
+   "ar": "شكرًا. هل يمكنني الحصول على خطة عمل مكتوبة هذه المرة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, innan utskrivning går vi igenom inhalationsteknik och en astmaplan med zoner för när du ska öka dosen och när du ska söka akut.",
+   "ar": "نعم، قبل الخروج سنراجع تقنية الاستنشاق ونضع خطة ربو توضح متى تزيد الجرعة ومتى تراجع الطوارئ."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, jag ser att du har svårt att andas. Orkar du prata i hela meningar, eller bara några ord åt gången?",
+   "answer_start": 16.57,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا، أرى أنك تجد صعوبة في التنفس. هل تستطيع الكلام بجمل كاملة أم بضع كلمات فقط في كل مرة؟",
+   "end": 26.89
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 28.39,
+   "orig_lang": "ar",
+   "orig_text": "بضع كلمات فقط. في صدري صفير. الربو ازداد سوءًا منذ أمس.",
+   "answer_start": 43.07,
+   "answer_lang": "sv",
+   "answer_text": "Bara... några ord. Det piper... i bröstet. Astman... har blivit värre sedan i går.",
+   "end": 52.84
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 54.34,
+   "orig_lang": "sv",
+   "orig_text": "Syremättnaden är nittioen procent på luft och andningsfrekvensen tjugoåtta per minut. Vi ger syrgas via grimma och inhalation med salbutamol direkt.",
+   "answer_start": 77.15,
+   "answer_lang": "ar",
+   "answer_text": "تشبع الأكسجين على الهواء واحد وتسعون بالمائة ومعدل التنفس ثمانية وعشرون في الدقيقة. سنعطي الأكسجين عبر قنية أنفية والسالبيوتامول بالاستنشاق فورًا.",
+   "end": 91.21
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 92.71,
+   "orig_lang": "ar",
+   "orig_text": "استخدمت الفنتولين ثماني مرات في المنزل، لكنه ينفع وقتًا قصيرًا فقط.",
+   "answer_start": 104.39,
+   "answer_lang": "sv",
+   "answer_text": "Jag har tagit Ventoline åtta gånger hemma, men det hjälper bara en liten stund.",
+   "end": 110.35
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 111.85,
+   "orig_lang": "sv",
+   "orig_text": "Har du feber, hosta med slem eller ont i bröstet? Vad brukar utlösa dina anfall?",
+   "answer_start": 127.06,
+   "answer_lang": "ar",
+   "answer_text": "هل لديك حمى أو سعال مع بلغم أو ألم صدر؟ ما الذي يثير نوباتك عادة؟",
+   "end": 134.46
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 135.96,
+   "orig_lang": "ar",
+   "orig_text": "حرارتي ثمانٍ وثلاثون درجة وعُشران وأسعل بلغمًا أصفر. البرد يثيرها عادة، والهواء البارد أيضًا.",
+   "answer_start": 152.14,
+   "answer_lang": "sv",
+   "answer_text": "Jag har trettioåtta och två i feber och hostar gult slem. Förkylning brukar utlösa det, och kall luft.",
+   "end": 161.89
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 163.39,
+   "orig_lang": "sv",
+   "orig_text": "Jag lyssnar på lungorna. Det hörs pipande ljud överallt och utandningen är förlängd. Vilka mediciner tar du dagligen?",
+   "answer_start": 183.52,
+   "answer_lang": "ar",
+   "answer_text": "سأستمع إلى الرئتين. يوجد صفير في كل مكان والزفير مطوّل. ما الأدوية التي تتناولها يوميًا؟",
+   "end": 194.03
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 195.53,
+   "orig_lang": "ar",
+   "orig_text": "بوديزونيد صباحًا ومساءً وفورموتيرول. لكن أنسى أحيانًا جهاز الاستنشاق الوقائي.",
+   "answer_start": 209.65,
+   "answer_lang": "sv",
+   "answer_text": "Pulmicort morgon och kväll, och Oxis. Men jag glömmer ibland den förebyggande inhalatorn.",
+   "end": 218.32
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 219.82,
+   "orig_lang": "sv",
+   "orig_text": "Du får också kortison, betametason åtta tabletter, och ipratropium i inhalationen. Vi tar blodgas och röntgen av lungorna för att utesluta lunginflammation.",
+   "answer_start": 243.51,
+   "answer_lang": "ar",
+   "answer_text": "ستحصل أيضًا على كورتيزون، ثمانية أقراص بيتاميثازون، ونضيف الإبراتروبيوم إلى الاستنشاق. سنأخذ غازات دم ونصور الصدر بالأشعة لاستبعاد الالتهاب الرئوي.",
+   "end": 257.86
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 259.36,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج إلى البقاء في المستشفى؟ أعيش وحدي مع ابني ذي الست سنوات.",
+   "answer_start": 271.98,
+   "answer_lang": "sv",
+   "answer_text": "Blir jag inlagd? Jag bor ensam med min sexåriga son.",
+   "end": 278.2
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 279.7,
+   "orig_lang": "sv",
+   "orig_text": "Troligen minst över natten för observation, eftersom du inte svarade på behandling hemma. Vi hjälper dig att ordna barnvakt via kuratorn om det behövs.",
+   "answer_start": 300.87,
+   "answer_lang": "ar",
+   "answer_text": "على الأرجح مراقبة ليلة على الأقل، لأنك لم تستجب للعلاج في المنزل. عند الحاجة نساعد عبر الأخصائية الاجتماعية في ترتيب رعاية الطفل.",
+   "end": 313.56
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 315.06,
+   "orig_lang": "ar",
+   "orig_text": "أشعر بتحسن قليل بالفعل. كم أبقي القناع؟",
+   "answer_start": 324.82,
+   "answer_lang": "sv",
+   "answer_text": "Det känns redan lite lättare. Hur länge sitter jag med masken?",
+   "end": 330.93
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 332.43,
+   "orig_lang": "sv",
+   "orig_text": "Tio till femton minuter per inhalation, sedan mäter vi igen. Målet är syremättnad minst nittiofyra procent och att du kan prata obehindrat.",
+   "answer_start": 353.46,
+   "answer_lang": "ar",
+   "answer_text": "كل استنشاق عشر إلى خمس عشرة دقيقة، ثم نقيس مجددًا. الهدف تشبع أكسجين أربعة وتسعون بالمائة على الأقل وأن تتكلم بسلاسة.",
+   "end": 366.2
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 367.7,
+   "orig_lang": "ar",
+   "orig_text": "العام الماضي بقيت في العناية المركزة بسبب الربو. أخاف أن يتكرر ذلك.",
+   "answer_start": 380.18,
+   "answer_lang": "sv",
+   "answer_text": "Förra året låg jag på intensivvårdsavdelningen för astma. Jag är rädd att det ska bli så igen.",
+   "end": 388.13
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 389.63,
+   "orig_lang": "sv",
+   "orig_text": "Det är viktig information. Vi sätter en lägre tröskel för att kalla narkosläkaren och förbereder intensivvård om du försämras. Säg till direkt om det blir tyngre att andas.",
+   "answer_start": 415.66,
+   "answer_lang": "ar",
+   "answer_text": "هذه معلومة مهمة. سنخفض عتبة استدعاء طبيب التخدير ونجهز العناية المركزة إذا ساءت حالتك. أخبرنا فورًا إذا ازداد جهد التنفس.",
+   "end": 429.03
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 430.53,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. هل يمكنني الحصول على خطة عمل مكتوبة هذه المرة؟",
+   "answer_start": 441.56,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Kan jag få en handlingsplan skriftligt den här gången?",
+   "end": 447.21
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 448.71,
+   "orig_lang": "sv",
+   "orig_text": "Ja, innan utskrivning går vi igenom inhalationsteknik och en astmaplan med zoner för när du ska öka dosen och när du ska söka akut.",
+   "answer_start": 466.17,
+   "answer_lang": "ar",
+   "answer_text": "نعم، قبل الخروج سنراجع تقنية الاستنشاق ونضع خطة ربو توضح متى تزيد الجرعة ومتى تراجع الطوارئ.",
+   "end": 475.98
+  }
+ ],
+ "duration": 478.25
+}

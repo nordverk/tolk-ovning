@@ -1,0 +1,308 @@
+{
+ "title": "环境与建筑许可 Miljö och bygglov",
+ "lang": "ar",
+ "stem": "tolk-jur-vardag-18-miljo-bygglov",
+ "domain": "legal",
+ "group": "legal",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till kommunens byggnadsnämnd. I dag ska vi gå igenom ett överklagande av bygglov för grannens garage. Tolken tolkar allt som sägs och har tystnadsplikt. Har du några frågor innan vi börjar?",
+   "ar": "مرحبا بكم في لجنة البناء البلدية. اليوم نحن نتعامل مع استئناف ضد تصريح بناء المرآب الخاص بجيراننا. سيقوم المترجم بترجمة كل ما يقال ويلتزم بالحفاظ على سريته. هل لديك أي أسئلة قبل البدء؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Grannen bygger ett garage två meter från min tomtgräns och skuggar hela min trädgård. Kommunen gav bygglov ändå.",
+   "ar": "قام جاري ببناء مرآب على بعد مترين من خط ملكيتي، يغطي حديقتي بأكملها. لا تزال المدينة تمنح تصريح البناء."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kan du berätta mer detaljerat: när hände det, var befann du dig, och vilka andra personer var inblandade? Det är viktigt att skilja på vad du själv såg och vad andra har berättat.",
+   "ar": "هل يمكنك الخوض في مزيد من التفاصيل: متى حدث ذلك، وأين كنت، ومن كان متورطًا أيضًا؟ من المهم التمييز بين ما تراه بعينك وما يقوله لك الآخرون."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det var den tjugoförsta maj, ungefär klockan tjugo. Jag minns det tydligt eftersom jag ringde min syster direkt efteråt. Hon kan bekräfta tidpunkten.",
+   "ar": "كانت الساعة حوالي الساعة الثامنة مساء يوم واحد وعشرون مايو. أتذكر ذلك بوضوح لأنني اتصلت بأختي بعد ذلك مباشرة. يمكنها تأكيد الوقت."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Den rättsliga grunden finns främst i Plan- och bygglagen, Miljöbalken. Det betyder att vi måste pröva omständigheterna noggrant och att beslutet ska motiveras skriftligt.",
+   "ar": "الأساس القانوني هو بشكل رئيسي في Plan- och bygglagen، Miljöbalken. وهذا يعني أنه يجب علينا مراجعة الوضع بعناية ويجب أن تكون القرارات مكتوبة مع الأسباب."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är orolig för konsekvenserna. Kan det här påverka mitt arbete, min bostad eller mitt uppehållstillstånd? Jag har aldrig varit i en sådan här situation förut.",
+   "ar": "أنا قلق بشأن العواقب. هل سيؤثر ذلك على وظيفتي أو مسكني أو تصريح إقامتي؟ لم يسبق لي أن واجهت هذا الوضع."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag förstår oron. Nästa steg är att kommunens byggnadsnämnd går igenom underlaget, hör berörda personer och därefter fattar beslut eller lämnar ärendet vidare. Du kommer att få besked skriftligt.",
+   "ar": "أنا أفهم مخاوفك. والخطوة التالية هي قيام لجنة البناء البلدية بمراجعة المواد والاستماع إلى المعنيين ومن ثم اتخاذ قرار أو إحالة القضية. سيتم إخطارك كتابيًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad kostar det för mig? Jag har hört belopp som trettiofem tusen kronor, men jag vet inte om det gäller mig eller motparten.",
+   "ar": "كم أحتاج أن أدفع؟ سمعت أن هناك مبلغًا يقارب خمسة وثلاثين ألف كرونة، لكن لا أعلم إن كان لي أم للطرف الآخر."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kostnaden beror på ärendets utgång och på reglerna om avgifter och ersättning. I vissa fall kan rättshjälp, försäkring eller staten stå för kostnaden. Vi kontrollerar det innan något krav skickas till dig.",
+   "ar": "وتعتمد الرسوم على نتيجة القضية والقواعد المتعلقة بالرسوم والتعويضات. في بعض الحالات، قد تغطي المساعدة القانونية أو التأمين أو الدولة التكاليف. سوف نقوم بالتحقق من أي طلب دفع قبل إرساله إليك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har tagit med bygglovsbeslutet, ritningar och foton av tomten. Räcker det, eller behöver ni original och översättningar också?",
+   "ar": "لقد أحضرت قرار رخصة البناء والرسومات والصور الخاصة بالقطعة. فهل هذه كافية، أم أنك تحتاج أيضًا إلى أصول وترجمات؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är bra underlag. Lämna kopior i dag och behåll originalen tills vi ber om dem. Handlingar på andra språk ska som regel översättas, och översättningen ska vara korrekt och fullständig.",
+   "ar": "المواد جيدة. أرسل النسخة اليوم واحتفظ بالأصل حتى نطلبه. غالبًا ما تتطلب المستندات المكتوبة باللغات الأخرى ترجمة، ويجب أن تكون الترجمة دقيقة وكاملة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det här påverkar hela familjen. Barnen märker att jag är stressad, och jag har svårt att koncentrera mig på jobbet.",
+   "ar": "وهذا يؤثر على الأسرة بأكملها. لاحظ أطفالي أنني متوتر وأنني أواجه صعوبة في التركيز في العمل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "När det gäller utgången: sakägare kan överklaga bygglov inom tre veckor från delgivning till länsstyrelsen. Inget är avgjort i förväg, och bedömningen bygger på bevisningen och de uppgifter som kommer fram.",
+   "ar": "وفيما يتعلق بالنتيجة: يجوز للأطراف المهتمة الطعن في رخصة البناء أمام المجلس الإداري للمحافظة خلال ثلاثة أسابيع من تقديم الخدمة. لا يوجد شيء محدد مسبقًا وتستند التقييمات إلى الأدلة والمعلومات المقدمة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag inte är nöjd med beslutet, kan jag överklaga då? Hur gör jag och hur lång tid har jag på mig?",
+   "ar": "هل يمكنني الاستئناف إذا لم أكن راضيًا عن القرار؟ كيف أفعل هذا وإلى متى؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "I de flesta fall kan beslutet överklagas inom tre veckor från den dag du fick del av det. Överklagandet ska vara skriftligt, ange vilket beslut det gäller och varför du anser att det är fel. Anvisningar följer med beslutet.",
+   "ar": "في معظم الحالات، يمكنك الاستئناف خلال ثلاثة أسابيع من تاريخ استلام القرار. يجب أن يكون الاستئناف كتابيًا، مع ذكر القرار الذي تم اتخاذه ولماذا تعتقد أنه كان خاطئًا. سيكون خطاب القرار مصحوبًا بالتعليمات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Då sammanfattar jag: jag lämnar bygglovsbeslutet, ritningar och foton av tomten i dag, väntar på skriftligt besked och kontaktar er om något ändras. Stämmer det?",
+   "ar": "لذلك اسمحوا لي أن ألخص ما يلي: لقد قدمت اليوم قرار رخصة البناء والرسومات والصور الخاصة بالقطعة، في انتظار إشعار كتابي، وسوف أتصل بك إذا كانت هناك أي تغييرات. هل هذا صحيح؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det stämmer. Nästa kontakt sker senast den tjugoförsta maj, eller tidigare om något viktigt händer. Ring kommunens byggnadsnämnd om du får nya handlingar eller om din adress ändras. Tack för i dag.",
+   "ar": "هذا صحيح. سيتم الاتصال التالي في واحد وعشرون مايو على أقصى تقدير، أو قبل ذلك إذا كانت هناك ظروف مهمة. إذا تلقيت مستندات جديدة أو تم تغيير عنوانك، فيرجى الاتصال بلجنة البناء البلدية. شكرا لزيارتكم اليوم."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till kommunens byggnadsnämnd. I dag ska vi gå igenom ett överklagande av bygglov för grannens garage. Tolken tolkar allt som sägs och har tystnadsplikt. Har du några frågor innan vi börjar?",
+   "answer_start": 31.12,
+   "answer_lang": "ar",
+   "answer_text": "مرحبا بكم في لجنة البناء البلدية. اليوم نحن نتعامل مع استئناف ضد تصريح بناء المرآب الخاص بجيراننا. سيقوم المترجم بترجمة كل ما يقال ويلتزم بالحفاظ على سريته. هل لديك أي أسئلة قبل البدء؟",
+   "end": 50.8
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 52.3,
+   "orig_lang": "ar",
+   "orig_text": "قام جاري ببناء مرآب على بعد مترين من خط ملكيتي، يغطي حديقتي بأكملها. لا تزال المدينة تمنح تصريح البناء.",
+   "answer_start": 70.21,
+   "answer_lang": "sv",
+   "answer_text": "Grannen bygger ett garage två meter från min tomtgräns och skuggar hela min trädgård. Kommunen gav bygglov ändå.",
+   "end": 79.6
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 81.1,
+   "orig_lang": "sv",
+   "orig_text": "Kan du berätta mer detaljerat: när hände det, var befann du dig, och vilka andra personer var inblandade? Det är viktigt att skilja på vad du själv såg och vad andra har berättat.",
+   "answer_start": 104.23,
+   "answer_lang": "ar",
+   "answer_text": "هل يمكنك الخوض في مزيد من التفاصيل: متى حدث ذلك، وأين كنت، ومن كان متورطًا أيضًا؟ من المهم التمييز بين ما تراه بعينك وما يقوله لك الآخرون.",
+   "end": 118.58
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 120.08,
+   "orig_lang": "ar",
+   "orig_text": "كانت الساعة حوالي الساعة الثامنة مساء يوم واحد وعشرون مايو. أتذكر ذلك بوضوح لأنني اتصلت بأختي بعد ذلك مباشرة. يمكنها تأكيد الوقت.",
+   "answer_start": 142.62,
+   "answer_lang": "sv",
+   "answer_text": "Det var den tjugoförsta maj, ungefär klockan tjugo. Jag minns det tydligt eftersom jag ringde min syster direkt efteråt. Hon kan bekräfta tidpunkten.",
+   "end": 155.2
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 156.7,
+   "orig_lang": "sv",
+   "orig_text": "Den rättsliga grunden finns främst i Plan- och bygglagen, Miljöbalken. Det betyder att vi måste pröva omständigheterna noggrant och att beslutet ska motiveras skriftligt.",
+   "answer_start": 179.97,
+   "answer_lang": "ar",
+   "answer_text": "الأساس القانوني هو بشكل رئيسي في Plan- och bygglagen، Miljöbalken. وهذا يعني أنه يجب علينا مراجعة الوضع بعناية ويجب أن تكون القرارات مكتوبة مع الأسباب.",
+   "end": 195.26
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 196.76,
+   "orig_lang": "ar",
+   "orig_text": "أنا قلق بشأن العواقب. هل سيؤثر ذلك على وظيفتي أو مسكني أو تصريح إقامتي؟ لم يسبق لي أن واجهت هذا الوضع.",
+   "answer_start": 216.02,
+   "answer_lang": "sv",
+   "answer_text": "Jag är orolig för konsekvenserna. Kan det här påverka mitt arbete, min bostad eller mitt uppehållstillstånd? Jag har aldrig varit i en sådan här situation förut.",
+   "end": 229.76
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 231.26,
+   "orig_lang": "sv",
+   "orig_text": "Jag förstår oron. Nästa steg är att kommunens byggnadsnämnd går igenom underlaget, hör berörda personer och därefter fattar beslut eller lämnar ärendet vidare. Du kommer att få besked skriftligt.",
+   "answer_start": 260.15,
+   "answer_lang": "ar",
+   "answer_text": "أنا أفهم مخاوفك. والخطوة التالية هي قيام لجنة البناء البلدية بمراجعة المواد والاستماع إلى المعنيين ومن ثم اتخاذ قرار أو إحالة القضية. سيتم إخطارك كتابيًا.",
+   "end": 276.26
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 277.76,
+   "orig_lang": "ar",
+   "orig_text": "كم أحتاج أن أدفع؟ سمعت أن هناك مبلغًا يقارب خمسة وثلاثين ألف كرونة، لكن لا أعلم إن كان لي أم للطرف الآخر.",
+   "answer_start": 295.62,
+   "answer_lang": "sv",
+   "answer_text": "Vad kostar det för mig? Jag har hört belopp som trettiofem tusen kronor, men jag vet inte om det gäller mig eller motparten.",
+   "end": 304.77
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 306.27,
+   "orig_lang": "sv",
+   "orig_text": "Kostnaden beror på ärendets utgång och på reglerna om avgifter och ersättning. I vissa fall kan rättshjälp, försäkring eller staten stå för kostnaden. Vi kontrollerar det innan något krav skickas till dig.",
+   "answer_start": 335.53,
+   "answer_lang": "ar",
+   "answer_text": "وتعتمد الرسوم على نتيجة القضية والقواعد المتعلقة بالرسوم والتعويضات. في بعض الحالات، قد تغطي المساعدة القانونية أو التأمين أو الدولة التكاليف. سوف نقوم بالتحقق من أي طلب دفع قبل إرساله إليك.",
+   "end": 354.37
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 355.87,
+   "orig_lang": "ar",
+   "orig_text": "لقد أحضرت قرار رخصة البناء والرسومات والصور الخاصة بالقطعة. فهل هذه كافية، أم أنك تحتاج أيضًا إلى أصول وترجمات؟",
+   "answer_start": 374.9,
+   "answer_lang": "sv",
+   "answer_text": "Jag har tagit med bygglovsbeslutet, ritningar och foton av tomten. Räcker det, eller behöver ni original och översättningar också?",
+   "end": 386.16
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 387.66,
+   "orig_lang": "sv",
+   "orig_text": "Det är bra underlag. Lämna kopior i dag och behåll originalen tills vi ber om dem. Handlingar på andra språk ska som regel översättas, och översättningen ska vara korrekt och fullständig.",
+   "answer_start": 414.96,
+   "answer_lang": "ar",
+   "answer_text": "المواد جيدة. أرسل النسخة اليوم واحتفظ بالأصل حتى نطلبه. غالبًا ما تتطلب المستندات المكتوبة باللغات الأخرى ترجمة، ويجب أن تكون الترجمة دقيقة وكاملة.",
+   "end": 430.46
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 431.96,
+   "orig_lang": "ar",
+   "orig_text": "وهذا يؤثر على الأسرة بأكملها. لاحظ أطفالي أنني متوتر وأنني أواجه صعوبة في التركيز في العمل.",
+   "answer_start": 447.2,
+   "answer_lang": "sv",
+   "answer_text": "Det här påverkar hela familjen. Barnen märker att jag är stressad, och jag har svårt att koncentrera mig på jobbet.",
+   "end": 456.26
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 457.76,
+   "orig_lang": "sv",
+   "orig_text": "När det gäller utgången: sakägare kan överklaga bygglov inom tre veckor från delgivning till länsstyrelsen. Inget är avgjort i förväg, och bedömningen bygger på bevisningen och de uppgifter som kommer fram.",
+   "answer_start": 485.18,
+   "answer_lang": "ar",
+   "answer_text": "وفيما يتعلق بالنتيجة: يجوز للأطراف المهتمة الطعن في رخصة البناء أمام المجلس الإداري للمحافظة خلال ثلاثة أسابيع من تقديم الخدمة. لا يوجد شيء محدد مسبقًا وتستند التقييمات إلى الأدلة والمعلومات المقدمة.",
+   "end": 503.64
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 505.14,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني الاستئناف إذا لم أكن راضيًا عن القرار؟ كيف أفعل هذا وإلى متى؟",
+   "answer_start": 517.34,
+   "answer_lang": "sv",
+   "answer_text": "Om jag inte är nöjd med beslutet, kan jag överklaga då? Hur gör jag och hur lång tid har jag på mig?",
+   "end": 525.94
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 527.44,
+   "orig_lang": "sv",
+   "orig_text": "I de flesta fall kan beslutet överklagas inom tre veckor från den dag du fick del av det. Överklagandet ska vara skriftligt, ange vilket beslut det gäller och varför du anser att det är fel. Anvisningar följer med beslutet.",
+   "answer_start": 558.38,
+   "answer_lang": "ar",
+   "answer_text": "في معظم الحالات، يمكنك الاستئناف خلال ثلاثة أسابيع من تاريخ استلام القرار. يجب أن يكون الاستئناف كتابيًا، مع ذكر القرار الذي تم اتخاذه ولماذا تعتقد أنه كان خاطئًا. سيكون خطاب القرار مصحوبًا بالتعليمات.",
+   "end": 578.23
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 579.73,
+   "orig_lang": "ar",
+   "orig_text": "لذلك اسمحوا لي أن ألخص ما يلي: لقد قدمت اليوم قرار رخصة البناء والرسومات والصور الخاصة بالقطعة، في انتظار إشعار كتابي، وسوف أتصل بك إذا كانت هناك أي تغييرات. هل هذا صحيح؟",
+   "answer_start": 606.62,
+   "answer_lang": "sv",
+   "answer_text": "Då sammanfattar jag: jag lämnar bygglovsbeslutet, ritningar och foton av tomten i dag, väntar på skriftligt besked och kontaktar er om något ändras. Stämmer det?",
+   "end": 619.66
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 621.16,
+   "orig_lang": "sv",
+   "orig_text": "Det stämmer. Nästa kontakt sker senast den tjugoförsta maj, eller tidigare om något viktigt händer. Ring kommunens byggnadsnämnd om du får nya handlingar eller om din adress ändras. Tack för i dag.",
+   "answer_start": 651.91,
+   "answer_lang": "ar",
+   "answer_text": "هذا صحيح. سيتم الاتصال التالي في واحد وعشرون مايو على أقصى تقدير، أو قبل ذلك إذا كانت هناك ظروف مهمة. إذا تلقيت مستندات جديدة أو تم تغيير عنوانك، فيرجى الاتصال بلجنة البناء البلدية. شكرا لزيارتكم اليوم.",
+   "end": 673.2
+  }
+ ],
+ "duration": 675.47
+}

@@ -1,0 +1,321 @@
+{
+ "title": "儿科：ADHD评估 (Barn- och ungdomspsykiatri – ADHD-utredning)",
+ "lang": "ar",
+ "stem": "tolk-med-barn-03-adhd",
+ "priority": 87,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Er son är tio år och skolan har beskrivit koncentrationssvårigheter. Berätta hur det märks hemma och i skolan.",
+   "ar": "ابنك عمره عشر سنوات ووصفت المدرسة صعوبات انتباه. أخبريني عن البيت والمدرسة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Han glömmer läxor, tappar bort pennor och kan inte sitta still vid middagen mer än fem minuter. Läraren säger att han avbryter ofta.",
+   "ar": "ينسى الواجبات ويضيع الأقلام ولا يجلس على العشاء أكثر من خمس دقائق. تقول المعلمة إنه يقاطع كثيرًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Utredningen omfattar intervjuer med er och lärare, skattningsskalor som SNAP-IV, psykologtest och läkarundersökning. Symtomen ska ha funnits före tolv års ålder och i minst två miljöer.",
+   "ar": "التقييم يشمل مقابلات معكم والمعلمين ومقاييس مثل مقياس سناب واختبارات نفسية وفحص طبيب. يجب ظهور الأعراض قبل الثانية عشرة وفي بيئتين على الأقل."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Han var redan som femåring väldigt aktiv på förskolan. Betyder det att det är ADHD och inte bara omognad?",
+   "ar": "في الخامسة في الروضة كان كثير الحركة جدًا. هل يعني اضطراب فرط حركة وتشتت انتباه لا مجرد عدم نضج؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tidig debut talar för ADHD, men vi utesluter också sömnbrist, ångest, inlärningssvårigheter och sköldkörtelproblem med blodprov.",
+   "ar": "البداية المبكرة تشير إلى الاضطراب لكن نستبعد أيضًا قلة نوم وقلقًا وصعوبات تعلم ومشاكل غدة درقية بتحاليل دم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Han sover bara sju timmar och spelar datorspel till klockan elva. Kan det förklara allt?",
+   "ar": "ينام سبع ساعات فقط ويلعب ألعاب حاسوب حتى الحادية عشرة. هل يفسر هذا كل شيء؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Sömnbrist förvärrar uppmärksamheten tydligt. Vi börjar med sömnhygien: skärmstopp en timme före läggdags och tio timmars sömn för hans ålder.",
+   "ar": "قلة النوم تزيد مشاكل الانتباه بشكل واضح. سنحسن نظافة النوم أولًا: لا شاشات قبل النوم بساعة ونوم عشر ساعات في عمره."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om diagnosen blir ADHD, måste han ta mediciner resten av livet?",
+   "ar": "إذا شُخص الاضطراب هل يتناول دواء مدى الحياة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, medicin är ett verktyg, ofta under skoltiden. Först ger vi föräldrastöd, skolstrategier som korta instruktioner och sittplats nära läraren.",
+   "ar": "لا، الدواء أداة ويستخدم غالبًا أثناء المدرسة. أولًا دعم والدين واستراتيجيات مدرسية مثل تعليمات قصيرة ومقعد قرب المعلمة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilken medicin används först, och vilka biverkningar ska vi vara uppmärksamma på?",
+   "ar": "ما الدواء الأول وما الآثار الجانبية التي ننتبه إليها؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Metylfenidat är förstahandsval, vi börjar med tio milligram och höjer långsamt varje vecka. Aptitminskning, magont och insomningssvårigheter är vanligast.",
+   "ar": "الميثيلفينيدات الخيار الأول يبدأ بعشرة مليغرامات ويزاد ببطء أسبوعيًا. نقص الشهية وألم البطن وصعوبة النوم الأكثر شيوعًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Påverkar medicinen hjärtat eller tillväxten? Han är redan smal, trettio kilo.",
+   "ar": "هل يؤثر الدواء في القلب أو النمو؟ هو نحيف أصلًا، ثلاثون كيلوغرامًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi mäter puls, blodtryck, längd och vikt före start och var sjätte månad. Vid hjärtsymtom i familjen gör vi EKG först.",
+   "ar": "قبل البدء وكل ستة أشهر نقيس النبض وضغط الدم والطول والوزن. عند أعراض قلب عائلية تخطيط قلب أولًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan han få stöd i skolan utan diagnos, till exempel extra tid på prov?",
+   "ar": "هل تستطيع المدرسة إعطاء دعم دون تشخيص مثل وقت إضافي في الامتحان؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, skolan ska ge stöd utifrån behov, inte diagnos. Åtgärdsprogram kan innehålla bildschema, rörelsepauser var tjugonde minut och mindre grupp vid prov.",
+   "ar": "نعم يجب أن تدعم المدرسة حسب الحاجة لا التشخيص. خطة إجراءات قد تشمل جدول صور واستراحة حركة كل عشرين دقيقة وامتحانًا في مجموعة صغيرة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag oroar mig för stigmatisering. Får han svårare att ta körkort eller göra värnplikt senare?",
+   "ar": "أخاف الوصمة. هل يصعب عليه لاحقًا رخصة قيادة أو خدمة عسكرية؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Diagnosen i sig hindrar inte körkort, men vid medicinering och samsjuklighet kan läkarintyg behövas. Vi dokumenterar funktion, inte bara etiketten.",
+   "ar": "التشخيص وحده لا يمنع رخصة القيادة لكن مع دواء وأمراض مصاحبة قد تلزم شهادة طبيب. نوثق الوظيفة لا الملصق فقط."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då fyller vi i skalorna i kväll och pratar med läraren om sömnrutinerna direkt.",
+   "ar": "سنملأ المقاييس الليلة ونتحدث فورًا مع المعلمة عن عادات النوم إذن."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Er son är tio år och skolan har beskrivit koncentrationssvårigheter. Berätta hur det märks hemma och i skolan.",
+   "answer_start": 17.13,
+   "answer_lang": "ar",
+   "answer_text": "ابنك عمره عشر سنوات ووصفت المدرسة صعوبات انتباه. أخبريني عن البيت والمدرسة.",
+   "end": 25.99
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 27.49,
+   "orig_lang": "ar",
+   "orig_text": "ينسى الواجبات ويضيع الأقلام ولا يجلس على العشاء أكثر من خمس دقائق. تقول المعلمة إنه يقاطع كثيرًا.",
+   "answer_start": 43.34,
+   "answer_lang": "sv",
+   "answer_text": "Han glömmer läxor, tappar bort pennor och kan inte sitta still vid middagen mer än fem minuter. Läraren säger att han avbryter ofta.",
+   "end": 53.95
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 55.45,
+   "orig_lang": "sv",
+   "orig_text": "Utredningen omfattar intervjuer med er och lärare, skattningsskalor som SNAP-IV, psykologtest och läkarundersökning. Symtomen ska ha funnits före tolv års ålder och i minst två miljöer.",
+   "answer_start": 82.28,
+   "answer_lang": "ar",
+   "answer_text": "التقييم يشمل مقابلات معكم والمعلمين ومقاييس مثل مقياس سناب واختبارات نفسية وفحص طبيب. يجب ظهور الأعراض قبل الثانية عشرة وفي بيئتين على الأقل.",
+   "end": 96.87
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 98.37,
+   "orig_lang": "ar",
+   "orig_text": "في الخامسة في الروضة كان كثير الحركة جدًا. هل يعني اضطراب فرط حركة وتشتت انتباه لا مجرد عدم نضج؟",
+   "answer_start": 114.5,
+   "answer_lang": "sv",
+   "answer_text": "Han var redan som femåring väldigt aktiv på förskolan. Betyder det att det är ADHD och inte bara omognad?",
+   "end": 123.62
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 125.12,
+   "orig_lang": "sv",
+   "orig_text": "Tidig debut talar för ADHD, men vi utesluter också sömnbrist, ångest, inlärningssvårigheter och sköldkörtelproblem med blodprov.",
+   "answer_start": 144.23,
+   "answer_lang": "ar",
+   "answer_text": "البداية المبكرة تشير إلى الاضطراب لكن نستبعد أيضًا قلة نوم وقلقًا وصعوبات تعلم ومشاكل غدة درقية بتحاليل دم.",
+   "end": 155.18
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 156.68,
+   "orig_lang": "ar",
+   "orig_text": "ينام سبع ساعات فقط ويلعب ألعاب حاسوب حتى الحادية عشرة. هل يفسر هذا كل شيء؟",
+   "answer_start": 170.52,
+   "answer_lang": "sv",
+   "answer_text": "Han sover bara sju timmar och spelar datorspel till klockan elva. Kan det förklara allt?",
+   "end": 178.61
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 180.11,
+   "orig_lang": "sv",
+   "orig_text": "Sömnbrist förvärrar uppmärksamheten tydligt. Vi börjar med sömnhygien: skärmstopp en timme före läggdags och tio timmars sömn för hans ålder.",
+   "answer_start": 201.33,
+   "answer_lang": "ar",
+   "answer_text": "قلة النوم تزيد مشاكل الانتباه بشكل واضح. سنحسن نظافة النوم أولًا: لا شاشات قبل النوم بساعة ونوم عشر ساعات في عمره.",
+   "end": 213.42
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 214.92,
+   "orig_lang": "ar",
+   "orig_text": "إذا شُخص الاضطراب هل يتناول دواء مدى الحياة؟",
+   "answer_start": 222.3,
+   "answer_lang": "sv",
+   "answer_text": "Om diagnosen blir ADHD, måste han ta mediciner resten av livet?",
+   "end": 228.23
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 229.73,
+   "orig_lang": "sv",
+   "orig_text": "Nej, medicin är ett verktyg, ofta under skoltiden. Först ger vi föräldrastöd, skolstrategier som korta instruktioner och sittplats nära läraren.",
+   "answer_start": 253.19,
+   "answer_lang": "ar",
+   "answer_text": "لا، الدواء أداة ويستخدم غالبًا أثناء المدرسة. أولًا دعم والدين واستراتيجيات مدرسية مثل تعليمات قصيرة ومقعد قرب المعلمة.",
+   "end": 266.06
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 267.56,
+   "orig_lang": "ar",
+   "orig_text": "ما الدواء الأول وما الآثار الجانبية التي ننتبه إليها؟",
+   "answer_start": 276.34,
+   "answer_lang": "sv",
+   "answer_text": "Vilken medicin används först, och vilka biverkningar ska vi vara uppmärksamma på?",
+   "end": 282.97
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 284.47,
+   "orig_lang": "sv",
+   "orig_text": "Metylfenidat är förstahandsval, vi börjar med tio milligram och höjer långsamt varje vecka. Aptitminskning, magont och insomningssvårigheter är vanligast.",
+   "answer_start": 308.49,
+   "answer_lang": "ar",
+   "answer_text": "الميثيلفينيدات الخيار الأول يبدأ بعشرة مليغرامات ويزاد ببطء أسبوعيًا. نقص الشهية وألم البطن وصعوبة النوم الأكثر شيوعًا.",
+   "end": 320.56
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 322.06,
+   "orig_lang": "ar",
+   "orig_text": "هل يؤثر الدواء في القلب أو النمو؟ هو نحيف أصلًا، ثلاثون كيلوغرامًا.",
+   "answer_start": 335.19,
+   "answer_lang": "sv",
+   "answer_text": "Påverkar medicinen hjärtat eller tillväxten? Han är redan smal, trettio kilo.",
+   "end": 343.44
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 344.94,
+   "orig_lang": "sv",
+   "orig_text": "Vi mäter puls, blodtryck, längd och vikt före start och var sjätte månad. Vid hjärtsymtom i familjen gör vi EKG först.",
+   "answer_start": 365.12,
+   "answer_lang": "ar",
+   "answer_text": "قبل البدء وكل ستة أشهر نقيس النبض وضغط الدم والطول والوزن. عند أعراض قلب عائلية تخطيط قلب أولًا.",
+   "end": 375.34
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 376.84,
+   "orig_lang": "ar",
+   "orig_text": "هل تستطيع المدرسة إعطاء دعم دون تشخيص مثل وقت إضافي في الامتحان؟",
+   "answer_start": 387.35,
+   "answer_lang": "sv",
+   "answer_text": "Kan han få stöd i skolan utan diagnos, till exempel extra tid på prov?",
+   "end": 393.83
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 395.33,
+   "orig_lang": "sv",
+   "orig_text": "Ja, skolan ska ge stöd utifrån behov, inte diagnos. Åtgärdsprogram kan innehålla bildschema, rörelsepauser var tjugonde minut och mindre grupp vid prov.",
+   "answer_start": 419.08,
+   "answer_lang": "ar",
+   "answer_text": "نعم يجب أن تدعم المدرسة حسب الحاجة لا التشخيص. خطة إجراءات قد تشمل جدول صور واستراحة حركة كل عشرين دقيقة وامتحانًا في مجموعة صغيرة.",
+   "end": 432.64
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 434.14,
+   "orig_lang": "ar",
+   "orig_text": "أخاف الوصمة. هل يصعب عليه لاحقًا رخصة قيادة أو خدمة عسكرية؟",
+   "answer_start": 446.01,
+   "answer_lang": "sv",
+   "answer_text": "Jag oroar mig för stigmatisering. Får han svårare att ta körkort eller göra värnplikt senare?",
+   "end": 454.44
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 455.94,
+   "orig_lang": "sv",
+   "orig_text": "Diagnosen i sig hindrar inte körkort, men vid medicinering och samsjuklighet kan läkarintyg behövas. Vi dokumenterar funktion, inte bara etiketten.",
+   "answer_start": 479.54,
+   "answer_lang": "ar",
+   "answer_text": "التشخيص وحده لا يمنع رخصة القيادة لكن مع دواء وأمراض مصاحبة قد تلزم شهادة طبيب. نوثق الوظيفة لا الملصق فقط.",
+   "end": 491.13
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 492.63,
+   "orig_lang": "ar",
+   "orig_text": "سنملأ المقاييس الليلة ونتحدث فورًا مع المعلمة عن عادات النوم إذن.",
+   "answer_start": 502.86,
+   "answer_lang": "sv",
+   "answer_text": "Då fyller vi i skalorna i kväll och pratar med läraren om sömnrutinerna direkt.",
+   "end": 508.76
+  }
+ ],
+ "duration": 511.07
+}

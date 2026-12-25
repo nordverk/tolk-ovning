@@ -1,0 +1,291 @@
+{
+ "title": "罚款 Böter",
+ "lang": "ar",
+ "stem": "tolk-jur-polis-13-boter",
+ "domain": "legal",
+ "group": "legal",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till polisen. I dag ska vi gå igenom dagsböter efter en fortkörning och ordningsbot. Tolken tolkar allt som sägs och har tystnadsplikt. Har du några frågor innan vi börjar?",
+   "ar": "مرحبا بكم في الشرطة. اليوم نتعامل مع الغرامات اليومية وغرامات النظام بعد السرعة. سيقوم المترجم بترجمة كل ما يقال ويلتزم بالحفاظ على سريته. هل لديك أي أسئلة قبل البدء؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag körde åttioåtta kilometer i timmen där gränsen var sjuttio. Polisen sa att boten kan bli flera tusen kronor.",
+   "ar": "قدت السيارة بسرعة تصل إلى ثمانية وثمانون كيلومترًا في الساعة على طريق تبلغ السرعة القصوى فيه سبعون. وقالت الشرطة إن الغرامة قد تصل إلى عدة آلاف من الكرونات."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kan du berätta mer detaljerat: när hände det, var befann du dig, och vilka andra personer var inblandade? Det är viktigt att skilja på vad du själv såg och vad andra har berättat.",
+   "ar": "هل يمكنك الخوض في مزيد من التفاصيل: متى حدث ذلك، وأين كنت، ومن كان متورطًا أيضًا؟ من المهم التمييز بين ما تراه بعينك وما يقوله لك الآخرون."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det var den tjugoförsta maj, ungefär klockan tjugo. Jag minns det tydligt eftersom jag ringde min syster direkt efteråt. Hon kan bekräfta tidpunkten.",
+   "ar": "كانت الساعة حوالي الساعة الثامنة مساء يوم واحد وعشرون مايو. أتذكر ذلك بوضوح لأنني اتصلت بأختي بعد ذلك مباشرة. يمكنها تأكيد الوقت."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Den rättsliga grunden finns främst i BrB, RB. Det betyder att vi måste pröva omständigheterna noggrant och att beslutet ska motiveras skriftligt.",
+   "ar": "الأساس القانوني هو بشكل رئيسي في BrB، RB. وهذا يعني أنه يجب علينا مراجعة الوضع بعناية ويجب أن تكون القرارات مكتوبة مع الأسباب."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är orolig för konsekvenserna. Kan det här påverka mitt arbete, min bostad eller mitt uppehållstillstånd? Jag har aldrig varit i en sådan här situation förut.",
+   "ar": "أنا قلق بشأن العواقب. هل سيؤثر ذلك على وظيفتي أو مسكني أو تصريح إقامتي؟ لم يسبق لي أن واجهت هذا الوضع."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag förstår oron. Nästa steg är att polisen går igenom underlaget, hör berörda personer och därefter fattar beslut eller lämnar ärendet vidare. Du kommer att få besked skriftligt.",
+   "ar": "أنا أفهم مخاوفك. والخطوة التالية هي قيام الشرطة بمراجعة المواد والاستماع إلى المعنيين ثم اتخاذ قرار أو تسليم القضية. سيتم إخطارك كتابيًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad kostar det för mig? Jag har hört belopp som trettiofem tusen kronor, men jag vet inte om det gäller mig eller motparten.",
+   "ar": "كم أحتاج أن أدفع؟ سمعت أن هناك مبلغًا يقارب خمسة وثلاثين ألف كرونة، لكن لا أعلم إن كان لي أم للطرف الآخر."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kostnaden beror på ärendets utgång och på reglerna om avgifter och ersättning. I vissa fall kan rättshjälp, försäkring eller staten stå för kostnaden. Vi kontrollerar det innan något krav skickas till dig.",
+   "ar": "وتعتمد الرسوم على نتيجة القضية والقواعد المتعلقة بالرسوم والتعويضات. في بعض الحالات، قد تغطي المساعدة القانونية أو التأمين أو الدولة التكاليف. سوف نقوم بالتحقق من أي طلب دفع قبل إرساله إليك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har tagit med inkomstuppgifter och botföreläggandet. Räcker det, eller behöver ni original och översättningar också?",
+   "ar": "أحضرت معلومات الدخل وأمر العقوبة. فهل هذه كافية، أم أنك تحتاج أيضًا إلى أصول وترجمات؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är bra underlag. Lämna kopior i dag och behåll originalen tills vi ber om dem. Handlingar på andra språk ska som regel översättas, och översättningen ska vara korrekt och fullständig.",
+   "ar": "المواد جيدة. أرسل النسخة اليوم واحتفظ بالأصل حتى نطلبه. غالبًا ما تتطلب المستندات المكتوبة باللغات الأخرى ترجمة، ويجب أن تكون الترجمة دقيقة وكاملة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det här påverkar hela familjen. Barnen märker att jag är stressad, och jag har svårt att koncentrera mig på jobbet.",
+   "ar": "وهذا يؤثر على الأسرة بأكملها. لاحظ أطفالي أنني متوتر وأنني أواجه صعوبة في التركيز في العمل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "När det gäller utgången: dagsböter bestäms efter brottets allvar och din ekonomiska förmåga, och kan betalas i delbetalningar efter ansökan. Inget är avgjort i förväg, och bedömningen bygger på bevisningen och de uppgifter som kommer fram.",
+   "ar": "بالنسبة للنتائج: الغرامة اليومية تحدد حسب خطورة الجريمة وقدرتك المالية، ويمكن دفعها بالتقسيط عند الطلب. لا يوجد شيء محدد مسبقًا وتستند التقييمات إلى الأدلة والمعلومات المقدمة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag inte är nöjd med beslutet, kan jag överklaga då? Hur gör jag och hur lång tid har jag på mig?",
+   "ar": "هل يمكنني الاستئناف إذا لم أكن راضيًا عن القرار؟ كيف أفعل هذا وإلى متى؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "I de flesta fall kan beslutet överklagas inom tre veckor från den dag du fick del av det. Överklagandet ska vara skriftligt, ange vilket beslut det gäller och varför du anser att det är fel. Anvisningar följer med beslutet.",
+   "ar": "في معظم الحالات، يمكنك الاستئناف خلال ثلاثة أسابيع من تاريخ استلام القرار. يجب أن يكون الاستئناف كتابيًا، مع ذكر القرار الذي تم اتخاذه ولماذا تعتقد أنه كان خاطئًا. سيكون خطاب القرار مصحوبًا بالتعليمات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Då sammanfattar jag: jag lämnar inkomstuppgifter och botföreläggandet i dag, väntar på skriftligt besked och kontaktar er om något ändras. Stämmer det?",
+   "ar": "اسمحوا لي أن ألخص ما يلي: لقد قدمت معلومات دخلي وأمر العقوبة اليوم، في انتظار إشعار كتابي، وسوف أتصل بك إذا كانت هناك أي تغييرات. هل هذا صحيح؟"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till polisen. I dag ska vi gå igenom dagsböter efter en fortkörning och ordningsbot. Tolken tolkar allt som sägs och har tystnadsplikt. Har du några frågor innan vi börjar?",
+   "answer_start": 29.48,
+   "answer_lang": "ar",
+   "answer_text": "مرحبا بكم في الشرطة. اليوم نتعامل مع الغرامات اليومية وغرامات النظام بعد السرعة. سيقوم المترجم بترجمة كل ما يقال ويلتزم بالحفاظ على سريته. هل لديك أي أسئلة قبل البدء؟",
+   "end": 47.27
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 48.77,
+   "orig_lang": "ar",
+   "orig_text": "قدت السيارة بسرعة تصل إلى ثمانية وثمانون كيلومترًا في الساعة على طريق تبلغ السرعة القصوى فيه سبعون. وقالت الشرطة إن الغرامة قد تصل إلى عدة آلاف من الكرونات.",
+   "answer_start": 71.87,
+   "answer_lang": "sv",
+   "answer_text": "Jag körde åttioåtta kilometer i timmen där gränsen var sjuttio. Polisen sa att boten kan bli flera tusen kronor.",
+   "end": 81.11
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 82.61,
+   "orig_lang": "sv",
+   "orig_text": "Kan du berätta mer detaljerat: när hände det, var befann du dig, och vilka andra personer var inblandade? Det är viktigt att skilja på vad du själv såg och vad andra har berättat.",
+   "answer_start": 105.75,
+   "answer_lang": "ar",
+   "answer_text": "هل يمكنك الخوض في مزيد من التفاصيل: متى حدث ذلك، وأين كنت، ومن كان متورطًا أيضًا؟ من المهم التمييز بين ما تراه بعينك وما يقوله لك الآخرون.",
+   "end": 120.1
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 121.6,
+   "orig_lang": "ar",
+   "orig_text": "كانت الساعة حوالي الساعة الثامنة مساء يوم واحد وعشرون مايو. أتذكر ذلك بوضوح لأنني اتصلت بأختي بعد ذلك مباشرة. يمكنها تأكيد الوقت.",
+   "answer_start": 144.14,
+   "answer_lang": "sv",
+   "answer_text": "Det var den tjugoförsta maj, ungefär klockan tjugo. Jag minns det tydligt eftersom jag ringde min syster direkt efteråt. Hon kan bekräfta tidpunkten.",
+   "end": 156.72
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 158.22,
+   "orig_lang": "sv",
+   "orig_text": "Den rättsliga grunden finns främst i BrB, RB. Det betyder att vi måste pröva omständigheterna noggrant och att beslutet ska motiveras skriftligt.",
+   "answer_start": 179.95,
+   "answer_lang": "ar",
+   "answer_text": "الأساس القانوني هو بشكل رئيسي في BrB، RB. وهذا يعني أنه يجب علينا مراجعة الوضع بعناية ويجب أن تكون القرارات مكتوبة مع الأسباب.",
+   "end": 193.6
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 195.1,
+   "orig_lang": "ar",
+   "orig_text": "أنا قلق بشأن العواقب. هل سيؤثر ذلك على وظيفتي أو مسكني أو تصريح إقامتي؟ لم يسبق لي أن واجهت هذا الوضع.",
+   "answer_start": 214.36,
+   "answer_lang": "sv",
+   "answer_text": "Jag är orolig för konsekvenserna. Kan det här påverka mitt arbete, min bostad eller mitt uppehållstillstånd? Jag har aldrig varit i en sådan här situation förut.",
+   "end": 228.1
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 229.6,
+   "orig_lang": "sv",
+   "orig_text": "Jag förstår oron. Nästa steg är att polisen går igenom underlaget, hör berörda personer och därefter fattar beslut eller lämnar ärendet vidare. Du kommer att få besked skriftligt.",
+   "answer_start": 256.9,
+   "answer_lang": "ar",
+   "answer_text": "أنا أفهم مخاوفك. والخطوة التالية هي قيام الشرطة بمراجعة المواد والاستماع إلى المعنيين ثم اتخاذ قرار أو تسليم القضية. سيتم إخطارك كتابيًا.",
+   "end": 271.44
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 272.94,
+   "orig_lang": "ar",
+   "orig_text": "كم أحتاج أن أدفع؟ سمعت أن هناك مبلغًا يقارب خمسة وثلاثين ألف كرونة، لكن لا أعلم إن كان لي أم للطرف الآخر.",
+   "answer_start": 290.8,
+   "answer_lang": "sv",
+   "answer_text": "Vad kostar det för mig? Jag har hört belopp som trettiofem tusen kronor, men jag vet inte om det gäller mig eller motparten.",
+   "end": 299.94
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 301.44,
+   "orig_lang": "sv",
+   "orig_text": "Kostnaden beror på ärendets utgång och på reglerna om avgifter och ersättning. I vissa fall kan rättshjälp, försäkring eller staten stå för kostnaden. Vi kontrollerar det innan något krav skickas till dig.",
+   "answer_start": 330.72,
+   "answer_lang": "ar",
+   "answer_text": "وتعتمد الرسوم على نتيجة القضية والقواعد المتعلقة بالرسوم والتعويضات. في بعض الحالات، قد تغطي المساعدة القانونية أو التأمين أو الدولة التكاليف. سوف نقوم بالتحقق من أي طلب دفع قبل إرساله إليك.",
+   "end": 349.56
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 351.06,
+   "orig_lang": "ar",
+   "orig_text": "أحضرت معلومات الدخل وأمر العقوبة. فهل هذه كافية، أم أنك تحتاج أيضًا إلى أصول وترجمات؟",
+   "answer_start": 367.19,
+   "answer_lang": "sv",
+   "answer_text": "Jag har tagit med inkomstuppgifter och botföreläggandet. Räcker det, eller behöver ni original och översättningar också?",
+   "end": 377.37
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 378.87,
+   "orig_lang": "sv",
+   "orig_text": "Det är bra underlag. Lämna kopior i dag och behåll originalen tills vi ber om dem. Handlingar på andra språk ska som regel översättas, och översättningen ska vara korrekt och fullständig.",
+   "answer_start": 406.17,
+   "answer_lang": "ar",
+   "answer_text": "المواد جيدة. أرسل النسخة اليوم واحتفظ بالأصل حتى نطلبه. غالبًا ما تتطلب المستندات المكتوبة باللغات الأخرى ترجمة، ويجب أن تكون الترجمة دقيقة وكاملة.",
+   "end": 421.67
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 423.17,
+   "orig_lang": "ar",
+   "orig_text": "وهذا يؤثر على الأسرة بأكملها. لاحظ أطفالي أنني متوتر وأنني أواجه صعوبة في التركيز في العمل.",
+   "answer_start": 438.41,
+   "answer_lang": "sv",
+   "answer_text": "Det här påverkar hela familjen. Barnen märker att jag är stressad, och jag har svårt att koncentrera mig på jobbet.",
+   "end": 447.46
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 448.96,
+   "orig_lang": "sv",
+   "orig_text": "När det gäller utgången: dagsböter bestäms efter brottets allvar och din ekonomiska förmåga, och kan betalas i delbetalningar efter ansökan. Inget är avgjort i förväg, och bedömningen bygger på bevisningen och de uppgifter som kommer fram.",
+   "answer_start": 480.05,
+   "answer_lang": "ar",
+   "answer_text": "بالنسبة للنتائج: الغرامة اليومية تحدد حسب خطورة الجريمة وقدرتك المالية، ويمكن دفعها بالتقسيط عند الطلب. لا يوجد شيء محدد مسبقًا وتستند التقييمات إلى الأدلة والمعلومات المقدمة.",
+   "end": 497.62
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 499.12,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني الاستئناف إذا لم أكن راضيًا عن القرار؟ كيف أفعل هذا وإلى متى؟",
+   "answer_start": 511.32,
+   "answer_lang": "sv",
+   "answer_text": "Om jag inte är nöjd med beslutet, kan jag överklaga då? Hur gör jag och hur lång tid har jag på mig?",
+   "end": 519.92
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 521.42,
+   "orig_lang": "sv",
+   "orig_text": "I de flesta fall kan beslutet överklagas inom tre veckor från den dag du fick del av det. Överklagandet ska vara skriftligt, ange vilket beslut det gäller och varför du anser att det är fel. Anvisningar följer med beslutet.",
+   "answer_start": 552.36,
+   "answer_lang": "ar",
+   "answer_text": "في معظم الحالات، يمكنك الاستئناف خلال ثلاثة أسابيع من تاريخ استلام القرار. يجب أن يكون الاستئناف كتابيًا، مع ذكر القرار الذي تم اتخاذه ولماذا تعتقد أنه كان خاطئًا. سيكون خطاب القرار مصحوبًا بالتعليمات.",
+   "end": 572.21
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 573.71,
+   "orig_lang": "ar",
+   "orig_text": "اسمحوا لي أن ألخص ما يلي: لقد قدمت معلومات دخلي وأمر العقوبة اليوم، في انتظار إشعار كتابي، وسوف أتصل بك إذا كانت هناك أي تغييرات. هل هذا صحيح؟",
+   "answer_start": 597.42,
+   "answer_lang": "sv",
+   "answer_text": "Då sammanfattar jag: jag lämnar inkomstuppgifter och botföreläggandet i dag, väntar på skriftligt besked och kontaktar er om något ändras. Stämmer det?",
+   "end": 609.47
+  }
+ ],
+ "duration": 611.71
+}

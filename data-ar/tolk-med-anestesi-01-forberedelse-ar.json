@@ -1,0 +1,321 @@
+{
+ "title": "麻醉科：术前麻醉评估 (Anestesi – preoperativ bedömning)",
+ "lang": "ar",
+ "stem": "tolk-med-anestesi-01-forberedelse",
+ "priority": 100,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Jag är narkosläkare och ska bedöma dig inför galloperationen på torsdag. Har du blivit sövd förut?",
+   "ar": "أنا طبيبة التخدير وسأقيمك قبل عملية المرارة الخميس. هل خضعت لتخدير عام من قبل؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, för tio år sedan för knäet. Jag mådde mycket illa och kräktes efteråt.",
+   "ar": "نعم قبل عشر سنوات في عملية ركبة. بعدها غثيان وقيء شديدان."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det antecknar vi som risk för postoperativt illamående, PONV. Du får förebyggande medicin och vi väljer läkemedel som ger mindre illamående.",
+   "ar": "سندوّن خطر غثيان وقيء بعد العملية. ستحصل على أدوية وقاية وسنختار أدوية أقل إثارة للغثيان."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har högt blodtryck och tar metoprolol och enalapril. Ska jag ta dem på operationsdagen?",
+   "ar": "لدي ارتفاع ضغط وأتناول ميتوبرولول وإنالابريل. هل آخذهما يوم العملية؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ta metoprolol som vanligt med en liten klunk vatten, men hoppa över enalapril på morgonen eftersom den kan sänka blodtrycket för mycket under narkos.",
+   "ar": "الميتوبرولول كالمعتاد مع رشفة ماء صغيرة لكن أوقف الإنالابريل صباحًا لأنه قد يخفض ضغط الدم كثيرًا أثناء التخدير."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har också diabetes och tar metformin. Och jag tar apixaban för förmaksflimmer.",
+   "ar": "لدي سكري أيضًا وأتناول ميتفورمين. وأبيكسابان للرجفان الأذيني."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Metformin pausas operationsdagen. Apixaban ska sättas ut fyrtioåtta timmar före eftersom blödningsrisken annars blir för hög; kirurgen har godkänt det.",
+   "ar": "يوقف الميتفورمين يوم العملية. الأبيكسابان يجب إيقافه قبل ثمانٍ وأربعين ساعة وإلا خطر النزف عالٍ جدًا؛ الجراح وافق."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur länge måste jag fasta? Jag blir så törstig.",
+   "ar": "كم أصوم؟ سأعطش جدًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ingen fast föda sex timmar före och ingen dryck två timmar före. Klara drycker som vatten och saft är okej fram till två timmar innan.",
+   "ar": "لا طعام صلب قبل العملية بست ساعات ولا شرب قبل ساعتين. سوائل صافية مثل ماء وعصير يمكن شربها حتى قبل ساعتين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är allergisk mot latex och fick utslag av penicillin som barn.",
+   "ar": "لدي حساسية لاتكس وبنسلين سبب طفحًا في طفولتي."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi använder latexfria handskar och material, och antibiotikavalet anpassas. Har du lösa tänder, tandprotes eller svårt att gapa?",
+   "ar": "سنستخدم قفازات ومواد دون لاتكس ونعدل اختيار المضاد الحيوي. هل لديك أسنان رخوة أو طقم أسنان أو صعوبة فتح فم؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har en krona framtill men inga lösa tänder. Nacken är lite stel efter en bilolycka.",
+   "ar": "لدي تاج في الأمام لكن لا أسنان رخوة. رقبتي متيبسة قليلًا بعد حادث سيارة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag undersöker luftvägen, munöppningen och nackrörligheten. Din ASA-klass är tre på grund av hjärt- och lungsjukdomarna.",
+   "ar": "سأفحص مجرى الهواء وفتح الفم وحركة الرقبة. بسبب مرض قلب ورئة تصنيفك في الجمعية الأمريكية لأطباء التخدير الدرجة الثالثة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kommer jag att få ryggbedövning eller bli helt sövd?",
+   "ar": "هل أحصل على تخدير نخاعي أم أنام تمامًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid titthålsoperation av gallan behövs generell anestesi med andningstub. Du sover djupt, känner ingenting och vi övervakar hjärta, blodtryck och syresättning hela tiden.",
+   "ar": "عملية مرارة بالمنظار تحتاج تخديرًا عامًا مع أنبوب تنفس. ستنام عميقًا ولا تشعر بشيء ونراقب القلب وضغط الدم وتشبع الأكسجين طوال الوقت."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag röker tio cigaretter om dagen och dricker vin på helgerna. Måste jag sluta?",
+   "ar": "أدخن عشر سجائر يوميًا وأشرب نبيذًا في عطلة نهاية الأسبوع. هل يجب الإقلاع؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Rökstopp även några dagar före minskar risken för hosta och lungkomplikationer. Alkohol ska undvikas dygnet före operationen.",
+   "ar": "حتى إقلاع أيام قبل العملية يقلل خطر سعال ومضاعفات رئة. يجب تجنب الكحول قبل العملية بأربعٍ وعشرين ساعة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, nu känner jag mig lugnare. Jag fastar från midnatt och tar bara metoprolol på morgonen.",
+   "ar": "شكرًا أنا مطمئن أكثر الآن. سأصوم من منتصف الليل وآخذ الميتوبرولول فقط صباحًا."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag är narkosläkare och ska bedöma dig inför galloperationen på torsdag. Har du blivit sövd förut?",
+   "answer_start": 15.82,
+   "answer_lang": "ar",
+   "answer_text": "أنا طبيبة التخدير وسأقيمك قبل عملية المرارة الخميس. هل خضعت لتخدير عام من قبل؟",
+   "end": 24.55
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 26.05,
+   "orig_lang": "ar",
+   "orig_text": "نعم قبل عشر سنوات في عملية ركبة. بعدها غثيان وقيء شديدان.",
+   "answer_start": 37.78,
+   "answer_lang": "sv",
+   "answer_text": "Ja, för tio år sedan för knäet. Jag mådde mycket illa och kräktes efteråt.",
+   "end": 45.8
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 47.3,
+   "orig_lang": "sv",
+   "orig_text": "Det antecknar vi som risk för postoperativt illamående, PONV. Du får förebyggande medicin och vi väljer läkemedel som ger mindre illamående.",
+   "answer_start": 68.56,
+   "answer_lang": "ar",
+   "answer_text": "سندوّن خطر غثيان وقيء بعد العملية. ستحصل على أدوية وقاية وسنختار أدوية أقل إثارة للغثيان.",
+   "end": 79.17
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 80.67,
+   "orig_lang": "ar",
+   "orig_text": "لدي ارتفاع ضغط وأتناول ميتوبرولول وإنالابريل. هل آخذهما يوم العملية؟",
+   "answer_start": 93.24,
+   "answer_lang": "sv",
+   "answer_text": "Jag har högt blodtryck och tar metoprolol och enalapril. Ska jag ta dem på operationsdagen?",
+   "end": 101.69
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 103.19,
+   "orig_lang": "sv",
+   "orig_text": "Ta metoprolol som vanligt med en liten klunk vatten, men hoppa över enalapril på morgonen eftersom den kan sänka blodtrycket för mycket under narkos.",
+   "answer_start": 122.11,
+   "answer_lang": "ar",
+   "answer_text": "الميتوبرولول كالمعتاد مع رشفة ماء صغيرة لكن أوقف الإنالابريل صباحًا لأنه قد يخفض ضغط الدم كثيرًا أثناء التخدير.",
+   "end": 132.19
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 133.69,
+   "orig_lang": "ar",
+   "orig_text": "لدي سكري أيضًا وأتناول ميتفورمين. وأبيكسابان للرجفان الأذيني.",
+   "answer_start": 145.89,
+   "answer_lang": "sv",
+   "answer_text": "Jag har också diabetes och tar metformin. Och jag tar apixaban för förmaksflimmer.",
+   "end": 153.77
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 155.27,
+   "orig_lang": "sv",
+   "orig_text": "Metformin pausas operationsdagen. Apixaban ska sättas ut fyrtioåtta timmar före eftersom blödningsrisken annars blir för hög; kirurgen har godkänt det.",
+   "answer_start": 177.97,
+   "answer_lang": "ar",
+   "answer_text": "يوقف الميتفورمين يوم العملية. الأبيكسابان يجب إيقافه قبل ثمانٍ وأربعين ساعة وإلا خطر النزف عالٍ جدًا؛ الجراح وافق.",
+   "end": 189.73
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 191.23,
+   "orig_lang": "ar",
+   "orig_text": "كم أصوم؟ سأعطش جدًا.",
+   "answer_start": 198.89,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge måste jag fasta? Jag blir så törstig.",
+   "end": 204.41
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 205.91,
+   "orig_lang": "sv",
+   "orig_text": "Ingen fast föda sex timmar före och ingen dryck två timmar före. Klara drycker som vatten och saft är okej fram till två timmar innan.",
+   "answer_start": 225.96,
+   "answer_lang": "ar",
+   "answer_text": "لا طعام صلب قبل العملية بست ساعات ولا شرب قبل ساعتين. سوائل صافية مثل ماء وعصير يمكن شربها حتى قبل ساعتين.",
+   "end": 237.74
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 239.24,
+   "orig_lang": "ar",
+   "orig_text": "لدي حساسية لاتكس وبنسلين سبب طفحًا في طفولتي.",
+   "answer_start": 247.83,
+   "answer_lang": "sv",
+   "answer_text": "Jag är allergisk mot latex och fick utslag av penicillin som barn.",
+   "end": 253.49
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 254.99,
+   "orig_lang": "sv",
+   "orig_text": "Vi använder latexfria handskar och material, och antibiotikavalet anpassas. Har du lösa tänder, tandprotes eller svårt att gapa?",
+   "answer_start": 276.24,
+   "answer_lang": "ar",
+   "answer_text": "سنستخدم قفازات ومواد دون لاتكس ونعدل اختيار المضاد الحيوي. هل لديك أسنان رخوة أو طقم أسنان أو صعوبة فتح فم؟",
+   "end": 287.9
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 289.4,
+   "orig_lang": "ar",
+   "orig_text": "لدي تاج في الأمام لكن لا أسنان رخوة. رقبتي متيبسة قليلًا بعد حادث سيارة.",
+   "answer_start": 303.19,
+   "answer_lang": "sv",
+   "answer_text": "Jag har en krona framtill men inga lösa tänder. Nacken är lite stel efter en bilolycka.",
+   "end": 311.52
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 313.02,
+   "orig_lang": "sv",
+   "orig_text": "Jag undersöker luftvägen, munöppningen och nackrörligheten. Din ASA-klass är tre på grund av hjärt- och lungsjukdomarna.",
+   "answer_start": 331.99,
+   "answer_lang": "ar",
+   "answer_text": "سأفحص مجرى الهواء وفتح الفم وحركة الرقبة. بسبب مرض قلب ورئة تصنيفك في الجمعية الأمريكية لأطباء التخدير الدرجة الثالثة.",
+   "end": 343.94
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 345.44,
+   "orig_lang": "ar",
+   "orig_text": "هل أحصل على تخدير نخاعي أم أنام تمامًا؟",
+   "answer_start": 352.68,
+   "answer_lang": "sv",
+   "answer_text": "Kommer jag att få ryggbedövning eller bli helt sövd?",
+   "end": 357.08
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 358.58,
+   "orig_lang": "sv",
+   "orig_text": "Vid titthålsoperation av gallan behövs generell anestesi med andningstub. Du sover djupt, känner ingenting och vi övervakar hjärta, blodtryck och syresättning hela tiden.",
+   "answer_start": 383.95,
+   "answer_lang": "ar",
+   "answer_text": "عملية مرارة بالمنظار تحتاج تخديرًا عامًا مع أنبوب تنفس. ستنام عميقًا ولا تشعر بشيء ونراقب القلب وضغط الدم وتشبع الأكسجين طوال الوقت.",
+   "end": 397.32
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 398.82,
+   "orig_lang": "ar",
+   "orig_text": "أدخن عشر سجائر يوميًا وأشرب نبيذًا في عطلة نهاية الأسبوع. هل يجب الإقلاع؟",
+   "answer_start": 412.47,
+   "answer_lang": "sv",
+   "answer_text": "Jag röker tio cigaretter om dagen och dricker vin på helgerna. Måste jag sluta?",
+   "end": 419.6
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 421.1,
+   "orig_lang": "sv",
+   "orig_text": "Rökstopp även några dagar före minskar risken för hosta och lungkomplikationer. Alkohol ska undvikas dygnet före operationen.",
+   "answer_start": 440.63,
+   "answer_lang": "ar",
+   "answer_text": "حتى إقلاع أيام قبل العملية يقلل خطر سعال ومضاعفات رئة. يجب تجنب الكحول قبل العملية بأربعٍ وعشرين ساعة.",
+   "end": 451.96
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 453.46,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا أنا مطمئن أكثر الآن. سأصوم من منتصف الليل وآخذ الميتوبرولول فقط صباحًا.",
+   "answer_start": 467.81,
+   "answer_lang": "sv",
+   "answer_text": "Tack, nu känner jag mig lugnare. Jag fastar från midnatt och tar bara metoprolol på morgonen.",
+   "end": 476.31
+  }
+ ],
+ "duration": 478.64
+}

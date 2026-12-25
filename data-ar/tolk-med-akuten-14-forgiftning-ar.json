@@ -1,0 +1,304 @@
+{
+ "title": "急诊：中毒与服药过量 (Akuten – förgiftning, läkemedelsöverdos)",
+ "lang": "ar",
+ "stem": "tolk-med-akuten-14-forgiftning",
+ "priority": 44,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du fördes hit efter att ha tagit för många tabletter. Vad tog du, hur många och när?",
+   "ar": "مرحبًا، أُحضرت بعد تناول جرعة زائدة. ماذا تناولت وكم ومتى؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Paracetamol, tjugo tabletter om femhundra milligram, för ungefär en timme sedan. Jag ångrar mig och blev rädd.",
+   "ar": "باراسيتامول، عشرين قرصًا من خمسمائة مليغرام، قبل حوالي ساعة. ندمت وخفت."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är tio gram, en farlig dos för levern. Tog du något annat, alkohol eller lugnande? Var det i suicidsyfte?",
+   "ar": "هذه عشرة غرامات، جرعة خطيرة على الكبد. هل تناولت شيئًا آخر أو كحولًا أو مهدئات؟ هل كان بقصد الانتحار؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Bara paracetamol och ett glas vin. Jag ville försvinna en stund, men nu vill jag leva. Jag ringde själv 112.",
+   "ar": "الباراسيتامول وكأس كحول فقط. أردت الاختفاء قليلًا، لكن الآن أريد العيش. اتصلت بنفسي برقم واحد واحد اثنين."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det var bra att du larmade snabbt. Är du illamående, yr eller har du ont i magen? Hur mycket väger du?",
+   "ar": "جيد أنك أنذرت بسرعة. هل لديك غثيان أو دوخة أو ألم بطن؟ كم وزنك؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Lite illamående. Jag väger sextioåtta kilo. Inga allergier.",
+   "ar": "غثيان قليل. وزني ثمانية وستون كيلوغرامًا. لا حساسية."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Eftersom det gått en timme kan aktivt kol fortfarande hjälpa till att binda läkemedlet i magen. Det smakar illa men minskar upptaget.",
+   "ar": "لأنه مرت ساعة، ما زال الفحم النشط قادرًا على ربط الدواء في المعدة. طعمه سيئ لكنه يقلل الامتصاص."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kommer levern att skadas? Jag känner mig nästan normal.",
+   "ar": "هل سيتضرر الكبد؟ أشعر أنني طبيعية تقريبًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Paracetamolskada syns inte direkt, den kommer efter ett till två dygn. Vi tar paracetamolhalt i blodet fyra timmar efter intaget och leverprover.",
+   "ar": "ضرر الباراسيتامول لا يظهر فورًا، بل بعد يوم إلى يومين. سنفحص تركيز الدواء في الدم ووظائف الكبد بعد أربع ساعات من التناول."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det motgift?",
+   "ar": "هل يوجد ترياق؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, acetylcystein i dropp skyddar levern mycket effektivt om det ges tidigt, helst inom åtta timmar. Vi startar det utifrån provsvar och dos.",
+   "ar": "نعم، الأسيتيل سيستئين الوريدي فعال جدًا في حماية الكبد عند إعطائه مبكرًا، ويفضل خلال ثماني ساعات. سنبدأ وفق التحاليل والجرعة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur länge måste jag stanna? Jag skäms och vill hem.",
+   "ar": "كم أبقى؟ أشعر بالخجل وأريد العودة إلى المنزل."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Minst ett dygn för observation, upprepade prover och dropp i cirka tjugoen timmar om motgift behövs. Vi övervakar puls, blodtryck och medvetande.",
+   "ar": "مراقبة يوم على الأقل مع تحاليل متكررة، وإذا لزم الترياق فالتسريب حوالي إحدى وعشرين ساعة. نراقب النبض وضغط الدم والوعي."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag prata med psykiatrin också?",
+   "ar": "هل أحتاج أيضًا إلى الحديث مع الطب النفسي؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, när du är medicinskt stabil gör psykiatrijouren en bedömning av mående och suicidrisk, och vi planerar stöd och uppföljning tillsammans.",
+   "ar": "نعم، بعد الاستقرار الطبي سيقيم طبيب الطب النفسي المناوب المزاج وخطر الانتحار ونخطط معًا الدعم والمتابعة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Bra plan. Giftinformationscentralen är också konsulterad för dosberäkningen. Säg till om illamåendet ökar eller du får ont under höger revbensbåge.",
+   "ar": "خطة جيدة. استشرنا أيضًا مركز معلومات السموم لحساب الجرعة. أخبرينا إذا ازداد الغثيان أو حدث ألم تحت الأضلاع اليمنى."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack för att ni inte dömer mig. Jag ska ta emot hjälpen.",
+   "ar": "شكرًا لأنكم لا تحكمون عليّ. سأقبل المساعدة."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du fördes hit efter att ha tagit för många tabletter. Vad tog du, hur många och när?",
+   "answer_start": 15.4,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا، أُحضرت بعد تناول جرعة زائدة. ماذا تناولت وكم ومتى؟",
+   "end": 22.86
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 24.36,
+   "orig_lang": "ar",
+   "orig_text": "باراسيتامول، عشرين قرصًا من خمسمائة مليغرام، قبل حوالي ساعة. ندمت وخفت.",
+   "answer_start": 39.41,
+   "answer_lang": "sv",
+   "answer_text": "Paracetamol, tjugo tabletter om femhundra milligram, för ungefär en timme sedan. Jag ångrar mig och blev rädd.",
+   "end": 49.66
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 51.16,
+   "orig_lang": "sv",
+   "orig_text": "Det är tio gram, en farlig dos för levern. Tog du något annat, alkohol eller lugnande? Var det i suicidsyfte?",
+   "answer_start": 72.42,
+   "answer_lang": "ar",
+   "answer_text": "هذه عشرة غرامات، جرعة خطيرة على الكبد. هل تناولت شيئًا آخر أو كحولًا أو مهدئات؟ هل كان بقصد الانتحار؟",
+   "end": 84.54
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 86.04,
+   "orig_lang": "ar",
+   "orig_text": "الباراسيتامول وكأس كحول فقط. أردت الاختفاء قليلًا، لكن الآن أريد العيش. اتصلت بنفسي برقم واحد واحد اثنين.",
+   "answer_start": 107.08,
+   "answer_lang": "sv",
+   "answer_text": "Bara paracetamol och ett glas vin. Jag ville försvinna en stund, men nu vill jag leva. Jag ringde själv 112.",
+   "end": 118.32
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 119.82,
+   "orig_lang": "sv",
+   "orig_text": "Det var bra att du larmade snabbt. Är du illamående, yr eller har du ont i magen? Hur mycket väger du?",
+   "answer_start": 138.4,
+   "answer_lang": "ar",
+   "answer_text": "جيد أنك أنذرت بسرعة. هل لديك غثيان أو دوخة أو ألم بطن؟ كم وزنك؟",
+   "end": 147.33
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 148.83,
+   "orig_lang": "ar",
+   "orig_text": "غثيان قليل. وزني ثمانية وستون كيلوغرامًا. لا حساسية.",
+   "answer_start": 162.95,
+   "answer_lang": "sv",
+   "answer_text": "Lite illamående. Jag väger sextioåtta kilo. Inga allergier.",
+   "end": 171.33
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 172.83,
+   "orig_lang": "sv",
+   "orig_text": "Eftersom det gått en timme kan aktivt kol fortfarande hjälpa till att binda läkemedlet i magen. Det smakar illa men minskar upptaget.",
+   "answer_start": 192.64,
+   "answer_lang": "ar",
+   "answer_text": "لأنه مرت ساعة، ما زال الفحم النشط قادرًا على ربط الدواء في المعدة. طعمه سيئ لكنه يقلل الامتصاص.",
+   "end": 202.74
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 204.24,
+   "orig_lang": "ar",
+   "orig_text": "هل سيتضرر الكبد؟ أشعر أنني طبيعية تقريبًا.",
+   "answer_start": 214.57,
+   "answer_lang": "sv",
+   "answer_text": "Kommer levern att skadas? Jag känner mig nästan normal.",
+   "end": 220.67
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 222.17,
+   "orig_lang": "sv",
+   "orig_text": "Paracetamolskada syns inte direkt, den kommer efter ett till två dygn. Vi tar paracetamolhalt i blodet fyra timmar efter intaget och leverprover.",
+   "answer_start": 244.69,
+   "answer_lang": "ar",
+   "answer_text": "ضرر الباراسيتامول لا يظهر فورًا، بل بعد يوم إلى يومين. سنفحص تركيز الدواء في الدم ووظائف الكبد بعد أربع ساعات من التناول.",
+   "end": 256.72
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 258.22,
+   "orig_lang": "ar",
+   "orig_text": "هل يوجد ترياق؟",
+   "answer_start": 263.78,
+   "answer_lang": "sv",
+   "answer_text": "Finns det motgift?",
+   "end": 266.51
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 268.01,
+   "orig_lang": "sv",
+   "orig_text": "Ja, acetylcystein i dropp skyddar levern mycket effektivt om det ges tidigt, helst inom åtta timmar. Vi startar det utifrån provsvar och dos.",
+   "answer_start": 290.38,
+   "answer_lang": "ar",
+   "answer_text": "نعم، الأسيتيل سيستئين الوريدي فعال جدًا في حماية الكبد عند إعطائه مبكرًا، ويفضل خلال ثماني ساعات. سنبدأ وفق التحاليل والجرعة.",
+   "end": 303.73
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 305.23,
+   "orig_lang": "ar",
+   "orig_text": "كم أبقى؟ أشعر بالخجل وأريد العودة إلى المنزل.",
+   "answer_start": 315.04,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge måste jag stanna? Jag skäms och vill hem.",
+   "end": 320.78
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 322.28,
+   "orig_lang": "sv",
+   "orig_text": "Minst ett dygn för observation, upprepade prover och dropp i cirka tjugoen timmar om motgift behövs. Vi övervakar puls, blodtryck och medvetande.",
+   "answer_start": 345.13,
+   "answer_lang": "ar",
+   "answer_text": "مراقبة يوم على الأقل مع تحاليل متكررة، وإذا لزم الترياق فالتسريب حوالي إحدى وعشرين ساعة. نراقب النبض وضغط الدم والوعي.",
+   "end": 357.44
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 358.94,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج أيضًا إلى الحديث مع الطب النفسي؟",
+   "answer_start": 366.32,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag prata med psykiatrin också?",
+   "end": 370.07
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 371.57,
+   "orig_lang": "sv",
+   "orig_text": "Ja, när du är medicinskt stabil gör psykiatrijouren en bedömning av mående och suicidrisk, och vi planerar stöd och uppföljning tillsammans.",
+   "answer_start": 390.44,
+   "answer_lang": "ar",
+   "answer_text": "نعم، بعد الاستقرار الطبي سيقيم طبيب الطب النفسي المناوب المزاج وخطر الانتحار ونخطط معًا الدعم والمتابعة.",
+   "end": 400.73
+  },
+  {
+   "turn": 16,
+   "speaker": "doctor",
+   "direction": "ar->sv",
+   "start": 402.23,
+   "orig_lang": "ar",
+   "orig_text": "خطة جيدة. استشرنا أيضًا مركز معلومات السموم لحساب الجرعة. أخبرينا إذا ازداد الغثيان أو حدث ألم تحت الأضلاع اليمنى.",
+   "answer_start": 426.36,
+   "answer_lang": "sv",
+   "answer_text": "Bra plan. Giftinformationscentralen är också konsulterad för dosberäkningen. Säg till om illamåendet ökar eller du får ont under höger revbensbåge.",
+   "end": 438.85
+  },
+  {
+   "turn": 17,
+   "speaker": "patient",
+   "direction": "sv->ar",
+   "start": 440.35,
+   "orig_lang": "sv",
+   "orig_text": "Tack för att ni inte dömer mig. Jag ska ta emot hjälpen.",
+   "answer_start": 451.82,
+   "answer_lang": "ar",
+   "answer_text": "شكرًا لأنكم لا تحكمون عليّ. سأقبل المساعدة.",
+   "end": 456.93
+  }
+ ],
+ "duration": 459.22
+}

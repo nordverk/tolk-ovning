@@ -1,0 +1,304 @@
+{
+ "title": "急诊：严重过敏性休克 (Akuten – anafylaktisk chock)",
+ "lang": "ar",
+ "stem": "tolk-med-akuten-08-allergisk-chock",
+ "priority": 38,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du kom in med svår allergisk reaktion efter lunch. Vad åt du och hur snabbt kom symtomen?",
+   "ar": "مرحبًا، أُحضرت بعد حساسية شديدة عقب الغداء. ماذا أكلت؟ كم بسرعة ظهرت الأعراض؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag åt en sallad som visade sig innehålla jordnötter. Efter fem minuter kliade det i munnen och läpparna svullnade.",
+   "ar": "أكلت سلطة فيها فول سوداني. بعد خمس دقائق حكني فمي وتورمت شفتاي."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du svårt att andas, pip i bröstet eller känner du dig yr och svimfärdig?",
+   "ar": "هل لديك صعوبة تنفس أو صفير في الصدر أو دوخة قرب الإغماء؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det är trångt i halsen, jag hostar och rummet snurrar. Hela kroppen kliar och är röd.",
+   "ar": "حلقي مشدود وأسعل والغرفة تدور. جسمي كله يحك وأحمر."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blodtrycket är åttiofem över femtio och pulsen hundratjugo. Det här är anafylaxi, allergisk chock. Vi ger adrenalin i lårmuskeln direkt, noll komma fem milligram.",
+   "ar": "ضغط الدم خمسة وثمانون على خمسين والنبض مائة وعشرون. هذه صدمة تحسسية. سنحقن فورًا صفرًا فاصلة خمسة مليغرام أدرينالين في عضلة الفخذ."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har astma också. Hjälper min inhalator?",
+   "ar": "لدي ربو أيضًا. هل ينفع جهاز الاستنشاق؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Adrenalin är viktigast, inhalatorn är bara komplement. Vi ger syrgas, dropp snabbt och övervakar hjärta och syremättnad.",
+   "ar": "الأدرينالين هو الأهم، وجهاز الاستنشاق مساعد فقط. سنعطي الأكسجين وسوائل سريعة ونراقب القلب وتشبع الأكسجين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det känns lite lättare att andas nu, men jag skakar i hela kroppen.",
+   "ar": "التنفس أسهل قليلًا الآن، لكن جسمي كله يرتجف."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Skakningar och hjärtklappning är vanliga efter adrenalin. Om blodtrycket inte stiger upprepar vi dosen efter fem minuter.",
+   "ar": "الارتجاف والخفقان شائعان بعد الأدرينالين. إذا لم يرتفع الضغط نكرر الجرعة بعد خمس دقائق."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Har jag varit allergisk förut? Jag visste inte om jordnötter.",
+   "ar": "هل حدثت لي حساسية من قبل؟ لم أكن أعرف أن لدي حساسية فول سوداني."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi tar blodprov för tryptas och remitterar till allergimottagningen för utredning. Antihistamin och kortison ges också, men de ersätter aldrig adrenalin.",
+   "ar": "سنفحص التريبتاز في الدم ونحوّلك إلى عيادة الحساسية للفحص. نعطي أيضًا مضاد هيستامين وكورتيزون، لكنهما لا يحلان أبدًا محل الأدرينالين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Måste jag stanna länge? Symtomen går ju tillbaka.",
+   "ar": "هل أبقى طويلًا؟ الأعراض تختفي."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Minst sex till tolv timmar för observation, eftersom reaktionen kan komma tillbaka, så kallad bifasisk reaktion, särskilt vid astma.",
+   "ar": "مراقبة ست إلى اثنتي عشرة ساعة على الأقل، لأن التفاعل قد يعود، ويسمى التفاعل ثنائي الطور، خاصة مع الربو."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag en sådan där penna att ha med mig?",
+   "ar": "هل يمكنني الحصول على قلم الحقن الذي يُحمل معي؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, du får recept på adrenalinpenna, två stycken, och vi övar tillsammans hur du sätter den i låret och ringer 112 efteråt.",
+   "ar": "نعم، سنصف قلمي أدرينالين ونتدرب معًا على الحقن في الفخذ، وبعدها الاتصال برقم واحد واحد اثنين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag undvika alla nötter nu?",
+   "ar": "هل أتجنب كل المكسرات الآن؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Undvik jordnötter helt och läs innehållsförteckningar noggrant tills allergiutredningen är klar. Berätta för restauranger om allergin.",
+   "ar": "تجنب الفول السوداني تمامًا واقرأ قوائم المكونات بعناية حتى يكتمل فحص الحساسية. أخبر المطاعم عن حساسيتك."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du kom in med svår allergisk reaktion efter lunch. Vad åt du och hur snabbt kom symtomen?",
+   "answer_start": 15.91,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا، أُحضرت بعد حساسية شديدة عقب الغداء. ماذا أكلت؟ كم بسرعة ظهرت الأعراض؟",
+   "end": 25.97
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 27.47,
+   "orig_lang": "ar",
+   "orig_text": "أكلت سلطة فيها فول سوداني. بعد خمس دقائق حكني فمي وتورمت شفتاي.",
+   "answer_start": 40.51,
+   "answer_lang": "sv",
+   "answer_text": "Jag åt en sallad som visade sig innehålla jordnötter. Efter fem minuter kliade det i munnen och läpparna svullnade.",
+   "end": 49.85
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 51.35,
+   "orig_lang": "sv",
+   "orig_text": "Har du svårt att andas, pip i bröstet eller känner du dig yr och svimfärdig?",
+   "answer_start": 62.55,
+   "answer_lang": "ar",
+   "answer_text": "هل لديك صعوبة تنفس أو صفير في الصدر أو دوخة قرب الإغماء؟",
+   "end": 68.45
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 69.95,
+   "orig_lang": "ar",
+   "orig_text": "حلقي مشدود وأسعل والغرفة تدور. جسمي كله يحك وأحمر.",
+   "answer_start": 81.63,
+   "answer_lang": "sv",
+   "answer_text": "Det är trångt i halsen, jag hostar och rummet snurrar. Hela kroppen kliar och är röd.",
+   "end": 89.94
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 91.44,
+   "orig_lang": "sv",
+   "orig_text": "Blodtrycket är åttiofem över femtio och pulsen hundratjugo. Det här är anafylaxi, allergisk chock. Vi ger adrenalin i lårmuskeln direkt, noll komma fem milligram.",
+   "answer_start": 119.11,
+   "answer_lang": "ar",
+   "answer_text": "ضغط الدم خمسة وثمانون على خمسين والنبض مائة وعشرون. هذه صدمة تحسسية. سنحقن فورًا صفرًا فاصلة خمسة مليغرام أدرينالين في عضلة الفخذ.",
+   "end": 133.72
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 135.22,
+   "orig_lang": "ar",
+   "orig_text": "لدي ربو أيضًا. هل ينفع جهاز الاستنشاق؟",
+   "answer_start": 144.94,
+   "answer_lang": "sv",
+   "answer_text": "Jag har astma också. Hjälper min inhalator?",
+   "end": 150.58
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 152.08,
+   "orig_lang": "sv",
+   "orig_text": "Adrenalin är viktigast, inhalatorn är bara komplement. Vi ger syrgas, dropp snabbt och övervakar hjärta och syremättnad.",
+   "answer_start": 172.55,
+   "answer_lang": "ar",
+   "answer_text": "الأدرينالين هو الأهم، وجهاز الاستنشاق مساعد فقط. سنعطي الأكسجين وسوائل سريعة ونراقب القلب وتشبع الأكسجين.",
+   "end": 184.36
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 185.86,
+   "orig_lang": "ar",
+   "orig_text": "التنفس أسهل قليلًا الآن، لكن جسمي كله يرتجف.",
+   "answer_start": 195.44,
+   "answer_lang": "sv",
+   "answer_text": "Det känns lite lättare att andas nu, men jag skakar i hela kroppen.",
+   "end": 200.87
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 202.37,
+   "orig_lang": "sv",
+   "orig_text": "Skakningar och hjärtklappning är vanliga efter adrenalin. Om blodtrycket inte stiger upprepar vi dosen efter fem minuter.",
+   "answer_start": 221.61,
+   "answer_lang": "ar",
+   "answer_text": "الارتجاف والخفقان شائعان بعد الأدرينالين. إذا لم يرتفع الضغط نكرر الجرعة بعد خمس دقائق.",
+   "end": 230.95
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 232.45,
+   "orig_lang": "ar",
+   "orig_text": "هل حدثت لي حساسية من قبل؟ لم أكن أعرف أن لدي حساسية فول سوداني.",
+   "answer_start": 245.44,
+   "answer_lang": "sv",
+   "answer_text": "Har jag varit allergisk förut? Jag visste inte om jordnötter.",
+   "end": 252.01
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 253.51,
+   "orig_lang": "sv",
+   "orig_text": "Vi tar blodprov för tryptas och remitterar till allergimottagningen för utredning. Antihistamin och kortison ges också, men de ersätter aldrig adrenalin.",
+   "answer_start": 276.03,
+   "answer_lang": "ar",
+   "answer_text": "سنفحص التريبتاز في الدم ونحوّلك إلى عيادة الحساسية للفحص. نعطي أيضًا مضاد هيستامين وكورتيزون، لكنهما لا يحلان أبدًا محل الأدرينالين.",
+   "end": 289.23
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 290.73,
+   "orig_lang": "ar",
+   "orig_text": "هل أبقى طويلًا؟ الأعراض تختفي.",
+   "answer_start": 299.0,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag stanna länge? Symtomen går ju tillbaka.",
+   "end": 304.76
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 306.26,
+   "orig_lang": "sv",
+   "orig_text": "Minst sex till tolv timmar för observation, eftersom reaktionen kan komma tillbaka, så kallad bifasisk reaktion, särskilt vid astma.",
+   "answer_start": 324.39,
+   "answer_lang": "ar",
+   "answer_text": "مراقبة ست إلى اثنتي عشرة ساعة على الأقل، لأن التفاعل قد يعود، ويسمى التفاعل ثنائي الطور، خاصة مع الربو.",
+   "end": 335.14
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 336.64,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني الحصول على قلم الحقن الذي يُحمل معي؟",
+   "answer_start": 344.39,
+   "answer_lang": "sv",
+   "answer_text": "Får jag en sådan där penna att ha med mig?",
+   "end": 347.81
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 349.31,
+   "orig_lang": "sv",
+   "orig_text": "Ja, du får recept på adrenalinpenna, två stycken, och vi övar tillsammans hur du sätter den i låret och ringer 112 efteråt.",
+   "answer_start": 366.95,
+   "answer_lang": "ar",
+   "answer_text": "نعم، سنصف قلمي أدرينالين ونتدرب معًا على الحقن في الفخذ، وبعدها الاتصال برقم واحد واحد اثنين.",
+   "end": 376.38
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 377.88,
+   "orig_lang": "ar",
+   "orig_text": "هل أتجنب كل المكسرات الآن؟",
+   "answer_start": 384.28,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag undvika alla nötter nu?",
+   "end": 387.68
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 389.18,
+   "orig_lang": "sv",
+   "orig_text": "Undvik jordnötter helt och läs innehållsförteckningar noggrant tills allergiutredningen är klar. Berätta för restauranger om allergin.",
+   "answer_start": 409.41,
+   "answer_lang": "ar",
+   "answer_text": "تجنب الفول السوداني تمامًا واقرأ قوائم المكونات بعناية حتى يكتمل فحص الحساسية. أخبر المطاعم عن حساسيتك.",
+   "end": 420.37
+  }
+ ],
+ "duration": 422.65
+}

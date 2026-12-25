@@ -1,0 +1,321 @@
+{
+ "title": "心脏专科：心房颤动与抗凝治疗 (Hjärtmottagning – förmaksflimmer och antikoagulation)",
+ "lang": "ar",
+ "stem": "tolk-med-hjarta-03-formaksflimmer",
+ "priority": 47,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "EKG på akuten visade förmaksflimmer med puls 128. Hur mår du i dag, och känner du hjärtklappningen?",
+   "ar": "يظهر تخطيط القلب في الطوارئ رجفانًا أذينيًا بمعدل مائة وثمانية وعشرين. كيف تشعر اليوم، هل تشعر بالخفقان؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Pulsen är oregelbunden och jag blir andfådd i trappor. Ibland känns det som om hjärtat hoppar över slag.",
+   "ar": "نبضي غير منتظم وألهث عند صعود الدرج. أحيانًا أشعر أن القلب يفوّت نبضة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du haft bröstsmärta, svimning eller symtom på stroke, som svaghet i arm eller talrubbning?",
+   "ar": "هل حدث ألم صدر أو إغماء أو أعراض سكتة، مثل ضعف ذراع أو صعوبة كلام؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Nej, men min mor fick en stroke vid sjuttiofyra. Jag är sextioåtta och har högt blodtryck och diabetes.",
+   "ar": "لا، لكن أمي أصيبت بسكتة في الرابعة والسبعين. عمري ثمانية وستون ولدي ارتفاع ضغط وسكري."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då är risken för blodpropp i hjärnan förhöjd. Din CHA2DS2-VASc-poäng är fyra, så blodförtunnande behandling rekommenderas starkt.",
+   "ar": "بهذا يرتفع خطر جلطة الدماغ. نتيجتك في مقياس خطر السكتة أربع نقاط، ويُنصح بشدة بمضاد التخثر."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tog warfarin förut och tröttnade på alla PK-prov. Finns det alternativ?",
+   "ar": "تناولت الوارفارين من قبل وسئمت فحوصات التخثر المتكررة. هل يوجد بديل؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, apixaban 5 milligram två gånger dagligen, utan rutinmässiga PK-kontroller. Njurfunktionen är god med eGFR 68.",
+   "ar": "نعم، الأبيكسابان خمسة مليغرامات مرتين يوميًا ولا يحتاج فحص تخثر روتينيًا. وظائف كليتيك جيدة ومعدل الترشيح ثمانية وستون."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer om jag glömmer en tablett eller ska dra ut en tand?",
+   "ar": "ماذا إذا نسيت قرصًا أو احتجت خلع سن؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ta den så snart du minns samma dag, men aldrig dubbel dos. Inför tandutdragning kontaktar du oss; oftast pausas apixaban ett till två dygn.",
+   "ar": "تناوله بأسرع ما يمكن عندما تتذكر في اليوم نفسه، لكن لا جرعة مضاعفة أبدًا. تواصل معنا قبل خلع السن؛ عادة يوقف الأبيكسابان يومًا إلى يومين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tar också ibuprofen mot knäsmärta flera gånger i veckan. Är det okej?",
+   "ar": "أتناول أيضًا الإيبوبروفين عدة مرات أسبوعيًا لألم الركبة. هل يجوز؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, NSAID ökar blödningsrisken. Använd paracetamol högst tre gram per dygn och undvik alkohol i större mängd.",
+   "ar": "لا، مضادات الالتهاب غير الستيرويدية تزيد خطر النزف. استخدم الباراسيتامول بحد أقصى ثلاثة غرامات يوميًا وتجنب الكحول الكثير."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska pulsen sänkas med medicin, eller kan ni elkonvertera hjärtat?",
+   "ar": "هل نخفض معدل القلب بالدواء أم يمكن تقويم النظم كهربائيًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi börjar med metoprolol 100 milligram dagligen och siktar på vilopuls under 90. Ultraljud och sköldkörtelprov avgör om elkonvertering är lämplig.",
+   "ar": "أولًا الميتوبرولول مائة مليغرام يوميًا وهدف نبض الراحة أقل من تسعين. الموجات فوق الصوتية وفحص الغدة الدرقية يحددان ملاءمة تقويم النظم الكهربائي."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om rytmen blir normal igen kan jag sluta med blodförtunnande då?",
+   "ar": "إذا عاد النظم طبيعيًا، هل أوقف مضاد التخثر؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, inte på egen hand. Flimret kan återkomma utan symtom och strokerisken kvarstår utifrån din poäng.",
+   "ar": "لا توقفه بنفسك. قد يعود الرجفان الأذيني دون أعراض ويبقى خطر السكتة محددًا بالنتيجة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka varningstecken på blödning ska jag vara uppmärksam på?",
+   "ar": "ما علامات النزف التحذيرية التي أنتبه إليها؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Svart avföring, blod i urinen, ovanliga blåmärken eller näsblödning längre än tjugo minuter kräver akut kontakt.",
+   "ar": "براز أسود أو دم في البول أو كدمات غير عادية أو نزف أنف أكثر من عشرين دقيقة يستلزم تواصلًا عاجلًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag förstår. Jag tar apixaban klockan åtta och tjugo varje dag och bokar ultraljud.",
+   "ar": "فهمت. سأتناول الأبيكسابان في الثامنة صباحًا والثامنة مساءً وأحجز الموجات فوق الصوتية."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "EKG på akuten visade förmaksflimmer med puls 128. Hur mår du i dag, och känner du hjärtklappningen?",
+   "answer_start": 18.11,
+   "answer_lang": "ar",
+   "answer_text": "يظهر تخطيط القلب في الطوارئ رجفانًا أذينيًا بمعدل مائة وثمانية وعشرين. كيف تشعر اليوم، هل تشعر بالخفقان؟",
+   "end": 29.49
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 30.99,
+   "orig_lang": "ar",
+   "orig_text": "نبضي غير منتظم وألهث عند صعود الدرج. أحيانًا أشعر أن القلب يفوّت نبضة.",
+   "answer_start": 44.31,
+   "answer_lang": "sv",
+   "answer_text": "Pulsen är oregelbunden och jag blir andfådd i trappor. Ibland känns det som om hjärtat hoppar över slag.",
+   "end": 53.56
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 55.06,
+   "orig_lang": "sv",
+   "orig_text": "Har du haft bröstsmärta, svimning eller symtom på stroke, som svaghet i arm eller talrubbning?",
+   "answer_start": 69.19,
+   "answer_lang": "ar",
+   "answer_text": "هل حدث ألم صدر أو إغماء أو أعراض سكتة، مثل ضعف ذراع أو صعوبة كلام؟",
+   "end": 76.56
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 78.06,
+   "orig_lang": "ar",
+   "orig_text": "لا، لكن أمي أصيبت بسكتة في الرابعة والسبعين. عمري ثمانية وستون ولدي ارتفاع ضغط وسكري.",
+   "answer_start": 93.86,
+   "answer_lang": "sv",
+   "answer_text": "Nej, men min mor fick en stroke vid sjuttiofyra. Jag är sextioåtta och har högt blodtryck och diabetes.",
+   "end": 103.08
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 104.58,
+   "orig_lang": "sv",
+   "orig_text": "Då är risken för blodpropp i hjärnan förhöjd. Din CHA2DS2-VASc-poäng är fyra, så blodförtunnande behandling rekommenderas starkt.",
+   "answer_start": 127.06,
+   "answer_lang": "ar",
+   "answer_text": "بهذا يرتفع خطر جلطة الدماغ. نتيجتك في مقياس خطر السكتة أربع نقاط، ويُنصح بشدة بمضاد التخثر.",
+   "end": 137.98
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 139.48,
+   "orig_lang": "ar",
+   "orig_text": "تناولت الوارفارين من قبل وسئمت فحوصات التخثر المتكررة. هل يوجد بديل؟",
+   "answer_start": 152.47,
+   "answer_lang": "sv",
+   "answer_text": "Jag tog warfarin förut och tröttnade på alla PK-prov. Finns det alternativ?",
+   "end": 160.22
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 161.72,
+   "orig_lang": "sv",
+   "orig_text": "Ja, apixaban 5 milligram två gånger dagligen, utan rutinmässiga PK-kontroller. Njurfunktionen är god med eGFR 68.",
+   "answer_start": 183.53,
+   "answer_lang": "ar",
+   "answer_text": "نعم، الأبيكسابان خمسة مليغرامات مرتين يوميًا ولا يحتاج فحص تخثر روتينيًا. وظائف كليتيك جيدة ومعدل الترشيح ثمانية وستون.",
+   "end": 196.82
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 198.32,
+   "orig_lang": "ar",
+   "orig_text": "ماذا إذا نسيت قرصًا أو احتجت خلع سن؟",
+   "answer_start": 205.65,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag glömmer en tablett eller ska dra ut en tand?",
+   "end": 210.55
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 212.05,
+   "orig_lang": "sv",
+   "orig_text": "Ta den så snart du minns samma dag, men aldrig dubbel dos. Inför tandutdragning kontaktar du oss; oftast pausas apixaban ett till två dygn.",
+   "answer_start": 233.36,
+   "answer_lang": "ar",
+   "answer_text": "تناوله بأسرع ما يمكن عندما تتذكر في اليوم نفسه، لكن لا جرعة مضاعفة أبدًا. تواصل معنا قبل خلع السن؛ عادة يوقف الأبيكسابان يومًا إلى يومين.",
+   "end": 247.66
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 249.16,
+   "orig_lang": "ar",
+   "orig_text": "أتناول أيضًا الإيبوبروفين عدة مرات أسبوعيًا لألم الركبة. هل يجوز؟",
+   "answer_start": 261.87,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar också ibuprofen mot knäsmärta flera gånger i veckan. Är det okej?",
+   "end": 268.74
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 270.24,
+   "orig_lang": "sv",
+   "orig_text": "Nej, NSAID ökar blödningsrisken. Använd paracetamol högst tre gram per dygn och undvik alkohol i större mängd.",
+   "answer_start": 290.0,
+   "answer_lang": "ar",
+   "answer_text": "لا، مضادات الالتهاب غير الستيرويدية تزيد خطر النزف. استخدم الباراسيتامول بحد أقصى ثلاثة غرامات يوميًا وتجنب الكحول الكثير.",
+   "end": 302.43
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 303.93,
+   "orig_lang": "ar",
+   "orig_text": "هل نخفض معدل القلب بالدواء أم يمكن تقويم النظم كهربائيًا؟",
+   "answer_start": 313.6,
+   "answer_lang": "sv",
+   "answer_text": "Ska pulsen sänkas med medicin, eller kan ni elkonvertera hjärtat?",
+   "end": 319.49
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 320.99,
+   "orig_lang": "sv",
+   "orig_text": "Vi börjar med metoprolol 100 milligram dagligen och siktar på vilopuls under 90. Ultraljud och sköldkörtelprov avgör om elkonvertering är lämplig.",
+   "answer_start": 343.69,
+   "answer_lang": "ar",
+   "answer_text": "أولًا الميتوبرولول مائة مليغرام يوميًا وهدف نبض الراحة أقل من تسعين. الموجات فوق الصوتية وفحص الغدة الدرقية يحددان ملاءمة تقويم النظم الكهربائي.",
+   "end": 357.82
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 359.32,
+   "orig_lang": "ar",
+   "orig_text": "إذا عاد النظم طبيعيًا، هل أوقف مضاد التخثر؟",
+   "answer_start": 368.1,
+   "answer_lang": "sv",
+   "answer_text": "Om rytmen blir normal igen kan jag sluta med blodförtunnande då?",
+   "end": 373.31
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 374.81,
+   "orig_lang": "sv",
+   "orig_text": "Nej, inte på egen hand. Flimret kan återkomma utan symtom och strokerisken kvarstår utifrån din poäng.",
+   "answer_start": 392.94,
+   "answer_lang": "ar",
+   "answer_text": "لا توقفه بنفسك. قد يعود الرجفان الأذيني دون أعراض ويبقى خطر السكتة محددًا بالنتيجة.",
+   "end": 402.08
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 403.58,
+   "orig_lang": "ar",
+   "orig_text": "ما علامات النزف التحذيرية التي أنتبه إليها؟",
+   "answer_start": 410.96,
+   "answer_lang": "sv",
+   "answer_text": "Vilka varningstecken på blödning ska jag vara uppmärksam på?",
+   "end": 415.64
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 417.14,
+   "orig_lang": "sv",
+   "orig_text": "Svart avföring, blod i urinen, ovanliga blåmärken eller näsblödning längre än tjugo minuter kräver akut kontakt.",
+   "answer_start": 434.01,
+   "answer_lang": "ar",
+   "answer_text": "براز أسود أو دم في البول أو كدمات غير عادية أو نزف أنف أكثر من عشرين دقيقة يستلزم تواصلًا عاجلًا.",
+   "end": 443.63
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 445.13,
+   "orig_lang": "ar",
+   "orig_text": "فهمت. سأتناول الأبيكسابان في الثامنة صباحًا والثامنة مساءً وأحجز الموجات فوق الصوتية.",
+   "answer_start": 460.7,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår. Jag tar apixaban klockan åtta och tjugo varje dag och bokar ultraljud.",
+   "end": 468.81
+  }
+ ],
+ "duration": 471.14
+}

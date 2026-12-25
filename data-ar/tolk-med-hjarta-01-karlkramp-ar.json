@@ -1,0 +1,321 @@
+{
+ "title": "心脏专科：心绞痛 (Hjärtmottagning – kärlkramp / angina pectoris)",
+ "lang": "ar",
+ "stem": "tolk-med-hjarta-01-karlkramp",
+ "priority": 45,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Välkommen till hjärtmottagningen. Remissen gäller bröstsmärta vid ansträngning. Kan du beskriva besvären?",
+   "ar": "أهلًا بك في عيادة القلب. سبب الإحالة ألم صدر عند الجهد. هل تصف الأعراض؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "När jag går uppför backen till bussen får jag ett tryck mitt i bröstet, som strålar ut i vänster arm. Det går över efter tre till fem minuters vila.",
+   "ar": "عند صعود المنحدر إلى موقف الحافلة أشعر بضغط وسط الصدر ينتشر إلى ذراعي اليسرى. يخف بعد راحة ثلاث إلى خمس دقائق."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hur länge har det pågått, och har smärtan förändrats? Får du den även i vila eller på natten?",
+   "ar": "منذ متى؟ هل تغير الألم؟ هل يحدث عند الراحة أو ليلًا أيضًا؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det började för ungefär två månader sedan. Nu räcker det med tvåhundra meter på plan mark, men i vila har jag aldrig ont.",
+   "ar": "بدأ قبل حوالي شهرين. الآن يحدث عند مشي مائتي متر على أرض مستوية، لكن لا يؤلم عند الراحة أبدًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blir du andfådd, kallsvettig eller illamående samtidigt? Har du svimmat eller känt hjärtklappning?",
+   "ar": "هل يضيق نفسك أو تعرق عرقًا باردًا أو تشعر بالغثيان في الوقت نفسه؟ هل أغمي عليك أو شعرت بخفقان؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag blir lite andfådd och svettig. Ingen svimning, men pulsen känns snabb. Jag röker tio cigaretter om dagen sedan tjugo år.",
+   "ar": "ضيق نفس وتعرق قليلًا. لم يغمَ عليّ، لكن نبضي يبدو سريعًا. أدخن منذ عشرين عامًا، عشر سجائر يوميًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ditt blodtryck är 152 genom 88 och EKG visar inga akuta förändringar. Kolesterolet var 5,8 och LDL 3,6, vilket är för högt.",
+   "ar": "ضغط دمك مائة واثنان وخمسون على ثمانية وثمانين، وتخطيط القلب دون تغيرات حادة. الكوليسترول خمسة وثمانية أعشار والكوليسترول منخفض الكثافة ثلاثة وستة أعشار، كلاهما مرتفع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Betyder det att jag har haft en hjärtinfarkt? Min far fick en infarkt vid femtiosju års ålder.",
+   "ar": "هل يعني هذا أنني أصبت باحتشاء عضلة القلب؟ والدي أصيب به في السابعة والخمسين."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, troponinet var normalt och mönstret talar för stabil kärlkramp, alltså förträngningar i kranskärlen, inte en akut infarkt.",
+   "ar": "لا، التروبونين طبيعي والصورة تتوافق مع ذبحة صدرية مستقرة، أي تضيق الشرايين التاجية، لا احتشاء حاد."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka undersökningar behövs? Jag är rädd för en operation.",
+   "ar": "ما الفحوصات اللازمة؟ أخاف العملية."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi gör ett arbets-EKG och en datortomografi av kranskärlen inom två veckor. Vid svår förträngning kan ballongvidgning med stent bli aktuellt.",
+   "ar": "سنجري خلال أسبوعين تخطيط قلب بالجهد وتصويرًا مقطعيًا للشرايين التاجية. إذا كان التضيق شديدًا قد يلزم توسيع بالبالون وتركيب دعامة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det medicin som hjälper direkt när smärtan kommer?",
+   "ar": "هل يوجد دواء يخفف فورًا عند نوبة الألم؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, nitroglycerinspray under tungan, en till två doser. Sitt ner och vänta fem minuter. Hjälper det inte ska du ringa 112 direkt.",
+   "ar": "نعم، بخاخ النيتروغليسرين تحت اللسان، بخة إلى بختين. اجلس وانتظر خمس دقائق. إذا لم ينفع اتصل فورًا برقم واحد واحد اثنين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag ta andra tabletter varje dag också?",
+   "ar": "هل أتناول أدوية أخرى يوميًا أيضًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi sätter in acetylsalicylsyra 75 milligram dagligen, atorvastatin 40 milligram till natten och metoprolol 50 milligram på morgonen.",
+   "ar": "سنبدأ الأسبرين خمسة وسبعين مليغرامًا يوميًا، والأتورفاستاتين أربعين مليغرامًا كل مساء، والميتوبرولول خمسين مليغرامًا كل صباح."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag fortsätta arbeta som lagerarbetare och träna?",
+   "ar": "هل أستطيع الاستمرار في عمل المستودع والرياضة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Undvik tung ansträngning som utlöser smärta tills undersökningarna är klara. Sluta röka helt; vi erbjuder rökavvänjning. Återbesök om fyra veckor.",
+   "ar": "قبل اكتمال الفحوصات تجنب الجهد الثقيل المثير للألم. أقلع عن التدخين تمامًا، ونقدم مساعدة للإقلاع. مراجعة بعد أربعة أسابيع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag förstår. Om smärtan varar mer än femton minuter i vila ringer jag 112.",
+   "ar": "فهمت. إذا استمر الألم عند الراحة أكثر من خمس عشرة دقيقة سأتصل برقم واحد واحد اثنين."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till hjärtmottagningen. Remissen gäller bröstsmärta vid ansträngning. Kan du beskriva besvären?",
+   "answer_start": 19.05,
+   "answer_lang": "ar",
+   "answer_text": "أهلًا بك في عيادة القلب. سبب الإحالة ألم صدر عند الجهد. هل تصف الأعراض؟",
+   "end": 27.57
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 29.07,
+   "orig_lang": "ar",
+   "orig_text": "عند صعود المنحدر إلى موقف الحافلة أشعر بضغط وسط الصدر ينتشر إلى ذراعي اليسرى. يخف بعد راحة ثلاث إلى خمس دقائق.",
+   "answer_start": 47.45,
+   "answer_lang": "sv",
+   "answer_text": "När jag går uppför backen till bussen får jag ett tryck mitt i bröstet, som strålar ut i vänster arm. Det går över efter tre till fem minuters vila.",
+   "end": 58.45
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 59.95,
+   "orig_lang": "sv",
+   "orig_text": "Hur länge har det pågått, och har smärtan förändrats? Får du den även i vila eller på natten?",
+   "answer_start": 75.54,
+   "answer_lang": "ar",
+   "answer_text": "منذ متى؟ هل تغير الألم؟ هل يحدث عند الراحة أو ليلًا أيضًا؟",
+   "end": 82.95
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 84.45,
+   "orig_lang": "ar",
+   "orig_text": "بدأ قبل حوالي شهرين. الآن يحدث عند مشي مائتي متر على أرض مستوية، لكن لا يؤلم عند الراحة أبدًا.",
+   "answer_start": 100.63,
+   "answer_lang": "sv",
+   "answer_text": "Det började för ungefär två månader sedan. Nu räcker det med tvåhundra meter på plan mark, men i vila har jag aldrig ont.",
+   "end": 110.61
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 112.11,
+   "orig_lang": "sv",
+   "orig_text": "Blir du andfådd, kallsvettig eller illamående samtidigt? Har du svimmat eller känt hjärtklappning?",
+   "answer_start": 129.03,
+   "answer_lang": "ar",
+   "answer_text": "هل يضيق نفسك أو تعرق عرقًا باردًا أو تشعر بالغثيان في الوقت نفسه؟ هل أغمي عليك أو شعرت بخفقان؟",
+   "end": 138.78
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 140.28,
+   "orig_lang": "ar",
+   "orig_text": "ضيق نفس وتعرق قليلًا. لم يغمَ عليّ، لكن نبضي يبدو سريعًا. أدخن منذ عشرين عامًا، عشر سجائر يوميًا.",
+   "answer_start": 159.92,
+   "answer_lang": "sv",
+   "answer_text": "Jag blir lite andfådd och svettig. Ingen svimning, men pulsen känns snabb. Jag röker tio cigaretter om dagen sedan tjugo år.",
+   "end": 171.76
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 173.26,
+   "orig_lang": "sv",
+   "orig_text": "Ditt blodtryck är 152 genom 88 och EKG visar inga akuta förändringar. Kolesterolet var 5,8 och LDL 3,6, vilket är för högt.",
+   "answer_start": 198.68,
+   "answer_lang": "ar",
+   "answer_text": "ضغط دمك مائة واثنان وخمسون على ثمانية وثمانين، وتخطيط القلب دون تغيرات حادة. الكوليسترول خمسة وثمانية أعشار والكوليسترول منخفض الكثافة ثلاثة وستة أعشار، كلاهما مرتفع.",
+   "end": 215.72
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 217.22,
+   "orig_lang": "ar",
+   "orig_text": "هل يعني هذا أنني أصبت باحتشاء عضلة القلب؟ والدي أصيب به في السابعة والخمسين.",
+   "answer_start": 230.54,
+   "answer_lang": "sv",
+   "answer_text": "Betyder det att jag har haft en hjärtinfarkt? Min far fick en infarkt vid femtiosju års ålder.",
+   "end": 238.63
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 240.13,
+   "orig_lang": "sv",
+   "orig_text": "Nej, troponinet var normalt och mönstret talar för stabil kärlkramp, alltså förträngningar i kranskärlen, inte en akut infarkt.",
+   "answer_start": 258.44,
+   "answer_lang": "ar",
+   "answer_text": "لا، التروبونين طبيعي والصورة تتوافق مع ذبحة صدرية مستقرة، أي تضيق الشرايين التاجية، لا احتشاء حاد.",
+   "end": 268.79
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 270.29,
+   "orig_lang": "ar",
+   "orig_text": "ما الفحوصات اللازمة؟ أخاف العملية.",
+   "answer_start": 278.98,
+   "answer_lang": "sv",
+   "answer_text": "Vilka undersökningar behövs? Jag är rädd för en operation.",
+   "end": 285.27
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 286.77,
+   "orig_lang": "sv",
+   "orig_text": "Vi gör ett arbets-EKG och en datortomografi av kranskärlen inom två veckor. Vid svår förträngning kan ballongvidgning med stent bli aktuellt.",
+   "answer_start": 308.31,
+   "answer_lang": "ar",
+   "answer_text": "سنجري خلال أسبوعين تخطيط قلب بالجهد وتصويرًا مقطعيًا للشرايين التاجية. إذا كان التضيق شديدًا قد يلزم توسيع بالبالون وتركيب دعامة.",
+   "end": 321.18
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 322.68,
+   "orig_lang": "ar",
+   "orig_text": "هل يوجد دواء يخفف فورًا عند نوبة الألم؟",
+   "answer_start": 329.82,
+   "answer_lang": "sv",
+   "answer_text": "Finns det medicin som hjälper direkt när smärtan kommer?",
+   "end": 334.42
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 335.92,
+   "orig_lang": "sv",
+   "orig_text": "Ja, nitroglycerinspray under tungan, en till två doser. Sitt ner och vänta fem minuter. Hjälper det inte ska du ringa 112 direkt.",
+   "answer_start": 360.26,
+   "answer_lang": "ar",
+   "answer_text": "نعم، بخاخ النيتروغليسرين تحت اللسان، بخة إلى بختين. اجلس وانتظر خمس دقائق. إذا لم ينفع اتصل فورًا برقم واحد واحد اثنين.",
+   "end": 373.94
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 375.44,
+   "orig_lang": "ar",
+   "orig_text": "هل أتناول أدوية أخرى يوميًا أيضًا؟",
+   "answer_start": 381.99,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag ta andra tabletter varje dag också?",
+   "end": 385.86
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 387.36,
+   "orig_lang": "sv",
+   "orig_text": "Vi sätter in acetylsalicylsyra 75 milligram dagligen, atorvastatin 40 milligram till natten och metoprolol 50 milligram på morgonen.",
+   "answer_start": 405.95,
+   "answer_lang": "ar",
+   "answer_text": "سنبدأ الأسبرين خمسة وسبعين مليغرامًا يوميًا، والأتورفاستاتين أربعين مليغرامًا كل مساء، والميتوبرولول خمسين مليغرامًا كل صباح.",
+   "end": 417.9
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 419.4,
+   "orig_lang": "ar",
+   "orig_text": "هل أستطيع الاستمرار في عمل المستودع والرياضة؟",
+   "answer_start": 427.06,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag fortsätta arbeta som lagerarbetare och träna?",
+   "end": 431.89
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 433.39,
+   "orig_lang": "sv",
+   "orig_text": "Undvik tung ansträngning som utlöser smärta tills undersökningarna är klara. Sluta röka helt; vi erbjuder rökavvänjning. Återbesök om fyra veckor.",
+   "answer_start": 458.44,
+   "answer_lang": "ar",
+   "answer_text": "قبل اكتمال الفحوصات تجنب الجهد الثقيل المثير للألم. أقلع عن التدخين تمامًا، ونقدم مساعدة للإقلاع. مراجعة بعد أربعة أسابيع.",
+   "end": 471.88
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 473.38,
+   "orig_lang": "ar",
+   "orig_text": "فهمت. إذا استمر الألم عند الراحة أكثر من خمس عشرة دقيقة سأتصل برقم واحد واحد اثنين.",
+   "answer_start": 488.99,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår. Om smärtan varar mer än femton minuter i vila ringer jag 112.",
+   "end": 496.99
+  }
+ ],
+ "duration": 499.29
+}

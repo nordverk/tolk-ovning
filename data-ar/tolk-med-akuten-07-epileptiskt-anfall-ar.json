@@ -1,0 +1,304 @@
+{
+ "title": "急诊：癫痫发作 (Akuten – epileptiskt anfall)",
+ "lang": "ar",
+ "stem": "tolk-med-akuten-07-epileptiskt-anfall",
+ "priority": 37,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du fördes hit efter ett krampanfall på jobbet. Vad minns du själv av händelsen?",
+   "ar": "مرحبًا، أُحضرت بعد نوبة تشنج في العمل. ماذا تتذكر بنفسك؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ingenting. Kollegorna sa att jag föll, skakade i hela kroppen i två minuter och bet mig i tungan.",
+   "ar": "لا أتذكر شيئًا. قال الزملاء إنني سقطت وارتجف جسمي كله دقيقتين وعضضت لساني."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kissade du på dig, och hur länge var du förvirrad och trött efteråt?",
+   "ar": "هل فقدت التحكم في البول؟ كم بقيت مشوشًا ومتعبًا بعدها؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, byxorna var våta. Efteråt sov jag nästan en timme och har ont i musklerna nu.",
+   "ar": "نعم، ابتلّت ملابسي. نمت بعدها حوالي ساعة، والآن عضلاتي مؤلمة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du haft epilepsi eller krampanfall tidigare? Någon i familjen med epilepsi?",
+   "ar": "هل كان لديك صرع أو نوبات تشنج من قبل؟ هل لدى العائلة صرع؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Aldrig förut. Min morbror har epilepsi sedan barndomen.",
+   "ar": "أبدًا. خالي لديه صرع منذ طفولته."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du sovit dåligt, druckit alkohol, slutat med någon medicin eller haft feber och infektion?",
+   "ar": "هل نمت سيئًا أو شربت كحولًا أو أوقفت دواءً أو لديك حمى وعدوى؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har jobbat nattskift tre nätter och sovit fyra timmar per dygn. Alkohol dricker jag sällan.",
+   "ar": "عملت ثلاث ليالٍ مناوبة ليلية ونمت أربع ساعات يوميًا. نادرًا ما أشرب الكحول."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi tar blodprover med salter, kalcium och blodsocker, EKG och datortomografi av hjärnan. Senare behövs EEG och magnetkamera.",
+   "ar": "سنفحص في الدم الشوارد والكالسيوم وسكر الدم، ونجري تخطيط قلب وتصويرًا مقطعيًا للدماغ. لاحقًا يلزم تخطيط دماغ كهربائي ورنين مغناطيسي."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag börja med epilepsimedicin direkt?",
+   "ar": "هل أحتاج إلى بدء دواء ضد الصرع فورًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Efter ett första oprovocerat anfall väntar vi oftast på EEG och magnetkamera och neurologens bedömning, om inte risken för nytt anfall bedöms hög.",
+   "ar": "بعد أول نوبة دون محفز واضح، ننتظر عادة تخطيط الدماغ والرنين وتقييم طبيب الأعصاب، ما لم يُقدّر خطر التكرار عاليًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag köra bil till jobbet i morgon? Jag har B-körkort.",
+   "ar": "هل يمكنني القيادة إلى العمل غدًا؟ لدي رخصة قيادة للسيارات."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej. Efter ett krampanfall gäller körförbud tills neurolog och Transportstyrelsen bedömt det, vanligtvis minst sex månader vid första anfallet.",
+   "ar": "لا. بعد نوبة تشنج تُمنع القيادة حتى تقييم طبيب الأعصاب وهيئة النقل، وفي النوبة الأولى عادة ستة أشهر على الأقل."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det är hårt. Vad ska familjen göra om det händer igen?",
+   "ar": "هذا صارم. إذا تكرر، ماذا يجب أن تفعل العائلة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Skydda huvudet, lägg något mjukt under, stoppa inget i munnen, ta tid och ring 112 om anfallet varar över fem minuter eller upprepas.",
+   "ar": "حماية الرأس ووضع شيء طري تحته، وعدم وضع شيء في الفم، وقياس الوقت؛ وإذا استمرت النوبة أكثر من خمس دقائق أو تكررت، الاتصال برقم واحد واحد اثنين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag stanna på sjukhuset i natt?",
+   "ar": "هل أبقى في المستشفى الليلة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, för observation minst ett dygn, eftersom det är första anfallet och vi väntar på röntgensvar.",
+   "ar": "نعم، مراقبة يوم على الأقل لأنها النوبة الأولى وننتظر نتائج التصوير."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du fördes hit efter ett krampanfall på jobbet. Vad minns du själv av händelsen?",
+   "answer_start": 14.51,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا، أُحضرت بعد نوبة تشنج في العمل. ماذا تتذكر بنفسك؟",
+   "end": 21.97
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 23.47,
+   "orig_lang": "ar",
+   "orig_text": "لا أتذكر شيئًا. قال الزملاء إنني سقطت وارتجف جسمي كله دقيقتين وعضضت لساني.",
+   "answer_start": 37.82,
+   "answer_lang": "sv",
+   "answer_text": "Ingenting. Kollegorna sa att jag föll, skakade i hela kroppen i två minuter och bet mig i tungan.",
+   "end": 46.22
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 47.72,
+   "orig_lang": "sv",
+   "orig_text": "Kissade du på dig, och hur länge var du förvirrad och trött efteråt?",
+   "answer_start": 58.04,
+   "answer_lang": "ar",
+   "answer_text": "هل فقدت التحكم في البول؟ كم بقيت مشوشًا ومتعبًا بعدها؟",
+   "end": 64.49
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 65.99,
+   "orig_lang": "ar",
+   "orig_text": "نعم، ابتلّت ملابسي. نمت بعدها حوالي ساعة، والآن عضلاتي مؤلمة.",
+   "answer_start": 78.94,
+   "answer_lang": "sv",
+   "answer_text": "Ja, byxorna var våta. Efteråt sov jag nästan en timme och har ont i musklerna nu.",
+   "end": 86.56
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 88.06,
+   "orig_lang": "sv",
+   "orig_text": "Har du haft epilepsi eller krampanfall tidigare? Någon i familjen med epilepsi?",
+   "answer_start": 102.24,
+   "answer_lang": "ar",
+   "answer_text": "هل كان لديك صرع أو نوبات تشنج من قبل؟ هل لدى العائلة صرع؟",
+   "end": 108.91
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 110.41,
+   "orig_lang": "ar",
+   "orig_text": "أبدًا. خالي لديه صرع منذ طفولته.",
+   "answer_start": 119.28,
+   "answer_lang": "sv",
+   "answer_text": "Aldrig förut. Min morbror har epilepsi sedan barndomen.",
+   "end": 125.91
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 127.41,
+   "orig_lang": "sv",
+   "orig_text": "Har du sovit dåligt, druckit alkohol, slutat med någon medicin eller haft feber och infektion?",
+   "answer_start": 141.43,
+   "answer_lang": "ar",
+   "answer_text": "هل نمت سيئًا أو شربت كحولًا أو أوقفت دواءً أو لديك حمى وعدوى؟",
+   "end": 147.65
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 149.15,
+   "orig_lang": "ar",
+   "orig_text": "عملت ثلاث ليالٍ مناوبة ليلية ونمت أربع ساعات يوميًا. نادرًا ما أشرب الكحول.",
+   "answer_start": 163.36,
+   "answer_lang": "sv",
+   "answer_text": "Jag har jobbat nattskift tre nätter och sovit fyra timmar per dygn. Alkohol dricker jag sällan.",
+   "end": 171.4
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 172.9,
+   "orig_lang": "sv",
+   "orig_text": "Vi tar blodprover med salter, kalcium och blodsocker, EKG och datortomografi av hjärnan. Senare behövs EEG och magnetkamera.",
+   "answer_start": 194.82,
+   "answer_lang": "ar",
+   "answer_text": "سنفحص في الدم الشوارد والكالسيوم وسكر الدم، ونجري تخطيط قلب وتصويرًا مقطعيًا للدماغ. لاحقًا يلزم تخطيط دماغ كهربائي ورنين مغناطيسي.",
+   "end": 208.65
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 210.15,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج إلى بدء دواء ضد الصرع فورًا؟",
+   "answer_start": 216.92,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag börja med epilepsimedicin direkt?",
+   "end": 221.27
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 222.77,
+   "orig_lang": "sv",
+   "orig_text": "Efter ett första oprovocerat anfall väntar vi oftast på EEG och magnetkamera och neurologens bedömning, om inte risken för nytt anfall bedöms hög.",
+   "answer_start": 242.25,
+   "answer_lang": "ar",
+   "answer_text": "بعد أول نوبة دون محفز واضح، ننتظر عادة تخطيط الدماغ والرنين وتقييم طبيب الأعصاب، ما لم يُقدّر خطر التكرار عاليًا.",
+   "end": 253.29
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 254.79,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني القيادة إلى العمل غدًا؟ لدي رخصة قيادة للسيارات.",
+   "answer_start": 266.47,
+   "answer_lang": "sv",
+   "answer_text": "Får jag köra bil till jobbet i morgon? Jag har B-körkort.",
+   "end": 272.76
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 274.26,
+   "orig_lang": "sv",
+   "orig_text": "Nej. Efter ett krampanfall gäller körförbud tills neurolog och Transportstyrelsen bedömt det, vanligtvis minst sex månader vid första anfallet.",
+   "answer_start": 294.82,
+   "answer_lang": "ar",
+   "answer_text": "لا. بعد نوبة تشنج تُمنع القيادة حتى تقييم طبيب الأعصاب وهيئة النقل، وفي النوبة الأولى عادة ستة أشهر على الأقل.",
+   "end": 306.05
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 307.55,
+   "orig_lang": "ar",
+   "orig_text": "هذا صارم. إذا تكرر، ماذا يجب أن تفعل العائلة؟",
+   "answer_start": 318.2,
+   "answer_lang": "sv",
+   "answer_text": "Det är hårt. Vad ska familjen göra om det händer igen?",
+   "end": 324.0
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 325.5,
+   "orig_lang": "sv",
+   "orig_text": "Skydda huvudet, lägg något mjukt under, stoppa inget i munnen, ta tid och ring 112 om anfallet varar över fem minuter eller upprepas.",
+   "answer_start": 344.98,
+   "answer_lang": "ar",
+   "answer_text": "حماية الرأس ووضع شيء طري تحته، وعدم وضع شيء في الفم، وقياس الوقت؛ وإذا استمرت النوبة أكثر من خمس دقائق أو تكررت، الاتصال برقم واحد واحد اثنين.",
+   "end": 359.33
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 360.83,
+   "orig_lang": "ar",
+   "orig_text": "هل أبقى في المستشفى الليلة؟",
+   "answer_start": 366.8,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag stanna på sjukhuset i natt?",
+   "end": 370.26
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 371.76,
+   "orig_lang": "sv",
+   "orig_text": "Ja, för observation minst ett dygn, eftersom det är första anfallet och vi väntar på röntgensvar.",
+   "answer_start": 385.63,
+   "answer_lang": "ar",
+   "answer_text": "نعم، مراقبة يوم على الأقل لأنها النوبة الأولى وننتظر نتائج التصوير.",
+   "end": 392.75
+  }
+ ],
+ "duration": 395.03
+}

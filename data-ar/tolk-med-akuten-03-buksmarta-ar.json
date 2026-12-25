@@ -1,0 +1,321 @@
+{
+ "title": "急诊：急性腹痛排查阑尾炎 (Akuten – akut buksmärta, misstänkt blindtarmsinflammation)",
+ "lang": "ar",
+ "stem": "tolk-med-akuten-03-buksmarta",
+ "priority": 33,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du sökte för magsmärta. Var började smärtan och var sitter den nu?",
+   "ar": "مرحبًا، جئت بسبب ألم البطن. أين بدأ الألم وأين هو الآن؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "I morse gjorde det ont runt naveln. Nu sitter det nere till höger och det gör ont när jag hostar eller rör mig.",
+   "ar": "هذا الصباح حول السرة. الآن أسفل البطن الأيمن، ويؤلم أكثر عند السعال أو الحركة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du feber, illamående eller kräkningar? När åt du senast?",
+   "ar": "هل لديك حمى أو غثيان أو قيء؟ متى آخر مرة أكلت؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har trettioåtta och sex, mår illa och kräktes en gång. Jag åt frukost klockan sju, sedan ingenting.",
+   "ar": "حرارتي ثمانٍ وثلاثون درجة وستة أعشار، وأشعر بالغثيان وتقيأت مرة. أكلت الإفطار في السابعة صباحًا ولم آكل بعدها."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hur är avföringen och urinen? Har du diarré, förstoppning eller sveda när du kissar?",
+   "ar": "كيف البراز والبول؟ هل لديك إسهال أو إمساك أو حرقة عند التبول؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Avföringen är normal, ingen diarré. Det svider inte, men jag kissar mindre än vanligt.",
+   "ar": "البراز طبيعي ولا إسهال. لا حرقة، لكن كمية البول أقل من المعتاد."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag ska undersöka magen. Säg till var det gör mest ont. Här, över McBurneys punkt, känns det spänt och du spänner emot.",
+   "ar": "سأفحص البطن. أخبرني أين الألم الأشد. هنا فوق نقطة ماكبرني يبدو مشدودًا وأنت تقاوم الضغط."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Aj! Det gör ondare när du släpper handen än när du trycker.",
+   "ar": "آه! يؤلم أكثر عندما ترفع يدك مما عند الضغط."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det kallas släppömhet och talar för irritation i bukhinnan. Det kan vara blindtarmsinflammation, appendicit. Vi tar blodprover och urinprov.",
+   "ar": "هذا يسمى ألم الارتداد ويشير إلى تهيج الصفاق. قد يكون التهاب الزائدة الدودية. سنأخذ تحاليل دم وعينة بول."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag opereras? Jag har aldrig varit sövd förut.",
+   "ar": "هل أحتاج إلى عملية؟ لم أخضع للتخدير أبدًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "CRP är åttiofem och vita blodkroppar fjorton, vilket stöder inflammation. Kirurgen undersöker dig också, och vi beställer datortomografi av buken.",
+   "ar": "البروتين التفاعلي خمسة وثمانون وكريات الدم البيضاء أربعة عشر، ما يدعم الالتهاب. سيفحصك الجراح أيضًا وسنرتب تصويرًا مقطعيًا للبطن."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag få något mot smärtan och lite vatten?",
+   "ar": "هل يمكنني الحصول على مسكن ألم وقليل من الماء؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Smärtstillande ja, morfin i liten dos. Men du ska vara fastande ifall det blir operation, så ingen mat eller dryck tills vidare. Vi sätter dropp.",
+   "ar": "مسكن الألم نعم، جرعة صغيرة من المورفين. لكن إذا لزمت العملية يجب أن تكون صائمًا، فلا أكل ولا شرب مؤقتًا. سنعطيك سوائل وريدية."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När får jag svar på röntgen?",
+   "ar": "متى نعرف نتيجة التصوير؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Inom en till två timmar. Om det är appendicit opererar vi oftast med titthålsteknik samma dygn och du får antibiotika före operationen.",
+   "ar": "خلال ساعة إلى ساعتين. إذا كان التهاب زائدة، عادة نجري عملية بالمنظار في اليوم نفسه ونعطي مضادًا حيويًا قبلها."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer om blindtarmen redan har spruckit?",
+   "ar": "ماذا إذا كانت الزائدة قد انفجرت بالفعل؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då kan det finnas var i buken och du kan behöva längre antibiotikabehandling och vård på avdelning i flera dagar. Därför vill vi inte vänta.",
+   "ar": "عندها قد يوجد صديد في تجويف البطن ويحتاج مضادًا حيويًا أطول وبقاءً أيامًا في المستشفى. لذلك لا نريد الانتظار."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Okej. Jag ringer min sambo så hon kan komma hit.",
+   "ar": "حسنًا. سأتصل بشريكي ليأتي."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du sökte för magsmärta. Var började smärtan och var sitter den nu?",
+   "answer_start": 13.01,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا، جئت بسبب ألم البطن. أين بدأ الألم وأين هو الآن؟",
+   "end": 19.83
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 21.33,
+   "orig_lang": "ar",
+   "orig_text": "هذا الصباح حول السرة. الآن أسفل البطن الأيمن، ويؤلم أكثر عند السعال أو الحركة.",
+   "answer_start": 36.01,
+   "answer_lang": "sv",
+   "answer_text": "I morse gjorde det ont runt naveln. Nu sitter det nere till höger och det gör ont när jag hostar eller rör mig.",
+   "end": 44.63
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 46.13,
+   "orig_lang": "sv",
+   "orig_text": "Har du feber, illamående eller kräkningar? När åt du senast?",
+   "answer_start": 59.43,
+   "answer_lang": "ar",
+   "answer_text": "هل لديك حمى أو غثيان أو قيء؟ متى آخر مرة أكلت؟",
+   "end": 65.75
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 67.25,
+   "orig_lang": "ar",
+   "orig_text": "حرارتي ثمانٍ وثلاثون درجة وستة أعشار، وأشعر بالغثيان وتقيأت مرة. أكلت الإفطار في السابعة صباحًا ولم آكل بعدها.",
+   "answer_start": 86.28,
+   "answer_lang": "sv",
+   "answer_text": "Jag har trettioåtta och sex, mår illa och kräktes en gång. Jag åt frukost klockan sju, sedan ingenting.",
+   "end": 95.62
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 97.12,
+   "orig_lang": "sv",
+   "orig_text": "Hur är avföringen och urinen? Har du diarré, förstoppning eller sveda när du kissar?",
+   "answer_start": 103.01,
+   "answer_lang": "ar",
+   "answer_text": "كيف البراز والبول؟ هل لديك إسهال أو إمساك أو حرقة عند التبول؟",
+   "end": 110.0
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 111.5,
+   "orig_lang": "ar",
+   "orig_text": "البراز طبيعي ولا إسهال. لا حرقة، لكن كمية البول أقل من المعتاد.",
+   "answer_start": 125.01,
+   "answer_lang": "sv",
+   "answer_text": "Avföringen är normal, ingen diarré. Det svider inte, men jag kissar mindre än vanligt.",
+   "end": 133.61
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 135.11,
+   "orig_lang": "sv",
+   "orig_text": "Jag ska undersöka magen. Säg till var det gör mest ont. Här, över McBurneys punkt, känns det spänt och du spänner emot.",
+   "answer_start": 156.83,
+   "answer_lang": "ar",
+   "answer_text": "سأفحص البطن. أخبرني أين الألم الأشد. هنا فوق نقطة ماكبرني يبدو مشدودًا وأنت تقاوم الضغط.",
+   "end": 167.32
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 168.82,
+   "orig_lang": "ar",
+   "orig_text": "آه! يؤلم أكثر عندما ترفع يدك مما عند الضغط.",
+   "answer_start": 178.91,
+   "answer_lang": "sv",
+   "answer_text": "Aj! Det gör ondare när du släpper handen än när du trycker.",
+   "end": 184.74
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 186.24,
+   "orig_lang": "sv",
+   "orig_text": "Det kallas släppömhet och talar för irritation i bukhinnan. Det kan vara blindtarmsinflammation, appendicit. Vi tar blodprover och urinprov.",
+   "answer_start": 195.02,
+   "answer_lang": "ar",
+   "answer_text": "هذا يسمى ألم الارتداد ويشير إلى تهيج الصفاق. قد يكون التهاب الزائدة الدودية. سنأخذ تحاليل دم وعينة بول.",
+   "end": 206.87
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 208.37,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج إلى عملية؟ لم أخضع للتخدير أبدًا.",
+   "answer_start": 217.99,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag opereras? Jag har aldrig varit sövd förut.",
+   "end": 224.32
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 225.82,
+   "orig_lang": "sv",
+   "orig_text": "CRP är åttiofem och vita blodkroppar fjorton, vilket stöder inflammation. Kirurgen undersöker dig också, och vi beställer datortomografi av buken.",
+   "answer_start": 248.9,
+   "answer_lang": "ar",
+   "answer_text": "البروتين التفاعلي خمسة وثمانون وكريات الدم البيضاء أربعة عشر، ما يدعم الالتهاب. سيفحصك الجراح أيضًا وسنرتب تصويرًا مقطعيًا للبطن.",
+   "end": 262.1
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 263.6,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني الحصول على مسكن ألم وقليل من الماء؟",
+   "answer_start": 271.02,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag få något mot smärtan och lite vatten?",
+   "end": 274.93
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 276.43,
+   "orig_lang": "sv",
+   "orig_text": "Smärtstillande ja, morfin i liten dos. Men du ska vara fastande ifall det blir operation, så ingen mat eller dryck tills vidare. Vi sätter dropp.",
+   "answer_start": 300.11,
+   "answer_lang": "ar",
+   "answer_text": "مسكن الألم نعم، جرعة صغيرة من المورفين. لكن إذا لزمت العملية يجب أن تكون صائمًا، فلا أكل ولا شرب مؤقتًا. سنعطيك سوائل وريدية.",
+   "end": 314.24
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 315.74,
+   "orig_lang": "ar",
+   "orig_text": "متى نعرف نتيجة التصوير؟",
+   "answer_start": 321.86,
+   "answer_lang": "sv",
+   "answer_text": "När får jag svar på röntgen?",
+   "end": 324.89
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 326.39,
+   "orig_lang": "sv",
+   "orig_text": "Inom en till två timmar. Om det är appendicit opererar vi oftast med titthålsteknik samma dygn och du får antibiotika före operationen.",
+   "answer_start": 346.38,
+   "answer_lang": "ar",
+   "answer_text": "خلال ساعة إلى ساعتين. إذا كان التهاب زائدة، عادة نجري عملية بالمنظار في اليوم نفسه ونعطي مضادًا حيويًا قبلها.",
+   "end": 357.83
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 359.33,
+   "orig_lang": "ar",
+   "orig_text": "ماذا إذا كانت الزائدة قد انفجرت بالفعل؟",
+   "answer_start": 366.8,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om blindtarmen redan har spruckit?",
+   "end": 371.13
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 372.63,
+   "orig_lang": "sv",
+   "orig_text": "Då kan det finnas var i buken och du kan behöva längre antibiotikabehandling och vård på avdelning i flera dagar. Därför vill vi inte vänta.",
+   "answer_start": 392.38,
+   "answer_lang": "ar",
+   "answer_text": "عندها قد يوجد صديد في تجويف البطن ويحتاج مضادًا حيويًا أطول وبقاءً أيامًا في المستشفى. لذلك لا نريد الانتظار.",
+   "end": 403.59
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 405.09,
+   "orig_lang": "ar",
+   "orig_text": "حسنًا. سأتصل بشريكي ليأتي.",
+   "answer_start": 413.64,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Jag ringer min sambo så hon kan komma hit.",
+   "end": 419.0
+  }
+ ],
+ "duration": 421.3
+}

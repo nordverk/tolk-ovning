@@ -1,0 +1,304 @@
+{
+ "title": "急诊：骨折与脱臼 (Akuten – fraktur och luxation)",
+ "lang": "ar",
+ "stem": "tolk-med-akuten-04-fraktur",
+ "priority": 34,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du ramlade från en stege, förstår jag. Var har du ont och kan du röra fingrarna?",
+   "ar": "مرحبًا، فهمت أنك سقطت من سلم. أين الألم؟ هل تستطيع تحريك أصابعك؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vänster handled gör fruktansvärt ont och ser sned ut. Fingrarna kan jag röra lite, men de domnar.",
+   "ar": "معصمي الأيسر يؤلم بشدة ويبدو معوجًا. أستطيع تحريك الأصابع قليلًا لكنها متنملة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hur högt föll du och slog du i huvudet eller andra kroppsdelar?",
+   "ar": "من أي ارتفاع سقطت؟ هل ضربت رأسك أو مكانًا آخر؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ungefär två meter. Jag tog emot med handen. Huvudet slog jag inte i, men axeln värker också.",
+   "ar": "حوالي مترين. استندت بيدي على الأرض. لم أضرب رأسي، لكن كتفي يؤلم أيضًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Handleden är svullen och felställd. Pulsen i handleden känns och fingrarna är varma och rosa, det är bra. Vi ger smärtstillande och lägger armen i högläge.",
+   "ar": "المعصم متورم ومشوه. يمكن جس نبض المعصم والأصابع دافئة ووردية، وهذا جيد. سنعطي مسكن ألم ونرفع الذراع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är det brutet? Måste det opereras?",
+   "ar": "هل هو كسر؟ هل يجب إجراء عملية؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Röntgen visar en distal radiusfraktur med felställning, alltså strålbenet brutet nära handleden. Axeln är inte ur led, det är en stukning.",
+   "ar": "تظهر الأشعة كسرًا في الطرف البعيد لعظم الكعبرة مع إزاحة، أي انكسرت الكعبرة قرب المعصم. الكتف ليس مخلوعًا، إنه التواء."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer nu? Jag arbetar som snickare och behöver händerna.",
+   "ar": "ما التالي؟ أنا نجار وأحتاج يدي."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi reponerar, det vill säga drar benet rätt, efter bedövning i armen och lugnande. Sedan lägger vi gips från handen upp till armbågen.",
+   "ar": "بعد تخدير الذراع وإعطاء مهدئ سنرد الكسر، أي نسحب العظم إلى استقامته. ثم جبس من اليد إلى المرفق."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Gör reponeringen ont? Hur länge ska gipset sitta?",
+   "ar": "هل الرد مؤلم؟ كم أبقي الجبس؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Bedövningen gör att det mest känns som tryck. Gipset sitter vanligtvis fyra till fem veckor, med röntgenkontroll efter en vecka.",
+   "ar": "بعد التخدير الإحساس أساسًا ضغط. الجبس عادة أربعة إلى خمسة أسابيع، ونعيد الأشعة بعد أسبوع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Fingrarna känns mer domnade nu. Är det farligt?",
+   "ar": "أصابعي متنملة أكثر الآن. هل هذا خطير؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det måste vi ta på allvar. Om smärtan ökar kraftigt, fingrarna blir bleka eller domnar mer kan det vara tryck i vävnaden. Vi kontrollerar cirkulationen var femtonde minut och lossar förbandet.",
+   "ar": "يجب أخذه بجدية. إذا ازداد الألم بشدة أو شحبت الأصابع أو ازداد التنميل، فقد يكون ضغط الأنسجة مرتفعًا جدًا. سنفحص الدورة الدموية كل خمس عشرة دقيقة ونرخي الرباط."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När kan jag arbeta igen?",
+   "ar": "متى أستطيع العمل مجددًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Lätt arbete kanske efter gipstiden, tungt snickeri ofta först efter sex till åtta veckor och arbetsterapeutens bedömning. Jag skriver sjukintyg i två veckor till att börja med.",
+   "ar": "بعد فترة الجبس عمل خفيف، وأعمال النجارة الثقيلة عادة بعد ستة إلى ثمانية أسابيع وتقييم أخصائي العلاج الوظيفي. سأكتب أولًا إجازة مرضية لأسبوعين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Ska jag hålla handen högt hemma också?",
+   "ar": "شكرًا. هل أرفع يدي في المنزل أيضًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, över hjärthöjd första dygnen, rör fingrarna ofta och sök direkt om gipset känns för trångt eller smärtan inte går över med paracetamol och ibuprofen.",
+   "ar": "نعم، فوق مستوى القلب في الأيام الأولى وحرّك الأصابع كثيرًا؛ وإذا كان الجبس ضيقًا جدًا أو لم يسيطر الباراسيتامول والإيبوبروفين على الألم، راجع الطبيب فورًا."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du ramlade från en stege, förstår jag. Var har du ont och kan du röra fingrarna?",
+   "answer_start": 14.41,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا، فهمت أنك سقطت من سلم. أين الألم؟ هل تستطيع تحريك أصابعك؟",
+   "end": 23.32
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 24.82,
+   "orig_lang": "ar",
+   "orig_text": "معصمي الأيسر يؤلم بشدة ويبدو معوجًا. أستطيع تحريك الأصابع قليلًا لكنها متنملة.",
+   "answer_start": 39.36,
+   "answer_lang": "sv",
+   "answer_text": "Vänster handled gör fruktansvärt ont och ser sned ut. Fingrarna kan jag röra lite, men de domnar.",
+   "end": 48.96
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 50.46,
+   "orig_lang": "sv",
+   "orig_text": "Hur högt föll du och slog du i huvudet eller andra kroppsdelar?",
+   "answer_start": 60.12,
+   "answer_lang": "ar",
+   "answer_text": "من أي ارتفاع سقطت؟ هل ضربت رأسك أو مكانًا آخر؟",
+   "end": 66.22
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 67.72,
+   "orig_lang": "ar",
+   "orig_text": "حوالي مترين. استندت بيدي على الأرض. لم أضرب رأسي، لكن كتفي يؤلم أيضًا.",
+   "answer_start": 83.9,
+   "answer_lang": "sv",
+   "answer_text": "Ungefär två meter. Jag tog emot med handen. Huvudet slog jag inte i, men axeln värker också.",
+   "end": 94.05
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 95.55,
+   "orig_lang": "sv",
+   "orig_text": "Handleden är svullen och felställd. Pulsen i handleden känns och fingrarna är varma och rosa, det är bra. Vi ger smärtstillande och lägger armen i högläge.",
+   "answer_start": 120.28,
+   "answer_lang": "ar",
+   "answer_text": "المعصم متورم ومشوه. يمكن جس نبض المعصم والأصابع دافئة ووردية، وهذا جيد. سنعطي مسكن ألم ونرفع الذراع.",
+   "end": 133.03
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 134.53,
+   "orig_lang": "ar",
+   "orig_text": "هل هو كسر؟ هل يجب إجراء عملية؟",
+   "answer_start": 143.36,
+   "answer_lang": "sv",
+   "answer_text": "Är det brutet? Måste det opereras?",
+   "end": 148.47
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 149.97,
+   "orig_lang": "sv",
+   "orig_text": "Röntgen visar en distal radiusfraktur med felställning, alltså strålbenet brutet nära handleden. Axeln är inte ur led, det är en stukning.",
+   "answer_start": 171.48,
+   "answer_lang": "ar",
+   "answer_text": "تظهر الأشعة كسرًا في الطرف البعيد لعظم الكعبرة مع إزاحة، أي انكسرت الكعبرة قرب المعصم. الكتف ليس مخلوعًا، إنه التواء.",
+   "end": 183.62
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 185.12,
+   "orig_lang": "ar",
+   "orig_text": "ما التالي؟ أنا نجار وأحتاج يدي.",
+   "answer_start": 193.67,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer nu? Jag arbetar som snickare och behöver händerna.",
+   "end": 199.96
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 201.46,
+   "orig_lang": "sv",
+   "orig_text": "Vi reponerar, det vill säga drar benet rätt, efter bedövning i armen och lugnande. Sedan lägger vi gips från handen upp till armbågen.",
+   "answer_start": 221.51,
+   "answer_lang": "ar",
+   "answer_text": "بعد تخدير الذراع وإعطاء مهدئ سنرد الكسر، أي نسحب العظم إلى استقامته. ثم جبس من اليد إلى المرفق.",
+   "end": 231.56
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 233.06,
+   "orig_lang": "ar",
+   "orig_text": "هل الرد مؤلم؟ كم أبقي الجبس؟",
+   "answer_start": 241.7,
+   "answer_lang": "sv",
+   "answer_text": "Gör reponeringen ont? Hur länge ska gipset sitta?",
+   "end": 247.85
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 249.35,
+   "orig_lang": "sv",
+   "orig_text": "Bedövningen gör att det mest känns som tryck. Gipset sitter vanligtvis fyra till fem veckor, med röntgenkontroll efter en vecka.",
+   "answer_start": 268.59,
+   "answer_lang": "ar",
+   "answer_text": "بعد التخدير الإحساس أساسًا ضغط. الجبس عادة أربعة إلى خمسة أسابيع، ونعيد الأشعة بعد أسبوع.",
+   "end": 278.19
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 279.69,
+   "orig_lang": "ar",
+   "orig_text": "أصابعي متنملة أكثر الآن. هل هذا خطير؟",
+   "answer_start": 289.45,
+   "answer_lang": "sv",
+   "answer_text": "Fingrarna känns mer domnade nu. Är det farligt?",
+   "end": 294.96
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 296.46,
+   "orig_lang": "sv",
+   "orig_text": "Det måste vi ta på allvar. Om smärtan ökar kraftigt, fingrarna blir bleka eller domnar mer kan det vara tryck i vävnaden. Vi kontrollerar cirkulationen var femtonde minut och lossar förbandet.",
+   "answer_start": 324.74,
+   "answer_lang": "ar",
+   "answer_text": "يجب أخذه بجدية. إذا ازداد الألم بشدة أو شحبت الأصابع أو ازداد التنميل، فقد يكون ضغط الأنسجة مرتفعًا جدًا. سنفحص الدورة الدموية كل خمس عشرة دقيقة ونرخي الرباط.",
+   "end": 341.76
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 343.26,
+   "orig_lang": "ar",
+   "orig_text": "متى أستطيع العمل مجددًا؟",
+   "answer_start": 349.33,
+   "answer_lang": "sv",
+   "answer_text": "När kan jag arbeta igen?",
+   "end": 352.36
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 353.86,
+   "orig_lang": "sv",
+   "orig_text": "Lätt arbete kanske efter gipstiden, tungt snickeri ofta först efter sex till åtta veckor och arbetsterapeutens bedömning. Jag skriver sjukintyg i två veckor till att börja med.",
+   "answer_start": 378.02,
+   "answer_lang": "ar",
+   "answer_text": "بعد فترة الجبس عمل خفيف، وأعمال النجارة الثقيلة عادة بعد ستة إلى ثمانية أسابيع وتقييم أخصائي العلاج الوظيفي. سأكتب أولًا إجازة مرضية لأسبوعين.",
+   "end": 392.68
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 394.18,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. هل أرفع يدي في المنزل أيضًا؟",
+   "answer_start": 402.87,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Ska jag hålla handen högt hemma också?",
+   "end": 407.72
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 409.22,
+   "orig_lang": "sv",
+   "orig_text": "Ja, över hjärthöjd första dygnen, rör fingrarna ofta och sök direkt om gipset känns för trångt eller smärtan inte går över med paracetamol och ibuprofen.",
+   "answer_start": 429.73,
+   "answer_lang": "ar",
+   "answer_text": "نعم، فوق مستوى القلب في الأيام الأولى وحرّك الأصابع كثيرًا؛ وإذا كان الجبس ضيقًا جدًا أو لم يسيطر الباراسيتامول والإيبوبروفين على الألم، راجع الطبيب فورًا.",
+   "end": 443.27
+  }
+ ],
+ "duration": 445.53
+}

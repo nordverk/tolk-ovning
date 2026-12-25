@@ -1,0 +1,321 @@
+{
+ "title": "妇科：宫颈筛查异常 (Gynekologi – avvikande cellprov)",
+ "lang": "ar",
+ "stem": "tolk-med-gynekologi-03-cellprov-avvikande",
+ "priority": 81,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Ditt cellprov visade höggradiga cellförändringar, HSIL, och HPV typ sexton. Därför har vi kallat dig för kolposkopi.",
+   "ar": "فحص عنق الرحم يظهر تغيرات خلايا عالية الدرجة وفيروس الورم الحليمي نوع ستة عشر إيجابيًا. لذلك دعوناك إلى منظار عنق الرحم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Betyder det att jag har livmoderhalscancer? Jag är trettiotvå år och har två små barn.",
+   "ar": "هل يعني أن لدي سرطان عنق رحم؟ عمري اثنان وثلاثون ولدي طفلان صغيران."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, cellförändringar är förstadier, inte cancer. Syftet med screeningen är att hitta och behandla dem innan cancer utvecklas.",
+   "ar": "لا، تغيرات الخلايا مرحلة ما قبل السرطان لا سرطان. هدف الفحص الاكتشاف والعلاج قبل تكون السرطان."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer vid kolposkopin i dag? Gör det ont och hur lång tid tar det?",
+   "ar": "كيف يجري منظار عنق الرحم اليوم؟ هل يؤلم وكم يستغرق؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag tittar på livmodertappen med mikroskop, penslar på ättiksyra och tar två till tre små vävnadsprov. Det tar femton minuter och kan svida lite.",
+   "ar": "أنظر إلى عنق الرحم بالمجهر وأضع حمض الخليك وآخذ عينتي نسيج صغيرتين أو ثلاثًا. يستغرق خمس عشرة دقيقة وقد يوخز قليلًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har aldrig rökt och tog HPV-vaccin som vuxen. Hur kunde jag ändå få HPV sexton?",
+   "ar": "لا أدخن أبدًا وتلقيت لقاح فيروس الورم الحليمي بالغة. كيف أصبت بالنوع ستة عشر مع ذلك؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vaccinet skyddar mot nya infektioner men läker inte en infektion man redan fått. HPV är mycket vanligt och försvinner oftast inom två år.",
+   "ar": "اللقاح يقي من عدوى جديدة لكن لا يشفي عدوى موجودة. فيروس الورم الحليمي شائع جدًا ويختفي عادة وحده خلال سنتين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om vävnadsproverna visar CIN två, vad gör ni då?",
+   "ar": "إذا أظهرت عينة النسيج خلل تنسج درجة ثانية، ماذا تفعلون؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid CIN två eller tre rekommenderar vi konisering, att ta bort en liten konformad bit av livmodertappen med elslinga, oftast i lokalbedövning.",
+   "ar": "في الدرجة الثانية أو الثالثة ننصح باستئصال مخروطي، إزالة قطعة مخروطية صغيرة من عنق الرحم بحلقة كهربائية، عادة بتخدير موضعي."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Påverkar konisering mina chanser att bli gravid eller bära ett barn?",
+   "ar": "هل يؤثر الاستئصال المخروطي في فرصة الحمل أو استمراره؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Fertiliteten påverkas sällan. Risken för för tidig förlossning ökar något, från cirka fem till åtta procent, så vi informerar barnmorskan vid graviditet.",
+   "ar": "الخصوبة تتأثر نادرًا. خطر الولادة المبكرة يزداد قليلًا، من حوالي خمسة بالمائة إلى ثمانية بالمائة، فسنخبر القابلة عند الحمل."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur länge ska jag undvika samlag och tampong efteråt?",
+   "ar": "بعدها كم لا جماع ولا سدادات قطنية؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Undvik samlag, tampong och bad i fyra veckor medan såret läker. Lite blödning i tio till fjorton dagar är normalt.",
+   "ar": "تجنبي الجماع والسدادات والحمام في حوض أربعة أسابيع أثناء التئام الجرح. نزف خفيف عشرة إلى أربعة عشر يومًا طبيعي."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När får jag svar, och hur följs jag upp efter behandlingen?",
+   "ar": "متى أحصل على النتيجة وكيف المتابعة بعد العلاج؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Svaret kommer inom tre veckor. Sedan tar vi nytt HPV-prov efter sex månader; om det är negativt återgår du till screening vart tredje år.",
+   "ar": "تظهر النتيجة خلال ثلاثة أسابيع. بعدها إعادة فيروس الورم الحليمي بعد ستة أشهر؛ إذا كان سلبيًا تعودين إلى فحص كل ثلاث سنوات."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska min partner också testas eller behandlas för HPV?",
+   "ar": "هل يحتاج شريكي فحص أو علاج فيروس الورم الحليمي أيضًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det finns inget rutinprov för män och ingen behandling mot själva viruset. Kondom minskar smittrisken men skyddar inte helt.",
+   "ar": "لا فحص روتينيًا للرجال ولا علاج للفيروس نفسه. الواقي يقلل خطر الانتقال لكن لا يحمي تمامًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack för förklaringen. Jag är fortfarande nervös, men nu förstår jag att det inte är cancer.",
+   "ar": "شكرًا على الشرح. ما زلت متوترة لكن أفهم الآن أن هذا ليس سرطانًا."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ditt cellprov visade höggradiga cellförändringar, HSIL, och HPV typ sexton. Därför har vi kallat dig för kolposkopi.",
+   "answer_start": 19.61,
+   "answer_lang": "ar",
+   "answer_text": "فحص عنق الرحم يظهر تغيرات خلايا عالية الدرجة وفيروس الورم الحليمي نوع ستة عشر إيجابيًا. لذلك دعوناك إلى منظار عنق الرحم.",
+   "end": 31.9
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 33.4,
+   "orig_lang": "ar",
+   "orig_text": "هل يعني أن لدي سرطان عنق رحم؟ عمري اثنان وثلاثون ولدي طفلان صغيران.",
+   "answer_start": 45.83,
+   "answer_lang": "sv",
+   "answer_text": "Betyder det att jag har livmoderhalscancer? Jag är trettiotvå år och har två små barn.",
+   "end": 53.82
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 55.32,
+   "orig_lang": "sv",
+   "orig_text": "Nej, cellförändringar är förstadier, inte cancer. Syftet med screeningen är att hitta och behandla dem innan cancer utvecklas.",
+   "answer_start": 75.61,
+   "answer_lang": "ar",
+   "answer_text": "لا، تغيرات الخلايا مرحلة ما قبل السرطان لا سرطان. هدف الفحص الاكتشاف والعلاج قبل تكون السرطان.",
+   "end": 85.78
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 87.28,
+   "orig_lang": "ar",
+   "orig_text": "كيف يجري منظار عنق الرحم اليوم؟ هل يؤلم وكم يستغرق؟",
+   "answer_start": 97.61,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer vid kolposkopin i dag? Gör det ont och hur lång tid tar det?",
+   "end": 104.7
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 106.2,
+   "orig_lang": "sv",
+   "orig_text": "Jag tittar på livmodertappen med mikroskop, penslar på ättiksyra och tar två till tre små vävnadsprov. Det tar femton minuter och kan svida lite.",
+   "answer_start": 127.4,
+   "answer_lang": "ar",
+   "answer_text": "أنظر إلى عنق الرحم بالمجهر وأضع حمض الخليك وآخذ عينتي نسيج صغيرتين أو ثلاثًا. يستغرق خمس عشرة دقيقة وقد يوخز قليلًا.",
+   "end": 140.24
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 141.74,
+   "orig_lang": "ar",
+   "orig_text": "لا أدخن أبدًا وتلقيت لقاح فيروس الورم الحليمي بالغة. كيف أصبت بالنوع ستة عشر مع ذلك؟",
+   "answer_start": 156.79,
+   "answer_lang": "sv",
+   "answer_text": "Jag har aldrig rökt och tog HPV-vaccin som vuxen. Hur kunde jag ändå få HPV sexton?",
+   "end": 165.49
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 166.99,
+   "orig_lang": "sv",
+   "orig_text": "Vaccinet skyddar mot nya infektioner men läker inte en infektion man redan fått. HPV är mycket vanligt och försvinner oftast inom två år.",
+   "answer_start": 187.86,
+   "answer_lang": "ar",
+   "answer_text": "اللقاح يقي من عدوى جديدة لكن لا يشفي عدوى موجودة. فيروس الورم الحليمي شائع جدًا ويختفي عادة وحده خلال سنتين.",
+   "end": 199.21
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 200.71,
+   "orig_lang": "ar",
+   "orig_text": "إذا أظهرت عينة النسيج خلل تنسج درجة ثانية، ماذا تفعلون؟",
+   "answer_start": 211.22,
+   "answer_lang": "sv",
+   "answer_text": "Om vävnadsproverna visar CIN två, vad gör ni då?",
+   "end": 216.45
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 217.95,
+   "orig_lang": "sv",
+   "orig_text": "Vid CIN två eller tre rekommenderar vi konisering, att ta bort en liten konformad bit av livmodertappen med elslinga, oftast i lokalbedövning.",
+   "answer_start": 237.54,
+   "answer_lang": "ar",
+   "answer_text": "في الدرجة الثانية أو الثالثة ننصح باستئصال مخروطي، إزالة قطعة مخروطية صغيرة من عنق الرحم بحلقة كهربائية، عادة بتخدير موضعي.",
+   "end": 250.18
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 251.68,
+   "orig_lang": "ar",
+   "orig_text": "هل يؤثر الاستئصال المخروطي في فرصة الحمل أو استمراره؟",
+   "answer_start": 260.65,
+   "answer_lang": "sv",
+   "answer_text": "Påverkar konisering mina chanser att bli gravid eller bära ett barn?",
+   "end": 266.25
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 267.75,
+   "orig_lang": "sv",
+   "orig_text": "Fertiliteten påverkas sällan. Risken för för tidig förlossning ökar något, från cirka fem till åtta procent, så vi informerar barnmorskan vid graviditet.",
+   "answer_start": 291.11,
+   "answer_lang": "ar",
+   "answer_text": "الخصوبة تتأثر نادرًا. خطر الولادة المبكرة يزداد قليلًا، من حوالي خمسة بالمائة إلى ثمانية بالمائة، فسنخبر القابلة عند الحمل.",
+   "end": 303.54
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 305.04,
+   "orig_lang": "ar",
+   "orig_text": "بعدها كم لا جماع ولا سدادات قطنية؟",
+   "answer_start": 311.67,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge ska jag undvika samlag och tampong efteråt?",
+   "end": 316.28
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 317.78,
+   "orig_lang": "sv",
+   "orig_text": "Undvik samlag, tampong och bad i fyra veckor medan såret läker. Lite blödning i tio till fjorton dagar är normalt.",
+   "answer_start": 337.41,
+   "answer_lang": "ar",
+   "answer_text": "تجنبي الجماع والسدادات والحمام في حوض أربعة أسابيع أثناء التئام الجرح. نزف خفيف عشرة إلى أربعة عشر يومًا طبيعي.",
+   "end": 348.33
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 349.83,
+   "orig_lang": "ar",
+   "orig_text": "متى أحصل على النتيجة وكيف المتابعة بعد العلاج؟",
+   "answer_start": 357.82,
+   "answer_lang": "sv",
+   "answer_text": "När får jag svar, och hur följs jag upp efter behandlingen?",
+   "end": 362.53
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 364.03,
+   "orig_lang": "sv",
+   "orig_text": "Svaret kommer inom tre veckor. Sedan tar vi nytt HPV-prov efter sex månader; om det är negativt återgår du till screening vart tredje år.",
+   "answer_start": 385.43,
+   "answer_lang": "ar",
+   "answer_text": "تظهر النتيجة خلال ثلاثة أسابيع. بعدها إعادة فيروس الورم الحليمي بعد ستة أشهر؛ إذا كان سلبيًا تعودين إلى فحص كل ثلاث سنوات.",
+   "end": 398.12
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 399.62,
+   "orig_lang": "ar",
+   "orig_text": "هل يحتاج شريكي فحص أو علاج فيروس الورم الحليمي أيضًا؟",
+   "answer_start": 408.73,
+   "answer_lang": "sv",
+   "answer_text": "Ska min partner också testas eller behandlas för HPV?",
+   "end": 413.73
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 415.23,
+   "orig_lang": "sv",
+   "orig_text": "Det finns inget rutinprov för män och ingen behandling mot själva viruset. Kondom minskar smittrisken men skyddar inte helt.",
+   "answer_start": 433.77,
+   "answer_lang": "ar",
+   "answer_text": "لا فحص روتينيًا للرجال ولا علاج للفيروس نفسه. الواقي يقلل خطر الانتقال لكن لا يحمي تمامًا.",
+   "end": 443.01
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 444.51,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا على الشرح. ما زلت متوترة لكن أفهم الآن أن هذا ليس سرطانًا.",
+   "answer_start": 457.36,
+   "answer_lang": "sv",
+   "answer_text": "Tack för förklaringen. Jag är fortfarande nervös, men nu förstår jag att det inte är cancer.",
+   "end": 465.05
+  }
+ ],
+ "duration": 467.38
+}
