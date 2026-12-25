@@ -1,8 +1,32 @@
 'use strict';
 const CFG=window.APP_CFG,$=s=>document.querySelector(s);
-const LANG=CFG.kind==='tolk'?((new URLSearchParams(location.search).get('lang'))||localStorage.getItem('tolk:lang')||'zh'):'zh';
-if(CFG.kind==='tolk'){localStorage.setItem('tolk:lang',LANG);CFG.catalog=LANG==='en'?'tolk-catalog.en.json':'tolk-catalog.json';CFG.key=LANG==='en'?'tolk:en:':'tolk:';CFG.waitText=LANG==='en'?'Interpret now':'请口译';CFG.sub1=LANG==='en'?'Original only':'只原文';CFG.sub2=LANG==='en'?'Original + translation':'原文+译文';CFG.groupLabel=LANG==='en'?'Department / topic':'科室/主题';document.documentElement.lang=LANG==='en'?'en':'zh-CN'}
-const T=(zh,en)=>LANG==='en'?en:zh;
+let LANG=CFG.kind==='tolk'?((new URLSearchParams(location.search).get('lang'))||localStorage.getItem('tolk:lang')||'zh'):'zh';
+if(!['zh','en','ar'].includes(LANG))LANG='zh';
+if(CFG.kind==='tolk'){localStorage.setItem('tolk:lang',LANG);
+  CFG.catalog=LANG==='en'?'tolk-catalog.en.json':LANG==='ar'?'tolk-catalog.ar.json':'tolk-catalog.json';
+  CFG.key=LANG==='en'?'tolk:en:':LANG==='ar'?'tolk:ar:':'tolk:';
+  CFG.waitText=LANG==='en'?'Interpret now':LANG==='ar'?'ترجم الآن':'请口译';
+  CFG.sub1=LANG==='en'?'Original only':LANG==='ar'?'الأصل فقط':'只原文';
+  CFG.sub2=LANG==='en'?'Original + translation':LANG==='ar'?'الأصل + الترجمة':'原文+译文';
+  CFG.groupLabel=LANG==='en'?'Department / topic':LANG==='ar'?'القسم / الموضوع':'科室/主题';
+  document.documentElement.lang=LANG==='en'?'en':LANG==='ar'?'ar':'zh-CN';
+  document.documentElement.dir=LANG==='ar'?'rtl':'ltr'}
+// Arabic UI strings keyed by the English string; interpolated strings pass ar explicitly as T's 3rd arg.
+const AR={'Speed ':'سرعة التشغيل ',', tap to change':'، انقر للتبديل','Playback speed, tap to change':'سرعة التشغيل، انقر للتبديل',
+'Failed to load catalogue. Please refresh.':'فشل تحميل القائمة، يرجى التحديث.','▶ Continue':'▶ متابعة التدريب',
+'Cross-category':'عبر الفئات','All':'الكل','Mark done':'وضع علامة إنجاز',
+'Dictation · longer wait (~4x)':'إملاء · انتظار أطول (نحو ٤ أضعاف)','Coming soon':'قريبًا',
+'episodes · Done':'حلقة · أُنجز','Continue →':'متابعة ←','Done ✓ Again →':'أُنجز ✓ مرة أخرى ←','Start →':'ابدأ ←',
+'Choose a category to start. General episodes are also pinned at the top of each category. Or search above.':'اختر فئة للبدء. الحلقات العامة مثبتة أيضًا في أعلى كل فئة. أو ابحث في الأعلى. ملاحظة: الترجمة العربية آلية وبانتظار مراجعة ناطق أصلي.',
+'Play/Pause':'تشغيل/إيقاف مؤقت','⤴ Return to episode':'⤴ العودة إلى الحلقة','Close player':'إغلاق المشغّل',
+'Load more (showing':'تحميل المزيد (المعروض','No matching episodes. Try another keyword.':'لا توجد حلقات مطابقة، جرّب كلمة أخرى.',
+'Loading subtitles…':'جارٍ تحميل الترجمة النصية…','Subtitles failed to load; audio still plays.':'فشل تحميل الترجمة النصية، لكن الصوت يعمل.',
+'Audio failed to load. Check your connection and retry.':'فشل تحميل الصوت، تحقق من الاتصال وحاول مجددًا.',
+'⏸ Pause':'⏸ إيقاف مؤقت','▶ Play':'▶ تشغيل','Collapse':'طيّ','Done ✓ (tap to undo)':'أُنجز ✓ (انقر للتراجع)',
+'Auto-skip wait':'تخطي الانتظار تلقائيًا','Sentence mode':'وضع الجملة','Subtitles: ':'الترجمة النصية: ','Subtitles':'الترجمة النصية',
+'Wait ×':'الانتظار ×',' (dictation ~4x)':' (إملاء نحو ٤ أضعاف)','(Subtitles off)':'(الترجمة النصية متوقفة)',
+'Sentence mode: tap Next to continue':'وضع الجملة: انقر «التالي» للمتابعة','left':'المتبقي','s':'ث','Reference: ':'الترجمة المرجعية: '};
+const T=(zh,en,ar)=>LANG==='ar'?(ar??AR[en]??en):LANG==='en'?en:zh;
 let EPS=[],SYN=[],domain=CFG.defaultDomain||'all',group='all',query='',filter='all',cross=false,deptTag='';
 let cur=null,tl=[],audio=new Audio();audio.preload='metadata';
 let playerOpen=false,playerObserver=null,playerInView=true;
@@ -12,13 +36,14 @@ let sentencePausedAt=-1,extendTimer=null,extendUntil=0,rafId=null,lastTickTurn=-
 const store={get(k,d){try{const v=JSON.parse(localStorage.getItem(CFG.key+k));return v??d}catch(e){return d}},set(k,v){try{localStorage.setItem(CFG.key+k,JSON.stringify(v))}catch(e){}}};
 let practiced=new Set(store.get('practiced',[]));
 waitFactor=store.get('wait',1);autoSkip=store.get('autoskip',false);sentenceMode=store.get('sentence',false);subMode=store.get('sub',2);cross=store.get('cross',false);let sfiLevel=store.get('level','sfi-d');
+let RW=null,rwView=null,rwItem=null;const levelLetter=()=>sfiLevel==='sfi-c'?'C':'D';
 const fmt=s=>{s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/å|ä/g,'a').replace(/ö/g,'o').trim();
 const SPEEDS=[1,1.1,1.25,1.5,0.75];let speedIdx=Math.max(0,SPEEDS.indexOf(store.get('speed',1)));const speed=()=>SPEEDS[speedIdx];
 const syncSpeed=()=>{const b=$('#speed');if(b){b.textContent=speed()+'×';b.setAttribute('aria-label',T('播放速度 ','Speed ')+speed()+'×'+T('，点击切换',', tap to change'));b.title=T('播放速度，点击切换','Playback speed, tap to change')}};
 const TAG_LABELS=window.TAG_LABELS||{};
-const tagLabel=t=>{if(LANG==='en')return /[\u4e00-\u9fff]/.test(t)?null:t;const l=TAG_LABELS[t];if(l)return l.split(' (')[0];return /[\u4e00-\u9fff]/.test(t)?t:null};
+const tagLabel=t=>{if(LANG==='ar')return /[\u0600-\u06ff]/.test(t)&&!/[\u4e00-\u9fff]/.test(t)?t:null;if(LANG==='en')return /[\u4e00-\u9fff]/.test(t)?null:t;const l=TAG_LABELS[t];if(l)return l.split(' (')[0];return /[\u4e00-\u9fff]/.test(t)?t:null};
 const displayTags=e=>{const seen=new Set(),out=[];for(const t of e.tags||[]){const l=tagLabel(t);if(l&&!seen.has(l)){seen.add(l);out.push([t,l])}}return out};
 
 function termIn(hay,term){if(!term)return false;if(term.length<=3&&/^[a-z0-9]+$/.test(term))return new RegExp('(^|[^a-z0-9])'+term+'([^a-z0-9]|$)').test(hay);return hay.includes(term)}
@@ -26,16 +51,30 @@ function stemIn(hay,term){const st=term.replace(/(en|et|na|n)$/,'');return st.le
 function applyStatic(){
   if(CFG.kind!=='tolk')return;
   const seg=$('#langseg');if(seg){seg.querySelectorAll('button').forEach(b=>{b.classList.toggle('on',b.dataset.lang===LANG);b.onclick=()=>{if(b.dataset.lang!==LANG){localStorage.setItem('tolk:lang',b.dataset.lang);location.search='?lang='+b.dataset.lang}}})}
-  if(LANG!=='en')return;
-  document.title='Swedish Interpreting Practice · Kontakttolk';
-  const h=document.querySelector('header h1');if(h)h.textContent='Swedish Interpreting Practice · Kontakttolk';
-  const hp=document.querySelector('header p');if(hp)hp.textContent='General / Social / Medical / Migration / Legal — listen, interpret, then hear the reference';
+  if(LANG==='zh')return;
+  const S=LANG==='ar'?{title:'تدريب الترجمة الشفوية السويدية · Kontakttolk',
+    sub:'عام / اجتماعي / طبي / هجرة / قانوني — استمع، ترجم، ثم استمع إلى الترجمة المرجعية',
+    clear:'✕ مسح',back:'← الفئات',cont:'▶ متابعة التدريب',play:'▶ تشغيل',b10:'−10 ث',f10:'+10 ث',
+    prev:'◀ السابق',next:'التالي ▶',skip:'تخطي الانتظار',wm:'الانتظار −',wp:'الانتظار +',
+    nextep:'الحلقة التالية',mini:'طيّ',
+    filter:'<option value="all">الكل</option><option value="todo">لم يُنجز</option><option value="done">أُنجز</option>',
+    foot:'حوارات محاكاة للتدريب فقط؛ المحتوى الطبي/القانوني ليس نصيحة مهنية. الترجمة العربية آلية وبانتظار مراجعة ناطق أصلي.'}
+  :{title:'Swedish Interpreting Practice · Kontakttolk',
+    sub:'General / Social / Medical / Migration / Legal — listen, interpret, then hear the reference',
+    clear:'✕ Clear',back:'← Categories',cont:'▶ Continue',play:'▶ Play',b10:'−10s',f10:'+10s',
+    prev:'◀ Previous',next:'Next ▶',skip:'Skip wait',wm:'Wait −',wp:'Wait +',
+    nextep:'Next episode',mini:'Collapse',
+    filter:'<option value="all">All</option><option value="todo">Not done</option><option value="done">Done</option>',
+    foot:'Simulated dialogues for practice only; medical/legal content is not professional advice.'};
+  document.title=S.title;
+  const h=document.querySelector('header h1');if(h)h.textContent=S.title;
+  const hp=document.querySelector('header p');if(hp)hp.textContent=S.sub;
   const set=(id,t)=>{const e=$(id);if(e)e.textContent=t};
-  set('#clear','✕ Clear');set('#backbtn','← Categories');set('#continue','▶ Continue');
-  set('#play','▶ Play');set('#back','−10s');set('#fwd','+10s');set('#prev','◀ Previous');set('#next','Next ▶');
-  set('#skip','Skip wait');set('#wminus','Wait −');set('#wplus','Wait +');set('#nextep','Next episode');set('#minibtn','Collapse');
-  const f=$('#filter');if(f)f.innerHTML='<option value="all">All</option><option value="todo">Not done</option><option value="done">Done</option>';
-  const foot=document.querySelector('.foot');if(foot)foot.textContent='Simulated dialogues for practice only; medical/legal content is not professional advice.';
+  set('#clear',S.clear);set('#backbtn',S.back);set('#continue',S.cont);
+  set('#play',S.play);set('#back',S.b10);set('#fwd',S.f10);set('#prev',S.prev);set('#next',S.next);
+  set('#skip',S.skip);set('#wminus',S.wm);set('#wplus',S.wp);set('#nextep',S.nextep);set('#minibtn',S.mini);
+  const f=$('#filter');if(f)f.innerHTML=S.filter;
+  const foot=document.querySelector('.foot');if(foot)foot.textContent=S.foot;
 }
 async function init(){applyStatic();bindPlayer();syncToggles();
   try{const d=await(await fetch(CFG.catalog,{cache:'no-cache'})).json();EPS=d.episodes||[];SYN=d.synonyms||[];}
@@ -53,14 +92,15 @@ async function init(){applyStatic();bindPlayer();syncToggles();
     }
     e._search=base+' '+extra.join(' ');
   });
+  if(CFG.kind==='sfi'&&CFG.rw){try{RW=await(await fetch(CFG.rw,{cache:'no-cache'})).json()}catch(e){RW=null}}
   buildToolbar();renderAll();
   const last=store.get('last',null);
   if(last&&EPS.some(e=>e.id===last)){const le=EPS.find(e=>e.id===last);$('#continue').style.display='block';$('#continue').innerHTML=T('▶ 继续练习','▶ Continue')+'<span>'+esc(le.title)+'</span>';$('#continue').onclick=()=>{view='list';domain=le.domain;group='all';expandedGroup=null;buildToolbar();openEp(le,true)}}
-  $('#search').addEventListener('input',e=>{query=norm(e.target.value);$('#clear').style.display=query?'':'none';if(query){view='list';expandedGroup=null;shownByGroup={}}render()});
+  $('#search').addEventListener('input',e=>{query=norm(e.target.value);$('#clear').style.display=query?'':'none';if(query){view='list';rwView=null;rwItem=null;expandedGroup=null;shownByGroup={}}render()});
   $('#clear').onclick=()=>{$('#search').value='';query='';deptTag='';$('#clear').style.display='none';view='home';render();$('#search').focus()};
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&query)$('#clear').click()});
   $('#filter').onchange=e=>{filter=e.target.value;if(filter!=='all')view='list';render()};
-  const bb=$('#backbtn');if(bb)bb.onclick=()=>{view='home';query='';deptTag='';$('#search').value='';$('#clear').style.display='none';render();window.scrollTo({top:0})};
+  const bb=$('#backbtn');if(bb)bb.onclick=()=>{if(rwItem){rwItem=null;render();window.scrollTo({top:0});return}rwView=null;view='home';query='';deptTag='';$('#search').value='';$('#clear').style.display='none';render();window.scrollTo({top:0})};
   $('#cross').onclick=()=>{cross=!cross;store.set('cross',cross);syncCross();render()};
   $('#deptbtn').onclick=()=>{const p=$('#deptpanel');p.style.display=p.style.display==='none'?'block':'none'};
   $('#topbtn').onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
@@ -87,6 +127,7 @@ const SEARCH_PLACEHOLDERS={
 function syncSearchPlaceholder(){
   if(CFG.kind!=='tolk')return;
   if(LANG==='en'){$('#search').placeholder=domain==='medical'?'Search medical, e.g. mödravård, diabetes, emergency':'Search title, department, tag, e.g. diabetes, asyl, polis';return}
+  if(LANG==='ar'){$('#search').placeholder=domain==='medical'?'ابحث في الطبي، مثل mödravård، السكري، الطوارئ':'ابحث عن عنوان أو قسم أو وسم، مثل asyl، polis، اللجوء';return}
   const key=(view==='home'||!SEARCH_PLACEHOLDERS[domain])?'all':domain;
   $('#search').placeholder=SEARCH_PLACEHOLDERS[key];
 }
@@ -175,10 +216,21 @@ function renderHome(){
       const eps=EPS.filter(e=>e.domain===d);
       return `<button data-level="${d}" class="${sfiLevel===d?'on':''}">${z}<small>${doneIn(eps)}/${eps.length} 集</small></button>`}).join('')}</div>`;
     const modes=[['情景问答','听问题，自己回答，再听参考说法'],['跟读','听一句，跟读一句，练发音语调'],['复述','听一段，用自己的话复述'],['听写','听句子写下来，等待更长']];
-    h+='<div class="catgrid">'+modes.map(([m,desc])=>cardHTML(m,desc,EPS.filter(e=>e.domain===sfiLevel&&e.group===m),`data-mode="${m}"`)).join('')+'</div>';
-    h+=`<p class="homehint">先选级别，再选一种练习。也可以直接在上方搜索主题。</p>`;
+    h+='<h2 class="skillhead">听力口语</h2><div class="catgrid">'+modes.map(([m,desc])=>cardHTML(m,desc,EPS.filter(e=>e.domain===sfiLevel&&e.group===m),`data-mode="${m}"`)).join('')+'</div>';
+    const L=levelLetter(),rc=RW?RW.reading.filter(x=>x.sfi_level===L).length:0,wc=RW?RW.writing.filter(x=>x.sfi_level===L).length:0,dc=RW?RW.dictation_samples.filter(x=>x.sfi_level===L).length:0;
+    const rwCard=(view,name,desc,n,unit)=>`<button class="catcard" data-rw="${view}"><span class="catname">${name}</span><span class="catdesc">${desc}</span><span class="catmeta">SFI ${L} · ${n} ${unit}</span><span class="catgo">开始练 →</span></button>`;
+    h+='<h2 class="skillhead">阅读 / 写作 / 听写输入</h2><div class="catgrid">'
+      +rwCard('reading','阅读','读短文答题，自动判分+原文依据',rc,'篇')
+      +rwCard('writing','写作','按要点写信，范文对照+自查清单',wc,'题')
+      +rwCard('dict','听写输入','听句子打字，逐词对比对错',dc,'句')+'</div>';
+    h+=`<p class="homehint">先选级别（SFI C / D），再选听说读写。当前级别：SFI ${L}，下面所有练习都只显示这一级。也可以直接在上方搜索主题。</p>`;
   }else{
-    const cards=LANG==='en'?[['universal','General','Greetings, confidentiality, first person — openings and closings for every assignment'],
+    const cards=LANG==='ar'?[['universal','عام','التحية والسرية وضمير المتكلم — بدايات ونهايات لكل مهمة'],
+      ['social','الخدمات الاجتماعية','المساعدة المالية والأطفال والأسرة ورعاية المسنين وLSS والعمل والتأمين'],
+      ['medical','طبي','المركز الصحي والطوارئ والتخصصات وبين الأقسام'],
+      ['migration','الهجرة','اللجوء وتصاريح الإقامة والاستقبال والاندماج'],
+      ['legal','قانوني','الشرطة والمحكمة والادعاء والقانون اليومي']]
+    :LANG==='en'?[['universal','General','Greetings, confidentiality, first person — openings and closings for every assignment'],
       ['social','Social services','Financial assistance, children and family, elderly care, LSS, work and insurance'],
       ['medical','Medical','Health centre, emergency, specialties, cross-department'],
       ['migration','Migration','Asylum, residence permits, reception and integration'],
@@ -194,6 +246,7 @@ function renderHome(){
   home.innerHTML=h;home.style.display='block';
   home.querySelectorAll('[data-level]').forEach(b=>b.onclick=()=>{sfiLevel=b.dataset.level;store.set('level',sfiLevel);render()});
   home.querySelectorAll('[data-domain]').forEach(b=>b.onclick=()=>{domain=b.dataset.domain;group='all';deptTag='';view='list';expandedGroup=null;shownByGroup={};buildToolbar();render();window.scrollTo({top:0})});
+  home.querySelectorAll('[data-rw]').forEach(b=>b.onclick=()=>{rwView=b.dataset.rw;rwItem=null;view='rw';render();window.scrollTo({top:0})});
   home.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{domain=sfiLevel;group=b.dataset.mode;deptTag='';view='list';expandedGroup=null;shownByGroup={};buildToolbar();render();window.scrollTo({top:0})});
   return true;
 }
@@ -275,19 +328,20 @@ function dataUrl(ep){
   // R2 public URLs have no CORS headers, so an absolute data URL fails to
   // fetch in the browser (subtitles/timeline never load and the sentence
   // buttons look dead). The same JSON is shipped same-origin; use that.
-  const m=u.match(/\/(data-en|data)\/([^/]+\.json)$/);
+  const m=u.match(/\/(data-en|data-ar|data)\/([^/]+\.json)$/);
   if(CFG.kind==='tolk'&&/^https?:\/\//.test(u)&&m)
-    return (m[1]==='data-en'?'data-en/':'data/tolk/')+m[2];
+    return (m[1]==='data'?'data/tolk/':m[1]+'/')+m[2];
   return u;
 }
 function render(){
   detachPlayer();
+  if(rwView){renderRW();return}
   syncSearchPlaceholder();
   const home=$('#home'),back=$('#backbtn');
   if(view==='home'&&!query&&!deptTag&&renderHome()){
     if(back)back.style.display='none';
     $('#list').innerHTML='';
-    $('#count').textContent=T(`总进度：已练 ${doneIn(EPS)}/${EPS.length} 集（${pct(doneIn(EPS),EPS.length)}%）`,`Progress: ${doneIn(EPS)}/${EPS.length} episodes done (${pct(doneIn(EPS),EPS.length)}%)`);
+    $('#count').textContent=T(`总进度：已练 ${doneIn(EPS)}/${EPS.length} 集（${pct(doneIn(EPS),EPS.length)}%）`,`Progress: ${doneIn(EPS)}/${EPS.length} episodes done (${pct(doneIn(EPS),EPS.length)}%)`,`التقدم: أُنجز ${doneIn(EPS)}/${EPS.length} حلقة (${pct(doneIn(EPS),EPS.length)}%)`);
     attachPlayer();
     return;
   }
@@ -298,7 +352,7 @@ function render(){
   if((query||deptTag)&&!cross&&domain!=='all'){
     const terms=queryTerms();
     const other=EPS.filter(e=>!inDomain(e)&&matches(e,terms)).length;
-    if(other)hint=T(`（其他类别还有 ${other} 集，打开「跨类别」一起看）`,`(${other} more in other categories — turn on Cross-category)`);
+    if(other)hint=T(`（其他类别还有 ${other} 集，打开「跨类别」一起看）`,`(${other} more in other categories — turn on Cross-category)`,`(${other} حلقة أخرى في فئات أخرى — فعّل «عبر الفئات»)`);
   }
   const scope=visible(true);
   const domainEps=domain==='all'?EPS:EPS.filter(e=>e.domain===domain);
@@ -307,15 +361,15 @@ function render(){
   const narrowed=!!query||!!deptTag||group!=='all'||filter!=='all';
   let countText;
   if(narrowed){
-    countText=T(`筛选结果 ${list.length} 集 · 本范围已练 ${doneIn(scope)}/${scope.length}`,`${list.length} results · Done in this view ${doneIn(scope)}/${scope.length}`);
+    countText=T(`筛选结果 ${list.length} 集 · 本范围已练 ${doneIn(scope)}/${scope.length}`,`${list.length} results · Done in this view ${doneIn(scope)}/${scope.length}`,`${list.length} نتيجة · أُنجز هنا ${doneIn(scope)}/${scope.length}`);
   }else if(domain==='all'){
-    countText=T(`共 ${EPS.length} 集 · 已练 ${doneIn(EPS)}/${EPS.length}`,`${EPS.length} episodes · Done ${doneIn(EPS)}/${EPS.length}`);
+    countText=T(`共 ${EPS.length} 集 · 已练 ${doneIn(EPS)}/${EPS.length}`,`${EPS.length} episodes · Done ${doneIn(EPS)}/${EPS.length}`,`${EPS.length} حلقة · أُنجز ${doneIn(EPS)}/${EPS.length}`);
   }else if(CFG.universalTop&&domain!=='universal'&&uniEps.length){
-    countText=T(`${domainZh} ${domainEps.length} 集 + 通用 ${uniEps.length} 集（置顶）· 本页已练 ${doneIn(scope)}/${scope.length}`,`${domainZh} ${domainEps.length} episodes + General ${uniEps.length} (pinned) · Done here ${doneIn(scope)}/${scope.length}`);
+    countText=T(`${domainZh} ${domainEps.length} 集 + 通用 ${uniEps.length} 集（置顶）· 本页已练 ${doneIn(scope)}/${scope.length}`,`${domainZh} ${domainEps.length} episodes + General ${uniEps.length} (pinned) · Done here ${doneIn(scope)}/${scope.length}`,`${domainZh} ${domainEps.length} حلقة + عام ${uniEps.length} (مثبت) · أُنجز هنا ${doneIn(scope)}/${scope.length}`);
   }else{
-    countText=T(`${domainZh} ${domainEps.length} 集 · 已练 ${doneIn(domainEps)}/${domainEps.length}`,`${domainZh} ${domainEps.length} episodes · Done ${doneIn(domainEps)}/${domainEps.length}`);
+    countText=T(`${domainZh} ${domainEps.length} 集 · 已练 ${doneIn(domainEps)}/${domainEps.length}`,`${domainZh} ${domainEps.length} episodes · Done ${doneIn(domainEps)}/${domainEps.length}`,`${domainZh} ${domainEps.length} حلقة · أُنجز ${doneIn(domainEps)}/${domainEps.length}`);
   }
-  if(!(domain==='all'&&!narrowed))countText+=T(` · 总已练 ${doneIn(EPS)}/${EPS.length}`,` · Total done ${doneIn(EPS)}/${EPS.length}`);
+  if(!(domain==='all'&&!narrowed))countText+=T(` · 总已练 ${doneIn(EPS)}/${EPS.length}`,` · Total done ${doneIn(EPS)}/${EPS.length}`,` · المجموع المنجز ${doneIn(EPS)}/${EPS.length}`);
   $('#count').textContent=countText+(hint?' '+hint:'');
   // group into accordion sections, only one expanded, paginated inside
   const groups=[];const byKey=new Map();
@@ -489,16 +543,154 @@ function tick(force){
 function subtitle(x,phase,left){
   if(!subMode)return T('（字幕关）','(Subtitles off)');
   const hideOrig=cur.mode==='retelling'||cur.mode==='dictation';
-  const orig=(hideOrig&&phase!=='answer')?'🎧 先听，不要看原文':wrapW(esc(x.orig_text));
+  const orig=(hideOrig&&phase!=='answer')?T('🎧 先听，不要看原文','🎧 Listen first, do not read','🎧 استمع أولًا ولا تقرأ الأصل'):wrapW(esc(x.orig_text));
   const who=x.speaker?`<span class="who">${esc(x.speaker)}</span> `:'';
-  let h=`<div>${who}${orig}</div>`;
+  const dirOf=t=>/[\u0600-\u06ff]/.test(t||'')?'rtl':'ltr';
+  let h=`<div dir="${dirOf(x.orig_text)}">${who}${orig}</div>`;
   if(phase==='wait')h+=`<div class="wait">${CFG.waitText} · ${T('还剩','left')} ${Math.ceil(left)} ${T('秒','s')}</div>`;
   if(phase==='answer'){
-    if(subMode===2&&x.zh&&cur.mode)h+=`<div class="ans">${wrapW(esc(x.answer_text))}<br>${esc(x.zh)}</div>`;
-    else if(subMode===2)h+=`<div class="ans">${T('参考译文：','Reference: ')}${wrapW(esc(x.answer_text))}</div>`;
-    else h+=`<div class="ans">${wrapW(esc(x.answer_text))}</div>`;
+    if(subMode===2&&x.zh&&cur.mode)h+=`<div class="ans" dir="${dirOf(x.answer_text)}">${wrapW(esc(x.answer_text))}<br>${esc(x.zh)}</div>`;
+    else if(subMode===2)h+=`<div class="ans" dir="${dirOf(x.answer_text)}">${T('参考译文：','Reference: ')}${wrapW(esc(x.answer_text))}</div>`;
+    else h+=`<div class="ans" dir="${dirOf(x.answer_text)}">${wrapW(esc(x.answer_text))}</div>`;
   }
   return h;
+}
+
+
+/* SFI reading/writing/dictation-input, filtered by selected level (C/D) */
+function rwLevelSeg(){return `<div class="levelseg" role="group" aria-label="级别">${[['sfi-c','SFI C'],['sfi-d','SFI D']].map(([d,z])=>`<button data-rwlevel="${d}" class="${sfiLevel===d?'on':''}">${z}</button>`).join('')}</div>`}
+function bindRWLevel(root){root.querySelectorAll('[data-rwlevel]').forEach(b=>b.onclick=()=>{sfiLevel=b.dataset.rwlevel;store.set('level',sfiLevel);rwItem=null;render()})}
+function rwItems(){if(!RW)return[];const L=levelLetter();
+  return rwView==='reading'?RW.reading.filter(x=>x.sfi_level===L)
+    :rwView==='writing'?RW.writing.filter(x=>x.sfi_level===L)
+    :RW.dictation_samples.filter(x=>x.sfi_level===L)}
+function renderRW(){
+  const home=$('#home');if(home)home.style.display='none';
+  $('#backbtn').style.display='';$('#backbtn').textContent=rwItem?'← 返回列表':'← 返回分类';
+  const names={reading:'阅读',writing:'写作',dict:'听写输入'};
+  const items=rwItems(),L=levelLetter();
+  $('#count').textContent=`SFI ${L} · ${names[rwView]} · 共 ${items.length} ${rwView==='reading'?'篇':rwView==='writing'?'题':'句'}`;
+  const list=$('#list');
+  if(!RW){list.innerHTML='<p>阅读/写作数据加载失败，请刷新。</p>';return}
+  if(!rwItem){
+    list.innerHTML=rwLevelSeg()+`<h2 class="skillhead">SFI ${L} ${names[rwView]}</h2>`+items.map(x=>{
+      const title=rwView==='dict'?('听写句 '+(items.indexOf(x)+1)):esc(x.title_zh)+' · '+esc(x.title_sv);
+      const meta=rwView==='reading'?`${esc(x.genre_sv)} · 约 ${x.estimated_minutes} 分钟 · ${x.questions.length} 题`
+        :rwView==='writing'?`${x.kind==='formal'?'正式信':'非正式信'} · ${x.word_target.min}–${x.word_target.max} 词 · 约 ${x.time_minutes} 分钟`
+        :'听音频，把句子打出来';
+      const best=store.get('rwbest:'+x.id,null);
+      return `<div class="ep"><div class="t" data-rwopen="${x.id}" role="button" tabindex="0"><div class="title">${title}</div><div class="meta">SFI ${L} · ${meta}${best!=null?' · 最佳 '+best+' 分':''}</div></div></div>`}).join('');
+    bindRWLevel(list);
+    list.querySelectorAll('[data-rwopen]').forEach(el=>el.onclick=()=>{rwItem=items.find(x=>x.id===el.dataset.rwopen);render();window.scrollTo({top:0})});
+    return;
+  }
+  if(rwView==='reading')renderReading(list,rwItem);
+  else if(rwView==='writing')renderWriting(list,rwItem);
+  else renderDictInput(list,rwItem);
+}
+function renderReading(list,x){
+  list.innerHTML=rwLevelSeg()+`<article class="rwbox"><h2>${esc(x.title_sv)}</h2><p class="meta">${esc(x.title_zh)} · SFI ${levelLetter()} · 约 ${x.estimated_minutes} 分钟</p>
+  <p>${esc(x.instruction_zh)}</p><div class="rwtext">${esc(x.text_sv).replace(/\n/g,'<br>')}</div>
+  <p>${x.glossary.map((g,i)=>`<button class="tag" data-gloss="${i}" title="点加入生词本" style="cursor:pointer;border:1px solid #c7d2fe;min-height:32px">${esc(g.sv)} = ${esc(g.zh)} ＋</button>`).join(' ')}</p>
+  ${x.questions.map((q,i)=>`<fieldset class="rwq"><legend>${i+1}. ${esc(q.question_sv)}<br><small>${esc(q.question_zh)}</small></legend>
+    ${q.options_sv?q.options_sv.map((o,j)=>`<label class="rwopt"><input type="radio" name="q${i}" value="${j}"> ${esc(o)}</label>`).join('')
+      :`<input class="rwinput" id="q${i}" placeholder="用瑞典语短语回答">`}
+    <div class="rwfb" id="fb${i}"></div></fieldset>`).join('')}
+  <button class="loadmore" id="rwgrade">交卷判分</button><p id="rwscore" class="skillhead"></p></article>`;
+  bindRWLevel(list);
+  list.querySelectorAll('[data-gloss]').forEach(b=>b.onclick=()=>{
+    const g=x.glossary[+b.dataset.gloss];
+    const v=JSON.parse(localStorage.getItem('vocab')||'[]');
+    if(!v.find(y=>y.w.toLowerCase()===g.sv.toLowerCase())){v.push({w:g.sv,m:g.zh,t:Date.now()});localStorage.setItem('vocab',JSON.stringify(v))}
+    b.textContent=g.sv+' = '+g.zh+' ✓ 已加入';if(typeof updVocabBtn==='function')updVocabBtn();
+  });
+  list.querySelector('#rwgrade').onclick=()=>{
+    const results=x.questions.map((q,i)=>{
+      if(q.options_sv){const sel=list.querySelector(`input[name=q${i}]:checked`);return !!sel&&+sel.value===q.answer_index}
+      const v=norm(list.querySelector('#q'+i).value).replace(/[.!?]+$/,'');
+      return (q.accepted_answers_sv||[]).some(a=>norm(a).replace(/[.!?]+$/,'')===v);
+    });
+    const show=()=>{
+      const score=results.filter(Boolean).length;
+      list.querySelector('#rwscore').textContent=`得分 ${score}/${x.questions.length}`;
+      const prev=store.get('rwbest:'+x.id,0);if(score>prev)store.set('rwbest:'+x.id,score);
+    };
+    x.questions.forEach((q,i)=>{
+      const fb=list.querySelector('#fb'+i),ok=results[i];
+      fb.innerHTML=(ok?'✓ 对':'✗ 不对')+' · '+esc(q.explanation_zh)+'<br>原文依据：<i>'+esc(q.evidence_quote_sv)+'</i>'
+        +(!q.options_sv?'<br>可接受答案：'+esc((q.accepted_answers_sv||[]).join(' / ')):'')
+        +(!q.options_sv&&!ok?' <button data-override="'+i+'" style="min-height:36px;border:1px solid #14532d;background:#f0fdf4;color:#14532d;border-radius:8px;cursor:pointer;font-weight:600">我答对了（自评改判）</button>':'');
+      fb.className='rwfb '+(ok?'ok':'bad');
+      const ob=fb.querySelector('[data-override]');
+      if(ob)ob.onclick=()=>{results[i]=true;fb.className='rwfb ok';fb.innerHTML='✓ 对（自评） · '+esc(q.explanation_zh)+'<br>原文依据：<i>'+esc(q.evidence_quote_sv)+'</i>';show()};
+    });
+    show();
+  };
+}
+function renderWriting(list,x){
+  const draft=store.get('rwdraft:'+x.id,'');
+  list.innerHTML=rwLevelSeg()+`<article class="rwbox"><h2>${esc(x.title_sv)}</h2><p class="meta">${esc(x.title_zh)} · SFI ${levelLetter()} · ${x.kind==='formal'?'正式信':'非正式信'} · ${x.word_target.min}–${x.word_target.max} 词</p>
+  <p>${esc(x.instruction_zh)}</p><div class="rwtext">${esc(x.prompt_sv)}</div>
+  <ol>${x.bullet_points_sv.map((b,i)=>`<li>${esc(b)}<br><small>${esc(x.bullet_points_zh[i]||'')}</small></li>`).join('')}</ol>
+  <p>${x.useful_phrases_sv.map((p,i)=>`<button class="tag" data-phrase="${i}" title="点插入到作文" style="cursor:pointer;border:1px solid #c7d2fe;min-height:32px">${esc(p)} ⤵</button>`).join(' ')}</p>
+  <textarea id="rwdraft" class="rwtextarea" rows="12" placeholder="在这里写…（自动保存）">${esc(draft)}</textarea>
+  <p class="meta" id="rwwords"></p>
+  <button class="loadmore" id="rwmodelbtn">看范文对照</button>
+  <div id="rwmodel" style="display:none"><div class="rwtext">${esc(x.model_answer_sv).replace(/\n/g,'<br>')}</div><p>${esc(x.model_answer_notes_zh)}</p></div>
+  <h3>自查清单</h3>${x.self_check_zh.map((c,i)=>`<label class="rwopt"><input type="checkbox" data-check="${i}"> ${esc(c)}</label>`).join('')}
+  ${RW.writing_rubric_zh?`<details style="margin-top:12px"><summary style="cursor:pointer;font-weight:700;min-height:40px">评分标准（自评 1–3 分/项）</summary>${Object.entries(RW.writing_rubric_zh).map(([k,v])=>`<p><b>${esc(k)}</b>：${esc(v)}</p>`).join('')}</details>`:''}
+  </article>`;
+  bindRWLevel(list);
+  const ta=list.querySelector('#rwdraft'),wc=list.querySelector('#rwwords');
+  const upd=()=>{const n=(ta.value.trim().match(/\S+/g)||[]).length;wc.textContent=`${n} 词（目标 ${x.word_target.min}–${x.word_target.max}）`;store.set('rwdraft:'+x.id,ta.value)};
+  ta.oninput=upd;upd();
+  list.querySelectorAll('[data-phrase]').forEach(b=>b.onclick=()=>{
+    const ph=x.useful_phrases_sv[+b.dataset.phrase];
+    const at=ta.selectionStart??ta.value.length;
+    ta.value=ta.value.slice(0,at)+(at&&!/\s/.test(ta.value[at-1])?' ':'')+ph+' '+ta.value.slice(at);
+    ta.focus();upd();
+  });
+  const checks=store.get('rwcheck:'+x.id,[]);
+  list.querySelectorAll('[data-check]').forEach(c=>{
+    c.checked=!!checks[+c.dataset.check];
+    c.onchange=()=>{const arr=store.get('rwcheck:'+x.id,[]);arr[+c.dataset.check]=c.checked;store.set('rwcheck:'+x.id,arr)};
+  });
+  list.querySelector('#rwmodelbtn').onclick=e=>{const m=list.querySelector('#rwmodel');const open=m.style.display==='none';m.style.display=open?'block':'none';e.target.textContent=open?'收起范文':'看范文对照'};
+}
+function renderDictInput(list,x){
+  list.innerHTML=rwLevelSeg()+`<article class="rwbox"><h2>SFI ${levelLetter()} 听写输入</h2>
+  <p>点播放听句子，把听到的瑞典语打出来，再检查。</p>
+  <p style="display:flex;gap:8px;flex-wrap:wrap"><button class="loadmore" id="diktplay" style="width:auto;min-width:120px;padding:11px 22px">▶ 播放</button>
+  <button class="loadmore" id="diktslow" style="width:auto;min-width:120px;padding:11px 22px">慢速重播</button></p>
+  <input class="rwinput" id="diktin" placeholder="在这里输入听到的句子" autocomplete="off" autocapitalize="off" spellcheck="false">
+  <p style="display:flex;gap:8px;flex-wrap:wrap"><button class="loadmore" id="diktcheck" style="width:auto;min-width:120px">检查</button>
+  <button class="loadmore" id="diktshow" style="width:auto;min-width:120px">看答案</button>
+  <button class="loadmore" id="diktnext" style="width:auto;min-width:120px">下一句 ▶</button></p>
+  <div id="diktfb"></div><p class="meta">提示：${esc(x.hint_zh||'')}</p></article>`;
+  bindRWLevel(list);
+  const au=new Audio();au.preload='auto';
+  const playDikt=rate=>{
+    /* R2 pre-generated mp3 primary (speechSynthesis is silent on many
+       devices), same-origin dictation/ fallback. */
+    const local=(CFG.dikt||'dictation/')+x.id+'.mp3';
+    au.onerror=()=>{if(au.src.includes('r2.dev')){au.src=local;au.playbackRate=rate;au.play().catch(()=>{list.querySelector('#diktfb').textContent='音频播放失败，请检查网络。'})}};
+    au.src='https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/dictation/'+x.id+'.mp3';
+    au.playbackRate=rate;au.currentTime=0;
+    au.play().catch(()=>{list.querySelector('#diktfb').textContent='音频播放失败，请再点一次。'});
+  };
+  list.querySelector('#diktplay').onclick=()=>playDikt(1);
+  list.querySelector('#diktslow').onclick=()=>playDikt(0.75);
+  list.querySelector('#diktshow').onclick=()=>{list.querySelector('#diktfb').innerHTML='<p><b>'+esc(x.text_sv)+'</b></p>'};
+  list.querySelector('#diktnext').onclick=()=>{const items=rwItems();const i=items.findIndex(y=>y.id===x.id);rwItem=items[(i+1)%items.length];render();window.scrollTo({top:0})};
+  list.querySelector('#diktcheck').onclick=()=>{
+    const clean=t=>t.toLowerCase().replace(/[.,!?;:"]/g,'').trim().split(/\s+/).filter(Boolean);
+    const target=clean(x.text_sv),got=clean(list.querySelector('#diktin').value);
+    let ok=0;const html=target.map((w,i)=>{const good=got[i]===w;if(good)ok++;return `<span class="${good?'dok':'dbad'}">${esc(w)}</span>`}).join(' ');
+    const extra=got.length>target.length?`（多写了 ${got.length-target.length} 个词）`:'';
+    const pctv=Math.round(ok/target.length*100);
+    list.querySelector('#diktfb').innerHTML=`<p>${html}</p><p>正确 ${ok}/${target.length} 词 · ${pctv}% ${extra}</p>`;
+    const prev=store.get('rwbest:'+x.id,0);if(pctv>prev)store.set('rwbest:'+x.id,pctv);
+  };
 }
 
 /* vocab: click Swedish word -> auto meaning (local dict -> MyMemory free API, cached) -> confirm -> save */
@@ -511,11 +703,11 @@ function dictLookup(w){const d=window.TOLK_DICT||{};w=w.toLowerCase();
  for(const suf of ['arna','erna','orna','ande','arne','aren','heten','heten','ar','er','or','en','et','na','n','t','a','e','s']){const b=w.slice(0,-suf.length);if(b.length>2&&d[b])return d[b];if(b.length>2&&d[b+'a'])return d[b+'a'];if(b.length>2&&d[b+'e'])return d[b+'e']}
  return null}
 async function autoMeaning(w){
- const local=dictLookup(w);const en=document.documentElement.lang==='en';
- if(local&&(en?local[1]:local[0]))return en?local[1]:local[0];
- const cache=JSON.parse(localStorage.getItem('vocabCache')||'{}');const key=w.toLowerCase()+(en?'|en':'|zh');
+ const local=dictLookup(w);const en=document.documentElement.lang==='en';const ar=document.documentElement.lang==='ar';
+ if(local&&!ar&&(en?local[1]:local[0]))return en?local[1]:local[0];
+ const cache=JSON.parse(localStorage.getItem('vocabCache')||'{}');const key=w.toLowerCase()+(ar?'|ar':en?'|en':'|zh');
  if(cache[key])return cache[key];
- try{const r=await fetch('https://translate.googleapis.com/translate_a/single?client=gtx&sl=sv&tl='+(en?'en':'zh-CN')+'&dt=t&q='+encodeURIComponent(w));
+ try{const r=await fetch('https://translate.googleapis.com/translate_a/single?client=gtx&sl=sv&tl='+(ar?'ar':en?'en':'zh-CN')+'&dt=t&q='+encodeURIComponent(w));
   const j=await r.json();const t=((j[0]||[]).map(x=>x[0]).join('')||'').trim();
   if(t&&t.toLowerCase()!==w.toLowerCase()){cache[key]=t;localStorage.setItem('vocabCache',JSON.stringify(cache));return t}}catch(e){}
  return local?(local[0]||local[1]||''):'';
@@ -525,12 +717,12 @@ document.addEventListener('click',async e=>{
  const w=el.dataset.w;await loadDict();
  let pop=document.getElementById('vocabpop');if(pop)pop.remove();
  pop=document.createElement('div');pop.id='vocabpop';
- pop.innerHTML=`<b style="font-size:19px">${esc(w)}</b> <button id="vpron">🔊</button><div id="vmean" style="color:#666;margin-top:4px">查询中…</div><input id="vinput" placeholder="意思（自动填写，可修改）"><button class="add" id="vadd">加入生词本</button><button id="vclose">关闭</button>`;
+ pop.innerHTML=`<b style="font-size:19px">${esc(w)}</b> <button id="vpron">🔊</button><div id="vmean" style="color:#666;margin-top:4px">${T('查询中…','Looking up…','جارٍ البحث…')}</div><input id="vinput" placeholder="${T('意思（自动填写，可修改）','Meaning (auto-filled, editable)','المعنى (يُملأ تلقائيًا، قابل للتعديل)')}"><button class="add" id="vadd">${T('加入生词本','Add to word list','أضف إلى قائمة الكلمات')}</button><button id="vclose">${T('关闭','Close','إغلاق')}</button>`;
  document.body.appendChild(pop);
  pop.querySelector('#vclose').onclick=()=>pop.remove();
  pop.querySelector('#vpron').onclick=()=>{const u=new SpeechSynthesisUtterance(w);u.lang='sv-SE';speechSynthesis.speak(u)};
  const mean=await autoMeaning(w);
- const inp=pop.querySelector('#vinput');if(inp){inp.value=mean;pop.querySelector('#vmean').textContent=mean?'自动释义，确认后加入：':'未查到，请手动填写：'}
+ const inp=pop.querySelector('#vinput');if(inp){inp.value=mean;pop.querySelector('#vmean').textContent=mean?T('自动释义，确认后加入：','Auto meaning, confirm to add:','معنى تلقائي، أكّد للإضافة:'):T('未查到，请手动填写：','Not found, type it in:','غير موجود، اكتبه يدويًا:')}
  pop.querySelector('#vadd').onclick=()=>{const v=JSON.parse(localStorage.getItem('vocab')||'[]');
   if(!v.find(x=>x.w.toLowerCase()===w.toLowerCase()))v.push({w,m:inp.value.trim(),t:Date.now()});
   localStorage.setItem('vocab',JSON.stringify(v));pop.innerHTML=`<b>${esc(w)}</b> 已加入生词本 ✓ <button onclick="document.getElementById('vocabpop').remove()">关闭</button>`;updVocabBtn()};
@@ -541,7 +733,7 @@ function updVocabBtn(){let b=document.getElementById('vocabbtn');const n=JSON.pa
    let pop=document.getElementById('vocabpop');if(pop)pop.remove();pop=document.createElement('div');pop.id='vocabpop';
    pop.innerHTML='<b>生词本 ('+v.length+')</b><div style="max-height:40vh;overflow:auto;margin:8px 0">'+(v.map(x=>`<div>${esc(x.w)} — ${esc(x.m)}</div>`).join('')||'点字幕里的瑞典语词添加')+'</div><button onclick="document.getElementById(\'vocabpop\').remove()">关闭</button>';
    document.body.appendChild(pop)}}
- b.textContent='生词本 '+n}
+ b.textContent=T('生词本 ','Words ','الكلمات ')+n}
 updVocabBtn();
 
 init();
