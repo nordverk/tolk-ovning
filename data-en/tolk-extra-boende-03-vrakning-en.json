@@ -1,0 +1,316 @@
+{
+ "title": "住房03 被驱逐后的安置",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du blev avhyst från din lägenhet i går av Kronofogden. Berätta vad som hände och var dina tillhörigheter finns nu.",
+   "en": "You were evicted from your flat by the enforcement authority yesterday. Tell me what happened, and where your belongings are now."
+  },
+  {
+   "speaker": "client",
+   "sv": "De kom klockan nio på morgonen och bytte lås. Mina möbler står i ett förråd någonstans, jag vet inte ens var. Jag har bara kläderna jag har på mig.",
+   "en": "They came at nine in the morning and changed the locks. My furniture is in some warehouse, I don't even know where. I only have the clothes I'm wearing."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vid en avhysning förvaras bohaget i tre månader hos Kronofogden, och du kan hämta det mot en avgift. Fick du någon information om hyresskulden?",
+   "en": "At an eviction, furniture is stored by the enforcement authority for three months, and you can collect it after paying. Have you received information about the rent arrears?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Hyresskulden var trettiosex tusen kronor, tre månadshyror. Jag förlorade jobbet i september och vågade inte öppna posten.",
+   "en": "Rent arrears of 36,000 kronor, three months' rent. I lost my job in September and didn't dare open the letters."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är viktigt att du kontaktar oss eller hyresvärden tidigt vid betalningssvårigheter, eftersom kommunen har ett vräkningsförebyggande arbete. Men nu måste vi lösa den akuta situationen.",
+   "en": "It's important to contact us or the landlord early when you have payment difficulties, because the municipality does eviction prevention work. But now we must solve the immediate emergency."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag sov i trapphuset i natt. Jag fryser och jag skäms så fruktansvärt.",
+   "en": "I slept in the stairwell last night. I was cold and so ashamed."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi beviljar dig akutboende på vandrarhem i fjorton dagar medan vi utreder. Du får ett eget rum med delat kök, och egenavgiften är åttio kronor per dygn som dras från försörjningsstödet.",
+   "en": "We'll grant you emergency housing at a youth hostel for fourteen days while the investigation is carried out. You'll have your own room with a shared kitchen, and pay 80 kronor a day yourself, deducted from your income support."
+  },
+  {
+   "speaker": "client",
+   "sv": "Fjorton dagar... Sedan då? Ingen hyresvärd vill ha mig med betalningsanmärkningar.",
+   "en": "Fourteen days... and after that? With a record of non-payment, no landlord will rent to me."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi kan erbjuda ett socialt kontrakt via kommunen om du uppfyller villkoren: skuldrådgivning, en avbetalningsplan och regelbunden kontakt med oss. Först behöver du registrera dig som arbetssökande hos Arbetsförmedlingen.",
+   "en": "If you meet the conditions, we can offer a social contract through the municipality: accept debt counselling, make an instalment plan, and keep regular contact with us. First you need to register as a jobseeker with the employment service."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har redan bokat tid hos budget- och skuldrådgivningen nästa tisdag. Tror du det hjälper?",
+   "en": "I already have an appointment for budget and debt counselling next Tuesday. Do you think it will help?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, det är ett bra steg. Skuldrådgivaren kan förhandla med fordringsägarna och på sikt hjälpa dig ansöka om skuldsanering om skulderna är omöjliga att betala.",
+   "en": "Yes, that's a good step. The debt counsellor can negotiate with creditors and, in the long run, help you apply for debt restructuring if the debts truly can't be repaid."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag få tillbaka mina saker utan att betala? Jag har mina barns foton i en låda där.",
+   "en": "Can I get my things back without paying? Photos of my children are in a box."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Personliga handlingar och fotografier kan du oftast hämta utan avgift. Jag ringer Kronofogden i eftermiddag och frågar om exakt adress och öppettider till förrådet.",
+   "en": "Personal documents and photos can usually be collected free of charge. I'll call the enforcement authority this afternoon and ask for the exact address of the warehouse and its opening hours."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Min dotter är nio år och bor hos sin pappa varannan vecka. Jag måste ha någonstans där hon kan sova.",
+   "en": "Thank you. My daughter is nine and stays with her dad every other week. I must have somewhere she can sleep."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det förstår jag, barnperspektivet väger tungt i vår bedömning. Om du sköter vandrarhemmet och mötena kan vi ansöka om en genomgångslägenhet på tre till sex månader.",
+   "en": "I understand, the child perspective carries a lot of weight in our assessment. If things go well at the hostel and you attend meetings on time, we can apply for a transitional flat for three to six months."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag lovar att komma på alla möten. När är nästa?",
+   "en": "I promise to attend all the meetings. When is the next one?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nästa uppföljning är den tjugonde januari klockan elva här på kontoret. Ta med beslutet om avhysning, kontoutdrag för tre månader och intyg från Arbetsförmedlingen.",
+   "en": "The next follow-up is on 20 January at eleven, here at the office. Bring the eviction decision, three months of bank statements and the certificate from the employment service."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej. Tack för att ni inte dömer mig. Det betyder mycket just nu.",
+   "en": "Okay. Thank you for not judging me. That means a lot to me right now."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du blev avhyst från din lägenhet i går av Kronofogden. Berätta vad som hände och var dina tillhörigheter finns nu.",
+   "answer_start": 17.88,
+   "answer_lang": "en",
+   "answer_text": "You were evicted from your flat by the enforcement authority yesterday. Tell me what happened, and where your belongings are now.",
+   "end": 26.33
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 27.83,
+   "orig_lang": "en",
+   "orig_text": "They came at nine in the morning and changed the locks. My furniture is in some warehouse, I don't even know where. I only have the clothes I'm wearing.",
+   "answer_start": 48.22,
+   "answer_lang": "sv",
+   "answer_text": "De kom klockan nio på morgonen och bytte lås. Mina möbler står i ett förråd någonstans, jag vet inte ens var. Jag har bara kläderna jag har på mig.",
+   "end": 60.63
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 62.13,
+   "orig_lang": "sv",
+   "orig_text": "Vid en avhysning förvaras bohaget i tre månader hos Kronofogden, och du kan hämta det mot en avgift. Fick du någon information om hyresskulden?",
+   "answer_start": 83.58,
+   "answer_lang": "en",
+   "answer_text": "At an eviction, furniture is stored by the enforcement authority for three months, and you can collect it after paying. Have you received information about the rent arrears?",
+   "end": 94.88
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 96.38,
+   "orig_lang": "en",
+   "orig_text": "Rent arrears of 36,000 kronor, three months' rent. I lost my job in September and didn't dare open the letters.",
+   "answer_start": 112.74,
+   "answer_lang": "sv",
+   "answer_text": "Hyresskulden var trettiosex tusen kronor, tre månadshyror. Jag förlorade jobbet i september och vågade inte öppna posten.",
+   "end": 123.59
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 125.09,
+   "orig_lang": "sv",
+   "orig_text": "Det är viktigt att du kontaktar oss eller hyresvärden tidigt vid betalningssvårigheter, eftersom kommunen har ett vräkningsförebyggande arbete. Men nu måste vi lösa den akuta situationen.",
+   "answer_start": 149.82,
+   "answer_lang": "en",
+   "answer_text": "It's important to contact us or the landlord early when you have payment difficulties, because the municipality does eviction prevention work. But now we must solve the immediate emergency.",
+   "end": 162.3
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 163.8,
+   "orig_lang": "en",
+   "orig_text": "I slept in the stairwell last night. I was cold and so ashamed.",
+   "answer_start": 174.5,
+   "answer_lang": "sv",
+   "answer_text": "Jag sov i trapphuset i natt. Jag fryser och jag skäms så fruktansvärt.",
+   "end": 181.82
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 183.32,
+   "orig_lang": "sv",
+   "orig_text": "Vi beviljar dig akutboende på vandrarhem i fjorton dagar medan vi utreder. Du får ett eget rum med delat kök, och egenavgiften är åttio kronor per dygn som dras från försörjningsstödet.",
+   "answer_start": 209.31,
+   "answer_lang": "en",
+   "answer_text": "We'll grant you emergency housing at a youth hostel for fourteen days while the investigation is carried out. You'll have your own room with a shared kitchen, and pay 80 kronor a day yourself, deducted from your income support.",
+   "end": 223.93
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 225.43,
+   "orig_lang": "en",
+   "orig_text": "Fourteen days... and after that? With a record of non-payment, no landlord will rent to me.",
+   "answer_start": 239.55,
+   "answer_lang": "sv",
+   "answer_text": "Fjorton dagar... Sedan då? Ingen hyresvärd vill ha mig med betalningsanmärkningar.",
+   "end": 248.6
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 250.1,
+   "orig_lang": "sv",
+   "orig_text": "Vi kan erbjuda ett socialt kontrakt via kommunen om du uppfyller villkoren: skuldrådgivning, en avbetalningsplan och regelbunden kontakt med oss. Först behöver du registrera dig som arbetssökande hos Arbetsförmedlingen.",
+   "answer_start": 279.13,
+   "answer_lang": "en",
+   "answer_text": "If you meet the conditions, we can offer a social contract through the municipality: accept debt counselling, make an instalment plan, and keep regular contact with us. First you need to register as a jobseeker with the employment service.",
+   "end": 294.76
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 296.26,
+   "orig_lang": "en",
+   "orig_text": "I already have an appointment for budget and debt counselling next Tuesday. Do you think it will help?",
+   "answer_start": 309.16,
+   "answer_lang": "sv",
+   "answer_text": "Jag har redan bokat tid hos budget- och skuldrådgivningen nästa tisdag. Tror du det hjälper?",
+   "end": 317.23
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 318.73,
+   "orig_lang": "sv",
+   "orig_text": "Ja, det är ett bra steg. Skuldrådgivaren kan förhandla med fordringsägarna och på sikt hjälpa dig ansöka om skuldsanering om skulderna är omöjliga att betala.",
+   "answer_start": 340.73,
+   "answer_lang": "en",
+   "answer_text": "Yes, that's a good step. The debt counsellor can negotiate with creditors and, in the long run, help you apply for debt restructuring if the debts truly can't be repaid.",
+   "end": 352.45
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 353.95,
+   "orig_lang": "en",
+   "orig_text": "Can I get my things back without paying? Photos of my children are in a box.",
+   "answer_start": 365.63,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag få tillbaka mina saker utan att betala? Jag har mina barns foton i en låda där.",
+   "end": 373.56
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 375.06,
+   "orig_lang": "sv",
+   "orig_text": "Personliga handlingar och fotografier kan du oftast hämta utan avgift. Jag ringer Kronofogden i eftermiddag och frågar om exakt adress och öppettider till förrådet.",
+   "answer_start": 398.09,
+   "answer_lang": "en",
+   "answer_text": "Personal documents and photos can usually be collected free of charge. I'll call the enforcement authority this afternoon and ask for the exact address of the warehouse and its opening hours.",
+   "end": 410.3
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 411.8,
+   "orig_lang": "en",
+   "orig_text": "Thank you. My daughter is nine and stays with her dad every other week. I must have somewhere she can sleep.",
+   "answer_start": 427.88,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Min dotter är nio år och bor hos sin pappa varannan vecka. Jag måste ha någonstans där hon kan sova.",
+   "end": 437.89
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 439.39,
+   "orig_lang": "sv",
+   "orig_text": "Det förstår jag, barnperspektivet väger tungt i vår bedömning. Om du sköter vandrarhemmet och mötena kan vi ansöka om en genomgångslägenhet på tre till sex månader.",
+   "answer_start": 463.23,
+   "answer_lang": "en",
+   "answer_text": "I understand, the child perspective carries a lot of weight in our assessment. If things go well at the hostel and you attend meetings on time, we can apply for a transitional flat for three to six months.",
+   "end": 476.45
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 477.95,
+   "orig_lang": "en",
+   "orig_text": "I promise to attend all the meetings. When is the next one?",
+   "answer_start": 487.9,
+   "answer_lang": "sv",
+   "answer_text": "Jag lovar att komma på alla möten. När är nästa?",
+   "end": 493.38
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 494.88,
+   "orig_lang": "sv",
+   "orig_text": "Nästa uppföljning är den tjugonde januari klockan elva här på kontoret. Ta med beslutet om avhysning, kontoutdrag för tre månader och intyg från Arbetsförmedlingen.",
+   "answer_start": 518.42,
+   "answer_lang": "en",
+   "answer_text": "The next follow-up is on 20 January at eleven, here at the office. Bring the eviction decision, three months of bank statements and the certificate from the employment service.",
+   "end": 530.57
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 532.07,
+   "orig_lang": "en",
+   "orig_text": "Okay. Thank you for not judging me. That means a lot to me right now.",
+   "answer_start": 544.64,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Tack för att ni inte dömer mig. Det betyder mycket just nu.",
+   "end": 552.01
+  }
+ ],
+ "duration": 554.34
+}

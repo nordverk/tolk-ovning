@@ -1,0 +1,316 @@
+{
+ "title": "就业支持 (Supported employment)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "I dag pratar vi om supported employment, en metod där du får stöd att hitta och behålla ett arbete på den öppna arbetsmarknaden.",
+   "en": "Today we're talking about supported employment, a method to help you find and keep a job in the open labour market."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har varit arbetslös i tre år. Vem vill anställa någon med min bakgrund och luckor i cv:t?",
+   "en": "I've been unemployed for three years. Who would hire someone with my background and gaps in their CV?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Arbetskonsulenten hjälper dig med cv, intervjuträning och kontakt med arbetsgivare. Vi utgår från dina styrkor, inte dina problem.",
+   "en": "The employment counsellor will help you write your CV, practise interviews and contact employers. We start from your strengths, not your problems."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag var kock förut, femton år i kök. Men stressen där fick mig att dricka efter jobbet.",
+   "en": "I used to be a chef, fifteen years in kitchens. But the stress there made me drink after work."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då kanske ett lugnare kök, till exempel skolbespisning eller äldreboende, med fasta tider och ingen alkohol i miljön.",
+   "en": "Then maybe a calmer kitchen, like a school canteen or a care home, with fixed hours and no alcohol around."
+  },
+  {
+   "speaker": "client",
+   "sv": "Behöver arbetsgivaren veta om mitt missbruk? Jag skäms och vill inte berätta allt.",
+   "en": "Does the employer need to know about my addiction? I feel ashamed and don't want to tell everything."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du bestämmer vad som berättas. Ofta räcker det att säga att du har varit sjukskriven och nu är redo för arbete med stöd.",
+   "en": "You decide what to say. Usually it's enough to say you've been on sick leave and are now ready to work with support."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur fungerar lönen? Jag har hört om lönebidrag, att kommunen betalar en del.",
+   "en": "How does the wage work? I've heard about wage subsidies, where the municipality pays part of it."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Arbetsförmedlingen kan bevilja lönebidrag till arbetsgivaren under en period. Du får avtalsenlig lön, och stödet trappas ned gradvis.",
+   "en": "The employment service can pay a wage subsidy to the employer for a period. You get a collectively agreed wage, and the subsidy is gradually reduced."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag klarar nog bara deltid i början, kanske femtio procent. Annars blir jag utmattad.",
+   "en": "At first I can probably only work part-time, maybe fifty per cent. Otherwise I'll be exhausted."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi börjar på halvtid och utvärderar efter tre månader. Arbetskonsulenten besöker arbetsplatsen varje vecka i början.",
+   "en": "We'll start half-time and assess after three months. The employment counsellor visits the workplace once a week at first."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag får ett återfall och missar jobbet? Blir jag sparkad direkt?",
+   "en": "What if I relapse and miss work? Will I be fired straight away?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi gör en plan med arbetsgivaren för hur sjukfrånvaro hanteras. Ärlighet och tidig kontakt ökar chansen att behålla arbetet.",
+   "en": "We'll make a plan with the employer for handling sick leave. Being honest and making contact early improves your chances of keeping the job."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag behöver också hjälp med skulderna. Kronofogden tar nästan allt om jag börjar tjäna pengar.",
+   "en": "I also need help with debts. If I start earning, the enforcement authority will take almost everything."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Budget- och skuldrådgivningen är gratis och kan hjälpa dig ansöka om skuldsanering. Vi bokar en tid nästa vecka.",
+   "en": "Budget and debt counselling is free and can help you apply for debt restructuring. We'll book an appointment next week."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det känns stort, men jag vill ha ett eget liv igen, betala hyran själv.",
+   "en": "It feels like a lot of pressure, but I want my own life back, paying my own rent."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Första steget är ett möte med arbetskonsulenten den elfte februari klockan tretton. Ta med dina betyg och arbetsintyg om du har dem.",
+   "en": "The first step is a meeting with the employment counsellor on 11 February at one o'clock. Please bring your education certificates and employment references if you have them."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag ska leta fram dem. Tack för att ni tror på mig, det betyder mycket.",
+   "en": "I'll dig them out. Thank you for believing in me, it means a lot."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I dag pratar vi om supported employment, en metod där du får stöd att hitta och behålla ett arbete på den öppna arbetsmarknaden.",
+   "answer_start": 15.87,
+   "answer_lang": "en",
+   "answer_text": "Today we're talking about supported employment, a method to help you find and keep a job in the open labour market.",
+   "end": 23.26
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 24.76,
+   "orig_lang": "en",
+   "orig_text": "I've been unemployed for three years. Who would hire someone with my background and gaps in their CV?",
+   "answer_start": 38.92,
+   "answer_lang": "sv",
+   "answer_text": "Jag har varit arbetslös i tre år. Vem vill anställa någon med min bakgrund och luckor i cv:t?",
+   "end": 47.43
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 48.93,
+   "orig_lang": "sv",
+   "orig_text": "Arbetskonsulenten hjälper dig med cv, intervjuträning och kontakt med arbetsgivare. Vi utgår från dina styrkor, inte dina problem.",
+   "answer_start": 69.3,
+   "answer_lang": "en",
+   "answer_text": "The employment counsellor will help you write your CV, practise interviews and contact employers. We start from your strengths, not your problems.",
+   "end": 79.43
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 80.93,
+   "orig_lang": "en",
+   "orig_text": "I used to be a chef, fifteen years in kitchens. But the stress there made me drink after work.",
+   "answer_start": 94.95,
+   "answer_lang": "sv",
+   "answer_text": "Jag var kock förut, femton år i kök. Men stressen där fick mig att dricka efter jobbet.",
+   "end": 103.0
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 104.5,
+   "orig_lang": "sv",
+   "orig_text": "Då kanske ett lugnare kök, till exempel skolbespisning eller äldreboende, med fasta tider och ingen alkohol i miljön.",
+   "answer_start": 120.93,
+   "answer_lang": "en",
+   "answer_text": "Then maybe a calmer kitchen, like a school canteen or a care home, with fixed hours and no alcohol around.",
+   "end": 128.46
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 129.96,
+   "orig_lang": "en",
+   "orig_text": "Does the employer need to know about my addiction? I feel ashamed and don't want to tell everything.",
+   "answer_start": 142.86,
+   "answer_lang": "sv",
+   "answer_text": "Behöver arbetsgivaren veta om mitt missbruk? Jag skäms och vill inte berätta allt.",
+   "end": 150.52
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 152.02,
+   "orig_lang": "sv",
+   "orig_text": "Du bestämmer vad som berättas. Ofta räcker det att säga att du har varit sjukskriven och nu är redo för arbete med stöd.",
+   "answer_start": 168.88,
+   "answer_lang": "en",
+   "answer_text": "You decide what to say. Usually it's enough to say you've been on sick leave and are now ready to work with support.",
+   "end": 176.82
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 178.32,
+   "orig_lang": "en",
+   "orig_text": "How does the wage work? I've heard about wage subsidies, where the municipality pays part of it.",
+   "answer_start": 192.06,
+   "answer_lang": "sv",
+   "answer_text": "Hur fungerar lönen? Jag har hört om lönebidrag, att kommunen betalar en del.",
+   "end": 199.87
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 201.37,
+   "orig_lang": "sv",
+   "orig_text": "Arbetsförmedlingen kan bevilja lönebidrag till arbetsgivaren under en period. Du får avtalsenlig lön, och stödet trappas ned gradvis.",
+   "answer_start": 222.29,
+   "answer_lang": "en",
+   "answer_text": "The employment service can pay a wage subsidy to the employer for a period. You get a collectively agreed wage, and the subsidy is gradually reduced.",
+   "end": 232.63
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 234.13,
+   "orig_lang": "en",
+   "orig_text": "At first I can probably only work part-time, maybe fifty per cent. Otherwise I'll be exhausted.",
+   "answer_start": 246.37,
+   "answer_lang": "sv",
+   "answer_text": "Jag klarar nog bara deltid i början, kanske femtio procent. Annars blir jag utmattad.",
+   "end": 254.76
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 256.26,
+   "orig_lang": "sv",
+   "orig_text": "Vi börjar på halvtid och utvärderar efter tre månader. Arbetskonsulenten besöker arbetsplatsen varje vecka i början.",
+   "answer_start": 275.18,
+   "answer_lang": "en",
+   "answer_text": "We'll start half-time and assess after three months. The employment counsellor visits the workplace once a week at first.",
+   "end": 283.96
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 285.46,
+   "orig_lang": "en",
+   "orig_text": "What if I relapse and miss work? Will I be fired straight away?",
+   "answer_start": 296.21,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag får ett återfall och missar jobbet? Blir jag sparkad direkt?",
+   "end": 303.39
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 304.89,
+   "orig_lang": "sv",
+   "orig_text": "Vi gör en plan med arbetsgivaren för hur sjukfrånvaro hanteras. Ärlighet och tidig kontakt ökar chansen att behålla arbetet.",
+   "answer_start": 324.7,
+   "answer_lang": "en",
+   "answer_text": "We'll make a plan with the employer for handling sick leave. Being honest and making contact early improves your chances of keeping the job.",
+   "end": 333.94
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 335.44,
+   "orig_lang": "en",
+   "orig_text": "I also need help with debts. If I start earning, the enforcement authority will take almost everything.",
+   "answer_start": 349.79,
+   "answer_lang": "sv",
+   "answer_text": "Jag behöver också hjälp med skulderna. Kronofogden tar nästan allt om jag börjar tjäna pengar.",
+   "end": 357.69
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 359.19,
+   "orig_lang": "sv",
+   "orig_text": "Budget- och skuldrådgivningen är gratis och kan hjälpa dig ansöka om skuldsanering. Vi bokar en tid nästa vecka.",
+   "answer_start": 377.08,
+   "answer_lang": "en",
+   "answer_text": "Budget and debt counselling is free and can help you apply for debt restructuring. We'll book an appointment next week.",
+   "end": 385.17
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 386.67,
+   "orig_lang": "en",
+   "orig_text": "It feels like a lot of pressure, but I want my own life back, paying my own rent.",
+   "answer_start": 397.74,
+   "answer_lang": "sv",
+   "answer_text": "Det känns stort, men jag vill ha ett eget liv igen, betala hyran själv.",
+   "end": 403.54
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 405.04,
+   "orig_lang": "sv",
+   "orig_text": "Första steget är ett möte med arbetskonsulenten den elfte februari klockan tretton. Ta med dina betyg och arbetsintyg om du har dem.",
+   "answer_start": 425.31,
+   "answer_lang": "en",
+   "answer_text": "The first step is a meeting with the employment counsellor on 11 February at one o'clock. Please bring your education certificates and employment references if you have them.",
+   "end": 436.62
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 438.12,
+   "orig_lang": "en",
+   "orig_text": "I'll dig them out. Thank you for believing in me, it means a lot.",
+   "answer_start": 448.63,
+   "answer_lang": "sv",
+   "answer_text": "Jag ska leta fram dem. Tack för att ni tror på mig, det betyder mycket.",
+   "end": 455.38
+  }
+ ],
+ "duration": 457.71
+}

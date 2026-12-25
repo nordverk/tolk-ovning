@@ -1,0 +1,299 @@
+{
+ "title": "债务咨询 skuldrådgivning",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "I dag träffas vi för budget- och skuldrådgivning. Det är kostnadsfritt, och vi ser över alla skulder, räntor och betalningsanmärkningar.",
+   "en": "Today we're doing budget and debt counselling. It's free, and we'll look at all your debts, interest and payment defaults."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag skäms så mycket. Jag tog snabblån, sms-lån... nu är det över hundra åttio tusen kronor och breven bara kommer.",
+   "en": "I'm so ashamed. I took quick loans, text-message loans... now it's over one hundred and eighty thousand kronor, and the reminder letters keep coming."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi börjar med en skuldförteckning: borgenär, kapitalbelopp, ränta och om ärendet ligger hos inkasso eller Kronofogden.",
+   "en": "First we'll list the debts: creditor, principal, interest, and whether the case is with a debt collection company or the enforcement authority."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tre lån är hos Kronofogden. De drar fyra tusen femhundra från lönen, men räntan växer snabbare än jag betalar.",
+   "en": "Three loans are with the enforcement authority. They deduct four thousand five hundred from my wages, but the interest grows faster than I repay."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det kallas löneutmätning. Förbehållsbeloppet ska lämna kvar pengar till hyra och uppehälle, men dröjsmålsräntan kan ändå öka skulden.",
+   "en": "That's called wage garnishment. The protected amount should leave enough for rent and living costs, but default interest can still make the debt grow."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag ansöka om skuldsanering? Jag har hört att man betalar i fem år och sedan blir skuldfri.",
+   "en": "Can I apply for debt restructuring? I heard you pay for five years and then you're debt-free."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Skuldsanering prövas av Kronofogden. Du ska vara kvalificerat insolvent, alltså inte kunna betala inom överskådlig tid, och det ska vara skäligt.",
+   "en": "Debt restructuring is examined by the enforcement authority. You must be insolvent, meaning unable to repay within the foreseeable future, and the application must be reasonable."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har fast jobb nu, tjugofyra tusen före skatt. Men jag har två barn varannan vecka, det räcker inte.",
+   "en": "I have a permanent job now, twenty-four thousand before tax. But I have my two children every other week, and the money isn't enough."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då gör vi först en betalningsplan och kontaktar borgenärerna om fryst ränta eller ackord, alltså en uppgörelse om lägre belopp.",
+   "en": "Then we'll first make a repayment plan and contact the creditors to negotiate freezing interest or a settlement, that is, an agreed reduction of the amount."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vågar jag ringa dem själv? De hotar med utmätning av bilen, och jag behöver bilen till jobbet.",
+   "en": "Do I dare call them myself? They threaten to seize my car, but I need it for work."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag kan vara med i samtalet. Bilen kan utmätas om den har ett övervärde, men nödvändig egendom kan undantas enligt beneficiereglerna.",
+   "en": "I can call together with you. If the car is valuable it may be seized, but essential property can be exempt from seizure under the exemption rules."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har slutat öppna posten. Det är så mycket ångest, jag sover nästan inte.",
+   "en": "I've stopped opening the letters. The anxiety is so heavy I hardly sleep."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är vanligt, och det går att vända. Vi sorterar posten tillsammans, stoppar nya lån och ansöker om betalningsfri månad där det är möjligt.",
+   "en": "That's common, and it can be turned around. We'll sort the letters together, stop new loans, and where possible apply for payment-free months."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag får skuldsanering, får jag behålla lägenheten? Hyran är nio tusen tvåhundra, jag ligger efter en månad.",
+   "en": "If I get debt restructuring, can I keep my home? The rent is nine thousand two hundred, and I'm already a month behind."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hyresskulden måste prioriteras, annars riskerar du avhysning. Skuldsanering skyddar inte mot nya skulder eller obetald hyra.",
+   "en": "Rent debt must be prioritised, otherwise there's a risk of eviction. Debt restructuring doesn't protect new debts or unpaid rent."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej, vi börjar med hyran. Jag vill verkligen bli av med det här, för barnens skull.",
+   "en": "Okay, we'll deal with the rent first. I really want to get out of all this, for the children."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra. Till nästa gång tar du alla kravbrev, lönespecifikationer och hyresavin. Vi fyller i ansökan steg för steg.",
+   "en": "Good. Next time, bring all the reminder letters, payslips and the rent notice. We'll fill in the application step by step."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I dag träffas vi för budget- och skuldrådgivning. Det är kostnadsfritt, och vi ser över alla skulder, räntor och betalningsanmärkningar.",
+   "answer_start": 20.12,
+   "answer_lang": "en",
+   "answer_text": "Today we're doing budget and debt counselling. It's free, and we'll look at all your debts, interest and payment defaults.",
+   "end": 28.67
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 30.17,
+   "orig_lang": "en",
+   "orig_text": "I'm so ashamed. I took quick loans, text-message loans... now it's over one hundred and eighty thousand kronor, and the reminder letters keep coming.",
+   "answer_start": 49.48,
+   "answer_lang": "sv",
+   "answer_text": "Jag skäms så mycket. Jag tog snabblån, sms-lån... nu är det över hundra åttio tusen kronor och breven bara kommer.",
+   "end": 58.87
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 60.37,
+   "orig_lang": "sv",
+   "orig_text": "Vi börjar med en skuldförteckning: borgenär, kapitalbelopp, ränta och om ärendet ligger hos inkasso eller Kronofogden.",
+   "answer_start": 77.41,
+   "answer_lang": "en",
+   "answer_text": "First we'll list the debts: creditor, principal, interest, and whether the case is with a debt collection company or the enforcement authority.",
+   "end": 86.65
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 88.15,
+   "orig_lang": "en",
+   "orig_text": "Three loans are with the enforcement authority. They deduct four thousand five hundred from my wages, but the interest grows faster than I repay.",
+   "answer_start": 106.71,
+   "answer_lang": "sv",
+   "answer_text": "Tre lån är hos Kronofogden. De drar fyra tusen femhundra från lönen, men räntan växer snabbare än jag betalar.",
+   "end": 116.91
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 118.41,
+   "orig_lang": "sv",
+   "orig_text": "Det kallas löneutmätning. Förbehållsbeloppet ska lämna kvar pengar till hyra och uppehälle, men dröjsmålsräntan kan ändå öka skulden.",
+   "answer_start": 138.98,
+   "answer_lang": "en",
+   "answer_text": "That's called wage garnishment. The protected amount should leave enough for rent and living costs, but default interest can still make the debt grow.",
+   "end": 148.96
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 150.46,
+   "orig_lang": "en",
+   "orig_text": "Can I apply for debt restructuring? I heard you pay for five years and then you're debt-free.",
+   "answer_start": 163.36,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag ansöka om skuldsanering? Jag har hört att man betalar i fem år och sedan blir skuldfri.",
+   "end": 171.91
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 173.41,
+   "orig_lang": "sv",
+   "orig_text": "Skuldsanering prövas av Kronofogden. Du ska vara kvalificerat insolvent, alltså inte kunna betala inom överskådlig tid, och det ska vara skäligt.",
+   "answer_start": 195.32,
+   "answer_lang": "en",
+   "answer_text": "Debt restructuring is examined by the enforcement authority. You must be insolvent, meaning unable to repay within the foreseeable future, and the application must be reasonable.",
+   "end": 207.56
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 209.06,
+   "orig_lang": "en",
+   "orig_text": "I have a permanent job now, twenty-four thousand before tax. But I have my two children every other week, and the money isn't enough.",
+   "answer_start": 226.55,
+   "answer_lang": "sv",
+   "answer_text": "Jag har fast jobb nu, tjugofyra tusen före skatt. Men jag har två barn varannan vecka, det räcker inte.",
+   "end": 235.37
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 236.87,
+   "orig_lang": "sv",
+   "orig_text": "Då gör vi först en betalningsplan och kontaktar borgenärerna om fryst ränta eller ackord, alltså en uppgörelse om lägre belopp.",
+   "answer_start": 253.43,
+   "answer_lang": "en",
+   "answer_text": "Then we'll first make a repayment plan and contact the creditors to negotiate freezing interest or a settlement, that is, an agreed reduction of the amount.",
+   "end": 263.27
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 264.77,
+   "orig_lang": "en",
+   "orig_text": "Do I dare call them myself? They threaten to seize my car, but I need it for work.",
+   "answer_start": 277.76,
+   "answer_lang": "sv",
+   "answer_text": "Vågar jag ringa dem själv? De hotar med utmätning av bilen, och jag behöver bilen till jobbet.",
+   "end": 285.91
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 287.41,
+   "orig_lang": "sv",
+   "orig_text": "Jag kan vara med i samtalet. Bilen kan utmätas om den har ett övervärde, men nödvändig egendom kan undantas enligt beneficiereglerna.",
+   "answer_start": 308.48,
+   "answer_lang": "en",
+   "answer_text": "I can call together with you. If the car is valuable it may be seized, but essential property can be exempt from seizure under the exemption rules.",
+   "end": 318.56
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 320.06,
+   "orig_lang": "en",
+   "orig_text": "I've stopped opening the letters. The anxiety is so heavy I hardly sleep.",
+   "answer_start": 332.02,
+   "answer_lang": "sv",
+   "answer_text": "Jag har slutat öppna posten. Det är så mycket ångest, jag sover nästan inte.",
+   "end": 339.3
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 340.8,
+   "orig_lang": "sv",
+   "orig_text": "Det är vanligt, och det går att vända. Vi sorterar posten tillsammans, stoppar nya lån och ansöker om betalningsfri månad där det är möjligt.",
+   "answer_start": 361.6,
+   "answer_lang": "en",
+   "answer_text": "That's common, and it can be turned around. We'll sort the letters together, stop new loans, and where possible apply for payment-free months.",
+   "end": 371.56
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 373.06,
+   "orig_lang": "en",
+   "orig_text": "If I get debt restructuring, can I keep my home? The rent is nine thousand two hundred, and I'm already a month behind.",
+   "answer_start": 389.84,
+   "answer_lang": "sv",
+   "answer_text": "Om jag får skuldsanering, får jag behålla lägenheten? Hyran är nio tusen tvåhundra, jag ligger efter en månad.",
+   "end": 400.12
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 401.62,
+   "orig_lang": "sv",
+   "orig_text": "Hyresskulden måste prioriteras, annars riskerar du avhysning. Skuldsanering skyddar inte mot nya skulder eller obetald hyra.",
+   "answer_start": 421.63,
+   "answer_lang": "en",
+   "answer_text": "Rent debt must be prioritised, otherwise there's a risk of eviction. Debt restructuring doesn't protect new debts or unpaid rent.",
+   "end": 431.11
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 432.61,
+   "orig_lang": "en",
+   "orig_text": "Okay, we'll deal with the rent first. I really want to get out of all this, for the children.",
+   "answer_start": 446.31,
+   "answer_lang": "sv",
+   "answer_text": "Okej, vi börjar med hyran. Jag vill verkligen bli av med det här, för barnens skull.",
+   "end": 454.06
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 455.56,
+   "orig_lang": "sv",
+   "orig_text": "Bra. Till nästa gång tar du alla kravbrev, lönespecifikationer och hyresavin. Vi fyller i ansökan steg för steg.",
+   "answer_start": 476.13,
+   "answer_lang": "en",
+   "answer_text": "Good. Next time, bring all the reminder letters, payslips and the rent notice. We'll fill in the application step by step.",
+   "end": 486.35
+  }
+ ],
+ "duration": 488.63
+}

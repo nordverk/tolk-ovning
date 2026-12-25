@@ -1,0 +1,316 @@
+{
+ "title": "HVB机构入住说明 (HVB-hem – inskrivning)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till HVB-hemmet. Jag ska gå igenom reglerna för din placering, som är beslutad av socialnämnden i tre månader.",
+   "en": "Welcome to the HVB home. I'll explain the rules for this placement; the social welfare board has decided on a placement of three months."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tre månader... jag trodde det var kortare. Får jag åka hem och hälsa på min dotter på helgerna?",
+   "en": "Three months... I thought it would be shorter. Can I go home at weekends to see my daughter?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Permission beviljas av din socialsekreterare efter fyra veckor, om behandlingen går bra och urinproven är negativa.",
+   "en": "If the treatment goes well and your urine tests are negative, your social worker can approve leave after four weeks."
+  },
+  {
+   "speaker": "client",
+   "sv": "Urinprov? Hur ofta ska jag lämna det? Jag har aldrig använt droger, bara alkohol.",
+   "en": "Urine tests? How often? I've never used drugs, only alcohol."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Provtagning sker två gånger i veckan, oanmäld, för att säkerställa en drogfri miljö för alla boende. Det gäller även alkohol via utandningsprov.",
+   "en": "Twice a week, without advance notice, to make sure all residents have a drug-free environment. Alcohol is also checked with a breath test."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om någon annan tar in droger? Jag vill inte bli indragen i något igen.",
+   "en": "What if someone else brings drugs in? I don't want to get mixed up in anything again."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Personalen finns på plats dygnet runt, och rummen kan visiteras vid misstanke. Vid allvarliga regelbrott kan placeringen avslutas i förtid.",
+   "en": "Staff are present around the clock and can check rooms if there's suspicion. Serious breaches of the rules can lead to the placement ending early."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur ser en vanlig dag ut här? Jag är van att sova länge och göra ingenting.",
+   "en": "What does an ordinary day look like here? I'm used to sleeping a lot and doing nothing."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Väckning klockan sju, frukost halv åtta, sedan gruppterapi eller individuell behandling. Eftermiddagarna har vi sysselsättning, motion och praktiska uppgifter.",
+   "en": "Up at seven, breakfast at half past seven, then group therapy or individual therapy. In the afternoon there are daily activities, exercise and practical tasks."
+  },
+  {
+   "speaker": "client",
+   "sv": "Gruppterapi skrämmer mig lite. Måste jag berätta allt inför främlingar?",
+   "en": "Group therapy frightens me a bit. Do I have to tell everything in front of strangers?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du bestämmer själv vad du delar. Sekretess gäller i gruppen, och terapeuten leder samtalen. Många upplever att det hjälper att höra andras erfarenheter.",
+   "en": "You decide yourself what to share. There's confidentiality within the group, and the therapist leads the conversation. Many people find it helpful to hear others' experiences."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag behålla min mobiltelefon? Min mamma ringer varje kväll.",
+   "en": "Can I keep my phone? My mother calls every evening."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Mobilen förvaras hos personalen de första två veckorna, därefter får du den på kvällarna mellan klockan arton och tjugoett.",
+   "en": "For the first two weeks the staff keep the phones, after that you can have yours between six and nine in the evening."
+  },
+  {
+   "speaker": "client",
+   "sv": "Och maten? Jag har diabetes och måste äta regelbundet, annars blir jag yr.",
+   "en": "And food? I have diabetes and must eat regularly, otherwise I get dizzy."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi har tre huvudmål och två mellanmål dagligen, anpassade efter dina medicinska behov. Sjuksköterskan går igenom din medicinering i morgon klockan nio.",
+   "en": "We serve three main meals and two snacks a day, adjusted to your medical needs. The nurse will go through your medication with you tomorrow at nine."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det låter strängt, men kanske är det vad jag behöver. Hemma klarar jag det inte ensam.",
+   "en": "It sounds strict, but maybe that's what I need. I can't manage on my own at home."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Strukturen är en del av behandlingen. Varje fredag har vi uppföljningsmöte med din socialsekreterare, första gången den fjortonde februari.",
+   "en": "Regular routines are part of the treatment. Every Friday we have a follow-up meeting with your social worker, the first one is on 14 February."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej, jag skriver under. Var ska jag ställa mina väskor?",
+   "en": "Okay, I'll sign. Where do I put my luggage?"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till HVB-hemmet. Jag ska gå igenom reglerna för din placering, som är beslutad av socialnämnden i tre månader.",
+   "answer_start": 19.38,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the HVB home. I'll explain the rules for this placement; the social welfare board has decided on a placement of three months.",
+   "end": 29.41
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 30.91,
+   "orig_lang": "en",
+   "orig_text": "Three months... I thought it would be shorter. Can I go home at weekends to see my daughter?",
+   "answer_start": 45.12,
+   "answer_lang": "sv",
+   "answer_text": "Tre månader... jag trodde det var kortare. Får jag åka hem och hälsa på min dotter på helgerna?",
+   "end": 52.76
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 54.26,
+   "orig_lang": "sv",
+   "orig_text": "Permission beviljas av din socialsekreterare efter fyra veckor, om behandlingen går bra och urinproven är negativa.",
+   "answer_start": 70.13,
+   "answer_lang": "en",
+   "answer_text": "If the treatment goes well and your urine tests are negative, your social worker can approve leave after four weeks.",
+   "end": 77.45
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 78.95,
+   "orig_lang": "en",
+   "orig_text": "Urine tests? How often? I've never used drugs, only alcohol.",
+   "answer_start": 92.18,
+   "answer_lang": "sv",
+   "answer_text": "Urinprov? Hur ofta ska jag lämna det? Jag har aldrig använt droger, bara alkohol.",
+   "end": 101.44
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 102.94,
+   "orig_lang": "sv",
+   "orig_text": "Provtagning sker två gånger i veckan, oanmäld, för att säkerställa en drogfri miljö för alla boende. Det gäller även alkohol via utandningsprov.",
+   "answer_start": 124.68,
+   "answer_lang": "en",
+   "answer_text": "Twice a week, without advance notice, to make sure all residents have a drug-free environment. Alcohol is also checked with a breath test.",
+   "end": 134.52
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 136.02,
+   "orig_lang": "en",
+   "orig_text": "What if someone else brings drugs in? I don't want to get mixed up in anything again.",
+   "answer_start": 147.52,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om någon annan tar in droger? Jag vill inte bli indragen i något igen.",
+   "end": 154.75
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 156.25,
+   "orig_lang": "sv",
+   "orig_text": "Personalen finns på plats dygnet runt, och rummen kan visiteras vid misstanke. Vid allvarliga regelbrott kan placeringen avslutas i förtid.",
+   "answer_start": 177.51,
+   "answer_lang": "en",
+   "answer_text": "Staff are present around the clock and can check rooms if there's suspicion. Serious breaches of the rules can lead to the placement ending early.",
+   "end": 186.75
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 188.25,
+   "orig_lang": "en",
+   "orig_text": "What does an ordinary day look like here? I'm used to sleeping a lot and doing nothing.",
+   "answer_start": 200.4,
+   "answer_lang": "sv",
+   "answer_text": "Hur ser en vanlig dag ut här? Jag är van att sova länge och göra ingenting.",
+   "end": 207.53
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 209.03,
+   "orig_lang": "sv",
+   "orig_text": "Väckning klockan sju, frukost halv åtta, sedan gruppterapi eller individuell behandling. Eftermiddagarna har vi sysselsättning, motion och praktiska uppgifter.",
+   "answer_start": 232.21,
+   "answer_lang": "en",
+   "answer_text": "Up at seven, breakfast at half past seven, then group therapy or individual therapy. In the afternoon there are daily activities, exercise and practical tasks.",
+   "end": 244.16
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 245.66,
+   "orig_lang": "en",
+   "orig_text": "Group therapy frightens me a bit. Do I have to tell everything in front of strangers?",
+   "answer_start": 258.04,
+   "answer_lang": "sv",
+   "answer_text": "Gruppterapi skrämmer mig lite. Måste jag berätta allt inför främlingar?",
+   "end": 265.16
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 266.66,
+   "orig_lang": "sv",
+   "orig_text": "Du bestämmer själv vad du delar. Sekretess gäller i gruppen, och terapeuten leder samtalen. Många upplever att det hjälper att höra andras erfarenheter.",
+   "answer_start": 290.96,
+   "answer_lang": "en",
+   "answer_text": "You decide yourself what to share. There's confidentiality within the group, and the therapist leads the conversation. Many people find it helpful to hear others' experiences.",
+   "end": 303.68
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 305.18,
+   "orig_lang": "en",
+   "orig_text": "Can I keep my phone? My mother calls every evening.",
+   "answer_start": 314.29,
+   "answer_lang": "sv",
+   "answer_text": "Får jag behålla min mobiltelefon? Min mamma ringer varje kväll.",
+   "end": 320.7
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 322.2,
+   "orig_lang": "sv",
+   "orig_text": "Mobilen förvaras hos personalen de första två veckorna, därefter får du den på kvällarna mellan klockan arton och tjugoett.",
+   "answer_start": 338.03,
+   "answer_lang": "en",
+   "answer_text": "For the first two weeks the staff keep the phones, after that you can have yours between six and nine in the evening.",
+   "end": 344.97
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 346.47,
+   "orig_lang": "en",
+   "orig_text": "And food? I have diabetes and must eat regularly, otherwise I get dizzy.",
+   "answer_start": 358.67,
+   "answer_lang": "sv",
+   "answer_text": "Och maten? Jag har diabetes och måste äta regelbundet, annars blir jag yr.",
+   "end": 366.24
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 367.74,
+   "orig_lang": "sv",
+   "orig_text": "Vi har tre huvudmål och två mellanmål dagligen, anpassade efter dina medicinska behov. Sjuksköterskan går igenom din medicinering i morgon klockan nio.",
+   "answer_start": 390.53,
+   "answer_lang": "en",
+   "answer_text": "We serve three main meals and two snacks a day, adjusted to your medical needs. The nurse will go through your medication with you tomorrow at nine.",
+   "end": 400.37
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 401.87,
+   "orig_lang": "en",
+   "orig_text": "It sounds strict, but maybe that's what I need. I can't manage on my own at home.",
+   "answer_start": 414.3,
+   "answer_lang": "sv",
+   "answer_text": "Det låter strängt, men kanske är det vad jag behöver. Hemma klarar jag det inte ensam.",
+   "end": 421.57
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 423.07,
+   "orig_lang": "sv",
+   "orig_text": "Strukturen är en del av behandlingen. Varje fredag har vi uppföljningsmöte med din socialsekreterare, första gången den fjortonde februari.",
+   "answer_start": 443.41,
+   "answer_lang": "en",
+   "answer_text": "Regular routines are part of the treatment. Every Friday we have a follow-up meeting with your social worker, the first one is on 14 February.",
+   "end": 453.22
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 454.72,
+   "orig_lang": "en",
+   "orig_text": "Okay, I'll sign. Where do I put my luggage?",
+   "answer_start": 464.34,
+   "answer_lang": "sv",
+   "answer_text": "Okej, jag skriver under. Var ska jag ställa mina väskor?",
+   "end": 470.57
+  }
+ ],
+ "duration": 472.89
+}

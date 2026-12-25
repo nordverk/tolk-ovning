@@ -1,0 +1,316 @@
+{
+ "title": "尿检与唾液检测说明 (urinprov)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Som en del av din behandlingsplan ska du lämna urinprov två gånger i veckan. I dag går jag igenom hur provtagningen går till och vad resultaten betyder.",
+   "en": "As part of the treatment plan, you'll give urine samples twice a week. Today I'll explain the sampling procedure and what the results mean."
+  },
+  {
+   "speaker": "client",
+   "sv": "Måste någon titta på när jag kissar? Det känns pinsamt. Och vad händer om provet är positivt?",
+   "en": "Does someone have to watch me urinate? That feels embarrassing. And what happens if the result is positive?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Provtagningen sker övervakat av personal av samma kön för att undvika manipulation, till exempel utspädning eller att man lämnar någon annans urin.",
+   "en": "Sampling is supervised by a staff member of the same sex, to prevent cheating, such as diluting the sample or using someone else's urine."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag förstår, men det är ändå jobbigt. Hur länge syns cannabis i urinen? Jag rökte för tre veckor sedan, före behandlingen.",
+   "en": "I understand, but it's still unpleasant. How long can cannabis be detected in urine? I smoked three weeks ago, before the treatment."
+  },
+  {
+   "speaker": "soc",
+   "sv": "THC kan påvisas i urin i flera veckor vid regelbundet bruk, ibland upp till sex veckor, eftersom det lagras i fettvävnad. Därför tittar vi på om värdena sjunker över tid.",
+   "en": "With frequent use, THC can be detected in urine for several weeks, sometimes up to six weeks, because it's stored in fatty tissue. That's why we look at whether the values decrease over time."
+  },
+  {
+   "speaker": "client",
+   "sv": "Och tabletter, typ bensodiazepiner? Och alkohol, det försvinner väl snabbt?",
+   "en": "And tablets, like benzodiazepines? Alcohol disappears quickly, doesn't it?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bensodiazepiner kan synas i tre till sju dagar beroende på preparat. Alkohol mäts bättre med blodprov som PEth, som visar konsumtion två till fyra veckor bakåt.",
+   "en": "Benzodiazepines can be detected for three to seven days depending on the type. Alcohol is better measured with blood tests like PEth, which show drinking over the past two to four weeks."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad är det där med kreatinin som sjuksköterskan nämnde? Mitt prov var tydligen för utspätt förra gången.",
+   "en": "What is creatinine, which the nurse mentioned? My last sample was apparently too dilute."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kreatinin visar om urinen är utspädd. Dricker man väldigt mycket vatten före provet sjunker kreatininvärdet, och provet kan underkännas och behöva tas om.",
+   "en": "Creatinine shows whether the urine has been diluted. If you drink a lot of water before sampling, the creatinine level drops and the sample may be judged invalid and need to be redone."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag drack bara mycket kaffe den morgonen, jag försökte inte fuska. Kan vi ta salivprov i stället ibland?",
+   "en": "I just drank a lot of coffee that morning, I wasn't trying to cheat. Can we do saliva tests sometimes instead?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Salivprov används ibland vid misstanke om nyligt intag, men detektionsfönstret är kortare, ofta ett till två dygn. Urinprov ger längre historik.",
+   "en": "Saliva tests are sometimes used when recent use is suspected, but the detection window is shorter, usually one to two days. Urine tests give a longer history."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag får ett positivt prov, blir jag utskriven från behandlingen då? Jag är rädd för att förlora min plats.",
+   "en": "If I test positive, will I be thrown out of the treatment? I'm afraid of losing my place."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ett positivt prov leder inte automatiskt till utskrivning. Vi samtalar om vad som hänt, justerar planen och dokumenterar. Däremot påverkar upprepade positiva prov bedömningen av till exempel umgänge eller boende.",
+   "en": "A positive result doesn't automatically lead to exclusion. We'll talk about what happened, adjust the plan and document it. But repeated positives affect assessments, for example regarding contact with children or housing."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej. Tiderna är måndag och torsdag klockan nio, eller hur? Jag jobbar skift, ibland slutar jag klockan sju på morgonen.",
+   "en": "Okay. The times are Mondays and Thursdays at nine, right? I work shifts and sometimes finish at seven in the morning."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Precis, måndag och torsdag mellan nio och elva. Kan du inte komma måste du ringa före klockan åtta samma morgon, annars räknas det som uteblivet prov.",
+   "en": "Yes, Mondays and Thursdays between nine and eleven. If you can't come, you must call before eight that morning, otherwise it counts as a missed test."
+  },
+  {
+   "speaker": "client",
+   "sv": "Och legitimation ska jag ha med, det vet jag. Hur lång tid tar det innan jag får svar på provet?",
+   "en": "I know to bring ID. How long until I get the test result?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Snabbtestet ger svar samma dag, men vid positivt resultat skickas provet för verifiering med masspektrometri, vilket tar tre till fem arbetsdagar. Du får alltid besked av mig personligen.",
+   "en": "The rapid test gives a result the same day, but if it's positive the sample is sent for verification by mass spectrometry, which takes three to five working days. I'll inform you of the result personally."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack för att du förklarade. Det känns mindre läskigt nu när jag vet vad som händer steg för steg.",
+   "en": "Thank you for explaining. It feels less frightening now that I know what happens at each step."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Som en del av din behandlingsplan ska du lämna urinprov två gånger i veckan. I dag går jag igenom hur provtagningen går till och vad resultaten betyder.",
+   "answer_start": 21.29,
+   "answer_lang": "en",
+   "answer_text": "As part of the treatment plan, you'll give urine samples twice a week. Today I'll explain the sampling procedure and what the results mean.",
+   "end": 30.92
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 32.42,
+   "orig_lang": "en",
+   "orig_text": "Does someone have to watch me urinate? That feels embarrassing. And what happens if the result is positive?",
+   "answer_start": 48.27,
+   "answer_lang": "sv",
+   "answer_text": "Måste någon titta på när jag kissar? Det känns pinsamt. Och vad händer om provet är positivt?",
+   "end": 57.92
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 59.42,
+   "orig_lang": "sv",
+   "orig_text": "Provtagningen sker övervakat av personal av samma kön för att undvika manipulation, till exempel utspädning eller att man lämnar någon annans urin.",
+   "answer_start": 77.97,
+   "answer_lang": "en",
+   "answer_text": "Sampling is supervised by a staff member of the same sex, to prevent cheating, such as diluting the sample or using someone else's urine.",
+   "end": 87.38
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 88.88,
+   "orig_lang": "en",
+   "orig_text": "I understand, but it's still unpleasant. How long can cannabis be detected in urine? I smoked three weeks ago, before the treatment.",
+   "answer_start": 108.28,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår, men det är ändå jobbigt. Hur länge syns cannabis i urinen? Jag rökte för tre veckor sedan, före behandlingen.",
+   "end": 120.34
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 121.84,
+   "orig_lang": "sv",
+   "orig_text": "THC kan påvisas i urin i flera veckor vid regelbundet bruk, ibland upp till sex veckor, eftersom det lagras i fettvävnad. Därför tittar vi på om värdena sjunker över tid.",
+   "answer_start": 147.41,
+   "answer_lang": "en",
+   "answer_text": "With frequent use, THC can be detected in urine for several weeks, sometimes up to six weeks, because it's stored in fatty tissue. That's why we look at whether the values decrease over time.",
+   "end": 160.42
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 161.92,
+   "orig_lang": "en",
+   "orig_text": "And tablets, like benzodiazepines? Alcohol disappears quickly, doesn't it?",
+   "answer_start": 174.35,
+   "answer_lang": "sv",
+   "answer_text": "Och tabletter, typ bensodiazepiner? Och alkohol, det försvinner väl snabbt?",
+   "end": 182.59
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 184.09,
+   "orig_lang": "sv",
+   "orig_text": "Bensodiazepiner kan synas i tre till sju dagar beroende på preparat. Alkohol mäts bättre med blodprov som PEth, som visar konsumtion två till fyra veckor bakåt.",
+   "answer_start": 208.66,
+   "answer_lang": "en",
+   "answer_text": "Benzodiazepines can be detected for three to seven days depending on the type. Alcohol is better measured with blood tests like PEth, which show drinking over the past two to four weeks.",
+   "end": 221.65
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 223.15,
+   "orig_lang": "en",
+   "orig_text": "What is creatinine, which the nurse mentioned? My last sample was apparently too dilute.",
+   "answer_start": 236.75,
+   "answer_lang": "sv",
+   "answer_text": "Vad är det där med kreatinin som sjuksköterskan nämnde? Mitt prov var tydligen för utspätt förra gången.",
+   "end": 245.56
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 247.06,
+   "orig_lang": "sv",
+   "orig_text": "Kreatinin visar om urinen är utspädd. Dricker man väldigt mycket vatten före provet sjunker kreatininvärdet, och provet kan underkännas och behöva tas om.",
+   "answer_start": 269.63,
+   "answer_lang": "en",
+   "answer_text": "Creatinine shows whether the urine has been diluted. If you drink a lot of water before sampling, the creatinine level drops and the sample may be judged invalid and need to be redone.",
+   "end": 281.59
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 283.09,
+   "orig_lang": "en",
+   "orig_text": "I just drank a lot of coffee that morning, I wasn't trying to cheat. Can we do saliva tests sometimes instead?",
+   "answer_start": 298.14,
+   "answer_lang": "sv",
+   "answer_text": "Jag drack bara mycket kaffe den morgonen, jag försökte inte fuska. Kan vi ta salivprov i stället ibland?",
+   "end": 306.88
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 308.38,
+   "orig_lang": "sv",
+   "orig_text": "Salivprov används ibland vid misstanke om nyligt intag, men detektionsfönstret är kortare, ofta ett till två dygn. Urinprov ger längre historik.",
+   "answer_start": 330.67,
+   "answer_lang": "en",
+   "answer_text": "Saliva tests are sometimes used when recent use is suspected, but the detection window is shorter, usually one to two days. Urine tests give a longer history.",
+   "end": 342.36
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 343.86,
+   "orig_lang": "en",
+   "orig_text": "If I test positive, will I be thrown out of the treatment? I'm afraid of losing my place.",
+   "answer_start": 357.27,
+   "answer_lang": "sv",
+   "answer_text": "Om jag får ett positivt prov, blir jag utskriven från behandlingen då? Jag är rädd för att förlora min plats.",
+   "end": 365.78
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 367.28,
+   "orig_lang": "sv",
+   "orig_text": "Ett positivt prov leder inte automatiskt till utskrivning. Vi samtalar om vad som hänt, justerar planen och dokumenterar. Däremot påverkar upprepade positiva prov bedömningen av till exempel umgänge eller boende.",
+   "answer_start": 398.93,
+   "answer_lang": "en",
+   "answer_text": "A positive result doesn't automatically lead to exclusion. We'll talk about what happened, adjust the plan and document it. But repeated positives affect assessments, for example regarding contact with children or housing.",
+   "end": 414.12
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 415.62,
+   "orig_lang": "en",
+   "orig_text": "Okay. The times are Mondays and Thursdays at nine, right? I work shifts and sometimes finish at seven in the morning.",
+   "answer_start": 433.25,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Tiderna är måndag och torsdag klockan nio, eller hur? Jag jobbar skift, ibland slutar jag klockan sju på morgonen.",
+   "end": 444.49
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 445.99,
+   "orig_lang": "sv",
+   "orig_text": "Precis, måndag och torsdag mellan nio och elva. Kan du inte komma måste du ringa före klockan åtta samma morgon, annars räknas det som uteblivet prov.",
+   "answer_start": 467.94,
+   "answer_lang": "en",
+   "answer_text": "Yes, Mondays and Thursdays between nine and eleven. If you can't come, you must call before eight that morning, otherwise it counts as a missed test.",
+   "end": 478.55
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 480.05,
+   "orig_lang": "en",
+   "orig_text": "I know to bring ID. How long until I get the test result?",
+   "answer_start": 490.42,
+   "answer_lang": "sv",
+   "answer_text": "Och legitimation ska jag ha med, det vet jag. Hur lång tid tar det innan jag får svar på provet?",
+   "end": 498.05
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 499.55,
+   "orig_lang": "sv",
+   "orig_text": "Snabbtestet ger svar samma dag, men vid positivt resultat skickas provet för verifiering med masspektrometri, vilket tar tre till fem arbetsdagar. Du får alltid besked av mig personligen.",
+   "answer_start": 526.11,
+   "answer_lang": "en",
+   "answer_text": "The rapid test gives a result the same day, but if it's positive the sample is sent for verification by mass spectrometry, which takes three to five working days. I'll inform you of the result personally.",
+   "end": 539.69
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 541.19,
+   "orig_lang": "en",
+   "orig_text": "Thank you for explaining. It feels less frightening now that I know what happens at each step.",
+   "answer_start": 553.9,
+   "answer_lang": "sv",
+   "answer_text": "Tack för att du förklarade. Det känns mindre läskigt nu när jag vet vad som händer steg för steg.",
+   "end": 561.66
+  }
+ ],
+ "duration": 563.98
+}

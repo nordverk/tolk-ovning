@@ -1,0 +1,299 @@
+{
+ "title": "住房07 无家可归者外展接触",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Hej, jag heter Anna och arbetar i kommunens uppsökande team. Vi träffar personer som sover ute och erbjuder stöd. Får jag sätta mig en stund?",
+   "en": "Hello, my name is Anna, I work with the municipality's outreach team. We visit people sleeping rough and offer support. May I sit down for a while?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej... men jag vill inte till något härbärge. Sist blev jag bestulen på allt, passet, telefonen, allt.",
+   "en": "Okay... but I don't want to go to a shelter. Last time all my things were stolen, passport, phone, everything."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag förstår att det känns otryggt. Det finns olika alternativ: härbärge med låsbara rum, akutboende på vandrarhem eller stödboende med personal dygnet runt. Inget är tvingande, du bestämmer själv.",
+   "en": "I understand that insecurity. There are different options: a shelter with lockable rooms, emergency housing at a youth hostel, or supported housing with staff around the clock. None of it is compulsory, you decide yourself."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har sovit under bron i tre veckor. Det är kallt, minus åtta i natt sa de på radion. Men jag litar inte på myndigheter.",
+   "en": "I've slept under the bridge for three weeks. It's cold, the radio said minus eight tonight. But I don't trust government agencies."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi kan börja smått. Jag har med varma strumpor, en termos med soppa och information om dagverksamheten där du kan duscha och tvätta kläder gratis.",
+   "en": "We can start with small things. I've brought warm socks, a flask of soup, and information about the day centre, where you can shower and wash clothes for free."
+  },
+  {
+   "speaker": "client",
+   "sv": "Dagverksamheten vid stationen? Jag var där en gång. De var snälla faktiskt. Får man sova där på dagen?",
+   "en": "The day centre by the station? I went once. They were actually kind. Can you sleep there during the day?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det finns vilrum som är öppna mellan klockan åtta och sexton. Personalen kan också hjälpa dig att ansöka om försörjningsstöd och boka tid hos vårdcentralen för dina fötter.",
+   "en": "There's a rest room, open from eight to four. The staff can also help you apply for income support and book a health centre appointment for your feet."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mina fötter gör ont, tårna är vita. Jag dricker för att hålla värmen, jag vet att det är dumt.",
+   "en": "My feet hurt, my toes are white. I drink to keep warm, I know it's stupid."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vita tår kan vara köldskador och behöver bedömas av sjuksköterska i dag. Vi har en mottagning för hemlösa utan krav på legitimation eller betalning. Ska jag följa med dig dit?",
+   "en": "White toes can be frostbite and need a nurse's assessment today. We have a clinic for homeless people, no ID required and no fee. Shall I come with you?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Kanske. Men om jag går dit, tvingar de mig till avgiftning då? Jag är inte redo att sluta helt.",
+   "en": "Maybe. But if I go, will they force me to stop drinking and using? I'm not ready to stop completely."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, vård är frivillig. Tvångsvård enligt LVM kräver en särskild utredning och beslut i förvaltningsrätten, och det är inget vi hotar med. Vi arbetar med motiverande samtal i din takt.",
+   "en": "No, treatment is voluntary. Compulsory treatment under the Act on Care of Addicts requires a special investigation and a court decision, and we won't threaten you with that. We do motivational interviewing at your pace."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag hade lägenhet och jobb förut, som snickare. Sedan skilsmässan och spriten... allt rasade på ett år.",
+   "en": "I used to have a flat and a job, I was a carpenter. After the divorce and the drinking... everything collapsed within a year."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Många vi träffar har liknande erfarenheter. När du är redo kan vi prata om Bostad först eller stödboende, och om skulderna hos Kronofogden. Ett steg i taget.",
+   "en": "Many people we meet have similar experiences. When you're ready, we can talk about Housing First or supported housing, and debts with the enforcement authority. One step at a time."
+  },
+  {
+   "speaker": "client",
+   "sv": "I natt kanske jag ändå provar härbärget om det finns låsbart rum. Kylan skrämmer mig mer än människorna just nu.",
+   "en": "If there's a lockable room tonight, maybe I'll try the shelter after all. Right now the cold frightens me more than people do."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag ringer och bokar en plats direkt, incheckning senast klockan nitton. Jag möter dig här klockan arton och följer med dig dit, så du slipper gå ensam.",
+   "en": "I'll call and book a bed right away, check-in by seven at the latest. I'll wait for you here at six and walk over with you, so you don't have to go alone."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej, klockan arton här vid bron. Tack för soppan... och för att du inte tvingar mig.",
+   "en": "Okay, six o'clock here by the bridge. Thank you for the soup... and thank you for not forcing me."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är du som bestämmer takten. Här är mitt visitkort med journumret, ring när som helst på dygnet om det blir akut.",
+   "en": "You set the pace. Here's my card with the on-call number, call any time, day or night, in an emergency."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, jag heter Anna och arbetar i kommunens uppsökande team. Vi träffar personer som sover ute och erbjuder stöd. Får jag sätta mig en stund?",
+   "answer_start": 23.26,
+   "answer_lang": "en",
+   "answer_text": "Hello, my name is Anna, I work with the municipality's outreach team. We visit people sleeping rough and offer support. May I sit down for a while?",
+   "end": 34.56
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 36.06,
+   "orig_lang": "en",
+   "orig_text": "Okay... but I don't want to go to a shelter. Last time all my things were stolen, passport, phone, everything.",
+   "answer_start": 52.14,
+   "answer_lang": "sv",
+   "answer_text": "Okej... men jag vill inte till något härbärge. Sist blev jag bestulen på allt, passet, telefonen, allt.",
+   "end": 62.29
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 63.79,
+   "orig_lang": "sv",
+   "orig_text": "Jag förstår att det känns otryggt. Det finns olika alternativ: härbärge med låsbara rum, akutboende på vandrarhem eller stödboende med personal dygnet runt. Inget är tvingande, du bestämmer själv.",
+   "answer_start": 93.44,
+   "answer_lang": "en",
+   "answer_text": "I understand that insecurity. There are different options: a shelter with lockable rooms, emergency housing at a youth hostel, or supported housing with staff around the clock. None of it is compulsory, you decide yourself.",
+   "end": 109.25
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 110.75,
+   "orig_lang": "en",
+   "orig_text": "I've slept under the bridge for three weeks. It's cold, the radio said minus eight tonight. But I don't trust government agencies.",
+   "answer_start": 116.55,
+   "answer_lang": "sv",
+   "answer_text": "Jag har sovit under bron i tre veckor. Det är kallt, minus åtta i natt sa de på radion. Men jag litar inte på myndigheter.",
+   "end": 127.75
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 129.25,
+   "orig_lang": "sv",
+   "orig_text": "Vi kan börja smått. Jag har med varma strumpor, en termos med soppa och information om dagverksamheten där du kan duscha och tvätta kläder gratis.",
+   "answer_start": 150.27,
+   "answer_lang": "en",
+   "answer_text": "We can start with small things. I've brought warm socks, a flask of soup, and information about the day centre, where you can shower and wash clothes for free.",
+   "end": 160.95
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 162.45,
+   "orig_lang": "en",
+   "orig_text": "The day centre by the station? I went once. They were actually kind. Can you sleep there during the day?",
+   "answer_start": 180.36,
+   "answer_lang": "sv",
+   "answer_text": "Dagverksamheten vid stationen? Jag var där en gång. De var snälla faktiskt. Får man sova där på dagen?",
+   "end": 192.03
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 193.53,
+   "orig_lang": "sv",
+   "orig_text": "Det finns vilrum som är öppna mellan klockan åtta och sexton. Personalen kan också hjälpa dig att ansöka om försörjningsstöd och boka tid hos vårdcentralen för dina fötter.",
+   "answer_start": 215.96,
+   "answer_lang": "en",
+   "answer_text": "There's a rest room, open from eight to four. The staff can also help you apply for income support and book a health centre appointment for your feet.",
+   "end": 218.36
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 219.86,
+   "orig_lang": "en",
+   "orig_text": "My feet hurt, my toes are white. I drink to keep warm, I know it's stupid.",
+   "answer_start": 232.48,
+   "answer_lang": "sv",
+   "answer_text": "Mina fötter gör ont, tårna är vita. Jag dricker för att hålla värmen, jag vet att det är dumt.",
+   "end": 240.91
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 242.41,
+   "orig_lang": "sv",
+   "orig_text": "Vita tår kan vara köldskador och behöver bedömas av sjuksköterska i dag. Vi har en mottagning för hemlösa utan krav på legitimation eller betalning. Ska jag följa med dig dit?",
+   "answer_start": 269.14,
+   "answer_lang": "en",
+   "answer_text": "White toes can be frostbite and need a nurse's assessment today. We have a clinic for homeless people, no ID required and no fee. Shall I come with you?",
+   "end": 273.34
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 274.84,
+   "orig_lang": "en",
+   "orig_text": "Maybe. But if I go, will they force me to stop drinking and using? I'm not ready to stop completely.",
+   "answer_start": 278.84,
+   "answer_lang": "sv",
+   "answer_text": "Kanske. Men om jag går dit, tvingar de mig till avgiftning då? Jag är inte redo att sluta helt.",
+   "end": 288.45
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 289.95,
+   "orig_lang": "sv",
+   "orig_text": "Nej, vård är frivillig. Tvångsvård enligt LVM kräver en särskild utredning och beslut i förvaltningsrätten, och det är inget vi hotar med. Vi arbetar med motiverande samtal i din takt.",
+   "answer_start": 318.99,
+   "answer_lang": "en",
+   "answer_text": "No, treatment is voluntary. Compulsory treatment under the Act on Care of Addicts requires a special investigation and a court decision, and we won't threaten you with that. We do motivational interviewing at your pace.",
+   "end": 321.39
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 322.89,
+   "orig_lang": "en",
+   "orig_text": "I used to have a flat and a job, I was a carpenter. After the divorce and the drinking... everything collapsed within a year.",
+   "answer_start": 339.07,
+   "answer_lang": "sv",
+   "answer_text": "Jag hade lägenhet och jobb förut, som snickare. Sedan skilsmässan och spriten... allt rasade på ett år.",
+   "end": 348.6
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 350.1,
+   "orig_lang": "sv",
+   "orig_text": "Många vi träffar har liknande erfarenheter. När du är redo kan vi prata om Bostad först eller stödboende, och om skulderna hos Kronofogden. Ett steg i taget.",
+   "answer_start": 375.25,
+   "answer_lang": "en",
+   "answer_text": "Many people we meet have similar experiences. When you're ready, we can talk about Housing First or supported housing, and debts with the enforcement authority. One step at a time.",
+   "end": 388.42
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 389.92,
+   "orig_lang": "en",
+   "orig_text": "If there's a lockable room tonight, maybe I'll try the shelter after all. Right now the cold frightens me more than people do.",
+   "answer_start": 406.52,
+   "answer_lang": "sv",
+   "answer_text": "I natt kanske jag ändå provar härbärget om det finns låsbart rum. Kylan skrämmer mig mer än människorna just nu.",
+   "end": 415.74
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 417.24,
+   "orig_lang": "sv",
+   "orig_text": "Jag ringer och bokar en plats direkt, incheckning senast klockan nitton. Jag möter dig här klockan arton och följer med dig dit, så du slipper gå ensam.",
+   "answer_start": 438.41,
+   "answer_lang": "en",
+   "answer_text": "I'll call and book a bed right away, check-in by seven at the latest. I'll wait for you here at six and walk over with you, so you don't have to go alone.",
+   "end": 448.65
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 450.15,
+   "orig_lang": "en",
+   "orig_text": "Okay, six o'clock here by the bridge. Thank you for the soup... and thank you for not forcing me.",
+   "answer_start": 463.94,
+   "answer_lang": "sv",
+   "answer_text": "Okej, klockan arton här vid bron. Tack för soppan... och för att du inte tvingar mig.",
+   "end": 471.96
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 473.46,
+   "orig_lang": "sv",
+   "orig_text": "Det är du som bestämmer takten. Här är mitt visitkort med journumret, ring när som helst på dygnet om det blir akut.",
+   "answer_start": 490.88,
+   "answer_lang": "en",
+   "answer_text": "You set the pace. Here's my card with the on-call number, call any time, day or night, in an emergency.",
+   "end": 499.52
+  }
+ ],
+ "duration": 501.8
+}

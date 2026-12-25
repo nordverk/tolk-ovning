@@ -1,0 +1,299 @@
+{
+ "title": "银行账户与流水审查 kontoutdrag",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "För att pröva ansökan behöver vi kontoutdrag från samtliga konton, även sparkonton och konton utomlands.",
+   "en": "To examine the application, we need statements for all accounts, including savings accounts and accounts abroad."
+  },
+  {
+   "speaker": "client",
+   "sv": "Varför tre månader bakåt? Jag känner mig övervakad, som om ni tror att jag ljuger.",
+   "en": "Why three months back? I feel monitored, as if you think I'm lying."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är standard för alla sökande. Vi kontrollerar inkomster, insättningar och om det finns tillgångar som ska användas först.",
+   "en": "This is standard for all applicants. We check income, payments in, and whether there are assets that should be used first."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det finns en insättning på åtta tusen i oktober. Det var min bror som betalade tillbaka ett gammalt lån.",
+   "en": "In October there was a payment in of eight thousand. That was my brother repaying an old loan."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då behöver vi en förklaring och helst ett låneavtal eller meddelanden som visar att det var återbetalning, annars räknas det som inkomst.",
+   "en": "Then we need an explanation, preferably a loan agreement or messages proving it was a repayment, otherwise it counts as income."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi skrev inget avtal, det är familj. Ska jag straffas för det? Det känns orättvist.",
+   "en": "We didn't write an agreement, we're family. Am I to be punished for that? It feels unfair."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Inte straffas, men bevisbördan ligger på sökanden. En skriftlig förklaring från din bror kan räcka för bedömningen.",
+   "en": "Not punished, but the burden of proof lies with the applicant. A written statement from your brother may be enough for the assessment."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har också Swish från vänner, små belopp, femtio, hundra kronor för mat vi delat.",
+   "en": "I also have Swish transfers from friends, small amounts, fifty, a hundred kronor, sharing food costs."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Små Swish som är kostnadsdelning kan vi bortse från om det framgår, men regelbundna insättningar bedöms som inkomst.",
+   "en": "Small Swish payments that clearly share expenses we can disregard, but regular payments in will be treated as income."
+  },
+  {
+   "speaker": "client",
+   "sv": "Och uttag i kontanter, två tusen varje månad? Det är till marknaden, de tar inte kort.",
+   "en": "And cash withdrawals, two thousand a month? That's for the market, they don't take cards."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kontantuttag ifrågasätts om de är stora eller täta, eftersom vi inte kan se vad pengarna använts till. Spara kvitton framöver.",
+   "en": "Large or frequent cash withdrawals will be questioned, because we can't see what the money was used for. Please keep receipts in future."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag sålde min gamla cykel för ett tusen femhundra på nätet. Det syns också, är det ett problem?",
+   "en": "I sold my old bicycle online for one thousand five hundred. That shows too, is that a problem?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Försäljning av personliga tillhörigheter räknas normalt som inkomst den månaden, men enstaka småbelopp påverkar sällan hela beslutet.",
+   "en": "Selling personal belongings usually counts as income that month, but a single small amount rarely affects the whole decision."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det är så mycket papper. Kan jag skicka skärmbilder från bankappen i stället för utskrifter?",
+   "en": "There's so much documentation. Can I send screenshots from the bank app instead of printouts?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Skärmbilder godtas inte alltid eftersom de kan redigeras. Ladda ner kontoutdraget som pdf från internetbanken, med kontonummer synligt.",
+   "en": "Screenshots aren't always accepted because they can be edited. Please download PDF statements from online banking, showing the account number."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej, jag laddar ner i kväll. Men mitt konto i hemlandet är tomt sedan länge, måste det också med?",
+   "en": "Okay, I'll download them tonight. But my account in my home country has been empty for ages, do I have to submit that too?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, även tomma konton ska redovisas, så att utredningen är fullständig. Sedan fattar vi beslut utan dröjsmål.",
+   "en": "Yes, empty accounts must also be declared so the investigation is complete. Then we'll make a decision as soon as possible."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "För att pröva ansökan behöver vi kontoutdrag från samtliga konton, även sparkonton och konton utomlands.",
+   "answer_start": 14.65,
+   "answer_lang": "en",
+   "answer_text": "To examine the application, we need statements for all accounts, including savings accounts and accounts abroad.",
+   "end": 22.26
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 23.76,
+   "orig_lang": "en",
+   "orig_text": "Why three months back? I feel monitored, as if you think I'm lying.",
+   "answer_start": 35.02,
+   "answer_lang": "sv",
+   "answer_text": "Varför tre månader bakåt? Jag känner mig övervakad, som om ni tror att jag ljuger.",
+   "end": 43.02
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 44.52,
+   "orig_lang": "sv",
+   "orig_text": "Det är standard för alla sökande. Vi kontrollerar inkomster, insättningar och om det finns tillgångar som ska användas först.",
+   "answer_start": 62.87,
+   "answer_lang": "en",
+   "answer_text": "This is standard for all applicants. We check income, payments in, and whether there are assets that should be used first.",
+   "end": 71.61
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 73.11,
+   "orig_lang": "en",
+   "orig_text": "In October there was a payment in of eight thousand. That was my brother repaying an old loan.",
+   "answer_start": 85.87,
+   "answer_lang": "sv",
+   "answer_text": "Det finns en insättning på åtta tusen i oktober. Det var min bror som betalade tillbaka ett gammalt lån.",
+   "end": 94.49
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 95.99,
+   "orig_lang": "sv",
+   "orig_text": "Då behöver vi en förklaring och helst ett låneavtal eller meddelanden som visar att det var återbetalning, annars räknas det som inkomst.",
+   "answer_start": 112.94,
+   "answer_lang": "en",
+   "answer_text": "Then we need an explanation, preferably a loan agreement or messages proving it was a repayment, otherwise it counts as income.",
+   "end": 121.3
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 122.8,
+   "orig_lang": "en",
+   "orig_text": "We didn't write an agreement, we're family. Am I to be punished for that? It feels unfair.",
+   "answer_start": 137.2,
+   "answer_lang": "sv",
+   "answer_text": "Vi skrev inget avtal, det är familj. Ska jag straffas för det? Det känns orättvist.",
+   "end": 146.23
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 147.73,
+   "orig_lang": "sv",
+   "orig_text": "Inte straffas, men bevisbördan ligger på sökanden. En skriftlig förklaring från din bror kan räcka för bedömningen.",
+   "answer_start": 165.8,
+   "answer_lang": "en",
+   "answer_text": "Not punished, but the burden of proof lies with the applicant. A written statement from your brother may be enough for the assessment.",
+   "end": 174.32
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 175.82,
+   "orig_lang": "en",
+   "orig_text": "I also have Swish transfers from friends, small amounts, fifty, a hundred kronor, sharing food costs.",
+   "answer_start": 189.94,
+   "answer_lang": "sv",
+   "answer_text": "Jag har också Swish från vänner, små belopp, femtio, hundra kronor för mat vi delat.",
+   "end": 197.53
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 199.03,
+   "orig_lang": "sv",
+   "orig_text": "Små Swish som är kostnadsdelning kan vi bortse från om det framgår, men regelbundna insättningar bedöms som inkomst.",
+   "answer_start": 215.14,
+   "answer_lang": "en",
+   "answer_text": "Small Swish payments that clearly share expenses we can disregard, but regular payments in will be treated as income.",
+   "end": 222.82
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 224.32,
+   "orig_lang": "en",
+   "orig_text": "And cash withdrawals, two thousand a month? That's for the market, they don't take cards.",
+   "answer_start": 237.5,
+   "answer_lang": "sv",
+   "answer_text": "Och uttag i kontanter, två tusen varje månad? Det är till marknaden, de tar inte kort.",
+   "end": 246.12
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 247.62,
+   "orig_lang": "sv",
+   "orig_text": "Kontantuttag ifrågasätts om de är stora eller täta, eftersom vi inte kan se vad pengarna använts till. Spara kvitton framöver.",
+   "answer_start": 267.34,
+   "answer_lang": "en",
+   "answer_text": "Large or frequent cash withdrawals will be questioned, because we can't see what the money was used for. Please keep receipts in future.",
+   "end": 276.6
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 278.1,
+   "orig_lang": "en",
+   "orig_text": "I sold my old bicycle online for one thousand five hundred. That shows too, is that a problem?",
+   "answer_start": 293.06,
+   "answer_lang": "sv",
+   "answer_text": "Jag sålde min gamla cykel för ett tusen femhundra på nätet. Det syns också, är det ett problem?",
+   "end": 301.7
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 303.2,
+   "orig_lang": "sv",
+   "orig_text": "Försäljning av personliga tillhörigheter räknas normalt som inkomst den månaden, men enstaka småbelopp påverkar sällan hela beslutet.",
+   "answer_start": 321.43,
+   "answer_lang": "en",
+   "answer_text": "Selling personal belongings usually counts as income that month, but a single small amount rarely affects the whole decision.",
+   "end": 329.54
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 331.04,
+   "orig_lang": "en",
+   "orig_text": "There's so much documentation. Can I send screenshots from the bank app instead of printouts?",
+   "answer_start": 344.22,
+   "answer_lang": "sv",
+   "answer_text": "Det är så mycket papper. Kan jag skicka skärmbilder från bankappen i stället för utskrifter?",
+   "end": 352.31
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 353.81,
+   "orig_lang": "sv",
+   "orig_text": "Skärmbilder godtas inte alltid eftersom de kan redigeras. Ladda ner kontoutdraget som pdf från internetbanken, med kontonummer synligt.",
+   "answer_start": 375.35,
+   "answer_lang": "en",
+   "answer_text": "Screenshots aren't always accepted because they can be edited. Please download PDF statements from online banking, showing the account number.",
+   "end": 385.34
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 386.84,
+   "orig_lang": "en",
+   "orig_text": "Okay, I'll download them tonight. But my account in my home country has been empty for ages, do I have to submit that too?",
+   "answer_start": 403.9,
+   "answer_lang": "sv",
+   "answer_text": "Okej, jag laddar ner i kväll. Men mitt konto i hemlandet är tomt sedan länge, måste det också med?",
+   "end": 412.51
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 414.01,
+   "orig_lang": "sv",
+   "orig_text": "Ja, även tomma konton ska redovisas, så att utredningen är fullständig. Sedan fattar vi beslut utan dröjsmål.",
+   "answer_start": 433.16,
+   "answer_lang": "en",
+   "answer_text": "Yes, empty accounts must also be declared so the investigation is complete. Then we'll make a decision as soon as possible.",
+   "end": 442.2
+  }
+ ],
+ "duration": 444.46
+}

@@ -1,0 +1,299 @@
+{
+ "title": "长期经济自立计划 självförsörjning",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "I dag gör vi en långsiktig plan mot självförsörjning. Målet är att du ska klara dig utan försörjningsstöd inom ett år.",
+   "en": "Today we'll draw up a long-term plan for financial self-sufficiency. The goal is that within a year you can manage without income support."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ett år känns långt, men jag vill verkligen. Jag har haft bistånd i tre år, jag vill betala skatt som alla andra.",
+   "en": "A year feels long, but I really want to. I've received assistance for three years, I want to pay tax like everyone else."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi sätter delmål: svenska på SFI nivå D, körkortsteori, och praktik inom äldreomsorgen där det finns rekryteringsbehov.",
+   "en": "We'll set small goals: Swedish at SFI level D, driving licence theory, and a placement in elderly care, where there's recruitment demand."
+  },
+  {
+   "speaker": "client",
+   "sv": "SFI går bra nu, läraren säger att jag snart kan göra nationellt prov. Men uttalet är svårt, jag skäms att prata.",
+   "en": "SFI is going well now, the teacher says I can take the national test soon. But pronunciation is hard, I'm embarrassed to speak."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Praktiken ger språkträning i vardagen. Handledaren rapporterar närvaro och utveckling, och det väger tungt vid anställning.",
+   "en": "A placement lets you practise the language in everyday life. The supervisor reports attendance and progress, which matters when recruiting."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag får timanställning, förlorar jag hela biståndet direkt? Då vågar jag inte ta få timmar.",
+   "en": "If I get hourly work, will I lose all the assistance immediately? Then I wouldn't dare accept few hours."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, lönen räknas av mot normen. Arbetar du mer minskar biståndet gradvis, och du behåller alltid mer totalt än utan arbete.",
+   "en": "No, wages are deducted from the standard amount. The more you work, the more the assistance gradually decreases, and your total income is always higher than not working."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det visste jag inte. Jag trodde det var allt eller inget. Då tar jag extrapass på helgerna också.",
+   "en": "I didn't know that. I thought it was all or nothing. Then I'll take extra weekend shifts too."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det finns också jobbskatteavdrag som gör det mer lönsamt att arbeta. Vi räknar på ett exempel med halvtid och heltid.",
+   "en": "There's also the earned income tax credit, which makes work more worthwhile. We'll calculate an example for part-time and full-time."
+  },
+  {
+   "speaker": "client",
+   "sv": "Halvtid i vården är kanske fjorton tusen före skatt. Räcker det till hyran på sju tusen niohundra?",
+   "en": "Part-time in care might be fourteen thousand before tax. Is that enough for rent of seven thousand nine hundred?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Med bostadsbidrag för barnfamiljer kan det gå ihop. Bostadsbidraget prövas av Försäkringskassan utifrån inkomst och boendekostnad.",
+   "en": "With housing allowance for families with children it might be. Housing allowance is assessed by the Social Insurance Agency based on income and housing costs."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnen ser att jag går till jobbet på morgonen. Det betyder mycket, jag vill vara en förebild.",
+   "en": "The children will see me going to work in the mornings. That means a lot, I want to be a role model."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är en stark drivkraft. Vi följer upp planen var tredje månad och justerar om hälsan eller barnomsorgen kräver det.",
+   "en": "That's powerful motivation. We'll follow up the plan every three months and adjust it if health or childcare requires."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag blir sjuk igen och tappar allt? Jag är rädd att börja om från noll.",
+   "en": "What if I get ill again and lose everything? I'm afraid of starting from zero."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då finns sjukpenning om du har sjukpenninggrundande inkomst. Att arbeta bygger upp den tryggheten, till skillnad från bistånd.",
+   "en": "Then if you have a sickness-benefit qualifying income, you'll get sickness benefit. Working builds that protection, unlike assistance."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej, jag skriver under planeringen. Första steget är praktiken på måndag, klockan sju på morgonen.",
+   "en": "Okay, I'll sign the plan. The first step is the placement on Monday at seven in the morning."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Lycka till. Du får planen på svenska och kinesiska, och vi ses igen den femtonde nästa månad för uppföljning.",
+   "en": "Good luck. You'll get the plan in Swedish and Chinese, and we'll meet again on the fifteenth of next month to follow up."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I dag gör vi en långsiktig plan mot självförsörjning. Målet är att du ska klara dig utan försörjningsstöd inom ett år.",
+   "answer_start": 17.88,
+   "answer_lang": "en",
+   "answer_text": "Today we'll draw up a long-term plan for financial self-sufficiency. The goal is that within a year you can manage without income support.",
+   "end": 27.41
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 28.91,
+   "orig_lang": "en",
+   "orig_text": "A year feels long, but I really want to. I've received assistance for three years, I want to pay tax like everyone else.",
+   "answer_start": 46.02,
+   "answer_lang": "sv",
+   "answer_text": "Ett år känns långt, men jag vill verkligen. Jag har haft bistånd i tre år, jag vill betala skatt som alla andra.",
+   "end": 55.84
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 57.34,
+   "orig_lang": "sv",
+   "orig_text": "Vi sätter delmål: svenska på SFI nivå D, körkortsteori, och praktik inom äldreomsorgen där det finns rekryteringsbehov.",
+   "answer_start": 76.31,
+   "answer_lang": "en",
+   "answer_text": "We'll set small goals: Swedish at SFI level D, driving licence theory, and a placement in elderly care, where there's recruitment demand.",
+   "end": 86.22
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 87.72,
+   "orig_lang": "en",
+   "orig_text": "SFI is going well now, the teacher says I can take the national test soon. But pronunciation is hard, I'm embarrassed to speak.",
+   "answer_start": 105.72,
+   "answer_lang": "sv",
+   "answer_text": "SFI går bra nu, läraren säger att jag snart kan göra nationellt prov. Men uttalet är svårt, jag skäms att prata.",
+   "end": 115.61
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 117.11,
+   "orig_lang": "sv",
+   "orig_text": "Praktiken ger språkträning i vardagen. Handledaren rapporterar närvaro och utveckling, och det väger tungt vid anställning.",
+   "answer_start": 136.08,
+   "answer_lang": "en",
+   "answer_text": "A placement lets you practise the language in everyday life. The supervisor reports attendance and progress, which matters when recruiting.",
+   "end": 145.58
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 147.08,
+   "orig_lang": "en",
+   "orig_text": "If I get hourly work, will I lose all the assistance immediately? Then I wouldn't dare accept few hours.",
+   "answer_start": 161.71,
+   "answer_lang": "sv",
+   "answer_text": "Om jag får timanställning, förlorar jag hela biståndet direkt? Då vågar jag inte ta få timmar.",
+   "end": 170.16
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 171.66,
+   "orig_lang": "sv",
+   "orig_text": "Nej, lönen räknas av mot normen. Arbetar du mer minskar biståndet gradvis, och du behåller alltid mer totalt än utan arbete.",
+   "answer_start": 192.22,
+   "answer_lang": "en",
+   "answer_text": "No, wages are deducted from the standard amount. The more you work, the more the assistance gradually decreases, and your total income is always higher than not working.",
+   "end": 203.89
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 205.39,
+   "orig_lang": "en",
+   "orig_text": "I didn't know that. I thought it was all or nothing. Then I'll take extra weekend shifts too.",
+   "answer_start": 220.68,
+   "answer_lang": "sv",
+   "answer_text": "Det visste jag inte. Jag trodde det var allt eller inget. Då tar jag extrapass på helgerna också.",
+   "end": 229.78
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 231.28,
+   "orig_lang": "sv",
+   "orig_text": "Det finns också jobbskatteavdrag som gör det mer lönsamt att arbeta. Vi räknar på ett exempel med halvtid och heltid.",
+   "answer_start": 249.5,
+   "answer_lang": "en",
+   "answer_text": "There's also the earned income tax credit, which makes work more worthwhile. We'll calculate an example for part-time and full-time.",
+   "end": 258.76
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 260.26,
+   "orig_lang": "en",
+   "orig_text": "Part-time in care might be fourteen thousand before tax. Is that enough for rent of seven thousand nine hundred?",
+   "answer_start": 275.69,
+   "answer_lang": "sv",
+   "answer_text": "Halvtid i vården är kanske fjorton tusen före skatt. Räcker det till hyran på sju tusen niohundra?",
+   "end": 284.89
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 286.39,
+   "orig_lang": "sv",
+   "orig_text": "Med bostadsbidrag för barnfamiljer kan det gå ihop. Bostadsbidraget prövas av Försäkringskassan utifrån inkomst och boendekostnad.",
+   "answer_start": 306.71,
+   "answer_lang": "en",
+   "answer_text": "With housing allowance for families with children it might be. Housing allowance is assessed by the Social Insurance Agency based on income and housing costs.",
+   "end": 317.36
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 318.86,
+   "orig_lang": "en",
+   "orig_text": "The children will see me going to work in the mornings. That means a lot, I want to be a role model.",
+   "answer_start": 332.51,
+   "answer_lang": "sv",
+   "answer_text": "Barnen ser att jag går till jobbet på morgonen. Det betyder mycket, jag vill vara en förebild.",
+   "end": 340.22
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 341.72,
+   "orig_lang": "sv",
+   "orig_text": "Det är en stark drivkraft. Vi följer upp planen var tredje månad och justerar om hälsan eller barnomsorgen kräver det.",
+   "answer_start": 360.17,
+   "answer_lang": "en",
+   "answer_text": "That's powerful motivation. We'll follow up the plan every three months and adjust it if health or childcare requires.",
+   "end": 368.66
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 370.16,
+   "orig_lang": "en",
+   "orig_text": "What if I get ill again and lose everything? I'm afraid of starting from zero.",
+   "answer_start": 382.08,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag blir sjuk igen och tappar allt? Jag är rädd att börja om från noll.",
+   "end": 389.41
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 390.91,
+   "orig_lang": "sv",
+   "orig_text": "Då finns sjukpenning om du har sjukpenninggrundande inkomst. Att arbeta bygger upp den tryggheten, till skillnad från bistånd.",
+   "answer_start": 409.72,
+   "answer_lang": "en",
+   "answer_text": "Then if you have a sickness-benefit qualifying income, you'll get sickness benefit. Working builds that protection, unlike assistance.",
+   "end": 419.16
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 420.66,
+   "orig_lang": "en",
+   "orig_text": "Okay, I'll sign the plan. The first step is the placement on Monday at seven in the morning.",
+   "answer_start": 434.31,
+   "answer_lang": "sv",
+   "answer_text": "Okej, jag skriver under planeringen. Första steget är praktiken på måndag, klockan sju på morgonen.",
+   "end": 443.72
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 445.22,
+   "orig_lang": "sv",
+   "orig_text": "Lycka till. Du får planen på svenska och kinesiska, och vi ses igen den femtonde nästa månad för uppföljning.",
+   "answer_start": 462.51,
+   "answer_lang": "en",
+   "answer_text": "Good luck. You'll get the plan in Swedish and Chinese, and we'll meet again on the fifteenth of next month to follow up.",
+   "end": 470.88
+  }
+ ],
+ "duration": 473.16
+}

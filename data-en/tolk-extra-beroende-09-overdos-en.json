@@ -1,0 +1,316 @@
+{
+ "title": "过量/急诊后跟进 (overdos)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Jag är glad att du lever och kunde komma i dag. Du var på akuten i lördags efter en överdos. Kan du berätta vad du minns?",
+   "en": "I'm glad you're alive and could come today. You were in the emergency department on Saturday after an overdose. Can you tell me what you remember?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag minns nästan ingenting. Jag hade tagit oxykodon och druckit alkohol. Min kompis hittade mig blå om läpparna och ringde ambulans.",
+   "en": "I remember almost nothing. I took oxycodone and drank alcohol. My friend found me with blue lips and called an ambulance."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ambulanspersonalen gav dig naloxon, motgiftet mot opioider, eftersom din andning var långsam, det vi kallar andningsdepression. Utan det hade du kunnat dö.",
+   "en": "The ambulance crew gave you naloxone, an antidote for opioids, because your breathing was slow, what we call respiratory depression. Without it you could have died."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det sa läkaren också. Jag hade varit drogfri i två månader och sen tog jag samma dos som förut, åttio milligram. Det var för mycket.",
+   "en": "The doctor said that too. I'd been clean for two months, then I took the same dose as before, eighty milligrams. It was too much."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Precis, efter ett uppehåll sjunker toleransen kraftigt, så den gamla dosen blir livsfarlig. Kombinerade du med bensodiazepiner eller alkohol den kvällen?",
+   "en": "Exactly, after a period of abstinence tolerance drops dramatically, and the old dose becomes lethal. Did you also use benzodiazepines or alcohol that night?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Alkohol, kanske fyra öl. Och en alprazolam. Jag vet att det är farligt, jag tänkte bara inte. Jag ville bara må bra en kväll.",
+   "en": "Alcohol, about four beers. And one alprazolam. I knew it was dangerous, I just didn't think. I just wanted to feel better for one evening."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Blandningen av opioider, alkohol och bensodiazepiner är den vanligaste orsaken till dödlig överdos. Hur mår du psykiskt nu efter händelsen?",
+   "en": "The mixture of opioids, alcohol and benzodiazepines is the most common cause of fatal overdose. How are you mentally after the incident?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är rädd och skäms. Jag tänker på min mamma, hon vet inte. Jag vill inte dö, jag vill verkligen leva och bli drogfri.",
+   "en": "I'm scared and ashamed. I think about my mother, she doesn't know yet. I don't want to die, I really want to live and get clean."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är viktigt att höra. Jag vill att du får naloxon att ha hemma, nässpray, och att dina vänner lär sig känna igen överdos: långsam andning, blå läppar, medvetslöshet.",
+   "en": "It's important to hear that. I want you to have naloxone nasal spray at home, and for your friend to learn to recognise an overdose: slow breathing, blue lips, unconsciousness."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag få det receptfritt? Och vad gör man, sprutar i näsan och ringer hundra tolv?",
+   "en": "Can I get it without a prescription? And how do you do it, spray it in the nose and then call 112?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du får det förskrivet här och vi övar tillsammans. Man ger en dos i ena näsborren, ringer hundra tolv och påbörjar hjärt-lungräddning om personen inte andas normalt.",
+   "en": "We'll prescribe it here and practise together. One dose in one nostril, call 112, and start CPR if the person isn't breathing normally."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej. Men jag behöver hjälp att inte börja igen. Suget är starkt varje dag, särskilt på kvällen när jag är ensam.",
+   "en": "Okay. But I need help not to relapse. The craving is strong every day, especially alone in the evenings."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi kan erbjuda tät öppenvård, urinprov tre gånger i veckan och bedömning för substitutionsbehandling med buprenorfin. Vad tycker du om det?",
+   "en": "We can offer intensive outpatient treatment, urine tests three times a week, and assess substitution treatment with buprenorphine. How does that sound?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har varit emot det förut, tänkt att det bara byter ett beroende mot ett annat. Men efter lördagen... jag tror jag behöver det.",
+   "en": "I was against it before, thought it was just swapping one dependence for another. But after Saturday... I think I need it."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Substitutionsbehandling minskar risken för överdos och död betydligt. Det är medicinsk behandling, inte ett misslyckande. Vi bokar läkartid i morgon klockan nio.",
+   "en": "Substitution treatment significantly reduces the risk of overdose and death. It's medical treatment, not failure. We'll book a doctor's appointment tomorrow at nine."
+  },
+  {
+   "speaker": "client",
+   "sv": "I morgon klockan nio, okej. Ska jag berätta för min mamma? Hon bor i en annan stad, vi pratar varje söndag.",
+   "en": "Tomorrow at nine, okay. Should I tell my mother? She lives in another town, we talk every Sunday."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det bestämmer du, men stöd från anhöriga hjälper många. Vi gör en säkerhetsplan för i kväll: vem ringer du om suget blir starkt, och var ska du sova?",
+   "en": "That's your decision, but support from relatives helps many people. We'll make a safety plan for tonight: who do you call if the craving is strong? Where will you sleep?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag sover hos min kompis som hittade mig, han är drogfri. Och jag ringer journumret om det blir för mycket. Tack för att ni inte dömer mig.",
+   "en": "I'll sleep at my friend's, the one who found me, he doesn't use drugs. If it gets too hard I'll call the on-call number. Thank you for not judging me."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag är glad att du lever och kunde komma i dag. Du var på akuten i lördags efter en överdos. Kan du berätta vad du minns?",
+   "answer_start": 19.98,
+   "answer_lang": "en",
+   "answer_text": "I'm glad you're alive and could come today. You were in the emergency department on Saturday after an overdose. Can you tell me what you remember?",
+   "end": 30.4
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 31.9,
+   "orig_lang": "en",
+   "orig_text": "I remember almost nothing. I took oxycodone and drank alcohol. My friend found me with blue lips and called an ambulance.",
+   "answer_start": 50.37,
+   "answer_lang": "sv",
+   "answer_text": "Jag minns nästan ingenting. Jag hade tagit oxykodon och druckit alkohol. Min kompis hittade mig blå om läpparna och ringde ambulans.",
+   "end": 62.37
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 63.87,
+   "orig_lang": "sv",
+   "orig_text": "Ambulanspersonalen gav dig naloxon, motgiftet mot opioider, eftersom din andning var långsam, det vi kallar andningsdepression. Utan det hade du kunnat dö.",
+   "answer_start": 86.49,
+   "answer_lang": "en",
+   "answer_text": "The ambulance crew gave you naloxone, an antidote for opioids, because your breathing was slow, what we call respiratory depression. Without it you could have died.",
+   "end": 97.34
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 98.84,
+   "orig_lang": "en",
+   "orig_text": "The doctor said that too. I'd been clean for two months, then I took the same dose as before, eighty milligrams. It was too much.",
+   "answer_start": 117.92,
+   "answer_lang": "sv",
+   "answer_text": "Det sa läkaren också. Jag hade varit drogfri i två månader och sen tog jag samma dos som förut, åttio milligram. Det var för mycket.",
+   "end": 129.66
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 131.16,
+   "orig_lang": "sv",
+   "orig_text": "Precis, efter ett uppehåll sjunker toleransen kraftigt, så den gamla dosen blir livsfarlig. Kombinerade du med bensodiazepiner eller alkohol den kvällen?",
+   "answer_start": 154.01,
+   "answer_lang": "en",
+   "answer_text": "Exactly, after a period of abstinence tolerance drops dramatically, and the old dose becomes lethal. Did you also use benzodiazepines or alcohol that night?",
+   "end": 165.58
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 167.08,
+   "orig_lang": "en",
+   "orig_text": "Alcohol, about four beers. And one alprazolam. I knew it was dangerous, I just didn't think. I just wanted to feel better for one evening.",
+   "answer_start": 189.43,
+   "answer_lang": "sv",
+   "answer_text": "Alkohol, kanske fyra öl. Och en alprazolam. Jag vet att det är farligt, jag tänkte bara inte. Jag ville bara må bra en kväll.",
+   "end": 202.11
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 203.61,
+   "orig_lang": "sv",
+   "orig_text": "Blandningen av opioider, alkohol och bensodiazepiner är den vanligaste orsaken till dödlig överdos. Hur mår du psykiskt nu efter händelsen?",
+   "answer_start": 225.21,
+   "answer_lang": "en",
+   "answer_text": "The mixture of opioids, alcohol and benzodiazepines is the most common cause of fatal overdose. How are you mentally after the incident?",
+   "end": 235.41
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 236.91,
+   "orig_lang": "en",
+   "orig_text": "I'm scared and ashamed. I think about my mother, she doesn't know yet. I don't want to die, I really want to live and get clean.",
+   "answer_start": 255.47,
+   "answer_lang": "sv",
+   "answer_text": "Jag är rädd och skäms. Jag tänker på min mamma, hon vet inte. Jag vill inte dö, jag vill verkligen leva och bli drogfri.",
+   "end": 266.76
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 268.26,
+   "orig_lang": "sv",
+   "orig_text": "Det är viktigt att höra. Jag vill att du får naloxon att ha hemma, nässpray, och att dina vänner lär sig känna igen överdos: långsam andning, blå läppar, medvetslöshet.",
+   "answer_start": 292.18,
+   "answer_lang": "en",
+   "answer_text": "It's important to hear that. I want you to have naloxone nasal spray at home, and for your friend to learn to recognise an overdose: slow breathing, blue lips, unconsciousness.",
+   "end": 304.15
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 305.65,
+   "orig_lang": "en",
+   "orig_text": "Can I get it without a prescription? And how do you do it, spray it in the nose and then call 112?",
+   "answer_start": 320.14,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag få det receptfritt? Och vad gör man, sprutar i näsan och ringer hundra tolv?",
+   "end": 327.66
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 329.16,
+   "orig_lang": "sv",
+   "orig_text": "Du får det förskrivet här och vi övar tillsammans. Man ger en dos i ena näsborren, ringer hundra tolv och påbörjar hjärt-lungräddning om personen inte andas normalt.",
+   "answer_start": 352.38,
+   "answer_lang": "en",
+   "answer_text": "We'll prescribe it here and practise together. One dose in one nostril, call 112, and start CPR if the person isn't breathing normally.",
+   "end": 363.06
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 364.56,
+   "orig_lang": "en",
+   "orig_text": "Okay. But I need help not to relapse. The craving is strong every day, especially alone in the evenings.",
+   "answer_start": 381.39,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Men jag behöver hjälp att inte börja igen. Suget är starkt varje dag, särskilt på kvällen när jag är ensam.",
+   "end": 391.69
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 393.19,
+   "orig_lang": "sv",
+   "orig_text": "Vi kan erbjuda tät öppenvård, urinprov tre gånger i veckan och bedömning för substitutionsbehandling med buprenorfin. Vad tycker du om det?",
+   "answer_start": 413.61,
+   "answer_lang": "en",
+   "answer_text": "We can offer intensive outpatient treatment, urine tests three times a week, and assess substitution treatment with buprenorphine. How does that sound?",
+   "end": 424.43
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 425.93,
+   "orig_lang": "en",
+   "orig_text": "I was against it before, thought it was just swapping one dependence for another. But after Saturday... I think I need it.",
+   "answer_start": 442.9,
+   "answer_lang": "sv",
+   "answer_text": "Jag har varit emot det förut, tänkt att det bara byter ett beroende mot ett annat. Men efter lördagen... jag tror jag behöver det.",
+   "end": 452.55
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 454.05,
+   "orig_lang": "sv",
+   "orig_text": "Substitutionsbehandling minskar risken för överdos och död betydligt. Det är medicinsk behandling, inte ett misslyckande. Vi bokar läkartid i morgon klockan nio.",
+   "answer_start": 480.37,
+   "answer_lang": "en",
+   "answer_text": "Substitution treatment significantly reduces the risk of overdose and death. It's medical treatment, not failure. We'll book a doctor's appointment tomorrow at nine.",
+   "end": 492.66
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 494.16,
+   "orig_lang": "en",
+   "orig_text": "Tomorrow at nine, okay. Should I tell my mother? She lives in another town, we talk every Sunday.",
+   "answer_start": 510.38,
+   "answer_lang": "sv",
+   "answer_text": "I morgon klockan nio, okej. Ska jag berätta för min mamma? Hon bor i en annan stad, vi pratar varje söndag.",
+   "end": 521.38
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 522.88,
+   "orig_lang": "sv",
+   "orig_text": "Det bestämmer du, men stöd från anhöriga hjälper många. Vi gör en säkerhetsplan för i kväll: vem ringer du om suget blir starkt, och var ska du sova?",
+   "answer_start": 545.16,
+   "answer_lang": "en",
+   "answer_text": "That's your decision, but support from relatives helps many people. We'll make a safety plan for tonight: who do you call if the craving is strong? Where will you sleep?",
+   "end": 556.92
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 558.42,
+   "orig_lang": "en",
+   "orig_text": "I'll sleep at my friend's, the one who found me, he doesn't use drugs. If it gets too hard I'll call the on-call number. Thank you for not judging me.",
+   "answer_start": 579.37,
+   "answer_lang": "sv",
+   "answer_text": "Jag sover hos min kompis som hittade mig, han är drogfri. Och jag ringer journumret om det blir för mycket. Tack för att ni inte dömer mig.",
+   "end": 590.92
+  }
+ ],
+ "duration": 593.25
+}

@@ -1,0 +1,299 @@
+{
+ "title": "住房02 Bostad först条件说明",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "I dag ska vi prata om Bostad först, som är en insats för personer med långvarig hemlöshet kombinerad med missbruk eller psykisk ohälsa. Du har varit hemlös i nästan två år, stämmer det?",
+   "en": "Today we're talking about the 'Housing First' programme, an approach for people who have been homeless for a long time with addiction or mental health problems. You've been homeless for almost two years, is that right?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Ja, sedan våren tjugotjugotre. Jag har bott på härbärge, hos kompisar, ibland i en bil. Jag orkar inte mer.",
+   "en": "Yes, since spring 2023. I've lived in shelters, at friends' places, sometimes slept in a car. I can't go on like this."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Grundtanken i Bostad först är att du först får en egen lägenhet med förstahandskontrakt via kommunen, utan krav på nykterhet i förväg. Stödet kommer till dig i hemmet i stället.",
+   "en": "The core idea of Housing First is that you first get your own flat with a first-hand contract through the municipality, without being required to stop drinking or using drugs first. Support services come to your home."
+  },
+  {
+   "speaker": "client",
+   "sv": "Menar du att jag får en lägenhet fast jag fortfarande dricker ibland? Det låter för bra för att vara sant.",
+   "en": "You mean I can get a flat even if I still drink sometimes? That sounds too good to be true."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, men det finns villkor: du ska betala hyran i tid, inte störa grannarna och ta emot besök av boendestödsteamet minst en gång i veckan. Hyran för en etta ligger runt fem tusen sexhundra kronor i månaden.",
+   "en": "Yes, but there are conditions: pay the rent on time, don't disturb the neighbours, and accept at least one home visit a week from the housing support team. The rent for a one-room flat is about 5,600 kronor a month."
+  },
+  {
+   "speaker": "client",
+   "sv": "Fem tusen sexhundra... Jag har aktivitetsersättning på ungefär nio tusen i månaden. Räcker det?",
+   "en": "5,600... my activity compensation is about 9,000 kronor a month. Is that enough?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi hjälper dig att ansöka om bostadstillägg hos Försäkringskassan, vilket kan täcka en stor del av hyran. Dessutom kan hyran betalas direkt via autogiro så att den aldrig blir sen.",
+   "en": "We'll help you apply for housing supplement from the Social Insurance Agency, which can cover most of the rent. The rent can also be paid by direct debit, so it's never late."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag får ett återfall och festar i lägenheten? Kastar ni ut mig då?",
+   "en": "If I relapse and have a noisy party in the flat, will you throw me out?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ett återfall i sig leder inte till uppsägning. Men upprepade störningar, skadegörelse eller obetalda hyror kan leda till att kontraktet sägs upp enligt hyreslagen, efter varningar.",
+   "en": "A relapse in itself doesn't lead to termination. But repeated disturbances, damage to the flat or unpaid rent can, after warnings, lead to the contract being terminated under the Tenancy Act."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har en skuld hos Kronofogden på åttiotvå tusen kronor. Hindrar det mig från att få kontrakt?",
+   "en": "I have debts of 82,000 kronor with the enforcement authority. Will that stop me getting a contract?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, kommunen står som hyresgäst i början och hyr ut till dig i andra hand. Efter tolv till arton månader utan allvarliga problem kan kontraktet skrivas över på dig som förstahandskontrakt.",
+   "en": "No, at first the municipality is the tenant and sublets to you. If there are no serious problems for twelve to eighteen months, the contract can be transferred into your name as a first-hand contract."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det skulle betyda allt. Jag har en son som är fjorton, han vill hälsa på mig men har aldrig kunnat.",
+   "en": "This means everything to me. My son is fourteen, he wants to visit me but has never been able to."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Teamet består av en socialsekreterare, en sjuksköterska och en boendestödjare. Vi gör en genomförandeplan tillsammans med dina egna mål, till exempel kontakt med beroendevården.",
+   "en": "The team consists of a social worker, a nurse and a housing support worker. We'll draw up an implementation plan together with you, including your own goals, such as contact with addiction treatment."
+  },
+  {
+   "speaker": "client",
+   "sv": "När kan jag flytta in om jag tackar ja? Jag vill inte vänta ett år till.",
+   "en": "If I accept, when can I move in? I don't want to wait another year."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Just nu finns en ledig etta på Araby som blir inflyttningsklar den första februari. Vi behöver ditt samtycke i dag för att reservera den, och sedan gör vi ett hembesök tillsammans nästa vecka.",
+   "en": "There's currently a vacant one-room flat in Araby, available from 1 February. We need your consent today to reserve it, and next week we'll go and view it together."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ja, jag tackar ja. Jag ska verkligen försöka sköta det här den här gången.",
+   "en": "Yes, I accept. This time I'll really make an effort to get my life in order."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra. Då skriver vi under samtycket nu, och jag bokar kontraktsskrivning den tjugosjunde januari klockan tretton. Ta med legitimation och det senaste beslutet om aktivitetsersättning.",
+   "en": "Good. Then we'll sign the consent form now, and I'll book the contract signing for 27 January at one o'clock. Bring ID and your latest activity compensation decision."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I dag ska vi prata om Bostad först, som är en insats för personer med långvarig hemlöshet kombinerad med missbruk eller psykisk ohälsa. Du har varit hemlös i nästan två år, stämmer det?",
+   "answer_start": 25.37,
+   "answer_lang": "en",
+   "answer_text": "Today we're talking about the 'Housing First' programme, an approach for people who have been homeless for a long time with addiction or mental health problems. You've been homeless for almost two years, is that right?",
+   "end": 38.95
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 40.45,
+   "orig_lang": "en",
+   "orig_text": "Yes, since spring 2023. I've lived in shelters, at friends' places, sometimes slept in a car. I can't go on like this.",
+   "answer_start": 60.74,
+   "answer_lang": "sv",
+   "answer_text": "Ja, sedan våren tjugotjugotre. Jag har bott på härbärge, hos kompisar, ibland i en bil. Jag orkar inte mer.",
+   "end": 72.37
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 73.87,
+   "orig_lang": "sv",
+   "orig_text": "Grundtanken i Bostad först är att du först får en egen lägenhet med förstahandskontrakt via kommunen, utan krav på nykterhet i förväg. Stödet kommer till dig i hemmet i stället.",
+   "answer_start": 98.69,
+   "answer_lang": "en",
+   "answer_text": "The core idea of Housing First is that you first get your own flat with a first-hand contract through the municipality, without being required to stop drinking or using drugs first. Support services come to your home.",
+   "end": 112.89
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 114.39,
+   "orig_lang": "en",
+   "orig_text": "You mean I can get a flat even if I still drink sometimes? That sounds too good to be true.",
+   "answer_start": 127.62,
+   "answer_lang": "sv",
+   "answer_text": "Menar du att jag får en lägenhet fast jag fortfarande dricker ibland? Det låter för bra för att vara sant.",
+   "end": 136.15
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 137.65,
+   "orig_lang": "sv",
+   "orig_text": "Ja, men det finns villkor: du ska betala hyran i tid, inte störa grannarna och ta emot besök av boendestödsteamet minst en gång i veckan. Hyran för en etta ligger runt fem tusen sexhundra kronor i månaden.",
+   "answer_start": 166.95,
+   "answer_lang": "en",
+   "answer_text": "Yes, but there are conditions: pay the rent on time, don't disturb the neighbours, and accept at least one home visit a week from the housing support team. The rent for a one-room flat is about 5,600 kronor a month.",
+   "end": 182.69
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 184.19,
+   "orig_lang": "en",
+   "orig_text": "5,600... my activity compensation is about 9,000 kronor a month. Is that enough?",
+   "answer_start": 199.85,
+   "answer_lang": "sv",
+   "answer_text": "Fem tusen sexhundra... Jag har aktivitetsersättning på ungefär nio tusen i månaden. Räcker det?",
+   "end": 209.84
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 211.34,
+   "orig_lang": "sv",
+   "orig_text": "Vi hjälper dig att ansöka om bostadstillägg hos Försäkringskassan, vilket kan täcka en stor del av hyran. Dessutom kan hyran betalas direkt via autogiro så att den aldrig blir sen.",
+   "answer_start": 236.11,
+   "answer_lang": "en",
+   "answer_text": "We'll help you apply for housing supplement from the Social Insurance Agency, which can cover most of the rent. The rent can also be paid by direct debit, so it's never late.",
+   "end": 247.84
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 249.34,
+   "orig_lang": "en",
+   "orig_text": "If I relapse and have a noisy party in the flat, will you throw me out?",
+   "answer_start": 258.68,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag får ett återfall och festar i lägenheten? Kastar ni ut mig då?",
+   "end": 266.07
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 267.57,
+   "orig_lang": "sv",
+   "orig_text": "Ett återfall i sig leder inte till uppsägning. Men upprepade störningar, skadegörelse eller obetalda hyror kan leda till att kontraktet sägs upp enligt hyreslagen, efter varningar.",
+   "answer_start": 293.01,
+   "answer_lang": "en",
+   "answer_text": "A relapse in itself doesn't lead to termination. But repeated disturbances, damage to the flat or unpaid rent can, after warnings, lead to the contract being terminated under the Tenancy Act.",
+   "end": 306.33
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 307.83,
+   "orig_lang": "en",
+   "orig_text": "I have debts of 82,000 kronor with the enforcement authority. Will that stop me getting a contract?",
+   "answer_start": 321.99,
+   "answer_lang": "sv",
+   "answer_text": "Jag har en skuld hos Kronofogden på åttiotvå tusen kronor. Hindrar det mig från att få kontrakt?",
+   "end": 330.53
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 332.03,
+   "orig_lang": "sv",
+   "orig_text": "Nej, kommunen står som hyresgäst i början och hyr ut till dig i andra hand. Efter tolv till arton månader utan allvarliga problem kan kontraktet skrivas över på dig som förstahandskontrakt.",
+   "answer_start": 357.07,
+   "answer_lang": "en",
+   "answer_text": "No, at first the municipality is the tenant and sublets to you. If there are no serious problems for twelve to eighteen months, the contract can be transferred into your name as a first-hand contract.",
+   "end": 370.56
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 372.06,
+   "orig_lang": "en",
+   "orig_text": "This means everything to me. My son is fourteen, he wants to visit me but has never been able to.",
+   "answer_start": 385.99,
+   "answer_lang": "sv",
+   "answer_text": "Det skulle betyda allt. Jag har en son som är fjorton, han vill hälsa på mig men har aldrig kunnat.",
+   "end": 394.27
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 395.77,
+   "orig_lang": "sv",
+   "orig_text": "Teamet består av en socialsekreterare, en sjuksköterska och en boendestödjare. Vi gör en genomförandeplan tillsammans med dina egna mål, till exempel kontakt med beroendevården.",
+   "answer_start": 420.97,
+   "answer_lang": "en",
+   "answer_text": "The team consists of a social worker, a nurse and a housing support worker. We'll draw up an implementation plan together with you, including your own goals, such as contact with addiction treatment.",
+   "end": 434.67
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 436.17,
+   "orig_lang": "en",
+   "orig_text": "If I accept, when can I move in? I don't want to wait another year.",
+   "answer_start": 447.57,
+   "answer_lang": "sv",
+   "answer_text": "När kan jag flytta in om jag tackar ja? Jag vill inte vänta ett år till.",
+   "end": 454.29
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 455.79,
+   "orig_lang": "sv",
+   "orig_text": "Just nu finns en ledig etta på Araby som blir inflyttningsklar den första februari. Vi behöver ditt samtycke i dag för att reservera den, och sedan gör vi ett hembesök tillsammans nästa vecka.",
+   "answer_start": 480.8,
+   "answer_lang": "en",
+   "answer_text": "There's currently a vacant one-room flat in Araby, available from 1 February. We need your consent today to reserve it, and next week we'll go and view it together.",
+   "end": 492.56
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 494.06,
+   "orig_lang": "en",
+   "orig_text": "Yes, I accept. This time I'll really make an effort to get my life in order.",
+   "answer_start": 506.02,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag tackar ja. Jag ska verkligen försöka sköta det här den här gången.",
+   "end": 512.73
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 514.23,
+   "orig_lang": "sv",
+   "orig_text": "Bra. Då skriver vi under samtycket nu, och jag bokar kontraktsskrivning den tjugosjunde januari klockan tretton. Ta med legitimation och det senaste beslutet om aktivitetsersättning.",
+   "answer_start": 541.34,
+   "answer_lang": "en",
+   "answer_text": "Good. Then we'll sign the consent form now, and I'll book the contract signing for 27 January at one o'clock. Bring ID and your latest activity compensation decision.",
+   "end": 554.18
+  }
+ ],
+ "duration": 556.45
+}

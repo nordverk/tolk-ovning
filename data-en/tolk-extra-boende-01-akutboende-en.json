@@ -1,0 +1,299 @@
+{
+ "title": "住房01 紧急住宿申请",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen. Du har ansökt om akutboende hos oss på stöd- och utredningsenheten. Kan du berätta var du sov i natt och varför du inte kan bo kvar där?",
+   "en": "Welcome. You've applied to our support and investigation unit for emergency housing. Can you tell me where you slept last night, and why you can't stay there?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag sov hos en bekant på soffan, men han sa att jag måste flytta ut i dag. Jag har ingenstans att ta vägen, jag är helt slut.",
+   "en": "I slept on an acquaintance's sofa, but he said I have to move out today. I have nowhere to go, I'm falling apart."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag förstår. För att bevilja akutboende behöver vi göra en utredning enligt socialtjänstlagen och bedöma om du själv kan ordna tak över huvudet. Har du några inkomster eller besparingar?",
+   "en": "I understand. To grant emergency housing we need to carry out an investigation under the Social Services Act and assess whether you can arrange housing yourself. Do you have any income or savings?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag fick försörjningsstöd förra månaden, fyra tusen trehundra kronor, men allt gick till skulder. På kontot har jag bara tvåhundra kronor kvar.",
+   "en": "I received 4,300 kronor in income support last month, but it all went on debts. I have 200 kronor left in my account."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då beviljar vi dig en plats på härbärget i första hand i sju nätter, från i kväll den tredje januari till den tionde januari. Inskrivningen sker mellan klockan sexton och nitton.",
+   "en": "Then we'll first grant you seven nights at the shelter, from tonight, 3 January, to 10 January. Check-in is between four and seven in the afternoon."
+  },
+  {
+   "speaker": "client",
+   "sv": "Sju nätter bara? Vad händer sedan? Jag har en sexårig dotter som bor hos sin mamma, och jag vill inte att hon ska se mig så här.",
+   "en": "Only seven nights? What happens after that? I have a six-year-old daughter who lives with her mother, I don't want her to see me like this."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Beslutet kan förlängas efter ny bedömning, men du måste själv vara aktiv: söka bostad, stå i bostadskö och komma på uppföljningsmötena. Vi bokar ett nytt möte den nionde januari klockan tio.",
+   "en": "It can be extended after a reassessment, but you must be active yourself: look for housing, register in the housing queue, attend follow-up meetings. We'll book another meeting on 9 January at ten in the morning."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej. Vad gäller på härbärget? Får jag ha mina saker där? Jag har en väska med kläder och mina mediciner.",
+   "en": "Okay. What are the rules at the shelter? Can I keep my things there? I have a bag of clothes and my medicine."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du får ett låsbart skåp för värdesaker. Alkohol och droger är förbjudna, och vid våld eller hot blir du utskriven direkt. Frukost och kvällsmat ingår, och det finns dusch och tvättmaskin.",
+   "en": "You'll get a lockable locker for valuables. Alcohol and drugs are prohibited, and violence or threats lead to immediate expulsion. Breakfast and dinner are included, and there are showers and a washing machine."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag dricker inte längre, jag har varit nykter i tre månader. Men jag tar sömntabletter, är det okej?",
+   "en": "I don't drink any more, I've been sober for three months. But I take sleeping tablets, is that okay?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Receptbelagda mediciner är tillåtna om du visar upp receptet vid inskrivningen. Personalen kan förvara dem i medicinskåpet om du önskar.",
+   "en": "Prescribed medicine is fine, just show the prescription at check-in. If you'd like, the staff can keep the medicine in the medicine cabinet."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Men om jag inte får förlängt, vart ska jag då? Jag är rädd att hamna på gatan igen i kylan.",
+   "en": "Thank you. But if I'm not granted an extension, where do I go? I'm afraid of ending up on the street in the cold again."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Om vi avslår en förlängning får du ett skriftligt beslut med motivering, och du kan överklaga till förvaltningsrätten inom tre veckor. Socialjouren kan också nås på kvällar och helger vid akuta situationer.",
+   "en": "If we refuse an extension, you'll receive a written decision with reasons, and you can appeal to the administrative court within three weeks. In emergencies in the evenings and at weekends you can also contact the social services on-call service."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan ni hjälpa mig att ringa dit i kväll så att platsen inte försvinner? Min telefon är nästan död.",
+   "en": "Could you call them for me tonight, so the bed doesn't go to someone else? My phone is about to die."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, jag ringer härbärget nu och reserverar platsen i ditt namn. Du får också en bussbiljett och en matkupong på hundrafemtio kronor för i dag.",
+   "en": "Yes, I'll call the shelter now and reserve a bed in your name. You'll also get a bus ticket and a meal voucher for 150 kronor for today."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack så mycket. Jag ska komma på mötet den nionde, det lovar jag. Jag vill verkligen få ordning på livet igen.",
+   "en": "Thank you so much. I promise to come to the meeting on 9 January. I really want to get my life back on track."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det låter bra. Ta med legitimation och kontoutdrag till mötet, så går vi igenom din boendeplan tillsammans. Ta hand om dig nu.",
+   "en": "Good. Bring ID and bank statements to the meeting, and we'll go through your housing plan together. Take care now."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen. Du har ansökt om akutboende hos oss på stöd- och utredningsenheten. Kan du berätta var du sov i natt och varför du inte kan bo kvar där?",
+   "answer_start": 23.26,
+   "answer_lang": "en",
+   "answer_text": "Welcome. You've applied to our support and investigation unit for emergency housing. Can you tell me where you slept last night, and why you can't stay there?",
+   "end": 34.49
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 35.99,
+   "orig_lang": "en",
+   "orig_text": "I slept on an acquaintance's sofa, but he said I have to move out today. I have nowhere to go, I'm falling apart.",
+   "answer_start": 52.17,
+   "answer_lang": "sv",
+   "answer_text": "Jag sov hos en bekant på soffan, men han sa att jag måste flytta ut i dag. Jag har ingenstans att ta vägen, jag är helt slut.",
+   "end": 61.97
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 63.47,
+   "orig_lang": "sv",
+   "orig_text": "Jag förstår. För att bevilja akutboende behöver vi göra en utredning enligt socialtjänstlagen och bedöma om du själv kan ordna tak över huvudet. Har du några inkomster eller besparingar?",
+   "answer_start": 90.43,
+   "answer_lang": "en",
+   "answer_text": "I understand. To grant emergency housing we need to carry out an investigation under the Social Services Act and assess whether you can arrange housing yourself. Do you have any income or savings?",
+   "end": 103.97
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 105.47,
+   "orig_lang": "en",
+   "orig_text": "I received 4,300 kronor in income support last month, but it all went on debts. I have 200 kronor left in my account.",
+   "answer_start": 124.5,
+   "answer_lang": "sv",
+   "answer_text": "Jag fick försörjningsstöd förra månaden, fyra tusen trehundra kronor, men allt gick till skulder. På kontot har jag bara tvåhundra kronor kvar.",
+   "end": 135.88
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 137.38,
+   "orig_lang": "sv",
+   "orig_text": "Då beviljar vi dig en plats på härbärget i första hand i sju nätter, från i kväll den tredje januari till den tionde januari. Inskrivningen sker mellan klockan sexton och nitton.",
+   "answer_start": 161.03,
+   "answer_lang": "en",
+   "answer_text": "Then we'll first grant you seven nights at the shelter, from tonight, 3 January, to 10 January. Check-in is between four and seven in the afternoon.",
+   "end": 172.23
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 173.73,
+   "orig_lang": "en",
+   "orig_text": "Only seven nights? What happens after that? I have a six-year-old daughter who lives with her mother, I don't want her to see me like this.",
+   "answer_start": 192.67,
+   "answer_lang": "sv",
+   "answer_text": "Sju nätter bara? Vad händer sedan? Jag har en sexårig dotter som bor hos sin mamma, och jag vill inte att hon ska se mig så här.",
+   "end": 203.5
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 205.0,
+   "orig_lang": "sv",
+   "orig_text": "Beslutet kan förlängas efter ny bedömning, men du måste själv vara aktiv: söka bostad, stå i bostadskö och komma på uppföljningsmötena. Vi bokar ett nytt möte den nionde januari klockan tio.",
+   "answer_start": 231.87,
+   "answer_lang": "en",
+   "answer_text": "It can be extended after a reassessment, but you must be active yourself: look for housing, register in the housing queue, attend follow-up meetings. We'll book another meeting on 9 January at ten in the morning.",
+   "end": 246.66
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 248.16,
+   "orig_lang": "en",
+   "orig_text": "Okay. What are the rules at the shelter? Can I keep my things there? I have a bag of clothes and my medicine.",
+   "answer_start": 265.88,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Vad gäller på härbärget? Får jag ha mina saker där? Jag har en väska med kläder och mina mediciner.",
+   "end": 276.97
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 278.47,
+   "orig_lang": "sv",
+   "orig_text": "Du får ett låsbart skåp för värdesaker. Alkohol och droger är förbjudna, och vid våld eller hot blir du utskriven direkt. Frukost och kvällsmat ingår, och det finns dusch och tvättmaskin.",
+   "answer_start": 306.94,
+   "answer_lang": "en",
+   "answer_text": "You'll get a lockable locker for valuables. Alcohol and drugs are prohibited, and violence or threats lead to immediate expulsion. Breakfast and dinner are included, and there are showers and a washing machine.",
+   "end": 321.15
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 322.65,
+   "orig_lang": "en",
+   "orig_text": "I don't drink any more, I've been sober for three months. But I take sleeping tablets, is that okay?",
+   "answer_start": 336.58,
+   "answer_lang": "sv",
+   "answer_text": "Jag dricker inte längre, jag har varit nykter i tre månader. Men jag tar sömntabletter, är det okej?",
+   "end": 344.96
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 346.46,
+   "orig_lang": "sv",
+   "orig_text": "Receptbelagda mediciner är tillåtna om du visar upp receptet vid inskrivningen. Personalen kan förvara dem i medicinskåpet om du önskar.",
+   "answer_start": 367.2,
+   "answer_lang": "en",
+   "answer_text": "Prescribed medicine is fine, just show the prescription at check-in. If you'd like, the staff can keep the medicine in the medicine cabinet.",
+   "end": 376.78
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 378.28,
+   "orig_lang": "en",
+   "orig_text": "Thank you. But if I'm not granted an extension, where do I go? I'm afraid of ending up on the street in the cold again.",
+   "answer_start": 395.63,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Men om jag inte får förlängt, vart ska jag då? Jag är rädd att hamna på gatan igen i kylan.",
+   "end": 404.68
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 406.18,
+   "orig_lang": "sv",
+   "orig_text": "Om vi avslår en förlängning får du ett skriftligt beslut med motivering, och du kan överklaga till förvaltningsrätten inom tre veckor. Socialjouren kan också nås på kvällar och helger vid akuta situationer.",
+   "answer_start": 432.87,
+   "answer_lang": "en",
+   "answer_text": "If we refuse an extension, you'll receive a written decision with reasons, and you can appeal to the administrative court within three weeks. In emergencies in the evenings and at weekends you can also contact the social services on-call service.",
+   "end": 448.09
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 449.59,
+   "orig_lang": "en",
+   "orig_text": "Could you call them for me tonight, so the bed doesn't go to someone else? My phone is about to die.",
+   "answer_start": 463.14,
+   "answer_lang": "sv",
+   "answer_text": "Kan ni hjälpa mig att ringa dit i kväll så att platsen inte försvinner? Min telefon är nästan död.",
+   "end": 471.26
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 472.76,
+   "orig_lang": "sv",
+   "orig_text": "Ja, jag ringer härbärget nu och reserverar platsen i ditt namn. Du får också en bussbiljett och en matkupong på hundrafemtio kronor för i dag.",
+   "answer_start": 493.24,
+   "answer_lang": "en",
+   "answer_text": "Yes, I'll call the shelter now and reserve a bed in your name. You'll also get a bus ticket and a meal voucher for 150 kronor for today.",
+   "end": 503.36
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 504.86,
+   "orig_lang": "en",
+   "orig_text": "Thank you so much. I promise to come to the meeting on 9 January. I really want to get my life back on track.",
+   "answer_start": 522.07,
+   "answer_lang": "sv",
+   "answer_text": "Tack så mycket. Jag ska komma på mötet den nionde, det lovar jag. Jag vill verkligen få ordning på livet igen.",
+   "end": 531.89
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 533.39,
+   "orig_lang": "sv",
+   "orig_text": "Det låter bra. Ta med legitimation och kontoutdrag till mötet, så går vi igenom din boendeplan tillsammans. Ta hand om dig nu.",
+   "answer_start": 555.07,
+   "answer_lang": "en",
+   "answer_text": "Good. Bring ID and bank statements to the meeting, and we'll go through your housing plan together. Take care now.",
+   "end": 563.88
+  }
+ ],
+ "duration": 566.14
+}

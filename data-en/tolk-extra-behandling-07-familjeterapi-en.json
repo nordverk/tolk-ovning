@@ -1,0 +1,316 @@
+{
+ "title": "家庭治疗会面 (Familjeterapi)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkomna till familjeterapin. Syftet är att förbättra kommunikationen och förstå hur beroendet har påverkat hela familjen.",
+   "en": "Welcome to family therapy. The aim is to improve communication and understand how the addiction has affected the whole family."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min fru är arg hela tiden och barnen pratar knappt med mig. Jag vet inte var jag ska börja.",
+   "en": "My wife is angry all the time, and the children hardly talk to me. I don't know where to start."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi börjar med att alla får berätta sin upplevelse utan att bli avbrutna. Terapeuten ser till att samtalet känns tryggt för alla.",
+   "en": "We'll start by letting everyone describe how they feel, without being interrupted. The therapist makes sure the conversation feels safe for everyone."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har lovat så många gånger att sluta, och brutit löftena. Varför skulle de tro mig nu?",
+   "en": "I've promised to stop drinking so many times and broken every promise. Why should they believe me now?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tillit byggs genom handlingar över tid, inte löften. Familjeterapin hjälper er att sätta gränser och hitta nya mönster i vardagen.",
+   "en": "Trust is built through actions over time, not promises. Family therapy helps you set boundaries and find new ways of being together in everyday life."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min son är femton och har börjat skolka. Jag är rädd att han hamnar snett som jag.",
+   "en": "My son is fifteen and has started skipping school. I'm afraid he'll go off the rails like me."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Barn till föräldrar med beroende löper högre risk, men stöd i tid gör stor skillnad. Skolan och socialtjänsten kan samverka kring honom.",
+   "en": "Children of addicts are at higher risk, but support in time can make a big difference. The school and social services can work together around him."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ska barnen vara med på samtalen? Jag vill inte att de ska höra allt det värsta.",
+   "en": "Will the children take part in the sessions? I don't want them to hear the worst things."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi anpassar efter ålder. De första tre träffarna är bara för er vuxna, sedan bjuder vi in barnen till delar som passar dem.",
+   "en": "We adapt it to their age. The first three sessions are just you adults, then we invite the children to parts that are suitable for them."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min fru säger att hon har varit medberoende, att hon har täckt upp för mig i åratal.",
+   "en": "My wife says she's been a co-dependent, covering up for me for years."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Medberoende är vanligt och inget att skämmas för. Anhörigstöd finns även separat, till exempel gruppträffar varannan tisdag kväll.",
+   "en": "Co-dependency is common and nothing to be ashamed of. There's also separate support for relatives, like a group every other Tuesday evening."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi bråkar mest om pengar. Jag har dolt skulder och hon hittade breven från inkasso.",
+   "en": "We mostly argue about money. I hid the debts, and she found letters from the debt collection company."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ekonomi tar vi upp i ett eget samtal med budgetrådgivare. I terapin fokuserar vi på känslor, ansvar och hur ni talar med varandra.",
+   "en": "We'll deal with finances in separate sessions with a budget counsellor. In therapy we focus on feelings, responsibility and how you communicate."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur ofta träffas vi? Vi jobbar båda och barnen har aktiviteter på kvällarna.",
+   "en": "How often do we meet? We both work, and the children have activities in the evenings."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Varannan vecka, nittio minuter, torsdagar klockan sexton trettio. Sammanlagt åtta träffar, med utvärdering efter fyra.",
+   "en": "Every two weeks, ninety minutes each time, Thursdays at half past four. Eight sessions in total, with a review after four."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är villig att göra jobbet. Jag vill vara en pappa de kan lita på igen.",
+   "en": "I'm willing to make an effort. I want to be a dad they can trust again."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är en bra utgångspunkt. Hemuppgiften till nästa gång är att ni äter middag tillsammans tre kvällar utan telefoner.",
+   "en": "That's a good starting point. The homework for next time is to eat three dinners together without phones."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tre kvällar... det ska vi klara. Tack för i dag.",
+   "en": "Three dinners... we can do that. Thank you for today's conversation."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkomna till familjeterapin. Syftet är att förbättra kommunikationen och förstå hur beroendet har påverkat hela familjen.",
+   "answer_start": 19.24,
+   "answer_lang": "en",
+   "answer_text": "Welcome to family therapy. The aim is to improve communication and understand how the addiction has affected the whole family.",
+   "end": 28.26
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 29.76,
+   "orig_lang": "en",
+   "orig_text": "My wife is angry all the time, and the children hardly talk to me. I don't know where to start.",
+   "answer_start": 43.41,
+   "answer_lang": "sv",
+   "answer_text": "Min fru är arg hela tiden och barnen pratar knappt med mig. Jag vet inte var jag ska börja.",
+   "end": 51.19
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 52.69,
+   "orig_lang": "sv",
+   "orig_text": "Vi börjar med att alla får berätta sin upplevelse utan att bli avbrutna. Terapeuten ser till att samtalet känns tryggt för alla.",
+   "answer_start": 71.09,
+   "answer_lang": "en",
+   "answer_text": "We'll start by letting everyone describe how they feel, without being interrupted. The therapist makes sure the conversation feels safe for everyone.",
+   "end": 81.15
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 82.65,
+   "orig_lang": "en",
+   "orig_text": "I've promised to stop drinking so many times and broken every promise. Why should they believe me now?",
+   "answer_start": 96.77,
+   "answer_lang": "sv",
+   "answer_text": "Jag har lovat så många gånger att sluta, och brutit löftena. Varför skulle de tro mig nu?",
+   "end": 104.67
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 106.17,
+   "orig_lang": "sv",
+   "orig_text": "Tillit byggs genom handlingar över tid, inte löften. Familjeterapin hjälper er att sätta gränser och hitta nya mönster i vardagen.",
+   "answer_start": 126.63,
+   "answer_lang": "en",
+   "answer_text": "Trust is built through actions over time, not promises. Family therapy helps you set boundaries and find new ways of being together in everyday life.",
+   "end": 137.48
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 138.98,
+   "orig_lang": "en",
+   "orig_text": "My son is fifteen and has started skipping school. I'm afraid he'll go off the rails like me.",
+   "answer_start": 152.82,
+   "answer_lang": "sv",
+   "answer_text": "Min son är femton och har börjat skolka. Jag är rädd att han hamnar snett som jag.",
+   "end": 159.98
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 161.48,
+   "orig_lang": "sv",
+   "orig_text": "Barn till föräldrar med beroende löper högre risk, men stöd i tid gör stor skillnad. Skolan och socialtjänsten kan samverka kring honom.",
+   "answer_start": 182.17,
+   "answer_lang": "en",
+   "answer_text": "Children of addicts are at higher risk, but support in time can make a big difference. The school and social services can work together around him.",
+   "end": 192.23
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 193.73,
+   "orig_lang": "en",
+   "orig_text": "Will the children take part in the sessions? I don't want them to hear the worst things.",
+   "answer_start": 205.74,
+   "answer_lang": "sv",
+   "answer_text": "Ska barnen vara med på samtalen? Jag vill inte att de ska höra allt det värsta.",
+   "end": 212.73
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 214.23,
+   "orig_lang": "sv",
+   "orig_text": "Vi anpassar efter ålder. De första tre träffarna är bara för er vuxna, sedan bjuder vi in barnen till delar som passar dem.",
+   "answer_start": 232.44,
+   "answer_lang": "en",
+   "answer_text": "We adapt it to their age. The first three sessions are just you adults, then we invite the children to parts that are suitable for them.",
+   "end": 241.49
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 242.99,
+   "orig_lang": "en",
+   "orig_text": "My wife says she's been a co-dependent, covering up for me for years.",
+   "answer_start": 252.61,
+   "answer_lang": "sv",
+   "answer_text": "Min fru säger att hon har varit medberoende, att hon har täckt upp för mig i åratal.",
+   "end": 258.79
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 260.29,
+   "orig_lang": "sv",
+   "orig_text": "Medberoende är vanligt och inget att skämmas för. Anhörigstöd finns även separat, till exempel gruppträffar varannan tisdag kväll.",
+   "answer_start": 280.15,
+   "answer_lang": "en",
+   "answer_text": "Co-dependency is common and nothing to be ashamed of. There's also separate support for relatives, like a group every other Tuesday evening.",
+   "end": 289.73
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 291.23,
+   "orig_lang": "en",
+   "orig_text": "We mostly argue about money. I hid the debts, and she found letters from the debt collection company.",
+   "answer_start": 304.83,
+   "answer_lang": "sv",
+   "answer_text": "Vi bråkar mest om pengar. Jag har dolt skulder och hon hittade breven från inkasso.",
+   "end": 312.71
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 314.21,
+   "orig_lang": "sv",
+   "orig_text": "Ekonomi tar vi upp i ett eget samtal med budgetrådgivare. I terapin fokuserar vi på känslor, ansvar och hur ni talar med varandra.",
+   "answer_start": 334.24,
+   "answer_lang": "en",
+   "answer_text": "We'll deal with finances in separate sessions with a budget counsellor. In therapy we focus on feelings, responsibility and how you communicate.",
+   "end": 344.49
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 345.99,
+   "orig_lang": "en",
+   "orig_text": "How often do we meet? We both work, and the children have activities in the evenings.",
+   "answer_start": 358.61,
+   "answer_lang": "sv",
+   "answer_text": "Hur ofta träffas vi? Vi jobbar båda och barnen har aktiviteter på kvällarna.",
+   "end": 366.05
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 367.55,
+   "orig_lang": "sv",
+   "orig_text": "Varannan vecka, nittio minuter, torsdagar klockan sexton trettio. Sammanlagt åtta träffar, med utvärdering efter fyra.",
+   "answer_start": 386.9,
+   "answer_lang": "en",
+   "answer_text": "Every two weeks, ninety minutes each time, Thursdays at half past four. Eight sessions in total, with a review after four.",
+   "end": 396.38
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 397.88,
+   "orig_lang": "en",
+   "orig_text": "I'm willing to make an effort. I want to be a dad they can trust again.",
+   "answer_start": 408.25,
+   "answer_lang": "sv",
+   "answer_text": "Jag är villig att göra jobbet. Jag vill vara en pappa de kan lita på igen.",
+   "end": 414.92
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 416.42,
+   "orig_lang": "sv",
+   "orig_text": "Det är en bra utgångspunkt. Hemuppgiften till nästa gång är att ni äter middag tillsammans tre kvällar utan telefoner.",
+   "answer_start": 434.23,
+   "answer_lang": "en",
+   "answer_text": "That's a good starting point. The homework for next time is to eat three dinners together without phones.",
+   "end": 441.69
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 443.19,
+   "orig_lang": "en",
+   "orig_text": "Three dinners... we can do that. Thank you for today's conversation.",
+   "answer_start": 454.36,
+   "answer_lang": "sv",
+   "answer_text": "Tre kvällar... det ska vi klara. Tack för i dag.",
+   "end": 460.01
+  }
+ ],
+ "duration": 462.33
+}

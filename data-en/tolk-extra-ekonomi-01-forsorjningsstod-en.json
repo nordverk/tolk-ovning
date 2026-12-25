@@ -1,0 +1,299 @@
+{
+ "title": "生活救济金申请 försörjningsstöd",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till ekonomiskt bistånd. Du har ansökt om försörjningsstöd för januari. Vi går igenom riksnormen, dina inkomster och vilka underlag som saknas.",
+   "en": "Welcome to the financial assistance department. You've applied for income support for January. We'll check the national basic standard, your income, and what documents are missing."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack... jag är lite nervös. Jag fick slut på a-kassan i november, och hyran är sju tusen åttahundra kronor. Jag klarar det inte längre.",
+   "en": "Thank you... I'm a bit nervous. My unemployment benefit ran out in November, and the rent is seven thousand eight hundred kronor. I really can't manage any more."
+  },
+  {
+   "speaker": "soc",
+   "sv": "För en ensamstående vuxen är riksnormen fyra tusen trehundra tio kronor per månad, plus skälig hyra och hemförsäkring. Vi räknar först av alla inkomster.",
+   "en": "The national basic standard for a single adult is four thousand three hundred and ten kronor a month, plus reasonable rent and home insurance. We first deduct all income."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag fick två tusen kronor av min syster till mat. Räknas det också? Det var bara ett lån, jag ska betala tillbaka.",
+   "en": "My sister gave me two thousand kronor for food. Does that count as income? It's just a loan, I have to pay it back."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, insättningar på kontot räknas som inkomst om du inte kan visa att det är ett lån med återbetalningsskyldighet. Ta med kontoutdrag för tre månader.",
+   "en": "Yes, money paid into your account counts as income unless you can prove it's a loan that must be repaid. Please bring bank statements for the last three months."
+  },
+  {
+   "speaker": "client",
+   "sv": "Men jag har också en skuld hos Kronofogden, nästan fyrtio tusen. Tar de pengarna direkt om jag får bistånd?",
+   "en": "But I also have debts of almost forty thousand kronor with the enforcement authority. If I get income support, will they take the money directly?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Försörjningsstöd är normalt skyddat från utmätning, eftersom det ska täcka levnadsomkostnader. Däremot måste du stå till arbetsmarknadens förfogande.",
+   "en": "Income support is normally protected from enforcement, because it's meant to cover basic living costs. However, you must be available for work at all times."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag söker jobb varje vecka på Arbetsförmedlingen, men... jag har bara fått praktik på ett lager, utan lön.",
+   "en": "I look for work at the employment service every week, but... I only got a warehouse placement, without pay."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Praktiken räknas som aktivitet i din planering. Du ska redovisa sökta jobb, aktivitetsrapport och närvaro senast den tjugofemte varje månad.",
+   "en": "The placement counts as an activity in your plan. You must submit your job search record, activity report and attendance certificate by the twenty-fifth of each month."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag missar en dag för att jag är sjuk, får jag avslag då? Det hände förra månaden, jag hade feber.",
+   "en": "If I'm absent one day because of illness, will I be refused? It happened last month, I had a fever."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då behövs läkarintyg eller sjukintyg från första dagen. Utan giltig frånvaro kan vi göra en nedsättning av normen eller avslå ansökan.",
+   "en": "Then you need a doctor's certificate or sick note from the first day. Without a valid reason for absence, we may reduce the standard amount or refuse the application."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag förstår. Kan ni betala hyran direkt till hyresvärden? Jag är rädd att jag använder pengarna fel när jag är stressad.",
+   "en": "I understand. Can you pay the rent directly to the landlord? I'm afraid of spending the money wrongly when I'm under pressure."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, vi kan betala hyra och el direkt till leverantören. Det kallas att biståndet utbetalas till tredje part, och det minskar risken för hyresskuld.",
+   "en": "Yes, we can pay the rent and electricity bill directly to the suppliers. It's called payment of assistance to a third party, and it reduces the risk of rent arrears."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, det känns tryggare. När får jag beslutet? Maten räcker bara till på fredag.",
+   "en": "Thank you, that feels safer. When will I get the decision? I only have food until Friday."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Om underlagen är kompletta fattar vi beslut inom tio arbetsdagar. Vid akut nöd kan du ansöka om matpengar för en kortare period.",
+   "en": "If the documents are complete, we'll decide within ten working days. If the situation is urgent, you can apply for short-term food assistance."
+  },
+  {
+   "speaker": "client",
+   "sv": "Då lämnar jag allt i dag. Hyreskontrakt, elräkning och kontoutdrag... jag hoppas jag inte glömt något.",
+   "en": "Then I'll submit everything today. Tenancy contract, electricity bill and bank statements... I hope I haven't forgotten anything."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi kontrollerar tillsammans. Du får en skriftlig kompletteringslista, och beslutet kan överklagas till förvaltningsrätten inom tre veckor.",
+   "en": "We'll check together. You'll receive a written list of supplementary documents, and the decision can be appealed to the administrative court within three weeks."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till ekonomiskt bistånd. Du har ansökt om försörjningsstöd för januari. Vi går igenom riksnormen, dina inkomster och vilka underlag som saknas.",
+   "answer_start": 25.13,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the financial assistance department. You've applied for income support for January. We'll check the national basic standard, your income, and what documents are missing.",
+   "end": 37.73
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 39.23,
+   "orig_lang": "en",
+   "orig_text": "Thank you... I'm a bit nervous. My unemployment benefit ran out in November, and the rent is seven thousand eight hundred kronor. I really can't manage any more.",
+   "answer_start": 63.03,
+   "answer_lang": "sv",
+   "answer_text": "Tack... jag är lite nervös. Jag fick slut på a-kassan i november, och hyran är sju tusen åttahundra kronor. Jag klarar det inte längre.",
+   "end": 75.43
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 76.93,
+   "orig_lang": "sv",
+   "orig_text": "För en ensamstående vuxen är riksnormen fyra tusen trehundra tio kronor per månad, plus skälig hyra och hemförsäkring. Vi räknar först av alla inkomster.",
+   "answer_start": 99.54,
+   "answer_lang": "en",
+   "answer_text": "The national basic standard for a single adult is four thousand three hundred and ten kronor a month, plus reasonable rent and home insurance. We first deduct all income.",
+   "end": 111.57
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 113.07,
+   "orig_lang": "en",
+   "orig_text": "My sister gave me two thousand kronor for food. Does that count as income? It's just a loan, I have to pay it back.",
+   "answer_start": 130.88,
+   "answer_lang": "sv",
+   "answer_text": "Jag fick två tusen kronor av min syster till mat. Räknas det också? Det var bara ett lån, jag ska betala tillbaka.",
+   "end": 141.69
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 143.19,
+   "orig_lang": "sv",
+   "orig_text": "Ja, insättningar på kontot räknas som inkomst om du inte kan visa att det är ett lån med återbetalningsskyldighet. Ta med kontoutdrag för tre månader.",
+   "answer_start": 165.25,
+   "answer_lang": "en",
+   "answer_text": "Yes, money paid into your account counts as income unless you can prove it's a loan that must be repaid. Please bring bank statements for the last three months.",
+   "end": 175.88
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 177.38,
+   "orig_lang": "en",
+   "orig_text": "But I also have debts of almost forty thousand kronor with the enforcement authority. If I get income support, will they take the money directly?",
+   "answer_start": 195.38,
+   "answer_lang": "sv",
+   "answer_text": "Men jag har också en skuld hos Kronofogden, nästan fyrtio tusen. Tar de pengarna direkt om jag får bistånd?",
+   "end": 204.33
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 205.83,
+   "orig_lang": "sv",
+   "orig_text": "Försörjningsstöd är normalt skyddat från utmätning, eftersom det ska täcka levnadsomkostnader. Däremot måste du stå till arbetsmarknadens förfogande.",
+   "answer_start": 227.43,
+   "answer_lang": "en",
+   "answer_text": "Income support is normally protected from enforcement, because it's meant to cover basic living costs. However, you must be available for work at all times.",
+   "end": 238.44
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 239.94,
+   "orig_lang": "en",
+   "orig_text": "I look for work at the employment service every week, but... I only got a warehouse placement, without pay.",
+   "answer_start": 254.48,
+   "answer_lang": "sv",
+   "answer_text": "Jag söker jobb varje vecka på Arbetsförmedlingen, men... jag har bara fått praktik på ett lager, utan lön.",
+   "end": 261.94
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 263.44,
+   "orig_lang": "sv",
+   "orig_text": "Praktiken räknas som aktivitet i din planering. Du ska redovisa sökta jobb, aktivitetsrapport och närvaro senast den tjugofemte varje månad.",
+   "answer_start": 284.9,
+   "answer_lang": "en",
+   "answer_text": "The placement counts as an activity in your plan. You must submit your job search record, activity report and attendance certificate by the twenty-fifth of each month.",
+   "end": 296.04
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 297.54,
+   "orig_lang": "en",
+   "orig_text": "If I'm absent one day because of illness, will I be refused? It happened last month, I had a fever.",
+   "answer_start": 311.84,
+   "answer_lang": "sv",
+   "answer_text": "Om jag missar en dag för att jag är sjuk, får jag avslag då? Det hände förra månaden, jag hade feber.",
+   "end": 320.04
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 321.54,
+   "orig_lang": "sv",
+   "orig_text": "Då behövs läkarintyg eller sjukintyg från första dagen. Utan giltig frånvaro kan vi göra en nedsättning av normen eller avslå ansökan.",
+   "answer_start": 342.0,
+   "answer_lang": "en",
+   "answer_text": "Then you need a doctor's certificate or sick note from the first day. Without a valid reason for absence, we may reduce the standard amount or refuse the application.",
+   "end": 353.14
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 354.64,
+   "orig_lang": "en",
+   "orig_text": "I understand. Can you pay the rent directly to the landlord? I'm afraid of spending the money wrongly when I'm under pressure.",
+   "answer_start": 372.27,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår. Kan ni betala hyran direkt till hyresvärden? Jag är rädd att jag använder pengarna fel när jag är stressad.",
+   "end": 383.0
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 384.5,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vi kan betala hyra och el direkt till leverantören. Det kallas att biståndet utbetalas till tredje part, och det minskar risken för hyresskuld.",
+   "answer_start": 406.23,
+   "answer_lang": "en",
+   "answer_text": "Yes, we can pay the rent and electricity bill directly to the suppliers. It's called payment of assistance to a third party, and it reduces the risk of rent arrears.",
+   "end": 417.73
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 419.23,
+   "orig_lang": "en",
+   "orig_text": "Thank you, that feels safer. When will I get the decision? I only have food until Friday.",
+   "answer_start": 434.28,
+   "answer_lang": "sv",
+   "answer_text": "Tack, det känns tryggare. När får jag beslutet? Maten räcker bara till på fredag.",
+   "end": 443.24
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 444.74,
+   "orig_lang": "sv",
+   "orig_text": "Om underlagen är kompletta fattar vi beslut inom tio arbetsdagar. Vid akut nöd kan du ansöka om matpengar för en kortare period.",
+   "answer_start": 464.82,
+   "answer_lang": "en",
+   "answer_text": "If the documents are complete, we'll decide within ten working days. If the situation is urgent, you can apply for short-term food assistance.",
+   "end": 475.02
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 476.52,
+   "orig_lang": "en",
+   "orig_text": "Then I'll submit everything today. Tenancy contract, electricity bill and bank statements... I hope I haven't forgotten anything.",
+   "answer_start": 495.27,
+   "answer_lang": "sv",
+   "answer_text": "Då lämnar jag allt i dag. Hyreskontrakt, elräkning och kontoutdrag... jag hoppas jag inte glömt något.",
+   "end": 503.79
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 505.29,
+   "orig_lang": "sv",
+   "orig_text": "Vi kontrollerar tillsammans. Du får en skriftlig kompletteringslista, och beslutet kan överklagas till förvaltningsrätten inom tre veckor.",
+   "answer_start": 526.04,
+   "answer_lang": "en",
+   "answer_text": "We'll check together. You'll receive a written list of supplementary documents, and the decision can be appealed to the administrative court within three weeks.",
+   "end": 536.24
+  }
+ ],
+ "duration": 538.51
+}

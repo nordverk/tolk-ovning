@@ -1,0 +1,316 @@
+{
+ "title": "酒精量与戒断症状细问 (alkohol-abstinens)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen. Jag är socialsekreterare på stöd- och utredningsenheten. Syftet i dag är att kartlägga din alkoholkonsumtion och eventuella abstinensbesvär, så att vi kan bedöma om du behöver medicinsk avgiftning.",
+   "en": "Welcome. I'm a social worker at the support and investigation unit. The purpose today is to map your alcohol consumption and possible withdrawal symptoms, to assess whether you need medical detoxification."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack... Jag är lite nervös. Jag dricker varje dag, men jag vet inte om det är så farligt som läkaren sa.",
+   "en": "Thank you... I'm a bit nervous. I drink every day, but I don't know if it's as dangerous as the doctor says."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi tar det steg för steg. Hur många standardglas dricker du en vanlig dag? Ett standardglas motsvarar till exempel trettiotre centiliter starköl eller ett glas vin på femton centiliter.",
+   "en": "We'll take it step by step. How many standard drinks do you usually have in a day? One standard drink is, for example, thirty-three centilitres of strong beer or a fifteen-centilitre glass of wine."
+  },
+  {
+   "speaker": "client",
+   "sv": "På vardagar kanske åtta till tio starköl, fem komma sex procent. På helgen mer, ibland en hel sjuttio centiliters flaska vodka på två dagar.",
+   "en": "On weekdays about eight to ten cans of strong beer, five point six per cent. More at weekends, sometimes a whole seventy-centilitre bottle of vodka over two days."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hur länge har du druckit på den nivån? Och när på dagen tar du första glaset för att må bra, det vi kallar återställare?",
+   "en": "How long have you been drinking at this level? At what time of day do you have your first drink to feel all right, what we call a 'hair of the dog'?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Tre, fyra år ungefär. Första ölen direkt när jag vaknar, vid sex på morgonen. Annars skakar händerna så jag knappt kan hålla kaffekoppen.",
+   "en": "About three or four years. I have my first beer at six in the morning as soon as I wake up. Otherwise my hands shake so much I can't hold a coffee cup."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Darrningar på morgonen är ett typiskt abstinenssymtom. Får du också svettningar, hjärtklappning, ångest eller illamående när du inte dricker på några timmar?",
+   "en": "Morning shakes are a typical withdrawal symptom. If you go a few hours without alcohol, do you also sweat, get palpitations, anxiety or nausea?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Ja, allt det där. Hjärtat rusar, jag svettas igenom tröjan och mår illa. Ibland kräks jag på morgonen innan första ölen.",
+   "en": "Yes, all of that. My heart pounds, sweat soaks my clothes, and I feel sick. Sometimes I vomit before the first beer in the morning."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Har du någonsin haft abstinenskramper, hallucinationer eller delirium tremens, alltså att du sett eller hört saker som inte finns?",
+   "en": "Have you had withdrawal seizures, hallucinations or delirium tremens, that is, seeing or hearing things that aren't there?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Förra sommaren, i juli, försökte jag sluta tvärt. Andra dagen såg jag insekter på väggen och hörde röster. Min syster körde mig till akuten.",
+   "en": "Last summer, in July, I tried to stop suddenly. On the second day I saw insects on the wall and heard voices. My sister drove me to the emergency department."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är viktig information. Tidigare delirium ökar risken vid nästa abstinens, så du ska absolut inte sluta tvärt på egen hand utan medicinsk övervakning.",
+   "en": "That's important information. Previous delirium increases the risk at the next withdrawal, so you must absolutely not stop suddenly on your own without medical supervision."
+  },
+  {
+   "speaker": "client",
+   "sv": "Men jag vill sluta. Jag har försökt trappa ner, men efter två dagar utan sprit kan jag inte sova alls, bara två tre timmar per natt.",
+   "en": "But I want to stop. I've tried cutting down slowly, but after two days without spirits I can't sleep at all, only two or three hours a night."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Sömnstörningar, mardrömmar och starkt alkoholsug är vanliga. På en skala från noll till tio, hur starkt är suget just nu, och när drack du senast?",
+   "en": "Sleep disturbance, nightmares and strong cravings are common. On a scale of zero to ten, how strong is your craving right now? When did you last drink?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Suget är kanske sju. Senaste ölen var i morse klockan sju, två stycken, annars hade jag inte klarat bussen hit.",
+   "en": "The craving is about seven. I last drank at seven this morning, two beers, otherwise I couldn't have taken the bus here."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Dina senaste blodprover visade förhöjt PEth och CDT samt levervärden över referensintervallet, vilket talar för hög konsumtion de senaste veckorna. Har du fått besked om det?",
+   "en": "Your recent blood tests show raised PEth and CDT, and liver values above the reference range, indicating very high consumption in recent weeks. Have you received these results?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Ja, sjuksköterskan ringde i måndags. Hon sa något om levern, men jag förstod inte allt. Jag blev rädd, det var därför jag ringde er.",
+   "en": "Yes, the nurse called on Monday. She said something about the liver, but I didn't understand it all. I got scared, that's why I called you."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag föreslår att vi i dag kontaktar beroendeakuten för bedömning av avgiftning med bensodiazepiner under övervakning, och sedan planerar återfallsförebyggande läkemedel som akamprosat eller naltrexon.",
+   "en": "I suggest we contact the addiction emergency service today to assess detoxification with benzodiazepines under supervision, and then plan relapse-prevention medication such as acamprosate or naltrexone."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej... om det är säkrare så. Men kan ni ringa min syster också? Hon har mitt telefonnummer, jag vill inte att hon ska oroa sig i onödan.",
+   "en": "Okay... if that's safer. But could you call my sister too? She has my phone number, and I don't want her to worry unnecessarily."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen. Jag är socialsekreterare på stöd- och utredningsenheten. Syftet i dag är att kartlägga din alkoholkonsumtion och eventuella abstinensbesvär, så att vi kan bedöma om du behöver medicinsk avgiftning.",
+   "answer_start": 30.28,
+   "answer_lang": "en",
+   "answer_text": "Welcome. I'm a social worker at the support and investigation unit. The purpose today is to map your alcohol consumption and possible withdrawal symptoms, to assess whether you need medical detoxification.",
+   "end": 44.51
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 46.01,
+   "orig_lang": "en",
+   "orig_text": "Thank you... I'm a bit nervous. I drink every day, but I don't know if it's as dangerous as the doctor says.",
+   "answer_start": 62.61,
+   "answer_lang": "sv",
+   "answer_text": "Tack... Jag är lite nervös. Jag dricker varje dag, men jag vet inte om det är så farligt som läkaren sa.",
+   "end": 71.56
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 73.06,
+   "orig_lang": "sv",
+   "orig_text": "Vi tar det steg för steg. Hur många standardglas dricker du en vanlig dag? Ett standardglas motsvarar till exempel trettiotre centiliter starköl eller ett glas vin på femton centiliter.",
+   "answer_start": 100.32,
+   "answer_lang": "en",
+   "answer_text": "We'll take it step by step. How many standard drinks do you usually have in a day? One standard drink is, for example, thirty-three centilitres of strong beer or a fifteen-centilitre glass of wine.",
+   "end": 114.63
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 116.13,
+   "orig_lang": "en",
+   "orig_text": "On weekdays about eight to ten cans of strong beer, five point six per cent. More at weekends, sometimes a whole seventy-centilitre bottle of vodka over two days.",
+   "answer_start": 137.92,
+   "answer_lang": "sv",
+   "answer_text": "På vardagar kanske åtta till tio starköl, fem komma sex procent. På helgen mer, ibland en hel sjuttio centiliters flaska vodka på två dagar.",
+   "end": 150.33
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 151.83,
+   "orig_lang": "sv",
+   "orig_text": "Hur länge har du druckit på den nivån? Och när på dagen tar du första glaset för att må bra, det vi kallar återställare?",
+   "answer_start": 169.4,
+   "answer_lang": "en",
+   "answer_text": "How long have you been drinking at this level? At what time of day do you have your first drink to feel all right, what we call a 'hair of the dog'?",
+   "end": 178.54
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 180.04,
+   "orig_lang": "en",
+   "orig_text": "About three or four years. I have my first beer at six in the morning as soon as I wake up. Otherwise my hands shake so much I can't hold a coffee cup.",
+   "answer_start": 201.5,
+   "answer_lang": "sv",
+   "answer_text": "Tre, fyra år ungefär. Första ölen direkt när jag vaknar, vid sex på morgonen. Annars skakar händerna så jag knappt kan hålla kaffekoppen.",
+   "end": 214.21
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 215.71,
+   "orig_lang": "sv",
+   "orig_text": "Darrningar på morgonen är ett typiskt abstinenssymtom. Får du också svettningar, hjärtklappning, ångest eller illamående när du inte dricker på några timmar?",
+   "answer_start": 237.91,
+   "answer_lang": "en",
+   "answer_text": "Morning shakes are a typical withdrawal symptom. If you go a few hours without alcohol, do you also sweat, get palpitations, anxiety or nausea?",
+   "end": 248.71
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 250.21,
+   "orig_lang": "en",
+   "orig_text": "Yes, all of that. My heart pounds, sweat soaks my clothes, and I feel sick. Sometimes I vomit before the first beer in the morning.",
+   "answer_start": 270.69,
+   "answer_lang": "sv",
+   "answer_text": "Ja, allt det där. Hjärtat rusar, jag svettas igenom tröjan och mår illa. Ibland kräks jag på morgonen innan första ölen.",
+   "end": 282.79
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 284.29,
+   "orig_lang": "sv",
+   "orig_text": "Har du någonsin haft abstinenskramper, hallucinationer eller delirium tremens, alltså att du sett eller hört saker som inte finns?",
+   "answer_start": 301.24,
+   "answer_lang": "en",
+   "answer_text": "Have you had withdrawal seizures, hallucinations or delirium tremens, that is, seeing or hearing things that aren't there?",
+   "end": 309.5
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 311.0,
+   "orig_lang": "en",
+   "orig_text": "Last summer, in July, I tried to stop suddenly. On the second day I saw insects on the wall and heard voices. My sister drove me to the emergency department.",
+   "answer_start": 333.77,
+   "answer_lang": "sv",
+   "answer_text": "Förra sommaren, i juli, försökte jag sluta tvärt. Andra dagen såg jag insekter på väggen och hörde röster. Min syster körde mig till akuten.",
+   "end": 346.65
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 348.15,
+   "orig_lang": "sv",
+   "orig_text": "Det är viktig information. Tidigare delirium ökar risken vid nästa abstinens, så du ska absolut inte sluta tvärt på egen hand utan medicinsk övervakning.",
+   "answer_start": 370.62,
+   "answer_lang": "en",
+   "answer_text": "That's important information. Previous delirium increases the risk at the next withdrawal, so you must absolutely not stop suddenly on your own without medical supervision.",
+   "end": 382.48
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 383.98,
+   "orig_lang": "en",
+   "orig_text": "But I want to stop. I've tried cutting down slowly, but after two days without spirits I can't sleep at all, only two or three hours a night.",
+   "answer_start": 402.82,
+   "answer_lang": "sv",
+   "answer_text": "Men jag vill sluta. Jag har försökt trappa ner, men efter två dagar utan sprit kan jag inte sova alls, bara två tre timmar per natt.",
+   "end": 413.18
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 414.68,
+   "orig_lang": "sv",
+   "orig_text": "Sömnstörningar, mardrömmar och starkt alkoholsug är vanliga. På en skala från noll till tio, hur starkt är suget just nu, och när drack du senast?",
+   "answer_start": 437.01,
+   "answer_lang": "en",
+   "answer_text": "Sleep disturbance, nightmares and strong cravings are common. On a scale of zero to ten, how strong is your craving right now? When did you last drink?",
+   "end": 448.6
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 450.1,
+   "orig_lang": "en",
+   "orig_text": "The craving is about seven. I last drank at seven this morning, two beers, otherwise I couldn't have taken the bus here.",
+   "answer_start": 466.23,
+   "answer_lang": "sv",
+   "answer_text": "Suget är kanske sju. Senaste ölen var i morse klockan sju, två stycken, annars hade jag inte klarat bussen hit.",
+   "end": 475.74
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 477.24,
+   "orig_lang": "sv",
+   "orig_text": "Dina senaste blodprover visade förhöjt PEth och CDT samt levervärden över referensintervallet, vilket talar för hög konsumtion de senaste veckorna. Har du fått besked om det?",
+   "answer_start": 502.38,
+   "answer_lang": "en",
+   "answer_text": "Your recent blood tests show raised PEth and CDT, and liver values above the reference range, indicating very high consumption in recent weeks. Have you received these results?",
+   "end": 515.2
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 516.7,
+   "orig_lang": "en",
+   "orig_text": "Yes, the nurse called on Monday. She said something about the liver, but I didn't understand it all. I got scared, that's why I called you.",
+   "answer_start": 536.62,
+   "answer_lang": "sv",
+   "answer_text": "Ja, sjuksköterskan ringde i måndags. Hon sa något om levern, men jag förstod inte allt. Jag blev rädd, det var därför jag ringde er.",
+   "end": 548.69
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 550.19,
+   "orig_lang": "sv",
+   "orig_text": "Jag föreslår att vi i dag kontaktar beroendeakuten för bedömning av avgiftning med bensodiazepiner under övervakning, och sedan planerar återfallsförebyggande läkemedel som akamprosat eller naltrexon.",
+   "answer_start": 575.3,
+   "answer_lang": "en",
+   "answer_text": "I suggest we contact the addiction emergency service today to assess detoxification with benzodiazepines under supervision, and then plan relapse-prevention medication such as acamprosate or naltrexone.",
+   "end": 588.31
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 589.81,
+   "orig_lang": "en",
+   "orig_text": "Okay... if that's safer. But could you call my sister too? She has my phone number, and I don't want her to worry unnecessarily.",
+   "answer_start": 608.23,
+   "answer_lang": "sv",
+   "answer_text": "Okej... om det är säkrare så. Men kan ni ringa min syster också? Hon har mitt telefonnummer, jag vill inte att hon ska oroa sig i onödan.",
+   "end": 620.23
+  }
+ ],
+ "duration": 622.53
+}

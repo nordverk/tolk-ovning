@@ -1,0 +1,316 @@
+{
+ "title": "接触人匹配 (Kontaktperson – matchning)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har beviljats insatsen kontaktperson enligt socialtjänstlagen, fyra timmar i veckan under sex månader.",
+   "en": "Under the Social Services Act, you've been granted a contact person, four hours a week for six months."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad gör en kontaktperson egentligen? Är det som en övervakare som kontrollerar mig?",
+   "en": "What does a contact person actually do? Is it like a supervisor keeping an eye on me?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, kontaktpersonen är ett socialt stöd, någon att träffa regelbundet, göra aktiviteter med och bryta isoleringen tillsammans med.",
+   "en": "No, a contact person is social support: meeting regularly, doing activities together, helping you break your isolation."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har inga vänner kvar. Alla gamla kompisar dricker, och dem måste jag undvika.",
+   "en": "I have no friends left. My old friends all drink, and I have to avoid them."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Precis därför är insatsen viktig. Vi matchar utifrån intressen och personlighet. Vad tycker du om att göra på fritiden?",
+   "en": "That's exactly why this matters. We match people by interests and personality. What do you like doing in your spare time?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Förut fiskade jag mycket och lagade mat. Nu sitter jag mest hemma framför teven.",
+   "en": "I used to go fishing and cook a lot. Now I mostly sit at home watching TV."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då söker vi en kontaktperson som gillar friluftsliv. Föredrar du en man eller kvinna, och spelar åldern någon roll?",
+   "en": "Then we'll find a contact person who likes outdoor activities. Would you prefer a man or a woman? Any wishes about age?"
+  },
+  {
+   "speaker": "client",
+   "sv": "En man i min ålder kanske, runt fyrtio. Någon som förstår hur det är, utan att döma.",
+   "en": "A man my own age, around forty. Someone who understands my situation and doesn't judge me."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kontaktpersonen har tystnadsplikt och rapporterar bara till mig om ni uteblir från träffarna eller om något allvarligt händer.",
+   "en": "The contact person is bound by confidentiality and only reports to me if you miss meetings or something serious happens."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får han hjälpa mig med praktiska saker, som att gå till myndigheter? Jag blir så stressad av blanketter.",
+   "en": "Can he help me with practical things, like going to government offices? I get very anxious when I see forms."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, han kan följa med som stöd, men han är inte god man och hanterar inte din ekonomi. Det är viktigt att rollerna är tydliga.",
+   "en": "Yes, he can come with you for support, but he's not a guardian and doesn't handle your finances. Clear roles are important."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad kostar det? Jag har försörjningsstöd och nästan inga pengar över.",
+   "en": "How much does it cost? I live on income support and have hardly any money to spare."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Insatsen är kostnadsfri för dig. Kontaktpersonen får arvode och omkostnadsersättning från kommunen för gemensamma aktiviteter.",
+   "en": "The service is free for you. The contact person is paid by the municipality and gets expenses for joint activities."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tänk om vi inte trivs ihop? Måste jag fortsätta ändå i sex månader?",
+   "en": "What if we don't get on? Do I still have to stick it out for six months?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ni träffas först här tillsammans med mig den tjugofjärde januari. Känns det fel kan vi avbryta och söka en ny matchning.",
+   "en": "You'll first meet here with me on 24 January. If it doesn't feel right, we can end it and find a new match."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det låter bra. Jag vill ha någon att ringa när suget kommer på kvällen.",
+   "en": "That sounds good. I'd like someone I can call in the evenings when the craving comes."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kontaktpersonen är inte tillgänglig dygnet runt, men ni bestämmer fasta träfftider, till exempel onsdagar och lördagar eftermiddag.",
+   "en": "The contact person isn't on call around the clock, but you can agree on fixed meeting times, for example Wednesday and Saturday afternoons."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej, jag provar. Fiske i vår vore faktiskt något att se fram emot.",
+   "en": "Okay, I'll give it a try. Fishing in the spring is something to look forward to."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har beviljats insatsen kontaktperson enligt socialtjänstlagen, fyra timmar i veckan under sex månader.",
+   "answer_start": 14.65,
+   "answer_lang": "en",
+   "answer_text": "Under the Social Services Act, you've been granted a contact person, four hours a week for six months.",
+   "end": 21.73
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 23.23,
+   "orig_lang": "en",
+   "orig_text": "What does a contact person actually do? Is it like a supervisor keeping an eye on me?",
+   "answer_start": 35.76,
+   "answer_lang": "sv",
+   "answer_text": "Vad gör en kontaktperson egentligen? Är det som en övervakare som kontrollerar mig?",
+   "end": 43.44
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 44.94,
+   "orig_lang": "sv",
+   "orig_text": "Nej, kontaktpersonen är ett socialt stöd, någon att träffa regelbundet, göra aktiviteter med och bryta isoleringen tillsammans med.",
+   "answer_start": 62.7,
+   "answer_lang": "en",
+   "answer_text": "No, a contact person is social support: meeting regularly, doing activities together, helping you break your isolation.",
+   "end": 71.39
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 72.89,
+   "orig_lang": "en",
+   "orig_text": "I have no friends left. My old friends all drink, and I have to avoid them.",
+   "answer_start": 84.76,
+   "answer_lang": "sv",
+   "answer_text": "Jag har inga vänner kvar. Alla gamla kompisar dricker, och dem måste jag undvika.",
+   "end": 92.25
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 93.75,
+   "orig_lang": "sv",
+   "orig_text": "Precis därför är insatsen viktig. Vi matchar utifrån intressen och personlighet. Vad tycker du om att göra på fritiden?",
+   "answer_start": 115.11,
+   "answer_lang": "en",
+   "answer_text": "That's exactly why this matters. We match people by interests and personality. What do you like doing in your spare time?",
+   "end": 124.63
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 126.13,
+   "orig_lang": "en",
+   "orig_text": "I used to go fishing and cook a lot. Now I mostly sit at home watching TV.",
+   "answer_start": 138.47,
+   "answer_lang": "sv",
+   "answer_text": "Förut fiskade jag mycket och lagade mat. Nu sitter jag mest hemma framför teven.",
+   "end": 146.01
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 147.51,
+   "orig_lang": "sv",
+   "orig_text": "Då söker vi en kontaktperson som gillar friluftsliv. Föredrar du en man eller kvinna, och spelar åldern någon roll?",
+   "answer_start": 165.26,
+   "answer_lang": "en",
+   "answer_text": "Then we'll find a contact person who likes outdoor activities. Would you prefer a man or a woman? Any wishes about age?",
+   "end": 174.72
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 176.22,
+   "orig_lang": "en",
+   "orig_text": "A man my own age, around forty. Someone who understands my situation and doesn't judge me.",
+   "answer_start": 190.1,
+   "answer_lang": "sv",
+   "answer_text": "En man i min ålder kanske, runt fyrtio. Någon som förstår hur det är, utan att döma.",
+   "end": 198.19
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 199.69,
+   "orig_lang": "sv",
+   "orig_text": "Kontaktpersonen har tystnadsplikt och rapporterar bara till mig om ni uteblir från träffarna eller om något allvarligt händer.",
+   "answer_start": 214.78,
+   "answer_lang": "en",
+   "answer_text": "The contact person is bound by confidentiality and only reports to me if you miss meetings or something serious happens.",
+   "end": 222.48
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 223.98,
+   "orig_lang": "en",
+   "orig_text": "Can he help me with practical things, like going to government offices? I get very anxious when I see forms.",
+   "answer_start": 239.08,
+   "answer_lang": "sv",
+   "answer_text": "Får han hjälpa mig med praktiska saker, som att gå till myndigheter? Jag blir så stressad av blanketter.",
+   "end": 247.77
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 249.27,
+   "orig_lang": "sv",
+   "orig_text": "Ja, han kan följa med som stöd, men han är inte god man och hanterar inte din ekonomi. Det är viktigt att rollerna är tydliga.",
+   "answer_start": 268.24,
+   "answer_lang": "en",
+   "answer_text": "Yes, he can come with you for support, but he's not a guardian and doesn't handle your finances. Clear roles are important.",
+   "end": 277.26
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 278.76,
+   "orig_lang": "en",
+   "orig_text": "How much does it cost? I live on income support and have hardly any money to spare.",
+   "answer_start": 290.91,
+   "answer_lang": "sv",
+   "answer_text": "Vad kostar det? Jag har försörjningsstöd och nästan inga pengar över.",
+   "end": 297.59
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 299.09,
+   "orig_lang": "sv",
+   "orig_text": "Insatsen är kostnadsfri för dig. Kontaktpersonen får arvode och omkostnadsersättning från kommunen för gemensamma aktiviteter.",
+   "answer_start": 318.1,
+   "answer_lang": "en",
+   "answer_text": "The service is free for you. The contact person is paid by the municipality and gets expenses for joint activities.",
+   "end": 326.88
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 328.38,
+   "orig_lang": "en",
+   "orig_text": "What if we don't get on? Do I still have to stick it out for six months?",
+   "answer_start": 339.22,
+   "answer_lang": "sv",
+   "answer_text": "Tänk om vi inte trivs ihop? Måste jag fortsätta ändå i sex månader?",
+   "end": 346.33
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 347.83,
+   "orig_lang": "sv",
+   "orig_text": "Ni träffas först här tillsammans med mig den tjugofjärde januari. Känns det fel kan vi avbryta och söka en ny matchning.",
+   "answer_start": 365.62,
+   "answer_lang": "en",
+   "answer_text": "You'll first meet here with me on 24 January. If it doesn't feel right, we can end it and find a new match.",
+   "end": 373.85
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 375.35,
+   "orig_lang": "en",
+   "orig_text": "That sounds good. I'd like someone I can call in the evenings when the craving comes.",
+   "answer_start": 387.41,
+   "answer_lang": "sv",
+   "answer_text": "Det låter bra. Jag vill ha någon att ringa när suget kommer på kvällen.",
+   "end": 393.46
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 394.96,
+   "orig_lang": "sv",
+   "orig_text": "Kontaktpersonen är inte tillgänglig dygnet runt, men ni bestämmer fasta träfftider, till exempel onsdagar och lördagar eftermiddag.",
+   "answer_start": 411.82,
+   "answer_lang": "en",
+   "answer_text": "The contact person isn't on call around the clock, but you can agree on fixed meeting times, for example Wednesday and Saturday afternoons.",
+   "end": 420.73
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 422.23,
+   "orig_lang": "en",
+   "orig_text": "Okay, I'll give it a try. Fishing in the spring is something to look forward to.",
+   "answer_start": 434.71,
+   "answer_lang": "sv",
+   "answer_text": "Okej, jag provar. Fiske i vår vore faktiskt något att se fram emot.",
+   "end": 442.01
+  }
+ ],
+ "duration": 444.34
+}

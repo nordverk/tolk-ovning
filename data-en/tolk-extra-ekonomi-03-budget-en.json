@@ -1,0 +1,299 @@
+{
+ "title": "预算规划 budgetplanering",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Vi ska göra en hushållsbudget utifrån Konsumentverkets beräkningar. Först kartlägger vi fasta kostnader och rörliga utgifter.",
+   "en": "We're going to make a household budget based on the Consumer Agency's calculations. First we'll sort out fixed and variable expenses."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag får tretton tusen efter skatt, men pengarna är slut den tjugonde. Jag vet inte vart de tar vägen.",
+   "en": "I have thirteen thousand after tax, but the money runs out by the twentieth. I don't know where it goes."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hyran är sex tusen femhundra, el cirka åttahundra, mobil trehundra. Då återstår ungefär fem tusen fyra hundra till mat och övrigt.",
+   "en": "Rent six thousand five hundred, electricity about eight hundred, mobile three hundred. That leaves about five thousand four hundred for food and other expenses."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mat blir dyrt. Jag köper hämtmat när jag är trött efter jobbet, kanske två tusen i månaden.",
+   "en": "Food is expensive. When I'm tired after work I buy takeaway, maybe two thousand a month."
+  },
+  {
+   "speaker": "soc",
+   "sv": "En ensam vuxen beräknas behöva cirka tre tusen trehundra kronor till mat om man lagar hemma. Hämtmat spräcker lätt budgeten.",
+   "en": "According to the calculations, a single adult needs about three thousand three hundred kronor a month for food if they cook at home. Takeaway easily blows the budget."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har också avbetalning på telefonen, fyrahundra i månaden, och streamingtjänster för trehundrafemtio.",
+   "en": "I also have a phone instalment, four hundred a month, and streaming services for three hundred and fifty."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi skiljer på behov och önskemål. Abonnemang som inte används kan sägas upp, och avbetalningen ska in i budgeten som fast kostnad.",
+   "en": "We distinguish between necessities and wants. Unused subscriptions can be cancelled, and instalment payments should be counted as fixed expenses in the budget."
+  },
+  {
+   "speaker": "client",
+   "sv": "Men barnen kommer varannan helg. Då vill jag göra något roligt, bio eller pizza, annars känner jag mig som en dålig förälder.",
+   "en": "But my child comes every other weekend. Then I want to do something fun, cinema or pizza, otherwise I feel like a bad parent."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då avsätter vi en särskild post för umgänge, till exempel femhundra kronor, så att det inte blir en överraskning varje gång.",
+   "en": "Then we'll set aside a specific amount for the child's visits, say five hundred kronor, so it doesn't unexpectedly blow the budget each time."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag spara något alls? Jag har ingen buffert, om tvättmaskinen går sönder är det kris.",
+   "en": "Can I save anything? I have no emergency reserve, if the washing machine breaks it's a crisis."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi börjar med tvåhundra kronor direkt på löndagen, via autogiro till ett sparkonto. Små belopp regelbundet bygger en buffert.",
+   "en": "We'll start with an automatic transfer of two hundred kronor to a savings account on payday. Small regular savings build an emergency reserve."
+  },
+  {
+   "speaker": "client",
+   "sv": "Autogiro låter bra, då hinner jag inte spendera dem. Men elräkningen varierar så mycket på vintern.",
+   "en": "Automatic transfer sounds good, then I don't have time to spend it. But electricity costs vary so much in winter."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Därför räknar vi med ett genomsnitt per år och lägger undan extra på sommaren. Det kallas att periodisera kostnader.",
+   "en": "That's why we calculate an annual average and save a bit more in summer. It's called spreading the cost over periods."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag skriver upp allt i en app nu. I går såg jag att kaffe ute kostade sexhundra förra månaden, det var en chock.",
+   "en": "I now record all my spending in an app. Yesterday I saw I'd spent six hundred on coffee out last month, I was shocked."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra, det är första steget. Vi följer upp om fyra veckor och jämför utfallet med budgeten, utan att döma.",
+   "en": "Good, that's the first step. In four weeks we'll follow up and compare actual spending with the budget, without judgement."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Om jag håller budgeten, kan jag kanske betala av telefonen i förtid till sommaren.",
+   "en": "Thank you. If I stick to the budget, maybe I can pay off the phone instalment early before summer."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är ett realistiskt delmål. Kontrollera bara om det finns en avgift för förtidsinlösen innan du betalar extra.",
+   "en": "That's a realistic small goal. Before making extra payments, check whether there's an early repayment fee."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vi ska göra en hushållsbudget utifrån Konsumentverkets beräkningar. Först kartlägger vi fasta kostnader och rörliga utgifter.",
+   "answer_start": 18.86,
+   "answer_lang": "en",
+   "answer_text": "We're going to make a household budget based on the Consumer Agency's calculations. First we'll sort out fixed and variable expenses.",
+   "end": 28.6
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 30.1,
+   "orig_lang": "en",
+   "orig_text": "I have thirteen thousand after tax, but the money runs out by the twentieth. I don't know where it goes.",
+   "answer_start": 44.5,
+   "answer_lang": "sv",
+   "answer_text": "Jag får tretton tusen efter skatt, men pengarna är slut den tjugonde. Jag vet inte vart de tar vägen.",
+   "end": 53.6
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 55.1,
+   "orig_lang": "sv",
+   "orig_text": "Hyran är sex tusen femhundra, el cirka åttahundra, mobil trehundra. Då återstår ungefär fem tusen fyra hundra till mat och övrigt.",
+   "answer_start": 77.39,
+   "answer_lang": "en",
+   "answer_text": "Rent six thousand five hundred, electricity about eight hundred, mobile three hundred. That leaves about five thousand four hundred for food and other expenses.",
+   "end": 88.5
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 90.0,
+   "orig_lang": "en",
+   "orig_text": "Food is expensive. When I'm tired after work I buy takeaway, maybe two thousand a month.",
+   "answer_start": 104.07,
+   "answer_lang": "sv",
+   "answer_text": "Mat blir dyrt. Jag köper hämtmat när jag är trött efter jobbet, kanske två tusen i månaden.",
+   "end": 112.6
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 114.1,
+   "orig_lang": "sv",
+   "orig_text": "En ensam vuxen beräknas behöva cirka tre tusen trehundra kronor till mat om man lagar hemma. Hämtmat spräcker lätt budgeten.",
+   "answer_start": 133.01,
+   "answer_lang": "en",
+   "answer_text": "According to the calculations, a single adult needs about three thousand three hundred kronor a month for food if they cook at home. Takeaway easily blows the budget.",
+   "end": 144.19
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 145.69,
+   "orig_lang": "en",
+   "orig_text": "I also have a phone instalment, four hundred a month, and streaming services for three hundred and fifty.",
+   "answer_start": 158.07,
+   "answer_lang": "sv",
+   "answer_text": "Jag har också avbetalning på telefonen, fyrahundra i månaden, och streamingtjänster för trehundrafemtio.",
+   "end": 166.1
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 167.6,
+   "orig_lang": "sv",
+   "orig_text": "Vi skiljer på behov och önskemål. Abonnemang som inte används kan sägas upp, och avbetalningen ska in i budgeten som fast kostnad.",
+   "answer_start": 187.03,
+   "answer_lang": "en",
+   "answer_text": "We distinguish between necessities and wants. Unused subscriptions can be cancelled, and instalment payments should be counted as fixed expenses in the budget.",
+   "end": 198.12
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 199.62,
+   "orig_lang": "en",
+   "orig_text": "But my child comes every other weekend. Then I want to do something fun, cinema or pizza, otherwise I feel like a bad parent.",
+   "answer_start": 217.43,
+   "answer_lang": "sv",
+   "answer_text": "Men barnen kommer varannan helg. Då vill jag göra något roligt, bio eller pizza, annars känner jag mig som en dålig förälder.",
+   "end": 227.36
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 228.86,
+   "orig_lang": "sv",
+   "orig_text": "Då avsätter vi en särskild post för umgänge, till exempel femhundra kronor, så att det inte blir en överraskning varje gång.",
+   "answer_start": 244.64,
+   "answer_lang": "en",
+   "answer_text": "Then we'll set aside a specific amount for the child's visits, say five hundred kronor, so it doesn't unexpectedly blow the budget each time.",
+   "end": 253.73
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 255.23,
+   "orig_lang": "en",
+   "orig_text": "Can I save anything? I have no emergency reserve, if the washing machine breaks it's a crisis.",
+   "answer_start": 268.93,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag spara något alls? Jag har ingen buffert, om tvättmaskinen går sönder är det kris.",
+   "end": 276.88
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 278.38,
+   "orig_lang": "sv",
+   "orig_text": "Vi börjar med tvåhundra kronor direkt på löndagen, via autogiro till ett sparkonto. Små belopp regelbundet bygger en buffert.",
+   "answer_start": 298.42,
+   "answer_lang": "en",
+   "answer_text": "We'll start with an automatic transfer of two hundred kronor to a savings account on payday. Small regular savings build an emergency reserve.",
+   "end": 308.62
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 310.12,
+   "orig_lang": "en",
+   "orig_text": "Automatic transfer sounds good, then I don't have time to spend it. But electricity costs vary so much in winter.",
+   "answer_start": 326.53,
+   "answer_lang": "sv",
+   "answer_text": "Autogiro låter bra, då hinner jag inte spendera dem. Men elräkningen varierar så mycket på vintern.",
+   "end": 335.44
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 336.94,
+   "orig_lang": "sv",
+   "orig_text": "Därför räknar vi med ett genomsnitt per år och lägger undan extra på sommaren. Det kallas att periodisera kostnader.",
+   "answer_start": 354.4,
+   "answer_lang": "en",
+   "answer_text": "That's why we calculate an annual average and save a bit more in summer. It's called spreading the cost over periods.",
+   "end": 362.66
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 364.16,
+   "orig_lang": "en",
+   "orig_text": "I now record all my spending in an app. Yesterday I saw I'd spent six hundred on coffee out last month, I was shocked.",
+   "answer_start": 380.76,
+   "answer_lang": "sv",
+   "answer_text": "Jag skriver upp allt i en app nu. I går såg jag att kaffe ute kostade sexhundra förra månaden, det var en chock.",
+   "end": 390.2
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 391.7,
+   "orig_lang": "sv",
+   "orig_text": "Bra, det är första steget. Vi följer upp om fyra veckor och jämför utfallet med budgeten, utan att döma.",
+   "answer_start": 409.02,
+   "answer_lang": "en",
+   "answer_text": "Good, that's the first step. In four weeks we'll follow up and compare actual spending with the budget, without judgement.",
+   "end": 417.59
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 419.09,
+   "orig_lang": "en",
+   "orig_text": "Thank you. If I stick to the budget, maybe I can pay off the phone instalment early before summer.",
+   "answer_start": 432.22,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Om jag håller budgeten, kan jag kanske betala av telefonen i förtid till sommaren.",
+   "end": 439.68
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 441.18,
+   "orig_lang": "sv",
+   "orig_text": "Det är ett realistiskt delmål. Kontrollera bara om det finns en avgift för förtidsinlösen innan du betalar extra.",
+   "answer_start": 459.15,
+   "answer_lang": "en",
+   "answer_text": "That's a realistic small goal. Before making extra payments, check whether there's an early repayment fee.",
+   "end": 467.02
+  }
+ ],
+ "duration": 469.29
+}

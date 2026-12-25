@@ -1,0 +1,299 @@
+{
+ "title": "家庭冲突调解 familjekonflikt",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Tack för att ni båda kom. I dag pratar vi om konflikten kring hushållsekonomin och barnens kostnader efter separationen.",
+   "en": "Thank you both for coming. Today we're talking about the conflict over family finances and the children's expenses after the separation."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han säger att jag slösar, men han betalar aldrig till barnens kläder. Jag står för allt, skor, jackor, allt.",
+   "en": "He says I waste money, but he never pays for the children's clothes. I bear it all, shoes, coats, everything."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi behöver konkreta siffror. Barnbidraget är ett tusen tvåhundrafemtio kronor per barn och går till dig som boförälder.",
+   "en": "We need concrete figures. Child benefit is one thousand two hundred and fifty kronor per child, paid to you as the resident parent."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ja, men förskolan kostar niohundra, och maten... Två barn äter mycket. Han tror barnbidraget räcker till allt.",
+   "en": "Yes, but nursery costs nine hundred, plus food... two children eat a lot. He thinks child benefit covers everything."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Umgängesföräldern ska bidra efter förmåga. Om ni inte kommer överens kan Försäkringskassan fastställa underhållsstöd.",
+   "en": "The non-resident parent should contribute according to their ability. If you can't agree, the Social Insurance Agency can determine maintenance support."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han hotade att sluta betala hyran för lägenheten där barnen bor. Jag blev så rädd, jag grät hela natten.",
+   "en": "He threatens to stop paying the rent for the flat where the children live. I was terrified, I cried all night."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hot om ekonomi kan vara en del av kontrollerande beteende. Känner du dig trygg hemma, eller behöver vi prata om skydd?",
+   "en": "Financial threats can be part of controlling behaviour. Do you feel safe at home, or do we need to talk about protective measures?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Han slår inte, men han skriker och tar mitt bankkort ibland. Jag vågar inte säga emot när barnen hör.",
+   "en": "He doesn't hit me, but he shouts and sometimes takes my bank card. I don't dare argue back when the children are there."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Att ta ditt bankkort utan samtycke är inte acceptabelt. Vi kan koppla in familjerätten och erbjuda samarbetssamtal med tolk.",
+   "en": "Taking your bank card without consent is unacceptable. We can contact the family law unit and offer cooperation talks with an interpreter."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill inte ha bråk inför barnen. De frågar varför mamma är ledsen, det gör så ont.",
+   "en": "I don't want to argue in front of the children. They ask why Mum is sad, and it breaks my heart."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Barnets bästa ska styra. Vi föreslår en skriftlig överenskommelse om fördelning av kostnader för kläder, fritid och mediciner.",
+   "en": "The children's best interests come first. We suggest a written agreement on sharing costs for clothes, leisure activities and medicines."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om han inte skriver under då? Han säger att han ska flytta till en annan stad och strunta i allt.",
+   "en": "What if he doesn't sign? He says he'll move to another town and not care about anything."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då kan du ansöka om underhållsstöd och, vid behov, ekonomiskt bistånd för barnens del. Beslutet kan verkställas trots att han flyttar.",
+   "en": "Then you can apply for maintenance support, and if needed financial assistance for the children's share. The decision can be enforced even if he moves away."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag få hjälp att öppna eget konto? Lönen går in på det gemensamma kontot och han ser allt jag köper.",
+   "en": "Can I get help opening my own account? My salary goes into the joint account, and he can see everything I buy."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, vi bokar tid på banken med tolk. Du har rätt till egen ekonomi, och vi dokumenterar vad som sagts i dag.",
+   "en": "Yes, we'll book the bank and bring an interpreter. You have the right to your own finances, and we'll document what we've discussed today."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag vill bara att barnen ska ha det lugnt, och att vi slutar bråka om pengar varje vecka.",
+   "en": "Thank you. I just want the children to have stability, and for us not to argue about money every week."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är ett bra mål. Nästa möte är om två veckor, separat först, så att båda får tala fritt utan avbrott.",
+   "en": "That's a good goal. The next meeting is in two weeks, first separately, so both of you can speak freely without being interrupted."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Tack för att ni båda kom. I dag pratar vi om konflikten kring hushållsekonomin och barnens kostnader efter separationen.",
+   "answer_start": 17.27,
+   "answer_lang": "en",
+   "answer_text": "Thank you both for coming. Today we're talking about the conflict over family finances and the children's expenses after the separation.",
+   "end": 26.77
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 28.27,
+   "orig_lang": "en",
+   "orig_text": "He says I waste money, but he never pays for the children's clothes. I bear it all, shoes, coats, everything.",
+   "answer_start": 44.49,
+   "answer_lang": "sv",
+   "answer_text": "Han säger att jag slösar, men han betalar aldrig till barnens kläder. Jag står för allt, skor, jackor, allt.",
+   "end": 55.51
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 57.01,
+   "orig_lang": "sv",
+   "orig_text": "Vi behöver konkreta siffror. Barnbidraget är ett tusen tvåhundrafemtio kronor per barn och går till dig som boförälder.",
+   "answer_start": 75.32,
+   "answer_lang": "en",
+   "answer_text": "We need concrete figures. Child benefit is one thousand two hundred and fifty kronor per child, paid to you as the resident parent.",
+   "end": 84.73
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 86.23,
+   "orig_lang": "en",
+   "orig_text": "Yes, but nursery costs nine hundred, plus food... two children eat a lot. He thinks child benefit covers everything.",
+   "answer_start": 103.39,
+   "answer_lang": "sv",
+   "answer_text": "Ja, men förskolan kostar niohundra, och maten... Två barn äter mycket. Han tror barnbidraget räcker till allt.",
+   "end": 115.27
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 116.77,
+   "orig_lang": "sv",
+   "orig_text": "Umgängesföräldern ska bidra efter förmåga. Om ni inte kommer överens kan Försäkringskassan fastställa underhållsstöd.",
+   "answer_start": 134.9,
+   "answer_lang": "en",
+   "answer_text": "The non-resident parent should contribute according to their ability. If you can't agree, the Social Insurance Agency can determine maintenance support.",
+   "end": 144.98
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 146.48,
+   "orig_lang": "en",
+   "orig_text": "He threatens to stop paying the rent for the flat where the children live. I was terrified, I cried all night.",
+   "answer_start": 161.44,
+   "answer_lang": "sv",
+   "answer_text": "Han hotade att sluta betala hyran för lägenheten där barnen bor. Jag blev så rädd, jag grät hela natten.",
+   "end": 170.46
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 171.96,
+   "orig_lang": "sv",
+   "orig_text": "Hot om ekonomi kan vara en del av kontrollerande beteende. Känner du dig trygg hemma, eller behöver vi prata om skydd?",
+   "answer_start": 189.87,
+   "answer_lang": "en",
+   "answer_text": "Financial threats can be part of controlling behaviour. Do you feel safe at home, or do we need to talk about protective measures?",
+   "end": 198.94
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 200.44,
+   "orig_lang": "en",
+   "orig_text": "He doesn't hit me, but he shouts and sometimes takes my bank card. I don't dare argue back when the children are there.",
+   "answer_start": 215.73,
+   "answer_lang": "sv",
+   "answer_text": "Han slår inte, men han skriker och tar mitt bankkort ibland. Jag vågar inte säga emot när barnen hör.",
+   "end": 224.23
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 225.73,
+   "orig_lang": "sv",
+   "orig_text": "Att ta ditt bankkort utan samtycke är inte acceptabelt. Vi kan koppla in familjerätten och erbjuda samarbetssamtal med tolk.",
+   "answer_start": 244.84,
+   "answer_lang": "en",
+   "answer_text": "Taking your bank card without consent is unacceptable. We can contact the family law unit and offer cooperation talks with an interpreter.",
+   "end": 254.6
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 256.1,
+   "orig_lang": "en",
+   "orig_text": "I don't want to argue in front of the children. They ask why Mum is sad, and it breaks my heart.",
+   "answer_start": 269.94,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill inte ha bråk inför barnen. De frågar varför mamma är ledsen, det gör så ont.",
+   "end": 277.57
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 279.07,
+   "orig_lang": "sv",
+   "orig_text": "Barnets bästa ska styra. Vi föreslår en skriftlig överenskommelse om fördelning av kostnader för kläder, fritid och mediciner.",
+   "answer_start": 299.17,
+   "answer_lang": "en",
+   "answer_text": "The children's best interests come first. We suggest a written agreement on sharing costs for clothes, leisure activities and medicines.",
+   "end": 309.28
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 310.78,
+   "orig_lang": "en",
+   "orig_text": "What if he doesn't sign? He says he'll move to another town and not care about anything.",
+   "answer_start": 323.16,
+   "answer_lang": "sv",
+   "answer_text": "Om han inte skriver under då? Han säger att han ska flytta till en annan stad och strunta i allt.",
+   "end": 331.07
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 332.57,
+   "orig_lang": "sv",
+   "orig_text": "Då kan du ansöka om underhållsstöd och, vid behov, ekonomiskt bistånd för barnens del. Beslutet kan verkställas trots att han flyttar.",
+   "answer_start": 353.31,
+   "answer_lang": "en",
+   "answer_text": "Then you can apply for maintenance support, and if needed financial assistance for the children's share. The decision can be enforced even if he moves away.",
+   "end": 363.56
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 365.06,
+   "orig_lang": "en",
+   "orig_text": "Can I get help opening my own account? My salary goes into the joint account, and he can see everything I buy.",
+   "answer_start": 380.44,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag få hjälp att öppna eget konto? Lönen går in på det gemensamma kontot och han ser allt jag köper.",
+   "end": 389.11
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 390.61,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vi bokar tid på banken med tolk. Du har rätt till egen ekonomi, och vi dokumenterar vad som sagts i dag.",
+   "answer_start": 408.68,
+   "answer_lang": "en",
+   "answer_text": "Yes, we'll book the bank and bring an interpreter. You have the right to your own finances, and we'll document what we've discussed today.",
+   "end": 417.8
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 419.3,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I just want the children to have stability, and for us not to argue about money every week.",
+   "answer_start": 433.04,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag vill bara att barnen ska ha det lugnt, och att vi slutar bråka om pengar varje vecka.",
+   "end": 440.34
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 441.84,
+   "orig_lang": "sv",
+   "orig_text": "Det är ett bra mål. Nästa möte är om två veckor, separat först, så att båda får tala fritt utan avbrott.",
+   "answer_start": 459.59,
+   "answer_lang": "en",
+   "answer_text": "That's a good goal. The next meeting is in two weeks, first separately, so both of you can speak freely without being interrupted.",
+   "end": 468.83
+  }
+ ],
+ "duration": 471.11
+}

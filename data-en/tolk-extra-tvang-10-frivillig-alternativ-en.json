@@ -1,0 +1,282 @@
+{
+ "title": "强制措施 10 自愿治疗替代方案谈判",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har sagt att du motsätter dig LVM-vård men vill ha hjälp. I dag förhandlar vi om ett frivilligt alternativ som kan prövas innan socialnämnden ansöker till rätten.",
+   "en": "You've said you oppose LVM care but want help. Today we'll negotiate voluntary alternatives that can be tried before the social welfare board applies to the court."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag går med på öppenvård varje vecka, men inte inlåst hem. Jag måste sköta jobbet och min mamma som är sjuk.",
+   "en": "I agree to weekly outpatient treatment, but not a locked institution. I have to work and care for my sick mother."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Förslaget är intensiv öppenvård tre dagar i veckan, urinprov två gånger i veckan, antabus efter läkarbedömning och boendestöd i hemmet.",
+   "en": "The proposal is intensive outpatient care three days a week, urine tests twice a week, disulfiram after the doctor's assessment, and housing support at home."
+  },
+  {
+   "speaker": "client",
+   "sv": "Antabus gör mig sjuk om jag dricker, eller hur? Jag är rädd för biverkningar på hjärtat.",
+   "en": "Disulfiram makes me ill if I drink, right? I worry about side effects on the heart."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Läkaren bedömer kontraindikationer och följer upp leverprover. Alternativ kan vara läkemedel som minskar alkoholsug, beroende på din medicinska situation.",
+   "en": "The doctor will assess contraindications and follow up liver tests. Depending on your medical situation, alternative medication can reduce alcohol craving."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag missar ett prov på grund av jobbet, räknas det som positivt prov och ni skickar mig till LVM?",
+   "en": "If I miss a test because of work, does it count as positive? Will you send me to LVM?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Uteblivet prov dokumenteras och följs upp samma dag. Enstaka missar leder till samtal och skärpt plan, inte automatiskt till ansökan om tvångsvård.",
+   "en": "Missed tests are recorded and followed up the same day. Occasional absence leads to a conversation and a strengthened plan, not automatically to an application for compulsory care."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur länge ska den här prövotiden vara? Jag vill veta när ni slutar hota med domstol.",
+   "en": "How long is this trial period? I want to know when you'll stop threatening me with court."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi sätter en prövotid på åtta veckor till den tjugofjärde maj, med avstämning varannan vecka och tydliga kriterier för nykterhet, närvaro och stabilitet.",
+   "en": "We'll set an eight-week trial period until 24 May, with reviews every two weeks and clear criteria for sobriety, attendance and stability."
+  },
+  {
+   "speaker": "client",
+   "sv": "Och om jag klarar det? Stängs LVM-utredningen då, eller ligger den kvar som en skugga?",
+   "en": "And if I manage it? Will the LVM investigation be closed, or will it hang over me like a shadow?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Om frivillig vård fungerar och indikationerna inte längre är uppfyllda ska utredningen avslutas utan ansökan, och du får beslutet skriftligt.",
+   "en": "If voluntary treatment works and the indications are no longer met, the investigation should be closed without an application, and you'll receive a written decision."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill ha min syster med på avstämningarna och tolk varje gång. Annars missförstår jag villkoren.",
+   "en": "I want my sister to take part in the reviews, and an interpreter every time. Otherwise I'll misunderstand the conditions."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det går bra med ditt samtycke. Vi skriver en vårdplan enligt socialtjänstlagen med mål, insatser, ansvarsfördelning och datum för uppföljning.",
+   "en": "With your consent, that's fine. We'll draw up a care plan under the Social Services Act, stating goals, measures, division of responsibility and follow-up dates."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag dricker en gång och ringer er själv direkt? Blir jag straffad för ärlighet?",
+   "en": "What if I drink once and call you immediately myself? Will I be punished for being honest?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tidig kontakt vid återfall ses som en styrka. Vi intensifierar stödet, gör ny riskbedömning och prövar först frivilliga lösningar innan tvång övervägs.",
+   "en": "Early contact at relapse is seen as a strength. We'll strengthen support, reassess risk, and try voluntary solutions before considering compulsion."
+  },
+  {
+   "speaker": "client",
+   "sv": "Då skriver jag under vårdplanen. Åtta veckor, prov två gånger, systern med. Jag ska klara det här.",
+   "en": "Then I'll sign the care plan. Eight weeks, two tests, my sister taking part. I'll do it."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har sagt att du motsätter dig LVM-vård men vill ha hjälp. I dag förhandlar vi om ett frivilligt alternativ som kan prövas innan socialnämnden ansöker till rätten.",
+   "answer_start": 21.95,
+   "answer_lang": "en",
+   "answer_text": "You've said you oppose LVM care but want help. Today we'll negotiate voluntary alternatives that can be tried before the social welfare board applies to the court.",
+   "end": 32.65
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 34.15,
+   "orig_lang": "en",
+   "orig_text": "I agree to weekly outpatient treatment, but not a locked institution. I have to work and care for my sick mother.",
+   "answer_start": 49.67,
+   "answer_lang": "sv",
+   "answer_text": "Jag går med på öppenvård varje vecka, men inte inlåst hem. Jag måste sköta jobbet och min mamma som är sjuk.",
+   "end": 59.06
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 60.56,
+   "orig_lang": "sv",
+   "orig_text": "Förslaget är intensiv öppenvård tre dagar i veckan, urinprov två gånger i veckan, antabus efter läkarbedömning och boendestöd i hemmet.",
+   "answer_start": 79.94,
+   "answer_lang": "en",
+   "answer_text": "The proposal is intensive outpatient care three days a week, urine tests twice a week, disulfiram after the doctor's assessment, and housing support at home.",
+   "end": 90.72
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 92.22,
+   "orig_lang": "en",
+   "orig_text": "Disulfiram makes me ill if I drink, right? I worry about side effects on the heart.",
+   "answer_start": 105.35,
+   "answer_lang": "sv",
+   "answer_text": "Antabus gör mig sjuk om jag dricker, eller hur? Jag är rädd för biverkningar på hjärtat.",
+   "end": 113.64
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 115.14,
+   "orig_lang": "sv",
+   "orig_text": "Läkaren bedömer kontraindikationer och följer upp leverprover. Alternativ kan vara läkemedel som minskar alkoholsug, beroende på din medicinska situation.",
+   "answer_start": 137.81,
+   "answer_lang": "en",
+   "answer_text": "The doctor will assess contraindications and follow up liver tests. Depending on your medical situation, alternative medication can reduce alcohol craving.",
+   "end": 149.12
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 150.62,
+   "orig_lang": "en",
+   "orig_text": "If I miss a test because of work, does it count as positive? Will you send me to LVM?",
+   "answer_start": 163.29,
+   "answer_lang": "sv",
+   "answer_text": "Om jag missar ett prov på grund av jobbet, räknas det som positivt prov och ni skickar mig till LVM?",
+   "end": 170.45
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 171.95,
+   "orig_lang": "sv",
+   "orig_text": "Uteblivet prov dokumenteras och följs upp samma dag. Enstaka missar leder till samtal och skärpt plan, inte automatiskt till ansökan om tvångsvård.",
+   "answer_start": 194.04,
+   "answer_lang": "en",
+   "answer_text": "Missed tests are recorded and followed up the same day. Occasional absence leads to a conversation and a strengthened plan, not automatically to an application for compulsory care.",
+   "end": 206.28
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 207.78,
+   "orig_lang": "en",
+   "orig_text": "How long is this trial period? I want to know when you'll stop threatening me with court.",
+   "answer_start": 219.98,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge ska den här prövotiden vara? Jag vill veta när ni slutar hota med domstol.",
+   "end": 227.55
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 229.05,
+   "orig_lang": "sv",
+   "orig_text": "Vi sätter en prövotid på åtta veckor till den tjugofjärde maj, med avstämning varannan vecka och tydliga kriterier för nykterhet, närvaro och stabilitet.",
+   "answer_start": 248.61,
+   "answer_lang": "en",
+   "answer_text": "We'll set an eight-week trial period until 24 May, with reviews every two weeks and clear criteria for sobriety, attendance and stability.",
+   "end": 258.93
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 260.43,
+   "orig_lang": "en",
+   "orig_text": "And if I manage it? Will the LVM investigation be closed, or will it hang over me like a shadow?",
+   "answer_start": 274.22,
+   "answer_lang": "sv",
+   "answer_text": "Och om jag klarar det? Stängs LVM-utredningen då, eller ligger den kvar som en skugga?",
+   "end": 282.38
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 283.88,
+   "orig_lang": "sv",
+   "orig_text": "Om frivillig vård fungerar och indikationerna inte längre är uppfyllda ska utredningen avslutas utan ansökan, och du får beslutet skriftligt.",
+   "answer_start": 302.01,
+   "answer_lang": "en",
+   "answer_text": "If voluntary treatment works and the indications are no longer met, the investigation should be closed without an application, and you'll receive a written decision.",
+   "end": 311.9
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 313.4,
+   "orig_lang": "en",
+   "orig_text": "I want my sister to take part in the reviews, and an interpreter every time. Otherwise I'll misunderstand the conditions.",
+   "answer_start": 329.34,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill ha min syster med på avstämningarna och tolk varje gång. Annars missförstår jag villkoren.",
+   "end": 337.81
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 339.31,
+   "orig_lang": "sv",
+   "orig_text": "Det går bra med ditt samtycke. Vi skriver en vårdplan enligt socialtjänstlagen med mål, insatser, ansvarsfördelning och datum för uppföljning.",
+   "answer_start": 360.86,
+   "answer_lang": "en",
+   "answer_text": "With your consent, that's fine. We'll draw up a care plan under the Social Services Act, stating goals, measures, division of responsibility and follow-up dates.",
+   "end": 372.79
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 374.29,
+   "orig_lang": "en",
+   "orig_text": "What if I drink once and call you immediately myself? Will I be punished for being honest?",
+   "answer_start": 387.19,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag dricker en gång och ringer er själv direkt? Blir jag straffad för ärlighet?",
+   "end": 395.11
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 396.61,
+   "orig_lang": "sv",
+   "orig_text": "Tidig kontakt vid återfall ses som en styrka. Vi intensifierar stödet, gör ny riskbedömning och prövar först frivilliga lösningar innan tvång övervägs.",
+   "answer_start": 419.09,
+   "answer_lang": "en",
+   "answer_text": "Early contact at relapse is seen as a strength. We'll strengthen support, reassess risk, and try voluntary solutions before considering compulsion.",
+   "end": 429.7
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 431.2,
+   "orig_lang": "en",
+   "orig_text": "Then I'll sign the care plan. Eight weeks, two tests, my sister taking part. I'll do it.",
+   "answer_start": 447.0,
+   "answer_lang": "sv",
+   "answer_text": "Då skriver jag under vårdplanen. Åtta veckor, prov två gånger, systern med. Jag ska klara det här.",
+   "end": 457.61
+  }
+ ],
+ "duration": 459.85
+}

@@ -1,0 +1,316 @@
+{
+ "title": "门诊治疗计划制定 (Öppenvård – behandlingsplan)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till öppenvårdsbehandlingen. I dag ska vi tillsammans upprätta en individuell behandlingsplan utifrån utredningen och dina egna mål.",
+   "en": "Welcome to outpatient treatment. Today we'll draw up a personal treatment plan together, based on the assessment and your own goals."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack... jag är lite nervös. Jag vet inte riktigt vad öppenvård innebär, måste jag sluta dricka helt direkt?",
+   "en": "Thank you... I'm a bit nervous. I don't really know what outpatient treatment means. Do I have to stop drinking completely straight away?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Öppenvård betyder att du bor hemma och kommer hit på bokade tider. Målet är nykterhet, men vi arbetar stegvis med återfallsprevention och motiverande samtal.",
+   "en": "Outpatient treatment means you live at home and come here at agreed times. The goal is to stop drinking, but we work towards it gradually through relapse prevention and motivational interviewing."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag dricker mest på kvällarna, kanske fyra eller fem starköl. På morgonen mår jag illa och har ångest.",
+   "en": "I mainly drink in the evenings, about four or five cans of strong beer. In the mornings I feel sick and anxious."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då föreslår jag samtal två gånger i veckan, tisdagar och fredagar klockan tio, samt provtagning för alkoholmarkören PEth varannan vecka.",
+   "en": "Then I suggest talks twice a week, Tuesdays and Fridays at ten in the morning, plus a PEth alcohol marker test every two weeks."
+  },
+  {
+   "speaker": "client",
+   "sv": "Två gånger i veckan... det går nog, men fredagar jobbar jag till klockan tolv. Kan vi ta senare?",
+   "en": "Twice a week... that should work, but on Fridays I work until twelve. Could it be later?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi bokar fredagar klockan tretton trettio i stället. Behandlingen pågår i tolv veckor, och efter sex veckor gör vi en uppföljning av planen.",
+   "en": "Then we'll move it to Fridays at half past one. The treatment lasts twelve weeks, and after six weeks we'll review the plan."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag får ett återfall? Blir jag utskriven då? Det är det jag är mest rädd för.",
+   "en": "What if I relapse? Will I be thrown out of the treatment? That's what I'm most afraid of."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, ett återfall leder inte till utskrivning. Det är viktigt att du ringer oss samma dag så att vi kan analysera risksituationen och justera stödet.",
+   "en": "No, a relapse doesn't lead to exclusion. What's important is that you call us the same day, so we can analyse the risk situations and adjust the support."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har svårt att sova utan alkohol. Tankarna bara snurrar, särskilt om ekonomin och skulderna.",
+   "en": "I find it hard to fall asleep without alcohol. My thoughts keep spinning, especially about finances and debts."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Sömnproblem och ångest är vanliga abstinenssymtom. Vi remitterar dig till vårdcentralen för bedömning, och du får också lära dig avslappningsövningar här.",
+   "en": "Sleep problems and anxiety are common withdrawal symptoms. We'll refer you to the health centre for an assessment, and here you'll also learn relaxation exercises."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min fru säger att hon orkar inte mer om jag inte förändras. Jag vill verkligen, för barnens skull.",
+   "en": "My wife says she can't cope any more if I don't change. I really want to change, for the children."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är en stark motivation. Vi erbjuder även anhörigsamtal, där din fru kan få information och stöd. Första träffen är den tjugonde januari.",
+   "en": "That's a strong motivation. We also offer family sessions where your wife can get information and support. The first meeting is on 20 January."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ska jag skriva under något i dag? Jag vill läsa igenom det hemma först, om det går bra.",
+   "en": "Do I need to sign anything today? I'd like to take it home and read it carefully first, if that's okay."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du skriver under samtycke till informationsutbyte mellan socialtjänsten och vården. Behandlingsplanen får du med dig, och vi går igenom den igen nästa vecka.",
+   "en": "You need to sign a consent form for the social services and healthcare to exchange information. You can take the treatment plan with you, and we'll go through it together next week."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej. Och om jag känner starkt sug på helgen, vem ringer jag då?",
+   "en": "Okay. If the craving gets really strong at the weekend, who should I call?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "På vardagar ringer du din behandlare, och på helger finns jourtelefonen med nummer som står på ditt kort. Du kan också använda nödplanen vi har skrivit.",
+   "en": "On weekdays, your therapist; at weekends there's an on-call number, it's on your card. You can also use the emergency plan we've written."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, det känns lite lugnare nu. Då ses vi på tisdag klockan tio.",
+   "en": "Thank you, I feel a bit calmer now. See you on Tuesday at ten, then."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till öppenvårdsbehandlingen. I dag ska vi tillsammans upprätta en individuell behandlingsplan utifrån utredningen och dina egna mål.",
+   "answer_start": 20.45,
+   "answer_lang": "en",
+   "answer_text": "Welcome to outpatient treatment. Today we'll draw up a personal treatment plan together, based on the assessment and your own goals.",
+   "end": 29.81
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 31.31,
+   "orig_lang": "en",
+   "orig_text": "Thank you... I'm a bit nervous. I don't really know what outpatient treatment means. Do I have to stop drinking completely straight away?",
+   "answer_start": 51.98,
+   "answer_lang": "sv",
+   "answer_text": "Tack... jag är lite nervös. Jag vet inte riktigt vad öppenvård innebär, måste jag sluta dricka helt direkt?",
+   "end": 60.86
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 62.36,
+   "orig_lang": "sv",
+   "orig_text": "Öppenvård betyder att du bor hemma och kommer hit på bokade tider. Målet är nykterhet, men vi arbetar stegvis med återfallsprevention och motiverande samtal.",
+   "answer_start": 85.27,
+   "answer_lang": "en",
+   "answer_text": "Outpatient treatment means you live at home and come here at agreed times. The goal is to stop drinking, but we work towards it gradually through relapse prevention and motivational interviewing.",
+   "end": 97.75
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 99.25,
+   "orig_lang": "en",
+   "orig_text": "I mainly drink in the evenings, about four or five cans of strong beer. In the mornings I feel sick and anxious.",
+   "answer_start": 114.91,
+   "answer_lang": "sv",
+   "answer_text": "Jag dricker mest på kvällarna, kanske fyra eller fem starköl. På morgonen mår jag illa och har ångest.",
+   "end": 124.08
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 125.58,
+   "orig_lang": "sv",
+   "orig_text": "Då föreslår jag samtal två gånger i veckan, tisdagar och fredagar klockan tio, samt provtagning för alkoholmarkören PEth varannan vecka.",
+   "answer_start": 145.21,
+   "answer_lang": "en",
+   "answer_text": "Then I suggest talks twice a week, Tuesdays and Fridays at ten in the morning, plus a PEth alcohol marker test every two weeks.",
+   "end": 154.54
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 156.04,
+   "orig_lang": "en",
+   "orig_text": "Twice a week... that should work, but on Fridays I work until twelve. Could it be later?",
+   "answer_start": 169.17,
+   "answer_lang": "sv",
+   "answer_text": "Två gånger i veckan... det går nog, men fredagar jobbar jag till klockan tolv. Kan vi ta senare?",
+   "end": 177.54
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 179.04,
+   "orig_lang": "sv",
+   "orig_text": "Vi bokar fredagar klockan tretton trettio i stället. Behandlingen pågår i tolv veckor, och efter sex veckor gör vi en uppföljning av planen.",
+   "answer_start": 199.4,
+   "answer_lang": "en",
+   "answer_text": "Then we'll move it to Fridays at half past one. The treatment lasts twelve weeks, and after six weeks we'll review the plan.",
+   "end": 208.26
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 209.76,
+   "orig_lang": "en",
+   "orig_text": "What if I relapse? Will I be thrown out of the treatment? That's what I'm most afraid of.",
+   "answer_start": 224.02,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag får ett återfall? Blir jag utskriven då? Det är det jag är mest rädd för.",
+   "end": 233.1
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 234.6,
+   "orig_lang": "sv",
+   "orig_text": "Nej, ett återfall leder inte till utskrivning. Det är viktigt att du ringer oss samma dag så att vi kan analysera risksituationen och justera stödet.",
+   "answer_start": 256.04,
+   "answer_lang": "en",
+   "answer_text": "No, a relapse doesn't lead to exclusion. What's important is that you call us the same day, so we can analyse the risk situations and adjust the support.",
+   "end": 266.89
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 268.39,
+   "orig_lang": "en",
+   "orig_text": "I find it hard to fall asleep without alcohol. My thoughts keep spinning, especially about finances and debts.",
+   "answer_start": 283.86,
+   "answer_lang": "sv",
+   "answer_text": "Jag har svårt att sova utan alkohol. Tankarna bara snurrar, särskilt om ekonomin och skulderna.",
+   "end": 293.23
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 294.73,
+   "orig_lang": "sv",
+   "orig_text": "Sömnproblem och ångest är vanliga abstinenssymtom. Vi remitterar dig till vårdcentralen för bedömning, och du får också lära dig avslappningsövningar här.",
+   "answer_start": 316.09,
+   "answer_lang": "en",
+   "answer_text": "Sleep problems and anxiety are common withdrawal symptoms. We'll refer you to the health centre for an assessment, and here you'll also learn relaxation exercises.",
+   "end": 327.03
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 328.53,
+   "orig_lang": "en",
+   "orig_text": "My wife says she can't cope any more if I don't change. I really want to change, for the children.",
+   "answer_start": 342.69,
+   "answer_lang": "sv",
+   "answer_text": "Min fru säger att hon orkar inte mer om jag inte förändras. Jag vill verkligen, för barnens skull.",
+   "end": 351.22
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 352.72,
+   "orig_lang": "sv",
+   "orig_text": "Det är en stark motivation. Vi erbjuder även anhörigsamtal, där din fru kan få information och stöd. Första träffen är den tjugonde januari.",
+   "answer_start": 376.33,
+   "answer_lang": "en",
+   "answer_text": "That's a strong motivation. We also offer family sessions where your wife can get information and support. The first meeting is on 20 January.",
+   "end": 387.61
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 389.11,
+   "orig_lang": "en",
+   "orig_text": "Do I need to sign anything today? I'd like to take it home and read it carefully first, if that's okay.",
+   "answer_start": 403.55,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag skriva under något i dag? Jag vill läsa igenom det hemma först, om det går bra.",
+   "end": 410.57
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 412.07,
+   "orig_lang": "sv",
+   "orig_text": "Du skriver under samtycke till informationsutbyte mellan socialtjänsten och vården. Behandlingsplanen får du med dig, och vi går igenom den igen nästa vecka.",
+   "answer_start": 433.94,
+   "answer_lang": "en",
+   "answer_text": "You need to sign a consent form for the social services and healthcare to exchange information. You can take the treatment plan with you, and we'll go through it together next week.",
+   "end": 444.98
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 446.48,
+   "orig_lang": "en",
+   "orig_text": "Okay. If the craving gets really strong at the weekend, who should I call?",
+   "answer_start": 458.16,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Och om jag känner starkt sug på helgen, vem ringer jag då?",
+   "end": 464.17
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 465.67,
+   "orig_lang": "sv",
+   "orig_text": "På vardagar ringer du din behandlare, och på helger finns jourtelefonen med nummer som står på ditt kort. Du kan också använda nödplanen vi har skrivit.",
+   "answer_start": 486.4,
+   "answer_lang": "en",
+   "answer_text": "On weekdays, your therapist; at weekends there's an on-call number, it's on your card. You can also use the emergency plan we've written.",
+   "end": 496.07
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 497.57,
+   "orig_lang": "en",
+   "orig_text": "Thank you, I feel a bit calmer now. See you on Tuesday at ten, then.",
+   "answer_start": 509.72,
+   "answer_lang": "sv",
+   "answer_text": "Tack, det känns lite lugnare nu. Då ses vi på tisdag klockan tio.",
+   "end": 516.61
+  }
+ ],
+ "duration": 518.92
+}

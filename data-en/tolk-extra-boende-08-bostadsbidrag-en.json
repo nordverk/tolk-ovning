@@ -1,0 +1,299 @@
+{
+ "title": "住房08 住房补贴申请",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du vill ansöka om bostadsbidrag hos Försäkringskassan. Bidraget beror på inkomst, hyra, bostadens storlek och om du har barn hemma. Berätta om din situation.",
+   "en": "You want to apply for housing allowance from the Social Insurance Agency. The allowance depends on income, rent, the size of the home and whether there are children at home. Tell me about your situation."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är ensamstående med två barn, fem och åtta år. Vi bor i en trea med hyra åtta tusen fyra hundra kronor. Jag jobbar deltid i hemtjänsten.",
+   "en": "I'm a single parent with two children, five and eight. We live in a three-room flat, rent 8,400 kronor. I work part-time in home care."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då kan du ha rätt till bostadsbidrag som barnfamilj. Vilken är din beräknade årsinkomst före skatt i år?",
+   "en": "Then you may be eligible for housing allowance as a family with children. What is your expected annual income before tax this year?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Ungefär tvåhundraåttio tusen kronor, plus underhållsstöd på tusenfemhundra per barn och månad.",
+   "en": "About 280,000 kronor, plus maintenance support of 1,500 kronor per child per month."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Underhållsstöd räknas inte som inkomst i bostadsbidraget, men lön, sjukpenning och föräldrapenning gör det. Det är viktigt att anmäla ändrad inkomst direkt, annars kan du bli återbetalningsskyldig.",
+   "en": "Maintenance support doesn't count as income for housing allowance, but wages, sickness benefit and parental benefit do. Changes in income must be reported immediately, otherwise you may have to repay overpaid allowance."
+  },
+  {
+   "speaker": "client",
+   "sv": "Förra året fick jag betala tillbaka sex tusen kronor för att jag jobbade extra på sommaren. Det var tufft.",
+   "en": "Last year I repaid 6,000 kronor because I worked extra in the summer. That was tough."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, det kallas slutlig avstämning och sker året efter. Ett tips är att ange inkomsten lite högre än du tror, så minskar risken för återkrav.",
+   "en": "Yes, that's called the final reconciliation, done the following year. One tip is to report income slightly higher than expected, to reduce the risk of repayment."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur mycket kan jag få ungefär? Hyran höjdes med fyra procent i januari.",
+   "en": "How much might I get? The rent went up four per cent in January."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Med dina uppgifter kan bidraget bli runt två tusen trehundra kronor i månaden, men Försäkringskassan räknar exakt utifrån hyresavin och bostadsytan på sjuttiofyra kvadratmeter.",
+   "en": "Based on your figures, the allowance would be about 2,300 kronor a month, but the Social Insurance Agency calculates exactly from the rent notice and the 74 square metres."
+  },
+  {
+   "speaker": "client",
+   "sv": "Behöver jag skicka in hyreskontraktet? Jag har det bara på papper hemma.",
+   "en": "Do I need to submit the tenancy contract? I only have a paper copy at home."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du ansöker enklast på Mina sidor med bank-id och laddar upp hyresavin. Kontraktet behövs bara om de begär komplettering. Beslutet brukar komma inom sex till åtta veckor.",
+   "en": "The easiest way is to apply on 'My Pages' with e-ID and upload the rent notice. The contract is only needed if they ask for supplementary documents. Decisions usually come within six to eight weeks."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har inget bank-id, min telefon är för gammal. Kan jag ansöka på papper?",
+   "en": "I don't have e-ID, my phone is too old. Can I apply on paper?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, blanketten heter FK fyratusenåtta och finns på servicekontoret. Vi kan fylla i den tillsammans nu, och du postar den med kopia på hyresavin.",
+   "en": "Yes, form FK 4008, available at the service office. We can fill it in together now, and you attach a copy of the rent notice and post it."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnen bor hos mig på heltid, deras pappa bor i Norge. Påverkar det bidraget?",
+   "en": "The children live with me full-time, their father is in Norway. Does that affect the allowance?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Barnen ska vara folkbokförda hos dig, vilket de är. Om ett barn fyller arton eller flyttar hemifrån måste du anmäla det, eftersom bidraget då räknas om.",
+   "en": "The children should be registered at your address, and they are. If a child turns eighteen or moves out, that must be reported, because the allowance is recalculated."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag fyller i blanketten nu. Ska jag skriva inkomsten som tvåhundranittio tusen för säkerhets skull?",
+   "en": "Thank you. I'll fill in the form now. To be safe, is it okay to write income as 290,000?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är klokt. Skriv under, datera och ta en kopia innan du postar. Om beslutet blir fel kan du begära omprövning inom två månader.",
+   "en": "That's wise. Sign it, date it, and make a copy before posting. If the decision is wrong, you can request a review within two months."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du vill ansöka om bostadsbidrag hos Försäkringskassan. Bidraget beror på inkomst, hyra, bostadens storlek och om du har barn hemma. Berätta om din situation.",
+   "answer_start": 26.54,
+   "answer_lang": "en",
+   "answer_text": "You want to apply for housing allowance from the Social Insurance Agency. The allowance depends on income, rent, the size of the home and whether there are children at home. Tell me about your situation.",
+   "end": 39.98
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 41.48,
+   "orig_lang": "en",
+   "orig_text": "I'm a single parent with two children, five and eight. We live in a three-room flat, rent 8,400 kronor. I work part-time in home care.",
+   "answer_start": 63.18,
+   "answer_lang": "sv",
+   "answer_text": "Jag är ensamstående med två barn, fem och åtta år. Vi bor i en trea med hyra åtta tusen fyra hundra kronor. Jag jobbar deltid i hemtjänsten.",
+   "end": 76.58
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 78.08,
+   "orig_lang": "sv",
+   "orig_text": "Då kan du ha rätt till bostadsbidrag som barnfamilj. Vilken är din beräknade årsinkomst före skatt i år?",
+   "answer_start": 94.84,
+   "answer_lang": "en",
+   "answer_text": "Then you may be eligible for housing allowance as a family with children. What is your expected annual income before tax this year?",
+   "end": 103.86
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 105.36,
+   "orig_lang": "en",
+   "orig_text": "About 280,000 kronor, plus maintenance support of 1,500 kronor per child per month.",
+   "answer_start": 119.8,
+   "answer_lang": "sv",
+   "answer_text": "Ungefär tvåhundraåttio tusen kronor, plus underhållsstöd på tusenfemhundra per barn och månad.",
+   "end": 127.67
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 129.17,
+   "orig_lang": "sv",
+   "orig_text": "Underhållsstöd räknas inte som inkomst i bostadsbidraget, men lön, sjukpenning och föräldrapenning gör det. Det är viktigt att anmäla ändrad inkomst direkt, annars kan du bli återbetalningsskyldig.",
+   "answer_start": 155.75,
+   "answer_lang": "en",
+   "answer_text": "Maintenance support doesn't count as income for housing allowance, but wages, sickness benefit and parental benefit do. Changes in income must be reported immediately, otherwise you may have to repay overpaid allowance.",
+   "end": 171.04
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 172.54,
+   "orig_lang": "en",
+   "orig_text": "Last year I repaid 6,000 kronor because I worked extra in the summer. That was tough.",
+   "answer_start": 185.53,
+   "answer_lang": "sv",
+   "answer_text": "Förra året fick jag betala tillbaka sex tusen kronor för att jag jobbade extra på sommaren. Det var tufft.",
+   "end": 193.97
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 195.47,
+   "orig_lang": "sv",
+   "orig_text": "Ja, det kallas slutlig avstämning och sker året efter. Ett tips är att ange inkomsten lite högre än du tror, så minskar risken för återkrav.",
+   "answer_start": 216.68,
+   "answer_lang": "en",
+   "answer_text": "Yes, that's called the final reconciliation, done the following year. One tip is to report income slightly higher than expected, to reduce the risk of repayment.",
+   "end": 228.32
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 229.82,
+   "orig_lang": "en",
+   "orig_text": "How much might I get? The rent went up four per cent in January.",
+   "answer_start": 240.8,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket kan jag få ungefär? Hyran höjdes med fyra procent i januari.",
+   "end": 248.06
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 249.56,
+   "orig_lang": "sv",
+   "orig_text": "Med dina uppgifter kan bidraget bli runt två tusen trehundra kronor i månaden, men Försäkringskassan räknar exakt utifrån hyresavin och bostadsytan på sjuttiofyra kvadratmeter.",
+   "answer_start": 272.63,
+   "answer_lang": "en",
+   "answer_text": "Based on your figures, the allowance would be about 2,300 kronor a month, but the Social Insurance Agency calculates exactly from the rent notice and the 74 square metres.",
+   "end": 284.63
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 286.13,
+   "orig_lang": "en",
+   "orig_text": "Do I need to submit the tenancy contract? I only have a paper copy at home.",
+   "answer_start": 297.95,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag skicka in hyreskontraktet? Jag har det bara på papper hemma.",
+   "end": 304.61
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 306.11,
+   "orig_lang": "sv",
+   "orig_text": "Du ansöker enklast på Mina sidor med bank-id och laddar upp hyresavin. Kontraktet behövs bara om de begär komplettering. Beslutet brukar komma inom sex till åtta veckor.",
+   "answer_start": 333.04,
+   "answer_lang": "en",
+   "answer_text": "The easiest way is to apply on 'My Pages' with e-ID and upload the rent notice. The contract is only needed if they ask for supplementary documents. Decisions usually come within six to eight weeks.",
+   "end": 347.58
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 349.08,
+   "orig_lang": "en",
+   "orig_text": "I don't have e-ID, my phone is too old. Can I apply on paper?",
+   "answer_start": 360.81,
+   "answer_lang": "sv",
+   "answer_text": "Jag har inget bank-id, min telefon är för gammal. Kan jag ansöka på papper?",
+   "end": 368.21
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 369.71,
+   "orig_lang": "sv",
+   "orig_text": "Ja, blanketten heter FK fyratusenåtta och finns på servicekontoret. Vi kan fylla i den tillsammans nu, och du postar den med kopia på hyresavin.",
+   "answer_start": 392.51,
+   "answer_lang": "en",
+   "answer_text": "Yes, form FK 4008, available at the service office. We can fill it in together now, and you attach a copy of the rent notice and post it.",
+   "end": 403.47
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 404.97,
+   "orig_lang": "en",
+   "orig_text": "The children live with me full-time, their father is in Norway. Does that affect the allowance?",
+   "answer_start": 418.06,
+   "answer_lang": "sv",
+   "answer_text": "Barnen bor hos mig på heltid, deras pappa bor i Norge. Påverkar det bidraget?",
+   "end": 425.92
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 427.42,
+   "orig_lang": "sv",
+   "orig_text": "Barnen ska vara folkbokförda hos dig, vilket de är. Om ett barn fyller arton eller flyttar hemifrån måste du anmäla det, eftersom bidraget då räknas om.",
+   "answer_start": 448.8,
+   "answer_lang": "en",
+   "answer_text": "The children should be registered at your address, and they are. If a child turns eighteen or moves out, that must be reported, because the allowance is recalculated.",
+   "end": 460.04
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 461.54,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I'll fill in the form now. To be safe, is it okay to write income as 290,000?",
+   "answer_start": 478.42,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag fyller i blanketten nu. Ska jag skriva inkomsten som tvåhundranittio tusen för säkerhets skull?",
+   "end": 488.48
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 489.98,
+   "orig_lang": "sv",
+   "orig_text": "Det är klokt. Skriv under, datera och ta en kopia innan du postar. Om beslutet blir fel kan du begära omprövning inom två månader.",
+   "answer_start": 513.35,
+   "answer_lang": "en",
+   "answer_text": "That's wise. Sign it, date it, and make a copy before posting. If the decision is wrong, you can request a review within two months.",
+   "end": 524.19
+  }
+ ],
+ "duration": 526.45
+}

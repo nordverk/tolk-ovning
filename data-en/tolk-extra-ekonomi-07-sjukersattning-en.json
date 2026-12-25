@@ -1,0 +1,299 @@
+{
+ "title": "残疾/疾病补助申请 sjukersättning",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Vi ska prata om sjukpenning, aktivitetsersättning och sjukersättning. Din läkare har skrivit ett medicinskt underlag.",
+   "en": "We're going to talk about sickness benefit, activity compensation and sickness compensation. Your doctor has written medical documentation."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har varit sjukskriven i åtta månader för ryggen. Nu säger Försäkringskassan att arbetsförmågan ska prövas mot hela arbetsmarknaden.",
+   "en": "I've been on sick leave for eight months with back problems. Now the Social Insurance Agency says my work capacity will be assessed against the whole labour market."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är rehabiliteringskedjan: först mot ditt vanliga arbete, sedan mot andra uppgifter hos arbetsgivaren, efter hundraåttio dagar mot normalt förekommande arbeten.",
+   "en": "That's the rehabilitation chain: first assessed against your usual job, then against other tasks with your employer, and after a hundred and eighty days against jobs that normally exist."
+  },
+  {
+   "speaker": "client",
+   "sv": "Men jag kan inte sitta länge, inte lyfta. Hur ska jag klara ett kontorsjobb? Smärtan är där varje dag.",
+   "en": "But I can't sit for long or lift heavy things. How could I do office work? The pain is there every day."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Läkarintyget måste beskriva funktionsnedsättning och aktivitetsbegränsning tydligt, inte bara diagnosen diskbråck.",
+   "en": "The medical certificate must clearly describe the functional impairment and activity limitations, not just the diagnosis of a slipped disc."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag fick avslag på sjukpenning i december. Jag överklagade, men väntan är lång och pengarna är slut.",
+   "en": "My sickness benefit was refused in December. I've appealed, but the wait is long and the money has run out."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Under överklagandet kan du ansöka om försörjningsstöd. Kommunen kan inte ersätta Försäkringskassans beslut, men vi prövar din försörjning.",
+   "en": "During the appeal you can apply for income support. The municipality can't replace the Social Insurance Agency's decision, but we'll review your livelihood."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad är skillnaden på sjukersättning och aktivitetsersättning? Jag är trettiofyra år, jag vill ju jobba igen.",
+   "en": "What's the difference between sickness compensation and activity compensation? I'm thirty-four, I want to work again."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Aktivitetsersättning är för personer under trettio år. Sjukersättning kan beviljas om arbetsförmågan är stadigvarande nedsatt med minst en fjärdedel.",
+   "en": "Activity compensation is for people under thirty. Sickness compensation can be granted if work capacity is reduced long-term by at least a quarter."
+  },
+  {
+   "speaker": "client",
+   "sv": "Stadigvarande låter så definitivt. Läkaren säger att det kan bli bättre med operation, men kön är ett år.",
+   "en": "Long-term sounds so absolute. The doctor says it might improve after surgery, but the queue is a year."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då är sjukpenning och rehabilitering rätt väg nu, med arbetsträning på tjugofem procent när läkaren tillåter.",
+   "en": "Then the right path now is sickness benefit and rehabilitation, with work training at twenty-five per cent when the doctor allows it."
+  },
+  {
+   "speaker": "client",
+   "sv": "Arbetsträning på min gamla arbetsplats? Chefen säger att det inte finns lättare uppgifter.",
+   "en": "Work training at my old workplace? My boss says there are no lighter tasks."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Arbetsgivaren har rehabiliteringsansvar och ska göra en plan för återgång i arbete. Vi kan begära ett avstämningsmöte med alla parter.",
+   "en": "The employer has rehabilitation responsibility and should draw up a return-to-work plan. We can ask all parties to attend a coordination meeting."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är rädd att bli utförsäkrad helt. Vad händer om dagarna tar slut, de där fyra hundra femtio dagarna?",
+   "en": "I'm afraid of losing my insurance completely. What happens if the days run out, those four hundred and fifty days?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då kan Arbetsförmedlingen erbjuda arbetslivsintroduktion. Det viktiga är att du inte hamnar mellan systemen utan inkomst.",
+   "en": "Then the employment service can offer work-life introduction. It's important that you don't fall between two systems with no income."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan du hjälpa mig läsa avslaget? Språket är så svårt, paragrafer och hänvisningar överallt.",
+   "en": "Can you help me read the refusal decision? The language is so difficult, full of paragraphs and references."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, vi går igenom motiveringen rad för rad med tolk, och ser om kompletterande intyg från fysioterapeuten kan stärka överklagandet.",
+   "en": "Yes, we'll go through the reasons line by line with an interpreter, and see whether a supplementary certificate from the physiotherapist can strengthen the appeal."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vi ska prata om sjukpenning, aktivitetsersättning och sjukersättning. Din läkare har skrivit ett medicinskt underlag.",
+   "answer_start": 17.88,
+   "answer_lang": "en",
+   "answer_text": "We're going to talk about sickness benefit, activity compensation and sickness compensation. Your doctor has written medical documentation.",
+   "end": 27.98
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 29.48,
+   "orig_lang": "en",
+   "orig_text": "I've been on sick leave for eight months with back problems. Now the Social Insurance Agency says my work capacity will be assessed against the whole labour market.",
+   "answer_start": 49.35,
+   "answer_lang": "sv",
+   "answer_text": "Jag har varit sjukskriven i åtta månader för ryggen. Nu säger Försäkringskassan att arbetsförmågan ska prövas mot hela arbetsmarknaden.",
+   "end": 60.42
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 61.92,
+   "orig_lang": "sv",
+   "orig_text": "Det är rehabiliteringskedjan: först mot ditt vanliga arbete, sedan mot andra uppgifter hos arbetsgivaren, efter hundraåttio dagar mot normalt förekommande arbeten.",
+   "answer_start": 82.47,
+   "answer_lang": "en",
+   "answer_text": "That's the rehabilitation chain: first assessed against your usual job, then against other tasks with your employer, and after a hundred and eighty days against jobs that normally exist.",
+   "end": 94.28
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 95.78,
+   "orig_lang": "en",
+   "orig_text": "But I can't sit for long or lift heavy things. How could I do office work? The pain is there every day.",
+   "answer_start": 112.05,
+   "answer_lang": "sv",
+   "answer_text": "Men jag kan inte sitta länge, inte lyfta. Hur ska jag klara ett kontorsjobb? Smärtan är där varje dag.",
+   "end": 121.92
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 123.42,
+   "orig_lang": "sv",
+   "orig_text": "Läkarintyget måste beskriva funktionsnedsättning och aktivitetsbegränsning tydligt, inte bara diagnosen diskbråck.",
+   "answer_start": 139.39,
+   "answer_lang": "en",
+   "answer_text": "The medical certificate must clearly describe the functional impairment and activity limitations, not just the diagnosis of a slipped disc.",
+   "end": 148.58
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 150.08,
+   "orig_lang": "en",
+   "orig_text": "My sickness benefit was refused in December. I've appealed, but the wait is long and the money has run out.",
+   "answer_start": 164.85,
+   "answer_lang": "sv",
+   "answer_text": "Jag fick avslag på sjukpenning i december. Jag överklagade, men väntan är lång och pengarna är slut.",
+   "end": 174.38
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 175.88,
+   "orig_lang": "sv",
+   "orig_text": "Under överklagandet kan du ansöka om försörjningsstöd. Kommunen kan inte ersätta Försäkringskassans beslut, men vi prövar din försörjning.",
+   "answer_start": 196.91,
+   "answer_lang": "en",
+   "answer_text": "During the appeal you can apply for income support. The municipality can't replace the Social Insurance Agency's decision, but we'll review your livelihood.",
+   "end": 207.47
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 208.97,
+   "orig_lang": "en",
+   "orig_text": "What's the difference between sickness compensation and activity compensation? I'm thirty-four, I want to work again.",
+   "answer_start": 224.91,
+   "answer_lang": "sv",
+   "answer_text": "Vad är skillnaden på sjukersättning och aktivitetsersättning? Jag är trettiofyra år, jag vill ju jobba igen.",
+   "end": 233.72
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 235.22,
+   "orig_lang": "sv",
+   "orig_text": "Aktivitetsersättning är för personer under trettio år. Sjukersättning kan beviljas om arbetsförmågan är stadigvarande nedsatt med minst en fjärdedel.",
+   "answer_start": 257.19,
+   "answer_lang": "en",
+   "answer_text": "Activity compensation is for people under thirty. Sickness compensation can be granted if work capacity is reduced long-term by at least a quarter.",
+   "end": 267.82
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 269.32,
+   "orig_lang": "en",
+   "orig_text": "Long-term sounds so absolute. The doctor says it might improve after surgery, but the queue is a year.",
+   "answer_start": 284.33,
+   "answer_lang": "sv",
+   "answer_text": "Stadigvarande låter så definitivt. Läkaren säger att det kan bli bättre med operation, men kön är ett år.",
+   "end": 294.27
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 295.77,
+   "orig_lang": "sv",
+   "orig_text": "Då är sjukpenning och rehabilitering rätt väg nu, med arbetsträning på tjugofem procent när läkaren tillåter.",
+   "answer_start": 310.81,
+   "answer_lang": "en",
+   "answer_text": "Then the right path now is sickness benefit and rehabilitation, with work training at twenty-five per cent when the doctor allows it.",
+   "end": 319.13
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 320.63,
+   "orig_lang": "en",
+   "orig_text": "Work training at my old workplace? My boss says there are no lighter tasks.",
+   "answer_start": 333.06,
+   "answer_lang": "sv",
+   "answer_text": "Arbetsträning på min gamla arbetsplats? Chefen säger att det inte finns lättare uppgifter.",
+   "end": 341.06
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 342.56,
+   "orig_lang": "sv",
+   "orig_text": "Arbetsgivaren har rehabiliteringsansvar och ska göra en plan för återgång i arbete. Vi kan begära ett avstämningsmöte med alla parter.",
+   "answer_start": 362.59,
+   "answer_lang": "en",
+   "answer_text": "The employer has rehabilitation responsibility and should draw up a return-to-work plan. We can ask all parties to attend a coordination meeting.",
+   "end": 372.79
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 374.29,
+   "orig_lang": "en",
+   "orig_text": "I'm afraid of losing my insurance completely. What happens if the days run out, those four hundred and fifty days?",
+   "answer_start": 390.33,
+   "answer_lang": "sv",
+   "answer_text": "Jag är rädd att bli utförsäkrad helt. Vad händer om dagarna tar slut, de där fyra hundra femtio dagarna?",
+   "end": 399.43
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 400.93,
+   "orig_lang": "sv",
+   "orig_text": "Då kan Arbetsförmedlingen erbjuda arbetslivsintroduktion. Det viktiga är att du inte hamnar mellan systemen utan inkomst.",
+   "answer_start": 419.9,
+   "answer_lang": "en",
+   "answer_text": "Then the employment service can offer work-life introduction. It's important that you don't fall between two systems with no income.",
+   "end": 428.8
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 430.3,
+   "orig_lang": "en",
+   "orig_text": "Can you help me read the refusal decision? The language is so difficult, full of paragraphs and references.",
+   "answer_start": 445.26,
+   "answer_lang": "sv",
+   "answer_text": "Kan du hjälpa mig läsa avslaget? Språket är så svårt, paragrafer och hänvisningar överallt.",
+   "end": 454.74
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 456.24,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vi går igenom motiveringen rad för rad med tolk, och ser om kompletterande intyg från fysioterapeuten kan stärka överklagandet.",
+   "answer_start": 473.95,
+   "answer_lang": "en",
+   "answer_text": "Yes, we'll go through the reasons line by line with an interpreter, and see whether a supplementary certificate from the physiotherapist can strengthen the appeal.",
+   "end": 483.69
+  }
+ ],
+ "duration": 485.99
+}

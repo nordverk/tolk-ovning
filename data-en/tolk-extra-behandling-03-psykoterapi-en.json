@@ -1,0 +1,316 @@
+{
+ "title": "心理治疗转介 (Remiss till psykoterapi)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Utredningen visar att du har symtom på depression och ångest utöver missbruket. Därför vill vi remittera dig till psykoterapi inom psykiatrin.",
+   "en": "The assessment shows that, besides the addiction, you have symptoms of depression and anxiety. So we want to refer you to psychiatry for psychotherapy."
+  },
+  {
+   "speaker": "client",
+   "sv": "Psykoterapi... betyder det att jag är psykiskt sjuk? Jag vill inte ha någon stämpel.",
+   "en": "Psychotherapy... does that mean I'm mentally ill? I don't want to be labelled."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det handlar om att få verktyg för att hantera tankar och känslor. Kognitiv beteendeterapi, KBT, har god evidens vid både ångest och beroende.",
+   "en": "It's about getting tools to deal with thoughts and feelings. Cognitive behavioural therapy, CBT, has good evidence for both anxiety and addiction."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har provat samtal förut, men jag slutade efter tre gånger. Det kändes som att prata i tomma luften.",
+   "en": "I tried talk therapy before, but stopped after three sessions. It felt like talking to thin air."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Den här gången samordnar vi insatserna. Terapeuten och jag har gemensamma uppföljningar, så att missbruksbehandlingen och terapin hänger ihop.",
+   "en": "This time we'll coordinate the interventions. The therapist and I will follow up together, so the addiction treatment and the psychotherapy fit together."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång väntetid är det? Jag mår sämre nu på vintern, allt känns mörkt.",
+   "en": "How long is the wait? I'm worse in winter now, everything feels grey."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Väntetiden är ungefär sex till åtta veckor. Under tiden träffar du mig varje vecka, och vid akut försämring kontaktar du psykiatriska akutmottagningen.",
+   "en": "The waiting time is about six to eight weeks. In the meantime you'll see me once a week, and if it gets acutely worse, contact the psychiatric emergency service."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ibland tänker jag att alla skulle ha det bättre utan mig. Men jag skulle aldrig göra något, tror jag.",
+   "en": "Sometimes I think everyone would be better off without me. But I don't think I would ever actually do anything."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är viktigt att du berättar det. Har du haft konkreta planer på att skada dig själv den senaste månaden?",
+   "en": "It's important that you can say that. In the past month, have you had any concrete plans to harm yourself?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Nej, inga planer. Det är mer en trötthet, som att jag inte orkar kämpa mer.",
+   "en": "No, no plans. It's more a tiredness, as if I can't keep going any more."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi gör en krisplan tillsammans med varningssignaler och telefonnummer. Självmordslinjen har öppet dygnet runt och är anonym.",
+   "en": "We'll draw up a crisis plan together, with warning signs and phone numbers. The suicide helpline is open around the clock and anonymous."
+  },
+  {
+   "speaker": "client",
+   "sv": "Behöver jag ta antidepressiv medicin också? Jag är rädd för biverkningar.",
+   "en": "Will I need antidepressants too? I'm afraid of side effects."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det bedömer läkaren vid nybesöket den tredje mars. Läkemedel kan kombineras med terapi, men beslutet är ditt efter information om för- och nackdelar.",
+   "en": "The doctor will assess that at the first appointment on 3 March. Medication can be combined with psychotherapy, but the decision is yours once you know the pros and cons."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan terapin vara på mitt modersmål? På svenska hittar jag inte orden för känslor.",
+   "en": "Can the therapy be in my mother tongue? In Swedish I can't find the words for feelings."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi bokar tolk till de första samtalen och undersöker om det finns en terapeut som talar ditt språk. Det skriver jag in i remissen.",
+   "en": "We'll book an interpreter for the first sessions and see if there's a therapist who speaks your language. I'll write that in the referral."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur många gånger blir det? Jag vill veta vad jag ger mig in på.",
+   "en": "How many sessions in total? I want to know what I'm facing."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vanligtvis tio till femton sessioner, fyrtiofem minuter en gång i veckan. Därefter utvärderar vi effekten med skattningsskalor för depression och ångest.",
+   "en": "Usually ten to fifteen sessions, once a week, forty-five minutes each. Afterwards we'll evaluate the effect with depression and anxiety scales."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej, skicka remissen. Jag vill må bättre, även om det tar tid.",
+   "en": "Okay, send the referral. I want to get better, even if it takes time."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Utredningen visar att du har symtom på depression och ångest utöver missbruket. Därför vill vi remittera dig till psykoterapi inom psykiatrin.",
+   "answer_start": 20.73,
+   "answer_lang": "en",
+   "answer_text": "The assessment shows that, besides the addiction, you have symptoms of depression and anxiety. So we want to refer you to psychiatry for psychotherapy.",
+   "end": 31.27
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 32.77,
+   "orig_lang": "en",
+   "orig_text": "Psychotherapy... does that mean I'm mentally ill? I don't want to be labelled.",
+   "answer_start": 44.41,
+   "answer_lang": "sv",
+   "answer_text": "Psykoterapi... betyder det att jag är psykiskt sjuk? Jag vill inte ha någon stämpel.",
+   "end": 51.95
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 53.45,
+   "orig_lang": "sv",
+   "orig_text": "Det handlar om att få verktyg för att hantera tankar och känslor. Kognitiv beteendeterapi, KBT, har god evidens vid både ångest och beroende.",
+   "answer_start": 75.83,
+   "answer_lang": "en",
+   "answer_text": "It's about getting tools to deal with thoughts and feelings. Cognitive behavioural therapy, CBT, has good evidence for both anxiety and addiction.",
+   "end": 86.58
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 88.08,
+   "orig_lang": "en",
+   "orig_text": "I tried talk therapy before, but stopped after three sessions. It felt like talking to thin air.",
+   "answer_start": 102.29,
+   "answer_lang": "sv",
+   "answer_text": "Jag har provat samtal förut, men jag slutade efter tre gånger. Det kändes som att prata i tomma luften.",
+   "end": 111.39
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 112.89,
+   "orig_lang": "sv",
+   "orig_text": "Den här gången samordnar vi insatserna. Terapeuten och jag har gemensamma uppföljningar, så att missbruksbehandlingen och terapin hänger ihop.",
+   "answer_start": 133.45,
+   "answer_lang": "en",
+   "answer_text": "This time we'll coordinate the interventions. The therapist and I will follow up together, so the addiction treatment and the psychotherapy fit together.",
+   "end": 143.48
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 144.98,
+   "orig_lang": "en",
+   "orig_text": "How long is the wait? I'm worse in winter now, everything feels grey.",
+   "answer_start": 156.43,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång väntetid är det? Jag mår sämre nu på vintern, allt känns mörkt.",
+   "end": 163.52
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 165.02,
+   "orig_lang": "sv",
+   "orig_text": "Väntetiden är ungefär sex till åtta veckor. Under tiden träffar du mig varje vecka, och vid akut försämring kontaktar du psykiatriska akutmottagningen.",
+   "answer_start": 186.88,
+   "answer_lang": "en",
+   "answer_text": "The waiting time is about six to eight weeks. In the meantime you'll see me once a week, and if it gets acutely worse, contact the psychiatric emergency service.",
+   "end": 197.92
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 199.42,
+   "orig_lang": "en",
+   "orig_text": "Sometimes I think everyone would be better off without me. But I don't think I would ever actually do anything.",
+   "answer_start": 213.07,
+   "answer_lang": "sv",
+   "answer_text": "Ibland tänker jag att alla skulle ha det bättre utan mig. Men jag skulle aldrig göra något, tror jag.",
+   "end": 221.28
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 222.78,
+   "orig_lang": "sv",
+   "orig_text": "Det är viktigt att du berättar det. Har du haft konkreta planer på att skada dig själv den senaste månaden?",
+   "answer_start": 238.05,
+   "answer_lang": "en",
+   "answer_text": "It's important that you can say that. In the past month, have you had any concrete plans to harm yourself?",
+   "end": 245.61
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 247.11,
+   "orig_lang": "en",
+   "orig_text": "No, no plans. It's more a tiredness, as if I can't keep going any more.",
+   "answer_start": 259.49,
+   "answer_lang": "sv",
+   "answer_text": "Nej, inga planer. Det är mer en trötthet, som att jag inte orkar kämpa mer.",
+   "end": 266.89
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 268.39,
+   "orig_lang": "sv",
+   "orig_text": "Vi gör en krisplan tillsammans med varningssignaler och telefonnummer. Självmordslinjen har öppet dygnet runt och är anonym.",
+   "answer_start": 287.13,
+   "answer_lang": "en",
+   "answer_text": "We'll draw up a crisis plan together, with warning signs and phone numbers. The suicide helpline is open around the clock and anonymous.",
+   "end": 296.76
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 298.26,
+   "orig_lang": "en",
+   "orig_text": "Will I need antidepressants too? I'm afraid of side effects.",
+   "answer_start": 308.82,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag ta antidepressiv medicin också? Jag är rädd för biverkningar.",
+   "end": 316.14
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 317.64,
+   "orig_lang": "sv",
+   "orig_text": "Det bedömer läkaren vid nybesöket den tredje mars. Läkemedel kan kombineras med terapi, men beslutet är ditt efter information om för- och nackdelar.",
+   "answer_start": 339.8,
+   "answer_lang": "en",
+   "answer_text": "The doctor will assess that at the first appointment on 3 March. Medication can be combined with psychotherapy, but the decision is yours once you know the pros and cons.",
+   "end": 351.56
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 353.06,
+   "orig_lang": "en",
+   "orig_text": "Can the therapy be in my mother tongue? In Swedish I can't find the words for feelings.",
+   "answer_start": 365.73,
+   "answer_lang": "sv",
+   "answer_text": "Kan terapin vara på mitt modersmål? På svenska hittar jag inte orden för känslor.",
+   "end": 373.2
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 374.7,
+   "orig_lang": "sv",
+   "orig_text": "Vi bokar tolk till de första samtalen och undersöker om det finns en terapeut som talar ditt språk. Det skriver jag in i remissen.",
+   "answer_start": 393.05,
+   "answer_lang": "en",
+   "answer_text": "We'll book an interpreter for the first sessions and see if there's a therapist who speaks your language. I'll write that in the referral.",
+   "end": 401.74
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 403.24,
+   "orig_lang": "en",
+   "orig_text": "How many sessions in total? I want to know what I'm facing.",
+   "answer_start": 413.1,
+   "answer_lang": "sv",
+   "answer_text": "Hur många gånger blir det? Jag vill veta vad jag ger mig in på.",
+   "end": 419.13
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 420.63,
+   "orig_lang": "sv",
+   "orig_text": "Vanligtvis tio till femton sessioner, fyrtiofem minuter en gång i veckan. Därefter utvärderar vi effekten med skattningsskalor för depression och ångest.",
+   "answer_start": 443.34,
+   "answer_lang": "en",
+   "answer_text": "Usually ten to fifteen sessions, once a week, forty-five minutes each. Afterwards we'll evaluate the effect with depression and anxiety scales.",
+   "end": 453.92
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 455.42,
+   "orig_lang": "en",
+   "orig_text": "Okay, send the referral. I want to get better, even if it takes time.",
+   "answer_start": 467.34,
+   "answer_lang": "sv",
+   "answer_text": "Okej, skicka remissen. Jag vill må bättre, även om det tar tid.",
+   "end": 474.83
+  }
+ ],
+ "duration": 477.14
+}

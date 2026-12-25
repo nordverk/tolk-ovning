@@ -1,0 +1,282 @@
+{
+ "title": "强制措施 08 公共法律援助人会面",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Detta möte är med ditt offentliga biträde inför förhandlingen; jag är socialsekreterare, men biträdet företräder enbart dig och har tystnadsplikt.",
+   "en": "This meeting is with your public counsel before the hearing; I'm the social worker, but counsel represents only you and is bound by confidentiality."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag berätta sanningen för biträdet, även om jag drack förra veckan? Berättar hen det för domstolen?",
+   "en": "Can I tell counsel the truth, even if I drank last week? Will he tell the court?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Biträdet får inte lämna ut dina uppgifter utan ditt samtycke, men strategin bör bygga på fakta som kan styrkas, till exempel provsvar och behandlingsintyg.",
+   "en": "Without your consent, counsel may not disclose your information, but the strategy should be based on verifiable facts, such as test results and treatment certificates."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill säga att jag samtycker till frivillig vård på behandlingshemmet i Alvesta. Hjälper det min sak?",
+   "en": "I want to say I agree to voluntary treatment at the treatment institution in Alvesta. Will that help my case?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Samtycke till frivillig vård är centralt, eftersom LVM kräver att vårdbehovet inte kan tillgodoses frivilligt. Biträdet kommer att yrka avslag på ansökan i första hand.",
+   "en": "Consent to voluntary treatment is crucial, because LVM requires that the treatment need cannot be met voluntarily. Counsel will first request that the application be refused."
+  },
+  {
+   "speaker": "client",
+   "sv": "I andra hand då? Jurister säger alltid i första hand och i andra hand, vad betyder det?",
+   "en": "And secondly? Lawyers always say firstly and secondly, what does that mean?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "I andra hand kan biträdet yrka kortare vårdtid eller vård i annan form enligt tjugosjunde paragrafen, om rätten ändå bifaller ansökan.",
+   "en": "Secondly, if the court still grants the application, counsel can request a shorter care period or care in another form under section 27."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får biträdet betalt av mig om jag förlorar? Jag har skulder hos Kronofogden redan.",
+   "en": "If I lose, do I have to pay counsel's fee? I already owe money to the enforcement authority."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Offentligt biträde bekostas av staten enligt rättshjälpslagen, oavsett utgången i målet, och du behöver inte betala arvode eller utlägg.",
+   "en": "Public counsel is paid by the state under the Legal Aid Act, regardless of the outcome, and you don't pay fees or expenses."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag byta biträde? Den förra svarade aldrig på telefon och kom sent till mötet.",
+   "en": "Can I change counsel? The last one never answered the phone and was late to meetings."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Byte kräver särskilda skäl och beslutas av förvaltningsrätten; du bör dokumentera bristande kontakt och framföra önskemålet skriftligt så snart som möjligt.",
+   "en": "Changing requires special reasons and is decided by the administrative court; you should document the poor contact and submit a written request as soon as possible."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad ska jag ta med till förhandlingen den tjugonde mars? Pass, intyg, systerns telefonnummer?",
+   "en": "What should I bring to the hearing on 20 March? Passport, certificates, my sister's phone number?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ta legitimation, behandlingsintyg, provsvar från de senaste sex veckorna och en lista på stödpersoner. Biträdet lämnar in handlingarna i förväg.",
+   "en": "Bring ID, treatment certificates, test results from the last six weeks and a list of support persons. Counsel will submit the documents in advance."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag blir nervös och pratar för fort. Kan vi öva på frågorna domaren brukar ställa?",
+   "en": "I'll be nervous and speak too fast. Can we practise the questions the judge usually asks?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, vi övar på din berättelse, inställningen till vård och planen för boende, arbete och återfallsprevention efter utskrivning.",
+   "en": "Yes, we'll practise your statement, your attitude to treatment, and your plans for housing, work and relapse prevention after discharge."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bra. Och säg till biträdet att jag vill ha tolk vid varje samtal, inte bara i domstolen.",
+   "en": "Good. Tell counsel I want an interpreter at every meeting, not just in court."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Detta möte är med ditt offentliga biträde inför förhandlingen; jag är socialsekreterare, men biträdet företräder enbart dig och har tystnadsplikt.",
+   "answer_start": 18.35,
+   "answer_lang": "en",
+   "answer_text": "This meeting is with your public counsel before the hearing; I'm the social worker, but counsel represents only you and is bound by confidentiality.",
+   "end": 27.75
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 29.25,
+   "orig_lang": "en",
+   "orig_text": "Can I tell counsel the truth, even if I drank last week? Will he tell the court?",
+   "answer_start": 41.4,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag berätta sanningen för biträdet, även om jag drack förra veckan? Berättar hen det för domstolen?",
+   "end": 50.24
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 51.74,
+   "orig_lang": "sv",
+   "orig_text": "Biträdet får inte lämna ut dina uppgifter utan ditt samtycke, men strategin bör bygga på fakta som kan styrkas, till exempel provsvar och behandlingsintyg.",
+   "answer_start": 71.73,
+   "answer_lang": "en",
+   "answer_text": "Without your consent, counsel may not disclose your information, but the strategy should be based on verifiable facts, such as test results and treatment certificates.",
+   "end": 82.5
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 84.0,
+   "orig_lang": "en",
+   "orig_text": "I want to say I agree to voluntary treatment at the treatment institution in Alvesta. Will that help my case?",
+   "answer_start": 98.82,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill säga att jag samtycker till frivillig vård på behandlingshemmet i Alvesta. Hjälper det min sak?",
+   "end": 107.05
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 108.55,
+   "orig_lang": "sv",
+   "orig_text": "Samtycke till frivillig vård är centralt, eftersom LVM kräver att vårdbehovet inte kan tillgodoses frivilligt. Biträdet kommer att yrka avslag på ansökan i första hand.",
+   "answer_start": 133.42,
+   "answer_lang": "en",
+   "answer_text": "Consent to voluntary treatment is crucial, because LVM requires that the treatment need cannot be met voluntarily. Counsel will first request that the application be refused.",
+   "end": 145.3
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 146.8,
+   "orig_lang": "en",
+   "orig_text": "And secondly? Lawyers always say firstly and secondly, what does that mean?",
+   "answer_start": 158.67,
+   "answer_lang": "sv",
+   "answer_text": "I andra hand då? Jurister säger alltid i första hand och i andra hand, vad betyder det?",
+   "end": 166.76
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 168.26,
+   "orig_lang": "sv",
+   "orig_text": "I andra hand kan biträdet yrka kortare vårdtid eller vård i annan form enligt tjugosjunde paragrafen, om rätten ändå bifaller ansökan.",
+   "answer_start": 186.01,
+   "answer_lang": "en",
+   "answer_text": "Secondly, if the court still grants the application, counsel can request a shorter care period or care in another form under section 27.",
+   "end": 195.71
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 197.21,
+   "orig_lang": "en",
+   "orig_text": "If I lose, do I have to pay counsel's fee? I already owe money to the enforcement authority.",
+   "answer_start": 211.0,
+   "answer_lang": "sv",
+   "answer_text": "Får biträdet betalt av mig om jag förlorar? Jag har skulder hos Kronofogden redan.",
+   "end": 219.05
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 220.55,
+   "orig_lang": "sv",
+   "orig_text": "Offentligt biträde bekostas av staten enligt rättshjälpslagen, oavsett utgången i målet, och du behöver inte betala arvode eller utlägg.",
+   "answer_start": 238.52,
+   "answer_lang": "en",
+   "answer_text": "Public counsel is paid by the state under the Legal Aid Act, regardless of the outcome, and you don't pay fees or expenses.",
+   "end": 246.75
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 248.25,
+   "orig_lang": "en",
+   "orig_text": "Can I change counsel? The last one never answered the phone and was late to meetings.",
+   "answer_start": 260.59,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag byta biträde? Den förra svarade aldrig på telefon och kom sent till mötet.",
+   "end": 268.64
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 270.14,
+   "orig_lang": "sv",
+   "orig_text": "Byte kräver särskilda skäl och beslutas av förvaltningsrätten; du bör dokumentera bristande kontakt och framföra önskemålet skriftligt så snart som möjligt.",
+   "answer_start": 289.8,
+   "answer_lang": "en",
+   "answer_text": "Changing requires special reasons and is decided by the administrative court; you should document the poor contact and submit a written request as soon as possible.",
+   "end": 299.88
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 301.38,
+   "orig_lang": "en",
+   "orig_text": "What should I bring to the hearing on 20 March? Passport, certificates, my sister's phone number?",
+   "answer_start": 315.82,
+   "answer_lang": "sv",
+   "answer_text": "Vad ska jag ta med till förhandlingen den tjugonde mars? Pass, intyg, systerns telefonnummer?",
+   "end": 324.88
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 326.38,
+   "orig_lang": "sv",
+   "orig_text": "Ta legitimation, behandlingsintyg, provsvar från de senaste sex veckorna och en lista på stödpersoner. Biträdet lämnar in handlingarna i förväg.",
+   "answer_start": 349.23,
+   "answer_lang": "en",
+   "answer_text": "Bring ID, treatment certificates, test results from the last six weeks and a list of support persons. Counsel will submit the documents in advance.",
+   "end": 360.2
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 361.7,
+   "orig_lang": "en",
+   "orig_text": "I'll be nervous and speak too fast. Can we practise the questions the judge usually asks?",
+   "answer_start": 375.21,
+   "answer_lang": "sv",
+   "answer_text": "Jag blir nervös och pratar för fort. Kan vi öva på frågorna domaren brukar ställa?",
+   "end": 383.09
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 384.59,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vi övar på din berättelse, inställningen till vård och planen för boende, arbete och återfallsprevention efter utskrivning.",
+   "answer_start": 402.71,
+   "answer_lang": "en",
+   "answer_text": "Yes, we'll practise your statement, your attitude to treatment, and your plans for housing, work and relapse prevention after discharge.",
+   "end": 411.66
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 413.16,
+   "orig_lang": "en",
+   "orig_text": "Good. Tell counsel I want an interpreter at every meeting, not just in court.",
+   "answer_start": 425.17,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Och säg till biträdet att jag vill ha tolk vid varje samtal, inte bara i domstolen.",
+   "end": 432.86
+  }
+ ],
+ "duration": 435.11
+}

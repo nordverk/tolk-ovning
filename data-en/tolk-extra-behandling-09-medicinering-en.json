@@ -1,0 +1,316 @@
+{
+ "title": "药物治疗依从性谈话 (Medicinering och följsamhet)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "I dag följer vi upp din medicinering mot alkoholberoende. Du har tagit naltrexon i fyra veckor, hur har det fungerat?",
+   "en": "Today we're following up your medication for alcohol dependence. You've been taking naltrexone for four weeks now, how is it working?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Sugen är mindre, faktiskt. Men ibland glömmer jag tabletten på morgonen när jag har bråttom.",
+   "en": "The craving really has decreased. But sometimes in the morning rush I forget to take it."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Följsamhet är avgörande för effekten. En dosett eller påminnelse i mobilen klockan åtta varje morgon kan hjälpa.",
+   "en": "Adherence is crucial for the effect. A pill organiser or a phone reminder at eight every morning can help."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag fick illamående första veckan och huvudvärk. Nu är det bättre, men jag undrar om levern tar skada.",
+   "en": "The first week I felt sick and had headaches. It's better now, but I worry about liver damage."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi kontrollerar levervärdena med blodprov var fjärde vecka. Dina senaste värden hade förbättrats sedan du minskade drickandet.",
+   "en": "We check your liver function with blood tests every four weeks. Your latest values have improved since you cut down on drinking."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag dricker ändå, med medicinen i kroppen? Blir jag sjuk?",
+   "en": "What happens if I drink anyway while taking the medicine? Will I get ill?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Naltrexon blockerar belöningseffekten, så alkoholen ger mindre rus. Det är inte farligt på samma sätt som antabus, men målet är fortfarande nykterhet.",
+   "en": "Naltrexone blocks the reward effect, so alcohol gives less of a high. It's not dangerous like disulfiram, but the goal is still to stop drinking."
+  },
+  {
+   "speaker": "client",
+   "sv": "Antabus provade jag för fem år sedan. Jag drack ändå och blev jättesjuk, det var hemskt.",
+   "en": "I tried disulfiram five years ago. I drank anyway and got really ill, it was terrifying."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Därför valde läkaren naltrexon den här gången. Alternativet akamprosat tas tre gånger dagligen, vilket kräver mer planering.",
+   "en": "That's why the doctor chose naltrexone this time. The alternative, acamprosate, is taken three times a day and needs more planning."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag tar också blodtrycksmedicin och något för sömnen. Kan de krocka med varandra?",
+   "en": "I also take blood pressure medicine and sleeping tablets. Will they conflict with each other?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Apotekaren gör en läkemedelsgenomgång nästa tisdag. Ta med alla förpackningar, även receptfria preparat och naturmedel.",
+   "en": "The pharmacist will do a medication review next Tuesday. Please bring all your medicine boxes, including over-the-counter and herbal products."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ibland tänker jag att jag klarar mig utan medicin nu när det går bra. Kan jag sluta?",
+   "en": "Sometimes I think, now that things are better, I could manage without the medicine. Can I stop?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Behandlingen rekommenderas i minst sex månader. Att sluta för tidigt ökar återfallsrisken, så diskutera alltid med läkaren först.",
+   "en": "Treatment for at least six months is recommended. Stopping too early increases the risk of relapse, so always talk to the doctor first."
+  },
+  {
+   "speaker": "client",
+   "sv": "Receptet går ut snart. Hur förnyar jag det, och vad kostar medicinen per månad?",
+   "en": "My prescription is about to expire. How do I renew it, and how much does the medicine cost per month?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Läkaren förnyar receptet vid besöket den artonde februari. Kostnaden ingår i högkostnadsskyddet, så du betalar högst tolvhundra kronor per år.",
+   "en": "The doctor will renew it at your appointment on 18 February. The cost is included in the high-cost protection, you pay at most twelve hundred kronor a year."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det är bra. Jag vill fortsätta, för första gången på länge känns det som att jag har kontroll.",
+   "en": "Great. I want to keep going, for the first time in a long while I feel in control of the situation."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi bokar nästa uppföljning om fyra veckor, med blodprov dagen före klockan åtta trettio, fastande.",
+   "en": "We'll book the next follow-up in four weeks, with a fasting blood test at half past eight the day before."
+  },
+  {
+   "speaker": "client",
+   "sv": "Fastande, okej. Jag skriver in det i kalendern direkt så jag inte glömmer.",
+   "en": "Fasting, okay. I'll put it in my calendar straight away so I don't forget."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I dag följer vi upp din medicinering mot alkoholberoende. Du har tagit naltrexon i fyra veckor, hur har det fungerat?",
+   "answer_start": 18.39,
+   "answer_lang": "en",
+   "answer_text": "Today we're following up your medication for alcohol dependence. You've been taking naltrexone for four weeks now, how is it working?",
+   "end": 27.63
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 29.13,
+   "orig_lang": "en",
+   "orig_text": "The craving really has decreased. But sometimes in the morning rush I forget to take it.",
+   "answer_start": 41.56,
+   "answer_lang": "sv",
+   "answer_text": "Sugen är mindre, faktiskt. Men ibland glömmer jag tabletten på morgonen när jag har bråttom.",
+   "end": 50.18
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 51.68,
+   "orig_lang": "sv",
+   "orig_text": "Följsamhet är avgörande för effekten. En dosett eller påminnelse i mobilen klockan åtta varje morgon kan hjälpa.",
+   "answer_start": 69.57,
+   "answer_lang": "en",
+   "answer_text": "Adherence is crucial for the effect. A pill organiser or a phone reminder at eight every morning can help.",
+   "end": 77.61
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 79.11,
+   "orig_lang": "en",
+   "orig_text": "The first week I felt sick and had headaches. It's better now, but I worry about liver damage.",
+   "answer_start": 92.57,
+   "answer_lang": "sv",
+   "answer_text": "Jag fick illamående första veckan och huvudvärk. Nu är det bättre, men jag undrar om levern tar skada.",
+   "end": 101.64
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 103.14,
+   "orig_lang": "sv",
+   "orig_text": "Vi kontrollerar levervärdena med blodprov var fjärde vecka. Dina senaste värden hade förbättrats sedan du minskade drickandet.",
+   "answer_start": 121.93,
+   "answer_lang": "en",
+   "answer_text": "We check your liver function with blood tests every four weeks. Your latest values have improved since you cut down on drinking.",
+   "end": 130.81
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 132.31,
+   "orig_lang": "en",
+   "orig_text": "What happens if I drink anyway while taking the medicine? Will I get ill?",
+   "answer_start": 143.24,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag dricker ändå, med medicinen i kroppen? Blir jag sjuk?",
+   "end": 150.26
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 151.76,
+   "orig_lang": "sv",
+   "orig_text": "Naltrexon blockerar belöningseffekten, så alkoholen ger mindre rus. Det är inte farligt på samma sätt som antabus, men målet är fortfarande nykterhet.",
+   "answer_start": 174.19,
+   "answer_lang": "en",
+   "answer_text": "Naltrexone blocks the reward effect, so alcohol gives less of a high. It's not dangerous like disulfiram, but the goal is still to stop drinking.",
+   "end": 185.16
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 186.66,
+   "orig_lang": "en",
+   "orig_text": "I tried disulfiram five years ago. I drank anyway and got really ill, it was terrifying.",
+   "answer_start": 200.82,
+   "answer_lang": "sv",
+   "answer_text": "Antabus provade jag för fem år sedan. Jag drack ändå och blev jättesjuk, det var hemskt.",
+   "end": 209.37
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 210.87,
+   "orig_lang": "sv",
+   "orig_text": "Därför valde läkaren naltrexon den här gången. Alternativet akamprosat tas tre gånger dagligen, vilket kräver mer planering.",
+   "answer_start": 230.93,
+   "answer_lang": "en",
+   "answer_text": "That's why the doctor chose naltrexone this time. The alternative, acamprosate, is taken three times a day and needs more planning.",
+   "end": 240.67
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 242.17,
+   "orig_lang": "en",
+   "orig_text": "I also take blood pressure medicine and sleeping tablets. Will they conflict with each other?",
+   "answer_start": 254.88,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar också blodtrycksmedicin och något för sömnen. Kan de krocka med varandra?",
+   "end": 262.27
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 263.77,
+   "orig_lang": "sv",
+   "orig_text": "Apotekaren gör en läkemedelsgenomgång nästa tisdag. Ta med alla förpackningar, även receptfria preparat och naturmedel.",
+   "answer_start": 282.51,
+   "answer_lang": "en",
+   "answer_text": "The pharmacist will do a medication review next Tuesday. Please bring all your medicine boxes, including over-the-counter and herbal products.",
+   "end": 292.83
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 294.33,
+   "orig_lang": "en",
+   "orig_text": "Sometimes I think, now that things are better, I could manage without the medicine. Can I stop?",
+   "answer_start": 307.65,
+   "answer_lang": "sv",
+   "answer_text": "Ibland tänker jag att jag klarar mig utan medicin nu när det går bra. Kan jag sluta?",
+   "end": 314.9
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 316.4,
+   "orig_lang": "sv",
+   "orig_text": "Behandlingen rekommenderas i minst sex månader. Att sluta för tidigt ökar återfallsrisken, så diskutera alltid med läkaren först.",
+   "answer_start": 336.49,
+   "answer_lang": "en",
+   "answer_text": "Treatment for at least six months is recommended. Stopping too early increases the risk of relapse, so always talk to the doctor first.",
+   "end": 346.41
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 347.91,
+   "orig_lang": "en",
+   "orig_text": "My prescription is about to expire. How do I renew it, and how much does the medicine cost per month?",
+   "answer_start": 362.54,
+   "answer_lang": "sv",
+   "answer_text": "Receptet går ut snart. Hur förnyar jag det, och vad kostar medicinen per månad?",
+   "end": 370.17
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 371.67,
+   "orig_lang": "sv",
+   "orig_text": "Läkaren förnyar receptet vid besöket den artonde februari. Kostnaden ingår i högkostnadsskyddet, så du betalar högst tolvhundra kronor per år.",
+   "answer_start": 393.27,
+   "answer_lang": "en",
+   "answer_text": "The doctor will renew it at your appointment on 18 February. The cost is included in the high-cost protection, you pay at most twelve hundred kronor a year.",
+   "end": 404.02
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 405.52,
+   "orig_lang": "en",
+   "orig_text": "Great. I want to keep going, for the first time in a long while I feel in control of the situation.",
+   "answer_start": 419.73,
+   "answer_lang": "sv",
+   "answer_text": "Det är bra. Jag vill fortsätta, för första gången på länge känns det som att jag har kontroll.",
+   "end": 426.91
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 428.41,
+   "orig_lang": "sv",
+   "orig_text": "Vi bokar nästa uppföljning om fyra veckor, med blodprov dagen före klockan åtta trettio, fastande.",
+   "answer_start": 442.79,
+   "answer_lang": "en",
+   "answer_text": "We'll book the next follow-up in four weeks, with a fasting blood test at half past eight the day before.",
+   "end": 449.61
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 451.11,
+   "orig_lang": "en",
+   "orig_text": "Fasting, okay. I'll put it in my calendar straight away so I don't forget.",
+   "answer_start": 462.93,
+   "answer_lang": "sv",
+   "answer_text": "Fastande, okej. Jag skriver in det i kalendern direkt så jag inte glömmer.",
+   "end": 470.17
+  }
+ ],
+ "duration": 472.5
+}

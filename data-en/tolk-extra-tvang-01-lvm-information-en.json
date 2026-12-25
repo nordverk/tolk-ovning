@@ -1,0 +1,282 @@
+{
+ "title": "强制措施 01 LVM信息告知",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Jag ska informera dig om att socialnämnden i Växjö har beslutat att inleda en utredning enligt lagen om vård av missbrukare i vissa fall, LVM, och att du har rätt till tolk och offentligt biträde.",
+   "en": "I need to inform you that the social welfare board in Växjö municipality has decided to open an investigation under the Act on Care of Addicts in Certain Cases, LVM, and that you have the right to an interpreter and public counsel."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vänta... betyder det att ni ska låsa in mig? Jag har ju slutat dricka nästan helt, det var bara den där helgen i november.",
+   "en": "Wait... does that mean you're going to lock me up? I've almost stopped drinking, I only drank that one weekend in November."
+  },
+  {
+   "speaker": "soc",
+   "sv": "En utredning är inte ett beslut om tvångsvård. Enligt fjärde paragrafen LVM krävs att missbruket är fortgående, att vårdbehovet inte kan tillgodoses frivilligt och att någon av de tre indikationerna är uppfylld.",
+   "en": "An investigation is not the same as a decision on compulsory treatment. Under section 4 of LVM, there must be ongoing addiction, the treatment need cannot be met voluntarily, and one of three indications must be met."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vilka indikationer då? Jag har lägenhet, jag äter, jag har inte skadat någon annan, så jag förstår inte.",
+   "en": "What indications? I have a flat, I eat, I haven't hurt anyone, so I don't understand."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Indikationerna är allvarlig fara för din fysiska eller psykiska hälsa, uppenbar risk att förstöra ditt liv, eller risk att allvarligt skada dig själv eller någon närstående.",
+   "en": "The indications are: serious danger to your physical or mental health, an obvious risk of destroying your life, or a risk of seriously harming yourself or someone close to you."
+  },
+  {
+   "speaker": "client",
+   "sv": "Men läkaren på akuten skrev bara att jag hade två komma åtta promille den sjätte december. Det är väl inte tillräckligt?",
+   "en": "But the emergency doctor only wrote that my blood alcohol level was two point eight per mille on 6 December. That isn't enough, is it?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi väger samman orosanmälningar från polisen, sjukvårdens journalutdrag, dina tre LOB-omhändertaganden under hösten och att du uteblivit från beroendemottagningen fyra gånger.",
+   "en": "We'll weigh together police concern reports, excerpts from medical records, your three detentions by police for intoxication this autumn, and your four missed appointments at the addiction clinic."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag uteblev för att bussen... eller, ärligt talat, jag skämdes. Men jag vill ha hjälp, bara inte på ett låst LVM-hem långt borta.",
+   "en": "I missed them because of the bus... or honestly, I felt ashamed. But I want help, just not at a distant, locked LVM institution."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är viktigt att du säger det, för frivilliga insatser enligt socialtjänstlagen ska alltid prövas först. Vi ska dokumentera din inställning i utredningen som ska vara klar senast den tjugonde januari.",
+   "en": "It's important that you say that, because voluntary measures under the Social Services Act must be tried first. We'll record your attitude in the investigation, which should be completed by 20 January at the latest."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag säger nej till allt och ni ändå tycker att jag behöver vård? Vem bestämmer till slut?",
+   "en": "What happens if I refuse everything and you still think I need treatment? Who decides in the end?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då kan socialnämnden ansöka hos förvaltningsrätten i Växjö om vård enligt LVM. Domstolen håller muntlig förhandling och du får ett offentligt biträde som företräder dig kostnadsfritt.",
+   "en": "Then the social welfare board can apply to the administrative court in Växjö for LVM care. The court holds an oral hearing, and you'll get public counsel who represents you free of charge."
+  },
+  {
+   "speaker": "client",
+   "sv": "Och om jag blir akut dålig innan dess? Kan ni ta mig direkt från gatan, utan domstol?",
+   "en": "And if my condition suddenly gets worse before that? Can you take me straight off the street without a court?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vid akut fara kan socialnämnden besluta om omedelbart omhändertagande enligt elfte paragrafen, men ansökan om vård måste då lämnas till förvaltningsrätten inom en vecka.",
+   "en": "In acute danger, the social welfare board can decide on immediate admission under section 11, but must submit the care application to the administrative court within a week."
+  },
+  {
+   "speaker": "client",
+   "sv": "En vecka... och hur länge kan tvångsvården pågå om domstolen säger ja? Jag har hört sex månader.",
+   "en": "A week... and if the court grants it, how long can compulsory treatment last? I've heard six months."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vården får pågå högst sex månader från omhändertagandet enligt tjugonde paragrafen, och den ska upphöra tidigare om syftet är uppnått. Statens institutionsstyrelse, SiS, ansvarar för LVM-hemmen.",
+   "en": "Under section 20, care lasts at most six months from admission, and should end earlier when the purpose is achieved. The National Board of Institutional Care, SiS, runs the LVM institutions."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej, jag vill läsa utredningen innan ni skickar den, och jag vill träffa biträdet först. Skriv upp det, snälla.",
+   "en": "Okay, I want to read the investigation report before you submit it, and meet the counsel first. Please note that down, I beg you."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag ska informera dig om att socialnämnden i Växjö har beslutat att inleda en utredning enligt lagen om vård av missbrukare i vissa fall, LVM, och att du har rätt till tolk och offentligt biträde.",
+   "answer_start": 23.07,
+   "answer_lang": "en",
+   "answer_text": "I need to inform you that the social welfare board in Växjö municipality has decided to open an investigation under the Act on Care of Addicts in Certain Cases, LVM, and that you have the right to an interpreter and public counsel.",
+   "end": 37.57
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 39.07,
+   "orig_lang": "en",
+   "orig_text": "Wait... does that mean you're going to lock me up? I've almost stopped drinking, I only drank that one weekend in November.",
+   "answer_start": 54.36,
+   "answer_lang": "sv",
+   "answer_text": "Vänta... betyder det att ni ska låsa in mig? Jag har ju slutat dricka nästan helt, det var bara den där helgen i november.",
+   "end": 63.51
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 65.01,
+   "orig_lang": "sv",
+   "orig_text": "En utredning är inte ett beslut om tvångsvård. Enligt fjärde paragrafen LVM krävs att missbruket är fortgående, att vårdbehovet inte kan tillgodoses frivilligt och att någon av de tre indikationerna är uppfylld.",
+   "answer_start": 93.29,
+   "answer_lang": "en",
+   "answer_text": "An investigation is not the same as a decision on compulsory treatment. Under section 4 of LVM, there must be ongoing addiction, the treatment need cannot be met voluntarily, and one of three indications must be met.",
+   "end": 108.26
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 109.76,
+   "orig_lang": "en",
+   "orig_text": "What indications? I have a flat, I eat, I haven't hurt anyone, so I don't understand.",
+   "answer_start": 124.11,
+   "answer_lang": "sv",
+   "answer_text": "Vilka indikationer då? Jag har lägenhet, jag äter, jag har inte skadat någon annan, så jag förstår inte.",
+   "end": 133.33
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 134.83,
+   "orig_lang": "sv",
+   "orig_text": "Indikationerna är allvarlig fara för din fysiska eller psykiska hälsa, uppenbar risk att förstöra ditt liv, eller risk att allvarligt skada dig själv eller någon närstående.",
+   "answer_start": 155.57,
+   "answer_lang": "en",
+   "answer_text": "The indications are: serious danger to your physical or mental health, an obvious risk of destroying your life, or a risk of seriously harming yourself or someone close to you.",
+   "end": 166.88
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 168.38,
+   "orig_lang": "en",
+   "orig_text": "But the emergency doctor only wrote that my blood alcohol level was two point eight per mille on 6 December. That isn't enough, is it?",
+   "answer_start": 185.82,
+   "answer_lang": "sv",
+   "answer_text": "Men läkaren på akuten skrev bara att jag hade två komma åtta promille den sjätte december. Det är väl inte tillräckligt?",
+   "end": 194.61
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 196.11,
+   "orig_lang": "sv",
+   "orig_text": "Vi väger samman orosanmälningar från polisen, sjukvårdens journalutdrag, dina tre LOB-omhändertaganden under hösten och att du uteblivit från beroendemottagningen fyra gånger.",
+   "answer_start": 218.68,
+   "answer_lang": "en",
+   "answer_text": "We'll weigh together police concern reports, excerpts from medical records, your three detentions by police for intoxication this autumn, and your four missed appointments at the addiction clinic.",
+   "end": 230.39
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 231.89,
+   "orig_lang": "en",
+   "orig_text": "I missed them because of the bus... or honestly, I felt ashamed. But I want help, just not at a distant, locked LVM institution.",
+   "answer_start": 250.22,
+   "answer_lang": "sv",
+   "answer_text": "Jag uteblev för att bussen... eller, ärligt talat, jag skämdes. Men jag vill ha hjälp, bara inte på ett låst LVM-hem långt borta.",
+   "end": 261.0
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 262.5,
+   "orig_lang": "sv",
+   "orig_text": "Det är viktigt att du säger det, för frivilliga insatser enligt socialtjänstlagen ska alltid prövas först. Vi ska dokumentera din inställning i utredningen som ska vara klar senast den tjugonde januari.",
+   "answer_start": 288.44,
+   "answer_lang": "en",
+   "answer_text": "It's important that you say that, because voluntary measures under the Social Services Act must be tried first. We'll record your attitude in the investigation, which should be completed by 20 January at the latest.",
+   "end": 302.79
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 304.29,
+   "orig_lang": "en",
+   "orig_text": "What happens if I refuse everything and you still think I need treatment? Who decides in the end?",
+   "answer_start": 317.66,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag säger nej till allt och ni ändå tycker att jag behöver vård? Vem bestämmer till slut?",
+   "end": 325.89
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 327.39,
+   "orig_lang": "sv",
+   "orig_text": "Då kan socialnämnden ansöka hos förvaltningsrätten i Växjö om vård enligt LVM. Domstolen håller muntlig förhandling och du får ett offentligt biträde som företräder dig kostnadsfritt.",
+   "answer_start": 352.55,
+   "answer_lang": "en",
+   "answer_text": "Then the social welfare board can apply to the administrative court in Växjö for LVM care. The court holds an oral hearing, and you'll get public counsel who represents you free of charge.",
+   "end": 365.12
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 366.62,
+   "orig_lang": "en",
+   "orig_text": "And if my condition suddenly gets worse before that? Can you take me straight off the street without a court?",
+   "answer_start": 380.32,
+   "answer_lang": "sv",
+   "answer_text": "Och om jag blir akut dålig innan dess? Kan ni ta mig direkt från gatan, utan domstol?",
+   "end": 388.41
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 389.91,
+   "orig_lang": "sv",
+   "orig_text": "Vid akut fara kan socialnämnden besluta om omedelbart omhändertagande enligt elfte paragrafen, men ansökan om vård måste då lämnas till förvaltningsrätten inom en vecka.",
+   "answer_start": 411.55,
+   "answer_lang": "en",
+   "answer_text": "In acute danger, the social welfare board can decide on immediate admission under section 11, but must submit the care application to the administrative court within a week.",
+   "end": 422.78
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 424.28,
+   "orig_lang": "en",
+   "orig_text": "A week... and if the court grants it, how long can compulsory treatment last? I've heard six months.",
+   "answer_start": 438.77,
+   "answer_lang": "sv",
+   "answer_text": "En vecka... och hur länge kan tvångsvården pågå om domstolen säger ja? Jag har hört sex månader.",
+   "end": 446.99
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 448.49,
+   "orig_lang": "sv",
+   "orig_text": "Vården får pågå högst sex månader från omhändertagandet enligt tjugonde paragrafen, och den ska upphöra tidigare om syftet är uppnått. Statens institutionsstyrelse, SiS, ansvarar för LVM-hemmen.",
+   "answer_start": 477.13,
+   "answer_lang": "en",
+   "answer_text": "Under section 20, care lasts at most six months from admission, and should end earlier when the purpose is achieved. The National Board of Institutional Care, SiS, runs the LVM institutions.",
+   "end": 491.07
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 492.57,
+   "orig_lang": "en",
+   "orig_text": "Okay, I want to read the investigation report before you submit it, and meet the counsel first. Please note that down, I beg you.",
+   "answer_start": 510.15,
+   "answer_lang": "sv",
+   "answer_text": "Okej, jag vill läsa utredningen innan ni skickar den, och jag vill träffa biträdet först. Skriv upp det, snälla.",
+   "end": 519.44
+  }
+ ],
+ "duration": 521.67
+}

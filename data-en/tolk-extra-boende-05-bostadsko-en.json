@@ -1,0 +1,316 @@
+{
+ "title": "住房05 住房排队与等待",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har frågor om bostadskön hos det kommunala bostadsbolaget. Hur länge har du stått i kön?",
+   "en": "You have questions about the municipal housing company's queue. How long have you been in the queue?"
+  },
+  {
+   "speaker": "client",
+   "sv": "I fyra år, men jag får aldrig någon lägenhet. Varje gång jag anmäler intresse hamnar jag på plats åttio eller sämre.",
+   "en": "Four years, but I never get a flat. Every time I register interest, I'm ranked beyond eightieth place."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kötiden för en tvåa i centrala Växjö är i dag ungefär sex till åtta år. I ytterområden som Araby eller Teleborg kan det gå snabbare, ibland tre till fyra år.",
+   "en": "At the moment the waiting time for a two-room flat in central Växjö is about six to eight years. In outer areas like Araby or Teleborg it can be faster, sometimes three to four years."
+  },
+  {
+   "speaker": "client",
+   "sv": "Sex år? Jag bor i andra hand hos en man som tar nio tusen kronor för ett rum. Det är nästan hela min lön.",
+   "en": "Six years? I rent a room as a subtenant for 9,000 kronor. That's almost my whole salary."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Andrahandsuthyrning kräver hyresvärdens tillstånd, annars riskerar du att förlora rummet utan uppsägningstid. Har du ett skriftligt kontrakt och betalar du via banken?",
+   "en": "Subletting requires the landlord's permission, otherwise you may lose the room without notice. Do you have a written contract? Do you pay by bank transfer?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Inget kontrakt, jag betalar kontant. Han säger att jag måste flytta om jag klagar.",
+   "en": "No contract, I pay cash. He says if I complain I'll have to move out."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är en osäker situation. Under tiden bör du bredda sökandet: privata hyresvärdar, bostadsförmedlingar i grannkommuner och att uppdatera din köprofil med rätt inkomstuppgifter.",
+   "en": "That situation is very insecure. At the same time you should widen your search: private landlords, housing agencies in neighbouring municipalities, and update your queue profile with correct income information."
+  },
+  {
+   "speaker": "client",
+   "sv": "Måste jag logga in ofta? Jag glömde lösenordet förra året och var borta i månader.",
+   "en": "Do I need to log in often? Last year I forgot my password and didn't log in for months."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, du måste förnya din plats i kön minst en gång om året, annars stryks du och förlorar alla köpoäng. Sätt en påminnelse i telefonen, till exempel den första mars varje år.",
+   "en": "Yes, you must renew your queue place at least once a year, otherwise you're removed and lose all your queue points. Set a reminder in your phone, for example every 1 March."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan kommunen ge mig förtur? Jag har två barn och vi bor fyra personer i ett rum.",
+   "en": "Can the municipality give me priority? I have two children, and four of us live in one room."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Förtur ges bara i särskilda fall, till exempel vid våld i nära relation eller allvarlig sjukdom, och kräver intyg. Trångboddhet i sig ger tyvärr inte förtur enligt riktlinjerna.",
+   "en": "Priority is only given in special circumstances, such as intimate partner violence or serious illness, and requires documentation. Under the rules, overcrowding alone unfortunately isn't grounds for priority."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det känns hopplöst. Finns det något annat ni kan göra?",
+   "en": "It feels hopeless. Is there anything else you can do?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi kan skriva ett intyg om din sociala situation som du bifogar ansökningar hos privata värdar. Dessutom finns bostadssociala lägenheter, men de kräver en utredning och att du uppfyller kriterierna för socialt kontrakt.",
+   "en": "We can write a statement about your social situation to attach to applications to private landlords. There are also social housing flats, but that requires an investigation and you must meet the criteria for a social contract."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad kostar det att stå i kön? Jag har hört att det är en avgift.",
+   "en": "How much does the queue cost? I heard there's a fee."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Köavgiften är tvåhundrafemtio kronor per år. Om du inte betalar i tid förlorar du din plats, så betala direkt när fakturan kommer i januari.",
+   "en": "The queue fee is 250 kronor a year. If you don't pay on time you lose your place, so pay immediately when the invoice comes in January."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej. Kan du hjälpa mig att logga in nu och kontrollera att mina uppgifter stämmer?",
+   "en": "Okay. Can you help me log in now and check that my profile is correct?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Självklart. Vi kontrollerar inkomst, antal rum du söker och att du har anmält intresse för alla områden, inte bara centrum. Det ökar dina chanser betydligt.",
+   "en": "Of course. We'll check your income, how many rooms you're looking for, and make sure you've registered interest in all areas, not just the centre. That greatly increases your chances."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag ska också söka i Alvesta och Lessebo, pendlingen är okej om hyran är lägre.",
+   "en": "Thank you. I'll also look in Alvesta and Lessebo, commuting is acceptable if the rent is low."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har frågor om bostadskön hos det kommunala bostadsbolaget. Hur länge har du stått i kön?",
+   "answer_start": 15.07,
+   "answer_lang": "en",
+   "answer_text": "You have questions about the municipal housing company's queue. How long have you been in the queue?",
+   "end": 21.91
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 23.41,
+   "orig_lang": "en",
+   "orig_text": "Four years, but I never get a flat. Every time I register interest, I'm ranked beyond eightieth place.",
+   "answer_start": 38.28,
+   "answer_lang": "sv",
+   "answer_text": "I fyra år, men jag får aldrig någon lägenhet. Varje gång jag anmäler intresse hamnar jag på plats åttio eller sämre.",
+   "end": 48.08
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 49.58,
+   "orig_lang": "sv",
+   "orig_text": "Kötiden för en tvåa i centrala Växjö är i dag ungefär sex till åtta år. I ytterområden som Araby eller Teleborg kan det gå snabbare, ibland tre till fyra år.",
+   "answer_start": 73.45,
+   "answer_lang": "en",
+   "answer_text": "At the moment the waiting time for a two-room flat in central Växjö is about six to eight years. In outer areas like Araby or Teleborg it can be faster, sometimes three to four years.",
+   "end": 86.15
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 87.65,
+   "orig_lang": "en",
+   "orig_text": "Six years? I rent a room as a subtenant for 9,000 kronor. That's almost my whole salary.",
+   "answer_start": 103.73,
+   "answer_lang": "sv",
+   "answer_text": "Sex år? Jag bor i andra hand hos en man som tar nio tusen kronor för ett rum. Det är nästan hela min lön.",
+   "end": 113.89
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 115.39,
+   "orig_lang": "sv",
+   "orig_text": "Andrahandsuthyrning kräver hyresvärdens tillstånd, annars riskerar du att förlora rummet utan uppsägningstid. Har du ett skriftligt kontrakt och betalar du via banken?",
+   "answer_start": 138.28,
+   "answer_lang": "en",
+   "answer_text": "Subletting requires the landlord's permission, otherwise you may lose the room without notice. Do you have a written contract? Do you pay by bank transfer?",
+   "end": 149.42
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 150.92,
+   "orig_lang": "en",
+   "orig_text": "No contract, I pay cash. He says if I complain I'll have to move out.",
+   "answer_start": 162.93,
+   "answer_lang": "sv",
+   "answer_text": "Inget kontrakt, jag betalar kontant. Han säger att jag måste flytta om jag klagar.",
+   "end": 171.1
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 172.6,
+   "orig_lang": "sv",
+   "orig_text": "Det är en osäker situation. Under tiden bör du bredda sökandet: privata hyresvärdar, bostadsförmedlingar i grannkommuner och att uppdatera din köprofil med rätt inkomstuppgifter.",
+   "answer_start": 197.78,
+   "answer_lang": "en",
+   "answer_text": "That situation is very insecure. At the same time you should widen your search: private landlords, housing agencies in neighbouring municipalities, and update your queue profile with correct income information.",
+   "end": 212.18
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 213.68,
+   "orig_lang": "en",
+   "orig_text": "Do I need to log in often? Last year I forgot my password and didn't log in for months.",
+   "answer_start": 226.58,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag logga in ofta? Jag glömde lösenordet förra året och var borta i månader.",
+   "end": 234.05
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 235.55,
+   "orig_lang": "sv",
+   "orig_text": "Ja, du måste förnya din plats i kön minst en gång om året, annars stryks du och förlorar alla köpoäng. Sätt en påminnelse i telefonen, till exempel den första mars varje år.",
+   "answer_start": 260.92,
+   "answer_lang": "en",
+   "answer_text": "Yes, you must renew your queue place at least once a year, otherwise you're removed and lose all your queue points. Set a reminder in your phone, for example every 1 March.",
+   "end": 273.19
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 274.69,
+   "orig_lang": "en",
+   "orig_text": "Can the municipality give me priority? I have two children, and four of us live in one room.",
+   "answer_start": 288.15,
+   "answer_lang": "sv",
+   "answer_text": "Kan kommunen ge mig förtur? Jag har två barn och vi bor fyra personer i ett rum.",
+   "end": 295.48
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 296.98,
+   "orig_lang": "sv",
+   "orig_text": "Förtur ges bara i särskilda fall, till exempel vid våld i nära relation eller allvarlig sjukdom, och kräver intyg. Trångboddhet i sig ger tyvärr inte förtur enligt riktlinjerna.",
+   "answer_start": 321.83,
+   "answer_lang": "en",
+   "answer_text": "Priority is only given in special circumstances, such as intimate partner violence or serious illness, and requires documentation. Under the rules, overcrowding alone unfortunately isn't grounds for priority.",
+   "end": 336.57
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 338.07,
+   "orig_lang": "en",
+   "orig_text": "It feels hopeless. Is there anything else you can do?",
+   "answer_start": 347.18,
+   "answer_lang": "sv",
+   "answer_text": "Det känns hopplöst. Finns det något annat ni kan göra?",
+   "end": 353.14
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 354.64,
+   "orig_lang": "sv",
+   "orig_text": "Vi kan skriva ett intyg om din sociala situation som du bifogar ansökningar hos privata värdar. Dessutom finns bostadssociala lägenheter, men de kräver en utredning och att du uppfyller kriterierna för socialt kontrakt.",
+   "answer_start": 383.38,
+   "answer_lang": "en",
+   "answer_text": "We can write a statement about your social situation to attach to applications to private landlords. There are also social housing flats, but that requires an investigation and you must meet the criteria for a social contract.",
+   "end": 398.0
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 399.5,
+   "orig_lang": "en",
+   "orig_text": "How much does the queue cost? I heard there's a fee.",
+   "answer_start": 408.61,
+   "answer_lang": "sv",
+   "answer_text": "Vad kostar det att stå i kön? Jag har hört att det är en avgift.",
+   "end": 414.64
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 416.14,
+   "orig_lang": "sv",
+   "orig_text": "Köavgiften är tvåhundrafemtio kronor per år. Om du inte betalar i tid förlorar du din plats, så betala direkt när fakturan kommer i januari.",
+   "answer_start": 437.21,
+   "answer_lang": "en",
+   "answer_text": "The queue fee is 250 kronor a year. If you don't pay on time you lose your place, so pay immediately when the invoice comes in January.",
+   "end": 447.29
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 448.79,
+   "orig_lang": "en",
+   "orig_text": "Okay. Can you help me log in now and check that my profile is correct?",
+   "answer_start": 459.58,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Kan du hjälpa mig att logga in nu och kontrollera att mina uppgifter stämmer?",
+   "end": 466.29
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 467.79,
+   "orig_lang": "sv",
+   "orig_text": "Självklart. Vi kontrollerar inkomst, antal rum du söker och att du har anmält intresse för alla områden, inte bara centrum. Det ökar dina chanser betydligt.",
+   "answer_start": 493.26,
+   "answer_lang": "en",
+   "answer_text": "Of course. We'll check your income, how many rooms you're looking for, and make sure you've registered interest in all areas, not just the centre. That greatly increases your chances.",
+   "end": 506.32
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 507.82,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I'll also look in Alvesta and Lessebo, commuting is acceptable if the rent is low.",
+   "answer_start": 521.19,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag ska också söka i Alvesta och Lessebo, pendlingen är okej om hyran är lägre.",
+   "end": 529.23
+  }
+ ],
+ "duration": 531.53
+}

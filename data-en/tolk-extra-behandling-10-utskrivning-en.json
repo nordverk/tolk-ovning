@@ -1,0 +1,316 @@
+{
+ "title": "出院后康复计划 (Utskrivning och eftervård)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du skrivs ut från behandlingshemmet på fredag efter åtta veckors behandling. I dag går vi igenom eftervårdsplanen.",
+   "en": "After eight weeks of treatment, you'll be discharged from the treatment centre on Friday. Today we'll go through the aftercare plan."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är både glad och rädd. Här inne är det tryggt, men hemma finns alla frestelser igen.",
+   "en": "I'm both happy and scared. It's safe in here, but at home all the temptations are there again."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Eftervården består av öppenvårdssamtal en gång i veckan i sex månader, plus självhjälpsgrupp om du vill.",
+   "en": "Aftercare includes weekly outpatient sessions for six months, and self-help groups if you'd like."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min lägenhet, är den kvar? Hyran har socialtjänsten betalat under tiden, hoppas jag.",
+   "en": "Is my flat still there? I hope the social services paid the rent during this time."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hyran är betald och lägenheten står kvar. Däremot behöver du ansöka om försörjningsstöd på nytt inom fjorton dagar efter utskrivningen.",
+   "en": "The rent has been paid and the flat is kept for you. But you need to reapply for income support within fourteen days of discharge."
+  },
+  {
+   "speaker": "client",
+   "sv": "Gamla vänner kommer säkert att höra av sig. Hur säger jag nej utan att bli ensam igen?",
+   "en": "My old friends will definitely get in touch. How do I say no without ending up lonely again?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi har övat på att tacka nej och du har nya kontakter från behandlingen. Kontaktpersonen träffar du tisdagar och fredagar de första månaderna.",
+   "en": "We've practised how to say no, and you have new friends from the treatment. For the first few months you'll see your contact person on Tuesdays and Fridays."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad gör jag om suget blir starkt en lördagskväll och ingen svarar i telefonen?",
+   "en": "What if the craving is strong on a Saturday night and no one answers the phone?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Använd nödplanen: ring jourtelefonen, gå en promenad, ät något och vänta trettio minuter. Suget brukar avta i vågor.",
+   "en": "Use the emergency plan: call the on-call number, go for a walk, eat something, wait thirty minutes. Cravings usually pass like a wave."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har fått en praktikplats på lagret, tjugo timmar i veckan från den första mars.",
+   "en": "I've got a work placement at a warehouse, twenty hours a week from 1 March."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det ger struktur och nya rutiner. Arbetskonsulenten följer upp praktiken varannan vecka och stöttar vid behov.",
+   "en": "That gives routine and new habits. The employment counsellor follows up the placement every two weeks and provides support if needed."
+  },
+  {
+   "speaker": "client",
+   "sv": "Medicinen ska jag fortsätta med, sa läkaren. Men vem förnyar receptet när jag är hemma?",
+   "en": "The doctor said I should keep taking the medicine. But who renews the prescription when I'm home?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vårdcentralen tar över förskrivningen. Du har tid hos läkaren den tjugosjunde februari klockan elva, och remissen är redan skickad.",
+   "en": "The health centre takes over prescribing. You have a doctor's appointment on 27 February at eleven, and the referral has already been sent."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag får ett återfall, måste jag börja om från noll med hela behandlingen då?",
+   "en": "If I relapse, do I have to start the whole treatment from zero?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, men kontakta oss direkt. Ett kort återfall behöver inte bli ett långt missbruk om du söker hjälp i tid. Vi bedömer då behovet av ny insats.",
+   "en": "No, but contact us immediately. A brief relapse doesn't have to become long-term addiction if you seek help in time. We'll then assess whether new interventions are needed."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min dotter vill träffa mig på söndag. Det är första gången på ett halvår, jag är så nervös.",
+   "en": "My daughter wants to see me on Sunday. It's the first time in six months, I'm nervous."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är ett fint tecken på att förtroendet växer. Uppföljningsmöte med socialsekreteraren blir den sjunde mars, då utvärderar vi hela planen.",
+   "en": "That's a good sign that trust is growing. The follow-up meeting with your social worker is on 7 March, when we'll evaluate the whole plan."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack för allt stöd. Jag ska ta en dag i taget, som ni har lärt mig.",
+   "en": "Thank you for all the support. I'll take it one day at a time, just as you taught me."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du skrivs ut från behandlingshemmet på fredag efter åtta veckors behandling. I dag går vi igenom eftervårdsplanen.",
+   "answer_start": 17.55,
+   "answer_lang": "en",
+   "answer_text": "After eight weeks of treatment, you'll be discharged from the treatment centre on Friday. Today we'll go through the aftercare plan.",
+   "end": 26.21
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 27.71,
+   "orig_lang": "en",
+   "orig_text": "I'm both happy and scared. It's safe in here, but at home all the temptations are there again.",
+   "answer_start": 40.89,
+   "answer_lang": "sv",
+   "answer_text": "Jag är både glad och rädd. Här inne är det tryggt, men hemma finns alla frestelser igen.",
+   "end": 48.89
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 50.39,
+   "orig_lang": "sv",
+   "orig_text": "Eftervården består av öppenvårdssamtal en gång i veckan i sex månader, plus självhjälpsgrupp om du vill.",
+   "answer_start": 65.0,
+   "answer_lang": "en",
+   "answer_text": "Aftercare includes weekly outpatient sessions for six months, and self-help groups if you'd like.",
+   "end": 71.62
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 73.12,
+   "orig_lang": "en",
+   "orig_text": "Is my flat still there? I hope the social services paid the rent during this time.",
+   "answer_start": 85.08,
+   "answer_lang": "sv",
+   "answer_text": "Min lägenhet, är den kvar? Hyran har socialtjänsten betalat under tiden, hoppas jag.",
+   "end": 93.28
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 94.78,
+   "orig_lang": "sv",
+   "orig_text": "Hyran är betald och lägenheten står kvar. Däremot behöver du ansöka om försörjningsstöd på nytt inom fjorton dagar efter utskrivningen.",
+   "answer_start": 115.75,
+   "answer_lang": "en",
+   "answer_text": "The rent has been paid and the flat is kept for you. But you need to reapply for income support within fourteen days of discharge.",
+   "end": 124.42
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 125.92,
+   "orig_lang": "en",
+   "orig_text": "My old friends will definitely get in touch. How do I say no without ending up lonely again?",
+   "answer_start": 139.85,
+   "answer_lang": "sv",
+   "answer_text": "Gamla vänner kommer säkert att höra av sig. Hur säger jag nej utan att bli ensam igen?",
+   "end": 147.51
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 149.01,
+   "orig_lang": "sv",
+   "orig_text": "Vi har övat på att tacka nej och du har nya kontakter från behandlingen. Kontaktpersonen träffar du tisdagar och fredagar de första månaderna.",
+   "answer_start": 168.63,
+   "answer_lang": "en",
+   "answer_text": "We've practised how to say no, and you have new friends from the treatment. For the first few months you'll see your contact person on Tuesdays and Fridays.",
+   "end": 179.17
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 180.67,
+   "orig_lang": "en",
+   "orig_text": "What if the craving is strong on a Saturday night and no one answers the phone?",
+   "answer_start": 190.43,
+   "answer_lang": "sv",
+   "answer_text": "Vad gör jag om suget blir starkt en lördagskväll och ingen svarar i telefonen?",
+   "end": 196.25
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 197.75,
+   "orig_lang": "sv",
+   "orig_text": "Använd nödplanen: ring jourtelefonen, gå en promenad, ät något och vänta trettio minuter. Suget brukar avta i vågor.",
+   "answer_start": 218.17,
+   "answer_lang": "en",
+   "answer_text": "Use the emergency plan: call the on-call number, go for a walk, eat something, wait thirty minutes. Cravings usually pass like a wave.",
+   "end": 228.83
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 230.33,
+   "orig_lang": "en",
+   "orig_text": "I've got a work placement at a warehouse, twenty hours a week from 1 March.",
+   "answer_start": 240.89,
+   "answer_lang": "sv",
+   "answer_text": "Jag har fått en praktikplats på lagret, tjugo timmar i veckan från den första mars.",
+   "end": 247.2
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 248.7,
+   "orig_lang": "sv",
+   "orig_text": "Det ger struktur och nya rutiner. Arbetskonsulenten följer upp praktiken varannan vecka och stöttar vid behov.",
+   "answer_start": 265.85,
+   "answer_lang": "en",
+   "answer_text": "That gives routine and new habits. The employment counsellor follows up the placement every two weeks and provides support if needed.",
+   "end": 274.83
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 276.33,
+   "orig_lang": "en",
+   "orig_text": "The doctor said I should keep taking the medicine. But who renews the prescription when I'm home?",
+   "answer_start": 289.18,
+   "answer_lang": "sv",
+   "answer_text": "Medicinen ska jag fortsätta med, sa läkaren. Men vem förnyar receptet när jag är hemma?",
+   "end": 296.88
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 298.38,
+   "orig_lang": "sv",
+   "orig_text": "Vårdcentralen tar över förskrivningen. Du har tid hos läkaren den tjugosjunde februari klockan elva, och remissen är redan skickad.",
+   "answer_start": 317.88,
+   "answer_lang": "en",
+   "answer_text": "The health centre takes over prescribing. You have a doctor's appointment on 27 February at eleven, and the referral has already been sent.",
+   "end": 328.15
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 329.65,
+   "orig_lang": "en",
+   "orig_text": "If I relapse, do I have to start the whole treatment from zero?",
+   "answer_start": 338.43,
+   "answer_lang": "sv",
+   "answer_text": "Om jag får ett återfall, måste jag börja om från noll med hela behandlingen då?",
+   "end": 344.12
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 345.62,
+   "orig_lang": "sv",
+   "orig_text": "Nej, men kontakta oss direkt. Ett kort återfall behöver inte bli ett långt missbruk om du söker hjälp i tid. Vi bedömer då behovet av ny insats.",
+   "answer_start": 370.25,
+   "answer_lang": "en",
+   "answer_text": "No, but contact us immediately. A brief relapse doesn't have to become long-term addiction if you seek help in time. We'll then assess whether new interventions are needed.",
+   "end": 382.35
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 383.85,
+   "orig_lang": "en",
+   "orig_text": "My daughter wants to see me on Sunday. It's the first time in six months, I'm nervous.",
+   "answer_start": 396.94,
+   "answer_lang": "sv",
+   "answer_text": "Min dotter vill träffa mig på söndag. Det är första gången på ett halvår, jag är så nervös.",
+   "end": 404.65
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 406.15,
+   "orig_lang": "sv",
+   "orig_text": "Det är ett fint tecken på att förtroendet växer. Uppföljningsmöte med socialsekreteraren blir den sjunde mars, då utvärderar vi hela planen.",
+   "answer_start": 426.24,
+   "answer_lang": "en",
+   "answer_text": "That's a good sign that trust is growing. The follow-up meeting with your social worker is on 7 March, when we'll evaluate the whole plan.",
+   "end": 435.79
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 437.29,
+   "orig_lang": "en",
+   "orig_text": "Thank you for all the support. I'll take it one day at a time, just as you taught me.",
+   "answer_start": 449.3,
+   "answer_lang": "sv",
+   "answer_text": "Tack för allt stöd. Jag ska ta en dag i taget, som ni har lärt mig.",
+   "end": 455.93
+  }
+ ],
+ "duration": 458.24
+}

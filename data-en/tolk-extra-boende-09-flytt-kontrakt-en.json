@@ -1,0 +1,316 @@
+{
+ "title": "住房09 搬家与新合同签订",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Grattis, du har fått en genomgångslägenhet via kommunen och i dag ska vi skriva kontraktet. Lägenheten är en tvåa på femtiosex kvadratmeter i Teleborg.",
+   "en": "Congratulations, you've been given a transitional flat through the municipality, and today we'll sign the contract. The flat is in Teleborg, two rooms, 56 square metres."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag kan knappt tro det. Efter två år på stödboende... När får jag nycklarna?",
+   "en": "I can hardly believe it. After two years in supported housing... when do I get the keys?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nycklarna lämnas ut vid inflyttningen den första mars efter besiktning. Hyran är sex tusen niohundra kronor i månaden och betalas i förskott senast den sista varje månad.",
+   "en": "The keys are handed over after the move-in inspection on 1 March. The rent is 6,900 kronor a month, paid in advance by the last day of each month."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ingår el och värme? På stödboendet betalade jag bara en egenavgift.",
+   "en": "Are electricity and heating included? In supported housing I only paid a personal charge."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Värme och vatten ingår, men hushållsel tecknar du själv hos elbolaget. Räkna med ungefär fyrahundra kronor i månaden för elen.",
+   "en": "Heating and water are included, but you sign your own contract with an electricity company for household electricity. Electricity costs about 400 kronor a month."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kontraktet är i andra hand, eller hur? Vad betyder det för mig?",
+   "en": "The contract is a sublet, right? What does that mean for me?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kommunen hyr lägenheten av bostadsbolaget och hyr ut den till dig. Kontraktet gäller tolv månader med möjlighet till förlängning, och målet är att det på sikt skrivs över på dig.",
+   "en": "The municipality rents the flat from the housing company and sublets it to you. The contract runs for twelve months and can be extended, with the goal of transferring it into your name in the long run."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad måste jag sköta för att få behålla den? Jag är nervös att göra fel.",
+   "en": "What do I have to do to keep it? I'm afraid of making mistakes."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Betala hyran i tid, håll lägenheten i gott skick, stör inte grannarna och ta emot hembesök från boendestödet varannan vecka. Uppsägningstiden är tre månader för båda parter.",
+   "en": "Pay the rent on time, keep the flat in good condition, don't disturb the neighbours, and accept housing support home visits every two weeks. The notice period is three months for both parties."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får min flickvän sova över ibland? Och får jag ha katt?",
+   "en": "Can my girlfriend stay over sometimes? And can I have a cat?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Gäster får övernatta tillfälligt, men ingen får flytta in permanent utan tillstånd. Husdjur är tillåtna om de inte stör, men du ansvarar för eventuella skador.",
+   "en": "Guests can stay temporarily, but no one may move in permanently without permission. Pets are allowed as long as they don't cause disturbance, but you're responsible for any damage."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag behöver möbler, jag har ingenting. Säng, bord, allt. Finns det hjälp?",
+   "en": "I need furniture, I have nothing. Bed, table, everything. Is there any help?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan ansöka om försörjningsstöd till nödvändig hemutrustning, upp till femton tusen kronor för en ensamstående. Vi gör ansökan i dag med en lista på det viktigaste.",
+   "en": "You can apply for income support for essential household items, up to 15,000 kronor for a single person. We'll apply today and list what you need most."
+  },
+  {
+   "speaker": "client",
+   "sv": "Femton tusen räcker till begagnat. Jag har redan sett en soffa på Blocket för åttahundra.",
+   "en": "15,000 is enough for second-hand. I've already seen a sofa for 800 kronor on a second-hand site."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vid besiktningen den första mars fotograferar vi lägenheten tillsammans och skriver ett protokoll, så att du inte blir ansvarig för gamla skador. Anmäl fel direkt till fastighetsskötaren.",
+   "en": "At the inspection on 1 March we'll take photos together and write a record, so you're not responsible for old damage. Report any problems directly to the property manager."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ska jag folkbokföra mig på adressen direkt? Min post går fortfarande till stödboendet.",
+   "en": "Should I register my address here straight away? My post still goes to the supported housing."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, anmäl flytt till Skatteverket inom en vecka efter inflyttning och gör adressändring hos Svensk Adressändring. Det påverkar både bostadsbidrag och din köplats.",
+   "en": "Yes, report the move to the Tax Agency within a week of moving in, and change your address with the Swedish address change service. It affects housing allowance and your queue place."
+  },
+  {
+   "speaker": "client",
+   "sv": "Då skriver jag under. Tack för förtroendet, jag ska verkligen sköta det här.",
+   "en": "Then I'll sign. Thank you for your trust, I'll take good care of it."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Grattis, du har fått en genomgångslägenhet via kommunen och i dag ska vi skriva kontraktet. Lägenheten är en tvåa på femtiosex kvadratmeter i Teleborg.",
+   "answer_start": 22.37,
+   "answer_lang": "en",
+   "answer_text": "Congratulations, you've been given a transitional flat through the municipality, and today we'll sign the contract. The flat is in Teleborg, two rooms, 56 square metres.",
+   "end": 34.78
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 36.28,
+   "orig_lang": "en",
+   "orig_text": "I can hardly believe it. After two years in supported housing... when do I get the keys?",
+   "answer_start": 49.88,
+   "answer_lang": "sv",
+   "answer_text": "Jag kan knappt tro det. Efter två år på stödboende... När får jag nycklarna?",
+   "end": 58.3
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 59.8,
+   "orig_lang": "sv",
+   "orig_text": "Nycklarna lämnas ut vid inflyttningen den första mars efter besiktning. Hyran är sex tusen niohundra kronor i månaden och betalas i förskott senast den sista varje månad.",
+   "answer_start": 83.04,
+   "answer_lang": "en",
+   "answer_text": "The keys are handed over after the move-in inspection on 1 March. The rent is 6,900 kronor a month, paid in advance by the last day of each month.",
+   "end": 95.02
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 96.52,
+   "orig_lang": "en",
+   "orig_text": "Are electricity and heating included? In supported housing I only paid a personal charge.",
+   "answer_start": 109.75,
+   "answer_lang": "sv",
+   "answer_text": "Ingår el och värme? På stödboendet betalade jag bara en egenavgift.",
+   "end": 117.26
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 118.76,
+   "orig_lang": "sv",
+   "orig_text": "Värme och vatten ingår, men hushållsel tecknar du själv hos elbolaget. Räkna med ungefär fyrahundra kronor i månaden för elen.",
+   "answer_start": 139.1,
+   "answer_lang": "en",
+   "answer_text": "Heating and water are included, but you sign your own contract with an electricity company for household electricity. Electricity costs about 400 kronor a month.",
+   "end": 150.78
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 152.28,
+   "orig_lang": "en",
+   "orig_text": "The contract is a sublet, right? What does that mean for me?",
+   "answer_start": 162.56,
+   "answer_lang": "sv",
+   "answer_text": "Kontraktet är i andra hand, eller hur? Vad betyder det för mig?",
+   "end": 169.59
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 171.09,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen hyr lägenheten av bostadsbolaget och hyr ut den till dig. Kontraktet gäller tolv månader med möjlighet till förlängning, och målet är att det på sikt skrivs över på dig.",
+   "answer_start": 194.61,
+   "answer_lang": "en",
+   "answer_text": "The municipality rents the flat from the housing company and sublets it to you. The contract runs for twelve months and can be extended, with the goal of transferring it into your name in the long run.",
+   "end": 207.35
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 208.85,
+   "orig_lang": "en",
+   "orig_text": "What do I have to do to keep it? I'm afraid of making mistakes.",
+   "answer_start": 219.36,
+   "answer_lang": "sv",
+   "answer_text": "Vad måste jag sköta för att få behålla den? Jag är nervös att göra fel.",
+   "end": 225.84
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 227.34,
+   "orig_lang": "sv",
+   "orig_text": "Betala hyran i tid, håll lägenheten i gott skick, stör inte grannarna och ta emot hembesök från boendestödet varannan vecka. Uppsägningstiden är tre månader för båda parter.",
+   "answer_start": 252.02,
+   "answer_lang": "en",
+   "answer_text": "Pay the rent on time, keep the flat in good condition, don't disturb the neighbours, and accept housing support home visits every two weeks. The notice period is three months for both parties.",
+   "end": 265.25
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 266.75,
+   "orig_lang": "en",
+   "orig_text": "Can my girlfriend stay over sometimes? And can I have a cat?",
+   "answer_start": 277.03,
+   "answer_lang": "sv",
+   "answer_text": "Får min flickvän sova över ibland? Och får jag ha katt?",
+   "end": 283.08
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 284.58,
+   "orig_lang": "sv",
+   "orig_text": "Gäster får övernatta tillfälligt, men ingen får flytta in permanent utan tillstånd. Husdjur är tillåtna om de inte stör, men du ansvarar för eventuella skador.",
+   "answer_start": 308.56,
+   "answer_lang": "en",
+   "answer_text": "Guests can stay temporarily, but no one may move in permanently without permission. Pets are allowed as long as they don't cause disturbance, but you're responsible for any damage.",
+   "end": 320.46
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 321.96,
+   "orig_lang": "en",
+   "orig_text": "I need furniture, I have nothing. Bed, table, everything. Is there any help?",
+   "answer_start": 336.64,
+   "answer_lang": "sv",
+   "answer_text": "Jag behöver möbler, jag har ingenting. Säng, bord, allt. Finns det hjälp?",
+   "end": 345.94
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 347.44,
+   "orig_lang": "sv",
+   "orig_text": "Du kan ansöka om försörjningsstöd till nödvändig hemutrustning, upp till femton tusen kronor för en ensamstående. Vi gör ansökan i dag med en lista på det viktigaste.",
+   "answer_start": 370.98,
+   "answer_lang": "en",
+   "answer_text": "You can apply for income support for essential household items, up to 15,000 kronor for a single person. We'll apply today and list what you need most.",
+   "end": 381.71
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 383.21,
+   "orig_lang": "en",
+   "orig_text": "15,000 is enough for second-hand. I've already seen a sofa for 800 kronor on a second-hand site.",
+   "answer_start": 399.06,
+   "answer_lang": "sv",
+   "answer_text": "Femton tusen räcker till begagnat. Jag har redan sett en soffa på Blocket för åttahundra.",
+   "end": 407.32
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 408.82,
+   "orig_lang": "sv",
+   "orig_text": "Vid besiktningen den första mars fotograferar vi lägenheten tillsammans och skriver ett protokoll, så att du inte blir ansvarig för gamla skador. Anmäl fel direkt till fastighetsskötaren.",
+   "answer_start": 432.47,
+   "answer_lang": "en",
+   "answer_text": "At the inspection on 1 March we'll take photos together and write a record, so you're not responsible for old damage. Report any problems directly to the property manager.",
+   "end": 444.42
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 445.92,
+   "orig_lang": "en",
+   "orig_text": "Should I register my address here straight away? My post still goes to the supported housing.",
+   "answer_start": 459.19,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag folkbokföra mig på adressen direkt? Min post går fortfarande till stödboendet.",
+   "end": 467.3
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 468.8,
+   "orig_lang": "sv",
+   "orig_text": "Ja, anmäl flytt till Skatteverket inom en vecka efter inflyttning och gör adressändring hos Svensk Adressändring. Det påverkar både bostadsbidrag och din köplats.",
+   "answer_start": 492.15,
+   "answer_lang": "en",
+   "answer_text": "Yes, report the move to the Tax Agency within a week of moving in, and change your address with the Swedish address change service. It affects housing allowance and your queue place.",
+   "end": 504.05
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 505.55,
+   "orig_lang": "en",
+   "orig_text": "Then I'll sign. Thank you for your trust, I'll take good care of it.",
+   "answer_start": 516.44,
+   "answer_lang": "sv",
+   "answer_text": "Då skriver jag under. Tack för förtroendet, jag ska verkligen sköta det här.",
+   "end": 523.76
+  }
+ ],
+ "duration": 526.08
+}

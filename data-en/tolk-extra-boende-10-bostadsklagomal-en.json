@@ -1,0 +1,333 @@
+{
+ "title": "住房10 住房不达标投诉处理",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har anmält klagomål på din lägenhet hos miljö- och hälsoskyddet. Berätta vad som är problemet.",
+   "en": "You've complained about your flat to the environment and health protection department. Tell me what the problem is."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det är mögel i badrummet och i sovrummet. Min son hostar hela natten och har fått astma. Hyresvärden gör ingenting.",
+   "en": "There's mould in the bathroom and bedroom. My son coughs all night and has developed asthma. The landlord does nothing."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Mögel och fukt kan vara en olägenhet för hälsan enligt miljöbalken. Har du anmält felet skriftligt till hyresvärden och fått svar?",
+   "en": "Under the Environmental Code, mould and damp can constitute a health hazard. Have you reported it to the landlord in writing and received a reply?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har ringt fem gånger sedan oktober. De säger att de ska skicka någon, men ingen kommer. Hyran är ändå sju tusen åttahundra varje månad.",
+   "en": "I've called five times since October. They say they'll send someone, but no one comes. The rent is still 7,800 kronor a month."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Börja alltid med skriftlig felanmälan via e-post så att det finns dokumenterat. Om värden inte åtgärdar inom skälig tid kan miljöinspektören göra tillsyn och ställa krav med vite.",
+   "en": "Always report faults in writing by email first, so there's a record. If the landlord doesn't act within a reasonable time, the environmental inspector can inspect and issue requirements backed by fines."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag hålla inne hyran tills det är fixat? Det känns fel att betala fullt för en sjuk lägenhet.",
+   "en": "Can I withhold the rent until it's fixed? Paying in full for a faulty flat feels wrong."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Att hålla inne hyra på egen hand är riskabelt och kan leda till uppsägning. Däremot kan du deponera en del av hyran hos länsstyrelsen efter beslut, eller ansöka om hyresnedsättning hos hyresnämnden.",
+   "en": "Withholding rent yourself is risky and can lead to termination. But after a decision you can deposit part of the rent with the county administrative board, or apply to the rent tribunal for a rent reduction."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hyresnämnden... kostar det pengar? Jag har inte råd med advokat.",
+   "en": "The rent tribunal... does it cost anything? I can't afford a lawyer."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ansökan till hyresnämnden är gratis och du behöver ingen advokat. Vi kan hjälpa dig att fylla i blanketten och bifoga foton, läkarintyg och dina felanmälningar.",
+   "en": "Applying to the rent tribunal is free, and you don't need a lawyer. We can help you fill in the form, with photos, a doctor's certificate and your fault reports."
+  },
+  {
+   "speaker": "client",
+   "sv": "Temperaturen är också låg, bara sjutton grader i vardagsrummet. Elementen är kalla på ena sidan.",
+   "en": "The temperature is low too, only 17 degrees in the living room. The radiator is cold on one side."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Riktvärdet är minst tjugo grader inomhus under uppvärmningssäsongen. Mät temperaturen mitt i rummet under några dagar och skriv ner värdena, det stärker ditt ärende.",
+   "en": "At least 20 degrees indoors during the heating season is the guideline value. Measure the temperature in the middle of the room for a few days and note the values, that strengthens your case."
+  },
+  {
+   "speaker": "client",
+   "sv": "Grannen ovanför har samma mögel. Kan vi klaga tillsammans?",
+   "en": "The neighbour upstairs has the same mould. Can we complain together?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, en gemensam anmälan från flera hyresgäster väger tyngre. Hyresgästföreningen kan också stödja er om ni är medlemmar, medlemskapet kostar ungefär nittio kronor i månaden.",
+   "en": "Yes, a joint complaint from several tenants carries more weight. If you're members of the tenants' association, they can support you too, membership is about 90 kronor a month."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer vid inspektionen? Måste jag vara hemma?",
+   "en": "What happens at the inspection? Do I have to be at home?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Inspektören bokar tid med dig och hyresvärden, mäter fukt, fotograferar och skriver ett protokoll. Sedan får värden en tidsfrist, ofta fyra till åtta veckor, för att åtgärda bristerna.",
+   "en": "The inspector books a time with you and the landlord, measures moisture, takes photos and writes a record. The landlord then gets a deadline, usually four to eight weeks, to remedy the defects."
+  },
+  {
+   "speaker": "client",
+   "sv": "Och om de ändå inte gör något? Min son är bara fyra år, han kan inte bo i mögel.",
+   "en": "And if they still do nothing? My son is only four, he can't live with mould."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då kan nämnden besluta om föreläggande med vite, och i allvarliga fall kan bostaden förklaras otjänlig. Parallellt hjälper vi dig att söka annan bostad och dokumenterar barnets hälsosituation.",
+   "en": "Then the board can issue a remediation order backed by fines, and in serious cases declare the home unfit to live in. Meanwhile we'll help you look for other housing and document your child's health."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag skickar e-post till värden i dag och tar foton med datum. Kan vi boka uppföljning om två veckor?",
+   "en": "Thank you. I'll email the landlord today and take dated photos. Can we follow up in two weeks?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, vi ses den tjugoåttonde januari klockan tretton. Ta med kopior på all korrespondens och läkarintyget, så skickar vi in anmälan tillsammans.",
+   "en": "Yes, see you on 28 January at one o'clock. Bring copies of all correspondence and the doctor's certificate, and we'll submit the complaint together."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har anmält klagomål på din lägenhet hos miljö- och hälsoskyddet. Berätta vad som är problemet.",
+   "answer_start": 16.01,
+   "answer_lang": "en",
+   "answer_text": "You've complained about your flat to the environment and health protection department. Tell me what the problem is.",
+   "end": 23.52
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 25.02,
+   "orig_lang": "en",
+   "orig_text": "There's mould in the bathroom and bedroom. My son coughs all night and has developed asthma. The landlord does nothing.",
+   "answer_start": 42.23,
+   "answer_lang": "sv",
+   "answer_text": "Det är mögel i badrummet och i sovrummet. Min son hostar hela natten och har fått astma. Hyresvärden gör ingenting.",
+   "end": 53.75
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 55.25,
+   "orig_lang": "sv",
+   "orig_text": "Mögel och fukt kan vara en olägenhet för hälsan enligt miljöbalken. Har du anmält felet skriftligt till hyresvärden och fått svar?",
+   "answer_start": 74.5,
+   "answer_lang": "en",
+   "answer_text": "Under the Environmental Code, mould and damp can constitute a health hazard. Have you reported it to the landlord in writing and received a reply?",
+   "end": 84.54
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 86.04,
+   "orig_lang": "en",
+   "orig_text": "I've called five times since October. They say they'll send someone, but no one comes. The rent is still 7,800 kronor a month.",
+   "answer_start": 106.99,
+   "answer_lang": "sv",
+   "answer_text": "Jag har ringt fem gånger sedan oktober. De säger att de ska skicka någon, men ingen kommer. Hyran är ändå sju tusen åttahundra varje månad.",
+   "end": 119.91
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 121.41,
+   "orig_lang": "sv",
+   "orig_text": "Börja alltid med skriftlig felanmälan via e-post så att det finns dokumenterat. Om värden inte åtgärdar inom skälig tid kan miljöinspektören göra tillsyn och ställa krav med vite.",
+   "answer_start": 146.22,
+   "answer_lang": "en",
+   "answer_text": "Always report faults in writing by email first, so there's a record. If the landlord doesn't act within a reasonable time, the environmental inspector can inspect and issue requirements backed by fines.",
+   "end": 159.59
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 161.09,
+   "orig_lang": "en",
+   "orig_text": "Can I withhold the rent until it's fixed? Paying in full for a faulty flat feels wrong.",
+   "answer_start": 173.94,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag hålla inne hyran tills det är fixat? Det känns fel att betala fullt för en sjuk lägenhet.",
+   "end": 182.15
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 183.65,
+   "orig_lang": "sv",
+   "orig_text": "Att hålla inne hyra på egen hand är riskabelt och kan leda till uppsägning. Däremot kan du deponera en del av hyran hos länsstyrelsen efter beslut, eller ansöka om hyresnedsättning hos hyresnämnden.",
+   "answer_start": 210.72,
+   "answer_lang": "en",
+   "answer_text": "Withholding rent yourself is risky and can lead to termination. But after a decision you can deposit part of the rent with the county administrative board, or apply to the rent tribunal for a rent reduction.",
+   "end": 223.84
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 225.34,
+   "orig_lang": "en",
+   "orig_text": "The rent tribunal... does it cost anything? I can't afford a lawyer.",
+   "answer_start": 236.23,
+   "answer_lang": "sv",
+   "answer_text": "Hyresnämnden... kostar det pengar? Jag har inte råd med advokat.",
+   "end": 242.9
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 244.4,
+   "orig_lang": "sv",
+   "orig_text": "Ansökan till hyresnämnden är gratis och du behöver ingen advokat. Vi kan hjälpa dig att fylla i blanketten och bifoga foton, läkarintyg och dina felanmälningar.",
+   "answer_start": 267.36,
+   "answer_lang": "en",
+   "answer_text": "Applying to the rent tribunal is free, and you don't need a lawyer. We can help you fill in the form, with photos, a doctor's certificate and your fault reports.",
+   "end": 278.13
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 279.63,
+   "orig_lang": "en",
+   "orig_text": "The temperature is low too, only 17 degrees in the living room. The radiator is cold on one side.",
+   "answer_start": 295.06,
+   "answer_lang": "sv",
+   "answer_text": "Temperaturen är också låg, bara sjutton grader i vardagsrummet. Elementen är kalla på ena sidan.",
+   "end": 304.19
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 305.69,
+   "orig_lang": "sv",
+   "orig_text": "Riktvärdet är minst tjugo grader inomhus under uppvärmningssäsongen. Mät temperaturen mitt i rummet under några dagar och skriv ner värdena, det stärker ditt ärende.",
+   "answer_start": 328.67,
+   "answer_lang": "en",
+   "answer_text": "At least 20 degrees indoors during the heating season is the guideline value. Measure the temperature in the middle of the room for a few days and note the values, that strengthens your case.",
+   "end": 340.96
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 342.46,
+   "orig_lang": "en",
+   "orig_text": "The neighbour upstairs has the same mould. Can we complain together?",
+   "answer_start": 352.97,
+   "answer_lang": "sv",
+   "answer_text": "Grannen ovanför har samma mögel. Kan vi klaga tillsammans?",
+   "end": 359.79
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 361.29,
+   "orig_lang": "sv",
+   "orig_text": "Ja, en gemensam anmälan från flera hyresgäster väger tyngre. Hyresgästföreningen kan också stödja er om ni är medlemmar, medlemskapet kostar ungefär nittio kronor i månaden.",
+   "answer_start": 387.0,
+   "answer_lang": "en",
+   "answer_text": "Yes, a joint complaint from several tenants carries more weight. If you're members of the tenants' association, they can support you too, membership is about 90 kronor a month.",
+   "end": 399.28
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 400.78,
+   "orig_lang": "en",
+   "orig_text": "What happens at the inspection? Do I have to be at home?",
+   "answer_start": 410.26,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer vid inspektionen? Måste jag vara hemma?",
+   "end": 415.89
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 417.39,
+   "orig_lang": "sv",
+   "orig_text": "Inspektören bokar tid med dig och hyresvärden, mäter fukt, fotograferar och skriver ett protokoll. Sedan får värden en tidsfrist, ofta fyra till åtta veckor, för att åtgärda bristerna.",
+   "answer_start": 443.19,
+   "answer_lang": "en",
+   "answer_text": "The inspector books a time with you and the landlord, measures moisture, takes photos and writes a record. The landlord then gets a deadline, usually four to eight weeks, to remedy the defects.",
+   "end": 456.22
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 457.72,
+   "orig_lang": "en",
+   "orig_text": "And if they still do nothing? My son is only four, he can't live with mould.",
+   "answer_start": 469.82,
+   "answer_lang": "sv",
+   "answer_text": "Och om de ändå inte gör något? Min son är bara fyra år, han kan inte bo i mögel.",
+   "end": 477.99
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 479.49,
+   "orig_lang": "sv",
+   "orig_text": "Då kan nämnden besluta om föreläggande med vite, och i allvarliga fall kan bostaden förklaras otjänlig. Parallellt hjälper vi dig att söka annan bostad och dokumenterar barnets hälsosituation.",
+   "answer_start": 505.58,
+   "answer_lang": "en",
+   "answer_text": "Then the board can issue a remediation order backed by fines, and in serious cases declare the home unfit to live in. Meanwhile we'll help you look for other housing and document your child's health.",
+   "end": 518.35
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 519.85,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I'll email the landlord today and take dated photos. Can we follow up in two weeks?",
+   "answer_start": 535.65,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag skickar e-post till värden i dag och tar foton med datum. Kan vi boka uppföljning om två veckor?",
+   "end": 545.95
+  },
+  {
+   "turn": 19,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 547.45,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vi ses den tjugoåttonde januari klockan tretton. Ta med kopior på all korrespondens och läkarintyget, så skickar vi in anmälan tillsammans.",
+   "answer_start": 569.55,
+   "answer_lang": "en",
+   "answer_text": "Yes, see you on 28 January at one o'clock. Bring copies of all correspondence and the doctor's certificate, and we'll submit the complaint together.",
+   "end": 580.28
+  }
+ ],
+ "duration": 582.64
+}

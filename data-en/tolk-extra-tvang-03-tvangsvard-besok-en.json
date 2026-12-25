@@ -1,0 +1,282 @@
+{
+ "title": "强制措施 03 强制治疗期间探访",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Jag besöker dig på LVM-hemmet för uppföljning enligt behandlingsplanen, och personalen har rapporterat att du varit nykter och deltagit i gruppsamtal i fem veckor.",
+   "en": "I'm visiting you at the LVM institution to follow up the treatment plan, and the staff report that you've been sober for five weeks and taken part in group sessions."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det är lugnt här, men jag känner mig instängd. Dörrarna är låsta, telefonen får jag bara använda på kvällen, och jag saknar min dotter.",
+   "en": "It's quiet here, but I feel trapped. The doors are locked, the phone can only be used in the evenings, and I miss my daughter."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Inskränkningarna ska vara proportionerliga och dokumenteras. Enligt nittonde paragrafen får SiS begränsa besök och telefonsamtal om det behövs för vården eller ordningen.",
+   "en": "Restrictive measures must be proportionate and documented. Under section 19, SiS can restrict visits and phone calls if treatment or order requires it."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag ansöka om permission för att åka hem över helgen? Jag lovar att lämna urinprov när jag kommer tillbaka.",
+   "en": "Can I apply for weekend leave to go home? I promise to provide a urine sample when I return."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Permission och vård i annan form enligt tjugosjunde paragrafen prövas av institutionschefen i samråd med socialnämnden, utifrån riskbedömning och din behandlingsprogress.",
+   "en": "Leave and care in other forms under section 27 are approved by the institution director in consultation with the social welfare board, based on risk assessment and your treatment progress."
+  },
+  {
+   "speaker": "client",
+   "sv": "Personalen säger att jag fortfarande har abstinenssymtom och sömnproblem. Får jag träffa läkaren oftare?",
+   "en": "The staff say I still have withdrawal symptoms and sleep problems. Can I see a doctor more often?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du har rätt till nödvändig hälso- och sjukvård. Jag ska be om en ny medicinsk bedömning och att läkemedelslistan gås igenom med dig via tolk på fredag.",
+   "en": "You have the right to necessary healthcare. I'll request a new medical assessment and go through your medication list with you through an interpreter on Friday."
+  },
+  {
+   "speaker": "client",
+   "sv": "En annan klient hotade mig i matsalen i går. Jag vågar inte anmäla, för då blir jag kallad tjallare.",
+   "en": "Yesterday another resident threatened me in the canteen. I don't dare report it, I'm afraid of being called a snitch."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är allvarligt. SiS har skyldighet att utreda hot och våld, och du kan också kontakta Inspektionen för vård och omsorg, IVO, eller JO om du upplever missförhållanden.",
+   "en": "That's serious. SiS has a duty to investigate threats and violence, and if you believe something is improper you can also contact the Health and Social Care Inspectorate, IVO, or the Parliamentary Ombudsman, JO."
+  },
+  {
+   "speaker": "client",
+   "sv": "När får jag flytta till ett öppnare behandlingshem? Jag klarar inte sex månader bakom lås, jag blir galen.",
+   "en": "When can I move to a more open treatment institution? I can't stand being locked up for six months, I'll go mad."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Målet är vård i annan form så snart det är möjligt, till exempel familjehem eller behandlingshem med frivillig fortsättning, och vi gör en ny bedömning den tionde mars.",
+   "en": "The goal is to move to another form of care as soon as possible, for example a family home or a treatment institution where you can continue voluntarily, and we'll reassess on 10 March."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min dotter fyller åtta den tjugofemte februari. Får hon komma hit med min syster, eller kan vi ha videosamtal?",
+   "en": "My daughter turns eight on 25 February. Can she come here with my sister, or can we have a video call?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Besök av barn ska planeras utifrån barnets bästa, med trygg miljö och personal närvarande vid behov. Jag ska undersöka både besök och videosamtal.",
+   "en": "Children's visits should be planned based on the child's best interests, in a safe environment, with staff present if needed. I'll check both visit and video call options."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag rymmer, vad händer då? Blir tiden förlängd, eller börjar allt om från början?",
+   "en": "What happens if I run away? Is the time extended, or does everything start over?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Avvikelse rapporteras till polisen och socialnämnden, vården kan återupptas vid återförande, men den totala vårdtiden får ändå inte överstiga sex månader.",
+   "en": "Unauthorised absence is reported to the police and the social welfare board, and after being brought back, care can resume, but the total care period still may not exceed six months."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill inte rymma, jag vill bara veta att det finns en plan ut. Skriv ner datumen åt mig igen.",
+   "en": "I don't want to run away, I just want to know there's a plan to get out. Please write the dates down for me again."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag besöker dig på LVM-hemmet för uppföljning enligt behandlingsplanen, och personalen har rapporterat att du varit nykter och deltagit i gruppsamtal i fem veckor.",
+   "answer_start": 19.89,
+   "answer_lang": "en",
+   "answer_text": "I'm visiting you at the LVM institution to follow up the treatment plan, and the staff report that you've been sober for five weeks and taken part in group sessions.",
+   "end": 29.8
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 31.3,
+   "orig_lang": "en",
+   "orig_text": "It's quiet here, but I feel trapped. The doors are locked, the phone can only be used in the evenings, and I miss my daughter.",
+   "answer_start": 47.94,
+   "answer_lang": "sv",
+   "answer_text": "Det är lugnt här, men jag känner mig instängd. Dörrarna är låsta, telefonen får jag bara använda på kvällen, och jag saknar min dotter.",
+   "end": 58.54
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 60.04,
+   "orig_lang": "sv",
+   "orig_text": "Inskränkningarna ska vara proportionerliga och dokumenteras. Enligt nittonde paragrafen får SiS begränsa besök och telefonsamtal om det behövs för vården eller ordningen.",
+   "answer_start": 83.03,
+   "answer_lang": "en",
+   "answer_text": "Restrictive measures must be proportionate and documented. Under section 19, SiS can restrict visits and phone calls if treatment or order requires it.",
+   "end": 93.9
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 95.4,
+   "orig_lang": "en",
+   "orig_text": "Can I apply for weekend leave to go home? I promise to provide a urine sample when I return.",
+   "answer_start": 108.91,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag ansöka om permission för att åka hem över helgen? Jag lovar att lämna urinprov när jag kommer tillbaka.",
+   "end": 117.46
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 118.96,
+   "orig_lang": "sv",
+   "orig_text": "Permission och vård i annan form enligt tjugosjunde paragrafen prövas av institutionschefen i samråd med socialnämnden, utifrån riskbedömning och din behandlingsprogress.",
+   "answer_start": 140.36,
+   "answer_lang": "en",
+   "answer_text": "Leave and care in other forms under section 27 are approved by the institution director in consultation with the social welfare board, based on risk assessment and your treatment progress.",
+   "end": 152.04
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 153.54,
+   "orig_lang": "en",
+   "orig_text": "The staff say I still have withdrawal symptoms and sleep problems. Can I see a doctor more often?",
+   "answer_start": 167.56,
+   "answer_lang": "sv",
+   "answer_text": "Personalen säger att jag fortfarande har abstinenssymtom och sömnproblem. Får jag träffa läkaren oftare?",
+   "end": 176.47
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 177.97,
+   "orig_lang": "sv",
+   "orig_text": "Du har rätt till nödvändig hälso- och sjukvård. Jag ska be om en ny medicinsk bedömning och att läkemedelslistan gås igenom med dig via tolk på fredag.",
+   "answer_start": 199.18,
+   "answer_lang": "en",
+   "answer_text": "You have the right to necessary healthcare. I'll request a new medical assessment and go through your medication list with you through an interpreter on Friday.",
+   "end": 209.02
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 210.52,
+   "orig_lang": "en",
+   "orig_text": "Yesterday another resident threatened me in the canteen. I don't dare report it, I'm afraid of being called a snitch.",
+   "answer_start": 225.76,
+   "answer_lang": "sv",
+   "answer_text": "En annan klient hotade mig i matsalen i går. Jag vågar inte anmäla, för då blir jag kallad tjallare.",
+   "end": 234.38
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 235.88,
+   "orig_lang": "sv",
+   "orig_text": "Det är allvarligt. SiS har skyldighet att utreda hot och våld, och du kan också kontakta Inspektionen för vård och omsorg, IVO, eller JO om du upplever missförhållanden.",
+   "answer_start": 259.48,
+   "answer_lang": "en",
+   "answer_text": "That's serious. SiS has a duty to investigate threats and violence, and if you believe something is improper you can also contact the Health and Social Care Inspectorate, IVO, or the Parliamentary Ombudsman, JO.",
+   "end": 273.93
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 275.43,
+   "orig_lang": "en",
+   "orig_text": "When can I move to a more open treatment institution? I can't stand being locked up for six months, I'll go mad.",
+   "answer_start": 291.28,
+   "answer_lang": "sv",
+   "answer_text": "När får jag flytta till ett öppnare behandlingshem? Jag klarar inte sex månader bakom lås, jag blir galen.",
+   "end": 300.31
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 301.81,
+   "orig_lang": "sv",
+   "orig_text": "Målet är vård i annan form så snart det är möjligt, till exempel familjehem eller behandlingshem med frivillig fortsättning, och vi gör en ny bedömning den tionde mars.",
+   "answer_start": 322.04,
+   "answer_lang": "en",
+   "answer_text": "The goal is to move to another form of care as soon as possible, for example a family home or a treatment institution where you can continue voluntarily, and we'll reassess on 10 March.",
+   "end": 333.65
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 335.15,
+   "orig_lang": "en",
+   "orig_text": "My daughter turns eight on 25 February. Can she come here with my sister, or can we have a video call?",
+   "answer_start": 350.62,
+   "answer_lang": "sv",
+   "answer_text": "Min dotter fyller åtta den tjugofemte februari. Får hon komma hit med min syster, eller kan vi ha videosamtal?",
+   "end": 360.04
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 361.54,
+   "orig_lang": "sv",
+   "orig_text": "Besök av barn ska planeras utifrån barnets bästa, med trygg miljö och personal närvarande vid behov. Jag ska undersöka både besök och videosamtal.",
+   "answer_start": 383.83,
+   "answer_lang": "en",
+   "answer_text": "Children's visits should be planned based on the child's best interests, in a safe environment, with staff present if needed. I'll check both visit and video call options.",
+   "end": 395.45
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 396.95,
+   "orig_lang": "en",
+   "orig_text": "What happens if I run away? Is the time extended, or does everything start over?",
+   "answer_start": 409.76,
+   "answer_lang": "sv",
+   "answer_text": "Om jag rymmer, vad händer då? Blir tiden förlängd, eller börjar allt om från början?",
+   "end": 417.81
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 419.31,
+   "orig_lang": "sv",
+   "orig_text": "Avvikelse rapporteras till polisen och socialnämnden, vården kan återupptas vid återförande, men den totala vårdtiden får ändå inte överstiga sex månader.",
+   "answer_start": 439.43,
+   "answer_lang": "en",
+   "answer_text": "Unauthorised absence is reported to the police and the social welfare board, and after being brought back, care can resume, but the total care period still may not exceed six months.",
+   "end": 451.22
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 452.72,
+   "orig_lang": "en",
+   "orig_text": "I don't want to run away, I just want to know there's a plan to get out. Please write the dates down for me again.",
+   "answer_start": 467.26,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill inte rymma, jag vill bara veta att det finns en plan ut. Skriv ner datumen åt mig igen.",
+   "end": 475.04
+  }
+ ],
+ "duration": 477.26
+}

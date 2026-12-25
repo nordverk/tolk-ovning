@@ -1,0 +1,316 @@
+{
+ "title": "日间活动 (Daglig verksamhet och sysselsättning)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Efter behandlingen är det viktigt med struktur på dagarna. Jag föreslår daglig verksamhet tre dagar i veckan som ett första steg.",
+   "en": "After treatment, having a regular daytime routine is important. I suggest daily activities three days a week as a first step."
+  },
+  {
+   "speaker": "client",
+   "sv": "Daglig verksamhet, är det för människor som inte kan jobba? Jag har ju arbetat i tjugo år.",
+   "en": "Daily activities — is that for people who can't work? I worked for twenty years."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är en meningsfull sysselsättning med stöd, anpassad efter din arbetsförmåga. Målet på sikt är att du ska komma tillbaka till arbetsmarknaden.",
+   "en": "It's a meaningful activity with support, adapted to your work capacity. The long-term goal is for you to return to the labour market."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är snickare egentligen. Finns det något med trä eller verkstad? Kontorsjobb klarar jag inte.",
+   "en": "I'm actually a carpenter. Is there woodwork or workshop work? I can't do office work."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Verkstaden på Björkvägen har snickeri och reparationer. Arbetstiderna är nio till fjorton, med handledare på plats hela tiden.",
+   "en": "The workshop on Björkvägen has carpentry and repair projects. Working hours are nine to two, with instructors present the whole time."
+  },
+  {
+   "speaker": "client",
+   "sv": "Fem timmar om dagen låter mycket. Ryggen värker och jag blir trött fort.",
+   "en": "Five hours a day sounds like a lot. My back hurts and I get tired quickly."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi börjar med två dagar i veckan och ökar gradvis. Du kan ta pauser, och arbetsuppgifterna anpassas efter din hälsa.",
+   "en": "We'll start with two days a week and increase gradually. You can take breaks, and the tasks are adapted to your health."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag betalt? Jag behöver pengar, skulderna växer med ränta varje månad.",
+   "en": "Is there a wage? I need money, the debts grow with interest every month."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du får habiliteringsersättning, för närvarande sjuttio kronor per dag, plus lunch. Det påverkar inte ditt försörjningsstöd.",
+   "en": "You'll get a rehabilitation allowance, currently seventy kronor a day, plus lunch. It doesn't affect your income support."
+  },
+  {
+   "speaker": "client",
+   "sv": "Sjuttio kronor... det är lite, men bättre än att sitta hemma och tänka på alkohol.",
+   "en": "Seventy kronor... not much, but better than sitting at home thinking about drinking."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Syftet är rutiner, social gemenskap och att bygga upp självförtroendet. Efter tre månader utvärderar vi om du kan öka till fyra dagar.",
+   "en": "The purpose is to build routine, social contacts and self-confidence. After three months we'll assess whether you can increase to four days."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur tar jag mig dit? Jag har inget körkort längre, det drogs in förra året.",
+   "en": "How do I get there? I no longer have a driving licence, it was revoked last year."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bussen stannar hundra meter från verkstaden, och du får busskort genom insatsen. Första dagen möter handledaren dig vid entrén.",
+   "en": "The bus stops a hundred metres from the workshop, and you'll get a bus pass through this service. On the first day an instructor will meet you at the entrance."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tänk om jag misslyckas igen och slutar gå dit, som med förra praktiken?",
+   "en": "What if I fail again, like with the last work placement, and stop going?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då ringer handledaren dig samma dag, och vi träffas för att förstå vad som blev svårt. Frånvaro leder inte automatiskt till att insatsen avslutas.",
+   "en": "The instructor will call you the same day, and we'll meet to understand what's difficult. Absence doesn't automatically end the service."
+  },
+  {
+   "speaker": "client",
+   "sv": "När kan jag börja? Jag vill inte vänta för länge, då tappar jag motivationen.",
+   "en": "When can I start? I don't want to wait too long, I'll lose motivation."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Studiebesök på torsdag klockan tio, och start måndagen den tredje februari om det känns rätt. Jag skriver in det i genomförandeplanen.",
+   "en": "A visit on Thursday at ten, and if it feels right, you start on Monday 3 February. I'll write it into the implementation plan."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej. Snickeri igen, det känns faktiskt lite som att komma hem.",
+   "en": "Okay. Doing carpentry again feels a bit like coming home."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Efter behandlingen är det viktigt med struktur på dagarna. Jag föreslår daglig verksamhet tre dagar i veckan som ett första steg.",
+   "answer_start": 18.21,
+   "answer_lang": "en",
+   "answer_text": "After treatment, having a regular daytime routine is important. I suggest daily activities three days a week as a first step.",
+   "end": 27.47
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 28.97,
+   "orig_lang": "en",
+   "orig_text": "Daily activities — is that for people who can't work? I worked for twenty years.",
+   "answer_start": 42.06,
+   "answer_lang": "sv",
+   "answer_text": "Daglig verksamhet, är det för människor som inte kan jobba? Jag har ju arbetat i tjugo år.",
+   "end": 50.3
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 51.8,
+   "orig_lang": "sv",
+   "orig_text": "Det är en meningsfull sysselsättning med stöd, anpassad efter din arbetsförmåga. Målet på sikt är att du ska komma tillbaka till arbetsmarknaden.",
+   "answer_start": 72.49,
+   "answer_lang": "en",
+   "answer_text": "It's a meaningful activity with support, adapted to your work capacity. The long-term goal is for you to return to the labour market.",
+   "end": 81.8
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 83.3,
+   "orig_lang": "en",
+   "orig_text": "I'm actually a carpenter. Is there woodwork or workshop work? I can't do office work.",
+   "answer_start": 98.07,
+   "answer_lang": "sv",
+   "answer_text": "Jag är snickare egentligen. Finns det något med trä eller verkstad? Kontorsjobb klarar jag inte.",
+   "end": 107.65
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 109.15,
+   "orig_lang": "sv",
+   "orig_text": "Verkstaden på Björkvägen har snickeri och reparationer. Arbetstiderna är nio till fjorton, med handledare på plats hela tiden.",
+   "answer_start": 128.77,
+   "answer_lang": "en",
+   "answer_text": "The workshop on Björkvägen has carpentry and repair projects. Working hours are nine to two, with instructors present the whole time.",
+   "end": 138.54
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 140.04,
+   "orig_lang": "en",
+   "orig_text": "Five hours a day sounds like a lot. My back hurts and I get tired quickly.",
+   "answer_start": 152.47,
+   "answer_lang": "sv",
+   "answer_text": "Fem timmar om dagen låter mycket. Ryggen värker och jag blir trött fort.",
+   "end": 159.77
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 161.27,
+   "orig_lang": "sv",
+   "orig_text": "Vi börjar med två dagar i veckan och ökar gradvis. Du kan ta pauser, och arbetsuppgifterna anpassas efter din hälsa.",
+   "answer_start": 180.19,
+   "answer_lang": "en",
+   "answer_text": "We'll start with two days a week and increase gradually. You can take breaks, and the tasks are adapted to your health.",
+   "end": 188.3
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 189.8,
+   "orig_lang": "en",
+   "orig_text": "Is there a wage? I need money, the debts grow with interest every month.",
+   "answer_start": 201.06,
+   "answer_lang": "sv",
+   "answer_text": "Får jag betalt? Jag behöver pengar, skulderna växer med ränta varje månad.",
+   "end": 208.44
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 209.94,
+   "orig_lang": "sv",
+   "orig_text": "Du får habiliteringsersättning, för närvarande sjuttio kronor per dag, plus lunch. Det påverkar inte ditt försörjningsstöd.",
+   "answer_start": 229.22,
+   "answer_lang": "en",
+   "answer_text": "You'll get a rehabilitation allowance, currently seventy kronor a day, plus lunch. It doesn't affect your income support.",
+   "end": 238.36
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 239.86,
+   "orig_lang": "en",
+   "orig_text": "Seventy kronor... not much, but better than sitting at home thinking about drinking.",
+   "answer_start": 250.47,
+   "answer_lang": "sv",
+   "answer_text": "Sjuttio kronor... det är lite, men bättre än att sitta hemma och tänka på alkohol.",
+   "end": 256.69
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 258.19,
+   "orig_lang": "sv",
+   "orig_text": "Syftet är rutiner, social gemenskap och att bygga upp självförtroendet. Efter tre månader utvärderar vi om du kan öka till fyra dagar.",
+   "answer_start": 279.17,
+   "answer_lang": "en",
+   "answer_text": "The purpose is to build routine, social contacts and self-confidence. After three months we'll assess whether you can increase to four days.",
+   "end": 289.18
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 290.68,
+   "orig_lang": "en",
+   "orig_text": "How do I get there? I no longer have a driving licence, it was revoked last year.",
+   "answer_start": 303.39,
+   "answer_lang": "sv",
+   "answer_text": "Hur tar jag mig dit? Jag har inget körkort längre, det drogs in förra året.",
+   "end": 310.33
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 311.83,
+   "orig_lang": "sv",
+   "orig_text": "Bussen stannar hundra meter från verkstaden, och du får busskort genom insatsen. Första dagen möter handledaren dig vid entrén.",
+   "answer_start": 331.12,
+   "answer_lang": "en",
+   "answer_text": "The bus stops a hundred metres from the workshop, and you'll get a bus pass through this service. On the first day an instructor will meet you at the entrance.",
+   "end": 341.37
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 342.87,
+   "orig_lang": "en",
+   "orig_text": "What if I fail again, like with the last work placement, and stop going?",
+   "answer_start": 352.49,
+   "answer_lang": "sv",
+   "answer_text": "Tänk om jag misslyckas igen och slutar gå dit, som med förra praktiken?",
+   "end": 358.14
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 359.64,
+   "orig_lang": "sv",
+   "orig_text": "Då ringer handledaren dig samma dag, och vi träffas för att förstå vad som blev svårt. Frånvaro leder inte automatiskt till att insatsen avslutas.",
+   "answer_start": 381.33,
+   "answer_lang": "en",
+   "answer_text": "The instructor will call you the same day, and we'll meet to understand what's difficult. Absence doesn't automatically end the service.",
+   "end": 390.45
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 391.95,
+   "orig_lang": "en",
+   "orig_text": "When can I start? I don't want to wait too long, I'll lose motivation.",
+   "answer_start": 403.49,
+   "answer_lang": "sv",
+   "answer_text": "När kan jag börja? Jag vill inte vänta för länge, då tappar jag motivationen.",
+   "end": 410.57
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 412.07,
+   "orig_lang": "sv",
+   "orig_text": "Studiebesök på torsdag klockan tio, och start måndagen den tredje februari om det känns rätt. Jag skriver in det i genomförandeplanen.",
+   "answer_start": 431.79,
+   "answer_lang": "en",
+   "answer_text": "A visit on Thursday at ten, and if it feels right, you start on Monday 3 February. I'll write it into the implementation plan.",
+   "end": 441.58
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 443.08,
+   "orig_lang": "en",
+   "orig_text": "Okay. Doing carpentry again feels a bit like coming home.",
+   "answer_start": 453.22,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Snickeri igen, det känns faktiskt lite som att komma hem.",
+   "end": 459.53
+  }
+ ],
+ "duration": 461.87
+}

@@ -1,0 +1,299 @@
+{
+ "title": "住房06 合租冲突调解",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Ni delar en trea genom kommunens boende för unga vuxna, och det har kommit klagomål om konflikter. Berätta din version först.",
+   "en": "You share a three-room flat through municipal youth housing, and there have been complaints about conflicts between you. Tell me your version first."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min rumskamrat har fester varje helg till klockan tre på natten. Jag jobbar tidiga morgnar på lagret och får aldrig sova.",
+   "en": "My flatmate has parties every weekend until three in the morning. I work early shifts at a warehouse and never sleep properly."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Enligt husreglerna ska det vara tyst efter klockan tjugotvå på vardagar och tjugotre på helger. Har du pratat med honom direkt om störningarna?",
+   "en": "Under the house rules, it should be quiet after ten on weekdays and eleven at weekends. Have you talked to him directly about the disturbances?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har sagt till hundra gånger. Han skrattar bara och säger att jag är tråkig. Dessutom försvinner min mat ur kylskåpet.",
+   "en": "I've told him a hundred times. He just laughs and says I'm boring. And food keeps disappearing from my fridge."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi ska ha ett gemensamt möte med er båda nästa vecka och skriva en överenskommelse om kök, städning och gäster. Under tiden dokumenterar du störningarna med datum och klockslag.",
+   "en": "Next week we'll have a joint meeting with both of you and write an agreement about the kitchen, cleaning and guests. In the meantime, please log the disturbances with dates and times."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om han fortsätter? Jag betalar fyra tusen åttahundra i hyra för mitt rum, det är mycket pengar för mig.",
+   "en": "What if he carries on? My room costs 4,800 kronor in rent, that's a lot of money for me."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Upprepade störningar kan leda till en skriftlig varning och i förlängningen uppsägning av hans kontrakt. Men vi försöker alltid med medling och stöd först.",
+   "en": "Repeated disturbances can lead to a written warning and eventually termination of his contract. But we always try mediation and support first."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han röker också inomhus fast det är rökfritt. Min astma blir sämre, jag har fått öka medicinen.",
+   "en": "He also smokes indoors, even though it's a smoke-free flat. My asthma has got worse and I've had to increase my medication."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är allvarligt. Rökning inomhus bryter mot kontraktet och kan ge ersättningskrav för sanering. Ta med läkarintyg om astman till mötet på torsdag.",
+   "en": "That's serious. Smoking indoors breaches the contract and can lead to claims for cleaning and sanitation costs. Bring a doctor's certificate about your asthma to Thursday's meeting."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag inte bara få byta till ett eget boende? Jag har stått i intern kö i åtta månader.",
+   "en": "Can't I just move to a place of my own? I've been in the internal queue for eight months."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Den interna kön prioriterar efter behov och kötid. Ditt ärende kan prioriteras om konflikten inte går att lösa, men vi måste först pröva medlingen i fyra veckor.",
+   "en": "The internal queue prioritises by need and waiting time. If the conflict can't be resolved, your case can be prioritised, but we must first try four weeks of mediation."
+  },
+  {
+   "speaker": "client",
+   "sv": "Fyra veckor till av oväsen... Jag vet inte om jag klarar det. Jag har börjat sova hos min syster ibland.",
+   "en": "Four more weeks of noise... I don't know if I can stand it. I've already started sleeping at my sister's sometimes."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Om situationen blir akut, till exempel hot eller våld, ringer du polisen på etthundratolv och sedan journumret till boendet. Säkerheten går alltid först.",
+   "en": "If the situation becomes acute, for example threats or violence, call 112 first, then the housing on-call number. Safety always comes first."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han har inte hotat mig, men hans kompisar är läskiga när de är fulla. En gång slog någon sönder en stol i köket.",
+   "en": "He hasn't threatened me, but his friends are frightening when they're drunk. Once someone smashed a chair in the kitchen."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Skadegörelse ska anmälas till fastighetsskötaren direkt, och kostnaden kan debiteras den som orsakat den. Jag noterar stolen i journalen och tar upp det på mötet.",
+   "en": "Damage should be reported to the property manager immediately, and the cost can be charged to the person who caused it. I'll note the chair in the file and raise it at the meeting."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej. Jag kommer på torsdag klockan fjorton. Ska jag ta med störningsdagboken?",
+   "en": "Okay. I'll come on Thursday at two. Should I bring the disturbance log?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, ta med den och läkarintyget. Målet är en skriftlig överenskommelse som ni båda skriver under, med uppföljning efter två veckor.",
+   "en": "Yes, bring the log and the doctor's certificate. The goal is a written agreement signed by both of you, with a follow-up in two weeks."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ni delar en trea genom kommunens boende för unga vuxna, och det har kommit klagomål om konflikter. Berätta din version först.",
+   "answer_start": 18.58,
+   "answer_lang": "en",
+   "answer_text": "You share a three-room flat through municipal youth housing, and there have been complaints about conflicts between you. Tell me your version first.",
+   "end": 28.2
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 29.7,
+   "orig_lang": "en",
+   "orig_text": "My flatmate has parties every weekend until three in the morning. I work early shifts at a warehouse and never sleep properly.",
+   "answer_start": 45.97,
+   "answer_lang": "sv",
+   "answer_text": "Min rumskamrat har fester varje helg till klockan tre på natten. Jag jobbar tidiga morgnar på lagret och får aldrig sova.",
+   "end": 55.83
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 57.33,
+   "orig_lang": "sv",
+   "orig_text": "Enligt husreglerna ska det vara tyst efter klockan tjugotvå på vardagar och tjugotre på helger. Har du pratat med honom direkt om störningarna?",
+   "answer_start": 77.25,
+   "answer_lang": "en",
+   "answer_text": "Under the house rules, it should be quiet after ten on weekdays and eleven at weekends. Have you talked to him directly about the disturbances?",
+   "end": 87.09
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 88.59,
+   "orig_lang": "en",
+   "orig_text": "I've told him a hundred times. He just laughs and says I'm boring. And food keeps disappearing from my fridge.",
+   "answer_start": 105.84,
+   "answer_lang": "sv",
+   "answer_text": "Jag har sagt till hundra gånger. Han skrattar bara och säger att jag är tråkig. Dessutom försvinner min mat ur kylskåpet.",
+   "end": 117.15
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 118.65,
+   "orig_lang": "sv",
+   "orig_text": "Vi ska ha ett gemensamt möte med er båda nästa vecka och skriva en överenskommelse om kök, städning och gäster. Under tiden dokumenterar du störningarna med datum och klockslag.",
+   "answer_start": 142.25,
+   "answer_lang": "en",
+   "answer_text": "Next week we'll have a joint meeting with both of you and write an agreement about the kitchen, cleaning and guests. In the meantime, please log the disturbances with dates and times.",
+   "end": 154.1
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 155.6,
+   "orig_lang": "en",
+   "orig_text": "What if he carries on? My room costs 4,800 kronor in rent, that's a lot of money for me.",
+   "answer_start": 170.61,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om han fortsätter? Jag betalar fyra tusen åttahundra i hyra för mitt rum, det är mycket pengar för mig.",
+   "end": 179.97
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 181.47,
+   "orig_lang": "sv",
+   "orig_text": "Upprepade störningar kan leda till en skriftlig varning och i förlängningen uppsägning av hans kontrakt. Men vi försöker alltid med medling och stöd först.",
+   "answer_start": 202.18,
+   "answer_lang": "en",
+   "answer_text": "Repeated disturbances can lead to a written warning and eventually termination of his contract. But we always try mediation and support first.",
+   "end": 212.33
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 213.83,
+   "orig_lang": "en",
+   "orig_text": "He also smokes indoors, even though it's a smoke-free flat. My asthma has got worse and I've had to increase my medication.",
+   "answer_start": 230.66,
+   "answer_lang": "sv",
+   "answer_text": "Han röker också inomhus fast det är rökfritt. Min astma blir sämre, jag har fått öka medicinen.",
+   "end": 239.69
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 241.19,
+   "orig_lang": "sv",
+   "orig_text": "Det är allvarligt. Rökning inomhus bryter mot kontraktet och kan ge ersättningskrav för sanering. Ta med läkarintyg om astman till mötet på torsdag.",
+   "answer_start": 265.16,
+   "answer_lang": "en",
+   "answer_text": "That's serious. Smoking indoors breaches the contract and can lead to claims for cleaning and sanitation costs. Bring a doctor's certificate about your asthma to Thursday's meeting.",
+   "end": 277.93
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 279.43,
+   "orig_lang": "en",
+   "orig_text": "Can't I just move to a place of my own? I've been in the internal queue for eight months.",
+   "answer_start": 291.77,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag inte bara få byta till ett eget boende? Jag har stått i intern kö i åtta månader.",
+   "end": 300.03
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 301.53,
+   "orig_lang": "sv",
+   "orig_text": "Den interna kön prioriterar efter behov och kötid. Ditt ärende kan prioriteras om konflikten inte går att lösa, men vi måste först pröva medlingen i fyra veckor.",
+   "answer_start": 325.69,
+   "answer_lang": "en",
+   "answer_text": "The internal queue prioritises by need and waiting time. If the conflict can't be resolved, your case can be prioritised, but we must first try four weeks of mediation.",
+   "end": 337.36
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 338.86,
+   "orig_lang": "en",
+   "orig_text": "Four more weeks of noise... I don't know if I can stand it. I've already started sleeping at my sister's sometimes.",
+   "answer_start": 356.11,
+   "answer_lang": "sv",
+   "answer_text": "Fyra veckor till av oväsen... Jag vet inte om jag klarar det. Jag har börjat sova hos min syster ibland.",
+   "end": 366.0
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 367.5,
+   "orig_lang": "sv",
+   "orig_text": "Om situationen blir akut, till exempel hot eller våld, ringer du polisen på etthundratolv och sedan journumret till boendet. Säkerheten går alltid först.",
+   "answer_start": 390.31,
+   "answer_lang": "en",
+   "answer_text": "If the situation becomes acute, for example threats or violence, call 112 first, then the housing on-call number. Safety always comes first.",
+   "end": 401.56
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 403.06,
+   "orig_lang": "en",
+   "orig_text": "He hasn't threatened me, but his friends are frightening when they're drunk. Once someone smashed a chair in the kitchen.",
+   "answer_start": 417.69,
+   "answer_lang": "sv",
+   "answer_text": "Han har inte hotat mig, men hans kompisar är läskiga när de är fulla. En gång slog någon sönder en stol i köket.",
+   "end": 427.18
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 428.68,
+   "orig_lang": "sv",
+   "orig_text": "Skadegörelse ska anmälas till fastighetsskötaren direkt, och kostnaden kan debiteras den som orsakat den. Jag noterar stolen i journalen och tar upp det på mötet.",
+   "answer_start": 451.24,
+   "answer_lang": "en",
+   "answer_text": "Damage should be reported to the property manager immediately, and the cost can be charged to the person who caused it. I'll note the chair in the file and raise it at the meeting.",
+   "end": 462.06
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 463.56,
+   "orig_lang": "en",
+   "orig_text": "Okay. I'll come on Thursday at two. Should I bring the disturbance log?",
+   "answer_start": 476.55,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Jag kommer på torsdag klockan fjorton. Ska jag ta med störningsdagboken?",
+   "end": 484.85
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 486.35,
+   "orig_lang": "sv",
+   "orig_text": "Ja, ta med den och läkarintyget. Målet är en skriftlig överenskommelse som ni båda skriver under, med uppföljning efter två veckor.",
+   "answer_start": 507.13,
+   "answer_lang": "en",
+   "answer_text": "Yes, bring the log and the doctor's certificate. The goal is a written agreement signed by both of you, with a follow-up in two weeks.",
+   "end": 516.56
+  }
+ ],
+ "duration": 518.84
+}

@@ -1,0 +1,299 @@
+{
+ "title": "紧急经济援助 akut bistånd",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har sökt akut bistånd. Berätta vad som har hänt och vad du behöver hjälp med i dag.",
+   "en": "You've applied for emergency assistance. Tell me what happened and what help you need today."
+  },
+  {
+   "speaker": "client",
+   "sv": "Elbolaget stänger av elen i morgon. Jag har barn hemma, det är minusgrader. Jag vet inte vad jag ska göra.",
+   "en": "The electricity company is going to cut off the power tomorrow. I have children at home and it's below freezing. I don't know what to do."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hur stor är elskulden, och har du fått inkassokrav och varsel om frånkoppling?",
+   "en": "How much is the electricity debt? Have you received a payment demand and a disconnection notice?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Fyra tusen tvåhundra kronor. Jag betalade hyran i stället, jag trodde elen kunde vänta. Förlåt, jag skäms.",
+   "en": "Four thousand two hundred kronor. I paid the rent first and thought the electricity could wait. I'm sorry, I'm ashamed."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi prioriterar barnens hälsa. Akut bistånd kan beviljas till elskuld om frånkoppling hotar, men vi prövar först om du kan få anstånd.",
+   "en": "We prioritise the children's health. If disconnection is imminent, emergency assistance can be granted for the electricity debt, but first we'll check whether a deferral is possible."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag ringde elbolaget, de sa nej till avbetalningsplan eftersom jag missat förut. De vill ha allt i dag.",
+   "en": "I called the electricity company, they refused an instalment plan because I've been late before. They demand full payment today."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då kontaktar jag dem direkt och bekräftar beloppet. Biståndet betalas i så fall direkt till elbolaget, inte till ditt konto.",
+   "en": "Then I'll contact them directly to confirm the amount. The assistance will be paid directly to the electricity company, not into your account."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, tack. Mat har vi nästan ingen heller, kylskåpet är tomt sedan i går.",
+   "en": "Thank you, thank you. There's almost no food either, the fridge has been empty since yesterday."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi kan bevilja matpengar enligt akutnorm, cirka sjuttiofem kronor per vuxen och dag, fram till nästa ordinarie utbetalning.",
+   "en": "We can grant food assistance at the emergency rate, about seventy-five kronor per adult per day, until the next regular payment."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnen är fem och åtta. Får de också matpengar, eller bara jag?",
+   "en": "The children are five and eight. Do they get food assistance too, or just me?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, barn räknas med lägre belopp beroende på ålder. Vi räknar för tio dagar och du får ett rekvisitionsbeslut eller utbetalning i dag.",
+   "en": "Yes, children are calculated at a lower amount depending on age. We'll calculate ten days, and today you'll receive a voucher decision or payment."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har också mediciner att hämta, astmamedicin till sonen, den kostar trehundra. Det är livsviktigt.",
+   "en": "I also need to collect medicine, my son's asthma medicine, three hundred kronor. It's life-critical."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nödvändig medicin inom högkostnadsskyddet kan beviljas akut. Ta med recept och kvitto, så ersätter vi kostnaden.",
+   "en": "Essential medicines within the high-cost protection can be granted as emergency assistance. Bring the prescription and receipt, and we'll reimburse the cost."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag lovar att komma på budgetmötet nästa vecka. Det här får inte hända igen, barnen fryser.",
+   "en": "I promise to come to the budget meeting next week. This mustn't happen again, the children would freeze."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra. Akut bistånd är en tillfällig lösning. Vi gör en plan för elräkningen varje månad, med autogiro om möjligt.",
+   "en": "Good. Emergency assistance is a temporary solution. We'll make a monthly plan for the electricity bill, with automatic payment if possible."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag få beslutet skriftligt? Jag vill visa elbolaget att kommunen betalar.",
+   "en": "Can I get the decision in writing? I want to show the electricity company that the municipality will pay."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, du får beslutet i handen i dag, och vi ringer elbolaget tillsammans nu direkt.",
+   "en": "Yes, you'll get the decision today, and we'll call the electricity company together right now."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har sökt akut bistånd. Berätta vad som har hänt och vad du behöver hjälp med i dag.",
+   "answer_start": 13.95,
+   "answer_lang": "en",
+   "answer_text": "You've applied for emergency assistance. Tell me what happened and what help you need today.",
+   "end": 20.5
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 22.0,
+   "orig_lang": "en",
+   "orig_text": "The electricity company is going to cut off the power tomorrow. I have children at home and it's below freezing. I don't know what to do.",
+   "answer_start": 40.33,
+   "answer_lang": "sv",
+   "answer_text": "Elbolaget stänger av elen i morgon. Jag har barn hemma, det är minusgrader. Jag vet inte vad jag ska göra.",
+   "end": 50.49
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 51.99,
+   "orig_lang": "sv",
+   "orig_text": "Hur stor är elskulden, och har du fått inkassokrav och varsel om frånkoppling?",
+   "answer_start": 63.74,
+   "answer_lang": "en",
+   "answer_text": "How much is the electricity debt? Have you received a payment demand and a disconnection notice?",
+   "end": 70.94
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 72.44,
+   "orig_lang": "en",
+   "orig_text": "Four thousand two hundred kronor. I paid the rent first and thought the electricity could wait. I'm sorry, I'm ashamed.",
+   "answer_start": 90.63,
+   "answer_lang": "sv",
+   "answer_text": "Fyra tusen tvåhundra kronor. Jag betalade hyran i stället, jag trodde elen kunde vänta. Förlåt, jag skäms.",
+   "end": 102.13
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 103.63,
+   "orig_lang": "sv",
+   "orig_text": "Vi prioriterar barnens hälsa. Akut bistånd kan beviljas till elskuld om frånkoppling hotar, men vi prövar först om du kan få anstånd.",
+   "answer_start": 124.33,
+   "answer_lang": "en",
+   "answer_text": "We prioritise the children's health. If disconnection is imminent, emergency assistance can be granted for the electricity debt, but first we'll check whether a deferral is possible.",
+   "end": 136.59
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 138.09,
+   "orig_lang": "en",
+   "orig_text": "I called the electricity company, they refused an instalment plan because I've been late before. They demand full payment today.",
+   "answer_start": 154.73,
+   "answer_lang": "sv",
+   "answer_text": "Jag ringde elbolaget, de sa nej till avbetalningsplan eftersom jag missat förut. De vill ha allt i dag.",
+   "end": 164.1
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 165.6,
+   "orig_lang": "sv",
+   "orig_text": "Då kontaktar jag dem direkt och bekräftar beloppet. Biståndet betalas i så fall direkt till elbolaget, inte till ditt konto.",
+   "answer_start": 184.71,
+   "answer_lang": "en",
+   "answer_text": "Then I'll contact them directly to confirm the amount. The assistance will be paid directly to the electricity company, not into your account.",
+   "end": 194.43
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 195.93,
+   "orig_lang": "en",
+   "orig_text": "Thank you, thank you. There's almost no food either, the fridge has been empty since yesterday.",
+   "answer_start": 209.25,
+   "answer_lang": "sv",
+   "answer_text": "Tack, tack. Mat har vi nästan ingen heller, kylskåpet är tomt sedan i går.",
+   "end": 216.69
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 218.19,
+   "orig_lang": "sv",
+   "orig_text": "Vi kan bevilja matpengar enligt akutnorm, cirka sjuttiofem kronor per vuxen och dag, fram till nästa ordinarie utbetalning.",
+   "answer_start": 234.64,
+   "answer_lang": "en",
+   "answer_text": "We can grant food assistance at the emergency rate, about seventy-five kronor per adult per day, until the next regular payment.",
+   "end": 243.08
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 244.58,
+   "orig_lang": "en",
+   "orig_text": "The children are five and eight. Do they get food assistance too, or just me?",
+   "answer_start": 256.26,
+   "answer_lang": "sv",
+   "answer_text": "Barnen är fem och åtta. Får de också matpengar, eller bara jag?",
+   "end": 263.49
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 264.99,
+   "orig_lang": "sv",
+   "orig_text": "Ja, barn räknas med lägre belopp beroende på ålder. Vi räknar för tio dagar och du får ett rekvisitionsbeslut eller utbetalning i dag.",
+   "answer_start": 286.43,
+   "answer_lang": "en",
+   "answer_text": "Yes, children are calculated at a lower amount depending on age. We'll calculate ten days, and today you'll receive a voucher decision or payment.",
+   "end": 296.99
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 298.49,
+   "orig_lang": "en",
+   "orig_text": "I also need to collect medicine, my son's asthma medicine, three hundred kronor. It's life-critical.",
+   "answer_start": 312.65,
+   "answer_lang": "sv",
+   "answer_text": "Jag har också mediciner att hämta, astmamedicin till sonen, den kostar trehundra. Det är livsviktigt.",
+   "end": 321.86
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 323.36,
+   "orig_lang": "sv",
+   "orig_text": "Nödvändig medicin inom högkostnadsskyddet kan beviljas akut. Ta med recept och kvitto, så ersätter vi kostnaden.",
+   "answer_start": 341.9,
+   "answer_lang": "en",
+   "answer_text": "Essential medicines within the high-cost protection can be granted as emergency assistance. Bring the prescription and receipt, and we'll reimburse the cost.",
+   "end": 352.55
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 354.05,
+   "orig_lang": "en",
+   "orig_text": "I promise to come to the budget meeting next week. This mustn't happen again, the children would freeze.",
+   "answer_start": 367.93,
+   "answer_lang": "sv",
+   "answer_text": "Jag lovar att komma på budgetmötet nästa vecka. Det här får inte hända igen, barnen fryser.",
+   "end": 375.93
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 377.43,
+   "orig_lang": "sv",
+   "orig_text": "Bra. Akut bistånd är en tillfällig lösning. Vi gör en plan för elräkningen varje månad, med autogiro om möjligt.",
+   "answer_start": 397.93,
+   "answer_lang": "en",
+   "answer_text": "Good. Emergency assistance is a temporary solution. We'll make a monthly plan for the electricity bill, with automatic payment if possible.",
+   "end": 408.76
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 410.26,
+   "orig_lang": "en",
+   "orig_text": "Can I get the decision in writing? I want to show the electricity company that the municipality will pay.",
+   "answer_start": 424.19,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag få beslutet skriftligt? Jag vill visa elbolaget att kommunen betalar.",
+   "end": 431.7
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 433.2,
+   "orig_lang": "sv",
+   "orig_text": "Ja, du får beslutet i handen i dag, och vi ringer elbolaget tillsammans nu direkt.",
+   "answer_start": 445.91,
+   "answer_lang": "en",
+   "answer_text": "Yes, you'll get the decision today, and we'll call the electricity company together right now.",
+   "end": 452.29
+  }
+ ],
+ "duration": 454.58
+}

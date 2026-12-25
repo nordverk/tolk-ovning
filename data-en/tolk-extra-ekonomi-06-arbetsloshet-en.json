@@ -1,0 +1,299 @@
+{
+ "title": "失业救济衔接 arbetslöshet",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Din anställning upphör den sista februari. Vi planerar övergången mellan lön, a-kassa och eventuellt försörjningsstöd.",
+   "en": "Your job ends at the end of February. Let's plan the transition between salary, unemployment benefit and possible income support."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag blev uppsagd på grund av arbetsbrist. Jag har jobbat på fabriken i sex år, det känns overkligt.",
+   "en": "I was made redundant due to a shortage of work. I worked at the factory for six years, it feels unreal."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Har du fått arbetsgivarintyg och slutlönespecifikation? A-kassan behöver dem för att beräkna din dagpenning.",
+   "en": "Have you received the employer's certificate and your final payslip? The unemployment insurance fund needs them to calculate your daily allowance."
+  },
+  {
+   "speaker": "client",
+   "sv": "Arbetsgivarintyget kom i går. Men jag har semesterdagar kvar, tolv dagar. Påverkar det ersättningen?",
+   "en": "The employer's certificate arrived yesterday. But I have twelve days of annual leave left. Does that affect the benefit?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Semesterersättning kan skjuta upp a-kassan, eftersom du anses försörjd under den tiden. Anmäl dig ändå hos Arbetsförmedlingen första arbetslösa dagen.",
+   "en": "Holiday pay can delay unemployment benefit, because that period counts as already having income. Even so, register with the employment service on your first day of unemployment."
+  },
+  {
+   "speaker": "client",
+   "sv": "Första dagen är måndag. Om jag anmäler mig sent, förlorar jag dagar då? Jag är rädd att göra fel.",
+   "en": "The first day is Monday. If I register late, do I lose days? I'm afraid of doing it wrong."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, ersättning betalas tidigast från anmälningsdagen. Det finns också sju karensdagar innan dagpenningen börjar betalas ut.",
+   "en": "Yes, benefit is paid from the registration date at the earliest. There's also a seven-day waiting period before the daily allowance starts."
+  },
+  {
+   "speaker": "client",
+   "sv": "Sju dagar utan pengar... och hyran ska betalas den sista. Kan kommunen hjälpa just den månaden?",
+   "en": "Seven days with no money... the rent is due at the end of the month. Can the municipality help that month?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan ansöka om försörjningsstöd för glappet, men slutlönen och semesterersättningen räknas som inkomst den månaden.",
+   "en": "You can apply for income support to fill the gap, but your final salary and holiday pay count as income that month."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag förstår, det är inte så att man får dubbelt. Hur mycket blir a-kassan ungefär? Lönen var trettioett tusen.",
+   "en": "I understand, you can't get double. Roughly how much is unemployment benefit? My salary was thirty-one thousand."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ersättningen är åttio procent av lönen upp till taket, de första tvåhundra dagarna. Sedan sänks den till sjuttio procent.",
+   "en": "For the first two hundred days the benefit is eighty per cent of salary, up to a ceiling. After that it drops to seventy per cent."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill helst hitta nytt jobb snabbt. Finns det utbildning, typ truckkort eller vårdutbildning?",
+   "en": "Most of all I want to find a new job quickly. Is there training, like a forklift licence or care training?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Arbetsförmedlingen kan erbjuda arbetsmarknadsutbildning om det ökar dina chanser. Vi samordnar med din handlingsplan här.",
+   "en": "If it improves your chances, the employment service can offer labour market training. We'll coordinate it with your action plan here."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag söker redan jobb, tre ansökningar den här veckan. Men många kräver körkort, jag har bara cykel.",
+   "en": "I'm already looking for work, I applied for three jobs this week. But many require a driving licence, and I only have a bicycle."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Redovisa ansökningarna i aktivitetsrapporten mellan den första och fjortonde. Missad rapport kan ge avstängning från ersättning.",
+   "en": "Report your applications in the activity report between the first and the fourteenth. Failing to submit the report can lead to benefit being suspended."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det ska jag komma ihåg. Kan ni skriva datumen på en lapp? Mitt huvud är fullt just nu.",
+   "en": "I'll remember. Could you write the dates on paper? My head is spinning right now."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Självklart. Vi gör en tidslinje: anmälan måndag, karens, första utbetalning och uppföljning om tre veckor.",
+   "en": "Of course. We'll make a timeline: registration on Monday, waiting period, first payment, follow-up in three weeks."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Din anställning upphör den sista februari. Vi planerar övergången mellan lön, a-kassa och eventuellt försörjningsstöd.",
+   "answer_start": 18.58,
+   "answer_lang": "en",
+   "answer_text": "Your job ends at the end of February. Let's plan the transition between salary, unemployment benefit and possible income support.",
+   "end": 28.08
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 29.58,
+   "orig_lang": "en",
+   "orig_text": "I was made redundant due to a shortage of work. I worked at the factory for six years, it feels unreal.",
+   "answer_start": 44.91,
+   "answer_lang": "sv",
+   "answer_text": "Jag blev uppsagd på grund av arbetsbrist. Jag har jobbat på fabriken i sex år, det känns overkligt.",
+   "end": 54.11
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 55.61,
+   "orig_lang": "sv",
+   "orig_text": "Har du fått arbetsgivarintyg och slutlönespecifikation? A-kassan behöver dem för att beräkna din dagpenning.",
+   "answer_start": 72.34,
+   "answer_lang": "en",
+   "answer_text": "Have you received the employer's certificate and your final payslip? The unemployment insurance fund needs them to calculate your daily allowance.",
+   "end": 81.87
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 83.37,
+   "orig_lang": "en",
+   "orig_text": "The employer's certificate arrived yesterday. But I have twelve days of annual leave left. Does that affect the benefit?",
+   "answer_start": 100.76,
+   "answer_lang": "sv",
+   "answer_text": "Arbetsgivarintyget kom i går. Men jag har semesterdagar kvar, tolv dagar. Påverkar det ersättningen?",
+   "end": 111.54
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 113.04,
+   "orig_lang": "sv",
+   "orig_text": "Semesterersättning kan skjuta upp a-kassan, eftersom du anses försörjd under den tiden. Anmäl dig ändå hos Arbetsförmedlingen första arbetslösa dagen.",
+   "answer_start": 134.91,
+   "answer_lang": "en",
+   "answer_text": "Holiday pay can delay unemployment benefit, because that period counts as already having income. Even so, register with the employment service on your first day of unemployment.",
+   "end": 147.36
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 148.86,
+   "orig_lang": "en",
+   "orig_text": "The first day is Monday. If I register late, do I lose days? I'm afraid of doing it wrong.",
+   "answer_start": 165.36,
+   "answer_lang": "sv",
+   "answer_text": "Första dagen är måndag. Om jag anmäler mig sent, förlorar jag dagar då? Jag är rädd att göra fel.",
+   "end": 175.33
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 176.83,
+   "orig_lang": "sv",
+   "orig_text": "Ja, ersättning betalas tidigast från anmälningsdagen. Det finns också sju karensdagar innan dagpenningen börjar betalas ut.",
+   "answer_start": 196.65,
+   "answer_lang": "en",
+   "answer_text": "Yes, benefit is paid from the registration date at the earliest. There's also a seven-day waiting period before the daily allowance starts.",
+   "end": 206.39
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 207.89,
+   "orig_lang": "en",
+   "orig_text": "Seven days with no money... the rent is due at the end of the month. Can the municipality help that month?",
+   "answer_start": 222.1,
+   "answer_lang": "sv",
+   "answer_text": "Sju dagar utan pengar... och hyran ska betalas den sista. Kan kommunen hjälpa just den månaden?",
+   "end": 231.32
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 232.82,
+   "orig_lang": "sv",
+   "orig_text": "Du kan ansöka om försörjningsstöd för glappet, men slutlönen och semesterersättningen räknas som inkomst den månaden.",
+   "answer_start": 248.93,
+   "answer_lang": "en",
+   "answer_text": "You can apply for income support to fill the gap, but your final salary and holiday pay count as income that month.",
+   "end": 256.11
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 257.61,
+   "orig_lang": "en",
+   "orig_text": "I understand, you can't get double. Roughly how much is unemployment benefit? My salary was thirty-one thousand.",
+   "answer_start": 275.7,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår, det är inte så att man får dubbelt. Hur mycket blir a-kassan ungefär? Lönen var trettioett tusen.",
+   "end": 286.25
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 287.75,
+   "orig_lang": "sv",
+   "orig_text": "Ersättningen är åttio procent av lönen upp till taket, de första tvåhundra dagarna. Sedan sänks den till sjuttio procent.",
+   "answer_start": 305.73,
+   "answer_lang": "en",
+   "answer_text": "For the first two hundred days the benefit is eighty per cent of salary, up to a ceiling. After that it drops to seventy per cent.",
+   "end": 314.64
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 316.14,
+   "orig_lang": "en",
+   "orig_text": "Most of all I want to find a new job quickly. Is there training, like a forklift licence or care training?",
+   "answer_start": 330.86,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill helst hitta nytt jobb snabbt. Finns det utbildning, typ truckkort eller vårdutbildning?",
+   "end": 339.2
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 340.7,
+   "orig_lang": "sv",
+   "orig_text": "Arbetsförmedlingen kan erbjuda arbetsmarknadsutbildning om det ökar dina chanser. Vi samordnar med din handlingsplan här.",
+   "answer_start": 358.69,
+   "answer_lang": "en",
+   "answer_text": "If it improves your chances, the employment service can offer labour market training. We'll coordinate it with your action plan here.",
+   "end": 367.81
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 369.31,
+   "orig_lang": "en",
+   "orig_text": "I'm already looking for work, I applied for three jobs this week. But many require a driving licence, and I only have a bicycle.",
+   "answer_start": 386.7,
+   "answer_lang": "sv",
+   "answer_text": "Jag söker redan jobb, tre ansökningar den här veckan. Men många kräver körkort, jag har bara cykel.",
+   "end": 395.76
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 397.26,
+   "orig_lang": "sv",
+   "orig_text": "Redovisa ansökningarna i aktivitetsrapporten mellan den första och fjortonde. Missad rapport kan ge avstängning från ersättning.",
+   "answer_start": 416.35,
+   "answer_lang": "en",
+   "answer_text": "Report your applications in the activity report between the first and the fourteenth. Failing to submit the report can lead to benefit being suspended.",
+   "end": 426.53
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 428.03,
+   "orig_lang": "en",
+   "orig_text": "I'll remember. Could you write the dates on paper? My head is spinning right now.",
+   "answer_start": 441.4,
+   "answer_lang": "sv",
+   "answer_text": "Det ska jag komma ihåg. Kan ni skriva datumen på en lapp? Mitt huvud är fullt just nu.",
+   "end": 450.36
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 451.86,
+   "orig_lang": "sv",
+   "orig_text": "Självklart. Vi gör en tidslinje: anmälan måndag, karens, första utbetalning och uppföljning om tre veckor.",
+   "answer_start": 470.87,
+   "answer_lang": "en",
+   "answer_text": "Of course. We'll make a timeline: registration on Monday, waiting period, first payment, follow-up in three weeks.",
+   "end": 480.35
+  }
+ ],
+ "duration": 482.61
+}

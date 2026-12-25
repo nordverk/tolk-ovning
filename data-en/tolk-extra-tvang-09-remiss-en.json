@@ -1,0 +1,282 @@
+{
+ "title": "强制措施 09 治疗机构转介",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Vi ska skriva remiss till ett behandlingshem för beroendevård, och jag behöver ditt samtycke för att dela relevanta uppgifter om missbruk och hälsa.",
+   "en": "We're going to write a referral to an addiction treatment institution, and we need your consent to share necessary information about addiction and health."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vilket hem då? Jag vill inte till Norrland igen, min familj bor i Växjö och jag behöver dem nära.",
+   "en": "Which institution? I don't want to go to Norrbotten again, my family lives in Växjö and I need them nearby."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi föreslår ett HVB-hem i Kronoberg med tolvstegsprogram och KBT, men plats måste bekräftas och avgiftningen på sjukhuset ska vara klar först.",
+   "en": "We suggest an HVB home in Kronoberg County offering a twelve-step programme and cognitive behavioural therapy, subject to bed availability and detox in hospital first."
+  },
+  {
+   "speaker": "client",
+   "sv": "HVB, avgiftning, KBT... förklara långsamt. Och hur länge ska jag vara där, tre månader eller sex?",
+   "en": "HVB, detox, CBT... please explain slowly. How long would I be there, three months or six months?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "HVB betyder hem för vård eller boende. Vistelsen planeras till tolv veckor med uppföljning varannan vecka och möjlighet till förlängning efter ny bedömning.",
+   "en": "HVB means a home for care or residence. The planned stay is twelve weeks, with follow-up every two weeks, and it can be extended after reassessment."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vem betalar? Jag har försörjningsstöd och kan inte betala egenavgift på flera tusen i månaden.",
+   "en": "Who pays? I live on income support and can't afford a personal charge of several thousand kronor a month."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Socialnämnden beslutar om bistånd till vårdkostnaden enligt socialtjänstlagen; eventuell egenavgift beräknas utifrån din inkomst och förbehållsbelopp.",
+   "en": "The social welfare board decides on financial assistance for treatment costs under the Social Services Act; any personal charge is calculated based on your income and protected amount."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag ta med mina mediciner mot ångest? Förra hemmet tog dem och jag fick panikattacker.",
+   "en": "Can I bring my anxiety medicine? The last institution took it away and I had panic attacks."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Läkemedel ska förvaras och delas ut av personal enligt ordination. Remissen ska innehålla aktuell läkemedelslista och risk för abstinens eller självmordstankar.",
+   "en": "Medicine should be kept and dispensed by staff according to prescription. The referral should include your current medication list and risks of withdrawal or suicidal thoughts."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har haft självmordstankar när jag dricker, men inte nu. Måste ni skriva det i remissen?",
+   "en": "When I drink I've had suicidal thoughts, but not now. Do you have to write that in the referral?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, av säkerhetsskäl måste riskbedömningen vara ärlig, men uppgifterna omfattas av sekretess och delas bara med mottagande vårdgivare.",
+   "en": "Yes, for safety reasons the risk assessment must be truthful, but the information is confidential and only shared with the receiving treatment institution."
+  },
+  {
+   "speaker": "client",
+   "sv": "När får jag svar om plats? Jag sover på härbärget nu och det är fullt av droger där.",
+   "en": "When will we know if there's a bed? I sleep at a shelter now, there are drugs everywhere there."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Remissvaret väntas inom fem arbetsdagar. Under tiden erbjuder vi akutboende, daglig kontakt och provtagning på beroendemottagningen måndag och torsdag.",
+   "en": "The referral reply is expected within five working days. In the meantime we offer emergency housing, daily contact, and tests at the addiction clinic on Mondays and Thursdays."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag tackar nej till det här hemmet, förlorar jag chansen till behandling helt?",
+   "en": "If I refuse this institution, will I lose the treatment opportunity completely?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, men alternativen kan vara färre och väntetiden längre. Vi dokumenterar dina önskemål om avstånd, språkstöd och behandlingsinriktning.",
+   "en": "No, but the options may be fewer and the wait longer. We'll record your wishes about distance, language support and treatment approach."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej, jag samtycker till remissen, men skriv att jag vill ha kinesiskt språkstöd och besök av familjen på helger.",
+   "en": "Okay, I consent to the referral, but write that I want Chinese language support and family visits at weekends."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vi ska skriva remiss till ett behandlingshem för beroendevård, och jag behöver ditt samtycke för att dela relevanta uppgifter om missbruk och hälsa.",
+   "answer_start": 17.04,
+   "answer_lang": "en",
+   "answer_text": "We're going to write a referral to an addiction treatment institution, and we need your consent to share necessary information about addiction and health.",
+   "end": 26.18
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 27.68,
+   "orig_lang": "en",
+   "orig_text": "Which institution? I don't want to go to Norrbotten again, my family lives in Växjö and I need them nearby.",
+   "answer_start": 43.06,
+   "answer_lang": "sv",
+   "answer_text": "Vilket hem då? Jag vill inte till Norrland igen, min familj bor i Växjö och jag behöver dem nära.",
+   "end": 50.79
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 52.29,
+   "orig_lang": "sv",
+   "orig_text": "Vi föreslår ett HVB-hem i Kronoberg med tolvstegsprogram och KBT, men plats måste bekräftas och avgiftningen på sjukhuset ska vara klar först.",
+   "answer_start": 72.24,
+   "answer_lang": "en",
+   "answer_text": "We suggest an HVB home in Kronoberg County offering a twelve-step programme and cognitive behavioural therapy, subject to bed availability and detox in hospital first.",
+   "end": 83.55
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 85.05,
+   "orig_lang": "en",
+   "orig_text": "HVB, detox, CBT... please explain slowly. How long would I be there, three months or six months?",
+   "answer_start": 101.83,
+   "answer_lang": "sv",
+   "answer_text": "HVB, avgiftning, KBT... förklara långsamt. Och hur länge ska jag vara där, tre månader eller sex?",
+   "end": 112.29
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 113.79,
+   "orig_lang": "sv",
+   "orig_text": "HVB betyder hem för vård eller boende. Vistelsen planeras till tolv veckor med uppföljning varannan vecka och möjlighet till förlängning efter ny bedömning.",
+   "answer_start": 135.88,
+   "answer_lang": "en",
+   "answer_text": "HVB means a home for care or residence. The planned stay is twelve weeks, with follow-up every two weeks, and it can be extended after reassessment.",
+   "end": 146.56
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 148.06,
+   "orig_lang": "en",
+   "orig_text": "Who pays? I live on income support and can't afford a personal charge of several thousand kronor a month.",
+   "answer_start": 162.5,
+   "answer_lang": "sv",
+   "answer_text": "Vem betalar? Jag har försörjningsstöd och kan inte betala egenavgift på flera tusen i månaden.",
+   "end": 170.72
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 172.22,
+   "orig_lang": "sv",
+   "orig_text": "Socialnämnden beslutar om bistånd till vårdkostnaden enligt socialtjänstlagen; eventuell egenavgift beräknas utifrån din inkomst och förbehållsbelopp.",
+   "answer_start": 192.17,
+   "answer_lang": "en",
+   "answer_text": "The social welfare board decides on financial assistance for treatment costs under the Social Services Act; any personal charge is calculated based on your income and protected amount.",
+   "end": 203.81
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 205.31,
+   "orig_lang": "en",
+   "orig_text": "Can I bring my anxiety medicine? The last institution took it away and I had panic attacks.",
+   "answer_start": 218.82,
+   "answer_lang": "sv",
+   "answer_text": "Får jag ta med mina mediciner mot ångest? Förra hemmet tog dem och jag fick panikattacker.",
+   "end": 226.76
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 228.26,
+   "orig_lang": "sv",
+   "orig_text": "Läkemedel ska förvaras och delas ut av personal enligt ordination. Remissen ska innehålla aktuell läkemedelslista och risk för abstinens eller självmordstankar.",
+   "answer_start": 251.03,
+   "answer_lang": "en",
+   "answer_text": "Medicine should be kept and dispensed by staff according to prescription. The referral should include your current medication list and risks of withdrawal or suicidal thoughts.",
+   "end": 262.22
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 263.72,
+   "orig_lang": "en",
+   "orig_text": "When I drink I've had suicidal thoughts, but not now. Do you have to write that in the referral?",
+   "answer_start": 277.18,
+   "answer_lang": "sv",
+   "answer_text": "Jag har haft självmordstankar när jag dricker, men inte nu. Måste ni skriva det i remissen?",
+   "end": 285.35
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 286.85,
+   "orig_lang": "sv",
+   "orig_text": "Ja, av säkerhetsskäl måste riskbedömningen vara ärlig, men uppgifterna omfattas av sekretess och delas bara med mottagande vårdgivare.",
+   "answer_start": 304.73,
+   "answer_lang": "en",
+   "answer_text": "Yes, for safety reasons the risk assessment must be truthful, but the information is confidential and only shared with the receiving treatment institution.",
+   "end": 314.74
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 316.24,
+   "orig_lang": "en",
+   "orig_text": "When will we know if there's a bed? I sleep at a shelter now, there are drugs everywhere there.",
+   "answer_start": 329.09,
+   "answer_lang": "sv",
+   "answer_text": "När får jag svar om plats? Jag sover på härbärget nu och det är fullt av droger där.",
+   "end": 336.63
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 338.13,
+   "orig_lang": "sv",
+   "orig_text": "Remissvaret väntas inom fem arbetsdagar. Under tiden erbjuder vi akutboende, daglig kontakt och provtagning på beroendemottagningen måndag och torsdag.",
+   "answer_start": 360.7,
+   "answer_lang": "en",
+   "answer_text": "The referral reply is expected within five working days. In the meantime we offer emergency housing, daily contact, and tests at the addiction clinic on Mondays and Thursdays.",
+   "end": 373.49
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 374.99,
+   "orig_lang": "en",
+   "orig_text": "If I refuse this institution, will I lose the treatment opportunity completely?",
+   "answer_start": 385.32,
+   "answer_lang": "sv",
+   "answer_text": "Om jag tackar nej till det här hemmet, förlorar jag chansen till behandling helt?",
+   "end": 390.96
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 392.46,
+   "orig_lang": "sv",
+   "orig_text": "Nej, men alternativen kan vara färre och väntetiden längre. Vi dokumenterar dina önskemål om avstånd, språkstöd och behandlingsinriktning.",
+   "answer_start": 414.29,
+   "answer_lang": "en",
+   "answer_text": "No, but the options may be fewer and the wait longer. We'll record your wishes about distance, language support and treatment approach.",
+   "end": 423.7
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 425.2,
+   "orig_lang": "en",
+   "orig_text": "Okay, I consent to the referral, but write that I want Chinese language support and family visits at weekends.",
+   "answer_start": 438.9,
+   "answer_lang": "sv",
+   "answer_text": "Okej, jag samtycker till remissen, men skriv att jag vill ha kinesiskt språkstöd och besök av familjen på helger.",
+   "end": 446.78
+  }
+ ],
+ "duration": 449.0
+}

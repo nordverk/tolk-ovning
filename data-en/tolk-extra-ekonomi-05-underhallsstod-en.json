@@ -1,0 +1,299 @@
+{
+ "title": "子女抚养费问题 underhållsstöd",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har frågor om underhållsbidrag och underhållsstöd. Det är två olika saker, och vi reder ut skillnaden.",
+   "en": "You have questions about maintenance and maintenance support. They are two different things, let's sort out the difference."
+  },
+  {
+   "speaker": "client",
+   "sv": "Pappan betalar ibland femhundra, ibland ingenting. Jag vet aldrig om pengarna kommer, det är så stressande.",
+   "en": "The children's father sometimes pays five hundred, sometimes nothing. I never know if the money will come, it's so stressful."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Underhållsbidrag avtalas mellan föräldrarna eller fastställs av domstol. Underhållsstöd betalas av Försäkringskassan om den andra föräldern inte betalar.",
+   "en": "Maintenance is agreed between the parents or determined by a court. If the other parent doesn't pay, maintenance support is paid by the Social Insurance Agency."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur mycket är underhållsstödet? Min dotter är nio år, hon bor hos mig på heltid.",
+   "en": "How much is maintenance support? My daughter is nine and lives with me full-time."
+  },
+  {
+   "speaker": "soc",
+   "sv": "För barn mellan sju och tio år är beloppet ett tusen niohundrafemton kronor per månad, enligt nuvarande nivåer.",
+   "en": "Under the current rates, one thousand nine hundred and fifteen kronor a month for a child aged seven to ten."
+  },
+  {
+   "speaker": "client",
+   "sv": "Och om han börjar betala igen, ska jag anmäla det? Jag vill inte göra fel och bli återbetalningsskyldig.",
+   "en": "If he starts paying again, do I have to report it? I don't want to do something wrong and be asked to repay."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, ändrade förhållanden ska anmälas omgående. Annars kan du få återkrav för felaktigt utbetalt stöd.",
+   "en": "Yes, changes in circumstances must be reported immediately. Otherwise wrongly paid support may be reclaimed."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han säger att han är arbetslös och inte har råd. Men han jobbar svart på en restaurang, jag har sett det.",
+   "en": "He says he's unemployed and has no money. But he works undeclared in a restaurant, I've seen it myself."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Försäkringskassan utreder hans inkomst och fastställer återbetalningsbeloppet. Du ska inte behöva driva in pengarna själv.",
+   "en": "The Social Insurance Agency investigates his income and determines how much he must repay. You don't need to chase it yourself."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnet träffar honom varannan helg. Påverkar umgänget beloppet? Han köper presenter men ingen mat hemma.",
+   "en": "The child sees him every other weekend. Does contact affect the amount? He buys presents, but there's no food at home."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vid växelvis boende gäller andra regler. Vid umgänge kan avdrag göras om barnet vistas hos honom minst fem hela dygn i följd.",
+   "en": "Different rules apply to alternating residence. For contact, a deduction can be made if the child stays with him for at least five consecutive days and nights."
+  },
+  {
+   "speaker": "client",
+   "sv": "Fem dygn händer aldrig. Det är två nätter, sedan ringer han och säger att han är trött.",
+   "en": "Five days and nights never happens. It's two nights, then he calls and says he's tired."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då dokumenterar du umgänget i en kalender. Det underlaget kan behövas om beloppet ifrågasätts.",
+   "en": "Then keep a calendar record of the contact. If the amount is questioned, that documentation may be needed."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan stödet betalas retroaktivt? Han har inte betalat på fyra månader, jag har lånat till hyran.",
+   "en": "Can the support be paid retroactively? He hasn't paid for four months, and I borrowed money for the rent."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Underhållsstöd kan beviljas retroaktivt för högst en månad före ansökningsmånaden. Därför är det viktigt att ansöka nu.",
+   "en": "Maintenance support can be paid retroactively at most to the month before the application. So it's important to apply now."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej, jag ansöker i dag. Jag behöver personbevis och dom om vårdnad, eller hur?",
+   "en": "Okay, I'll apply today. I need a population registration certificate and the custody judgment, right?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, och uppgift om barnets folkbokföringsadress. Vi fyller i blanketten tillsammans och du signerar med bank-id.",
+   "en": "Yes, and the child's registered address. We'll fill in the form together, and you sign with bank e-ID."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har frågor om underhållsbidrag och underhållsstöd. Det är två olika saker, och vi reder ut skillnaden.",
+   "answer_start": 16.75,
+   "answer_lang": "en",
+   "answer_text": "You have questions about maintenance and maintenance support. They are two different things, let's sort out the difference.",
+   "end": 25.01
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 26.51,
+   "orig_lang": "en",
+   "orig_text": "The children's father sometimes pays five hundred, sometimes nothing. I never know if the money will come, it's so stressful.",
+   "answer_start": 43.11,
+   "answer_lang": "sv",
+   "answer_text": "Pappan betalar ibland femhundra, ibland ingenting. Jag vet aldrig om pengarna kommer, det är så stressande.",
+   "end": 52.83
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 54.33,
+   "orig_lang": "sv",
+   "orig_text": "Underhållsbidrag avtalas mellan föräldrarna eller fastställs av domstol. Underhållsstöd betalas av Försäkringskassan om den andra föräldern inte betalar.",
+   "answer_start": 76.11,
+   "answer_lang": "en",
+   "answer_text": "Maintenance is agreed between the parents or determined by a court. If the other parent doesn't pay, maintenance support is paid by the Social Insurance Agency.",
+   "end": 86.96
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 88.46,
+   "orig_lang": "en",
+   "orig_text": "How much is maintenance support? My daughter is nine and lives with me full-time.",
+   "answer_start": 101.03,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket är underhållsstödet? Min dotter är nio år, hon bor hos mig på heltid.",
+   "end": 109.37
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 110.87,
+   "orig_lang": "sv",
+   "orig_text": "För barn mellan sju och tio år är beloppet ett tusen niohundrafemton kronor per månad, enligt nuvarande nivåer.",
+   "answer_start": 126.4,
+   "answer_lang": "en",
+   "answer_text": "Under the current rates, one thousand nine hundred and fifteen kronor a month for a child aged seven to ten.",
+   "end": 133.75
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 135.25,
+   "orig_lang": "en",
+   "orig_text": "If he starts paying again, do I have to report it? I don't want to do something wrong and be asked to repay.",
+   "answer_start": 150.02,
+   "answer_lang": "sv",
+   "answer_text": "Och om han börjar betala igen, ska jag anmäla det? Jag vill inte göra fel och bli återbetalningsskyldig.",
+   "end": 158.45
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 159.95,
+   "orig_lang": "sv",
+   "orig_text": "Ja, ändrade förhållanden ska anmälas omgående. Annars kan du få återkrav för felaktigt utbetalt stöd.",
+   "answer_start": 177.51,
+   "answer_lang": "en",
+   "answer_text": "Yes, changes in circumstances must be reported immediately. Otherwise wrongly paid support may be reclaimed.",
+   "end": 186.0
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 187.5,
+   "orig_lang": "en",
+   "orig_text": "He says he's unemployed and has no money. But he works undeclared in a restaurant, I've seen it myself.",
+   "answer_start": 201.76,
+   "answer_lang": "sv",
+   "answer_text": "Han säger att han är arbetslös och inte har råd. Men han jobbar svart på en restaurang, jag har sett det.",
+   "end": 209.98
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 211.48,
+   "orig_lang": "sv",
+   "orig_text": "Försäkringskassan utreder hans inkomst och fastställer återbetalningsbeloppet. Du ska inte behöva driva in pengarna själv.",
+   "answer_start": 229.64,
+   "answer_lang": "en",
+   "answer_text": "The Social Insurance Agency investigates his income and determines how much he must repay. You don't need to chase it yourself.",
+   "end": 238.68
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 240.18,
+   "orig_lang": "en",
+   "orig_text": "The child sees him every other weekend. Does contact affect the amount? He buys presents, but there's no food at home.",
+   "answer_start": 257.81,
+   "answer_lang": "sv",
+   "answer_text": "Barnet träffar honom varannan helg. Påverkar umgänget beloppet? Han köper presenter men ingen mat hemma.",
+   "end": 268.76
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 270.26,
+   "orig_lang": "sv",
+   "orig_text": "Vid växelvis boende gäller andra regler. Vid umgänge kan avdrag göras om barnet vistas hos honom minst fem hela dygn i följd.",
+   "answer_start": 289.83,
+   "answer_lang": "en",
+   "answer_text": "Different rules apply to alternating residence. For contact, a deduction can be made if the child stays with him for at least five consecutive days and nights.",
+   "end": 300.7
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 302.2,
+   "orig_lang": "en",
+   "orig_text": "Five days and nights never happens. It's two nights, then he calls and says he's tired.",
+   "answer_start": 315.85,
+   "answer_lang": "sv",
+   "answer_text": "Fem dygn händer aldrig. Det är två nätter, sedan ringer han och säger att han är trött.",
+   "end": 323.73
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 325.23,
+   "orig_lang": "sv",
+   "orig_text": "Då dokumenterar du umgänget i en kalender. Det underlaget kan behövas om beloppet ifrågasätts.",
+   "answer_start": 341.47,
+   "answer_lang": "en",
+   "answer_text": "Then keep a calendar record of the contact. If the amount is questioned, that documentation may be needed.",
+   "end": 349.35
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 350.85,
+   "orig_lang": "en",
+   "orig_text": "Can the support be paid retroactively? He hasn't paid for four months, and I borrowed money for the rent.",
+   "answer_start": 364.92,
+   "answer_lang": "sv",
+   "answer_text": "Kan stödet betalas retroaktivt? Han har inte betalat på fyra månader, jag har lånat till hyran.",
+   "end": 373.8
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 375.3,
+   "orig_lang": "sv",
+   "orig_text": "Underhållsstöd kan beviljas retroaktivt för högst en månad före ansökningsmånaden. Därför är det viktigt att ansöka nu.",
+   "answer_start": 393.85,
+   "answer_lang": "en",
+   "answer_text": "Maintenance support can be paid retroactively at most to the month before the application. So it's important to apply now.",
+   "end": 402.52
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 404.02,
+   "orig_lang": "en",
+   "orig_text": "Okay, I'll apply today. I need a population registration certificate and the custody judgment, right?",
+   "answer_start": 418.89,
+   "answer_lang": "sv",
+   "answer_text": "Okej, jag ansöker i dag. Jag behöver personbevis och dom om vårdnad, eller hur?",
+   "end": 426.89
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 428.39,
+   "orig_lang": "sv",
+   "orig_text": "Ja, och uppgift om barnets folkbokföringsadress. Vi fyller i blanketten tillsammans och du signerar med bank-id.",
+   "answer_start": 447.02,
+   "answer_lang": "en",
+   "answer_text": "Yes, and the child's registered address. We'll fill in the form together, and you sign with bank e-ID.",
+   "end": 454.75
+  }
+ ],
+ "duration": 457.03
+}
