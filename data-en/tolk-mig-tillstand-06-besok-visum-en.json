@@ -1,0 +1,299 @@
+{
+ "title": "探亲访问签证 (Besöksvisum)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du ansöker om visum för att besöka din dotter i Sverige i sextio dagar. Berätta om resan.",
+   "en": "You're applying for a visa to visit your daughter in Sweden for sixty days. Tell me about the trip."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min dotter har fått barn och jag vill hjälpa till första tiden. Jag bor hos henne i Göteborg.",
+   "en": "My daughter has had a baby and I want to help at first. I'll live at her home in Gothenburg."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ett Schengenvisum gäller högst nittio dagar under en period av etthundraåttio dagar. Du får inte arbeta under besöket.",
+   "en": "A Schengen visa is at most ninety days within one hundred and eighty days. You can't work during the visit."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är pensionerad och har hus och man kvar i hemlandet. Jag ska åka hem efter besöket.",
+   "en": "I'm retired, with my house and husband in my home country. I'll go home after the visit."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ambassaden bedömer om syftet är trovärdigt och om du sannolikt återvänder. Stark anknytning till hemlandet väger positivt.",
+   "en": "The embassy assesses whether the purpose is credible and whether you're likely to return. Strong ties to your home country are positive."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vilka handlingar behöver jag lämna in?",
+   "en": "What documents do I need to submit?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Inbjudan från din dotter, hennes personbevis, kopia på ditt pass, reseförsäkring och bevis på pengar för vistelsen.",
+   "en": "Your daughter's invitation, her personal certificate, passport copies, travel insurance and proof of funds for the stay."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min dotter betalar allt under besöket. Behöver jag ändå visa egna pengar?",
+   "en": "My daughter pays all costs during the visit. Must I still show my own money?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Om hon står för kostnaderna ska det framgå av inbjudan, och hon kan behöva visa sin inkomst.",
+   "en": "If she covers costs, the invitation should state that, and she may need to show income."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur stor ska reseförsäkringen vara?",
+   "en": "How much must travel insurance cover?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Den ska täcka minst trettio tusen euro för sjukvård och hemtransport och gälla i hela Schengenområdet.",
+   "en": "At least thirty thousand euros for medical and repatriation costs, valid throughout the Schengen area."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag vill stanna längre än nittio dagar, kan jag förlänga visumet i Sverige?",
+   "en": "If I want to stay over ninety days, can I extend the visa in Sweden?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Förlängning beviljas bara i undantagsfall, till exempel vid sjukdom. För längre besök ansöker man om uppehållstillstånd för besök.",
+   "en": "Extensions are approved only in exceptional cases such as illness. For longer visits, apply for a visitor's residence permit."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om visumansökan avslås?",
+   "en": "What happens if the visa application is refused?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du får ett skriftligt beslut med skäl och kan överklaga till migrationsdomstolen inom tre veckor.",
+   "en": "You receive a written decision with reasons and can appeal to the migration court within three weeks."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag lämnar in ansökan i dag och bokar ingen biljett förrän visumet är klart, som ni rekommenderar.",
+   "en": "I'll submit the application today and, as you advise, not book tickets before the visa is ready."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra. Handläggningen tar normalt femton dagar, men kan ta längre om komplettering behövs.",
+   "en": "Good. Processing usually takes fifteen days, longer if supplements are needed."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du ansöker om visum för att besöka din dotter i Sverige i sextio dagar. Berätta om resan.",
+   "answer_start": 15.26,
+   "answer_lang": "en",
+   "answer_text": "You're applying for a visa to visit your daughter in Sweden for sixty days. Tell me about the trip.",
+   "end": 22.43
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 23.93,
+   "orig_lang": "en",
+   "orig_text": "My daughter has had a baby and I want to help at first. I'll live at her home in Gothenburg.",
+   "answer_start": 37.02,
+   "answer_lang": "sv",
+   "answer_text": "Min dotter har fått barn och jag vill hjälpa till första tiden. Jag bor hos henne i Göteborg.",
+   "end": 44.66
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 46.16,
+   "orig_lang": "sv",
+   "orig_text": "Ett Schengenvisum gäller högst nittio dagar under en period av etthundraåttio dagar. Du får inte arbeta under besöket.",
+   "answer_start": 64.65,
+   "answer_lang": "en",
+   "answer_text": "A Schengen visa is at most ninety days within one hundred and eighty days. You can't work during the visit.",
+   "end": 72.67
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 74.17,
+   "orig_lang": "en",
+   "orig_text": "I'm retired, with my house and husband in my home country. I'll go home after the visit.",
+   "answer_start": 87.07,
+   "answer_lang": "sv",
+   "answer_text": "Jag är pensionerad och har hus och man kvar i hemlandet. Jag ska åka hem efter besöket.",
+   "end": 95.5
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 97.0,
+   "orig_lang": "sv",
+   "orig_text": "Ambassaden bedömer om syftet är trovärdigt och om du sannolikt återvänder. Stark anknytning till hemlandet väger positivt.",
+   "answer_start": 116.57,
+   "answer_lang": "en",
+   "answer_text": "The embassy assesses whether the purpose is credible and whether you're likely to return. Strong ties to your home country are positive.",
+   "end": 125.35
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 126.85,
+   "orig_lang": "en",
+   "orig_text": "What documents do I need to submit?",
+   "answer_start": 133.13,
+   "answer_lang": "sv",
+   "answer_text": "Vilka handlingar behöver jag lämna in?",
+   "end": 136.63
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 138.13,
+   "orig_lang": "sv",
+   "orig_text": "Inbjudan från din dotter, hennes personbevis, kopia på ditt pass, reseförsäkring och bevis på pengar för vistelsen.",
+   "answer_start": 154.88,
+   "answer_lang": "en",
+   "answer_text": "Your daughter's invitation, her personal certificate, passport copies, travel insurance and proof of funds for the stay.",
+   "end": 163.4
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 164.9,
+   "orig_lang": "en",
+   "orig_text": "My daughter pays all costs during the visit. Must I still show my own money?",
+   "answer_start": 176.58,
+   "answer_lang": "sv",
+   "answer_text": "Min dotter betalar allt under besöket. Behöver jag ändå visa egna pengar?",
+   "end": 184.26
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 185.76,
+   "orig_lang": "sv",
+   "orig_text": "Om hon står för kostnaderna ska det framgå av inbjudan, och hon kan behöva visa sin inkomst.",
+   "answer_start": 198.51,
+   "answer_lang": "en",
+   "answer_text": "If she covers costs, the invitation should state that, and she may need to show income.",
+   "end": 204.53
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 206.03,
+   "orig_lang": "en",
+   "orig_text": "How much must travel insurance cover?",
+   "answer_start": 212.55,
+   "answer_lang": "sv",
+   "answer_text": "Hur stor ska reseförsäkringen vara?",
+   "end": 216.45
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 217.95,
+   "orig_lang": "sv",
+   "orig_text": "Den ska täcka minst trettio tusen euro för sjukvård och hemtransport och gälla i hela Schengenområdet.",
+   "answer_start": 231.82,
+   "answer_lang": "en",
+   "answer_text": "At least thirty thousand euros for medical and repatriation costs, valid throughout the Schengen area.",
+   "end": 238.92
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 240.42,
+   "orig_lang": "en",
+   "orig_text": "If I want to stay over ninety days, can I extend the visa in Sweden?",
+   "answer_start": 250.23,
+   "answer_lang": "sv",
+   "answer_text": "Om jag vill stanna längre än nittio dagar, kan jag förlänga visumet i Sverige?",
+   "end": 256.09
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 257.59,
+   "orig_lang": "sv",
+   "orig_text": "Förlängning beviljas bara i undantagsfall, till exempel vid sjukdom. För längre besök ansöker man om uppehållstillstånd för besök.",
+   "answer_start": 277.68,
+   "answer_lang": "en",
+   "answer_text": "Extensions are approved only in exceptional cases such as illness. For longer visits, apply for a visitor's residence permit.",
+   "end": 286.78
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 288.28,
+   "orig_lang": "en",
+   "orig_text": "What happens if the visa application is refused?",
+   "answer_start": 295.84,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om visumansökan avslås?",
+   "end": 300.03
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 301.53,
+   "orig_lang": "sv",
+   "orig_text": "Du får ett skriftligt beslut med skäl och kan överklaga till migrationsdomstolen inom tre veckor.",
+   "answer_start": 314.74,
+   "answer_lang": "en",
+   "answer_text": "You receive a written decision with reasons and can appeal to the migration court within three weeks.",
+   "end": 320.88
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 322.38,
+   "orig_lang": "en",
+   "orig_text": "I'll submit the application today and, as you advise, not book tickets before the visa is ready.",
+   "answer_start": 334.48,
+   "answer_lang": "sv",
+   "answer_text": "Jag lämnar in ansökan i dag och bokar ingen biljett förrän visumet är klart, som ni rekommenderar.",
+   "end": 341.77
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 343.27,
+   "orig_lang": "sv",
+   "orig_text": "Bra. Handläggningen tar normalt femton dagar, men kan ta längre om komplettering behövs.",
+   "answer_start": 358.34,
+   "answer_lang": "en",
+   "answer_text": "Good. Processing usually takes fifteen days, longer if supplements are needed.",
+   "end": 364.85
+  }
+ ],
+ "duration": 367.13
+}

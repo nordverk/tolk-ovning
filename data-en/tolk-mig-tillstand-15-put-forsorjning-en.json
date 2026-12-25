@@ -1,0 +1,299 @@
+{
+ "title": "永久居留供养要求 (Försörjningskrav för permanent uppehållstillstånd)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Vi ska räkna på om din inkomst räcker för permanent uppehållstillstånd. Berätta om arbete och bostad.",
+   "en": "We'll calculate whether your income is sufficient for permanent residence. Tell me about work and housing."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag arbetar heltid i hemtjänsten och tjänar tjugosex tusen kronor i månaden före skatt. Hyran är sjutusen.",
+   "en": "I work full-time in home care, earning twenty-six thousand kronor a month before tax. Rent is seven thousand."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Försörjningskravet innebär att lönen efter skatt ska täcka hyran plus ett normalbelopp för levnadskostnader.",
+   "en": "Maintenance requirements mean after-tax wages must cover rent plus basic living costs."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur stort är normalbeloppet för en ensamstående?",
+   "en": "What are basic living costs for a single person?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det följer Kronofogdens förbehållsbelopp, drygt sex tusen kronor per månad för ensamstående, plus tillägg för barn.",
+   "en": "They follow the Enforcement Authority's protected amount, over six thousand kronor a month for singles, plus additions for children."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har ett barn på tio år som bor hos mig varannan vecka. Räknas barnet med?",
+   "en": "I have a ten-year-old child who lives with me alternate weeks. Is the child included?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, normalbeloppet ökar för barn i hushållet. Vi tar hänsyn till barnbidrag och underhåll i beräkningen.",
+   "en": "Yes, basic living costs increase with children in the family. We consider child benefit and maintenance in calculations."
+  },
+  {
+   "speaker": "client",
+   "sv": "Räknas a-kassa eller sjukpenning som försörjning?",
+   "en": "Do unemployment insurance or sickness benefit count as maintenance?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Huvudregeln är inkomst av arbete eller eget företag. Tillfälliga ersättningar räknas normalt inte som varaktig försörjning.",
+   "en": "The main rule is income from work or self-employment. Temporary benefits usually don't count as long-term maintenance."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min anställning är tillsvidare men jag har provanställning de första sex månaderna. Är det ett problem?",
+   "en": "My employment is a permanent contract, but with six months' probation. Is that a problem?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Provanställning kan godtas om anställningen bedöms varaktig. Vi tittar på anställningsbevis och arbetsgivarens uppgifter.",
+   "en": "If employment is assessed as long-term, probation is acceptable. We look at employment certificates and employer information."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om inkomsten precis understiger kravet?",
+   "en": "What happens if income is just below requirements?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då beviljas inte permanent tillstånd ännu, men du kan få förlängt tidsbegränsat tillstånd och ansöka igen senare.",
+   "en": "Then a permanent permit isn't approved yet, but you can receive an extended temporary permit and apply again later."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag kan ta extra pass på helgerna för att öka inkomsten. Hjälper det?",
+   "en": "I can work weekend overtime to increase income. Does that help?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, om den högre inkomsten är varaktig och visas i lönespecifikationer. Tillfälliga extrapass en enda månad räcker sällan.",
+   "en": "Yes, if higher income is sustained and shown in payslips. One month's temporary overtime is rarely enough."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag bifogar anställningsbevis, tre lönespecifikationer och hyreskontrakt för beräkningen.",
+   "en": "I'll attach employment certificates, three payslips and the rental contract for calculation."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra. Vi återkommer om komplettering behövs. Fortsätt arbeta som vanligt under handläggningen.",
+   "en": "Good. We'll contact you if supplements are needed. Keep working as usual during processing."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vi ska räkna på om din inkomst räcker för permanent uppehållstillstånd. Berätta om arbete och bostad.",
+   "answer_start": 16.61,
+   "answer_lang": "en",
+   "answer_text": "We'll calculate whether your income is sufficient for permanent residence. Tell me about work and housing.",
+   "end": 24.2
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 25.7,
+   "orig_lang": "en",
+   "orig_text": "I work full-time in home care, earning twenty-six thousand kronor a month before tax. Rent is seven thousand.",
+   "answer_start": 41.31,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetar heltid i hemtjänsten och tjänar tjugosex tusen kronor i månaden före skatt. Hyran är sjutusen.",
+   "end": 51.17
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 52.67,
+   "orig_lang": "sv",
+   "orig_text": "Försörjningskravet innebär att lönen efter skatt ska täcka hyran plus ett normalbelopp för levnadskostnader.",
+   "answer_start": 66.76,
+   "answer_lang": "en",
+   "answer_text": "Maintenance requirements mean after-tax wages must cover rent plus basic living costs.",
+   "end": 73.17
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 74.67,
+   "orig_lang": "en",
+   "orig_text": "What are basic living costs for a single person?",
+   "answer_start": 82.19,
+   "answer_lang": "sv",
+   "answer_text": "Hur stort är normalbeloppet för en ensamstående?",
+   "end": 86.8
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 88.3,
+   "orig_lang": "sv",
+   "orig_text": "Det följer Kronofogdens förbehållsbelopp, drygt sex tusen kronor per månad för ensamstående, plus tillägg för barn.",
+   "answer_start": 104.09,
+   "answer_lang": "en",
+   "answer_text": "They follow the Enforcement Authority's protected amount, over six thousand kronor a month for singles, plus additions for children.",
+   "end": 112.61
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 114.11,
+   "orig_lang": "en",
+   "orig_text": "I have a ten-year-old child who lives with me alternate weeks. Is the child included?",
+   "answer_start": 126.31,
+   "answer_lang": "sv",
+   "answer_text": "Jag har ett barn på tio år som bor hos mig varannan vecka. Räknas barnet med?",
+   "end": 133.59
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 135.09,
+   "orig_lang": "sv",
+   "orig_text": "Ja, normalbeloppet ökar för barn i hushållet. Vi tar hänsyn till barnbidrag och underhåll i beräkningen.",
+   "answer_start": 153.16,
+   "answer_lang": "en",
+   "answer_text": "Yes, basic living costs increase with children in the family. We consider child benefit and maintenance in calculations.",
+   "end": 162.5
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 164.0,
+   "orig_lang": "en",
+   "orig_text": "Do unemployment insurance or sickness benefit count as maintenance?",
+   "answer_start": 173.25,
+   "answer_lang": "sv",
+   "answer_text": "Räknas a-kassa eller sjukpenning som försörjning?",
+   "end": 178.0
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 179.5,
+   "orig_lang": "sv",
+   "orig_text": "Huvudregeln är inkomst av arbete eller eget företag. Tillfälliga ersättningar räknas normalt inte som varaktig försörjning.",
+   "answer_start": 199.46,
+   "answer_lang": "en",
+   "answer_text": "The main rule is income from work or self-employment. Temporary benefits usually don't count as long-term maintenance.",
+   "end": 208.15
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 209.65,
+   "orig_lang": "en",
+   "orig_text": "My employment is a permanent contract, but with six months' probation. Is that a problem?",
+   "answer_start": 222.6,
+   "answer_lang": "sv",
+   "answer_text": "Min anställning är tillsvidare men jag har provanställning de första sex månaderna. Är det ett problem?",
+   "end": 231.03
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 232.53,
+   "orig_lang": "sv",
+   "orig_text": "Provanställning kan godtas om anställningen bedöms varaktig. Vi tittar på anställningsbevis och arbetsgivarens uppgifter.",
+   "answer_start": 251.59,
+   "answer_lang": "en",
+   "answer_text": "If employment is assessed as long-term, probation is acceptable. We look at employment certificates and employer information.",
+   "end": 260.75
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 262.25,
+   "orig_lang": "en",
+   "orig_text": "What happens if income is just below requirements?",
+   "answer_start": 269.77,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om inkomsten precis understiger kravet?",
+   "end": 274.65
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 276.15,
+   "orig_lang": "sv",
+   "orig_text": "Då beviljas inte permanent tillstånd ännu, men du kan få förlängt tidsbegränsat tillstånd och ansöka igen senare.",
+   "answer_start": 292.02,
+   "answer_lang": "en",
+   "answer_text": "Then a permanent permit isn't approved yet, but you can receive an extended temporary permit and apply again later.",
+   "end": 299.24
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 300.74,
+   "orig_lang": "en",
+   "orig_text": "I can work weekend overtime to increase income. Does that help?",
+   "answer_start": 311.3,
+   "answer_lang": "sv",
+   "answer_text": "Jag kan ta extra pass på helgerna för att öka inkomsten. Hjälper det?",
+   "end": 317.86
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 319.36,
+   "orig_lang": "sv",
+   "orig_text": "Ja, om den högre inkomsten är varaktig och visas i lönespecifikationer. Tillfälliga extrapass en enda månad räcker sällan.",
+   "answer_start": 339.82,
+   "answer_lang": "en",
+   "answer_text": "Yes, if higher income is sustained and shown in payslips. One month's temporary overtime is rarely enough.",
+   "end": 348.07
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 349.57,
+   "orig_lang": "en",
+   "orig_text": "I'll attach employment certificates, three payslips and the rental contract for calculation.",
+   "answer_start": 361.16,
+   "answer_lang": "sv",
+   "answer_text": "Jag bifogar anställningsbevis, tre lönespecifikationer och hyreskontrakt för beräkningen.",
+   "end": 368.79
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 370.29,
+   "orig_lang": "sv",
+   "orig_text": "Bra. Vi återkommer om komplettering behövs. Fortsätt arbeta som vanligt under handläggningen.",
+   "answer_start": 388.24,
+   "answer_lang": "en",
+   "answer_text": "Good. We'll contact you if supplements are needed. Keep working as usual during processing.",
+   "end": 395.94
+  }
+ ],
+ "duration": 398.21
+}

@@ -1,0 +1,282 @@
+{
+ "title": "失业保险 a-kassa 申请 (A-kassa)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du ansöker om ersättning från a-kassan. Vi kontrollerar arbetsvillkor, medlemskap och inkomst.",
+   "en": "You've applied for unemployment benefit. We'll check the work condition, membership and income."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har varit medlem i två år och arbetat heltid i 18 månader. Lönen var 28 000 kronor.",
+   "en": "I've been a member for two years and worked full-time for 18 months. My salary was 28,000 kronor."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Arbetsvillkoret kräver arbete i viss omfattning under ramtiden. Ersättningen är inkomstbaserad upp till taket.",
+   "en": "The work condition requires working a certain amount during the framework period. Benefit is calculated on income up to a ceiling."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur mycket får jag och hur länge? Jag har hört 300 dagar.",
+   "en": "How much can I get, and for how long? I heard 300 days."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ersättningsperioden är 300 dagar, 450 om du har barn under 18 år. Nivån trappas ned efter 100 och 200 dagar.",
+   "en": "The benefit period is 300 days, or 450 days if you have children under 18. The level decreases after 100 and 200 days."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag fick avgångsvederlag tre månadslöner. Påverkar det startdatumet?",
+   "en": "I received severance pay of three months' salary. Does that affect the start date?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Avgångsvederlag kan skjuta upp ersättningen. Skicka anställningsavtal och slutlönespecifikation.",
+   "en": "Severance pay may delay benefit. Please send the employment contract and final payslip."
+  },
+  {
+   "speaker": "client",
+   "sv": "Karensdagar då? Jag har hört om sex dagars karens.",
+   "en": "And the waiting period? I heard six days' waiting."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Sex karensdagar gäller innan ersättning betalas, om du uppfyller villkoren.",
+   "en": "When conditions are met, there are six waiting days before benefit is paid."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag arbetar extra timmar på helger ibland. Hur redovisar jag det på tidrapporten?",
+   "en": "I sometimes work extra at weekends. How do I declare that in the time report?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Allt arbete redovisas på kassakortet. Ersättningen minskas med arbetade timmar, felaktiga uppgifter kan ge återkrav.",
+   "en": "All work is declared on the benefit card. Benefit is reduced according to hours worked, and incorrect information can lead to repayment."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag säger upp mig själv i framtiden, blir jag avstängd då?",
+   "en": "If I resign myself in the future, will benefit be suspended?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Egen uppsägning utan giltig anledning ger avstängning, vanligtvis 45 ersättningsdagar.",
+   "en": "Resigning without valid reason leads to suspension, usually 45 benefit days."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag söker jobb aktivt och rapporterar till Arbetsförmedlingen varje månad.",
+   "en": "I actively look for work and report monthly to the employment service."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Beslut kommer inom tre veckor om handlingarna är kompletta. Utbetalning sker var fjärde vecka.",
+   "en": "When documents are complete, a decision comes within three weeks. Payment is every four weeks."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Skicka beslutet med förklaring så jag förstår beräkningen.",
+   "en": "Thank you. Please send the decision with an explanation so I understand the calculation."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du ansöker om ersättning från a-kassan. Vi kontrollerar arbetsvillkor, medlemskap och inkomst.",
+   "answer_start": 17.27,
+   "answer_lang": "en",
+   "answer_text": "You've applied for unemployment benefit. We'll check the work condition, membership and income.",
+   "end": 24.61
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 26.11,
+   "orig_lang": "en",
+   "orig_text": "I've been a member for two years and worked full-time for 18 months. My salary was 28,000 kronor.",
+   "answer_start": 41.86,
+   "answer_lang": "sv",
+   "answer_text": "Jag har varit medlem i två år och arbetat heltid i 18 månader. Lönen var 28 000 kronor.",
+   "end": 51.45
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 52.95,
+   "orig_lang": "sv",
+   "orig_text": "Arbetsvillkoret kräver arbete i viss omfattning under ramtiden. Ersättningen är inkomstbaserad upp till taket.",
+   "answer_start": 71.26,
+   "answer_lang": "en",
+   "answer_text": "The work condition requires working a certain amount during the framework period. Benefit is calculated on income up to a ceiling.",
+   "end": 80.55
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 82.05,
+   "orig_lang": "en",
+   "orig_text": "How much can I get, and for how long? I heard 300 days.",
+   "answer_start": 93.69,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket får jag och hur länge? Jag har hört 300 dagar.",
+   "end": 100.11
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 101.61,
+   "orig_lang": "sv",
+   "orig_text": "Ersättningsperioden är 300 dagar, 450 om du har barn under 18 år. Nivån trappas ned efter 100 och 200 dagar.",
+   "answer_start": 123.51,
+   "answer_lang": "en",
+   "answer_text": "The benefit period is 300 days, or 450 days if you have children under 18. The level decreases after 100 and 200 days.",
+   "end": 134.96
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 136.46,
+   "orig_lang": "en",
+   "orig_text": "I received severance pay of three months' salary. Does that affect the start date?",
+   "answer_start": 148.19,
+   "answer_lang": "sv",
+   "answer_text": "Jag fick avgångsvederlag tre månadslöner. Påverkar det startdatumet?",
+   "end": 155.92
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 157.42,
+   "orig_lang": "sv",
+   "orig_text": "Avgångsvederlag kan skjuta upp ersättningen. Skicka anställningsavtal och slutlönespecifikation.",
+   "answer_start": 173.77,
+   "answer_lang": "en",
+   "answer_text": "Severance pay may delay benefit. Please send the employment contract and final payslip.",
+   "end": 180.71
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 182.21,
+   "orig_lang": "en",
+   "orig_text": "And the waiting period? I heard six days' waiting.",
+   "answer_start": 191.46,
+   "answer_lang": "sv",
+   "answer_text": "Karensdagar då? Jag har hört om sex dagars karens.",
+   "end": 197.66
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 199.16,
+   "orig_lang": "sv",
+   "orig_text": "Sex karensdagar gäller innan ersättning betalas, om du uppfyller villkoren.",
+   "answer_start": 211.1,
+   "answer_lang": "en",
+   "answer_text": "When conditions are met, there are six waiting days before benefit is paid.",
+   "end": 216.47
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 217.97,
+   "orig_lang": "en",
+   "orig_text": "I sometimes work extra at weekends. How do I declare that in the time report?",
+   "answer_start": 230.54,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetar extra timmar på helger ibland. Hur redovisar jag det på tidrapporten?",
+   "end": 238.3
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 239.8,
+   "orig_lang": "sv",
+   "orig_text": "Allt arbete redovisas på kassakortet. Ersättningen minskas med arbetade timmar, felaktiga uppgifter kan ge återkrav.",
+   "answer_start": 259.23,
+   "answer_lang": "en",
+   "answer_text": "All work is declared on the benefit card. Benefit is reduced according to hours worked, and incorrect information can lead to repayment.",
+   "end": 268.9
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 270.4,
+   "orig_lang": "en",
+   "orig_text": "If I resign myself in the future, will benefit be suspended?",
+   "answer_start": 279.42,
+   "answer_lang": "sv",
+   "answer_text": "Om jag säger upp mig själv i framtiden, blir jag avstängd då?",
+   "end": 284.51
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 286.01,
+   "orig_lang": "sv",
+   "orig_text": "Egen uppsägning utan giltig anledning ger avstängning, vanligtvis 45 ersättningsdagar.",
+   "answer_start": 299.69,
+   "answer_lang": "en",
+   "answer_text": "Resigning without valid reason leads to suspension, usually 45 benefit days.",
+   "end": 306.1
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 307.6,
+   "orig_lang": "en",
+   "orig_text": "I actively look for work and report monthly to the employment service.",
+   "answer_start": 316.71,
+   "answer_lang": "sv",
+   "answer_text": "Jag söker jobb aktivt och rapporterar till Arbetsförmedlingen varje månad.",
+   "end": 322.78
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 324.28,
+   "orig_lang": "sv",
+   "orig_text": "Beslut kommer inom tre veckor om handlingarna är kompletta. Utbetalning sker var fjärde vecka.",
+   "answer_start": 339.75,
+   "answer_lang": "en",
+   "answer_text": "When documents are complete, a decision comes within three weeks. Payment is every four weeks.",
+   "end": 347.19
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 348.69,
+   "orig_lang": "en",
+   "orig_text": "Thank you. Please send the decision with an explanation so I understand the calculation.",
+   "answer_start": 361.03,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Skicka beslutet med förklaring så jag förstår beräkningen.",
+   "end": 367.15
+  }
+ ],
+ "duration": 369.37
+}

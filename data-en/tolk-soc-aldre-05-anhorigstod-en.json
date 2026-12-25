@@ -1,0 +1,282 @@
+{
+ "title": "家属支持与替护 (Anhörigstöd och avlösning)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till anhörigstödet. Du vårdar din pappa hemma sedan två år. Hur mår du själv?",
+   "en": "Welcome to the relatives' support service. You've been caring for your father at home for two years. How are you yourself?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag arbetar 75 procent och åker till pappa varje kväll. Jag är trött och har ont i ryggen.",
+   "en": "I work seventy-five per cent and go to my father's every evening. I'm tired, and my back hurts."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kommunen ska erbjuda stöd till anhöriga enligt socialtjänstlagen. Det kan vara samtal, grupper och avlösning.",
+   "en": "Under the Social Services Act, the municipality should offer support to relatives, including counselling, groups and respite."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad är skillnaden mellan avlösning och hemtjänst? Pappa vill bara ha mig.",
+   "en": "What's the difference between respite and home care? My father only wants me to care for him."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Avlösning är till för att du ska få ledigt, i hemmet eller på korttidsboende. Hemtjänst är pappas bistånd.",
+   "en": "Respite is to give you rest, at home or in short-term housing. Home care is assistance for your father."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag få betalt för att vårda honom? Jag har gått ner i arbetstid och förlorat inkomst.",
+   "en": "Can I be paid for caring for him? I've reduced my working hours and my income is lower."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Anhöriganställning finns i vissa kommuner men är ovanlig. Däremot kan pappa söka merkostnadsersättning hos Försäkringskassan.",
+   "en": "Some municipalities have relative employment, but it's uncommon. However, your father can apply to the Social Insurance Agency for additional costs compensation."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag känner skuld när jag träffar vänner. Samtidigt blir jag arg på pappa ibland.",
+   "en": "I feel guilty when I meet friends. At the same time, sometimes I get angry with my father."
+  },
+  {
+   "speaker": "soc",
+   "sv": "De känslorna är vanliga. Vår anhöriggrupp träffas varannan tisdag kväll, och det finns samtalsstöd enskilt.",
+   "en": "Those feelings are common. Our relatives' group meets every other Tuesday evening, and there's individual counselling support too."
+  },
+  {
+   "speaker": "client",
+   "sv": "Pappa har Parkinson och ramlar ofta. Jag vågar inte lämna honom ensam över natten.",
+   "en": "My father has Parkinson's and falls often. I don't dare leave him alone overnight."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då ansöker vi om nattillsyn eller trygghetskamera, om han samtycker. Fallprevention via arbetsterapeut också.",
+   "en": "Then we'll apply for night supervision or a safety camera, provided he consents. Also fall prevention measures through an occupational therapist."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han samtycker nog om jag förklarar på kinesiska. Han förstår inte svenska så bra längre.",
+   "en": "If I explain in Chinese, he'll probably agree. His understanding of Swedish is no longer good."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi bokar ett hembesök med tolk. Du får också en individuell stödplan som följs upp var tredje månad.",
+   "en": "We'll book a home visit with an interpreter. You'll also have a personal support plan, followed up every three months."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag ringa någon på natten om det blir akut? Jag känner mig ensam med ansvaret.",
+   "en": "Is there anyone I can call in an emergency at night? I feel the responsibility rests entirely on me."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ring hemtjänstens nattpatrull eller 112 vid akut sjukdom. Anhörigkonsulenten nås vardagar åtta till sexton.",
+   "en": "In acute illness, call the home care night patrol or 112. The relatives' adviser is available weekdays from eight to four."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Bara att få prata om det hjälper. Jag anmäler mig till gruppen.",
+   "en": "Thank you. Just being able to talk helps. I'll sign up for the group."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till anhörigstödet. Du vårdar din pappa hemma sedan två år. Hur mår du själv?",
+   "answer_start": 17.74,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the relatives' support service. You've been caring for your father at home for two years. How are you yourself?",
+   "end": 26.95
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 28.45,
+   "orig_lang": "en",
+   "orig_text": "I work seventy-five per cent and go to my father's every evening. I'm tired, and my back hurts.",
+   "answer_start": 42.47,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetar 75 procent och åker till pappa varje kväll. Jag är trött och har ont i ryggen.",
+   "end": 50.52
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 52.02,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen ska erbjuda stöd till anhöriga enligt socialtjänstlagen. Det kan vara samtal, grupper och avlösning.",
+   "answer_start": 69.34,
+   "answer_lang": "en",
+   "answer_text": "Under the Social Services Act, the municipality should offer support to relatives, including counselling, groups and respite.",
+   "end": 77.95
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 79.45,
+   "orig_lang": "en",
+   "orig_text": "What's the difference between respite and home care? My father only wants me to care for him.",
+   "answer_start": 92.54,
+   "answer_lang": "sv",
+   "answer_text": "Vad är skillnaden mellan avlösning och hemtjänst? Pappa vill bara ha mig.",
+   "end": 99.77
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 101.27,
+   "orig_lang": "sv",
+   "orig_text": "Avlösning är till för att du ska få ledigt, i hemmet eller på korttidsboende. Hemtjänst är pappas bistånd.",
+   "answer_start": 118.17,
+   "answer_lang": "en",
+   "answer_text": "Respite is to give you rest, at home or in short-term housing. Home care is assistance for your father.",
+   "end": 125.73
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 127.23,
+   "orig_lang": "en",
+   "orig_text": "Can I be paid for caring for him? I've reduced my working hours and my income is lower.",
+   "answer_start": 140.18,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag få betalt för att vårda honom? Jag har gått ner i arbetstid och förlorat inkomst.",
+   "end": 147.77
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 149.27,
+   "orig_lang": "sv",
+   "orig_text": "Anhöriganställning finns i vissa kommuner men är ovanlig. Däremot kan pappa söka merkostnadsersättning hos Försäkringskassan.",
+   "answer_start": 168.33,
+   "answer_lang": "en",
+   "answer_text": "Some municipalities have relative employment, but it's uncommon. However, your father can apply to the Social Insurance Agency for additional costs compensation.",
+   "end": 179.97
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 181.47,
+   "orig_lang": "en",
+   "orig_text": "I feel guilty when I meet friends. At the same time, sometimes I get angry with my father.",
+   "answer_start": 195.21,
+   "answer_lang": "sv",
+   "answer_text": "Jag känner skuld när jag träffar vänner. Samtidigt blir jag arg på pappa ibland.",
+   "end": 202.18
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 203.68,
+   "orig_lang": "sv",
+   "orig_text": "De känslorna är vanliga. Vår anhöriggrupp träffas varannan tisdag kväll, och det finns samtalsstöd enskilt.",
+   "answer_start": 221.18,
+   "answer_lang": "en",
+   "answer_text": "Those feelings are common. Our relatives' group meets every other Tuesday evening, and there's individual counselling support too.",
+   "end": 230.16
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 231.66,
+   "orig_lang": "en",
+   "orig_text": "My father has Parkinson's and falls often. I don't dare leave him alone overnight.",
+   "answer_start": 243.86,
+   "answer_lang": "sv",
+   "answer_text": "Pappa har Parkinson och ramlar ofta. Jag vågar inte lämna honom ensam över natten.",
+   "end": 251.45
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 252.95,
+   "orig_lang": "sv",
+   "orig_text": "Då ansöker vi om nattillsyn eller trygghetskamera, om han samtycker. Fallprevention via arbetsterapeut också.",
+   "answer_start": 271.35,
+   "answer_lang": "en",
+   "answer_text": "Then we'll apply for night supervision or a safety camera, provided he consents. Also fall prevention measures through an occupational therapist.",
+   "end": 281.53
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 283.03,
+   "orig_lang": "en",
+   "orig_text": "If I explain in Chinese, he'll probably agree. His understanding of Swedish is no longer good.",
+   "answer_start": 297.47,
+   "answer_lang": "sv",
+   "answer_text": "Han samtycker nog om jag förklarar på kinesiska. Han förstår inte svenska så bra längre.",
+   "end": 305.36
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 306.86,
+   "orig_lang": "sv",
+   "orig_text": "Vi bokar ett hembesök med tolk. Du får också en individuell stödplan som följs upp var tredje månad.",
+   "answer_start": 323.48,
+   "answer_lang": "en",
+   "answer_text": "We'll book a home visit with an interpreter. You'll also have a personal support plan, followed up every three months.",
+   "end": 331.73
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 333.23,
+   "orig_lang": "en",
+   "orig_text": "Is there anyone I can call in an emergency at night? I feel the responsibility rests entirely on me.",
+   "answer_start": 347.44,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag ringa någon på natten om det blir akut? Jag känner mig ensam med ansvaret.",
+   "end": 354.67
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 356.17,
+   "orig_lang": "sv",
+   "orig_text": "Ring hemtjänstens nattpatrull eller 112 vid akut sjukdom. Anhörigkonsulenten nås vardagar åtta till sexton.",
+   "answer_start": 374.8,
+   "answer_lang": "en",
+   "answer_text": "In acute illness, call the home care night patrol or 112. The relatives' adviser is available weekdays from eight to four.",
+   "end": 384.38
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 385.88,
+   "orig_lang": "en",
+   "orig_text": "Thank you. Just being able to talk helps. I'll sign up for the group.",
+   "answer_start": 398.55,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Bara att få prata om det hjälper. Jag anmäler mig till gruppen.",
+   "end": 406.35
+  }
+ ],
+ "duration": 408.59
+}

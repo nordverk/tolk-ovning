@@ -1,0 +1,299 @@
+{
+ "title": "户籍登记与个人号码 (Registrering och folkbokföring)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har fått uppehållstillstånd i ett år och ska folkbokföra dig hos Skatteverket. Vi går igenom anmälan.",
+   "en": "You've received a one-year residence permit and should register in the population register at the Tax Agency. We'll go through the notification."
+  },
+  {
+   "speaker": "client",
+   "sv": "Varför behöver jag folkbokföra mig? Jag har redan UT-kort från Migrationsverket.",
+   "en": "Why do I need population registration? I already have a Migration Agency UT card."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Folkbokföringen ger dig personnummer, som behövs för bankkonto, vård, arbete och myndighetskontakter.",
+   "en": "Population registration gives you a personal identity number, needed for bank accounts, healthcare, work and authority contacts."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vilka handlingar ska jag ta med till Skatteverket?",
+   "en": "What documents should I bring to the Tax Agency?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Pass, UT-kort, beslut om uppehållstillstånd och hyreskontrakt eller intyg från den du bor hos.",
+   "en": "Passport, UT card, residence permit decision and rental contract or co-resident certificate."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag bor inneboende hos en vän utan eget kontrakt. Går det ändå?",
+   "en": "I live with a friend without my own contract. Is that okay?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, vännen kan skriva ett intyg om att du bor där. Adressen ska vara där du faktiskt sover och vistas.",
+   "en": "Yes, your friend can certify that you live there. The address should be where you actually sleep and live."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång tid tar det att få personnummer?",
+   "en": "How long does receiving a personal identity number take?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ofta några veckor. Skatteverket kontrollerar identitet och tillståndstid; tillståndet ska normalt gälla minst ett år.",
+   "en": "Usually a few weeks. The Tax Agency checks identity and permit duration; permits are usually at least one year."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad är skillnaden mellan personnummer och samordningsnummer?",
+   "en": "What's the difference between personal identity numbers and coordination numbers?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Samordningsnummer ges till den som inte folkbokförs, till exempel asylsökande eller korttidsarbetande. Personnummer kräver folkbokföring.",
+   "en": "Coordination numbers are for those not registered in the population register, such as asylum seekers or short-term workers. Personal identity numbers require population registration."
+  },
+  {
+   "speaker": "client",
+   "sv": "Måste jag anmäla om jag flyttar till en annan lägenhet?",
+   "en": "Must I declare moving to another flat?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, flyttanmälan ska göras till Skatteverket inom en vecka. Post och myndighetsbeslut skickas till folkbokföringsadressen.",
+   "en": "Yes, notify the Tax Agency of moves within a week. Mail and authority decisions are sent to the population registration address."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag ID-kort när jag fått personnummer?",
+   "en": "After receiving a personal identity number, can I get an ID card?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, du kan ansöka om id-kort hos Skatteverket med pass och UT-kort som legitimation.",
+   "en": "Yes, you can apply to the Tax Agency for an ID card using your passport and UT card as identification."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag går till Skatteverkets servicekontor i morgon med alla handlingar.",
+   "en": "Tomorrow I'll bring all documents to the Tax Agency service centre."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra. Spara personbeviset du får; det behövs hos banken, Arbetsförmedlingen och vårdcentralen.",
+   "en": "Good. Keep the personal certificate you receive; banks, the employment service and health centres need it."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har fått uppehållstillstånd i ett år och ska folkbokföra dig hos Skatteverket. Vi går igenom anmälan.",
+   "answer_start": 16.47,
+   "answer_lang": "en",
+   "answer_text": "You've received a one-year residence permit and should register in the population register at the Tax Agency. We'll go through the notification.",
+   "end": 25.69
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 27.19,
+   "orig_lang": "en",
+   "orig_text": "Why do I need population registration? I already have a Migration Agency UT card.",
+   "answer_start": 41.03,
+   "answer_lang": "sv",
+   "answer_text": "Varför behöver jag folkbokföra mig? Jag har redan UT-kort från Migrationsverket.",
+   "end": 48.5
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 50.0,
+   "orig_lang": "sv",
+   "orig_text": "Folkbokföringen ger dig personnummer, som behövs för bankkonto, vård, arbete och myndighetskontakter.",
+   "answer_start": 65.08,
+   "answer_lang": "en",
+   "answer_text": "Population registration gives you a personal identity number, needed for bank accounts, healthcare, work and authority contacts.",
+   "end": 74.13
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 75.63,
+   "orig_lang": "en",
+   "orig_text": "What documents should I bring to the Tax Agency?",
+   "answer_start": 82.63,
+   "answer_lang": "sv",
+   "answer_text": "Vilka handlingar ska jag ta med till Skatteverket?",
+   "end": 86.67
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 88.17,
+   "orig_lang": "sv",
+   "orig_text": "Pass, UT-kort, beslut om uppehållstillstånd och hyreskontrakt eller intyg från den du bor hos.",
+   "answer_start": 102.5,
+   "answer_lang": "en",
+   "answer_text": "Passport, UT card, residence permit decision and rental contract or co-resident certificate.",
+   "end": 109.53
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 111.03,
+   "orig_lang": "en",
+   "orig_text": "I live with a friend without my own contract. Is that okay?",
+   "answer_start": 121.22,
+   "answer_lang": "sv",
+   "answer_text": "Jag bor inneboende hos en vän utan eget kontrakt. Går det ändå?",
+   "end": 128.32
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 129.82,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vännen kan skriva ett intyg om att du bor där. Adressen ska vara där du faktiskt sover och vistas.",
+   "answer_start": 146.42,
+   "answer_lang": "en",
+   "answer_text": "Yes, your friend can certify that you live there. The address should be where you actually sleep and live.",
+   "end": 153.74
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 155.24,
+   "orig_lang": "en",
+   "orig_text": "How long does receiving a personal identity number take?",
+   "answer_start": 163.41,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid tar det att få personnummer?",
+   "end": 166.97
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 168.47,
+   "orig_lang": "sv",
+   "orig_text": "Ofta några veckor. Skatteverket kontrollerar identitet och tillståndstid; tillståndet ska normalt gälla minst ett år.",
+   "answer_start": 187.57,
+   "answer_lang": "en",
+   "answer_text": "Usually a few weeks. The Tax Agency checks identity and permit duration; permits are usually at least one year.",
+   "end": 196.57
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 198.07,
+   "orig_lang": "en",
+   "orig_text": "What's the difference between personal identity numbers and coordination numbers?",
+   "answer_start": 208.07,
+   "answer_lang": "sv",
+   "answer_text": "Vad är skillnaden mellan personnummer och samordningsnummer?",
+   "end": 212.99
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 214.49,
+   "orig_lang": "sv",
+   "orig_text": "Samordningsnummer ges till den som inte folkbokförs, till exempel asylsökande eller korttidsarbetande. Personnummer kräver folkbokföring.",
+   "answer_start": 235.66,
+   "answer_lang": "en",
+   "answer_text": "Coordination numbers are for those not registered in the population register, such as asylum seekers or short-term workers. Personal identity numbers require population registration.",
+   "end": 248.26
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 249.76,
+   "orig_lang": "en",
+   "orig_text": "Must I declare moving to another flat?",
+   "answer_start": 256.16,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag anmäla om jag flyttar till en annan lägenhet?",
+   "end": 260.76
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 262.26,
+   "orig_lang": "sv",
+   "orig_text": "Ja, flyttanmälan ska göras till Skatteverket inom en vecka. Post och myndighetsbeslut skickas till folkbokföringsadressen.",
+   "answer_start": 281.92,
+   "answer_lang": "en",
+   "answer_text": "Yes, notify the Tax Agency of moves within a week. Mail and authority decisions are sent to the population registration address.",
+   "end": 291.52
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 293.02,
+   "orig_lang": "en",
+   "orig_text": "After receiving a personal identity number, can I get an ID card?",
+   "answer_start": 302.92,
+   "answer_lang": "sv",
+   "answer_text": "Får jag ID-kort när jag fått personnummer?",
+   "end": 306.77
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 308.27,
+   "orig_lang": "sv",
+   "orig_text": "Ja, du kan ansöka om id-kort hos Skatteverket med pass och UT-kort som legitimation.",
+   "answer_start": 321.39,
+   "answer_lang": "en",
+   "answer_text": "Yes, you can apply to the Tax Agency for an ID card using your passport and UT card as identification.",
+   "end": 329.15
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 330.65,
+   "orig_lang": "en",
+   "orig_text": "Tomorrow I'll bring all documents to the Tax Agency service centre.",
+   "answer_start": 339.85,
+   "answer_lang": "sv",
+   "answer_text": "Jag går till Skatteverkets servicekontor i morgon med alla handlingar.",
+   "end": 345.57
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 347.07,
+   "orig_lang": "sv",
+   "orig_text": "Bra. Spara personbeviset du får; det behövs hos banken, Arbetsförmedlingen och vårdcentralen.",
+   "answer_start": 363.41,
+   "answer_lang": "en",
+   "answer_text": "Good. Keep the personal certificate you receive; banks, the employment service and health centres need it.",
+   "end": 371.57
+  }
+ ],
+ "duration": 373.83
+}

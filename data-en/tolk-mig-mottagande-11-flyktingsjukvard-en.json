@@ -1,0 +1,282 @@
+{
+ "title": "难民医疗权利 (Sjukvård för asylsökande)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du frågar vilken sjukvård du har rätt till som asylsökande. Vi går igenom reglerna.",
+   "en": "You ask what healthcare you're entitled to as an asylum seeker. We'll go through the rules."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har diabetes och behöver insulin varje dag. Får jag medicin här?",
+   "en": "I have diabetes and need insulin every day. Can I get medicine here?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, vård som inte kan anstå ingår, och nödvändig medicin för kroniska sjukdomar som diabetes omfattas.",
+   "en": "Yes, care that can't be postponed is included, and essential medicine for chronic illnesses such as diabetes is covered."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad betyder vård som inte kan anstå? Vem bestämmer det?",
+   "en": "What does care that can't be postponed mean? Who decides?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Läkaren bedömer om vården kan vänta tills du fått tillstånd eller lämnat landet, utan allvarliga följder.",
+   "en": "The doctor assesses whether treatment can wait until you receive a permit or leave the country without serious consequences."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad betalar jag för läkarbesök och medicin?",
+   "en": "How much do I pay to see a doctor and for medicine?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Patientavgiften är femtio kronor för läkarbesök och högst femtio kronor för receptbelagd medicin per uttag.",
+   "en": "The patient fee is fifty kronor to see a doctor, and at most fifty kronor per prescription medicine."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mina barn då? Min son behöver operera mandlarna.",
+   "en": "And children? My son needs his tonsils removed."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Barn som är asylsökande har rätt till fullständig sjuk- och tandvård på samma villkor som barn bosatta i Sverige.",
+   "en": "Asylum-seeking children are entitled to full healthcare and dental care on the same terms as children resident in Sweden."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är gravid i sjätte månaden. Får jag mödravård och föda på sjukhus?",
+   "en": "I'm six months pregnant. Can I receive maternity care and give birth in hospital?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, mödrahälsovård, förlossning och vård efter förlossningen ingår i vården som inte kan anstå.",
+   "en": "Yes, maternity care, delivery and postnatal care count as care that can't be postponed."
+  },
+  {
+   "speaker": "client",
+   "sv": "Behöver jag visa LMA-kortet när jag söker vård?",
+   "en": "Do I need to show the LMA card when seeking care?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, visa LMA-kortet i receptionen så att avgiften blir rätt och regionen kan fakturera Migrationsverket.",
+   "en": "Yes, show the LMA card at reception so fees are correct and the region charges the Migration Agency."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag tolk vid läkarbesöket? Min svenska räcker inte för medicinska ord.",
+   "en": "Is there an interpreter when seeing a doctor? My Swedish isn't enough for medical vocabulary."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, vården bokar tolk vid behov, oftast telefontolk. Säg till vid bokningen vilket språk du talar.",
+   "en": "Yes, healthcare providers book interpreters as needed, usually telephone interpreting. State which language you speak when booking."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, jag listar mig på vårdcentralen och bokar tid för diabeteskontroll.",
+   "en": "Thank you, I'll register at the health centre and book a diabetes check."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du frågar vilken sjukvård du har rätt till som asylsökande. Vi går igenom reglerna.",
+   "answer_start": 14.7,
+   "answer_lang": "en",
+   "answer_text": "You ask what healthcare you're entitled to as an asylum seeker. We'll go through the rules.",
+   "end": 21.22
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 22.72,
+   "orig_lang": "en",
+   "orig_text": "I have diabetes and need insulin every day. Can I get medicine here?",
+   "answer_start": 34.5,
+   "answer_lang": "sv",
+   "answer_text": "Jag har diabetes och behöver insulin varje dag. Får jag medicin här?",
+   "end": 41.7
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 43.2,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vård som inte kan anstå ingår, och nödvändig medicin för kroniska sjukdomar som diabetes omfattas.",
+   "answer_start": 58.66,
+   "answer_lang": "en",
+   "answer_text": "Yes, care that can't be postponed is included, and essential medicine for chronic illnesses such as diabetes is covered.",
+   "end": 66.8
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 68.3,
+   "orig_lang": "en",
+   "orig_text": "What does care that can't be postponed mean? Who decides?",
+   "answer_start": 78.25,
+   "answer_lang": "sv",
+   "answer_text": "Vad betyder vård som inte kan anstå? Vem bestämmer det?",
+   "end": 84.11
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 85.61,
+   "orig_lang": "sv",
+   "orig_text": "Läkaren bedömer om vården kan vänta tills du fått tillstånd eller lämnat landet, utan allvarliga följder.",
+   "answer_start": 99.71,
+   "answer_lang": "en",
+   "answer_text": "The doctor assesses whether treatment can wait until you receive a permit or leave the country without serious consequences.",
+   "end": 107.15
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 108.65,
+   "orig_lang": "en",
+   "orig_text": "How much do I pay to see a doctor and for medicine?",
+   "answer_start": 116.4,
+   "answer_lang": "sv",
+   "answer_text": "Vad betalar jag för läkarbesök och medicin?",
+   "end": 120.58
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 122.08,
+   "orig_lang": "sv",
+   "orig_text": "Patientavgiften är femtio kronor för läkarbesök och högst femtio kronor för receptbelagd medicin per uttag.",
+   "answer_start": 137.16,
+   "answer_lang": "en",
+   "answer_text": "The patient fee is fifty kronor to see a doctor, and at most fifty kronor per prescription medicine.",
+   "end": 143.83
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 145.33,
+   "orig_lang": "en",
+   "orig_text": "And children? My son needs his tonsils removed.",
+   "answer_start": 154.86,
+   "answer_lang": "sv",
+   "answer_text": "Mina barn då? Min son behöver operera mandlarna.",
+   "end": 160.79
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 162.29,
+   "orig_lang": "sv",
+   "orig_text": "Barn som är asylsökande har rätt till fullständig sjuk- och tandvård på samma villkor som barn bosatta i Sverige.",
+   "answer_start": 177.05,
+   "answer_lang": "en",
+   "answer_text": "Asylum-seeking children are entitled to full healthcare and dental care on the same terms as children resident in Sweden.",
+   "end": 184.87
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 186.37,
+   "orig_lang": "en",
+   "orig_text": "I'm six months pregnant. Can I receive maternity care and give birth in hospital?",
+   "answer_start": 198.57,
+   "answer_lang": "sv",
+   "answer_text": "Jag är gravid i sjätte månaden. Får jag mödravård och föda på sjukhus?",
+   "end": 205.83
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 207.33,
+   "orig_lang": "sv",
+   "orig_text": "Ja, mödrahälsovård, förlossning och vård efter förlossningen ingår i vården som inte kan anstå.",
+   "answer_start": 221.74,
+   "answer_lang": "en",
+   "answer_text": "Yes, maternity care, delivery and postnatal care count as care that can't be postponed.",
+   "end": 228.22
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 229.72,
+   "orig_lang": "en",
+   "orig_text": "Do I need to show the LMA card when seeking care?",
+   "answer_start": 237.38,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag visa LMA-kortet när jag söker vård?",
+   "end": 241.8
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 243.3,
+   "orig_lang": "sv",
+   "orig_text": "Ja, visa LMA-kortet i receptionen så att avgiften blir rätt och regionen kan fakturera Migrationsverket.",
+   "answer_start": 258.43,
+   "answer_lang": "en",
+   "answer_text": "Yes, show the LMA card at reception so fees are correct and the region charges the Migration Agency.",
+   "end": 265.63
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 267.13,
+   "orig_lang": "en",
+   "orig_text": "Is there an interpreter when seeing a doctor? My Swedish isn't enough for medical vocabulary.",
+   "answer_start": 279.98,
+   "answer_lang": "sv",
+   "answer_text": "Får jag tolk vid läkarbesöket? Min svenska räcker inte för medicinska ord.",
+   "end": 287.59
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 289.09,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vården bokar tolk vid behov, oftast telefontolk. Säg till vid bokningen vilket språk du talar.",
+   "answer_start": 306.47,
+   "answer_lang": "en",
+   "answer_text": "Yes, healthcare providers book interpreters as needed, usually telephone interpreting. State which language you speak when booking.",
+   "end": 315.78
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 317.28,
+   "orig_lang": "en",
+   "orig_text": "Thank you, I'll register at the health centre and book a diabetes check.",
+   "answer_start": 326.86,
+   "answer_lang": "sv",
+   "answer_text": "Tack, jag listar mig på vårdcentralen och bokar tid för diabeteskontroll.",
+   "end": 333.06
+  }
+ ],
+ "duration": 335.31
+}

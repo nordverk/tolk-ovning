@@ -1,0 +1,299 @@
+{
+ "title": "自愿遣返与驱逐执行 (Återvändande och verkställighet)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Ditt utvisningsbeslut har vunnit laga kraft. I dag ska vi prata om hur återvändandet till hemlandet ska gå till.",
+   "en": "Your expulsion decision has become legally binding. Today we'll talk about how to return to your home country."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill inte åka tillbaka. Jag är fortfarande rädd för polisen där.",
+   "en": "I don't want to go back. I'm still afraid of the police there."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag förstår att det är tungt. Beslutet kan dock inte ändras i det här samtalet. Frågan är om du reser frivilligt eller med polisens hjälp.",
+   "en": "I understand this is heavy. But this meeting can't change the decision. The question is whether you return voluntarily or are returned with police assistance."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad är skillnaden för mig?",
+   "en": "What's the difference for me?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vid frivillig hemresa bokar vi biljetten, du kan få återetableringsstöd och du undviker att polisen hämtar dig.",
+   "en": "With voluntary return we book the flight, you can receive reintegration support, and you avoid the police coming to take you."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur mycket är återetableringsstödet och vem får det?",
+   "en": "How much is the reintegration support, and who can receive it?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Stödet kan vara upp till trettio tusen kronor för en vuxen, beroende på land. Det betalas ut via en organisation i hemlandet.",
+   "en": "Support is up to thirty thousand kronor for an adult, depending on the country. It's paid through an organisation in your home country."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har inget pass. Hur ska jag kunna resa?",
+   "en": "I don't have a passport. How do I travel?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi hjälper dig att ansöka om resehandling hos hemlandets ambassad. Du behöver samarbeta om din identitet.",
+   "en": "We'll help you apply for a travel document at your home country's embassy. You need to cooperate in confirming your identity."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer med mitt boende och dagersättningen om jag säger nej?",
+   "en": "If I refuse, what happens to my housing and daily allowance?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Om du inte medverkar kan dagersättningen sättas ned och ärendet lämnas till polisen för verkställighet.",
+   "en": "If you don't cooperate, the daily allowance may be reduced and the case handed to the police for enforcement."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag återvända till Sverige i framtiden om jag reser frivilligt?",
+   "en": "If I return voluntarily, can I come to Sweden again in the future?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Utvisningsbeslutet innehåller ett återreseförbud på två år. Efter det kan du ansöka om tillstånd på annan grund, till exempel arbete.",
+   "en": "The expulsion decision includes a two-year re-entry ban. Afterwards you can apply for a permit on other grounds, such as work."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag få några veckor på mig att ordna mina saker och säga hej då till vänner?",
+   "en": "Can you give me a few weeks to sort my things and say goodbye to friends?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi kan planera avresan om ungefär tre veckor. Du får en skriftlig plan med datum och vad du ska ta med dig.",
+   "en": "We can plan departure in about three weeks. You'll receive a written plan with the date and what to bring."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag behöver tänka. Kan jag prata med mitt biträde först?",
+   "en": "I need to think. Can I talk to my counsel first?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Självklart. Vi ses igen nästa tisdag. Ring mig om du har frågor innan dess.",
+   "en": "Of course. We'll meet again next Tuesday. Call me if you have questions before then."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ditt utvisningsbeslut har vunnit laga kraft. I dag ska vi prata om hur återvändandet till hemlandet ska gå till.",
+   "answer_start": 17.5,
+   "answer_lang": "en",
+   "answer_text": "Your expulsion decision has become legally binding. Today we'll talk about how to return to your home country.",
+   "end": 25.35
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 26.85,
+   "orig_lang": "en",
+   "orig_text": "I don't want to go back. I'm still afraid of the police there.",
+   "answer_start": 36.71,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill inte åka tillbaka. Jag är fortfarande rädd för polisen där.",
+   "end": 43.19
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 44.69,
+   "orig_lang": "sv",
+   "orig_text": "Jag förstår att det är tungt. Beslutet kan dock inte ändras i det här samtalet. Frågan är om du reser frivilligt eller med polisens hjälp.",
+   "answer_start": 67.17,
+   "answer_lang": "en",
+   "answer_text": "I understand this is heavy. But this meeting can't change the decision. The question is whether you return voluntarily or are returned with police assistance.",
+   "end": 78.05
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 79.55,
+   "orig_lang": "en",
+   "orig_text": "What's the difference for me?",
+   "answer_start": 85.21,
+   "answer_lang": "sv",
+   "answer_text": "Vad är skillnaden för mig?",
+   "end": 88.16
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 89.66,
+   "orig_lang": "sv",
+   "orig_text": "Vid frivillig hemresa bokar vi biljetten, du kan få återetableringsstöd och du undviker att polisen hämtar dig.",
+   "answer_start": 104.75,
+   "answer_lang": "en",
+   "answer_text": "With voluntary return we book the flight, you can receive reintegration support, and you avoid the police coming to take you.",
+   "end": 112.51
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 114.01,
+   "orig_lang": "en",
+   "orig_text": "How much is the reintegration support, and who can receive it?",
+   "answer_start": 122.88,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket är återetableringsstödet och vem får det?",
+   "end": 127.5
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 129.0,
+   "orig_lang": "sv",
+   "orig_text": "Stödet kan vara upp till trettio tusen kronor för en vuxen, beroende på land. Det betalas ut via en organisation i hemlandet.",
+   "answer_start": 148.63,
+   "answer_lang": "en",
+   "answer_text": "Support is up to thirty thousand kronor for an adult, depending on the country. It's paid through an organisation in your home country.",
+   "end": 157.65
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 159.15,
+   "orig_lang": "en",
+   "orig_text": "I don't have a passport. How do I travel?",
+   "answer_start": 167.79,
+   "answer_lang": "sv",
+   "answer_text": "Jag har inget pass. Hur ska jag kunna resa?",
+   "end": 172.93
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 174.43,
+   "orig_lang": "sv",
+   "orig_text": "Vi hjälper dig att ansöka om resehandling hos hemlandets ambassad. Du behöver samarbeta om din identitet.",
+   "answer_start": 192.37,
+   "answer_lang": "en",
+   "answer_text": "We'll help you apply for a travel document at your home country's embassy. You need to cooperate in confirming your identity.",
+   "end": 200.77
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 202.27,
+   "orig_lang": "en",
+   "orig_text": "If I refuse, what happens to my housing and daily allowance?",
+   "answer_start": 211.0,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer med mitt boende och dagersättningen om jag säger nej?",
+   "end": 215.94
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 217.44,
+   "orig_lang": "sv",
+   "orig_text": "Om du inte medverkar kan dagersättningen sättas ned och ärendet lämnas till polisen för verkställighet.",
+   "answer_start": 231.11,
+   "answer_lang": "en",
+   "answer_text": "If you don't cooperate, the daily allowance may be reduced and the case handed to the police for enforcement.",
+   "end": 237.87
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 239.37,
+   "orig_lang": "en",
+   "orig_text": "If I return voluntarily, can I come to Sweden again in the future?",
+   "answer_start": 248.53,
+   "answer_lang": "sv",
+   "answer_text": "Får jag återvända till Sverige i framtiden om jag reser frivilligt?",
+   "end": 253.79
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 255.29,
+   "orig_lang": "sv",
+   "orig_text": "Utvisningsbeslutet innehåller ett återreseförbud på två år. Efter det kan du ansöka om tillstånd på annan grund, till exempel arbete.",
+   "answer_start": 276.41,
+   "answer_lang": "en",
+   "answer_text": "The expulsion decision includes a two-year re-entry ban. Afterwards you can apply for a permit on other grounds, such as work.",
+   "end": 285.34
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 286.84,
+   "orig_lang": "en",
+   "orig_text": "Can you give me a few weeks to sort my things and say goodbye to friends?",
+   "answer_start": 296.0,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag få några veckor på mig att ordna mina saker och säga hej då till vänner?",
+   "end": 301.45
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 302.95,
+   "orig_lang": "sv",
+   "orig_text": "Vi kan planera avresan om ungefär tre veckor. Du får en skriftlig plan med datum och vad du ska ta med dig.",
+   "answer_start": 319.81,
+   "answer_lang": "en",
+   "answer_text": "We can plan departure in about three weeks. You'll receive a written plan with the date and what to bring.",
+   "end": 326.94
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 328.44,
+   "orig_lang": "en",
+   "orig_text": "I need to think. Can I talk to my counsel first?",
+   "answer_start": 337.83,
+   "answer_lang": "sv",
+   "answer_text": "Jag behöver tänka. Kan jag prata med mitt biträde först?",
+   "end": 343.71
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 345.21,
+   "orig_lang": "sv",
+   "orig_text": "Självklart. Vi ses igen nästa tisdag. Ring mig om du har frågor innan dess.",
+   "answer_start": 361.8,
+   "answer_lang": "en",
+   "answer_text": "Of course. We'll meet again next Tuesday. Call me if you have questions before then.",
+   "end": 369.24
+  }
+ ],
+ "duration": 371.5
+}

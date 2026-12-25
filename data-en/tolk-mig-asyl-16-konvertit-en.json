@@ -1,0 +1,282 @@
+{
+ "title": "改宗者保护理由 (Konvertit som skyddsskäl)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har efter avslaget åberopat att du konverterat till kristendomen. Berätta hur det gick till.",
+   "en": "You've stated after refusal that you've converted to Christianity. Tell me about the process."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag började gå till kyrkan med en vän på anläggningen. Efter ett år döptes jag i påskas.",
+   "en": "I started going to church with friends from the accommodation. A year later I was baptised at Easter."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vad betyder tron för dig personligen? Kan du berätta om din vardag som kristen?",
+   "en": "What does faith mean to you personally? Tell me about your everyday life as a Christian."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag ber varje morgon, går på gudstjänst på söndagar och läser Bibeln i en studiegrupp på onsdagar.",
+   "en": "I pray every morning, attend services on Sundays, and read the Bible in a study group on Wednesdays."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Migrationsverket prövar om konverteringen är genuin och om du riskerar förföljelse i hemlandet på grund av den.",
+   "en": "The Migration Agency examines whether the conversion is genuine and whether you'd risk persecution in your home country because of it."
+  },
+  {
+   "speaker": "client",
+   "sv": "I mitt hemland straffas avfall från islam med döden enligt lagen, och min familj har redan förskjutit mig.",
+   "en": "In my home country, apostasy can be punishable by death under the law, and my family has already cut ties with me."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Har din familj fått veta om dopet? Hur reagerade de?",
+   "en": "Does your family know about the baptism? How did they react?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Min bror såg bilder på sociala medier och skrev att jag är död för familjen. Jag har sparat meddelandena.",
+   "en": "My brother saw photos on social media and wrote that I'm dead to the family. I saved the message."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Prästen kan skriva ett intyg om ditt deltagande och dopet. Det väger tungt i bedömningen.",
+   "en": "The pastor can issue a certificate of your participation and baptism. That carries great weight in the assessment."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kommer ni att ställa frågor om Bibeln för att testa mig?",
+   "en": "Will you ask me Bible questions to test me?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi ställer frågor om din tro och praktik, men det är ingen kunskapstävling. Det viktiga är att berättelsen är personlig och sammanhängande.",
+   "en": "We'll ask about your faith and practice, but it's not a knowledge contest. What matters is that the account is personal and coherent."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag kan inte alla berättelser utantill, men jag vet vad Jesus betyder för mig och varför jag valde dopet.",
+   "en": "I can't recite all the stories, but I know what Jesus means to me and why I chose baptism."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är just den personliga övertygelsen vi bedömer. Berätta också om du skulle utöva tron öppet vid ett återvändande.",
+   "en": "Personal conviction is exactly what we assess. Also tell me whether you'd practise your faith openly if you returned."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag skulle inte kunna dölja det. Jag bär kors och min tro är en del av vem jag är nu.",
+   "en": "I couldn't hide it. I wear a cross, and faith is part of my identity now."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi bifogar prästintyget, dopbeviset och broderns meddelanden till ansökan om ny prövning.",
+   "en": "We'll attach the pastor's certificate, baptism certificate and your brother's message to the application for a new examination."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag hoppas ni förstår att detta inte är påhittat för att få stanna, det är mitt liv.",
+   "en": "Thank you. I hope you understand this isn't invented to stay, it's my life."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har efter avslaget åberopat att du konverterat till kristendomen. Berätta hur det gick till.",
+   "answer_start": 15.54,
+   "answer_lang": "en",
+   "answer_text": "You've stated after refusal that you've converted to Christianity. Tell me about the process.",
+   "end": 22.55
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 24.05,
+   "orig_lang": "en",
+   "orig_text": "I started going to church with friends from the accommodation. A year later I was baptised at Easter.",
+   "answer_start": 37.75,
+   "answer_lang": "sv",
+   "answer_text": "Jag började gå till kyrkan med en vän på anläggningen. Efter ett år döptes jag i påskas.",
+   "end": 45.97
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 47.47,
+   "orig_lang": "sv",
+   "orig_text": "Vad betyder tron för dig personligen? Kan du berätta om din vardag som kristen?",
+   "answer_start": 61.23,
+   "answer_lang": "en",
+   "answer_text": "What does faith mean to you personally? Tell me about your everyday life as a Christian.",
+   "end": 67.51
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 69.01,
+   "orig_lang": "en",
+   "orig_text": "I pray every morning, attend services on Sundays, and read the Bible in a study group on Wednesdays.",
+   "answer_start": 81.96,
+   "answer_lang": "sv",
+   "answer_text": "Jag ber varje morgon, går på gudstjänst på söndagar och läser Bibeln i en studiegrupp på onsdagar.",
+   "end": 89.47
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 90.97,
+   "orig_lang": "sv",
+   "orig_text": "Migrationsverket prövar om konverteringen är genuin och om du riskerar förföljelse i hemlandet på grund av den.",
+   "answer_start": 105.64,
+   "answer_lang": "en",
+   "answer_text": "The Migration Agency examines whether the conversion is genuine and whether you'd risk persecution in your home country because of it.",
+   "end": 114.04
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 115.54,
+   "orig_lang": "en",
+   "orig_text": "In my home country, apostasy can be punishable by death under the law, and my family has already cut ties with me.",
+   "answer_start": 129.94,
+   "answer_lang": "sv",
+   "answer_text": "I mitt hemland straffas avfall från islam med döden enligt lagen, och min familj har redan förskjutit mig.",
+   "end": 137.64
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 139.14,
+   "orig_lang": "sv",
+   "orig_text": "Har din familj fått veta om dopet? Hur reagerade de?",
+   "answer_start": 151.2,
+   "answer_lang": "en",
+   "answer_text": "Does your family know about the baptism? How did they react?",
+   "end": 156.19
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 157.69,
+   "orig_lang": "en",
+   "orig_text": "My brother saw photos on social media and wrote that I'm dead to the family. I saved the message.",
+   "answer_start": 171.15,
+   "answer_lang": "sv",
+   "answer_text": "Min bror såg bilder på sociala medier och skrev att jag är död för familjen. Jag har sparat meddelandena.",
+   "end": 180.18
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 181.68,
+   "orig_lang": "sv",
+   "orig_text": "Prästen kan skriva ett intyg om ditt deltagande och dopet. Det väger tungt i bedömningen.",
+   "answer_start": 196.95,
+   "answer_lang": "en",
+   "answer_text": "The pastor can issue a certificate of your participation and baptism. That carries great weight in the assessment.",
+   "end": 204.91
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 206.41,
+   "orig_lang": "en",
+   "orig_text": "Will you ask me Bible questions to test me?",
+   "answer_start": 213.04,
+   "answer_lang": "sv",
+   "answer_text": "Kommer ni att ställa frågor om Bibeln för att testa mig?",
+   "end": 217.24
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 218.74,
+   "orig_lang": "sv",
+   "orig_text": "Vi ställer frågor om din tro och praktik, men det är ingen kunskapstävling. Det viktiga är att berättelsen är personlig och sammanhängande.",
+   "answer_start": 238.84,
+   "answer_lang": "en",
+   "answer_text": "We'll ask about your faith and practice, but it's not a knowledge contest. What matters is that the account is personal and coherent.",
+   "end": 247.84
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 249.34,
+   "orig_lang": "en",
+   "orig_text": "I can't recite all the stories, but I know what Jesus means to me and why I chose baptism.",
+   "answer_start": 261.07,
+   "answer_lang": "sv",
+   "answer_text": "Jag kan inte alla berättelser utantill, men jag vet vad Jesus betyder för mig och varför jag valde dopet.",
+   "end": 268.16
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 269.66,
+   "orig_lang": "sv",
+   "orig_text": "Det är just den personliga övertygelsen vi bedömer. Berätta också om du skulle utöva tron öppet vid ett återvändande.",
+   "answer_start": 287.4,
+   "answer_lang": "en",
+   "answer_text": "Personal conviction is exactly what we assess. Also tell me whether you'd practise your faith openly if you returned.",
+   "end": 295.92
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 297.42,
+   "orig_lang": "en",
+   "orig_text": "I couldn't hide it. I wear a cross, and faith is part of my identity now.",
+   "answer_start": 309.43,
+   "answer_lang": "sv",
+   "answer_text": "Jag skulle inte kunna dölja det. Jag bär kors och min tro är en del av vem jag är nu.",
+   "end": 316.78
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 318.28,
+   "orig_lang": "sv",
+   "orig_text": "Vi bifogar prästintyget, dopbeviset och broderns meddelanden till ansökan om ny prövning.",
+   "answer_start": 332.52,
+   "answer_lang": "en",
+   "answer_text": "We'll attach the pastor's certificate, baptism certificate and your brother's message to the application for a new examination.",
+   "end": 340.6
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 342.1,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I hope you understand this isn't invented to stay, it's my life.",
+   "answer_start": 353.6,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag hoppas ni förstår att detta inte är påhittat för att få stanna, det är mitt liv.",
+   "end": 360.4
+  }
+ ],
+ "duration": 362.63
+}

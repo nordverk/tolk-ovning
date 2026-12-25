@@ -1,0 +1,282 @@
+{
+ "title": "就业匹配与实习 (Jobbmatchning och praktik)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "I dag ska vi prata om jobbmatchning. Du har erfarenhet från byggbranschen, berätta mer.",
+   "en": "Today we'll discuss job matching. You have construction experience, tell me more."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag arbetade som murare i tio år, men jag har inga svenska betyg eller certifikat.",
+   "en": "I worked as a bricklayer for ten years, but have no Swedish certificate or qualifications."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi kan ordna praktik hos ett byggföretag så att du visar dina kunskaper och lär dig svenska yrkestermer.",
+   "en": "We can arrange a placement with a construction company so you can show your skills and learn Swedish technical terms."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag lön under praktiken?",
+   "en": "Is there a wage during the placement?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Praktik inom etableringen ger ingen lön från arbetsgivaren, men du behåller etableringsersättningen.",
+   "en": "The employer doesn't pay wages for establishment placements, but you keep establishment benefit."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad är instegsjobb som jag hört talas om?",
+   "en": "What is the entry job I've heard about?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Instegsjobb är en anställning med lönebidrag för nyanlända som kombineras med SFI-studier.",
+   "en": "Entry jobs are subsidised employment for newly arrived people, combined with SFI studies."
+  },
+  {
+   "speaker": "client",
+   "sv": "Och nystartsjobb, vad är skillnaden?",
+   "en": "And what's the difference with new start jobs?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nystartsjobb är för den som varit arbetslös länge eller är nyanländ, med skattereduktion för arbetsgivaren.",
+   "en": "New start jobs are for the long-term unemployed or newly arrived, with employers receiving tax reductions."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur hittar jag lediga jobb själv? Jag kan lite svenska nu.",
+   "en": "How do I find vacancies myself? I now know some Swedish."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Platsbanken på Arbetsförmedlingens webbplats har alla lediga jobb. Vi hjälper dig med CV och personligt brev.",
+   "en": "The employment service website's job bank has all vacancies. We'll help you write a CV and cover letter."
+  },
+  {
+   "speaker": "client",
+   "sv": "Behöver jag körkort för byggjobb? Jag har körkort från hemlandet.",
+   "en": "Does construction work require a driving licence? I have a licence from my home country."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Utländskt körkort gäller en tid efter folkbokföringen. Sedan behöver du svenskt körkort, vilket kan vara ett krav hos arbetsgivare.",
+   "en": "A foreign licence is valid for a period after population registration. After that you need a Swedish licence, which may be an employer requirement."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill gärna börja praktik nästa månad och fortsätta SFI på kvällarna.",
+   "en": "I want to start a placement next month and continue SFI in the evenings."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi kontaktar tre byggföretag i veckan och bokar studiebesök. Ta med arbetskläder och legitimation.",
+   "en": "We'll contact three construction companies this week and book visits. Bring work clothes and ID documents."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag uppdaterar mitt CV i kväll och tar med det till studiebesöket på byggföretaget.",
+   "en": "I'll update my CV tonight and bring it to the construction company visits."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I dag ska vi prata om jobbmatchning. Du har erfarenhet från byggbranschen, berätta mer.",
+   "answer_start": 14.7,
+   "answer_lang": "en",
+   "answer_text": "Today we'll discuss job matching. You have construction experience, tell me more.",
+   "end": 21.2
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 22.7,
+   "orig_lang": "en",
+   "orig_text": "I worked as a bricklayer for ten years, but have no Swedish certificate or qualifications.",
+   "answer_start": 34.15,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetade som murare i tio år, men jag har inga svenska betyg eller certifikat.",
+   "end": 41.09
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 42.59,
+   "orig_lang": "sv",
+   "orig_text": "Vi kan ordna praktik hos ett byggföretag så att du visar dina kunskaper och lär dig svenska yrkestermer.",
+   "answer_start": 56.13,
+   "answer_lang": "en",
+   "answer_text": "We can arrange a placement with a construction company so you can show your skills and learn Swedish technical terms.",
+   "end": 63.38
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 64.88,
+   "orig_lang": "en",
+   "orig_text": "Is there a wage during the placement?",
+   "answer_start": 71.0,
+   "answer_lang": "sv",
+   "answer_text": "Får jag lön under praktiken?",
+   "end": 74.32
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 75.82,
+   "orig_lang": "sv",
+   "orig_text": "Praktik inom etableringen ger ingen lön från arbetsgivaren, men du behåller etableringsersättningen.",
+   "answer_start": 89.86,
+   "answer_lang": "en",
+   "answer_text": "The employer doesn't pay wages for establishment placements, but you keep establishment benefit.",
+   "end": 96.32
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 97.82,
+   "orig_lang": "en",
+   "orig_text": "What is the entry job I've heard about?",
+   "answer_start": 104.2,
+   "answer_lang": "sv",
+   "answer_text": "Vad är instegsjobb som jag hört talas om?",
+   "end": 108.05
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 109.55,
+   "orig_lang": "sv",
+   "orig_text": "Instegsjobb är en anställning med lönebidrag för nyanlända som kombineras med SFI-studier.",
+   "answer_start": 123.03,
+   "answer_lang": "en",
+   "answer_text": "Entry jobs are subsidised employment for newly arrived people, combined with SFI studies.",
+   "end": 129.65
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 131.15,
+   "orig_lang": "en",
+   "orig_text": "And what's the difference with new start jobs?",
+   "answer_start": 138.01,
+   "answer_lang": "sv",
+   "answer_text": "Och nystartsjobb, vad är skillnaden?",
+   "end": 141.62
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 143.12,
+   "orig_lang": "sv",
+   "orig_text": "Nystartsjobb är för den som varit arbetslös länge eller är nyanländ, med skattereduktion för arbetsgivaren.",
+   "answer_start": 157.21,
+   "answer_lang": "en",
+   "answer_text": "New start jobs are for the long-term unemployed or newly arrived, with employers receiving tax reductions.",
+   "end": 164.5
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 166.0,
+   "orig_lang": "en",
+   "orig_text": "How do I find vacancies myself? I now know some Swedish.",
+   "answer_start": 177.21,
+   "answer_lang": "sv",
+   "answer_text": "Hur hittar jag lediga jobb själv? Jag kan lite svenska nu.",
+   "end": 183.16
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 184.66,
+   "orig_lang": "sv",
+   "orig_text": "Platsbanken på Arbetsförmedlingens webbplats har alla lediga jobb. Vi hjälper dig med CV och personligt brev.",
+   "answer_start": 201.6,
+   "answer_lang": "en",
+   "answer_text": "The employment service website's job bank has all vacancies. We'll help you write a CV and cover letter.",
+   "end": 209.28
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 210.78,
+   "orig_lang": "en",
+   "orig_text": "Does construction work require a driving licence? I have a licence from my home country.",
+   "answer_start": 224.05,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag körkort för byggjobb? Jag har körkort från hemlandet.",
+   "end": 230.76
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 232.26,
+   "orig_lang": "sv",
+   "orig_text": "Utländskt körkort gäller en tid efter folkbokföringen. Sedan behöver du svenskt körkort, vilket kan vara ett krav hos arbetsgivare.",
+   "answer_start": 251.93,
+   "answer_lang": "en",
+   "answer_text": "A foreign licence is valid for a period after population registration. After that you need a Swedish licence, which may be an employer requirement.",
+   "end": 262.13
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 263.63,
+   "orig_lang": "en",
+   "orig_text": "I want to start a placement next month and continue SFI in the evenings.",
+   "answer_start": 273.25,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill gärna börja praktik nästa månad och fortsätta SFI på kvällarna.",
+   "end": 278.83
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 280.33,
+   "orig_lang": "sv",
+   "orig_text": "Vi kontaktar tre byggföretag i veckan och bokar studiebesök. Ta med arbetskläder och legitimation.",
+   "answer_start": 297.1,
+   "answer_lang": "en",
+   "answer_text": "We'll contact three construction companies this week and book visits. Bring work clothes and ID documents.",
+   "end": 305.19
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 306.69,
+   "orig_lang": "en",
+   "orig_text": "I'll update my CV tonight and bring it to the construction company visits.",
+   "answer_start": 316.64,
+   "answer_lang": "sv",
+   "answer_text": "Jag uppdaterar mitt CV i kväll och tar med det till studiebesöket på byggföretaget.",
+   "end": 322.9
+  }
+ ],
+ "duration": 325.12
+}

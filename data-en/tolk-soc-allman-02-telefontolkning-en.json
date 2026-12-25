@@ -1,0 +1,299 @@
+{
+ "title": "电话口译技巧 (Telefontolkning)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Vi har telefontolkning i dag. Tolken är på högtalartelefon, presentera er med namn innan ni talar.",
+   "en": "Today it's telephone interpreting. The interpreter is on speakerphone, and we say our names before speaking."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hör tolken mig bra? Jag sitter hemma med barnen i bakgrunden.",
+   "en": "Can the interpreter hear me clearly? I'm at home with children in the background."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ljudkvaliteten är viktig. Sitt i tyst rum, tala nära mikrofonen och en i taget.",
+   "en": "Sound quality matters. Sit in a quiet room, speak close to the microphone, one person at a time."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag missade siffrorna om ersättningen. Kan du upprepa långsamt?",
+   "en": "I missed the benefit figure. Can you repeat it slowly?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Siffror, datum och namn upprepas och bokstaveras vid telefontolkning. Tolken kontrollerar förståelsen.",
+   "en": "In telephone interpreting, numbers, dates and names are repeated and spelled. The interpreter checks understanding."
+  },
+  {
+   "speaker": "client",
+   "sv": "Samtalet bryts ibland. Vad gör vi om linjen försvinner mitt i viktigt beslut?",
+   "en": "The call sometimes drops. What happens if the line disappears during an important decision?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi ringer upp igen och sammanfattar var vi var. Beslut skickas alltid skriftligt efteråt.",
+   "en": "We call back and summarise where we got to. Decisions are always sent in writing afterwards."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kroppsspråk ser tolken inte. Jag gråter men rösten låter lugn.",
+   "en": "The interpreter can't see body language. I'm crying but my voice is calm."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Säg känslor med ord vid telefontolkning. Jag frågar regelbundet hur du mår under samtalet.",
+   "en": "In telephone interpreting, feelings are expressed in words. I'll regularly ask how you're feeling during the conversation."
+  },
+  {
+   "speaker": "client",
+   "sv": "Trepartssamtal med Arbetsförmedlingen också på linjen blir rörigt. Vem talar när?",
+   "en": "Three-way calls with the employment service also get confusing online. Who speaks when?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Mötesledaren fördelar ordet och tolken signalerar när tolkningen är klar innan nästa talare börjar.",
+   "en": "The meeting chair allocates turns, and the interpreter signals when interpreting is finished and the next person can start."
+  },
+  {
+   "speaker": "client",
+   "sv": "Sekretess vid telefontolkning, tolken sitter väl ensam i rummet?",
+   "en": "Telephone interpreting is confidential — the interpreter is alone in a room, right?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Professionell tolk arbetar avskilt med headset och tystnadsplikt gäller oavsett tolkform.",
+   "en": "Professional interpreters work in isolation with headphones, and confidentiality applies whatever the interpreting form."
+  },
+  {
+   "speaker": "client",
+   "sv": "Nästa möte vill jag ha platstolk eftersom dokument ska gås igenom.",
+   "en": "Next meeting I'd like an on-site interpreter, because we need to go through documents."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Dokument kan skickas i förväg till tolken vid telefontolkning, eller så bokar vi platstolk för genomgång.",
+   "en": "For telephone interpreting, documents can be sent to the interpreter in advance, or an on-site interpreter can be booked to go through them."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Med tydlig turtagning fungerar telefonen bättre än jag trodde.",
+   "en": "Thank you. With clear turn-taking, the phone works better than I thought."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi avslutar med sammanfattning och nästa steg, så inget missförstås.",
+   "en": "We'll finish with a summary and next steps, to avoid misunderstandings."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vi har telefontolkning i dag. Tolken är på högtalartelefon, presentera er med namn innan ni talar.",
+   "answer_start": 16.71,
+   "answer_lang": "en",
+   "answer_text": "Today it's telephone interpreting. The interpreter is on speakerphone, and we say our names before speaking.",
+   "end": 24.7
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 26.2,
+   "orig_lang": "en",
+   "orig_text": "Can the interpreter hear me clearly? I'm at home with children in the background.",
+   "answer_start": 37.6,
+   "answer_lang": "sv",
+   "answer_text": "Hör tolken mig bra? Jag sitter hemma med barnen i bakgrunden.",
+   "end": 43.82
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 45.32,
+   "orig_lang": "sv",
+   "orig_text": "Ljudkvaliteten är viktig. Sitt i tyst rum, tala nära mikrofonen och en i taget.",
+   "answer_start": 61.1,
+   "answer_lang": "en",
+   "answer_text": "Sound quality matters. Sit in a quiet room, speak close to the microphone, one person at a time.",
+   "end": 69.17
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 70.67,
+   "orig_lang": "en",
+   "orig_text": "I missed the benefit figure. Can you repeat it slowly?",
+   "answer_start": 79.83,
+   "answer_lang": "sv",
+   "answer_text": "Jag missade siffrorna om ersättningen. Kan du upprepa långsamt?",
+   "end": 86.58
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 88.08,
+   "orig_lang": "sv",
+   "orig_text": "Siffror, datum och namn upprepas och bokstaveras vid telefontolkning. Tolken kontrollerar förståelsen.",
+   "answer_start": 106.06,
+   "answer_lang": "en",
+   "answer_text": "In telephone interpreting, numbers, dates and names are repeated and spelled. The interpreter checks understanding.",
+   "end": 114.72
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 116.22,
+   "orig_lang": "en",
+   "orig_text": "The call sometimes drops. What happens if the line disappears during an important decision?",
+   "answer_start": 129.07,
+   "answer_lang": "sv",
+   "answer_text": "Samtalet bryts ibland. Vad gör vi om linjen försvinner mitt i viktigt beslut?",
+   "end": 136.83
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 138.33,
+   "orig_lang": "sv",
+   "orig_text": "Vi ringer upp igen och sammanfattar var vi var. Beslut skickas alltid skriftligt efteråt.",
+   "answer_start": 153.31,
+   "answer_lang": "en",
+   "answer_text": "We call back and summarise where we got to. Decisions are always sent in writing afterwards.",
+   "end": 159.96
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 161.46,
+   "orig_lang": "en",
+   "orig_text": "The interpreter can't see body language. I'm crying but my voice is calm.",
+   "answer_start": 173.28,
+   "answer_lang": "sv",
+   "answer_text": "Kroppsspråk ser tolken inte. Jag gråter men rösten låter lugn.",
+   "end": 180.18
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 181.68,
+   "orig_lang": "sv",
+   "orig_text": "Säg känslor med ord vid telefontolkning. Jag frågar regelbundet hur du mår under samtalet.",
+   "answer_start": 197.47,
+   "answer_lang": "en",
+   "answer_text": "In telephone interpreting, feelings are expressed in words. I'll regularly ask how you're feeling during the conversation.",
+   "end": 206.32
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 207.82,
+   "orig_lang": "en",
+   "orig_text": "Three-way calls with the employment service also get confusing online. Who speaks when?",
+   "answer_start": 220.86,
+   "answer_lang": "sv",
+   "answer_text": "Trepartssamtal med Arbetsförmedlingen också på linjen blir rörigt. Vem talar när?",
+   "end": 229.07
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 230.57,
+   "orig_lang": "sv",
+   "orig_text": "Mötesledaren fördelar ordet och tolken signalerar när tolkningen är klar innan nästa talare börjar.",
+   "answer_start": 244.3,
+   "answer_lang": "en",
+   "answer_text": "The meeting chair allocates turns, and the interpreter signals when interpreting is finished and the next person can start.",
+   "end": 251.98
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 253.48,
+   "orig_lang": "en",
+   "orig_text": "Telephone interpreting is confidential — the interpreter is alone in a room, right?",
+   "answer_start": 264.69,
+   "answer_lang": "sv",
+   "answer_text": "Sekretess vid telefontolkning, tolken sitter väl ensam i rummet?",
+   "end": 270.53
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 272.03,
+   "orig_lang": "sv",
+   "orig_text": "Professionell tolk arbetar avskilt med headset och tystnadsplikt gäller oavsett tolkform.",
+   "answer_start": 284.83,
+   "answer_lang": "en",
+   "answer_text": "Professional interpreters work in isolation with headphones, and confidentiality applies whatever the interpreting form.",
+   "end": 292.75
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 294.25,
+   "orig_lang": "en",
+   "orig_text": "Next meeting I'd like an on-site interpreter, because we need to go through documents.",
+   "answer_start": 304.95,
+   "answer_lang": "sv",
+   "answer_text": "Nästa möte vill jag ha platstolk eftersom dokument ska gås igenom.",
+   "end": 310.28
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 311.78,
+   "orig_lang": "sv",
+   "orig_text": "Dokument kan skickas i förväg till tolken vid telefontolkning, eller så bokar vi platstolk för genomgång.",
+   "answer_start": 326.26,
+   "answer_lang": "en",
+   "answer_text": "For telephone interpreting, documents can be sent to the interpreter in advance, or an on-site interpreter can be booked to go through them.",
+   "end": 335.07
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 336.57,
+   "orig_lang": "en",
+   "orig_text": "Thank you. With clear turn-taking, the phone works better than I thought.",
+   "answer_start": 347.6,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Med tydlig turtagning fungerar telefonen bättre än jag trodde.",
+   "end": 353.99
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 355.49,
+   "orig_lang": "sv",
+   "orig_text": "Vi avslutar med sammanfattning och nästa steg, så inget missförstås.",
+   "answer_start": 366.45,
+   "answer_lang": "en",
+   "answer_text": "We'll finish with a summary and next steps, to avoid misunderstandings.",
+   "end": 371.78
+  }
+ ],
+ "duration": 374.05
+}

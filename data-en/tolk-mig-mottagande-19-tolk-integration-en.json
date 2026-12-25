@@ -1,0 +1,282 @@
+{
+ "title": "融入中的翻译使用 (Tolk i integrationen)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "I dag pratar vi om tolk. Du har rätt till tolk vid kontakter med myndigheter om du inte behärskar svenska.",
+   "en": "Today we'll discuss interpreting. If you don't know Swedish, you're entitled to an interpreter in dealings with authorities."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kostar tolken något för mig? Jag har ont om pengar.",
+   "en": "Does the interpreter cost me anything? I have little money."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, myndigheten bokar och betalar tolken. Du ska aldrig betala tolken själv.",
+   "en": "No, the authority books and pays for the interpreter. You should never pay interpreter fees yourself."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur bokar jag tolk till läkarbesök eller möte på Arbetsförmedlingen?",
+   "en": "How do I book an interpreter for a doctor's visit or employment service meeting?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Säg till vid bokningen vilket språk och vilken dialekt du talar, så bokar myndigheten tolk, ofta telefontolk.",
+   "en": "When booking, state which language and dialect you speak, and the authority books an interpreter, usually telephone interpreting."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag begära tolk av ett visst kön, till exempel kvinnlig tolk hos gynekologen?",
+   "en": "Can I request an interpreter of a specific gender, such as a female interpreter for gynaecology?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, du kan framföra önskemål om tolkens kön, särskilt vid känsliga samtal. Myndigheten försöker tillgodose det.",
+   "en": "Yes, you can express wishes about interpreter gender, especially for sensitive conversations. The authority tries to meet them."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får tolken berätta för andra vad jag sagt? Många från mitt land känner varandra här.",
+   "en": "Can the interpreter tell others what I said? Many compatriots here know each other."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tolken har tystnadsplikt enligt lag och får inte föra vidare något från samtalet. Auktoriserade tolkar är bundna av yrkesetik.",
+   "en": "Interpreters are legally bound by confidentiality and mustn't spread conversation content. Authorised interpreters are bound by professional ethics."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan mina barn tolka åt mig i stället? Det går snabbare.",
+   "en": "Can my child interpret for me instead? That would be faster."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Barn ska inte tolka i myndighets- och vårdsamtal. Det är en belastning för barnet och risken för fel ökar.",
+   "en": "Children shouldn't interpret in authority and healthcare conversations. It's a burden for the child and error risk increases."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur ska jag prata för att tolken ska kunna översätta bra?",
+   "en": "How should I speak so the interpreter can interpret well?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tala i korta meningar, vänd dig till handläggaren och pausa så tolken hinner översätta. Säg till om något är oklart.",
+   "en": "Speak in short sentences, face the case officer, and pause to let the interpreter keep up. Say if something is unclear."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad gör jag om jag tycker att tolken översätter fel?",
+   "en": "What if I think the interpreter interpreted wrongly?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Säg till direkt under samtalet eller efteråt till myndigheten. Du kan begära annan tolk till nästa möte.",
+   "en": "Say so directly in the conversation or tell the authority afterwards. You can request a different interpreter for the next meeting."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, nu vet jag hur det fungerar. Jag bokar tolk till nästa möte med socialtjänsten.",
+   "en": "Thank you, now I know how it works. I'll book an interpreter for my next social services meeting."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I dag pratar vi om tolk. Du har rätt till tolk vid kontakter med myndigheter om du inte behärskar svenska.",
+   "answer_start": 16.1,
+   "answer_lang": "en",
+   "answer_text": "Today we'll discuss interpreting. If you don't know Swedish, you're entitled to an interpreter in dealings with authorities.",
+   "end": 24.72
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 26.22,
+   "orig_lang": "en",
+   "orig_text": "Does the interpreter cost me anything? I have little money.",
+   "answer_start": 35.19,
+   "answer_lang": "sv",
+   "answer_text": "Kostar tolken något för mig? Jag har ont om pengar.",
+   "end": 41.03
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 42.53,
+   "orig_lang": "sv",
+   "orig_text": "Nej, myndigheten bokar och betalar tolken. Du ska aldrig betala tolken själv.",
+   "answer_start": 57.28,
+   "answer_lang": "en",
+   "answer_text": "No, the authority books and pays for the interpreter. You should never pay interpreter fees yourself.",
+   "end": 64.93
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 66.43,
+   "orig_lang": "en",
+   "orig_text": "How do I book an interpreter for a doctor's visit or employment service meeting?",
+   "answer_start": 76.62,
+   "answer_lang": "sv",
+   "answer_text": "Hur bokar jag tolk till läkarbesök eller möte på Arbetsförmedlingen?",
+   "end": 82.39
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 83.89,
+   "orig_lang": "sv",
+   "orig_text": "Säg till vid bokningen vilket språk och vilken dialekt du talar, så bokar myndigheten tolk, ofta telefontolk.",
+   "answer_start": 99.29,
+   "answer_lang": "en",
+   "answer_text": "When booking, state which language and dialect you speak, and the authority books an interpreter, usually telephone interpreting.",
+   "end": 107.86
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 109.36,
+   "orig_lang": "en",
+   "orig_text": "Can I request an interpreter of a specific gender, such as a female interpreter for gynaecology?",
+   "answer_start": 121.7,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag begära tolk av ett visst kön, till exempel kvinnlig tolk hos gynekologen?",
+   "end": 128.14
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 129.64,
+   "orig_lang": "sv",
+   "orig_text": "Ja, du kan framföra önskemål om tolkens kön, särskilt vid känsliga samtal. Myndigheten försöker tillgodose det.",
+   "answer_start": 148.41,
+   "answer_lang": "en",
+   "answer_text": "Yes, you can express wishes about interpreter gender, especially for sensitive conversations. The authority tries to meet them.",
+   "end": 157.96
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 159.46,
+   "orig_lang": "en",
+   "orig_text": "Can the interpreter tell others what I said? Many compatriots here know each other.",
+   "answer_start": 171.33,
+   "answer_lang": "sv",
+   "answer_text": "Får tolken berätta för andra vad jag sagt? Många från mitt land känner varandra här.",
+   "end": 178.97
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 180.47,
+   "orig_lang": "sv",
+   "orig_text": "Tolken har tystnadsplikt enligt lag och får inte föra vidare något från samtalet. Auktoriserade tolkar är bundna av yrkesetik.",
+   "answer_start": 200.27,
+   "answer_lang": "en",
+   "answer_text": "Interpreters are legally bound by confidentiality and mustn't spread conversation content. Authorised interpreters are bound by professional ethics.",
+   "end": 210.9
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 212.4,
+   "orig_lang": "en",
+   "orig_text": "Can my child interpret for me instead? That would be faster.",
+   "answer_start": 222.44,
+   "answer_lang": "sv",
+   "answer_text": "Kan mina barn tolka åt mig i stället? Det går snabbare.",
+   "end": 228.45
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 229.95,
+   "orig_lang": "sv",
+   "orig_text": "Barn ska inte tolka i myndighets- och vårdsamtal. Det är en belastning för barnet och risken för fel ökar.",
+   "answer_start": 246.82,
+   "answer_lang": "en",
+   "answer_text": "Children shouldn't interpret in authority and healthcare conversations. It's a burden for the child and error risk increases.",
+   "end": 255.75
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 257.25,
+   "orig_lang": "en",
+   "orig_text": "How should I speak so the interpreter can interpret well?",
+   "answer_start": 265.05,
+   "answer_lang": "sv",
+   "answer_text": "Hur ska jag prata för att tolken ska kunna översätta bra?",
+   "end": 269.49
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 270.99,
+   "orig_lang": "sv",
+   "orig_text": "Tala i korta meningar, vänd dig till handläggaren och pausa så tolken hinner översätta. Säg till om något är oklart.",
+   "answer_start": 288.7,
+   "answer_lang": "en",
+   "answer_text": "Speak in short sentences, face the case officer, and pause to let the interpreter keep up. Say if something is unclear.",
+   "end": 297.63
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 299.13,
+   "orig_lang": "en",
+   "orig_text": "What if I think the interpreter interpreted wrongly?",
+   "answer_start": 306.04,
+   "answer_lang": "sv",
+   "answer_text": "Vad gör jag om jag tycker att tolken översätter fel?",
+   "end": 310.25
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 311.75,
+   "orig_lang": "sv",
+   "orig_text": "Säg till direkt under samtalet eller efteråt till myndigheten. Du kan begära annan tolk till nästa möte.",
+   "answer_start": 328.79,
+   "answer_lang": "en",
+   "answer_text": "Say so directly in the conversation or tell the authority afterwards. You can request a different interpreter for the next meeting.",
+   "end": 337.98
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 339.48,
+   "orig_lang": "en",
+   "orig_text": "Thank you, now I know how it works. I'll book an interpreter for my next social services meeting.",
+   "answer_start": 353.55,
+   "answer_lang": "sv",
+   "answer_text": "Tack, nu vet jag hur det fungerar. Jag bokar tolk till nästa möte med socialtjänsten.",
+   "end": 361.66
+  }
+ ],
+ "duration": 363.88
+}

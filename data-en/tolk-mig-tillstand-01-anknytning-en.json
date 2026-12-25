@@ -1,0 +1,299 @@
+{
+ "title": "家庭团聚居留 (Uppehållstillstånd på grund av anknytning)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Din man i Sverige har permanent uppehållstillstånd och du ansöker om tillstånd på grund av anknytning till honom.",
+   "en": "Your husband in Sweden has a permanent residence permit, and you're applying for residence based on your relationship with him."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ja, vi gifte oss för två år sedan och har en dotter tillsammans. Jag vill bo med dem i Sverige.",
+   "en": "Yes, we married two years ago and have a daughter. I want to live with them in Sweden."
+  },
+  {
+   "speaker": "soc",
+   "sv": "För anknytning krävs normalt att anknytningspersonen kan försörja er båda och har en bostad av tillräcklig storlek och standard.",
+   "en": "Family reunification usually requires the relative in Sweden to support both of you and have housing of sufficient size and standard."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min man arbetar heltid som undersköterska och hyr en tvårumslägenhet. Räcker det?",
+   "en": "My husband works full-time as an assistant nurse and rents a two-room flat. Is that enough?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Lönen ska räcka till hyran plus ett normalbelopp för er båda. Vi kontrollerar anställningsbevis, lönespecifikationer och hyreskontrakt.",
+   "en": "The wage must cover rent plus basic living costs for both of you. We check employment certificates, payslips and the rental contract."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ska jag vänta på beslutet utanför Sverige? Jag är här på besök just nu.",
+   "en": "Must I wait outside Sweden for the decision? I'm visiting here now."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Huvudregeln är att ansökan ska göras och beviljas före inresan. Undantag finns, till exempel om ni har barn i Sverige.",
+   "en": "The main rule is that the application should be submitted and approved before entry. Exceptions exist, such as having a child in Sweden."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vår dotter bor hos sin pappa i Sverige och går i förskola. Kan jag ansöka härifrån?",
+   "en": "My daughter lives with her father in Sweden and attends nursery. Can I apply here?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det kan finnas skäl att göra undantag eftersom det skulle vara orimligt att skilja er åt. Migrationsverket prövar det individuellt.",
+   "en": "There may be grounds for exception because separating you would be unreasonable. The Migration Agency examines case by case."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur länge gäller tillståndet om jag får det?",
+   "en": "If approved, how long is the permit valid?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Första tillståndet ges normalt för två år. Sedan kan du ansöka om förlängning och senare permanent tillstånd.",
+   "en": "The first permit is usually two years. Then you can apply for extension, and later a permanent permit."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag arbeta och studera svenska under tiden?",
+   "en": "During this time can I work and learn Swedish?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, du får arbeta utan särskilt tillstånd och har rätt till SFI i kommunen där du bor.",
+   "en": "Yes, you can work without a special permit and are entitled to SFI in your municipality of residence."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om vårt förhållande tar slut innan jag får permanent tillstånd?",
+   "en": "What happens if the relationship breaks down before I receive a permanent permit?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då kan förlängning nekas, men det finns undantag om du utsatts för våld eller har särskild anknytning till Sverige.",
+   "en": "Then extension may be refused, but exceptions exist if you suffered violence or have special ties to Sweden."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag förstår. Jag bifogar vigselbevis, dotterns födelseattest och min mans lönespecifikationer.",
+   "en": "I understand. I'll attach the marriage certificate, daughter's birth certificate and husband's payslips."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra. Handläggningstiden kan vara lång, så meddela oss om adress eller familjeförhållanden ändras.",
+   "en": "Good. Processing can take a long time, notify us of address or family changes."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Din man i Sverige har permanent uppehållstillstånd och du ansöker om tillstånd på grund av anknytning till honom.",
+   "answer_start": 13.76,
+   "answer_lang": "en",
+   "answer_text": "Your husband in Sweden has a permanent residence permit, and you're applying for residence based on your relationship with him.",
+   "end": 21.27
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 22.77,
+   "orig_lang": "en",
+   "orig_text": "Yes, we married two years ago and have a daughter. I want to live with them in Sweden.",
+   "answer_start": 34.92,
+   "answer_lang": "sv",
+   "answer_text": "Ja, vi gifte oss för två år sedan och har en dotter tillsammans. Jag vill bo med dem i Sverige.",
+   "end": 43.01
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 44.51,
+   "orig_lang": "sv",
+   "orig_text": "För anknytning krävs normalt att anknytningspersonen kan försörja er båda och har en bostad av tillräcklig storlek och standard.",
+   "answer_start": 60.48,
+   "answer_lang": "en",
+   "answer_text": "Family reunification usually requires the relative in Sweden to support both of you and have housing of sufficient size and standard.",
+   "end": 69.05
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 70.55,
+   "orig_lang": "en",
+   "orig_text": "My husband works full-time as an assistant nurse and rents a two-room flat. Is that enough?",
+   "answer_start": 83.96,
+   "answer_lang": "sv",
+   "answer_text": "Min man arbetar heltid som undersköterska och hyr en tvårumslägenhet. Räcker det?",
+   "end": 91.66
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 93.16,
+   "orig_lang": "sv",
+   "orig_text": "Lönen ska räcka till hyran plus ett normalbelopp för er båda. Vi kontrollerar anställningsbevis, lönespecifikationer och hyreskontrakt.",
+   "answer_start": 114.13,
+   "answer_lang": "en",
+   "answer_text": "The wage must cover rent plus basic living costs for both of you. We check employment certificates, payslips and the rental contract.",
+   "end": 124.18
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 125.68,
+   "orig_lang": "en",
+   "orig_text": "Must I wait outside Sweden for the decision? I'm visiting here now.",
+   "answer_start": 136.8,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag vänta på beslutet utanför Sverige? Jag är här på besök just nu.",
+   "end": 143.74
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 145.24,
+   "orig_lang": "sv",
+   "orig_text": "Huvudregeln är att ansökan ska göras och beviljas före inresan. Undantag finns, till exempel om ni har barn i Sverige.",
+   "answer_start": 164.86,
+   "answer_lang": "en",
+   "answer_text": "The main rule is that the application should be submitted and approved before entry. Exceptions exist, such as having a child in Sweden.",
+   "end": 174.51
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 176.01,
+   "orig_lang": "en",
+   "orig_text": "My daughter lives with her father in Sweden and attends nursery. Can I apply here?",
+   "answer_start": 188.02,
+   "answer_lang": "sv",
+   "answer_text": "Vår dotter bor hos sin pappa i Sverige och går i förskola. Kan jag ansöka härifrån?",
+   "end": 195.63
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 197.13,
+   "orig_lang": "sv",
+   "orig_text": "Det kan finnas skäl att göra undantag eftersom det skulle vara orimligt att skilja er åt. Migrationsverket prövar det individuellt.",
+   "answer_start": 216.43,
+   "answer_lang": "en",
+   "answer_text": "There may be grounds for exception because separating you would be unreasonable. The Migration Agency examines case by case.",
+   "end": 225.14
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 226.64,
+   "orig_lang": "en",
+   "orig_text": "If approved, how long is the permit valid?",
+   "answer_start": 233.83,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge gäller tillståndet om jag får det?",
+   "end": 237.67
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 239.17,
+   "orig_lang": "sv",
+   "orig_text": "Första tillståndet ges normalt för två år. Sedan kan du ansöka om förlängning och senare permanent tillstånd.",
+   "answer_start": 257.16,
+   "answer_lang": "en",
+   "answer_text": "The first permit is usually two years. Then you can apply for extension, and later a permanent permit.",
+   "end": 265.01
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 266.51,
+   "orig_lang": "en",
+   "orig_text": "During this time can I work and learn Swedish?",
+   "answer_start": 273.37,
+   "answer_lang": "sv",
+   "answer_text": "Får jag arbeta och studera svenska under tiden?",
+   "end": 277.65
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 279.15,
+   "orig_lang": "sv",
+   "orig_text": "Ja, du får arbeta utan särskilt tillstånd och har rätt till SFI i kommunen där du bor.",
+   "answer_start": 291.93,
+   "answer_lang": "en",
+   "answer_text": "Yes, you can work without a special permit and are entitled to SFI in your municipality of residence.",
+   "end": 299.08
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 300.58,
+   "orig_lang": "en",
+   "orig_text": "What happens if the relationship breaks down before I receive a permanent permit?",
+   "answer_start": 310.67,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om vårt förhållande tar slut innan jag får permanent tillstånd?",
+   "end": 316.41
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 317.91,
+   "orig_lang": "sv",
+   "orig_text": "Då kan förlängning nekas, men det finns undantag om du utsatts för våld eller har särskild anknytning till Sverige.",
+   "answer_start": 332.57,
+   "answer_lang": "en",
+   "answer_text": "Then extension may be refused, but exceptions exist if you suffered violence or have special ties to Sweden.",
+   "end": 339.94
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 341.44,
+   "orig_lang": "en",
+   "orig_text": "I understand. I'll attach the marriage certificate, daughter's birth certificate and husband's payslips.",
+   "answer_start": 355.88,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår. Jag bifogar vigselbevis, dotterns födelseattest och min mans lönespecifikationer.",
+   "end": 365.13
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 366.63,
+   "orig_lang": "sv",
+   "orig_text": "Bra. Handläggningstiden kan vara lång, så meddela oss om adress eller familjeförhållanden ändras.",
+   "answer_start": 382.47,
+   "answer_lang": "en",
+   "answer_text": "Good. Processing can take a long time, notify us of address or family changes.",
+   "end": 389.36
+  }
+ ],
+ "duration": 391.65
+}

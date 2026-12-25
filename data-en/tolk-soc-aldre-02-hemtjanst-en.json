@@ -1,0 +1,282 @@
+{
+ "title": "居家服务实施计划 (Hemtjänst – genomförandeplan)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Nu när biståndsbeslutet är klart ska vi göra en genomförandeplan. Du har beviljats hemtjänst 18 timmar i månaden.",
+   "en": "The assistance decision has come through, and now we'll draw up the implementation plan. You've been granted 18 hours of home care a month."
+  },
+  {
+   "speaker": "client",
+   "sv": "När börjar ni komma? Jag behöver hjälp med frukost eftersom händerna skakar på morgonen.",
+   "en": "When will you start coming? I need help preparing breakfast, because my hands shake in the mornings."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi börjar på måndag. Morgonbesöket är mellan klockan sju och nio: uppstigning, hygien, påklädning och frukost.",
+   "en": "We start on Monday. Morning visits are between seven and nine: getting up, hygiene, dressing and breakfast."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan det vara efter åtta? Jag sover dåligt och vill inte väckas för tidigt.",
+   "en": "Could it be after eight? I sleep badly and don't want to be woken too early."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi noterar önskemålet om tidigast åtta, men exakt tid kan variera beroende på körschema.",
+   "en": "We'll note your wish for eight at the earliest, but exact times may vary depending on route planning."
+  },
+  {
+   "speaker": "client",
+   "sv": "Medicinerna står i dosetten. Ska personalen ge dem eller påminna mig?",
+   "en": "My medicine is in a dosette box. Will the staff give it to me or remind me?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Sjuksköterskan har delegerat överlämnande av läkemedel. Personalen kontrollerar att du tar dem och signerar.",
+   "en": "The nurse has authorised staff to hand over the medicine. They'll check that you take it and sign the record."
+  },
+  {
+   "speaker": "client",
+   "sv": "På kvällen vill jag ha hjälp med middag och att låsa dörren. Jag glömmer ibland spisen.",
+   "en": "In the evenings I need help with dinner and locking the door. I sometimes forget to turn off the stove."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kvällsbesöket är klockan sjutton till nitton. Vi föreslår också en spisvakt för säkerheten.",
+   "en": "Evening visits are between five and seven. We also recommend installing a stove guard for safety."
+  },
+  {
+   "speaker": "client",
+   "sv": "Städning och tvätt då? Jag orkar inte bära tvättkorgen till källaren.",
+   "en": "And cleaning and laundry? I don't have the strength to carry the laundry basket to the basement."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Städning varannan vecka, tvätt en gång i veckan och inköp på torsdagar ingår i beslutet.",
+   "en": "The decision includes cleaning every two weeks, laundry once a week, and shopping on Thursdays."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag äter inte fläsk och vill ha ris till middagen ibland. Kan ni skriva det?",
+   "en": "I don't eat pork, and sometimes I'd like rice for dinner. Can that be written down?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Självklart, kostönskemål och allergier skrivs i planen. Din fasta omsorgskontakt heter Anna.",
+   "en": "Of course, dietary wishes and allergies go into the plan. Your fixed care contact is called Anna."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag är sjuk eller åker till dottern, hur avbokar jag besöken?",
+   "en": "If I'm ill or at my daughter's, how do I cancel a visit?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ring hemtjänstgruppen senast dagen före, annars debiteras besöket. Numret finns på kylskåpsmagneten.",
+   "en": "Call the home care team at least a day in advance, otherwise you'll be charged. The number is on the fridge magnet."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bra. Jag ger er en nyckel, men jag vill veta vilka som kommer in i mitt hem.",
+   "en": "Okay. I'll give you a key, but I want to know who comes into my home."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Nu när biståndsbeslutet är klart ska vi göra en genomförandeplan. Du har beviljats hemtjänst 18 timmar i månaden.",
+   "answer_start": 18.63,
+   "answer_lang": "en",
+   "answer_text": "The assistance decision has come through, and now we'll draw up the implementation plan. You've been granted 18 hours of home care a month.",
+   "end": 28.3
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 29.8,
+   "orig_lang": "en",
+   "orig_text": "When will you start coming? I need help preparing breakfast, because my hands shake in the mornings.",
+   "answer_start": 43.4,
+   "answer_lang": "sv",
+   "answer_text": "När börjar ni komma? Jag behöver hjälp med frukost eftersom händerna skakar på morgonen.",
+   "end": 51.08
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 52.58,
+   "orig_lang": "sv",
+   "orig_text": "Vi börjar på måndag. Morgonbesöket är mellan klockan sju och nio: uppstigning, hygien, påklädning och frukost.",
+   "answer_start": 71.93,
+   "answer_lang": "en",
+   "answer_text": "We start on Monday. Morning visits are between seven and nine: getting up, hygiene, dressing and breakfast.",
+   "end": 80.66
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 82.16,
+   "orig_lang": "en",
+   "orig_text": "Could it be after eight? I sleep badly and don't want to be woken too early.",
+   "answer_start": 93.52,
+   "answer_lang": "sv",
+   "answer_text": "Kan det vara efter åtta? Jag sover dåligt och vill inte väckas för tidigt.",
+   "end": 100.73
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 102.23,
+   "orig_lang": "sv",
+   "orig_text": "Vi noterar önskemålet om tidigast åtta, men exakt tid kan variera beroende på körschema.",
+   "answer_start": 116.13,
+   "answer_lang": "en",
+   "answer_text": "We'll note your wish for eight at the earliest, but exact times may vary depending on route planning.",
+   "end": 122.56
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 124.06,
+   "orig_lang": "en",
+   "orig_text": "My medicine is in a dosette box. Will the staff give it to me or remind me?",
+   "answer_start": 136.12,
+   "answer_lang": "sv",
+   "answer_text": "Medicinerna står i dosetten. Ska personalen ge dem eller påminna mig?",
+   "end": 143.38
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 144.88,
+   "orig_lang": "sv",
+   "orig_text": "Sjuksköterskan har delegerat överlämnande av läkemedel. Personalen kontrollerar att du tar dem och signerar.",
+   "answer_start": 162.19,
+   "answer_lang": "en",
+   "answer_text": "The nurse has authorised staff to hand over the medicine. They'll check that you take it and sign the record.",
+   "end": 169.68
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 171.18,
+   "orig_lang": "en",
+   "orig_text": "In the evenings I need help with dinner and locking the door. I sometimes forget to turn off the stove.",
+   "answer_start": 184.73,
+   "answer_lang": "sv",
+   "answer_text": "På kvällen vill jag ha hjälp med middag och att låsa dörren. Jag glömmer ibland spisen.",
+   "end": 192.25
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 193.75,
+   "orig_lang": "sv",
+   "orig_text": "Kvällsbesöket är klockan sjutton till nitton. Vi föreslår också en spisvakt för säkerheten.",
+   "answer_start": 209.55,
+   "answer_lang": "en",
+   "answer_text": "Evening visits are between five and seven. We also recommend installing a stove guard for safety.",
+   "end": 217.03
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 218.53,
+   "orig_lang": "en",
+   "orig_text": "And cleaning and laundry? I don't have the strength to carry the laundry basket to the basement.",
+   "answer_start": 231.06,
+   "answer_lang": "sv",
+   "answer_text": "Städning och tvätt då? Jag orkar inte bära tvättkorgen till källaren.",
+   "end": 237.81
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 239.31,
+   "orig_lang": "sv",
+   "orig_text": "Städning varannan vecka, tvätt en gång i veckan och inköp på torsdagar ingår i beslutet.",
+   "answer_start": 252.56,
+   "answer_lang": "en",
+   "answer_text": "The decision includes cleaning every two weeks, laundry once a week, and shopping on Thursdays.",
+   "end": 259.23
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 260.73,
+   "orig_lang": "en",
+   "orig_text": "I don't eat pork, and sometimes I'd like rice for dinner. Can that be written down?",
+   "answer_start": 272.88,
+   "answer_lang": "sv",
+   "answer_text": "Jag äter inte fläsk och vill ha ris till middagen ibland. Kan ni skriva det?",
+   "end": 279.67
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 281.17,
+   "orig_lang": "sv",
+   "orig_text": "Självklart, kostönskemål och allergier skrivs i planen. Din fasta omsorgskontakt heter Anna.",
+   "answer_start": 298.46,
+   "answer_lang": "en",
+   "answer_text": "Of course, dietary wishes and allergies go into the plan. Your fixed care contact is called Anna.",
+   "end": 306.22
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 307.72,
+   "orig_lang": "en",
+   "orig_text": "If I'm ill or at my daughter's, how do I cancel a visit?",
+   "answer_start": 316.17,
+   "answer_lang": "sv",
+   "answer_text": "Om jag är sjuk eller åker till dottern, hur avbokar jag besöken?",
+   "end": 321.65
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 323.15,
+   "orig_lang": "sv",
+   "orig_text": "Ring hemtjänstgruppen senast dagen före, annars debiteras besöket. Numret finns på kylskåpsmagneten.",
+   "answer_start": 340.82,
+   "answer_lang": "en",
+   "answer_text": "Call the home care team at least a day in advance, otherwise you'll be charged. The number is on the fridge magnet.",
+   "end": 348.71
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 350.21,
+   "orig_lang": "en",
+   "orig_text": "Okay. I'll give you a key, but I want to know who comes into my home.",
+   "answer_start": 361.19,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Jag ger er en nyckel, men jag vill veta vilka som kommer in i mitt hem.",
+   "end": 367.79
+  }
+ ],
+ "duration": 370.03
+}

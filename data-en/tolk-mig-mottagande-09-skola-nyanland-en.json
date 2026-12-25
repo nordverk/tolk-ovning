@@ -1,0 +1,282 @@
+{
+ "title": "新移民儿童入学 (Skola för nyanlända elever)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till skolan. Din dotter ska börja i förberedelseklass medan vi kartlägger hennes kunskaper.",
+   "en": "Welcome to the school. Your daughter will start in a preparatory class while we assess her knowledge."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hon gick i femte klass i hemlandet och är duktig i matematik. Ska hon gå om ett år?",
+   "en": "She was in year five in our home country and is good at maths. Will she have to repeat a year?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kartläggningen visar hennes kunskaper i olika ämnen. Målet är att hon så snart som möjligt går i vanlig klass.",
+   "en": "The assessment shows her knowledge in each subject. The goal is to move to an ordinary class as soon as possible."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur länge brukar elever gå i förberedelseklass?",
+   "en": "How long do students usually stay in a preparatory class?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Högst två år, men många går över tidigare i ämnen där de är starka, till exempel matematik och idrott.",
+   "en": "At most two years, but many move earlier in strong subjects such as maths and PE."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får hon undervisning på sitt modersmål också?",
+   "en": "Does she also receive mother-tongue teaching?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, hon har rätt till modersmålsundervisning och studiehandledning på modersmålet i olika ämnen.",
+   "en": "Yes, she's entitled to mother-tongue teaching and mother-tongue study guidance in subjects."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur går det med svenska språket? Hon kan bara några ord ännu.",
+   "en": "How about Swedish? She only knows a few words so far."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hon läser svenska som andraspråk med anpassad undervisning. Barn lär sig ofta snabbt genom kamrater och lek.",
+   "en": "She receives adapted teaching in Swedish as a second language. Children often learn quickly through peers and play."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad ska hon ha med sig till skolan? Kostar lunch och böcker något?",
+   "en": "What should she bring to school? Do lunch and books cost anything?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Skolan är avgiftsfri inklusive lunch och läromedel. Hon behöver inneskor och gymnastikkläder.",
+   "en": "School is free, including lunch and teaching materials. She needs indoor shoes and PE clothes."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur får vi föräldrar information om hur det går för henne?",
+   "en": "How do we parents learn how she's doing?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi har utvecklingssamtal varje termin med tolk. Läraren skickar också information via skolans app.",
+   "en": "We have development talks with an interpreter each term. The teacher also sends information through the school app."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hon är lite blyg men längtar efter kompisar. Finns det fritidsaktiviteter?",
+   "en": "She's a bit shy but eager for friends. Are there after-school activities?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Skolan har fritidshem efter lektionerna och kommunen erbjuder gratis idrott och musik för nyanlända barn.",
+   "en": "The school has after-school care, and the municipality offers free sports and music for newly arrived children."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, vi kommer på måndag morgon med hennes betyg från hemlandet översatta.",
+   "en": "Thank you, we'll come on Monday morning with her translated school reports from our home country."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till skolan. Din dotter ska börja i förberedelseklass medan vi kartlägger hennes kunskaper.",
+   "answer_start": 15.91,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the school. Your daughter will start in a preparatory class while we assess her knowledge.",
+   "end": 22.92
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 24.42,
+   "orig_lang": "en",
+   "orig_text": "She was in year five in our home country and is good at maths. Will she have to repeat a year?",
+   "answer_start": 37.93,
+   "answer_lang": "sv",
+   "answer_text": "Hon gick i femte klass i hemlandet och är duktig i matematik. Ska hon gå om ett år?",
+   "end": 46.12
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 47.62,
+   "orig_lang": "sv",
+   "orig_text": "Kartläggningen visar hennes kunskaper i olika ämnen. Målet är att hon så snart som möjligt går i vanlig klass.",
+   "answer_start": 65.18,
+   "answer_lang": "en",
+   "answer_text": "The assessment shows her knowledge in each subject. The goal is to move to an ordinary class as soon as possible.",
+   "end": 73.0
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 74.5,
+   "orig_lang": "en",
+   "orig_text": "How long do students usually stay in a preparatory class?",
+   "answer_start": 83.19,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge brukar elever gå i förberedelseklass?",
+   "end": 87.8
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 89.3,
+   "orig_lang": "sv",
+   "orig_text": "Högst två år, men många går över tidigare i ämnen där de är starka, till exempel matematik och idrott.",
+   "answer_start": 104.57,
+   "answer_lang": "en",
+   "answer_text": "At most two years, but many move earlier in strong subjects such as maths and PE.",
+   "end": 110.81
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 112.31,
+   "orig_lang": "en",
+   "orig_text": "Does she also receive mother-tongue teaching?",
+   "answer_start": 118.74,
+   "answer_lang": "sv",
+   "answer_text": "Får hon undervisning på sitt modersmål också?",
+   "end": 122.94
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 124.44,
+   "orig_lang": "sv",
+   "orig_text": "Ja, hon har rätt till modersmålsundervisning och studiehandledning på modersmålet i olika ämnen.",
+   "answer_start": 138.78,
+   "answer_lang": "en",
+   "answer_text": "Yes, she's entitled to mother-tongue teaching and mother-tongue study guidance in subjects.",
+   "end": 145.04
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 146.54,
+   "orig_lang": "en",
+   "orig_text": "How about Swedish? She only knows a few words so far.",
+   "answer_start": 157.1,
+   "answer_lang": "sv",
+   "answer_text": "Hur går det med svenska språket? Hon kan bara några ord ännu.",
+   "end": 163.35
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 164.85,
+   "orig_lang": "sv",
+   "orig_text": "Hon läser svenska som andraspråk med anpassad undervisning. Barn lär sig ofta snabbt genom kamrater och lek.",
+   "answer_start": 182.35,
+   "answer_lang": "en",
+   "answer_text": "She receives adapted teaching in Swedish as a second language. Children often learn quickly through peers and play.",
+   "end": 190.68
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 192.18,
+   "orig_lang": "en",
+   "orig_text": "What should she bring to school? Do lunch and books cost anything?",
+   "answer_start": 202.22,
+   "answer_lang": "sv",
+   "answer_text": "Vad ska hon ha med sig till skolan? Kostar lunch och böcker något?",
+   "end": 208.62
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 210.12,
+   "orig_lang": "sv",
+   "orig_text": "Skolan är avgiftsfri inklusive lunch och läromedel. Hon behöver inneskor och gymnastikkläder.",
+   "answer_start": 227.07,
+   "answer_lang": "en",
+   "answer_text": "School is free, including lunch and teaching materials. She needs indoor shoes and PE clothes.",
+   "end": 234.68
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 236.18,
+   "orig_lang": "en",
+   "orig_text": "How do we parents learn how she's doing?",
+   "answer_start": 242.73,
+   "answer_lang": "sv",
+   "answer_text": "Hur får vi föräldrar information om hur det går för henne?",
+   "end": 247.27
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 248.77,
+   "orig_lang": "sv",
+   "orig_text": "Vi har utvecklingssamtal varje termin med tolk. Läraren skickar också information via skolans app.",
+   "answer_start": 265.4,
+   "answer_lang": "en",
+   "answer_text": "We have development talks with an interpreter each term. The teacher also sends information through the school app.",
+   "end": 273.12
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 274.62,
+   "orig_lang": "en",
+   "orig_text": "She's a bit shy but eager for friends. Are there after-school activities?",
+   "answer_start": 285.74,
+   "answer_lang": "sv",
+   "answer_text": "Hon är lite blyg men längtar efter kompisar. Finns det fritidsaktiviteter?",
+   "end": 293.16
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 294.66,
+   "orig_lang": "sv",
+   "orig_text": "Skolan har fritidshem efter lektionerna och kommunen erbjuder gratis idrott och musik för nyanlända barn.",
+   "answer_start": 309.18,
+   "answer_lang": "en",
+   "answer_text": "The school has after-school care, and the municipality offers free sports and music for newly arrived children.",
+   "end": 316.52
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 318.02,
+   "orig_lang": "en",
+   "orig_text": "Thank you, we'll come on Monday morning with her translated school reports from our home country.",
+   "answer_start": 329.38,
+   "answer_lang": "sv",
+   "answer_text": "Tack, vi kommer på måndag morgon med hennes betyg från hemlandet översatta.",
+   "end": 335.12
+  }
+ ],
+ "duration": 337.37
+}

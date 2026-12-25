@@ -1,0 +1,299 @@
+{
+ "title": "居留许可延期 (Förlängning av uppehållstillstånd)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Ditt uppehållstillstånd går ut om två månader. Du ska ansöka om förlängning innan det löper ut.",
+   "en": "Your residence permit expires in two months. You should apply for extension before it expires."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag ansöker för sent, efter att tillståndet gått ut?",
+   "en": "What happens if I apply too late and the permit has expired?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då kan du förlora rätten att arbeta under väntetiden och i värsta fall behöva lämna Sverige. Ansök därför i god tid.",
+   "en": "Then you may lose the right to work while waiting, and in the worst case must leave Sweden. So apply early."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har tillstånd på grund av anknytning till min fru. Vad ska vi visa vid förlängningen?",
+   "en": "I received my permit based on my relationship with my wife. What must we show for extension?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Att ni fortfarande bor tillsammans, att försörjningskravet är uppfyllt och att förhållandet är seriöst och består.",
+   "en": "That you still live together, meet maintenance requirements, and the relationship is serious and ongoing."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi har fått ett barn och flyttat till större lägenhet. Ska jag anmäla det?",
+   "en": "We've had a child and moved to a larger flat. Must that be declared?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, bifoga barnets födelseattest och det nya hyreskontraktet. Ändringar i familjen är viktiga för prövningen.",
+   "en": "Yes, attach the child's birth certificate and new rental contract. Family changes are important for assessment."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag resa utomlands medan förlängningen handläggs?",
+   "en": "Can I travel abroad while extension is being processed?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Om du ansökt i tid får du arbeta vidare, men resor kan bli problematiska utan giltigt UT-kort. Du kan behöva visum för återresa.",
+   "en": "If you applied in time you can keep working, but travelling without a valid UT card can be problematic. Returning may require a visa."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång tid tar handläggningen den här gången?",
+   "en": "How long does processing take this time?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det varierar från några månader till över ett år. Du får ett kvitto på ansökan som du kan visa arbetsgivaren.",
+   "en": "From a few months to over a year. You'll receive an application receipt to show your employer."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag ansöka om permanent tillstånd i stället för förlängning nu?",
+   "en": "Can I apply for a permanent permit now instead of extension?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Efter tre års tillstånd med anknytning kan permanent tillstånd prövas om du kan försörja dig och levt skötsamt. Vi kan pröva båda alternativen.",
+   "en": "After three years of family reunification permits, if you can support yourself and have behaved well, a permanent permit can be examined. We can examine both options."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag arbetar deltid och studerar SFI på kvällarna. Räcker inkomsten för permanent?",
+   "en": "I work part-time and study SFI in the evenings. Is my income enough for a permanent permit?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Inkomsten ska täcka hyra och normalbelopp för dig. Vi räknar på din faktiska lön, inte på bidrag.",
+   "en": "Income must cover your rent and basic living costs. We calculate based on actual wages, not benefits."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag ansöker elektroniskt i kväll och bifogar lönespecifikationer för de senaste tre månaderna.",
+   "en": "I'll apply online tonight and attach the last three months' payslips."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Glöm inte att boka tid för foto och fingeravtryck till det nya UT-kortet när du får kallelsen.",
+   "en": "Don't forget to book photography and fingerprints for a new UT card when summoned."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ditt uppehållstillstånd går ut om två månader. Du ska ansöka om förlängning innan det löper ut.",
+   "answer_start": 15.96,
+   "answer_lang": "en",
+   "answer_text": "Your residence permit expires in two months. You should apply for extension before it expires.",
+   "end": 23.06
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 24.56,
+   "orig_lang": "en",
+   "orig_text": "What happens if I apply too late and the permit has expired?",
+   "answer_start": 32.87,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag ansöker för sent, efter att tillståndet gått ut?",
+   "end": 38.67
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 40.17,
+   "orig_lang": "sv",
+   "orig_text": "Då kan du förlora rätten att arbeta under väntetiden och i värsta fall behöva lämna Sverige. Ansök därför i god tid.",
+   "answer_start": 58.34,
+   "answer_lang": "en",
+   "answer_text": "Then you may lose the right to work while waiting, and in the worst case must leave Sweden. So apply early.",
+   "end": 66.42
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 67.92,
+   "orig_lang": "en",
+   "orig_text": "I received my permit based on my relationship with my wife. What must we show for extension?",
+   "answer_start": 81.62,
+   "answer_lang": "sv",
+   "answer_text": "Jag har tillstånd på grund av anknytning till min fru. Vad ska vi visa vid förlängningen?",
+   "end": 89.16
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 90.66,
+   "orig_lang": "sv",
+   "orig_text": "Att ni fortfarande bor tillsammans, att försörjningskravet är uppfyllt och att förhållandet är seriöst och består.",
+   "answer_start": 105.18,
+   "answer_lang": "en",
+   "answer_text": "That you still live together, meet maintenance requirements, and the relationship is serious and ongoing.",
+   "end": 112.02
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 113.52,
+   "orig_lang": "en",
+   "orig_text": "We've had a child and moved to a larger flat. Must that be declared?",
+   "answer_start": 124.45,
+   "answer_lang": "sv",
+   "answer_text": "Vi har fått ett barn och flyttat till större lägenhet. Ska jag anmäla det?",
+   "end": 131.4
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 132.9,
+   "orig_lang": "sv",
+   "orig_text": "Ja, bifoga barnets födelseattest och det nya hyreskontraktet. Ändringar i familjen är viktiga för prövningen.",
+   "answer_start": 151.26,
+   "answer_lang": "en",
+   "answer_text": "Yes, attach the child's birth certificate and new rental contract. Family changes are important for assessment.",
+   "end": 159.87
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 161.37,
+   "orig_lang": "en",
+   "orig_text": "Can I travel abroad while extension is being processed?",
+   "answer_start": 169.31,
+   "answer_lang": "sv",
+   "answer_text": "Får jag resa utomlands medan förlängningen handläggs?",
+   "end": 174.06
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 175.56,
+   "orig_lang": "sv",
+   "orig_text": "Om du ansökt i tid får du arbeta vidare, men resor kan bli problematiska utan giltigt UT-kort. Du kan behöva visum för återresa.",
+   "answer_start": 196.13,
+   "answer_lang": "en",
+   "answer_text": "If you applied in time you can keep working, but travelling without a valid UT card can be problematic. Returning may require a visa.",
+   "end": 205.75
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 207.25,
+   "orig_lang": "en",
+   "orig_text": "How long does processing take this time?",
+   "answer_start": 213.8,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid tar handläggningen den här gången?",
+   "end": 218.0
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 219.5,
+   "orig_lang": "sv",
+   "orig_text": "Det varierar från några månader till över ett år. Du får ett kvitto på ansökan som du kan visa arbetsgivaren.",
+   "answer_start": 237.07,
+   "answer_lang": "en",
+   "answer_text": "From a few months to over a year. You'll receive an application receipt to show your employer.",
+   "end": 243.91
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 245.41,
+   "orig_lang": "en",
+   "orig_text": "Can I apply for a permanent permit now instead of extension?",
+   "answer_start": 253.68,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag ansöka om permanent tillstånd i stället för förlängning nu?",
+   "end": 258.96
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 260.46,
+   "orig_lang": "sv",
+   "orig_text": "Efter tre års tillstånd med anknytning kan permanent tillstånd prövas om du kan försörja dig och levt skötsamt. Vi kan pröva båda alternativen.",
+   "answer_start": 281.68,
+   "answer_lang": "en",
+   "answer_text": "After three years of family reunification permits, if you can support yourself and have behaved well, a permanent permit can be examined. We can examine both options.",
+   "end": 293.34
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 294.84,
+   "orig_lang": "en",
+   "orig_text": "I work part-time and study SFI in the evenings. Is my income enough for a permanent permit?",
+   "answer_start": 308.68,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetar deltid och studerar SFI på kvällarna. Räcker inkomsten för permanent?",
+   "end": 317.1
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 318.6,
+   "orig_lang": "sv",
+   "orig_text": "Inkomsten ska täcka hyra och normalbelopp för dig. Vi räknar på din faktiska lön, inte på bidrag.",
+   "answer_start": 334.87,
+   "answer_lang": "en",
+   "answer_text": "Income must cover your rent and basic living costs. We calculate based on actual wages, not benefits.",
+   "end": 343.24
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 344.74,
+   "orig_lang": "en",
+   "orig_text": "I'll apply online tonight and attach the last three months' payslips.",
+   "answer_start": 353.85,
+   "answer_lang": "sv",
+   "answer_text": "Jag ansöker elektroniskt i kväll och bifogar lönespecifikationer för de senaste tre månaderna.",
+   "end": 361.2
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 362.7,
+   "orig_lang": "sv",
+   "orig_text": "Glöm inte att boka tid för foto och fingeravtryck till det nya UT-kortet när du får kallelsen.",
+   "answer_start": 375.34,
+   "answer_lang": "en",
+   "answer_text": "Don't forget to book photography and fingerprints for a new UT card when summoned.",
+   "end": 381.15
+  }
+ ],
+ "duration": 383.43
+}

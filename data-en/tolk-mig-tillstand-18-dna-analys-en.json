@@ -1,0 +1,282 @@
+{
+ "title": "DNA 分析 (DNA-analys i anknytningsärende)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Ni ansöker om tillstånd för ditt barn, men födelseattest saknas. Därför erbjuds ni DNA-analys.",
+   "en": "You applied for a permit for your child, but birth certificates are missing. Therefore DNA analysis is offered to you."
+  },
+  {
+   "speaker": "client",
+   "sv": "Är DNA-testet obligatoriskt? Jag är säker på att han är min son.",
+   "en": "Is DNA testing mandatory? I'm certain he's my son."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är frivilligt, men utan handlingar eller DNA kan släktskapet vara svårt att styrka och ansökan kan avslås.",
+   "en": "It's voluntary, but without documents or DNA, kinship is hard to prove and the application may be refused."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur går provtagningen till och gör det ont för barnet?",
+   "en": "How is sampling done, and will it hurt the child?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ett prov tas med bomullspinne på insidan av kinden, både på dig i Sverige och på barnet hos ambassaden. Det är smärtfritt.",
+   "en": "Samples are taken with cotton swabs inside the cheek, you in Sweden and the child at the embassy. It's painless."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vem betalar för analysen?",
+   "en": "Who pays for the analysis?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Migrationsverket betalar DNA-analysen när den erbjuds i anknytningsärenden. Ni betalar resan till provtagningen själva.",
+   "en": "In family reunification cases where DNA analysis is offered, the Migration Agency pays. You pay your own travel to sampling."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur säkert är resultatet och hur lång tid tar det?",
+   "en": "How accurate are results, and how long does it take?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Analysen visar med mycket hög sannolikhet om släktskap föreligger. Svaret kommer oftast inom några veckor.",
+   "en": "Analysis shows with very high probability whether kinship exists. Replies usually come within a few weeks."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om DNA visar att jag inte är biologisk förälder, men jag har uppfostrat honom?",
+   "en": "What if DNA shows I'm not the biological parent, but I raised him?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då prövas om det finns annan anknytning, till exempel att barnet ingår i hushållsgemenskap. Det är en svårare bedömning.",
+   "en": "Then whether other ties exist is examined, such as the child belonging to the family community. That's harder to assess."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan DNA användas också för syskon eller föräldrar till vuxna?",
+   "en": "Can DNA also be used for siblings or adult parents?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, men för andra släktingar än barn krävs särskilda beroendeförhållanden för tillstånd, oavsett DNA-resultat.",
+   "en": "Yes, but relatives other than children need special dependency relationships for permits regardless of DNA results."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi går med på provtagningen. Var och när ska jag lämna mitt prov?",
+   "en": "We consent to sampling. Where and when do I leave my sample?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du får kallelse till en vårdcentral här i Sverige och barnet kallas till ambassaden. Ta med legitimation för er båda.",
+   "en": "You'll receive a summons to a health centre in Sweden, and the child is summoned to the embassy. Bring ID documents for both."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag hoppas testet hjälper min son att komma hit snart.",
+   "en": "Thank you. I hope the test helps my son come here soon."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ni ansöker om tillstånd för ditt barn, men födelseattest saknas. Därför erbjuds ni DNA-analys.",
+   "answer_start": 17.36,
+   "answer_lang": "en",
+   "answer_text": "You applied for a permit for your child, but birth certificates are missing. Therefore DNA analysis is offered to you.",
+   "end": 25.81
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 27.31,
+   "orig_lang": "en",
+   "orig_text": "Is DNA testing mandatory? I'm certain he's my son.",
+   "answer_start": 37.35,
+   "answer_lang": "sv",
+   "answer_text": "Är DNA-testet obligatoriskt? Jag är säker på att han är min son.",
+   "end": 44.66
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 46.16,
+   "orig_lang": "sv",
+   "orig_text": "Det är frivilligt, men utan handlingar eller DNA kan släktskapet vara svårt att styrka och ansökan kan avslås.",
+   "answer_start": 61.9,
+   "answer_lang": "en",
+   "answer_text": "It's voluntary, but without documents or DNA, kinship is hard to prove and the application may be refused.",
+   "end": 69.65
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 71.15,
+   "orig_lang": "en",
+   "orig_text": "How is sampling done, and will it hurt the child?",
+   "answer_start": 78.85,
+   "answer_lang": "sv",
+   "answer_text": "Hur går provtagningen till och gör det ont för barnet?",
+   "end": 83.42
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 84.92,
+   "orig_lang": "sv",
+   "orig_text": "Ett prov tas med bomullspinne på insidan av kinden, både på dig i Sverige och på barnet hos ambassaden. Det är smärtfritt.",
+   "answer_start": 103.24,
+   "answer_lang": "en",
+   "answer_text": "Samples are taken with cotton swabs inside the cheek, you in Sweden and the child at the embassy. It's painless.",
+   "end": 111.61
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 113.11,
+   "orig_lang": "en",
+   "orig_text": "Who pays for the analysis?",
+   "answer_start": 119.03,
+   "answer_lang": "sv",
+   "answer_text": "Vem betalar för analysen?",
+   "end": 122.55
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 124.05,
+   "orig_lang": "sv",
+   "orig_text": "Migrationsverket betalar DNA-analysen när den erbjuds i anknytningsärenden. Ni betalar resan till provtagningen själva.",
+   "answer_start": 143.57,
+   "answer_lang": "en",
+   "answer_text": "In family reunification cases where DNA analysis is offered, the Migration Agency pays. You pay your own travel to sampling.",
+   "end": 153.39
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 154.89,
+   "orig_lang": "en",
+   "orig_text": "How accurate are results, and how long does it take?",
+   "answer_start": 162.5,
+   "answer_lang": "sv",
+   "answer_text": "Hur säkert är resultatet och hur lång tid tar det?",
+   "end": 167.02
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 168.52,
+   "orig_lang": "sv",
+   "orig_text": "Analysen visar med mycket hög sannolikhet om släktskap föreligger. Svaret kommer oftast inom några veckor.",
+   "answer_start": 186.26,
+   "answer_lang": "en",
+   "answer_text": "Analysis shows with very high probability whether kinship exists. Replies usually come within a few weeks.",
+   "end": 194.57
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 196.07,
+   "orig_lang": "en",
+   "orig_text": "What if DNA shows I'm not the biological parent, but I raised him?",
+   "answer_start": 206.11,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om DNA visar att jag inte är biologisk förälder, men jag har uppfostrat honom?",
+   "end": 212.87
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 214.37,
+   "orig_lang": "sv",
+   "orig_text": "Då prövas om det finns annan anknytning, till exempel att barnet ingår i hushållsgemenskap. Det är en svårare bedömning.",
+   "answer_start": 232.72,
+   "answer_lang": "en",
+   "answer_text": "Then whether other ties exist is examined, such as the child belonging to the family community. That's harder to assess.",
+   "end": 241.36
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 242.86,
+   "orig_lang": "en",
+   "orig_text": "Can DNA also be used for siblings or adult parents?",
+   "answer_start": 251.64,
+   "answer_lang": "sv",
+   "answer_text": "Kan DNA användas också för syskon eller föräldrar till vuxna?",
+   "end": 257.19
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 258.69,
+   "orig_lang": "sv",
+   "orig_text": "Ja, men för andra släktingar än barn krävs särskilda beroendeförhållanden för tillstånd, oavsett DNA-resultat.",
+   "answer_start": 275.31,
+   "answer_lang": "en",
+   "answer_text": "Yes, but relatives other than children need special dependency relationships for permits regardless of DNA results.",
+   "end": 283.54
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 285.04,
+   "orig_lang": "en",
+   "orig_text": "We consent to sampling. Where and when do I leave my sample?",
+   "answer_start": 295.55,
+   "answer_lang": "sv",
+   "answer_text": "Vi går med på provtagningen. Var och när ska jag lämna mitt prov?",
+   "end": 301.94
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 303.44,
+   "orig_lang": "sv",
+   "orig_text": "Du får kallelse till en vårdcentral här i Sverige och barnet kallas till ambassaden. Ta med legitimation för er båda.",
+   "answer_start": 321.0,
+   "answer_lang": "en",
+   "answer_text": "You'll receive a summons to a health centre in Sweden, and the child is summoned to the embassy. Bring ID documents for both.",
+   "end": 329.83
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 331.33,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I hope the test helps my son come here soon.",
+   "answer_start": 341.09,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag hoppas testet hjälper min son att komma hit snart.",
+   "end": 347.03
+  }
+ ],
+ "duration": 349.26
+}

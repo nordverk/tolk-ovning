@@ -1,0 +1,282 @@
+{
+ "title": "安全报警器安装 (Trygghetslarm)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "I dag installerar vi trygghetslarmet. Du bär larmknappen runt halsen eller handleden dygnet runt.",
+   "en": "Today we're installing the personal alarm. You wear the alarm button around your neck or wrist at all times."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer när jag trycker? Jag hör dåligt och är rädd att inte förstå svaren.",
+   "en": "What happens when I press it? My hearing is poor, I'm afraid I won't understand the reply."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Larmet går till larmcentralen som pratar genom högtalaren. Om du inte svarar skickas hemtjänstpersonal hem.",
+   "en": "The alarm goes to the alarm centre, which speaks to you through a loudspeaker. If you don't answer, home care staff are sent to your home."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag föll förra månaden och låg länge. Mobiltelefonen låg i köket.",
+   "en": "I fell last month and lay there a long time. My phone was in the kitchen."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Därför är knappen viktig även i duschen, den är vattentät. Vi testar larmet tillsammans nu.",
+   "en": "That's why the button is important in the shower too, it's waterproof. We'll test it together now."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kostar det extra om jag larmar av misstag? Jag vill inte besvära i onödan.",
+   "en": "If I set it off by mistake, is there an extra charge? I don't want to cause trouble for no reason."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, hellre ett larm för mycket än ett för lite. Avgiften är 250 kronor i månaden och ingår i högkostnadsskyddet.",
+   "en": "No, better once too often than once too few. The fee is 250 kronor a month, included in the fee cap protection."
+  },
+  {
+   "speaker": "client",
+   "sv": "Personalen behöver nyckel. Jag är orolig för inbrott om nyckeln försvinner.",
+   "en": "The staff need a key. I worry that a lost key could lead to burglary."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi använder digitalt lås med personlig kod och logg. Ingen fysisk nyckel förvaras hos oss.",
+   "en": "We use a digital lock with a personal code and logging. We don't keep physical keys."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan larmet kopplas till rökdetektor och falldetektor? Jag glömmer ibland spisen.",
+   "en": "Can the alarm be connected to a smoke detector and fall detector? I sometimes forget the stove."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, vi kan lägga till brandlarm och spisvakt. Falldetektor kräver särskild bedömning.",
+   "en": "Yes, we can add fire alarm and stove guard. A fall detector requires a specific assessment."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min dotter vill bli kontaktperson. Ringer ni henne också?",
+   "en": "My daughter wants to be a contact person. Will you call her too?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi ringer först dig, sedan personal vid behov, och dottern enligt överenskommelsen i journalen.",
+   "en": "We call you first, send staff if needed, and notify your daughter as agreed in the record."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur vet jag att batteriet fungerar? Jag ser dåligt på små lampor.",
+   "en": "How do I know the battery is all right? I can't see small lights."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Larmcentralen får automatisk signal om batteriet är lågt. Vi byter det vid hembesök.",
+   "en": "When the battery is low, the alarm centre receives a signal automatically. We replace it during home visits."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bra. Nu vågar jag bo kvar hemma lite längre. Tack för att ni förklarade långsamt.",
+   "en": "Okay. Now I dare to stay at home a while longer. Thank you for explaining slowly."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I dag installerar vi trygghetslarmet. Du bär larmknappen runt halsen eller handleden dygnet runt.",
+   "answer_start": 15.87,
+   "answer_lang": "en",
+   "answer_text": "Today we're installing the personal alarm. You wear the alarm button around your neck or wrist at all times.",
+   "end": 23.47
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 24.97,
+   "orig_lang": "en",
+   "orig_text": "What happens when I press it? My hearing is poor, I'm afraid I won't understand the reply.",
+   "answer_start": 38.2,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer när jag trycker? Jag hör dåligt och är rädd att inte förstå svaren.",
+   "end": 45.24
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 46.74,
+   "orig_lang": "sv",
+   "orig_text": "Larmet går till larmcentralen som pratar genom högtalaren. Om du inte svarar skickas hemtjänstpersonal hem.",
+   "answer_start": 64.11,
+   "answer_lang": "en",
+   "answer_text": "The alarm goes to the alarm centre, which speaks to you through a loudspeaker. If you don't answer, home care staff are sent to your home.",
+   "end": 73.2
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 74.7,
+   "orig_lang": "en",
+   "orig_text": "I fell last month and lay there a long time. My phone was in the kitchen.",
+   "answer_start": 85.96,
+   "answer_lang": "sv",
+   "answer_text": "Jag föll förra månaden och låg länge. Mobiltelefonen låg i köket.",
+   "end": 93.36
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 94.86,
+   "orig_lang": "sv",
+   "orig_text": "Därför är knappen viktig även i duschen, den är vattentät. Vi testar larmet tillsammans nu.",
+   "answer_start": 110.96,
+   "answer_lang": "en",
+   "answer_text": "That's why the button is important in the shower too, it's waterproof. We'll test it together now.",
+   "end": 118.26
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 119.76,
+   "orig_lang": "en",
+   "orig_text": "If I set it off by mistake, is there an extra charge? I don't want to cause trouble for no reason.",
+   "answer_start": 134.06,
+   "answer_lang": "sv",
+   "answer_text": "Kostar det extra om jag larmar av misstag? Jag vill inte besvära i onödan.",
+   "end": 141.37
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 142.87,
+   "orig_lang": "sv",
+   "orig_text": "Nej, hellre ett larm för mycket än ett för lite. Avgiften är 250 kronor i månaden och ingår i högkostnadsskyddet.",
+   "answer_start": 162.77,
+   "answer_lang": "en",
+   "answer_text": "No, better once too often than once too few. The fee is 250 kronor a month, included in the fee cap protection.",
+   "end": 172.68
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 174.18,
+   "orig_lang": "en",
+   "orig_text": "The staff need a key. I worry that a lost key could lead to burglary.",
+   "answer_start": 184.93,
+   "answer_lang": "sv",
+   "answer_text": "Personalen behöver nyckel. Jag är orolig för inbrott om nyckeln försvinner.",
+   "end": 192.27
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 193.77,
+   "orig_lang": "sv",
+   "orig_text": "Vi använder digitalt lås med personlig kod och logg. Ingen fysisk nyckel förvaras hos oss.",
+   "answer_start": 209.48,
+   "answer_lang": "en",
+   "answer_text": "We use a digital lock with a personal code and logging. We don't keep physical keys.",
+   "end": 216.22
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 217.72,
+   "orig_lang": "en",
+   "orig_text": "Can the alarm be connected to a smoke detector and fall detector? I sometimes forget the stove.",
+   "answer_start": 230.95,
+   "answer_lang": "sv",
+   "answer_text": "Kan larmet kopplas till rökdetektor och falldetektor? Jag glömmer ibland spisen.",
+   "end": 239.07
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 240.57,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vi kan lägga till brandlarm och spisvakt. Falldetektor kräver särskild bedömning.",
+   "answer_start": 255.32,
+   "answer_lang": "en",
+   "answer_text": "Yes, we can add fire alarm and stove guard. A fall detector requires a specific assessment.",
+   "end": 262.88
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 264.38,
+   "orig_lang": "en",
+   "orig_text": "My daughter wants to be a contact person. Will you call her too?",
+   "answer_start": 274.89,
+   "answer_lang": "sv",
+   "answer_text": "Min dotter vill bli kontaktperson. Ringer ni henne också?",
+   "end": 280.89
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 282.39,
+   "orig_lang": "sv",
+   "orig_text": "Vi ringer först dig, sedan personal vid behov, och dottern enligt överenskommelsen i journalen.",
+   "answer_start": 295.56,
+   "answer_lang": "en",
+   "answer_text": "We call you first, send staff if needed, and notify your daughter as agreed in the record.",
+   "end": 301.73
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 303.23,
+   "orig_lang": "en",
+   "orig_text": "How do I know the battery is all right? I can't see small lights.",
+   "answer_start": 314.35,
+   "answer_lang": "sv",
+   "answer_text": "Hur vet jag att batteriet fungerar? Jag ser dåligt på små lampor.",
+   "end": 321.08
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 322.58,
+   "orig_lang": "sv",
+   "orig_text": "Larmcentralen får automatisk signal om batteriet är lågt. Vi byter det vid hembesök.",
+   "answer_start": 338.07,
+   "answer_lang": "en",
+   "answer_text": "When the battery is low, the alarm centre receives a signal automatically. We replace it during home visits.",
+   "end": 346.23
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 347.73,
+   "orig_lang": "en",
+   "orig_text": "Okay. Now I dare to stay at home a while longer. Thank you for explaining slowly.",
+   "answer_start": 361.85,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Nu vågar jag bo kvar hemma lite längre. Tack för att ni förklarade långsamt.",
+   "end": 370.26
+  }
+ ],
+ "duration": 372.5
+}

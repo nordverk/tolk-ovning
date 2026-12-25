@@ -1,0 +1,299 @@
+{
+ "title": "工作许可 (Arbetstillstånd)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har fått ett anställningserbjudande som kock i Stockholm. Vi går igenom kraven för arbetstillstånd.",
+   "en": "You've received a job offer as a chef in Stockholm. We'll go through work permit requirements."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ja, restaurangen erbjuder heltid och tjugoåtta tusen kronor i månaden. Räcker lönen?",
+   "en": "Yes, the restaurant offers full-time work at twenty-eight thousand kronor a month. Is the wage enough?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Lönen ska vara minst åttio procent av medianlönen i Sverige och i nivå med kollektivavtal eller praxis i branschen.",
+   "en": "The wage must be at least eighty percent of the Swedish median wage and comparable to collective agreements or industry practice."
+  },
+  {
+   "speaker": "client",
+   "sv": "Arbetsgivaren har annonserat tjänsten i tio dagar. Varför krävs det?",
+   "en": "The employer advertised the position for ten days. Why is that required?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tjänsten ska ha utannonserats i Sverige och EU/EES så att personer här haft möjlighet att söka den.",
+   "en": "The position must be advertised in Sweden and the EU/EEA so people here have a chance to apply."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vilka försäkringar ska arbetsgivaren teckna för mig?",
+   "en": "What insurance must the employer take out for me?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Sjukförsäkring, trygghetsförsäkring vid arbetsskada, grupplivförsäkring och tjänstepensionsförsäkring, från första anställningsdagen.",
+   "en": "Health insurance, occupational injury insurance, group life insurance and occupational pension insurance, from the first day of employment."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur länge gäller arbetstillståndet och kan min familj följa med?",
+   "en": "How long is the work permit valid, and can family accompany me?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tillståndet ges för anställningstiden, högst två år i taget. Make och barn kan få tillstånd som medföljande familj.",
+   "en": "Permits are issued for the employment period, at most two years at a time. Spouses and children can receive accompanying family permits."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag vill byta arbetsgivare efter ett år?",
+   "en": "What happens if I want to change employer after a year?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Under de första två åren är tillståndet knutet till yrket och arbetsgivaren. Byte kräver ny ansökan om du byter yrke eller arbetsgivare tidigt.",
+   "en": "For the first two years the permit is tied to occupation and employer. Changing occupation or employer early requires a new application."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om restaurangen går i konkurs, måste jag lämna Sverige direkt?",
+   "en": "If the restaurant goes bankrupt, must I leave Sweden immediately?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du har tre månader på dig att hitta ett nytt arbete och ansöka om nytt tillstånd, om du anmäler dig till Migrationsverket.",
+   "en": "If you notify the Migration Agency, you have three months to find new work and apply for a new permit."
+  },
+  {
+   "speaker": "client",
+   "sv": "Efter fyra år kan jag få permanent tillstånd, har jag hört. Stämmer det?",
+   "en": "I've heard a permanent permit can be obtained after four years. Is that right?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Efter fyra års arbetstillstånd inom sju år kan du ansöka om permanent tillstånd, om försörjnings- och vandelsvillkoren är uppfyllda.",
+   "en": "After four years of work permits within seven years you can apply for a permanent permit, provided maintenance and conduct conditions are met."
+  },
+  {
+   "speaker": "client",
+   "sv": "Arbetsgivaren skickar ansökan elektroniskt. Jag bifogar passkopia och examensbevis från kockskolan.",
+   "en": "The employer submits the application online. I'll attach passport copies and my chef school diploma."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra. Börja inte arbeta förrän tillståndet är beviljat, annars riskerar både du och arbetsgivaren påföljder.",
+   "en": "Good. Don't start working before the permit is approved, otherwise both you and the employer risk penalties."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har fått ett anställningserbjudande som kock i Stockholm. Vi går igenom kraven för arbetstillstånd.",
+   "answer_start": 15.73,
+   "answer_lang": "en",
+   "answer_text": "You've received a job offer as a chef in Stockholm. We'll go through work permit requirements.",
+   "end": 22.52
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 24.02,
+   "orig_lang": "en",
+   "orig_text": "Yes, the restaurant offers full-time work at twenty-eight thousand kronor a month. Is the wage enough?",
+   "answer_start": 38.09,
+   "answer_lang": "sv",
+   "answer_text": "Ja, restaurangen erbjuder heltid och tjugoåtta tusen kronor i månaden. Räcker lönen?",
+   "end": 46.45
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 47.95,
+   "orig_lang": "sv",
+   "orig_text": "Lönen ska vara minst åttio procent av medianlönen i Sverige och i nivå med kollektivavtal eller praxis i branschen.",
+   "answer_start": 62.88,
+   "answer_lang": "en",
+   "answer_text": "The wage must be at least eighty percent of the Swedish median wage and comparable to collective agreements or industry practice.",
+   "end": 71.0
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 72.5,
+   "orig_lang": "en",
+   "orig_text": "The employer advertised the position for ten days. Why is that required?",
+   "answer_start": 84.42,
+   "answer_lang": "sv",
+   "answer_text": "Arbetsgivaren har annonserat tjänsten i tio dagar. Varför krävs det?",
+   "end": 91.84
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 93.34,
+   "orig_lang": "sv",
+   "orig_text": "Tjänsten ska ha utannonserats i Sverige och EU/EES så att personer här haft möjlighet att söka den.",
+   "answer_start": 108.52,
+   "answer_lang": "en",
+   "answer_text": "The position must be advertised in Sweden and the EU/EEA so people here have a chance to apply.",
+   "end": 115.33
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 116.83,
+   "orig_lang": "en",
+   "orig_text": "What insurance must the employer take out for me?",
+   "answer_start": 123.97,
+   "answer_lang": "sv",
+   "answer_text": "Vilka försäkringar ska arbetsgivaren teckna för mig?",
+   "end": 128.5
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 130.0,
+   "orig_lang": "sv",
+   "orig_text": "Sjukförsäkring, trygghetsförsäkring vid arbetsskada, grupplivförsäkring och tjänstepensionsförsäkring, från första anställningsdagen.",
+   "answer_start": 148.16,
+   "answer_lang": "en",
+   "answer_text": "Health insurance, occupational injury insurance, group life insurance and occupational pension insurance, from the first day of employment.",
+   "end": 157.64
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 159.14,
+   "orig_lang": "en",
+   "orig_text": "How long is the work permit valid, and can family accompany me?",
+   "answer_start": 168.34,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge gäller arbetstillståndet och kan min familj följa med?",
+   "end": 173.36
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 174.86,
+   "orig_lang": "sv",
+   "orig_text": "Tillståndet ges för anställningstiden, högst två år i taget. Make och barn kan få tillstånd som medföljande familj.",
+   "answer_start": 193.45,
+   "answer_lang": "en",
+   "answer_text": "Permits are issued for the employment period, at most two years at a time. Spouses and children can receive accompanying family permits.",
+   "end": 203.24
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 204.74,
+   "orig_lang": "en",
+   "orig_text": "What happens if I want to change employer after a year?",
+   "answer_start": 212.44,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag vill byta arbetsgivare efter ett år?",
+   "end": 217.19
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 218.69,
+   "orig_lang": "sv",
+   "orig_text": "Under de första två åren är tillståndet knutet till yrket och arbetsgivaren. Byte kräver ny ansökan om du byter yrke eller arbetsgivare tidigt.",
+   "answer_start": 240.31,
+   "answer_lang": "en",
+   "answer_text": "For the first two years the permit is tied to occupation and employer. Changing occupation or employer early requires a new application.",
+   "end": 250.03
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 251.53,
+   "orig_lang": "en",
+   "orig_text": "If the restaurant goes bankrupt, must I leave Sweden immediately?",
+   "answer_start": 260.64,
+   "answer_lang": "sv",
+   "answer_text": "Om restaurangen går i konkurs, måste jag lämna Sverige direkt?",
+   "end": 265.85
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 267.35,
+   "orig_lang": "sv",
+   "orig_text": "Du har tre månader på dig att hitta ett nytt arbete och ansöka om nytt tillstånd, om du anmäler dig till Migrationsverket.",
+   "answer_start": 282.81,
+   "answer_lang": "en",
+   "answer_text": "If you notify the Migration Agency, you have three months to find new work and apply for a new permit.",
+   "end": 289.67
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 291.17,
+   "orig_lang": "en",
+   "orig_text": "I've heard a permanent permit can be obtained after four years. Is that right?",
+   "answer_start": 302.57,
+   "answer_lang": "sv",
+   "answer_text": "Efter fyra år kan jag få permanent tillstånd, har jag hört. Stämmer det?",
+   "end": 309.41
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 310.91,
+   "orig_lang": "sv",
+   "orig_text": "Efter fyra års arbetstillstånd inom sju år kan du ansöka om permanent tillstånd, om försörjnings- och vandelsvillkoren är uppfyllda.",
+   "answer_start": 328.34,
+   "answer_lang": "en",
+   "answer_text": "After four years of work permits within seven years you can apply for a permanent permit, provided maintenance and conduct conditions are met.",
+   "end": 337.17
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 338.67,
+   "orig_lang": "en",
+   "orig_text": "The employer submits the application online. I'll attach passport copies and my chef school diploma.",
+   "answer_start": 352.83,
+   "answer_lang": "sv",
+   "answer_text": "Arbetsgivaren skickar ansökan elektroniskt. Jag bifogar passkopia och examensbevis från kockskolan.",
+   "end": 362.69
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 364.19,
+   "orig_lang": "sv",
+   "orig_text": "Bra. Börja inte arbeta förrän tillståndet är beviljat, annars riskerar både du och arbetsgivaren påföljder.",
+   "answer_start": 381.13,
+   "answer_lang": "en",
+   "answer_text": "Good. Don't start working before the permit is approved, otherwise both you and the employer risk penalties.",
+   "end": 388.91
+  }
+ ],
+ "duration": 391.18
+}

@@ -1,0 +1,282 @@
+{
+ "title": "年龄评估 (Åldersbedömning)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har uppgett att du är sjutton år, men Migrationsverket bedömer att din ålder är oklar. Därför erbjuds du medicinsk åldersbedömning.",
+   "en": "You state you're seventeen, but the Migration Agency considers your age unclear. You're therefore offered a medical age assessment."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har ingen födelseattest, den förstördes i kriget. Men jag vet att jag är född 2009.",
+   "en": "I don't have a birth certificate, it was destroyed in the war. But I know I was born in 2009."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bedömningen görs av Rättsmedicinalverket och består av röntgen av visdomständer och magnetkamera av knäleden.",
+   "en": "The assessment is done by the National Board of Forensic Medicine, including X-rays of wisdom teeth and MRI of the knee joint."
+  },
+  {
+   "speaker": "client",
+   "sv": "Gör undersökningarna ont? Är strålningen farlig?",
+   "en": "Does the examination hurt? Is the radiation dangerous?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Röntgen ger en mycket liten stråldos och magnetkameran är smärtfri, men du måste ligga stilla i cirka tjugo minuter.",
+   "en": "The X-ray radiation dose is small, and MRI is painless, but you must lie still for about twenty minutes."
+  },
+  {
+   "speaker": "client",
+   "sv": "Måste jag göra bedömningen? Vad händer om jag säger nej?",
+   "en": "Do I have to do the assessment? What happens if I refuse?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Den är frivillig, men om du avstår kan Migrationsverket ändå bedöma dig som vuxen utifrån annan information.",
+   "en": "It's voluntary, but if you decline, the Migration Agency can still assess you as an adult based on other information."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur säkert är resultatet? Kan det visa fel ålder?",
+   "en": "How accurate is the result? Could it show the wrong age?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Metoden har felmarginaler. Resultatet uttrycks som sannolikhet för att du är över eller under arton år.",
+   "en": "The method has a margin of error. The result is expressed as the probability that you're over or under eighteen."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om ni bedömer mig som vuxen, förlorar jag boendet och den gode mannen?",
+   "en": "If you assess me as an adult, will I lose my housing and guardian?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, då behandlas du som vuxen i asylprocessen och flyttar till vuxenboende. Beslutet kan överklagas tillsammans med asylbeslutet.",
+   "en": "Yes, then you're treated as an adult in the asylum process and move to adult accommodation. That decision can be appealed together with the asylum decision."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min lärare säger att jag ser ung ut. Kan skolan skriva något?",
+   "en": "My teacher says I look young. Can the school write something?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Utlåtanden från skola och boendepersonal kan bifogas, men den medicinska bedömningen väger tungt.",
+   "en": "Opinions from school and housing staff can be attached, but the medical assessment carries great weight."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag går med på undersökningen. När får jag tid och vem följer med mig?",
+   "en": "I agree to the examination. When is the appointment, and who comes with me?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du får kallelse inom två veckor. Din gode man följer med och tolk bokas till sjukhuset.",
+   "en": "You'll receive a summons within two weeks. Your guardian accompanies you, and the hospital books an interpreter."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag hoppas resultatet visar att jag talar sanning om min ålder.",
+   "en": "Thank you. I hope the result proves I'm telling the truth about my age."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har uppgett att du är sjutton år, men Migrationsverket bedömer att din ålder är oklar. Därför erbjuds du medicinsk åldersbedömning.",
+   "answer_start": 20.12,
+   "answer_lang": "en",
+   "answer_text": "You state you're seventeen, but the Migration Agency considers your age unclear. You're therefore offered a medical age assessment.",
+   "end": 28.81
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 30.31,
+   "orig_lang": "en",
+   "orig_text": "I don't have a birth certificate, it was destroyed in the war. But I know I was born in 2009.",
+   "answer_start": 44.94,
+   "answer_lang": "sv",
+   "answer_text": "Jag har ingen födelseattest, den förstördes i kriget. Men jag vet att jag är född 2009.",
+   "end": 53.85
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 55.35,
+   "orig_lang": "sv",
+   "orig_text": "Bedömningen görs av Rättsmedicinalverket och består av röntgen av visdomständer och magnetkamera av knäleden.",
+   "answer_start": 70.47,
+   "answer_lang": "en",
+   "answer_text": "The assessment is done by the National Board of Forensic Medicine, including X-rays of wisdom teeth and MRI of the knee joint.",
+   "end": 78.59
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 80.09,
+   "orig_lang": "en",
+   "orig_text": "Does the examination hurt? Is the radiation dangerous?",
+   "answer_start": 90.23,
+   "answer_lang": "sv",
+   "answer_text": "Gör undersökningarna ont? Är strålningen farlig?",
+   "end": 96.36
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 97.86,
+   "orig_lang": "sv",
+   "orig_text": "Röntgen ger en mycket liten stråldos och magnetkameran är smärtfri, men du måste ligga stilla i cirka tjugo minuter.",
+   "answer_start": 113.3,
+   "answer_lang": "en",
+   "answer_text": "The X-ray radiation dose is small, and MRI is painless, but you must lie still for about twenty minutes.",
+   "end": 120.77
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 122.27,
+   "orig_lang": "en",
+   "orig_text": "Do I have to do the assessment? What happens if I refuse?",
+   "answer_start": 132.27,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag göra bedömningen? Vad händer om jag säger nej?",
+   "end": 138.05
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 139.55,
+   "orig_lang": "sv",
+   "orig_text": "Den är frivillig, men om du avstår kan Migrationsverket ändå bedöma dig som vuxen utifrån annan information.",
+   "answer_start": 155.44,
+   "answer_lang": "en",
+   "answer_text": "It's voluntary, but if you decline, the Migration Agency can still assess you as an adult based on other information.",
+   "end": 163.29
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 164.79,
+   "orig_lang": "en",
+   "orig_text": "How accurate is the result? Could it show the wrong age?",
+   "answer_start": 174.18,
+   "answer_lang": "sv",
+   "answer_text": "Hur säkert är resultatet? Kan det visa fel ålder?",
+   "end": 180.52
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 182.02,
+   "orig_lang": "sv",
+   "orig_text": "Metoden har felmarginaler. Resultatet uttrycks som sannolikhet för att du är över eller under arton år.",
+   "answer_start": 199.77,
+   "answer_lang": "en",
+   "answer_text": "The method has a margin of error. The result is expressed as the probability that you're over or under eighteen.",
+   "end": 207.74
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 209.24,
+   "orig_lang": "en",
+   "orig_text": "If you assess me as an adult, will I lose my housing and guardian?",
+   "answer_start": 218.16,
+   "answer_lang": "sv",
+   "answer_text": "Om ni bedömer mig som vuxen, förlorar jag boendet och den gode mannen?",
+   "end": 224.07
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 225.57,
+   "orig_lang": "sv",
+   "orig_text": "Ja, då behandlas du som vuxen i asylprocessen och flyttar till vuxenboende. Beslutet kan överklagas tillsammans med asylbeslutet.",
+   "answer_start": 246.45,
+   "answer_lang": "en",
+   "answer_text": "Yes, then you're treated as an adult in the asylum process and move to adult accommodation. That decision can be appealed together with the asylum decision.",
+   "end": 256.87
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 258.37,
+   "orig_lang": "en",
+   "orig_text": "My teacher says I look young. Can the school write something?",
+   "answer_start": 268.04,
+   "answer_lang": "sv",
+   "answer_text": "Min lärare säger att jag ser ung ut. Kan skolan skriva något?",
+   "end": 274.62
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 276.12,
+   "orig_lang": "sv",
+   "orig_text": "Utlåtanden från skola och boendepersonal kan bifogas, men den medicinska bedömningen väger tungt.",
+   "answer_start": 290.83,
+   "answer_lang": "en",
+   "answer_text": "Opinions from school and housing staff can be attached, but the medical assessment carries great weight.",
+   "end": 297.55
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 299.05,
+   "orig_lang": "en",
+   "orig_text": "I agree to the examination. When is the appointment, and who comes with me?",
+   "answer_start": 310.41,
+   "answer_lang": "sv",
+   "answer_text": "Jag går med på undersökningen. När får jag tid och vem följer med mig?",
+   "end": 317.16
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 318.66,
+   "orig_lang": "sv",
+   "orig_text": "Du får kallelse inom två veckor. Din gode man följer med och tolk bokas till sjukhuset.",
+   "answer_start": 334.16,
+   "answer_lang": "en",
+   "answer_text": "You'll receive a summons within two weeks. Your guardian accompanies you, and the hospital books an interpreter.",
+   "end": 341.96
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 343.46,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I hope the result proves I'm telling the truth about my age.",
+   "answer_start": 354.44,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag hoppas resultatet visar att jag talar sanning om min ålder.",
+   "end": 360.81
+  }
+ ],
+ "duration": 363.04
+}

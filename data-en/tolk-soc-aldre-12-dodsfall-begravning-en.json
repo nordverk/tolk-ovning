@@ -1,0 +1,282 @@
+{
+ "title": "亲人去世与葬礼事务 (Dödsfall och begravning)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Jag beklagar sorgen. Din make avled i går kväll på boendet, lugnt och utan smärta.",
+   "en": "Please accept my condolences. Your husband passed away peacefully at the care home last night, without pain."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag hann hålla hans hand. Vad måste jag göra nu med alla papper?",
+   "en": "Thank you. I was in time to hold his hand. What do I do with all the documents now?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Boendet meddelar Skatteverket och läkaren utfärdar dödsbevis. Du kontaktar en begravningsbyrå för planering.",
+   "en": "The care home notifies the Tax Agency, and the doctor issues the death certificate. You contact a funeral home to make arrangements."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han ville kremeras och askan spridas i havet. Är det tillåtet i Sverige?",
+   "en": "He wanted cremation, with ashes scattered at sea. Is that allowed in Sweden?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kremering är vanligt. Askspridning kräver tillstånd från länsstyrelsen och ska ske på lämplig plats.",
+   "en": "Cremation is common. Scattering ashes requires permission from the county administrative board and must be done in a suitable place."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi är buddhister. Kan vi ha en ceremoni med munk och rökelse på begravningsbyrån?",
+   "en": "We are Buddhists. Can a ceremony with a monk and incense be held at the funeral home?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, begravningsbyrån ordnar lokal och ni väljer ceremoni. Begravningsavgiften täcker gravplats och krematorium.",
+   "en": "Yes, the funeral home arranges the venue, and the ceremony is your choice. The funeral fee covers the cemetery and crematorium."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur snabbt måste begravningen ske? Barnen ska flyga hit från Kina och Kanada.",
+   "en": "How quickly must the funeral be held? The children are flying in from China and Canada."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kremering eller gravsättning ska ske inom en månad efter dödsfallet, om inte Skatteverket ger anstånd.",
+   "en": "Cremation or burial should take place within a month of death, unless the Tax Agency grants an extension."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer med hans rum på boendet och sakerna? Jag orkar inte tömma allt nu.",
+   "en": "What about his room and belongings at the care home? I don't have the strength to clear everything now."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Rummet ska tömmas inom två veckor, men vi kan hjälpa till och förvara saker kort tid. Avgift debiteras till dödsdagen.",
+   "en": "The room should be cleared within two weeks, but we can help and store belongings short-term. Fees are calculated up to the date of death."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bouppteckning har jag hört om. När ska den göras och vem hjälper mig?",
+   "en": "I've heard about the estate inventory. When is it done, and who helps me?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bouppteckning görs inom tre månader och registreras hos Skatteverket. Begravningsbyrån eller jurist kan hjälpa.",
+   "en": "The estate inventory is completed within three months and registered with the Tax Agency. The funeral home or a lawyer can help."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hans pension och bankkonton då? Jag vet inte alla lösenord.",
+   "en": "And his pension and bank accounts? I don't know all the passwords."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Pensionsmyndigheten stoppar utbetalningen. Banken spärrar konton tills bouppteckningen är klar, men räkningar kan betalas.",
+   "en": "The Pensions Agency stops payments. The bank freezes accounts until the estate inventory is complete, but bills can be paid."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack för lugnet. Jag ringer barnen i kväll och så träffar vi begravningsbyrån på torsdag med tolk.",
+   "en": "Thank you for your calm. I'll call the children tonight and meet the funeral home on Thursday with an interpreter."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag beklagar sorgen. Din make avled i går kväll på boendet, lugnt och utan smärta.",
+   "answer_start": 15.26,
+   "answer_lang": "en",
+   "answer_text": "Please accept my condolences. Your husband passed away peacefully at the care home last night, without pain.",
+   "end": 23.51
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 25.01,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I was in time to hold his hand. What do I do with all the documents now?",
+   "answer_start": 39.36,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag hann hålla hans hand. Vad måste jag göra nu med alla papper?",
+   "end": 46.71
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 48.21,
+   "orig_lang": "sv",
+   "orig_text": "Boendet meddelar Skatteverket och läkaren utfärdar dödsbevis. Du kontaktar en begravningsbyrå för planering.",
+   "answer_start": 66.7,
+   "answer_lang": "en",
+   "answer_text": "The care home notifies the Tax Agency, and the doctor issues the death certificate. You contact a funeral home to make arrangements.",
+   "end": 76.26
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 77.76,
+   "orig_lang": "en",
+   "orig_text": "He wanted cremation, with ashes scattered at sea. Is that allowed in Sweden?",
+   "answer_start": 89.49,
+   "answer_lang": "sv",
+   "answer_text": "Han ville kremeras och askan spridas i havet. Är det tillåtet i Sverige?",
+   "end": 96.88
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 98.38,
+   "orig_lang": "sv",
+   "orig_text": "Kremering är vanligt. Askspridning kräver tillstånd från länsstyrelsen och ska ske på lämplig plats.",
+   "answer_start": 114.04,
+   "answer_lang": "en",
+   "answer_text": "Cremation is common. Scattering ashes requires permission from the county administrative board and must be done in a suitable place.",
+   "end": 123.25
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 124.75,
+   "orig_lang": "en",
+   "orig_text": "We are Buddhists. Can a ceremony with a monk and incense be held at the funeral home?",
+   "answer_start": 137.04,
+   "answer_lang": "sv",
+   "answer_text": "Vi är buddhister. Kan vi ha en ceremoni med munk och rökelse på begravningsbyrån?",
+   "end": 144.77
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 146.27,
+   "orig_lang": "sv",
+   "orig_text": "Ja, begravningsbyrån ordnar lokal och ni väljer ceremoni. Begravningsavgiften täcker gravplats och krematorium.",
+   "answer_start": 164.58,
+   "answer_lang": "en",
+   "answer_text": "Yes, the funeral home arranges the venue, and the ceremony is your choice. The funeral fee covers the cemetery and crematorium.",
+   "end": 174.04
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 175.54,
+   "orig_lang": "en",
+   "orig_text": "How quickly must the funeral be held? The children are flying in from China and Canada.",
+   "answer_start": 188.63,
+   "answer_lang": "sv",
+   "answer_text": "Hur snabbt måste begravningen ske? Barnen ska flyga hit från Kina och Kanada.",
+   "end": 196.19
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 197.69,
+   "orig_lang": "sv",
+   "orig_text": "Kremering eller gravsättning ska ske inom en månad efter dödsfallet, om inte Skatteverket ger anstånd.",
+   "answer_start": 212.08,
+   "answer_lang": "en",
+   "answer_text": "Cremation or burial should take place within a month of death, unless the Tax Agency grants an extension.",
+   "end": 219.28
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 220.78,
+   "orig_lang": "en",
+   "orig_text": "What about his room and belongings at the care home? I don't have the strength to clear everything now.",
+   "answer_start": 233.63,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer med hans rum på boendet och sakerna? Jag orkar inte tömma allt nu.",
+   "end": 240.86
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 242.36,
+   "orig_lang": "sv",
+   "orig_text": "Rummet ska tömmas inom två veckor, men vi kan hjälpa till och förvara saker kort tid. Avgift debiteras till dödsdagen.",
+   "answer_start": 261.51,
+   "answer_lang": "en",
+   "answer_text": "The room should be cleared within two weeks, but we can help and store belongings short-term. Fees are calculated up to the date of death.",
+   "end": 270.8
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 272.3,
+   "orig_lang": "en",
+   "orig_text": "I've heard about the estate inventory. When is it done, and who helps me?",
+   "answer_start": 283.51,
+   "answer_lang": "sv",
+   "answer_text": "Bouppteckning har jag hört om. När ska den göras och vem hjälper mig?",
+   "end": 290.2
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 291.7,
+   "orig_lang": "sv",
+   "orig_text": "Bouppteckning görs inom tre månader och registreras hos Skatteverket. Begravningsbyrån eller jurist kan hjälpa.",
+   "answer_start": 309.72,
+   "answer_lang": "en",
+   "answer_text": "The estate inventory is completed within three months and registered with the Tax Agency. The funeral home or a lawyer can help.",
+   "end": 318.7
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 320.2,
+   "orig_lang": "en",
+   "orig_text": "And his pension and bank accounts? I don't know all the passwords.",
+   "answer_start": 330.81,
+   "answer_lang": "sv",
+   "answer_text": "Hans pension och bankkonton då? Jag vet inte alla lösenord.",
+   "end": 337.6
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 339.1,
+   "orig_lang": "sv",
+   "orig_text": "Pensionsmyndigheten stoppar utbetalningen. Banken spärrar konton tills bouppteckningen är klar, men räkningar kan betalas.",
+   "answer_start": 358.78,
+   "answer_lang": "en",
+   "answer_text": "The Pensions Agency stops payments. The bank freezes accounts until the estate inventory is complete, but bills can be paid.",
+   "end": 367.92
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 369.42,
+   "orig_lang": "en",
+   "orig_text": "Thank you for your calm. I'll call the children tonight and meet the funeral home on Thursday with an interpreter.",
+   "answer_start": 383.96,
+   "answer_lang": "sv",
+   "answer_text": "Tack för lugnet. Jag ringer barnen i kväll och så träffar vi begravningsbyrån på torsdag med tolk.",
+   "end": 392.19
+  }
+ ],
+ "duration": 394.42
+}

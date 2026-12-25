@@ -1,0 +1,282 @@
+{
+ "title": "撤销居留许可 (Återkallelse av uppehållstillstånd)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Migrationsverket överväger att återkalla ditt permanenta uppehållstillstånd. Du har rätt att yttra dig innan beslut.",
+   "en": "The Migration Agency is considering revoking your permanent residence permit. You have the right to comment before a decision."
+  },
+  {
+   "speaker": "client",
+   "sv": "Varför? Jag har bott i Sverige i tio år och arbetar heltid.",
+   "en": "Why? I've lived in Sweden ten years and work full-time."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Enligt folkbokföringen har du varit bosatt utomlands i över två år. Permanent tillstånd kan återkallas om du flyttat från Sverige.",
+   "en": "According to population registration, you lived abroad over two years. If you moved from Sweden, permanent permits can be revoked."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag arbetade i Norge i två år men behöll lägenheten här och kom hem varje månad.",
+   "en": "I worked in Norway two years but kept my flat here and came home monthly."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då ska du visa det med hyreskontrakt, elräkningar och resebevis. Det avgörande är var du faktiskt är bosatt.",
+   "en": "Then prove that with rental contracts, electricity bills and travel evidence. What matters is where you actually lived."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan tillstånd också återkallas om man lämnat felaktiga uppgifter vid ansökan?",
+   "en": "If incorrect information was given in an application, can permits also be revoked?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, om tillståndet beviljats på grund av oriktiga uppgifter eller medvetet förtigande kan det återkallas.",
+   "en": "Yes, if a permit was approved based on incorrect information or deliberate concealment, it can be revoked."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer med min familj om mitt tillstånd återkallas?",
+   "en": "If my permit is revoked, what happens to my family?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Familjemedlemmarnas tillstånd prövas var för sig, men deras anknytning till Sverige vägs in i bedömningen.",
+   "en": "Family members' permits are examined separately, but their ties to Sweden are included in assessment."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag stanna i Sverige medan ärendet prövas?",
+   "en": "Can I stay in Sweden while the case is examined?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du får vistas här tills beslutet vunnit laga kraft. Beslut om återkallelse kan överklagas till migrationsdomstolen.",
+   "en": "You can stay here until the decision takes effect. Revocation decisions can be appealed to the migration court."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång tid har jag på mig att svara på ert brev?",
+   "en": "How long do I have to reply to your letter?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du har tre veckor på dig att yttra dig. Ett juridiskt ombud kan hjälpa dig, men staten betalar normalt inte i återkallelseärenden.",
+   "en": "You have three weeks to comment. A legal representative can help you, but the state usually doesn't cover costs in revocation cases."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag ska samla bevis på att jag bott här: hyresavier, vårdcentralbesök och barnens skolnärvaro.",
+   "en": "I'll collect residence evidence: rent receipts, health centre visits and children's school records."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra. Om tillståndet ändå återkallas kan du ansöka om nytt tillstånd på annan grund, till exempel arbete eller anknytning.",
+   "en": "Good. If the permit is still revoked, you can apply for a new permit on other grounds, such as work or family ties."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack för informationen. Jag svarar skriftligt inom fristen.",
+   "en": "Thank you for the information. I'll reply in writing within the deadline."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Migrationsverket överväger att återkalla ditt permanenta uppehållstillstånd. Du har rätt att yttra dig innan beslut.",
+   "answer_start": 17.55,
+   "answer_lang": "en",
+   "answer_text": "The Migration Agency is considering revoking your permanent residence permit. You have the right to comment before a decision.",
+   "end": 26.07
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 27.57,
+   "orig_lang": "en",
+   "orig_text": "Why? I've lived in Sweden ten years and work full-time.",
+   "answer_start": 38.08,
+   "answer_lang": "sv",
+   "answer_text": "Varför? Jag har bott i Sverige i tio år och arbetar heltid.",
+   "end": 44.71
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 46.21,
+   "orig_lang": "sv",
+   "orig_text": "Enligt folkbokföringen har du varit bosatt utomlands i över två år. Permanent tillstånd kan återkallas om du flyttat från Sverige.",
+   "answer_start": 66.25,
+   "answer_lang": "en",
+   "answer_text": "According to population registration, you lived abroad over two years. If you moved from Sweden, permanent permits can be revoked.",
+   "end": 75.97
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 77.47,
+   "orig_lang": "en",
+   "orig_text": "I worked in Norway two years but kept my flat here and came home monthly.",
+   "answer_start": 87.51,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetade i Norge i två år men behöll lägenheten här och kom hem varje månad.",
+   "end": 93.94
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 95.44,
+   "orig_lang": "sv",
+   "orig_text": "Då ska du visa det med hyreskontrakt, elräkningar och resebevis. Det avgörande är var du faktiskt är bosatt.",
+   "answer_start": 113.41,
+   "answer_lang": "en",
+   "answer_text": "Then prove that with rental contracts, electricity bills and travel evidence. What matters is where you actually lived.",
+   "end": 122.14
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 123.64,
+   "orig_lang": "en",
+   "orig_text": "If incorrect information was given in an application, can permits also be revoked?",
+   "answer_start": 134.29,
+   "answer_lang": "sv",
+   "answer_text": "Kan tillstånd också återkallas om man lämnat felaktiga uppgifter vid ansökan?",
+   "end": 140.35
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 141.85,
+   "orig_lang": "sv",
+   "orig_text": "Ja, om tillståndet beviljats på grund av oriktiga uppgifter eller medvetet förtigande kan det återkallas.",
+   "answer_start": 156.61,
+   "answer_lang": "en",
+   "answer_text": "Yes, if a permit was approved based on incorrect information or deliberate concealment, it can be revoked.",
+   "end": 163.95
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 165.45,
+   "orig_lang": "en",
+   "orig_text": "If my permit is revoked, what happens to my family?",
+   "answer_start": 173.01,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer med min familj om mitt tillstånd återkallas?",
+   "end": 177.8
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 179.3,
+   "orig_lang": "sv",
+   "orig_text": "Familjemedlemmarnas tillstånd prövas var för sig, men deras anknytning till Sverige vägs in i bedömningen.",
+   "answer_start": 193.59,
+   "answer_lang": "en",
+   "answer_text": "Family members' permits are examined separately, but their ties to Sweden are included in assessment.",
+   "end": 200.28
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 201.78,
+   "orig_lang": "en",
+   "orig_text": "Can I stay in Sweden while the case is examined?",
+   "answer_start": 208.97,
+   "answer_lang": "sv",
+   "answer_text": "Får jag stanna i Sverige medan ärendet prövas?",
+   "end": 213.29
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 214.79,
+   "orig_lang": "sv",
+   "orig_text": "Du får vistas här tills beslutet vunnit laga kraft. Beslut om återkallelse kan överklagas till migrationsdomstolen.",
+   "answer_start": 233.53,
+   "answer_lang": "en",
+   "answer_text": "You can stay here until the decision takes effect. Revocation decisions can be appealed to the migration court.",
+   "end": 241.52
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 243.02,
+   "orig_lang": "en",
+   "orig_text": "How long do I have to reply to your letter?",
+   "answer_start": 249.5,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid har jag på mig att svara på ert brev?",
+   "end": 253.42
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 254.92,
+   "orig_lang": "sv",
+   "orig_text": "Du har tre veckor på dig att yttra dig. Ett juridiskt ombud kan hjälpa dig, men staten betalar normalt inte i återkallelseärenden.",
+   "answer_start": 274.53,
+   "answer_lang": "en",
+   "answer_text": "You have three weeks to comment. A legal representative can help you, but the state usually doesn't cover costs in revocation cases.",
+   "end": 283.94
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 285.44,
+   "orig_lang": "en",
+   "orig_text": "I'll collect residence evidence: rent receipts, health centre visits and children's school records.",
+   "answer_start": 297.73,
+   "answer_lang": "sv",
+   "answer_text": "Jag ska samla bevis på att jag bott här: hyresavier, vårdcentralbesök och barnens skolnärvaro.",
+   "end": 305.61
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 307.11,
+   "orig_lang": "sv",
+   "orig_text": "Bra. Om tillståndet ändå återkallas kan du ansöka om nytt tillstånd på annan grund, till exempel arbete eller anknytning.",
+   "answer_start": 325.55,
+   "answer_lang": "en",
+   "answer_text": "Good. If the permit is still revoked, you can apply for a new permit on other grounds, such as work or family ties.",
+   "end": 334.24
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 335.74,
+   "orig_lang": "en",
+   "orig_text": "Thank you for the information. I'll reply in writing within the deadline.",
+   "answer_start": 346.77,
+   "answer_lang": "sv",
+   "answer_text": "Tack för informationen. Jag svarar skriftligt inom fristen.",
+   "end": 353.28
+  }
+ ],
+ "duration": 355.52
+}

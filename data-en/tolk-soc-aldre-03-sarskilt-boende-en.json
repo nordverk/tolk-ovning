@@ -1,0 +1,282 @@
+{
+ "title": "申请特殊养老住所 (Särskilt boende – ansökan)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har ansökt om särskilt boende. I dag går vi igenom varför hemtjänsten inte längre räcker till.",
+   "en": "You've applied for special housing for older people. Today we'll go through why home care is no longer enough."
+  },
+  {
+   "speaker": "client",
+   "sv": "Efter stroken i januari kan jag inte gå själv. Jag sitter i rullstol och behöver hjälp dygnet runt.",
+   "en": "After the stroke in January I can't walk on my own. I use a wheelchair and need help around the clock."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hemtjänsten kommer sex gånger per dygn och nattpatrullen två gånger. Ändå har du fallit tre gånger.",
+   "en": "Home care comes six times a day, with night patrols twice. Even so, you've fallen three times."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ja, en gång låg jag på golvet i två timmar innan larmet fungerade. Jag är rädd på natten.",
+   "en": "Yes, once I lay on the floor for two hours before the alarm worked. I'm frightened at night."
+  },
+  {
+   "speaker": "soc",
+   "sv": "På ett vård- och omsorgsboende finns personal dygnet runt, sjuksköterska och rehab. Du får ett eget rum med badrum.",
+   "en": "In a care home there are staff, nurses and rehabilitation around the clock. You'll have a single room with a bathroom."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag ta med mina egna möbler och foton? Och kan min fru bo med mig?",
+   "en": "Can I bring my own furniture and photos? Can my wife live with me?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Möbler får du ta med. Parboende kan beviljas om ni bott varaktigt tillsammans, även om frun inte har eget behov.",
+   "en": "Furniture is fine. If you've lived together long-term, couple cohabitation can be granted even if your wife has no needs of her own."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hon är 79 och frisk, men hon orkar inte lyfta mig. Hon gråter varje kväll.",
+   "en": "She's 79 and healthy, but she can't lift me. She cries every night."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi utreder bådas situation. Handläggningen tar cirka fyra veckor och beslutet kan överklagas till förvaltningsrätten.",
+   "en": "We'll investigate both your situations. Processing takes about four weeks, and the decision can be appealed to the administrative court."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång är kön? Jag har hört att man kan vänta ett halvår.",
+   "en": "How long is the queue? I heard it might be six months."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kommunen ska verkställa beslutet inom tre månader. Om det dröjer måste vi rapportera till IVO.",
+   "en": "The municipality should implement the decision within three months. If it's delayed, we must report it to IVO."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer med vår lägenhet och hyran under tiden?",
+   "en": "What happens to our flat and rent in the meantime?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Säg inte upp lägenheten förrän du fått ett erbjudande. Avgift för boendet beräknas efter inkomst, med förbehållsbelopp.",
+   "en": "Don't give notice on the flat until you receive a housing offer. The housing fee is calculated based on income, with a basic protected amount."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill helst bo nära centrum så frun kan hälsa på varje dag.",
+   "en": "I'd like to live near the centre, so my wife can visit me every day."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi noterar önskemålet, men erbjudandet beror på lediga platser. Du kan tacka nej en gång utan att förlora beslutet.",
+   "en": "We'll note your wish, but offers depend on vacancies. You can refuse once without losing the decision."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Då väntar vi på beslutet och förbereder oss mentalt för flytten.",
+   "en": "Thank you. Then we'll wait for the decision and prepare mentally for the move."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har ansökt om särskilt boende. I dag går vi igenom varför hemtjänsten inte längre räcker till.",
+   "answer_start": 15.77,
+   "answer_lang": "en",
+   "answer_text": "You've applied for special housing for older people. Today we'll go through why home care is no longer enough.",
+   "end": 23.5
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 25.0,
+   "orig_lang": "en",
+   "orig_text": "After the stroke in January I can't walk on my own. I use a wheelchair and need help around the clock.",
+   "answer_start": 39.35,
+   "answer_lang": "sv",
+   "answer_text": "Efter stroken i januari kan jag inte gå själv. Jag sitter i rullstol och behöver hjälp dygnet runt.",
+   "end": 47.63
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 49.13,
+   "orig_lang": "sv",
+   "orig_text": "Hemtjänsten kommer sex gånger per dygn och nattpatrullen två gånger. Ändå har du fallit tre gånger.",
+   "answer_start": 65.34,
+   "answer_lang": "en",
+   "answer_text": "Home care comes six times a day, with night patrols twice. Even so, you've fallen three times.",
+   "end": 73.48
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 74.98,
+   "orig_lang": "en",
+   "orig_text": "Yes, once I lay on the floor for two hours before the alarm worked. I'm frightened at night.",
+   "answer_start": 88.35,
+   "answer_lang": "sv",
+   "answer_text": "Ja, en gång låg jag på golvet i två timmar innan larmet fungerade. Jag är rädd på natten.",
+   "end": 96.63
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 98.13,
+   "orig_lang": "sv",
+   "orig_text": "På ett vård- och omsorgsboende finns personal dygnet runt, sjuksköterska och rehab. Du får ett eget rum med badrum.",
+   "answer_start": 116.78,
+   "answer_lang": "en",
+   "answer_text": "In a care home there are staff, nurses and rehabilitation around the clock. You'll have a single room with a bathroom.",
+   "end": 124.91
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 126.41,
+   "orig_lang": "en",
+   "orig_text": "Can I bring my own furniture and photos? Can my wife live with me?",
+   "answer_start": 137.48,
+   "answer_lang": "sv",
+   "answer_text": "Får jag ta med mina egna möbler och foton? Och kan min fru bo med mig?",
+   "end": 144.38
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 145.88,
+   "orig_lang": "sv",
+   "orig_text": "Möbler får du ta med. Parboende kan beviljas om ni bott varaktigt tillsammans, även om frun inte har eget behov.",
+   "answer_start": 164.1,
+   "answer_lang": "en",
+   "answer_text": "Furniture is fine. If you've lived together long-term, couple cohabitation can be granted even if your wife has no needs of her own.",
+   "end": 173.49
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 174.99,
+   "orig_lang": "en",
+   "orig_text": "She's 79 and healthy, but she can't lift me. She cries every night.",
+   "answer_start": 186.72,
+   "answer_lang": "sv",
+   "answer_text": "Hon är 79 och frisk, men hon orkar inte lyfta mig. Hon gråter varje kväll.",
+   "end": 194.62
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 196.12,
+   "orig_lang": "sv",
+   "orig_text": "Vi utreder bådas situation. Handläggningen tar cirka fyra veckor och beslutet kan överklagas till förvaltningsrätten.",
+   "answer_start": 214.85,
+   "answer_lang": "en",
+   "answer_text": "We'll investigate both your situations. Processing takes about four weeks, and the decision can be appealed to the administrative court.",
+   "end": 224.19
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 225.69,
+   "orig_lang": "en",
+   "orig_text": "How long is the queue? I heard it might be six months.",
+   "answer_start": 235.22,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång är kön? Jag har hört att man kan vänta ett halvår.",
+   "end": 241.49
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 242.99,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen ska verkställa beslutet inom tre månader. Om det dröjer måste vi rapportera till IVO.",
+   "answer_start": 258.72,
+   "answer_lang": "en",
+   "answer_text": "The municipality should implement the decision within three months. If it's delayed, we must report it to IVO.",
+   "end": 267.08
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 268.58,
+   "orig_lang": "en",
+   "orig_text": "What happens to our flat and rent in the meantime?",
+   "answer_start": 276.05,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer med vår lägenhet och hyran under tiden?",
+   "end": 280.51
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 282.01,
+   "orig_lang": "sv",
+   "orig_text": "Säg inte upp lägenheten förrän du fått ett erbjudande. Avgift för boendet beräknas efter inkomst, med förbehållsbelopp.",
+   "answer_start": 300.95,
+   "answer_lang": "en",
+   "answer_text": "Don't give notice on the flat until you receive a housing offer. The housing fee is calculated based on income, with a basic protected amount.",
+   "end": 310.76
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 312.26,
+   "orig_lang": "en",
+   "orig_text": "I'd like to live near the centre, so my wife can visit me every day.",
+   "answer_start": 321.6,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill helst bo nära centrum så frun kan hälsa på varje dag.",
+   "end": 326.52
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 328.02,
+   "orig_lang": "sv",
+   "orig_text": "Vi noterar önskemålet, men erbjudandet beror på lediga platser. Du kan tacka nej en gång utan att förlora beslutet.",
+   "answer_start": 347.42,
+   "answer_lang": "en",
+   "answer_text": "We'll note your wish, but offers depend on vacancies. You can refuse once without losing the decision.",
+   "end": 355.07
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 356.57,
+   "orig_lang": "en",
+   "orig_text": "Thank you. Then we'll wait for the decision and prepare mentally for the move.",
+   "answer_start": 367.6,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Då väntar vi på beslutet och förbereder oss mentalt för flytten.",
+   "end": 374.25
+  }
+ ],
+ "duration": 376.48
+}

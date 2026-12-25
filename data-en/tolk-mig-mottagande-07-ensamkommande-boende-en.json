@@ -1,0 +1,282 @@
+{
+ "title": "无人陪伴未成年人住所 (Boende för ensamkommande barn)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till HVB-hemmet. Här bor åtta ungdomar och personal finns på plats dygnet runt.",
+   "en": "Welcome to the HVB home. Eight young people live here, with staff present around the clock."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag eget rum? Jag har svårt att sova när andra pratar på natten.",
+   "en": "Do I have my own room? I find it hard to sleep if others talk at night."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du delar rum med en jämnårig pojke första tiden. Personalen ser till att det är lugnt efter klockan tio.",
+   "en": "At first you share a room with a boy your age. Staff ensure quiet after ten."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vem lagar mat och tvättar kläder? Hemma gjorde mamma det.",
+   "en": "Who cooks and does laundry? At home Mum did that."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Personalen lagar middag tillsammans med er och ni lär er tvätta och städa. Målet är att bli självständig.",
+   "en": "Staff cook dinner together with you, and you learn laundry and cleaning. The goal is independence."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag gå ut på kvällarna och träffa kompisar i staden?",
+   "en": "Can I go out in the evening to meet friends in town?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du får vara ute till klockan nio på vardagar om personalen vet var du är. Helger kan tiderna vara senare.",
+   "en": "On weekdays you can be out until nine, provided staff know where you are. At weekends times can be later."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag saknar min familj mycket och gråter på nätterna. Finns det någon att prata med?",
+   "en": "I miss my family very much and cry at night. Is there someone to talk to?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Personalen och din gode man finns för samtal. Vid behov ordnar vi kontakt med barn- och ungdomspsykiatrin.",
+   "en": "Staff and your guardian can talk with you. If needed, we contact child and adolescent psychiatry."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur mycket pengar får jag varje månad till kläder och fritid?",
+   "en": "How much money do I receive each month for clothes and leisure?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du får dagersättning och ett månadsbelopp för kläder och hygien. Personalen hjälper dig att planera inköpen.",
+   "en": "You receive a daily allowance and a monthly amount for clothes and hygiene. Staff help you plan shopping."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag får uppehållstillstånd? Får jag bo kvar här?",
+   "en": "What happens if I receive a residence permit? Can I keep living here?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då planerar socialtjänsten nästa boende, till exempel stödboende eller familjehem, tills du fyller arton eller tjugoett.",
+   "en": "Then social services plan your next housing, such as supported housing or a foster family, until you turn eighteen or twenty-one."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill börja skolan så fort som möjligt och lära mig svenska.",
+   "en": "I want to start school and learn Swedish as soon as possible."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Skolan börjar nästa vecka med introduktionsprogram. Personalen följer med första dagen och tolk bokas.",
+   "en": "School starts with an introductory programme next week. Staff accompany you the first day and book an interpreter."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, det känns tryggt att personalen finns här även på natten om jag vaknar och är ledsen.",
+   "en": "Thank you, it feels safe that staff are here when I wake up sad at night."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till HVB-hemmet. Här bor åtta ungdomar och personal finns på plats dygnet runt.",
+   "answer_start": 15.77,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the HVB home. Eight young people live here, with staff present around the clock.",
+   "end": 23.14
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 24.64,
+   "orig_lang": "en",
+   "orig_text": "Do I have my own room? I find it hard to sleep if others talk at night.",
+   "answer_start": 36.18,
+   "answer_lang": "sv",
+   "answer_text": "Får jag eget rum? Jag har svårt att sova när andra pratar på natten.",
+   "end": 43.0
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 44.5,
+   "orig_lang": "sv",
+   "orig_text": "Du delar rum med en jämnårig pojke första tiden. Personalen ser till att det är lugnt efter klockan tio.",
+   "answer_start": 60.85,
+   "answer_lang": "en",
+   "answer_text": "At first you share a room with a boy your age. Staff ensure quiet after ten.",
+   "end": 67.35
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 68.85,
+   "orig_lang": "en",
+   "orig_text": "Who cooks and does laundry? At home Mum did that.",
+   "answer_start": 77.72,
+   "answer_lang": "sv",
+   "answer_text": "Vem lagar mat och tvättar kläder? Hemma gjorde mamma det.",
+   "end": 84.09
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 85.59,
+   "orig_lang": "sv",
+   "orig_text": "Personalen lagar middag tillsammans med er och ni lär er tvätta och städa. Målet är att bli självständig.",
+   "answer_start": 101.19,
+   "answer_lang": "en",
+   "answer_text": "Staff cook dinner together with you, and you learn laundry and cleaning. The goal is independence.",
+   "end": 108.66
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 110.16,
+   "orig_lang": "en",
+   "orig_text": "Can I go out in the evening to meet friends in town?",
+   "answer_start": 117.26,
+   "answer_lang": "sv",
+   "answer_text": "Får jag gå ut på kvällarna och träffa kompisar i staden?",
+   "end": 121.78
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 123.28,
+   "orig_lang": "sv",
+   "orig_text": "Du får vara ute till klockan nio på vardagar om personalen vet var du är. Helger kan tiderna vara senare.",
+   "answer_start": 140.09,
+   "answer_lang": "en",
+   "answer_text": "On weekdays you can be out until nine, provided staff know where you are. At weekends times can be later.",
+   "end": 147.93
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 149.43,
+   "orig_lang": "en",
+   "orig_text": "I miss my family very much and cry at night. Is there someone to talk to?",
+   "answer_start": 160.74,
+   "answer_lang": "sv",
+   "answer_text": "Jag saknar min familj mycket och gråter på nätterna. Finns det någon att prata med?",
+   "end": 167.95
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 169.45,
+   "orig_lang": "sv",
+   "orig_text": "Personalen och din gode man finns för samtal. Vid behov ordnar vi kontakt med barn- och ungdomspsykiatrin.",
+   "answer_start": 186.02,
+   "answer_lang": "en",
+   "answer_text": "Staff and your guardian can talk with you. If needed, we contact child and adolescent psychiatry.",
+   "end": 193.65
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 195.15,
+   "orig_lang": "en",
+   "orig_text": "How much money do I receive each month for clothes and leisure?",
+   "answer_start": 203.79,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket pengar får jag varje månad till kläder och fritid?",
+   "end": 208.59
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 210.09,
+   "orig_lang": "sv",
+   "orig_text": "Du får dagersättning och ett månadsbelopp för kläder och hygien. Personalen hjälper dig att planera inköpen.",
+   "answer_start": 227.1,
+   "answer_lang": "en",
+   "answer_text": "You receive a daily allowance and a monthly amount for clothes and hygiene. Staff help you plan shopping.",
+   "end": 234.8
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 236.3,
+   "orig_lang": "en",
+   "orig_text": "What happens if I receive a residence permit? Can I keep living here?",
+   "answer_start": 247.0,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag får uppehållstillstånd? Får jag bo kvar här?",
+   "end": 253.46
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 254.96,
+   "orig_lang": "sv",
+   "orig_text": "Då planerar socialtjänsten nästa boende, till exempel stödboende eller familjehem, tills du fyller arton eller tjugoett.",
+   "answer_start": 271.77,
+   "answer_lang": "en",
+   "answer_text": "Then social services plan your next housing, such as supported housing or a foster family, until you turn eighteen or twenty-one.",
+   "end": 280.39
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 281.89,
+   "orig_lang": "en",
+   "orig_text": "I want to start school and learn Swedish as soon as possible.",
+   "answer_start": 289.92,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill börja skolan så fort som möjligt och lära mig svenska.",
+   "end": 294.7
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 296.2,
+   "orig_lang": "sv",
+   "orig_text": "Skolan börjar nästa vecka med introduktionsprogram. Personalen följer med första dagen och tolk bokas.",
+   "answer_start": 312.83,
+   "answer_lang": "en",
+   "answer_text": "School starts with an introductory programme next week. Staff accompany you the first day and book an interpreter.",
+   "end": 321.01
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 322.51,
+   "orig_lang": "en",
+   "orig_text": "Thank you, it feels safe that staff are here when I wake up sad at night.",
+   "answer_start": 332.32,
+   "answer_lang": "sv",
+   "answer_text": "Tack, det känns tryggt att personalen finns här även på natten om jag vaknar och är ledsen.",
+   "end": 338.58
+  }
+ ],
+ "duration": 340.82
+}

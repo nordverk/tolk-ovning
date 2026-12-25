@@ -1,0 +1,299 @@
+{
+ "title": "打断与澄清技巧 (Avbryta och förtydliga)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "I dag övar vi att avbryta och be om förtydligande. Tolken får avbryta när avsnittet blir för långt.",
+   "en": "Today we'll practise interrupting and asking for clarification. If a passage is too long, the interpreter may interrupt."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag berättar om min barndom, sjukdom, familj och ekonomi i ett långt stycke utan paus.",
+   "en": "I tell my childhood, illness and family finances in a long passage without pausing."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Stopp där, tolken behöver översätta det sagda innan du fortsätter. Korta avsnitt ger bättre kvalitet.",
+   "en": "Stop, the interpreter needs to interpret what has been said before we continue. Short passages give better quality."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ordet lagom och begreppet fika är svåra att översätta till kinesiska exakt.",
+   "en": "Concepts like lagom and fika are hard to translate accurately into Chinese."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kulturbundna begrepp förklaras kort av tolken med markering att det är tolkens förtydligande, inte talarens ord.",
+   "en": "For cultural concepts the interpreter gives a brief explanation, making clear it's the interpreter's clarification, not the speaker's words."
+  },
+  {
+   "speaker": "client",
+   "sv": "Myndighetsord som bistånd, verkställighet och inhibition förstår jag inte.",
+   "en": "I don't understand official words like bistånd, verkställighet and inhibition."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Be handläggaren förklara facktermer på enkel svenska. Tolken översätter förklaringen, gissar inte betydelsen.",
+   "en": "Ask the assessor to explain terms in simple Swedish. The interpreter translates the explanation and doesn't guess the meaning."
+  },
+  {
+   "speaker": "client",
+   "sv": "Talaren mumlar och använder dialekt. Tolken hör inte allt som sägs.",
+   "en": "The speaker mumbles and uses dialect. The interpreter can't hear everything."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tolken ber om upprepning och tydligare tal. Det är professionellt, inte ett misslyckande.",
+   "en": "The interpreter asks for repetition and clearer speech. That's professional, not failure."
+  },
+  {
+   "speaker": "client",
+   "sv": "Två personer talar samtidigt i mötet och tolken kan inte översätta båda.",
+   "en": "Two people speak at the same time in the meeting, and the interpreter can't interpret both."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Mötesledaren ser till att en talar i taget. Tolken signalerar när det är dags att pausa.",
+   "en": "The meeting chair ensures one person at a time. The interpreter signals when to pause."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag sa fel datum och vill rätta mig. Ska tolken översätta rättelsen också?",
+   "en": "I said the wrong date and want to correct it. Does the interpreter translate the correction too?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, allt översätts inklusive rättelser och tvekan som bär betydelse. Tolken redigerar inte bort innehåll.",
+   "en": "Yes, everything is interpreted, including corrections and meaningful hesitations. The interpreter doesn't edit or delete content."
+  },
+  {
+   "speaker": "client",
+   "sv": "Känsliga ord om våld och sexualitet är svåra att säga inför tolk av annat kön.",
+   "en": "Words about violence and sex are hard to say in front of an interpreter of the opposite sex."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan önska tolkens kön vid känsliga samtal. Tolken översätter sakligt utan värdering.",
+   "en": "For sensitive conversations you may request the interpreter's gender. The interpreter translates objectively without judgement."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Nu vågar jag be om förtydligande i stället för att nicka utan att förstå.",
+   "en": "Thank you. Now I dare ask for clarification instead of nodding without understanding."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det förbättrar rättssäkerheten. Förståelse kontrolleras löpande i professionell tolkning.",
+   "en": "That improves legal certainty. Professional interpreting continuously checks understanding."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I dag övar vi att avbryta och be om förtydligande. Tolken får avbryta när avsnittet blir för långt.",
+   "answer_start": 16.61,
+   "answer_lang": "en",
+   "answer_text": "Today we'll practise interrupting and asking for clarification. If a passage is too long, the interpreter may interrupt.",
+   "end": 25.35
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 26.85,
+   "orig_lang": "en",
+   "orig_text": "I tell my childhood, illness and family finances in a long passage without pausing.",
+   "answer_start": 38.63,
+   "answer_lang": "sv",
+   "answer_text": "Jag berättar om min barndom, sjukdom, familj och ekonomi i ett långt stycke utan paus.",
+   "end": 46.29
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 47.79,
+   "orig_lang": "sv",
+   "orig_text": "Stopp där, tolken behöver översätta det sagda innan du fortsätter. Korta avsnitt ger bättre kvalitet.",
+   "answer_start": 64.84,
+   "answer_lang": "en",
+   "answer_text": "Stop, the interpreter needs to interpret what has been said before we continue. Short passages give better quality.",
+   "end": 73.07
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 74.57,
+   "orig_lang": "en",
+   "orig_text": "Concepts like lagom and fika are hard to translate accurately into Chinese.",
+   "answer_start": 85.5,
+   "answer_lang": "sv",
+   "answer_text": "Ordet lagom och begreppet fika är svåra att översätta till kinesiska exakt.",
+   "end": 92.02
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 93.52,
+   "orig_lang": "sv",
+   "orig_text": "Kulturbundna begrepp förklaras kort av tolken med markering att det är tolkens förtydligande, inte talarens ord.",
+   "answer_start": 108.36,
+   "answer_lang": "en",
+   "answer_text": "For cultural concepts the interpreter gives a brief explanation, making clear it's the interpreter's clarification, not the speaker's words.",
+   "end": 117.51
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 119.01,
+   "orig_lang": "en",
+   "orig_text": "I don't understand official words like bistånd, verkställighet and inhibition.",
+   "answer_start": 129.15,
+   "answer_lang": "sv",
+   "answer_text": "Myndighetsord som bistånd, verkställighet och inhibition förstår jag inte.",
+   "end": 135.4
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 136.9,
+   "orig_lang": "sv",
+   "orig_text": "Be handläggaren förklara facktermer på enkel svenska. Tolken översätter förklaringen, gissar inte betydelsen.",
+   "answer_start": 154.36,
+   "answer_lang": "en",
+   "answer_text": "Ask the assessor to explain terms in simple Swedish. The interpreter translates the explanation and doesn't guess the meaning.",
+   "end": 163.36
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 164.86,
+   "orig_lang": "en",
+   "orig_text": "The speaker mumbles and uses dialect. The interpreter can't hear everything.",
+   "answer_start": 176.64,
+   "answer_lang": "sv",
+   "answer_text": "Talaren mumlar och använder dialekt. Tolken hör inte allt som sägs.",
+   "end": 184.03
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 185.53,
+   "orig_lang": "sv",
+   "orig_text": "Tolken ber om upprepning och tydligare tal. Det är professionellt, inte ett misslyckande.",
+   "answer_start": 200.95,
+   "answer_lang": "en",
+   "answer_text": "The interpreter asks for repetition and clearer speech. That's professional, not failure.",
+   "end": 207.98
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 209.48,
+   "orig_lang": "en",
+   "orig_text": "Two people speak at the same time in the meeting, and the interpreter can't interpret both.",
+   "answer_start": 220.69,
+   "answer_lang": "sv",
+   "answer_text": "Två personer talar samtidigt i mötet och tolken kan inte översätta båda.",
+   "end": 226.54
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 228.04,
+   "orig_lang": "sv",
+   "orig_text": "Mötesledaren ser till att en talar i taget. Tolken signalerar när det är dags att pausa.",
+   "answer_start": 242.93,
+   "answer_lang": "en",
+   "answer_text": "The meeting chair ensures one person at a time. The interpreter signals when to pause.",
+   "end": 249.77
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 251.27,
+   "orig_lang": "en",
+   "orig_text": "I said the wrong date and want to correct it. Does the interpreter translate the correction too?",
+   "answer_start": 263.89,
+   "answer_lang": "sv",
+   "answer_text": "Jag sa fel datum och vill rätta mig. Ska tolken översätta rättelsen också?",
+   "end": 271.19
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 272.69,
+   "orig_lang": "sv",
+   "orig_text": "Ja, allt översätts inklusive rättelser och tvekan som bär betydelse. Tolken redigerar inte bort innehåll.",
+   "answer_start": 290.91,
+   "answer_lang": "en",
+   "answer_text": "Yes, everything is interpreted, including corrections and meaningful hesitations. The interpreter doesn't edit or delete content.",
+   "end": 300.56
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 302.06,
+   "orig_lang": "en",
+   "orig_text": "Words about violence and sex are hard to say in front of an interpreter of the opposite sex.",
+   "answer_start": 313.79,
+   "answer_lang": "sv",
+   "answer_text": "Känsliga ord om våld och sexualitet är svåra att säga inför tolk av annat kön.",
+   "end": 320.47
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 321.97,
+   "orig_lang": "sv",
+   "orig_text": "Du kan önska tolkens kön vid känsliga samtal. Tolken översätter sakligt utan värdering.",
+   "answer_start": 337.89,
+   "answer_lang": "en",
+   "answer_text": "For sensitive conversations you may request the interpreter's gender. The interpreter translates objectively without judgement.",
+   "end": 346.53
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 348.03,
+   "orig_lang": "en",
+   "orig_text": "Thank you. Now I dare ask for clarification instead of nodding without understanding.",
+   "answer_start": 360.46,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Nu vågar jag be om förtydligande i stället för att nicka utan att förstå.",
+   "end": 367.45
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 368.95,
+   "orig_lang": "sv",
+   "orig_text": "Det förbättrar rättssäkerheten. Förståelse kontrolleras löpande i professionell tolkning.",
+   "answer_start": 384.4,
+   "answer_lang": "en",
+   "answer_text": "That improves legal certainty. Professional interpreting continuously checks understanding.",
+   "end": 391.58
+  }
+ ],
+ "duration": 393.83
+}

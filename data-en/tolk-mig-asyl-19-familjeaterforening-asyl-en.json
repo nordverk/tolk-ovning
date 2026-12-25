@@ -1,0 +1,299 @@
+{
+ "title": "难民家庭团聚 (Familjeåterförening för flyktingar)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har fått flyktingstatus och vill att din fru och era två barn ska komma till Sverige. Vi går igenom ansökan.",
+   "en": "You've been granted refugee status and want your wife and two children to come to Sweden. We'll go through the application."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ja, de är kvar i grannlandet till vårt hemland. Jag har inte sett barnen på två år.",
+   "en": "Yes, they're in a neighbouring country to our home country. I haven't seen the children for two years."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Som flykting kan du undantas från försörjnings- och bostadskravet om familjen ansöker inom tre månader från ditt tillstånd.",
+   "en": "As a refugee, if your family applies within three months of your permit, you can be exempt from maintenance and housing requirements."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det har gått sex veckor, så vi hinner. Var ansöker min fru?",
+   "en": "It's been six weeks, so we're still in time. Where does my wife apply?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ansökan görs på Migrationsverkets webbplats. Sedan besöker familjen en svensk ambassad för intervju och passkontroll.",
+   "en": "The application is submitted on the Migration Agency website. Then the family goes to the Swedish embassy for interview and passport checks."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnen har inga pass. Hur löser vi det?",
+   "en": "The children don't have passports. How is that solved?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Om pass saknas kan ambassaden utfärda främlingspass för resan efter att tillstånd beviljats, om identiteten är klarlagd.",
+   "en": "If there are no passports, once identity is confirmed and the permit granted, the embassy can issue an alien's passport for travel."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vilka handlingar behöver vi visa för att bevisa att vi är familj?",
+   "en": "What documents do we need to show we're a family?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vigselbevis, barnens födelseattester och familjebok om ni har. Saknas handlingar kan DNA-analys bli aktuell för barnen.",
+   "en": "Marriage certificate, children's birth certificates and household register if available. If documents are missing, the children may need DNA analysis."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång tid tar handläggningen? Barnen går inte i skola där de bor nu.",
+   "en": "How long does processing take? The children aren't in school where they live now."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tyvärr ofta många månader, ibland över ett år. Ni kan begära förtur om det finns särskilda skäl, till exempel sjukdom.",
+   "en": "Unfortunately usually many months, sometimes over a year. For special reasons such as illness, priority processing can be requested."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får min fru arbeta när hon kommer hit och hur länge gäller tillståndet?",
+   "en": "Can my wife work when she comes? How long is the permit valid?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hon får tillstånd för samma tid som du och rätt att arbeta. Barnen får gå i skola och förskola.",
+   "en": "She receives a permit for the same period as you, with the right to work. The children can attend school and nursery."
+  },
+  {
+   "speaker": "client",
+   "sv": "Måste jag ha en egen lägenhet när de kommer, trots undantaget?",
+   "en": "Despite the exemption, must I have my own flat when they arrive?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Undantaget gäller kravet vid ansökan, men kommunen hjälper er med bosättning när familjen anländer.",
+   "en": "The exemption applies to requirements at application, but when the family arrives the municipality helps you settle."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag börjar ansökan i kväll med hjälp av en vän som kan svenska. Tack för informationen.",
+   "en": "I'll start the application tonight with help from a friend who knows Swedish. Thank you for the information."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Spara ansökningsnumret och meddela oss om familjens adress ändras. Lycka till med återföreningen.",
+   "en": "Save the application number and notify us if the family's address changes. Good luck with the reunification."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har fått flyktingstatus och vill att din fru och era två barn ska komma till Sverige. Vi går igenom ansökan.",
+   "answer_start": 16.66,
+   "answer_lang": "en",
+   "answer_text": "You've been granted refugee status and want your wife and two children to come to Sweden. We'll go through the application.",
+   "end": 24.94
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 26.44,
+   "orig_lang": "en",
+   "orig_text": "Yes, they're in a neighbouring country to our home country. I haven't seen the children for two years.",
+   "answer_start": 40.32,
+   "answer_lang": "sv",
+   "answer_text": "Ja, de är kvar i grannlandet till vårt hemland. Jag har inte sett barnen på två år.",
+   "end": 48.07
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 49.57,
+   "orig_lang": "sv",
+   "orig_text": "Som flykting kan du undantas från försörjnings- och bostadskravet om familjen ansöker inom tre månader från ditt tillstånd.",
+   "answer_start": 65.69,
+   "answer_lang": "en",
+   "answer_text": "As a refugee, if your family applies within three months of your permit, you can be exempt from maintenance and housing requirements.",
+   "end": 74.29
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 75.79,
+   "orig_lang": "en",
+   "orig_text": "It's been six weeks, so we're still in time. Where does my wife apply?",
+   "answer_start": 87.61,
+   "answer_lang": "sv",
+   "answer_text": "Det har gått sex veckor, så vi hinner. Var ansöker min fru?",
+   "end": 94.01
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 95.51,
+   "orig_lang": "sv",
+   "orig_text": "Ansökan görs på Migrationsverkets webbplats. Sedan besöker familjen en svensk ambassad för intervju och passkontroll.",
+   "answer_start": 114.66,
+   "answer_lang": "en",
+   "answer_text": "The application is submitted on the Migration Agency website. Then the family goes to the Swedish embassy for interview and passport checks.",
+   "end": 124.55
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 126.05,
+   "orig_lang": "en",
+   "orig_text": "The children don't have passports. How is that solved?",
+   "answer_start": 135.72,
+   "answer_lang": "sv",
+   "answer_text": "Barnen har inga pass. Hur löser vi det?",
+   "end": 141.29
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 142.79,
+   "orig_lang": "sv",
+   "orig_text": "Om pass saknas kan ambassaden utfärda främlingspass för resan efter att tillstånd beviljats, om identiteten är klarlagd.",
+   "answer_start": 159.23,
+   "answer_lang": "en",
+   "answer_text": "If there are no passports, once identity is confirmed and the permit granted, the embassy can issue an alien's passport for travel.",
+   "end": 167.92
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 169.42,
+   "orig_lang": "en",
+   "orig_text": "What documents do we need to show we're a family?",
+   "answer_start": 176.38,
+   "answer_lang": "sv",
+   "answer_text": "Vilka handlingar behöver vi visa för att bevisa att vi är familj?",
+   "end": 181.23
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 182.73,
+   "orig_lang": "sv",
+   "orig_text": "Vigselbevis, barnens födelseattester och familjebok om ni har. Saknas handlingar kan DNA-analys bli aktuell för barnen.",
+   "answer_start": 202.92,
+   "answer_lang": "en",
+   "answer_text": "Marriage certificate, children's birth certificates and household register if available. If documents are missing, the children may need DNA analysis.",
+   "end": 213.72
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 215.22,
+   "orig_lang": "en",
+   "orig_text": "How long does processing take? The children aren't in school where they live now.",
+   "answer_start": 226.9,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid tar handläggningen? Barnen går inte i skola där de bor nu.",
+   "end": 233.91
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 235.41,
+   "orig_lang": "sv",
+   "orig_text": "Tyvärr ofta många månader, ibland över ett år. Ni kan begära förtur om det finns särskilda skäl, till exempel sjukdom.",
+   "answer_start": 254.47,
+   "answer_lang": "en",
+   "answer_text": "Unfortunately usually many months, sometimes over a year. For special reasons such as illness, priority processing can be requested.",
+   "end": 264.46
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 265.96,
+   "orig_lang": "en",
+   "orig_text": "Can my wife work when she comes? How long is the permit valid?",
+   "answer_start": 276.43,
+   "answer_lang": "sv",
+   "answer_text": "Får min fru arbeta när hon kommer hit och hur länge gäller tillståndet?",
+   "end": 281.91
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 283.41,
+   "orig_lang": "sv",
+   "orig_text": "Hon får tillstånd för samma tid som du och rätt att arbeta. Barnen får gå i skola och förskola.",
+   "answer_start": 298.91,
+   "answer_lang": "en",
+   "answer_text": "She receives a permit for the same period as you, with the right to work. The children can attend school and nursery.",
+   "end": 307.16
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 308.66,
+   "orig_lang": "en",
+   "orig_text": "Despite the exemption, must I have my own flat when they arrive?",
+   "answer_start": 317.53,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag ha en egen lägenhet när de kommer, trots undantaget?",
+   "end": 323.31
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 324.81,
+   "orig_lang": "sv",
+   "orig_text": "Undantaget gäller kravet vid ansökan, men kommunen hjälper er med bosättning när familjen anländer.",
+   "answer_start": 338.8,
+   "answer_lang": "en",
+   "answer_text": "The exemption applies to requirements at application, but when the family arrives the municipality helps you settle.",
+   "end": 346.27
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 347.77,
+   "orig_lang": "en",
+   "orig_text": "I'll start the application tonight with help from a friend who knows Swedish. Thank you for the information.",
+   "answer_start": 361.56,
+   "answer_lang": "sv",
+   "answer_text": "Jag börjar ansökan i kväll med hjälp av en vän som kan svenska. Tack för informationen.",
+   "end": 369.53
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 371.03,
+   "orig_lang": "sv",
+   "orig_text": "Spara ansökningsnumret och meddela oss om familjens adress ändras. Lycka till med återföreningen.",
+   "answer_start": 387.66,
+   "answer_lang": "en",
+   "answer_text": "Save the application number and notify us if the family's address changes. Good luck with the reunification.",
+   "end": 395.65
+  }
+ ],
+ "duration": 397.91
+}

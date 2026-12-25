@@ -1,0 +1,282 @@
+{
+ "title": "养老住所申请被拒申诉 (Avslag på boendeansökan)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Kommunen har avslagit din ansökan om särskilt boende. I dag förklarar jag beslutet och hur du överklagar.",
+   "en": "The municipality has refused your application for special housing. Today I'll explain the decision and how to appeal."
+  },
+  {
+   "speaker": "client",
+   "sv": "Varför avslag? Jag är 88 år, ramlar ofta och hemtjänsten räcker inte. Jag förstår inte.",
+   "en": "Why refused? I'm 88, fall often, and home care isn't enough. I don't understand."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Motiveringen är att behovet kan tillgodoses med utökad hemtjänst, nattpatrull och trygghetslarm i hemmet.",
+   "en": "The reason is that your needs can be met at home with increased home care, night patrols and a personal alarm."
+  },
+  {
+   "speaker": "client",
+   "sv": "Men jag är ensam 20 timmar om dygnet och rädd. Räknas inte trygghet?",
+   "en": "But I'm alone twenty hours a day and very frightened. Doesn't a sense of security count?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jo, trygghet och social isolering ska vägas in. Det är viktigt att beskriva det konkret i överklagandet.",
+   "en": "It does, security and social isolation should be taken into account. It's important to describe that concretely in the appeal."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång tid har jag på mig att överklaga, och vart skickar jag det?",
+   "en": "How long do I have to appeal, and where do I send it?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tre veckor från att du fick beslutet. Överklagandet skickas till kommunen som skickar vidare till förvaltningsrätten.",
+   "en": "Three weeks from receiving the decision. The appeal is sent to the municipality, which forwards it to the administrative court."
+  },
+  {
+   "speaker": "client",
+   "sv": "Behöver jag advokat? Jag har ingen ork att skriva långa brev på svenska.",
+   "en": "Do I need a lawyer? I don't have the energy to write a long letter in Swedish."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan få hjälp av anhörig, god man eller juridiskt ombud. Rättshjälp prövas utifrån inkomst.",
+   "en": "You can get help from a relative, guardian or legal representative. Legal aid is assessed against income."
+  },
+  {
+   "speaker": "client",
+   "sv": "Läkaren skrev ett intyg om demens och fallrisk. Bifogades det verkligen?",
+   "en": "The doctor wrote a certificate about dementia and fall risk. Was it really attached?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Intyget finns i akten. I överklagandet kan vi begära ny medicinsk bedömning och hembesök.",
+   "en": "The certificate is in the file. In the appeal we can request a new medical assessment and home visit."
+  },
+  {
+   "speaker": "client",
+   "sv": "Under tiden jag väntar, kan jag få mer hemtjänst så jag inte ramlar igen?",
+   "en": "While waiting, can I get more home care so I don't fall again?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, vi ansöker parallellt om utökade insatser och korttidsboende vid akut försämring.",
+   "en": "Yes, we'll simultaneously apply for increased services, and short-term housing if there's acute deterioration."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min dotter skriver överklagandet med mig i helgen. Vad ska stå först?",
+   "en": "My daughter will write the appeal with me at the weekend. What should the beginning say?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Skriv vilket beslut det gäller, datum, vad du yrkar och varför hemtjänst inte räcker. Bifoga läkarintyget.",
+   "en": "State which decision it concerns, the date, what you're requesting, and why home care isn't enough. Attach the doctor's certificate."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack för att du förklarar. Jag vill bo tryggt mina sista år, inte vara rädd varje natt.",
+   "en": "Thank you for explaining. I want to live securely in my old age, not be afraid every night."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen har avslagit din ansökan om särskilt boende. I dag förklarar jag beslutet och hur du överklagar.",
+   "answer_start": 16.9,
+   "answer_lang": "en",
+   "answer_text": "The municipality has refused your application for special housing. Today I'll explain the decision and how to appeal.",
+   "end": 25.54
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 27.04,
+   "orig_lang": "en",
+   "orig_text": "Why refused? I'm 88, fall often, and home care isn't enough. I don't understand.",
+   "answer_start": 42.7,
+   "answer_lang": "sv",
+   "answer_text": "Varför avslag? Jag är 88 år, ramlar ofta och hemtjänsten räcker inte. Jag förstår inte.",
+   "end": 52.95
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 54.45,
+   "orig_lang": "sv",
+   "orig_text": "Motiveringen är att behovet kan tillgodoses med utökad hemtjänst, nattpatrull och trygghetslarm i hemmet.",
+   "answer_start": 69.11,
+   "answer_lang": "en",
+   "answer_text": "The reason is that your needs can be met at home with increased home care, night patrols and a personal alarm.",
+   "end": 75.91
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 77.41,
+   "orig_lang": "en",
+   "orig_text": "But I'm alone twenty hours a day and very frightened. Doesn't a sense of security count?",
+   "answer_start": 90.59,
+   "answer_lang": "sv",
+   "answer_text": "Men jag är ensam 20 timmar om dygnet och rädd. Räknas inte trygghet?",
+   "end": 97.7
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 99.2,
+   "orig_lang": "sv",
+   "orig_text": "Jo, trygghet och social isolering ska vägas in. Det är viktigt att beskriva det konkret i överklagandet.",
+   "answer_start": 117.18,
+   "answer_lang": "en",
+   "answer_text": "It does, security and social isolation should be taken into account. It's important to describe that concretely in the appeal.",
+   "end": 126.44
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 127.94,
+   "orig_lang": "en",
+   "orig_text": "How long do I have to appeal, and where do I send it?",
+   "answer_start": 135.6,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid har jag på mig att överklaga, och vart skickar jag det?",
+   "end": 140.45
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 141.95,
+   "orig_lang": "sv",
+   "orig_text": "Tre veckor från att du fick beslutet. Överklagandet skickas till kommunen som skickar vidare till förvaltningsrätten.",
+   "answer_start": 159.09,
+   "answer_lang": "en",
+   "answer_text": "Three weeks from receiving the decision. The appeal is sent to the municipality, which forwards it to the administrative court.",
+   "end": 167.97
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 169.47,
+   "orig_lang": "en",
+   "orig_text": "Do I need a lawyer? I don't have the energy to write a long letter in Swedish.",
+   "answer_start": 180.78,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag advokat? Jag har ingen ork att skriva långa brev på svenska.",
+   "end": 188.03
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 189.53,
+   "orig_lang": "sv",
+   "orig_text": "Du kan få hjälp av anhörig, god man eller juridiskt ombud. Rättshjälp prövas utifrån inkomst.",
+   "answer_start": 206.53,
+   "answer_lang": "en",
+   "answer_text": "You can get help from a relative, guardian or legal representative. Legal aid is assessed against income.",
+   "end": 214.55
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 216.05,
+   "orig_lang": "en",
+   "orig_text": "The doctor wrote a certificate about dementia and fall risk. Was it really attached?",
+   "answer_start": 228.11,
+   "answer_lang": "sv",
+   "answer_text": "Läkaren skrev ett intyg om demens och fallrisk. Bifogades det verkligen?",
+   "end": 235.91
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 237.41,
+   "orig_lang": "sv",
+   "orig_text": "Intyget finns i akten. I överklagandet kan vi begära ny medicinsk bedömning och hembesök.",
+   "answer_start": 253.25,
+   "answer_lang": "en",
+   "answer_text": "The certificate is in the file. In the appeal we can request a new medical assessment and home visit.",
+   "end": 260.62
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 262.12,
+   "orig_lang": "en",
+   "orig_text": "While waiting, can I get more home care so I don't fall again?",
+   "answer_start": 270.67,
+   "answer_lang": "sv",
+   "answer_text": "Under tiden jag väntar, kan jag få mer hemtjänst så jag inte ramlar igen?",
+   "end": 276.05
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 277.55,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vi ansöker parallellt om utökade insatser och korttidsboende vid akut försämring.",
+   "answer_start": 291.32,
+   "answer_lang": "en",
+   "answer_text": "Yes, we'll simultaneously apply for increased services, and short-term housing if there's acute deterioration.",
+   "end": 298.91
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 300.41,
+   "orig_lang": "en",
+   "orig_text": "My daughter will write the appeal with me at the weekend. What should the beginning say?",
+   "answer_start": 312.0,
+   "answer_lang": "sv",
+   "answer_text": "Min dotter skriver överklagandet med mig i helgen. Vad ska stå först?",
+   "end": 319.13
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 320.63,
+   "orig_lang": "sv",
+   "orig_text": "Skriv vilket beslut det gäller, datum, vad du yrkar och varför hemtjänst inte räcker. Bifoga läkarintyget.",
+   "answer_start": 339.41,
+   "answer_lang": "en",
+   "answer_text": "State which decision it concerns, the date, what you're requesting, and why home care isn't enough. Attach the doctor's certificate.",
+   "end": 349.2
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 350.7,
+   "orig_lang": "en",
+   "orig_text": "Thank you for explaining. I want to live securely in my old age, not be afraid every night.",
+   "answer_start": 364.16,
+   "answer_lang": "sv",
+   "answer_text": "Tack för att du förklarar. Jag vill bo tryggt mina sista år, inte vara rädd varje natt.",
+   "end": 371.85
+  }
+ ],
+ "duration": 374.08
+}

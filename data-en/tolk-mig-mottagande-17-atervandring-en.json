@@ -1,0 +1,299 @@
+{
+ "title": "自愿回国定居 (Återvandring)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har permanent uppehållstillstånd men funderar på att flytta tillbaka till hemlandet. Vi pratar om återvandring.",
+   "en": "You have a permanent residence permit but are considering moving back to your home country. We'll discuss voluntary repatriation."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mina föräldrar är gamla och behöver mig. Jag har bott i Sverige i åtta år men hjärtat är hemma.",
+   "en": "My parents are elderly and need me. I've lived in Sweden eight years, but my heart is at home."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Återvandring är frivillig. Migrationsverket kan ge bidrag till resa och återetablering för den som återvandrar permanent.",
+   "en": "Repatriation is voluntary. The Migration Agency can provide travel and reintegration grants for those returning permanently."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur stort är bidraget och vad ska det användas till?",
+   "en": "How much is the grant, and what is it for?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bidraget prövas individuellt och kan täcka resa och startkostnader i hemlandet, till exempel bostad eller företag.",
+   "en": "The grant is assessed case by case and can cover travel and start-up costs in your home country, such as housing or a business."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer med mitt permanenta uppehållstillstånd om jag flyttar?",
+   "en": "What happens to my permanent residence permit if I move?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tillståndet kan återkallas om du bosätter dig utomlands. Vid återvandring med bidrag återkallas det normalt i samband med flytten.",
+   "en": "If you settle abroad, the permit can be revoked. When returning with a grant, it's usually revoked on moving."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag ångra mig och komma tillbaka till Sverige senare?",
+   "en": "Can I change my mind and return to Sweden later?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Om tillståndet återkallats måste du ansöka om nytt tillstånd på annan grund. Det finns ingen garanti att få det.",
+   "en": "If the permit is revoked, you must apply for a new permit on other grounds. There's no guarantee of receiving one."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer med min pension och mina besparingar i Sverige?",
+   "en": "What happens to my pension and savings in Sweden?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Intjänad pension kan i många fall betalas ut utomlands. Kontakta Pensionsmyndigheten och banken före flytten.",
+   "en": "Accrued pension can in many cases be paid abroad. Contact the Pensions Agency and bank before moving."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnen är födda här och går i svensk skola. Hur tänker man kring dem?",
+   "en": "The children were born here and attend Swedish school. How should they be considered?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Barnens bästa och deras anknytning till Sverige bör vägas in. Prata med skolan och familjen innan beslut.",
+   "en": "The children's best interests and their ties to Sweden should be considered. Talk with the school and family before deciding."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag behöver tid att tänka och prata med familjen. Kan jag få informationen skriftligt?",
+   "en": "I need time to think and talk with my family. Can I get written information?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Självklart. Här är en broschyr om återvandring och kontaktuppgifter till Migrationsverkets återvandringshandläggare.",
+   "en": "Of course. Here's the repatriation brochure and contact details for the Migration Agency's repatriation officers."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, jag läser broschyren hemma och återkommer när familjen har pratat igenom det.",
+   "en": "Thank you, I'll read the brochure at home and reply after discussing with family."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ta den tid du behöver. Beslutet ska vara genomtänkt, eftersom det påverkar hela familjen.",
+   "en": "Take your time. The decision should be well considered, as it affects the whole family."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har permanent uppehållstillstånd men funderar på att flytta tillbaka till hemlandet. Vi pratar om återvandring.",
+   "answer_start": 17.22,
+   "answer_lang": "en",
+   "answer_text": "You have a permanent residence permit but are considering moving back to your home country. We'll discuss voluntary repatriation.",
+   "end": 25.79
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 27.29,
+   "orig_lang": "en",
+   "orig_text": "My parents are elderly and need me. I've lived in Sweden eight years, but my heart is at home.",
+   "answer_start": 41.13,
+   "answer_lang": "sv",
+   "answer_text": "Mina föräldrar är gamla och behöver mig. Jag har bott i Sverige i åtta år men hjärtat är hemma.",
+   "end": 49.61
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 51.11,
+   "orig_lang": "sv",
+   "orig_text": "Återvandring är frivillig. Migrationsverket kan ge bidrag till resa och återetablering för den som återvandrar permanent.",
+   "answer_start": 69.69,
+   "answer_lang": "en",
+   "answer_text": "Repatriation is voluntary. The Migration Agency can provide travel and reintegration grants for those returning permanently.",
+   "end": 78.93
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 80.43,
+   "orig_lang": "en",
+   "orig_text": "How much is the grant, and what is it for?",
+   "answer_start": 87.2,
+   "answer_lang": "sv",
+   "answer_text": "Hur stort är bidraget och vad ska det användas till?",
+   "end": 91.67
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 93.17,
+   "orig_lang": "sv",
+   "orig_text": "Bidraget prövas individuellt och kan täcka resa och startkostnader i hemlandet, till exempel bostad eller företag.",
+   "answer_start": 109.09,
+   "answer_lang": "en",
+   "answer_text": "The grant is assessed case by case and can cover travel and start-up costs in your home country, such as housing or a business.",
+   "end": 117.27
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 118.77,
+   "orig_lang": "en",
+   "orig_text": "What happens to my permanent residence permit if I move?",
+   "answer_start": 126.8,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer med mitt permanenta uppehållstillstånd om jag flyttar?",
+   "end": 131.82
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 133.32,
+   "orig_lang": "sv",
+   "orig_text": "Tillståndet kan återkallas om du bosätter dig utomlands. Vid återvandring med bidrag återkallas det normalt i samband med flytten.",
+   "answer_start": 153.27,
+   "answer_lang": "en",
+   "answer_text": "If you settle abroad, the permit can be revoked. When returning with a grant, it's usually revoked on moving.",
+   "end": 161.45
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 162.95,
+   "orig_lang": "en",
+   "orig_text": "Can I change my mind and return to Sweden later?",
+   "answer_start": 170.09,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag ångra mig och komma tillbaka till Sverige senare?",
+   "end": 174.56
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 176.06,
+   "orig_lang": "sv",
+   "orig_text": "Om tillståndet återkallats måste du ansöka om nytt tillstånd på annan grund. Det finns ingen garanti att få det.",
+   "answer_start": 193.5,
+   "answer_lang": "en",
+   "answer_text": "If the permit is revoked, you must apply for a new permit on other grounds. There's no guarantee of receiving one.",
+   "end": 201.87
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 203.37,
+   "orig_lang": "en",
+   "orig_text": "What happens to my pension and savings in Sweden?",
+   "answer_start": 210.89,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer med min pension och mina besparingar i Sverige?",
+   "end": 215.5
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 217.0,
+   "orig_lang": "sv",
+   "orig_text": "Intjänad pension kan i många fall betalas ut utomlands. Kontakta Pensionsmyndigheten och banken före flytten.",
+   "answer_start": 234.89,
+   "answer_lang": "en",
+   "answer_text": "Accrued pension can in many cases be paid abroad. Contact the Pensions Agency and bank before moving.",
+   "end": 242.62
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 244.12,
+   "orig_lang": "en",
+   "orig_text": "The children were born here and attend Swedish school. How should they be considered?",
+   "answer_start": 255.66,
+   "answer_lang": "sv",
+   "answer_text": "Barnen är födda här och går i svensk skola. Hur tänker man kring dem?",
+   "end": 262.77
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 264.27,
+   "orig_lang": "sv",
+   "orig_text": "Barnens bästa och deras anknytning till Sverige bör vägas in. Prata med skolan och familjen innan beslut.",
+   "answer_start": 281.31,
+   "answer_lang": "en",
+   "answer_text": "The children's best interests and their ties to Sweden should be considered. Talk with the school and family before deciding.",
+   "end": 289.88
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 291.38,
+   "orig_lang": "en",
+   "orig_text": "I need time to think and talk with my family. Can I get written information?",
+   "answer_start": 302.5,
+   "answer_lang": "sv",
+   "answer_text": "Jag behöver tid att tänka och prata med familjen. Kan jag få informationen skriftligt?",
+   "end": 309.97
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 311.47,
+   "orig_lang": "sv",
+   "orig_text": "Självklart. Här är en broschyr om återvandring och kontaktuppgifter till Migrationsverkets återvandringshandläggare.",
+   "answer_start": 328.93,
+   "answer_lang": "en",
+   "answer_text": "Of course. Here's the repatriation brochure and contact details for the Migration Agency's repatriation officers.",
+   "end": 337.31
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 338.81,
+   "orig_lang": "en",
+   "orig_text": "Thank you, I'll read the brochure at home and reply after discussing with family.",
+   "answer_start": 348.62,
+   "answer_lang": "sv",
+   "answer_text": "Tack, jag läser broschyren hemma och återkommer när familjen har pratat igenom det.",
+   "end": 354.72
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 356.22,
+   "orig_lang": "sv",
+   "orig_text": "Ta den tid du behöver. Beslutet ska vara genomtänkt, eftersom det påverkar hela familjen.",
+   "answer_start": 371.72,
+   "answer_lang": "en",
+   "answer_text": "Take your time. The decision should be well considered, as it affects the whole family.",
+   "end": 378.28
+  }
+ ],
+ "duration": 380.58
+}

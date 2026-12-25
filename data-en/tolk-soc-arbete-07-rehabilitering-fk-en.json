@@ -1,0 +1,282 @@
+{
+ "title": "社保康复协调 (Rehabilitering Försäkringskassan)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkomna till avstämningsmöte. Syftet är en plan för återgång i arbete efter sex månaders sjukskrivning.",
+   "en": "Welcome to the coordination meeting. The purpose is to draw up a return-to-work plan after six months of sick leave."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har kronisk ryggsmärta efter diskbråck. Tunga lyft på lagret klarar jag inte längre.",
+   "en": "After a slipped disc I have chronic back pain. I can no longer do heavy lifting in the warehouse."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Arbetsgivaren ska utreda anpassning och omplacering. Finns lättare uppgifter, till exempel orderplock med hjälpmedel?",
+   "en": "The employer should investigate adaptations and redeployment. Are there lighter tasks, for example picking orders with aids?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Chefen säger att alla ska kunna allt. Men jag har arbetat där i tio år och vill stanna.",
+   "en": "The manager says everyone should be able to do everything. But I've worked there ten years and want to stay."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Arbetsmiljölagen kräver anpassning efter arbetstagarens förutsättningar. Företagshälsovården gör funktionsbedömning.",
+   "en": "The Work Environment Act requires adaptation to the employee's conditions. Occupational health services do a functional assessment."
+  },
+  {
+   "speaker": "client",
+   "sv": "Arbetsträning har jag hört om. Får jag behålla sjukpenningen under träningen?",
+   "en": "I've heard about work training. Do I keep sickness benefit during training?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Arbetsträning hos arbetsgivaren kan ske med rehabiliteringspenning, upp till tre månader i taget.",
+   "en": "Work training at the employer can be done with rehabilitation benefit, up to three months at a time."
+  },
+  {
+   "speaker": "client",
+   "sv": "Sjukgymnasten säger att rörelse är bra, men lyft över tio kilo ska undvikas.",
+   "en": "The physiotherapist says exercise helps, but avoid lifting more than ten kilos."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Planen: arbetsträning 50 procent i fyra veckor, sedan utvärdering. Hjälpmedel: lyftbord och vagnar.",
+   "en": "The plan: work training at 50 per cent for four weeks, then assessment. Aids: a height-adjustable table and a trolley."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om det inte fungerar hos arbetsgivaren, vad händer då med min anställning?",
+   "en": "If it doesn't work at the employer, what happens to my employment?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då prövas omställning via Arbetsförmedlingen och eventuell sjukersättning om arbetsförmågan är stadigvarande nedsatt.",
+   "en": "Then transition through the employment service is examined, and possibly sickness compensation if work capacity is reduced long-term."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill omskola mig till truckförare med sittande arbete. Finns det stöd?",
+   "en": "I'd like to retrain as a seated forklift driver. Is there support?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Arbetslivsinriktad rehabilitering kan omfatta utbildning om det leder till arbete du klarar.",
+   "en": "Work-oriented rehabilitation can include education, if it leads to a job you can manage."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ekonomin är pressad med sjukpenning. Finns det extra stöd för familjen?",
+   "en": "Finances are tight on sickness benefit. Is there extra support for the family?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bostadsbidrag och ekonomiskt bistånd prövas utifrån inkomst. Vi bokar budgetrådgivning.",
+   "en": "Housing allowance and financial assistance are assessed against income. We'll book budget counselling."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack för planen. Jag börjar arbetsträning på måndag med lättare uppgifter.",
+   "en": "Thank you for the plan. I'll start work training with lighter tasks on Monday."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkomna till avstämningsmöte. Syftet är en plan för återgång i arbete efter sex månaders sjukskrivning.",
+   "answer_start": 17.6,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the coordination meeting. The purpose is to draw up a return-to-work plan after six months of sick leave.",
+   "end": 26.24
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 27.74,
+   "orig_lang": "en",
+   "orig_text": "After a slipped disc I have chronic back pain. I can no longer do heavy lifting in the warehouse.",
+   "answer_start": 41.39,
+   "answer_lang": "sv",
+   "answer_text": "Jag har kronisk ryggsmärta efter diskbråck. Tunga lyft på lagret klarar jag inte längre.",
+   "end": 49.31
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 50.81,
+   "orig_lang": "sv",
+   "orig_text": "Arbetsgivaren ska utreda anpassning och omplacering. Finns lättare uppgifter, till exempel orderplock med hjälpmedel?",
+   "answer_start": 68.89,
+   "answer_lang": "en",
+   "answer_text": "The employer should investigate adaptations and redeployment. Are there lighter tasks, for example picking orders with aids?",
+   "end": 77.75
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 79.25,
+   "orig_lang": "en",
+   "orig_text": "The manager says everyone should be able to do everything. But I've worked there ten years and want to stay.",
+   "answer_start": 93.04,
+   "answer_lang": "sv",
+   "answer_text": "Chefen säger att alla ska kunna allt. Men jag har arbetat där i tio år och vill stanna.",
+   "end": 101.06
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 102.56,
+   "orig_lang": "sv",
+   "orig_text": "Arbetsmiljölagen kräver anpassning efter arbetstagarens förutsättningar. Företagshälsovården gör funktionsbedömning.",
+   "answer_start": 121.25,
+   "answer_lang": "en",
+   "answer_text": "The Work Environment Act requires adaptation to the employee's conditions. Occupational health services do a functional assessment.",
+   "end": 130.75
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 132.25,
+   "orig_lang": "en",
+   "orig_text": "I've heard about work training. Do I keep sickness benefit during training?",
+   "answer_start": 143.32,
+   "answer_lang": "sv",
+   "answer_text": "Arbetsträning har jag hört om. Får jag behålla sjukpenningen under träningen?",
+   "end": 150.34
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 151.84,
+   "orig_lang": "sv",
+   "orig_text": "Arbetsträning hos arbetsgivaren kan ske med rehabiliteringspenning, upp till tre månader i taget.",
+   "answer_start": 165.29,
+   "answer_lang": "en",
+   "answer_text": "Work training at the employer can be done with rehabilitation benefit, up to three months at a time.",
+   "end": 171.89
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 173.39,
+   "orig_lang": "en",
+   "orig_text": "The physiotherapist says exercise helps, but avoid lifting more than ten kilos.",
+   "answer_start": 184.51,
+   "answer_lang": "sv",
+   "answer_text": "Sjukgymnasten säger att rörelse är bra, men lyft över tio kilo ska undvikas.",
+   "end": 191.11
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 192.61,
+   "orig_lang": "sv",
+   "orig_text": "Planen: arbetsträning 50 procent i fyra veckor, sedan utvärdering. Hjälpmedel: lyftbord och vagnar.",
+   "answer_start": 211.4,
+   "answer_lang": "en",
+   "answer_text": "The plan: work training at 50 per cent for four weeks, then assessment. Aids: a height-adjustable table and a trolley.",
+   "end": 220.54
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 222.04,
+   "orig_lang": "en",
+   "orig_text": "If it doesn't work at the employer, what happens to my employment?",
+   "answer_start": 230.68,
+   "answer_lang": "sv",
+   "answer_text": "Om det inte fungerar hos arbetsgivaren, vad händer då med min anställning?",
+   "end": 236.08
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 237.58,
+   "orig_lang": "sv",
+   "orig_text": "Då prövas omställning via Arbetsförmedlingen och eventuell sjukersättning om arbetsförmågan är stadigvarande nedsatt.",
+   "answer_start": 253.51,
+   "answer_lang": "en",
+   "answer_text": "Then transition through the employment service is examined, and possibly sickness compensation if work capacity is reduced long-term.",
+   "end": 262.27
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 263.77,
+   "orig_lang": "en",
+   "orig_text": "I'd like to retrain as a seated forklift driver. Is there support?",
+   "answer_start": 274.7,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill omskola mig till truckförare med sittande arbete. Finns det stöd?",
+   "end": 281.55
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 283.05,
+   "orig_lang": "sv",
+   "orig_text": "Arbetslivsinriktad rehabilitering kan omfatta utbildning om det leder till arbete du klarar.",
+   "answer_start": 295.85,
+   "answer_lang": "en",
+   "answer_text": "Work-oriented rehabilitation can include education, if it leads to a job you can manage.",
+   "end": 302.09
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 303.59,
+   "orig_lang": "en",
+   "orig_text": "Finances are tight on sickness benefit. Is there extra support for the family?",
+   "answer_start": 315.46,
+   "answer_lang": "sv",
+   "answer_text": "Ekonomin är pressad med sjukpenning. Finns det extra stöd för familjen?",
+   "end": 323.0
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 324.5,
+   "orig_lang": "sv",
+   "orig_text": "Bostadsbidrag och ekonomiskt bistånd prövas utifrån inkomst. Vi bokar budgetrådgivning.",
+   "answer_start": 341.45,
+   "answer_lang": "en",
+   "answer_text": "Housing allowance and financial assistance are assessed against income. We'll book budget counselling.",
+   "end": 348.61
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 350.11,
+   "orig_lang": "en",
+   "orig_text": "Thank you for the plan. I'll start work training with lighter tasks on Monday.",
+   "answer_start": 361.7,
+   "answer_lang": "sv",
+   "answer_text": "Tack för planen. Jag börjar arbetsträning på måndag med lättare uppgifter.",
+   "end": 368.71
+  }
+ ],
+ "duration": 370.93
+}

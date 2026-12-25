@@ -1,0 +1,299 @@
+{
+ "title": "市镇安置分配 (Kommunplacering enligt bosättningslagen)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har fått permanent uppehållstillstånd och ska anvisas till en kommun för bosättning enligt bosättningslagen.",
+   "en": "You've received a permanent residence permit and will be allocated to a municipality for settlement under the Settlement Act."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag välja själv vilken kommun jag ska bo i? Min bror bor i Stockholm.",
+   "en": "Can I choose which municipality to live in myself? My brother lives in Stockholm."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Migrationsverket anvisar kommun utifrån arbetsmarknad, bostäder och familjeband. Egna önskemål kan framföras men garanteras inte.",
+   "en": "The Migration Agency allocates municipalities based on labour market, housing and family ties. Wishes can be expressed but aren't guaranteed."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag tackar nej till kommunen ni anvisar?",
+   "en": "What happens if I refuse the municipality you allocate?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då får du ordna bostad själv och kan förlora rätten till etableringsinsatser och bosättningsstöd genom kommunen.",
+   "en": "Then you arrange housing yourself and may lose rights to establishment measures and settlement support through the municipality."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång tid har jag på mig att flytta från anläggningen?",
+   "en": "How long do I have to move out of the accommodation centre?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kommunen ska ta emot dig inom två månader från anvisningen. Du får besked om adress och inflyttningsdatum.",
+   "en": "The municipality should receive you within two months of allocation. You'll receive notice of the address and move-in date."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad för slags bostad får jag i kommunen?",
+   "en": "What kind of housing do I get in the municipality?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kommunen ordnar en bostad, ofta en hyreslägenhet med eget kontrakt eller genomgångsbostad den första tiden.",
+   "en": "The municipality arranges housing, usually a rental flat with your own contract or transitional housing initially."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vem hjälper mig med det praktiska när jag kommer till kommunen?",
+   "en": "Who helps me with practical matters when I arrive in the municipality?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kommunens integrationsenhet möter dig, hjälper med folkbokföring, bank, skola för barnen och kontakt med Arbetsförmedlingen.",
+   "en": "The municipal integration department meets you and helps with population registration, bank, children's school and contact with the employment service."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har arbetat som snickare. Finns det jobb i den anvisade kommunen?",
+   "en": "I worked as a carpenter. Are there jobs in the allocated municipality?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Anvisningen tar hänsyn till arbetsmarknaden. Arbetsförmedlingen kartlägger din erfarenhet för etableringsplanen.",
+   "en": "Allocation considers the labour market. The employment service assesses your experience and draws up an establishment plan."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan min familj som kommer senare bo i samma kommun?",
+   "en": "Can family who arrive later live in the same municipality?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, familjen bosätts normalt hos dig. Meddela kommunen när familjen fått tillstånd så bostaden kan anpassas.",
+   "en": "Yes, family usually lives with you. Notify the municipality when family receives permits so housing can be adapted."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag accepterar anvisningen och börjar packa. När får jag nycklarna?",
+   "en": "I accept the allocation and start packing. When do I get the keys?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nycklarna får du vid ankomsten till kommunen. Resan dit bokas och betalas av Migrationsverket.",
+   "en": "You get the keys on arrival in the municipality. The journey there is booked and paid by the Migration Agency."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har fått permanent uppehållstillstånd och ska anvisas till en kommun för bosättning enligt bosättningslagen.",
+   "answer_start": 13.99,
+   "answer_lang": "en",
+   "answer_text": "You've received a permanent residence permit and will be allocated to a municipality for settlement under the Settlement Act.",
+   "end": 21.46
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 22.96,
+   "orig_lang": "en",
+   "orig_text": "Can I choose which municipality to live in myself? My brother lives in Stockholm.",
+   "answer_start": 35.53,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag välja själv vilken kommun jag ska bo i? Min bror bor i Stockholm.",
+   "end": 42.54
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 44.04,
+   "orig_lang": "sv",
+   "orig_text": "Migrationsverket anvisar kommun utifrån arbetsmarknad, bostäder och familjeband. Egna önskemål kan framföras men garanteras inte.",
+   "answer_start": 65.82,
+   "answer_lang": "en",
+   "answer_text": "The Migration Agency allocates municipalities based on labour market, housing and family ties. Wishes can be expressed but aren't guaranteed.",
+   "end": 76.45
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 77.95,
+   "orig_lang": "en",
+   "orig_text": "What happens if I refuse the municipality you allocate?",
+   "answer_start": 85.98,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag tackar nej till kommunen ni anvisar?",
+   "end": 90.5
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 92.0,
+   "orig_lang": "sv",
+   "orig_text": "Då får du ordna bostad själv och kan förlora rätten till etableringsinsatser och bosättningsstöd genom kommunen.",
+   "answer_start": 106.56,
+   "answer_lang": "en",
+   "answer_text": "Then you arrange housing yourself and may lose rights to establishment measures and settlement support through the municipality.",
+   "end": 114.07
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 115.57,
+   "orig_lang": "en",
+   "orig_text": "How long do I have to move out of the accommodation centre?",
+   "answer_start": 123.32,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid har jag på mig att flytta från anläggningen?",
+   "end": 127.62
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 129.12,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen ska ta emot dig inom två månader från anvisningen. Du får besked om adress och inflyttningsdatum.",
+   "answer_start": 146.45,
+   "answer_lang": "en",
+   "answer_text": "The municipality should receive you within two months of allocation. You'll receive notice of the address and move-in date.",
+   "end": 154.82
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 156.32,
+   "orig_lang": "en",
+   "orig_text": "What kind of housing do I get in the municipality?",
+   "answer_start": 163.51,
+   "answer_lang": "sv",
+   "answer_text": "Vad för slags bostad får jag i kommunen?",
+   "end": 167.23
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 168.73,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen ordnar en bostad, ofta en hyreslägenhet med eget kontrakt eller genomgångsbostad den första tiden.",
+   "answer_start": 184.01,
+   "answer_lang": "en",
+   "answer_text": "The municipality arranges housing, usually a rental flat with your own contract or transitional housing initially.",
+   "end": 191.95
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 193.45,
+   "orig_lang": "en",
+   "orig_text": "Who helps me with practical matters when I arrive in the municipality?",
+   "answer_start": 202.47,
+   "answer_lang": "sv",
+   "answer_text": "Vem hjälper mig med det praktiska när jag kommer till kommunen?",
+   "end": 206.63
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 208.13,
+   "orig_lang": "sv",
+   "orig_text": "Kommunens integrationsenhet möter dig, hjälper med folkbokföring, bank, skola för barnen och kontakt med Arbetsförmedlingen.",
+   "answer_start": 225.5,
+   "answer_lang": "en",
+   "answer_text": "The municipal integration department meets you and helps with population registration, bank, children's school and contact with the employment service.",
+   "end": 235.05
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 236.55,
+   "orig_lang": "en",
+   "orig_text": "I worked as a carpenter. Are there jobs in the allocated municipality?",
+   "answer_start": 247.53,
+   "answer_lang": "sv",
+   "answer_text": "Jag har arbetat som snickare. Finns det jobb i den anvisade kommunen?",
+   "end": 254.66
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 256.16,
+   "orig_lang": "sv",
+   "orig_text": "Anvisningen tar hänsyn till arbetsmarknaden. Arbetsförmedlingen kartlägger din erfarenhet för etableringsplanen.",
+   "answer_start": 274.1,
+   "answer_lang": "en",
+   "answer_text": "Allocation considers the labour market. The employment service assesses your experience and draws up an establishment plan.",
+   "end": 282.76
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 284.26,
+   "orig_lang": "en",
+   "orig_text": "Can family who arrive later live in the same municipality?",
+   "answer_start": 292.57,
+   "answer_lang": "sv",
+   "answer_text": "Kan min familj som kommer senare bo i samma kommun?",
+   "end": 297.15
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 298.65,
+   "orig_lang": "sv",
+   "orig_text": "Ja, familjen bosätts normalt hos dig. Meddela kommunen när familjen fått tillstånd så bostaden kan anpassas.",
+   "answer_start": 316.67,
+   "answer_lang": "en",
+   "answer_text": "Yes, family usually lives with you. Notify the municipality when family receives permits so housing can be adapted.",
+   "end": 326.05
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 327.55,
+   "orig_lang": "en",
+   "orig_text": "I accept the allocation and start packing. When do I get the keys?",
+   "answer_start": 338.48,
+   "answer_lang": "sv",
+   "answer_text": "Jag accepterar anvisningen och börjar packa. När får jag nycklarna?",
+   "end": 345.24
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 346.74,
+   "orig_lang": "sv",
+   "orig_text": "Nycklarna får du vid ankomsten till kommunen. Resan dit bokas och betalas av Migrationsverket.",
+   "answer_start": 363.18,
+   "answer_lang": "en",
+   "answer_text": "You get the keys on arrival in the municipality. The journey there is booked and paid by the Migration Agency.",
+   "end": 370.98
+  }
+ ],
+ "duration": 373.26
+}

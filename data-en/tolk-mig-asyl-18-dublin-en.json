@@ -1,0 +1,282 @@
+{
+ "title": "都柏林程序 (Dublinförordningen)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Dina fingeravtryck finns registrerade i Italien. Därför prövar vi om Italien ska ansvara för din asylansökan enligt Dublinförordningen.",
+   "en": "Your fingerprints are registered in Italy. We therefore examine under the Dublin Regulation whether Italy should be responsible for your asylum application."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag var bara i Italien i tre veckor och bodde på gatan. Jag vill söka asyl i Sverige där min syster bor.",
+   "en": "I only stayed in Italy three weeks, sleeping rough. I want to apply for asylum in Sweden, where my sister lives."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Huvudregeln är att första EU-land där du registrerats ansvarar. Men familjesammanhållning kan vara ett undantag.",
+   "en": "The main rule is that the first EU country where you were registered is responsible. But family reunification may be an exception."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min syster har uppehållstillstånd här. Räknas hon som familj i Dublinreglerna?",
+   "en": "My sister has a residence permit here. Does she count as family under the Dublin rules?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "För vuxna syskon krävs oftast beroende, till exempel sjukdom. För makar och minderåriga barn är reglerna starkare.",
+   "en": "Adult siblings usually need a dependency relationship, such as illness. Rules for spouses and minor children are stronger."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer nu? Skickar ni mig tillbaka till Italien direkt?",
+   "en": "What happens now? Will you send me straight back to Italy?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi skickar en begäran till Italien om att ta över ansvaret. De har två månader på sig att svara.",
+   "en": "We send Italy a request to take responsibility. They have two months to reply."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag boende och dagersättning medan vi väntar?",
+   "en": "Do I have housing and daily allowance while waiting?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, du har rätt till boende och dagersättning i Sverige tills överföringen sker.",
+   "en": "Yes, until transfer you're entitled to housing and daily allowance in Sweden."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om Italien säger ja, kan jag överklaga beslutet att skicka mig dit?",
+   "en": "If Italy agrees, can I appeal the decision to send me there?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, du kan överklaga till migrationsdomstolen och begära inhibition så att överföringen stoppas under prövningen.",
+   "en": "Yes, you can appeal to the migration court and request a stay, pausing transfer during examination."
+  },
+  {
+   "speaker": "client",
+   "sv": "I Italien fick jag ingen hjälp och blev rånad två gånger. Jag är rädd att åka tillbaka.",
+   "en": "In Italy I received no help and was robbed twice. I'm afraid to go back."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Om mottagningsförhållandena i det andra landet innebär omänsklig behandling kan Sverige ändå pröva ansökan. Berätta detaljerat för biträdet.",
+   "en": "If reception conditions in the other country constitute inhuman treatment, Sweden can still examine the application. Tell your counsel in detail."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång tid har ni på er att skicka mig om Italien accepterar?",
+   "en": "If Italy accepts, how long do you have to send me?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Överföringen ska ske inom sex månader, annars går ansvaret över till Sverige. Tiden förlängs om du håller dig undan.",
+   "en": "Transfer should take place within six months, otherwise responsibility passes to Sweden. If you hide, the period is extended."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag ska samarbeta men jag hoppas få stanna hos min syster. Hon är min enda familj.",
+   "en": "I'll cooperate, but hope I can stay with my sister. She's my only family."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Dina fingeravtryck finns registrerade i Italien. Därför prövar vi om Italien ska ansvara för din asylansökan enligt Dublinförordningen.",
+   "answer_start": 20.59,
+   "answer_lang": "en",
+   "answer_text": "Your fingerprints are registered in Italy. We therefore examine under the Dublin Regulation whether Italy should be responsible for your asylum application.",
+   "end": 30.65
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 32.15,
+   "orig_lang": "en",
+   "orig_text": "I only stayed in Italy three weeks, sleeping rough. I want to apply for asylum in Sweden, where my sister lives.",
+   "answer_start": 48.28,
+   "answer_lang": "sv",
+   "answer_text": "Jag var bara i Italien i tre veckor och bodde på gatan. Jag vill söka asyl i Sverige där min syster bor.",
+   "end": 57.22
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 58.72,
+   "orig_lang": "sv",
+   "orig_text": "Huvudregeln är att första EU-land där du registrerats ansvarar. Men familjesammanhållning kan vara ett undantag.",
+   "answer_start": 76.69,
+   "answer_lang": "en",
+   "answer_text": "The main rule is that the first EU country where you were registered is responsible. But family reunification may be an exception.",
+   "end": 85.71
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 87.21,
+   "orig_lang": "en",
+   "orig_text": "My sister has a residence permit here. Does she count as family under the Dublin rules?",
+   "answer_start": 99.92,
+   "answer_lang": "sv",
+   "answer_text": "Min syster har uppehållstillstånd här. Räknas hon som familj i Dublinreglerna?",
+   "end": 107.79
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 109.29,
+   "orig_lang": "sv",
+   "orig_text": "För vuxna syskon krävs oftast beroende, till exempel sjukdom. För makar och minderåriga barn är reglerna starkare.",
+   "answer_start": 127.52,
+   "answer_lang": "en",
+   "answer_text": "Adult siblings usually need a dependency relationship, such as illness. Rules for spouses and minor children are stronger.",
+   "end": 136.76
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 138.26,
+   "orig_lang": "en",
+   "orig_text": "What happens now? Will you send me straight back to Italy?",
+   "answer_start": 147.7,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer nu? Skickar ni mig tillbaka till Italien direkt?",
+   "end": 153.75
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 155.25,
+   "orig_lang": "sv",
+   "orig_text": "Vi skickar en begäran till Italien om att ta över ansvaret. De har två månader på sig att svara.",
+   "answer_start": 170.94,
+   "answer_lang": "en",
+   "answer_text": "We send Italy a request to take responsibility. They have two months to reply.",
+   "end": 177.33
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 178.83,
+   "orig_lang": "en",
+   "orig_text": "Do I have housing and daily allowance while waiting?",
+   "answer_start": 186.07,
+   "answer_lang": "sv",
+   "answer_text": "Får jag boende och dagersättning medan vi väntar?",
+   "end": 190.58
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 192.08,
+   "orig_lang": "sv",
+   "orig_text": "Ja, du har rätt till boende och dagersättning i Sverige tills överföringen sker.",
+   "answer_start": 204.04,
+   "answer_lang": "en",
+   "answer_text": "Yes, until transfer you're entitled to housing and daily allowance in Sweden.",
+   "end": 209.49
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 210.99,
+   "orig_lang": "en",
+   "orig_text": "If Italy agrees, can I appeal the decision to send me there?",
+   "answer_start": 219.49,
+   "answer_lang": "sv",
+   "answer_text": "Om Italien säger ja, kan jag överklaga beslutet att skicka mig dit?",
+   "end": 225.28
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 226.78,
+   "orig_lang": "sv",
+   "orig_text": "Ja, du kan överklaga till migrationsdomstolen och begära inhibition så att överföringen stoppas under prövningen.",
+   "answer_start": 242.33,
+   "answer_lang": "en",
+   "answer_text": "Yes, you can appeal to the migration court and request a stay, pausing transfer during examination.",
+   "end": 249.31
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 250.81,
+   "orig_lang": "en",
+   "orig_text": "In Italy I received no help and was robbed twice. I'm afraid to go back.",
+   "answer_start": 263.15,
+   "answer_lang": "sv",
+   "answer_text": "I Italien fick jag ingen hjälp och blev rånad två gånger. Jag är rädd att åka tillbaka.",
+   "end": 270.83
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 272.33,
+   "orig_lang": "sv",
+   "orig_text": "Om mottagningsförhållandena i det andra landet innebär omänsklig behandling kan Sverige ändå pröva ansökan. Berätta detaljerat för biträdet.",
+   "answer_start": 292.61,
+   "answer_lang": "en",
+   "answer_text": "If reception conditions in the other country constitute inhuman treatment, Sweden can still examine the application. Tell your counsel in detail.",
+   "end": 302.69
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 304.19,
+   "orig_lang": "en",
+   "orig_text": "If Italy accepts, how long do you have to send me?",
+   "answer_start": 312.13,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid har ni på er att skicka mig om Italien accepterar?",
+   "end": 317.08
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 318.58,
+   "orig_lang": "sv",
+   "orig_text": "Överföringen ska ske inom sex månader, annars går ansvaret över till Sverige. Tiden förlängs om du håller dig undan.",
+   "answer_start": 336.84,
+   "answer_lang": "en",
+   "answer_text": "Transfer should take place within six months, otherwise responsibility passes to Sweden. If you hide, the period is extended.",
+   "end": 346.46
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 347.96,
+   "orig_lang": "en",
+   "orig_text": "I'll cooperate, but hope I can stay with my sister. She's my only family.",
+   "answer_start": 359.83,
+   "answer_lang": "sv",
+   "answer_text": "Jag ska samarbeta men jag hoppas få stanna hos min syster. Hon är min enda familj.",
+   "end": 367.25
+  }
+ ],
+ "duration": 369.49
+}

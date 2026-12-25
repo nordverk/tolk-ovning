@@ -1,0 +1,282 @@
+{
+ "title": "出院协调与个人计划SIP (Vårdplanering och SIP)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkomna till vårdplaneringen. Din mamma är medicinskt färdigbehandlad och ska skrivas ut på fredag.",
+   "en": "Welcome to the care planning meeting. Your mother is medically ready for discharge and goes home on Friday."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hon opererade höften för fem dagar sedan. Hon kan ännu inte gå till toaletten själv.",
+   "en": "She had hip surgery five days ago. She still can't get to the toilet on her own."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Regionen ansvarar för rehabilitering och kommunen för hemtjänst. Vi gör en samordnad individuell plan, SIP.",
+   "en": "The region is responsible for rehabilitation, the municipality for home care. We'll draw up a coordinated individual plan, a SIP."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vem bestämmer vad hon behöver hemma? Lägenheten är på tredje våningen utan hiss.",
+   "en": "Who decides what she needs at home? The flat is on the third floor without a lift."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Arbetsterapeuten gör hembesök i morgon: duschstol, toalettförhöjning, rollator och eventuellt trapphiss.",
+   "en": "The occupational therapist will visit tomorrow: shower chair, raised toilet seat, walking frame, and possibly a stair lift."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag arbetar dagtid och kan inte vara hos henne hela tiden. Hon behöver hjälp även på natten.",
+   "en": "I work during the day and can't be with her all the time. She needs help at night too."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi beviljar hemtjänst fyra gånger per dygn i två veckor, sedan ny bedömning. Nattpatrull ingår.",
+   "en": "We'll grant home care four times a day for two weeks, then reassess. Including night patrols."
+  },
+  {
+   "speaker": "client",
+   "sv": "Medicinerna har ändrats. Hon har fått blodförtunnande och smärtstillande. Vem ger dem?",
+   "en": "Her medication has changed. She's on blood thinners and painkillers. Who gives them to her?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hemsjukvården tar över läkemedelshanteringen första veckan. Dosett och läkemedelslista skickas med hem.",
+   "en": "Home healthcare takes over medication management for the first week. The dosette box and medication list go home with her."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om hon får feber eller såret blir rött? Vart ringer vi?",
+   "en": "What if she gets a fever or the wound becomes red? Who do we call?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ring vårdcentralen dagtid och 1177 på kvällen. Vid akut försämring ringer ni 112.",
+   "en": "The health centre during the day, 1177 in the evening. In acute deterioration, call 112."
+  },
+  {
+   "speaker": "client",
+   "sv": "Sjukgymnasten sa att hon ska träna varje dag. Kommer någon hem och tränar med henne?",
+   "en": "The physiotherapist says she should train every day. Will someone come to the home to train with her?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, hemrehab två gånger i veckan i tre veckor, med träningsprogram på kinesiska med bilder.",
+   "en": "Yes, home rehabilitation twice a week for three weeks, with a training programme in Chinese and pictures."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan utskrivningen vänta till måndag så jag hinner förbereda hemma?",
+   "en": "Can discharge wait until Monday? Then I'll have time to prepare at home."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kommunen har tre dagar på sig efter utskrivningsklar. Vi siktar på måndag om hembesöket visar att det behövs.",
+   "en": "Once she's ready for discharge, the municipality has three days to prepare. If the home visit shows it's necessary, we'll aim for Monday."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Skriv planen tydligt med telefonnummer, så alla syskon vet vem som gör vad.",
+   "en": "Thank you. Please write the plan clearly with phone numbers, so all the siblings know who does what."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkomna till vårdplaneringen. Din mamma är medicinskt färdigbehandlad och ska skrivas ut på fredag.",
+   "answer_start": 15.87,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the care planning meeting. Your mother is medically ready for discharge and goes home on Friday.",
+   "end": 23.47
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 24.97,
+   "orig_lang": "en",
+   "orig_text": "She had hip surgery five days ago. She still can't get to the toilet on her own.",
+   "answer_start": 37.5,
+   "answer_lang": "sv",
+   "answer_text": "Hon opererade höften för fem dagar sedan. Hon kan ännu inte gå till toaletten själv.",
+   "end": 45.37
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 46.87,
+   "orig_lang": "sv",
+   "orig_text": "Regionen ansvarar för rehabilitering och kommunen för hemtjänst. Vi gör en samordnad individuell plan, SIP.",
+   "answer_start": 65.71,
+   "answer_lang": "en",
+   "answer_text": "The region is responsible for rehabilitation, the municipality for home care. We'll draw up a coordinated individual plan, a SIP.",
+   "end": 76.29
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 77.79,
+   "orig_lang": "en",
+   "orig_text": "Who decides what she needs at home? The flat is on the third floor without a lift.",
+   "answer_start": 89.99,
+   "answer_lang": "sv",
+   "answer_text": "Vem bestämmer vad hon behöver hemma? Lägenheten är på tredje våningen utan hiss.",
+   "end": 97.79
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 99.29,
+   "orig_lang": "sv",
+   "orig_text": "Arbetsterapeuten gör hembesök i morgon: duschstol, toalettförhöjning, rollator och eventuellt trapphiss.",
+   "answer_start": 115.36,
+   "answer_lang": "en",
+   "answer_text": "The occupational therapist will visit tomorrow: shower chair, raised toilet seat, walking frame, and possibly a stair lift.",
+   "end": 124.24
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 125.74,
+   "orig_lang": "en",
+   "orig_text": "I work during the day and can't be with her all the time. She needs help at night too.",
+   "answer_start": 138.45,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetar dagtid och kan inte vara hos henne hela tiden. Hon behöver hjälp även på natten.",
+   "end": 146.21
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 147.71,
+   "orig_lang": "sv",
+   "orig_text": "Vi beviljar hemtjänst fyra gånger per dygn i två veckor, sedan ny bedömning. Nattpatrull ingår.",
+   "answer_start": 164.05,
+   "answer_lang": "en",
+   "answer_text": "We'll grant home care four times a day for two weeks, then reassess. Including night patrols.",
+   "end": 171.63
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 173.13,
+   "orig_lang": "en",
+   "orig_text": "Her medication has changed. She's on blood thinners and painkillers. Who gives them to her?",
+   "answer_start": 188.23,
+   "answer_lang": "sv",
+   "answer_text": "Medicinerna har ändrats. Hon har fått blodförtunnande och smärtstillande. Vem ger dem?",
+   "end": 197.6
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 199.1,
+   "orig_lang": "sv",
+   "orig_text": "Hemsjukvården tar över läkemedelshanteringen första veckan. Dosett och läkemedelslista skickas med hem.",
+   "answer_start": 216.23,
+   "answer_lang": "en",
+   "answer_text": "Home healthcare takes over medication management for the first week. The dosette box and medication list go home with her.",
+   "end": 224.68
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 226.18,
+   "orig_lang": "en",
+   "orig_text": "What if she gets a fever or the wound becomes red? Who do we call?",
+   "answer_start": 236.74,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om hon får feber eller såret blir rött? Vart ringer vi?",
+   "end": 243.65
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 245.15,
+   "orig_lang": "sv",
+   "orig_text": "Ring vårdcentralen dagtid och 1177 på kvällen. Vid akut försämring ringer ni 112.",
+   "answer_start": 262.35,
+   "answer_lang": "en",
+   "answer_text": "The health centre during the day, 1177 in the evening. In acute deterioration, call 112.",
+   "end": 271.28
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 272.78,
+   "orig_lang": "en",
+   "orig_text": "The physiotherapist says she should train every day. Will someone come to the home to train with her?",
+   "answer_start": 286.1,
+   "answer_lang": "sv",
+   "answer_text": "Sjukgymnasten sa att hon ska träna varje dag. Kommer någon hem och tränar med henne?",
+   "end": 293.4
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 294.9,
+   "orig_lang": "sv",
+   "orig_text": "Ja, hemrehab två gånger i veckan i tre veckor, med träningsprogram på kinesiska med bilder.",
+   "answer_start": 309.37,
+   "answer_lang": "en",
+   "answer_text": "Yes, home rehabilitation twice a week for three weeks, with a training programme in Chinese and pictures.",
+   "end": 316.74
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 318.24,
+   "orig_lang": "en",
+   "orig_text": "Can discharge wait until Monday? Then I'll have time to prepare at home.",
+   "answer_start": 329.64,
+   "answer_lang": "sv",
+   "answer_text": "Kan utskrivningen vänta till måndag så jag hinner förbereda hemma?",
+   "end": 334.78
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 336.28,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen har tre dagar på sig efter utskrivningsklar. Vi siktar på måndag om hembesöket visar att det behövs.",
+   "answer_start": 353.84,
+   "answer_lang": "en",
+   "answer_text": "Once she's ready for discharge, the municipality has three days to prepare. If the home visit shows it's necessary, we'll aim for Monday.",
+   "end": 363.78
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 365.28,
+   "orig_lang": "en",
+   "orig_text": "Thank you. Please write the plan clearly with phone numbers, so all the siblings know who does what.",
+   "answer_start": 378.93,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Skriv planen tydligt med telefonnummer, så alla syskon vet vem som gör vad.",
+   "end": 386.47
+  }
+ ],
+ "duration": 388.71
+}

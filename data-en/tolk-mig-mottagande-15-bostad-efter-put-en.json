@@ -1,0 +1,282 @@
+{
+ "title": "永久居留后住房 (Bostad efter permanent uppehållstillstånd)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har permanent uppehållstillstånd och bor i kommunens genomgångsbostad. Vi pratar om långsiktig bostad.",
+   "en": "You have a permanent residence permit and live in municipal transitional housing. We'll discuss long-term housing."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur länge får vi bo kvar i genomgångsbostaden?",
+   "en": "How long can we live in transitional housing?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kontraktet gäller oftast två till fyra år. Under tiden ska du söka egen bostad aktivt.",
+   "en": "Contracts are usually two to four years. During that time you should actively seek your own housing."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur fungerar bostadskön? Jag har ställt mig i kö hos det kommunala bostadsbolaget.",
+   "en": "How does the housing queue work? I've queued with the municipal housing company."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kötiden räknas från registreringen. Du samlar ködagar och söker lägenheter som passar familjens storlek.",
+   "en": "Queue time counts from registration. You accumulate queue days and look for a flat suitable for your family size."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kötiden är flera år i vår stad. Finns det andra vägar till bostad?",
+   "en": "Queue times in our town are several years. Are there other routes to housing?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Sök hos privata hyresvärdar, bostadsförmedlingar och via kontakter. Var försiktig med oseriösa erbjudanden och betala aldrig för ett kontrakt.",
+   "en": "Look with private landlords, housing agencies and through contacts. Beware of unofficial offers, never pay for a contract."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad krävs för att få ett förstahandskontrakt?",
+   "en": "What is required for a first-hand contract?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Fast inkomst, inga hyresskulder och goda referenser. Hyresvärden gör kreditupplysning.",
+   "en": "Stable income, no rent debts and good references. Landlords run credit checks."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag hyr i andra hand, vad ska jag tänka på?",
+   "en": "If I sublet, what should I watch for?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Andrahandsuthyrning kräver hyresvärdens tillstånd. Skriv alltid kontrakt och betala hyran via banken så det finns kvitto.",
+   "en": "Subletting requires the landlord's permission. Always sign a contract and pay rent through the bank for receipts."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan vi få bostadsbidrag även när jag börjat arbeta?",
+   "en": "Can I still receive housing allowance after starting work?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, bostadsbidrag prövas utifrån inkomst, hyra och antal barn. Anmäl inkomständringar till Försäkringskassan.",
+   "en": "Yes, housing allowance is assessed based on income, rent and number of children. Declare income changes to the Social Insurance Agency."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi sparar till en insats för bostadsrätt på sikt, men hyresrätt är målet först.",
+   "en": "We're saving for a future home purchase deposit, but first aim to rent."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är klokt. Fortsätt söka bostäder varje vecka och dokumentera sökandet för kommunen.",
+   "en": "That's wise. Keep searching weekly and document your search for the municipality."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack för råden. Jag registrerar mig hos fler hyresvärdar i dag.",
+   "en": "Thank you for the advice. I'll register with more landlords today."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har permanent uppehållstillstånd och bor i kommunens genomgångsbostad. Vi pratar om långsiktig bostad.",
+   "answer_start": 17.18,
+   "answer_lang": "en",
+   "answer_text": "You have a permanent residence permit and live in municipal transitional housing. We'll discuss long-term housing.",
+   "end": 25.22
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 26.72,
+   "orig_lang": "en",
+   "orig_text": "How long can we live in transitional housing?",
+   "answer_start": 33.49,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge får vi bo kvar i genomgångsbostaden?",
+   "end": 37.96
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 39.46,
+   "orig_lang": "sv",
+   "orig_text": "Kontraktet gäller oftast två till fyra år. Under tiden ska du söka egen bostad aktivt.",
+   "answer_start": 55.43,
+   "answer_lang": "en",
+   "answer_text": "Contracts are usually two to four years. During that time you should actively seek your own housing.",
+   "end": 62.87
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 64.37,
+   "orig_lang": "en",
+   "orig_text": "How does the housing queue work? I've queued with the municipal housing company.",
+   "answer_start": 75.82,
+   "answer_lang": "sv",
+   "answer_text": "Hur fungerar bostadskön? Jag har ställt mig i kö hos det kommunala bostadsbolaget.",
+   "end": 83.87
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 85.37,
+   "orig_lang": "sv",
+   "orig_text": "Kötiden räknas från registreringen. Du samlar ködagar och söker lägenheter som passar familjens storlek.",
+   "answer_start": 103.48,
+   "answer_lang": "en",
+   "answer_text": "Queue time counts from registration. You accumulate queue days and look for a flat suitable for your family size.",
+   "end": 111.67
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 113.17,
+   "orig_lang": "en",
+   "orig_text": "Queue times in our town are several years. Are there other routes to housing?",
+   "answer_start": 124.85,
+   "answer_lang": "sv",
+   "answer_text": "Kötiden är flera år i vår stad. Finns det andra vägar till bostad?",
+   "end": 132.46
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 133.96,
+   "orig_lang": "sv",
+   "orig_text": "Sök hos privata hyresvärdar, bostadsförmedlingar och via kontakter. Var försiktig med oseriösa erbjudanden och betala aldrig för ett kontrakt.",
+   "answer_start": 155.04,
+   "answer_lang": "en",
+   "answer_text": "Look with private landlords, housing agencies and through contacts. Beware of unofficial offers, never pay for a contract.",
+   "end": 164.42
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 165.92,
+   "orig_lang": "en",
+   "orig_text": "What is required for a first-hand contract?",
+   "answer_start": 172.88,
+   "answer_lang": "sv",
+   "answer_text": "Vad krävs för att få ett förstahandskontrakt?",
+   "end": 176.82
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 178.32,
+   "orig_lang": "sv",
+   "orig_text": "Fast inkomst, inga hyresskulder och goda referenser. Hyresvärden gör kreditupplysning.",
+   "answer_start": 194.62,
+   "answer_lang": "en",
+   "answer_text": "Stable income, no rent debts and good references. Landlords run credit checks.",
+   "end": 201.67
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 203.17,
+   "orig_lang": "en",
+   "orig_text": "If I sublet, what should I watch for?",
+   "answer_start": 209.67,
+   "answer_lang": "sv",
+   "answer_text": "Om jag hyr i andra hand, vad ska jag tänka på?",
+   "end": 213.9
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 215.4,
+   "orig_lang": "sv",
+   "orig_text": "Andrahandsuthyrning kräver hyresvärdens tillstånd. Skriv alltid kontrakt och betala hyran via banken så det finns kvitto.",
+   "answer_start": 233.99,
+   "answer_lang": "en",
+   "answer_text": "Subletting requires the landlord's permission. Always sign a contract and pay rent through the bank for receipts.",
+   "end": 241.91
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 243.41,
+   "orig_lang": "en",
+   "orig_text": "Can I still receive housing allowance after starting work?",
+   "answer_start": 251.54,
+   "answer_lang": "sv",
+   "answer_text": "Kan vi få bostadsbidrag även när jag börjat arbeta?",
+   "end": 256.1
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 257.6,
+   "orig_lang": "sv",
+   "orig_text": "Ja, bostadsbidrag prövas utifrån inkomst, hyra och antal barn. Anmäl inkomständringar till Försäkringskassan.",
+   "answer_start": 277.23,
+   "answer_lang": "en",
+   "answer_text": "Yes, housing allowance is assessed based on income, rent and number of children. Declare income changes to the Social Insurance Agency.",
+   "end": 287.26
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 288.76,
+   "orig_lang": "en",
+   "orig_text": "We're saving for a future home purchase deposit, but first aim to rent.",
+   "answer_start": 298.43,
+   "answer_lang": "sv",
+   "answer_text": "Vi sparar till en insats för bostadsrätt på sikt, men hyresrätt är målet först.",
+   "end": 305.47
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 306.97,
+   "orig_lang": "sv",
+   "orig_text": "Det är klokt. Fortsätt söka bostäder varje vecka och dokumentera sökandet för kommunen.",
+   "answer_start": 321.9,
+   "answer_lang": "en",
+   "answer_text": "That's wise. Keep searching weekly and document your search for the municipality.",
+   "end": 328.22
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 329.72,
+   "orig_lang": "en",
+   "orig_text": "Thank you for the advice. I'll register with more landlords today.",
+   "answer_start": 340.65,
+   "answer_lang": "sv",
+   "answer_text": "Tack för råden. Jag registrerar mig hos fler hyresvärdar i dag.",
+   "end": 347.34
+  }
+ ],
+ "duration": 349.56
+}

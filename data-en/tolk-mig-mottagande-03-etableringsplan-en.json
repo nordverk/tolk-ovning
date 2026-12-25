@@ -1,0 +1,282 @@
+{
+ "title": "融入计划 (Etableringsplan hos Arbetsförmedlingen)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till Arbetsförmedlingen. Vi ska upprätta din etableringsplan för de kommande två åren.",
+   "en": "Welcome to the employment service. We'll draw up your establishment plan for the next two years."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad innehåller etableringsprogrammet? Jag vill lära mig svenska och hitta arbete snabbt.",
+   "en": "What does the establishment plan include? I want to learn Swedish and find work as soon as possible."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Planen innehåller SFI, samhällsorientering och arbetsförberedande insatser som praktik eller validering av din utbildning.",
+   "en": "The plan includes SFI, civic orientation and work-preparatory measures, such as placements or validation of qualifications."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har arbetat som lärare i hemlandet i åtta år. Kan jag arbeta som lärare här?",
+   "en": "I worked as a teacher for eight years in my home country. Can I work as a teacher here?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Din utbildning ska bedömas av Universitets- och högskolerådet. Under tiden kan du göra praktik på en skola och läsa svenska.",
+   "en": "Your qualifications are assessed by the Swedish Council for Higher Education. In the meantime you can do a school placement and learn Swedish."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur mycket etableringsersättning får jag under programmet?",
+   "en": "How much establishment benefit do I receive during the plan?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Etableringsersättningen är trehundraåtta kronor per dag, fem dagar i veckan, om du deltar på heltid enligt planen.",
+   "en": "If you participate full-time according to the plan, establishment benefit is three hundred and eight kronor a day, five days a week."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag blir sjuk eller måste vara hemma med sjukt barn?",
+   "en": "What happens if I fall ill or must stay home with a sick child?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Anmäl frånvaro till Arbetsförmedlingen och Försäkringskassan. Ersättningen kan minskas vid ogiltig frånvaro.",
+   "en": "Report absence to the employment service and Social Insurance Agency. Unexplained absence may reduce benefit."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag arbeta deltid samtidigt som jag deltar i programmet?",
+   "en": "Can I work part-time while taking part in the plan?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, arbete uppmuntras. Inkomsten kan påverka ersättningen, så anmäl anställningen till oss och Försäkringskassan.",
+   "en": "Yes, work is encouraged. Income may affect benefit, so declare employment to us and the Social Insurance Agency."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur följs planen upp? Träffas vi regelbundet?",
+   "en": "How is the plan followed up? Do we meet regularly?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi har uppföljningssamtal var tredje månad och justerar planen efter dina framsteg i svenska och praktik.",
+   "en": "We have follow-up meetings every three months and adjust the plan according to Swedish and placement progress."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer efter två år om jag ännu inte har arbete?",
+   "en": "After two years, what happens if I still don't have a job?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då kan du fortsätta i jobb- och utvecklingsgarantin eller andra insatser. Målet är att du ska vara redo för arbetsmarknaden.",
+   "en": "Then you can continue in the job and development guarantee or other measures. The goal is to prepare you for the labour market."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag skriver under planen i dag och börjar SFI nästa måndag.",
+   "en": "I'll sign the plan today and start SFI next Monday."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till Arbetsförmedlingen. Vi ska upprätta din etableringsplan för de kommande två åren.",
+   "answer_start": 15.58,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the employment service. We'll draw up your establishment plan for the next two years.",
+   "end": 22.86
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 24.36,
+   "orig_lang": "en",
+   "orig_text": "What does the establishment plan include? I want to learn Swedish and find work as soon as possible.",
+   "answer_start": 38.06,
+   "answer_lang": "sv",
+   "answer_text": "Vad innehåller etableringsprogrammet? Jag vill lära mig svenska och hitta arbete snabbt.",
+   "end": 45.98
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 47.48,
+   "orig_lang": "sv",
+   "orig_text": "Planen innehåller SFI, samhällsorientering och arbetsförberedande insatser som praktik eller validering av din utbildning.",
+   "answer_start": 64.96,
+   "answer_lang": "en",
+   "answer_text": "The plan includes SFI, civic orientation and work-preparatory measures, such as placements or validation of qualifications.",
+   "end": 73.96
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 75.46,
+   "orig_lang": "en",
+   "orig_text": "I worked as a teacher for eight years in my home country. Can I work as a teacher here?",
+   "answer_start": 87.89,
+   "answer_lang": "sv",
+   "answer_text": "Jag har arbetat som lärare i hemlandet i åtta år. Kan jag arbeta som lärare här?",
+   "end": 96.22
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 97.72,
+   "orig_lang": "sv",
+   "orig_text": "Din utbildning ska bedömas av Universitets- och högskolerådet. Under tiden kan du göra praktik på en skola och läsa svenska.",
+   "answer_start": 116.78,
+   "answer_lang": "en",
+   "answer_text": "Your qualifications are assessed by the Swedish Council for Higher Education. In the meantime you can do a school placement and learn Swedish.",
+   "end": 126.43
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 127.93,
+   "orig_lang": "en",
+   "orig_text": "How much establishment benefit do I receive during the plan?",
+   "answer_start": 136.52,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket etableringsersättning får jag under programmet?",
+   "end": 141.12
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 142.62,
+   "orig_lang": "sv",
+   "orig_text": "Etableringsersättningen är trehundraåtta kronor per dag, fem dagar i veckan, om du deltar på heltid enligt planen.",
+   "answer_start": 158.77,
+   "answer_lang": "en",
+   "answer_text": "If you participate full-time according to the plan, establishment benefit is three hundred and eight kronor a day, five days a week.",
+   "end": 167.22
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 168.72,
+   "orig_lang": "en",
+   "orig_text": "What happens if I fall ill or must stay home with a sick child?",
+   "answer_start": 177.45,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag blir sjuk eller måste vara hemma med sjukt barn?",
+   "end": 182.29
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 183.79,
+   "orig_lang": "sv",
+   "orig_text": "Anmäl frånvaro till Arbetsförmedlingen och Försäkringskassan. Ersättningen kan minskas vid ogiltig frånvaro.",
+   "answer_start": 201.3,
+   "answer_lang": "en",
+   "answer_text": "Report absence to the employment service and Social Insurance Agency. Unexplained absence may reduce benefit.",
+   "end": 209.97
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 211.47,
+   "orig_lang": "en",
+   "orig_text": "Can I work part-time while taking part in the plan?",
+   "answer_start": 218.89,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag arbeta deltid samtidigt som jag deltar i programmet?",
+   "end": 223.97
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 225.47,
+   "orig_lang": "sv",
+   "orig_text": "Ja, arbete uppmuntras. Inkomsten kan påverka ersättningen, så anmäl anställningen till oss och Försäkringskassan.",
+   "answer_start": 244.06,
+   "answer_lang": "en",
+   "answer_text": "Yes, work is encouraged. Income may affect benefit, so declare employment to us and the Social Insurance Agency.",
+   "end": 253.13
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 254.63,
+   "orig_lang": "en",
+   "orig_text": "How is the plan followed up? Do we meet regularly?",
+   "answer_start": 263.65,
+   "answer_lang": "sv",
+   "answer_text": "Hur följs planen upp? Träffas vi regelbundet?",
+   "end": 269.8
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 271.3,
+   "orig_lang": "sv",
+   "orig_text": "Vi har uppföljningssamtal var tredje månad och justerar planen efter dina framsteg i svenska och praktik.",
+   "answer_start": 285.91,
+   "answer_lang": "en",
+   "answer_text": "We have follow-up meetings every three months and adjust the plan according to Swedish and placement progress.",
+   "end": 292.63
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 294.13,
+   "orig_lang": "en",
+   "orig_text": "After two years, what happens if I still don't have a job?",
+   "answer_start": 302.68,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer efter två år om jag ännu inte har arbete?",
+   "end": 307.32
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 308.82,
+   "orig_lang": "sv",
+   "orig_text": "Då kan du fortsätta i jobb- och utvecklingsgarantin eller andra insatser. Målet är att du ska vara redo för arbetsmarknaden.",
+   "answer_start": 327.22,
+   "answer_lang": "en",
+   "answer_text": "Then you can continue in the job and development guarantee or other measures. The goal is to prepare you for the labour market.",
+   "end": 335.54
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 337.04,
+   "orig_lang": "en",
+   "orig_text": "I'll sign the plan today and start SFI next Monday.",
+   "answer_start": 345.59,
+   "answer_lang": "sv",
+   "answer_text": "Jag skriver under planen i dag och börjar SFI nästa måndag.",
+   "end": 350.99
+  }
+ ],
+ "duration": 353.2
+}

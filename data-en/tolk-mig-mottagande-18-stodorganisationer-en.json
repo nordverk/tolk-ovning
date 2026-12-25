@@ -1,0 +1,282 @@
+{
+ "title": "支持组织 (Stödorganisationer för nyanlända)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Utöver myndigheterna finns ideella organisationer som stöder asylsökande och nyanlända. Jag berättar om några.",
+   "en": "Besides authorities, there are non-profit organisations supporting asylum seekers and newly arrived people. I'll introduce a few."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag behöver juridisk rådgivning om mitt avslag men har inga pengar till advokat.",
+   "en": "I need legal advice about a refusal, but have no money for a lawyer."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Organisationer som Asylrättscentrum och Röda Korset ger gratis juridisk rådgivning i migrationsärenden.",
+   "en": "Organisations such as the Swedish Refugee Law Center and Red Cross provide free legal advice in migration cases."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill hitta vänner och öva svenska utanför SFI. Var kan jag gå?",
+   "en": "I want to make friends and practise Swedish outside SFI. Where can I go?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bibliotekets språkcafé, Röda Korsets träffpunkter och kyrkors internationella grupper är öppna för alla.",
+   "en": "Library language cafés, Red Cross meeting points and church international groups are open to everyone."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min familj saknar vinterkläder till barnen. Finns det hjälp?",
+   "en": "My family lacks winter clothes for the children. Is there help?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Second hand-butiker och hjälporganisationer delar ut kläder och husgeråd. Kommunen kan hänvisa dig vidare.",
+   "en": "Second-hand shops and aid organisations distribute clothes and equipment. The municipality can refer you."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag mår psykiskt dåligt efter flykten. Finns det stöd på mitt språk?",
+   "en": "After fleeing I feel mentally unwell. Is there support in my language?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Röda Korsets behandlingscenter för krigsskadade och tortyröverlevare erbjuder terapi med tolk.",
+   "en": "The Red Cross treatment centre for war-wounded and torture survivors provides therapy with interpreters."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur vet jag att en organisation är seriös och inte tar betalt i smyg?",
+   "en": "How do I know organisations are legitimate and don't secretly charge?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kända organisationer tar inte betalt för rådgivning. Var försiktig med personer som lovar uppehållstillstånd mot betalning, det är bedrägeri.",
+   "en": "Well-known organisations don't charge for advice. Beware of people promising residence permits for payment, that's fraud."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan organisationerna hjälpa till med familjeåterförening och efterforskning av släktingar?",
+   "en": "Can organisations help with family reunification and tracing relatives?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Röda Korset hjälper till att spåra familjemedlemmar som skilts åt genom krig och flykt, via sitt internationella nätverk.",
+   "en": "The Red Cross helps trace family members separated by war and flight through its international network."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, jag besöker Röda Korsets träffpunkt i veckan och anmäler mig till språkcaféet.",
+   "en": "Thank you, I'll go to the Red Cross meeting point this week and sign up for a language café."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag tar med mig listan över organisationer och delar den med andra på boendet.",
+   "en": "I'll take the organisation list and share it with others at the accommodation."
+  },
+  {
+   "speaker": "client",
+   "sv": "Gör gärna det. Informationen finns också på flera språk hos kommunens medborgarkontor.",
+   "en": "Please do. The municipal citizens' office also has multilingual information."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Utöver myndigheterna finns ideella organisationer som stöder asylsökande och nyanlända. Jag berättar om några.",
+   "answer_start": 17.83,
+   "answer_lang": "en",
+   "answer_text": "Besides authorities, there are non-profit organisations supporting asylum seekers and newly arrived people. I'll introduce a few.",
+   "end": 27.34
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 28.84,
+   "orig_lang": "en",
+   "orig_text": "I need legal advice about a refusal, but have no money for a lawyer.",
+   "answer_start": 38.37,
+   "answer_lang": "sv",
+   "answer_text": "Jag behöver juridisk rådgivning om mitt avslag men har inga pengar till advokat.",
+   "end": 44.42
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 45.92,
+   "orig_lang": "sv",
+   "orig_text": "Organisationer som Asylrättscentrum och Röda Korset ger gratis juridisk rådgivning i migrationsärenden.",
+   "answer_start": 60.54,
+   "answer_lang": "en",
+   "answer_text": "Organisations such as the Swedish Refugee Law Center and Red Cross provide free legal advice in migration cases.",
+   "end": 68.43
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 69.93,
+   "orig_lang": "en",
+   "orig_text": "I want to make friends and practise Swedish outside SFI. Where can I go?",
+   "answer_start": 81.8,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill hitta vänner och öva svenska utanför SFI. Var kan jag gå?",
+   "end": 88.81
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 90.31,
+   "orig_lang": "sv",
+   "orig_text": "Bibliotekets språkcafé, Röda Korsets träffpunkter och kyrkors internationella grupper är öppna för alla.",
+   "answer_start": 104.51,
+   "answer_lang": "en",
+   "answer_text": "Library language cafés, Red Cross meeting points and church international groups are open to everyone.",
+   "end": 111.49
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 112.99,
+   "orig_lang": "en",
+   "orig_text": "My family lacks winter clothes for the children. Is there help?",
+   "answer_start": 123.03,
+   "answer_lang": "sv",
+   "answer_text": "Min familj saknar vinterkläder till barnen. Finns det hjälp?",
+   "end": 129.55
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 131.05,
+   "orig_lang": "sv",
+   "orig_text": "Second hand-butiker och hjälporganisationer delar ut kläder och husgeråd. Kommunen kan hänvisa dig vidare.",
+   "answer_start": 148.75,
+   "answer_lang": "en",
+   "answer_text": "Second-hand shops and aid organisations distribute clothes and equipment. The municipality can refer you.",
+   "end": 156.86
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 158.36,
+   "orig_lang": "en",
+   "orig_text": "After fleeing I feel mentally unwell. Is there support in my language?",
+   "answer_start": 169.76,
+   "answer_lang": "sv",
+   "answer_text": "Jag mår psykiskt dåligt efter flykten. Finns det stöd på mitt språk?",
+   "end": 176.51
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 178.01,
+   "orig_lang": "sv",
+   "orig_text": "Röda Korsets behandlingscenter för krigsskadade och tortyröverlevare erbjuder terapi med tolk.",
+   "answer_start": 191.59,
+   "answer_lang": "en",
+   "answer_text": "The Red Cross treatment centre for war-wounded and torture survivors provides therapy with interpreters.",
+   "end": 198.14
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 199.64,
+   "orig_lang": "en",
+   "orig_text": "How do I know organisations are legitimate and don't secretly charge?",
+   "answer_start": 209.17,
+   "answer_lang": "sv",
+   "answer_text": "Hur vet jag att en organisation är seriös och inte tar betalt i smyg?",
+   "end": 214.86
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 216.36,
+   "orig_lang": "sv",
+   "orig_text": "Kända organisationer tar inte betalt för rådgivning. Var försiktig med personer som lovar uppehållstillstånd mot betalning, det är bedrägeri.",
+   "answer_start": 236.83,
+   "answer_lang": "en",
+   "answer_text": "Well-known organisations don't charge for advice. Beware of people promising residence permits for payment, that's fraud.",
+   "end": 245.49
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 246.99,
+   "orig_lang": "en",
+   "orig_text": "Can organisations help with family reunification and tracing relatives?",
+   "answer_start": 257.22,
+   "answer_lang": "sv",
+   "answer_text": "Kan organisationerna hjälpa till med familjeåterförening och efterforskning av släktingar?",
+   "end": 263.97
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 265.47,
+   "orig_lang": "sv",
+   "orig_text": "Röda Korset hjälper till att spåra familjemedlemmar som skilts åt genom krig och flykt, via sitt internationella nätverk.",
+   "answer_start": 281.25,
+   "answer_lang": "en",
+   "answer_text": "The Red Cross helps trace family members separated by war and flight through its international network.",
+   "end": 287.83
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 289.33,
+   "orig_lang": "en",
+   "orig_text": "Thank you, I'll go to the Red Cross meeting point this week and sign up for a language café.",
+   "answer_start": 300.5,
+   "answer_lang": "sv",
+   "answer_text": "Tack, jag besöker Röda Korsets träffpunkt i veckan och anmäler mig till språkcaféet.",
+   "end": 307.15
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 308.65,
+   "orig_lang": "sv",
+   "orig_text": "Jag tar med mig listan över organisationer och delar den med andra på boendet.",
+   "answer_start": 319.9,
+   "answer_lang": "en",
+   "answer_text": "I'll take the organisation list and share it with others at the accommodation.",
+   "end": 324.7
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 326.2,
+   "orig_lang": "en",
+   "orig_text": "Please do. The municipal citizens' office also has multilingual information.",
+   "answer_start": 338.21,
+   "answer_lang": "sv",
+   "answer_text": "Gör gärna det. Informationen finns också på flera språk hos kommunens medborgarkontor.",
+   "end": 346.25
+  }
+ ],
+ "duration": 348.49
+}

@@ -1,0 +1,299 @@
+{
+ "title": "留学居留 (Uppehållstillstånd för studier)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har blivit antagen till ett masterprogram i datavetenskap. Vi går igenom kraven för uppehållstillstånd för studier.",
+   "en": "You've been admitted to a master's programme in computer science. We'll go through study residence requirements."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ja, programmet är två år på heltid vid universitetet i Uppsala. Jag har betalat första terminsavgiften.",
+   "en": "Yes, a two-year full-time programme at Uppsala University. I've paid the first term's tuition."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du ska visa antagningsbesked, betald studieavgift och pengar för försörjningen under studietiden.",
+   "en": "You must show the admission notice, paid tuition and living costs for the study period."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur mycket pengar behöver jag visa per månad?",
+   "en": "How much money must I show per month?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Försörjningskravet är cirka tio tusen kronor per månad, och pengarna ska finnas på ett konto i ditt namn.",
+   "en": "The living cost requirement is about ten thousand kronor a month, in an account in your name."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mina föräldrar sponsrar mig. Räcker ett intyg från dem?",
+   "en": "My parents support me. Is their certificate enough?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Pengarna ska vara tillgängliga för dig, helst på ditt eget konto. Ett sponsorintyg ensamt räcker oftast inte.",
+   "en": "Money should be available to you, preferably in your own account. Support certificates alone usually aren't enough."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag arbeta vid sidan av studierna?",
+   "en": "Can I work alongside studies?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, studenter får arbeta utan särskilt arbetstillstånd, men studierna ska vara huvudsysslan och du ska klara dina poäng.",
+   "en": "Yes, students can work without a special work permit, but studies should be the main activity and you must earn credits."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad krävs för förlängning till andra året?",
+   "en": "What are requirements for second-year extension?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du ska ha gjort godtagbara framsteg, normalt minst femton högskolepoäng första terminen och trettio per läsår, samt fortsatt försörjning.",
+   "en": "You should make acceptable progress, usually at least fifteen credits in the first term and thirty per academic year, with continued living costs."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan min man följa med mig till Sverige under studierna?",
+   "en": "Can my husband accompany me to Sweden during studies?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Make och barn kan ansöka om tillstånd som medföljande familj, om ni visar försörjning även för dem.",
+   "en": "Spouses and children can apply for accompanying family permits, provided you show their living costs."
+  },
+  {
+   "speaker": "client",
+   "sv": "Efter examen vill jag stanna och söka jobb. Är det möjligt?",
+   "en": "After graduating I want to stay and look for work. Is that possible?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Efter avslutade studier kan du ansöka om uppehållstillstånd för att söka arbete eller starta företag under upp till ett år.",
+   "en": "After completing studies you can apply for a residence permit of up to one year to look for work or start a business."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag bifogar antagningsbesked, kvitto på avgiften och bankutdrag. När får jag besked?",
+   "en": "I'll attach the admission notice, payment receipt and bank statements. When will I be notified?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ansök i god tid före terminsstarten. Handläggningen tar ofta några månader, särskilt under sommaren.",
+   "en": "Apply well before term starts. Processing usually takes a few months, especially in summer."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har blivit antagen till ett masterprogram i datavetenskap. Vi går igenom kraven för uppehållstillstånd för studier.",
+   "answer_start": 17.55,
+   "answer_lang": "en",
+   "answer_text": "You've been admitted to a master's programme in computer science. We'll go through study residence requirements.",
+   "end": 25.3
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 26.8,
+   "orig_lang": "en",
+   "orig_text": "Yes, a two-year full-time programme at Uppsala University. I've paid the first term's tuition.",
+   "answer_start": 40.87,
+   "answer_lang": "sv",
+   "answer_text": "Ja, programmet är två år på heltid vid universitetet i Uppsala. Jag har betalat första terminsavgiften.",
+   "end": 50.35
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 51.85,
+   "orig_lang": "sv",
+   "orig_text": "Du ska visa antagningsbesked, betald studieavgift och pengar för försörjningen under studietiden.",
+   "answer_start": 65.4,
+   "answer_lang": "en",
+   "answer_text": "You must show the admission notice, paid tuition and living costs for the study period.",
+   "end": 71.56
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 73.06,
+   "orig_lang": "en",
+   "orig_text": "How much money must I show per month?",
+   "answer_start": 79.44,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket pengar behöver jag visa per månad?",
+   "end": 83.34
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 84.84,
+   "orig_lang": "sv",
+   "orig_text": "Försörjningskravet är cirka tio tusen kronor per månad, och pengarna ska finnas på ett konto i ditt namn.",
+   "answer_start": 98.92,
+   "answer_lang": "en",
+   "answer_text": "The living cost requirement is about ten thousand kronor a month, in an account in your name.",
+   "end": 105.09
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 106.59,
+   "orig_lang": "en",
+   "orig_text": "My parents support me. Is their certificate enough?",
+   "answer_start": 115.84,
+   "answer_lang": "sv",
+   "answer_text": "Mina föräldrar sponsrar mig. Räcker ett intyg från dem?",
+   "end": 122.08
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 123.58,
+   "orig_lang": "sv",
+   "orig_text": "Pengarna ska vara tillgängliga för dig, helst på ditt eget konto. Ett sponsorintyg ensamt räcker oftast inte.",
+   "answer_start": 140.73,
+   "answer_lang": "en",
+   "answer_text": "Money should be available to you, preferably in your own account. Support certificates alone usually aren't enough.",
+   "end": 149.01
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 150.51,
+   "orig_lang": "en",
+   "orig_text": "Can I work alongside studies?",
+   "answer_start": 156.55,
+   "answer_lang": "sv",
+   "answer_text": "Får jag arbeta vid sidan av studierna?",
+   "end": 160.43
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 161.93,
+   "orig_lang": "sv",
+   "orig_text": "Ja, studenter får arbeta utan särskilt arbetstillstånd, men studierna ska vara huvudsysslan och du ska klara dina poäng.",
+   "answer_start": 177.99,
+   "answer_lang": "en",
+   "answer_text": "Yes, students can work without a special work permit, but studies should be the main activity and you must earn credits.",
+   "end": 186.1
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 187.6,
+   "orig_lang": "en",
+   "orig_text": "What are requirements for second-year extension?",
+   "answer_start": 194.56,
+   "answer_lang": "sv",
+   "answer_text": "Vad krävs för förlängning till andra året?",
+   "end": 198.59
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 200.09,
+   "orig_lang": "sv",
+   "orig_text": "Du ska ha gjort godtagbara framsteg, normalt minst femton högskolepoäng första terminen och trettio per läsår, samt fortsatt försörjning.",
+   "answer_start": 217.85,
+   "answer_lang": "en",
+   "answer_text": "You should make acceptable progress, usually at least fifteen credits in the first term and thirty per academic year, with continued living costs.",
+   "end": 227.43
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 228.93,
+   "orig_lang": "en",
+   "orig_text": "Can my husband accompany me to Sweden during studies?",
+   "answer_start": 236.87,
+   "answer_lang": "sv",
+   "answer_text": "Kan min man följa med mig till Sverige under studierna?",
+   "end": 241.07
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 242.57,
+   "orig_lang": "sv",
+   "orig_text": "Make och barn kan ansöka om tillstånd som medföljande familj, om ni visar försörjning även för dem.",
+   "answer_start": 256.02,
+   "answer_lang": "en",
+   "answer_text": "Spouses and children can apply for accompanying family permits, provided you show their living costs.",
+   "end": 262.86
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 264.36,
+   "orig_lang": "en",
+   "orig_text": "After graduating I want to stay and look for work. Is that possible?",
+   "answer_start": 275.11,
+   "answer_lang": "sv",
+   "answer_text": "Efter examen vill jag stanna och söka jobb. Är det möjligt?",
+   "end": 281.23
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 282.73,
+   "orig_lang": "sv",
+   "orig_text": "Efter avslutade studier kan du ansöka om uppehållstillstånd för att söka arbete eller starta företag under upp till ett år.",
+   "answer_start": 298.76,
+   "answer_lang": "en",
+   "answer_text": "After completing studies you can apply for a residence permit of up to one year to look for work or start a business.",
+   "end": 305.84
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 307.34,
+   "orig_lang": "en",
+   "orig_text": "I'll attach the admission notice, payment receipt and bank statements. When will I be notified?",
+   "answer_start": 321.04,
+   "answer_lang": "sv",
+   "answer_text": "Jag bifogar antagningsbesked, kvitto på avgiften och bankutdrag. När får jag besked?",
+   "end": 329.42
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 330.92,
+   "orig_lang": "sv",
+   "orig_text": "Ansök i god tid före terminsstarten. Handläggningen tar ofta några månader, särskilt under sommaren.",
+   "answer_start": 348.01,
+   "answer_lang": "en",
+   "answer_text": "Apply well before term starts. Processing usually takes a few months, especially in summer.",
+   "end": 355.6
+  }
+ ],
+ "duration": 357.87
+}

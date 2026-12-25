@@ -1,0 +1,282 @@
+{
+ "title": "无人陪伴未成年人 (Ensamkommande barn)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen. Du har kommit till Sverige utan dina föräldrar, så du räknas som ensamkommande barn.",
+   "en": "Welcome. You came to Sweden without your parents, so you're an unaccompanied minor."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är sexton år. Mina föräldrar är kvar i hemlandet och jag vet inte var min storebror är.",
+   "en": "I'm sixteen. My parents stayed in our home country, and I don't know where my older brother is."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du får en god man som hjälper dig med myndighetskontakter och ser till dina intressen tills du fyller arton.",
+   "en": "You'll have a guardian, a god man, who helps you deal with authorities and safeguards your interests until you turn eighteen."
+  },
+  {
+   "speaker": "client",
+   "sv": "Var ska jag bo? Jag känner ingen här och jag är rädd för att sova ensam.",
+   "en": "Where will I live? I don't know anyone here and I'm afraid to sleep alone."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kommunen ordnar boende, ofta ett HVB-hem för ungdomar eller ett familjehem. Där finns personal dygnet runt.",
+   "en": "The municipality arranges housing, usually a youth HVB home or foster family. There are staff around the clock."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag gå i skolan? Jag gick i nionde klass hemma och vill fortsätta studera.",
+   "en": "Can I go to school? I was in year nine at home and want to continue studying."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, du har rätt till skola på samma villkor som andra barn i Sverige. Kommunen anmäler dig till en skola nära boendet.",
+   "en": "Yes, you have the right to school on the same terms as other children in Sweden. The municipality will enrol you at a school near your housing."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur går asylansökan till för barn? Måste jag berätta allt själv?",
+   "en": "How does a child's asylum application proceed? Do I have to tell everything myself?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kallas till utredning med god man och offentligt biträde. Handläggaren anpassar frågorna efter din ålder.",
+   "en": "You'll be summoned to an investigation with your guardian and public counsel present. The case officer adapts questions to your age."
+  },
+  {
+   "speaker": "client",
+   "sv": "Migrationsverket försöker också spåra dina föräldrar genom Röda Korset, om det är säkert för dem.",
+   "en": "If it's safe for them, the Migration Agency will also search for your parents through the Red Cross."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag vill gärna få kontakt med mamma. Jag har hennes telefonnummer utantill.",
+   "en": "I really want to contact my mother. I remember her phone number."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi antecknar numret. Du får också hälsoundersökning och tandvård, och dagersättning via boendet.",
+   "en": "We'll note the number down. You'll also have a health check and dental care, and receive a daily allowance through your housing."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vad händer när jag fyller arton om jag fortfarande väntar på beslut?",
+   "en": "What happens if I turn eighteen while still waiting for a decision?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Då upphör godmanskapet och du flyttar oftast till Migrationsverkets boende för vuxna. Biträdet följer ditt ärende vidare.",
+   "en": "Then guardianship ends and you usually move to the Migration Agency's adult accommodation. Your counsel continues with your case."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tack. Kan den gode mannen följa med mig till boendet i dag?",
+   "en": "Thank you. Can the guardian come with me to the housing today?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Ja, hon möter oss här om en timme. Under tiden får du mat och kan ringa din mamma med hjälp av personalen.",
+   "en": "Yes, she'll meet us here in an hour. In the meantime you'll have a meal, and can call your mother with staff help."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen. Du har kommit till Sverige utan dina föräldrar, så du räknas som ensamkommande barn.",
+   "answer_start": 15.35,
+   "answer_lang": "en",
+   "answer_text": "Welcome. You came to Sweden without your parents, so you're an unaccompanied minor.",
+   "end": 21.88
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 23.38,
+   "orig_lang": "en",
+   "orig_text": "I'm sixteen. My parents stayed in our home country, and I don't know where my older brother is.",
+   "answer_start": 36.98,
+   "answer_lang": "sv",
+   "answer_text": "Jag är sexton år. Mina föräldrar är kvar i hemlandet och jag vet inte var min storebror är.",
+   "end": 45.31
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 46.81,
+   "orig_lang": "sv",
+   "orig_text": "Du får en god man som hjälper dig med myndighetskontakter och ser till dina intressen tills du fyller arton.",
+   "answer_start": 59.93,
+   "answer_lang": "en",
+   "answer_text": "You'll have a guardian, a god man, who helps you deal with authorities and safeguards your interests until you turn eighteen.",
+   "end": 67.71
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 69.21,
+   "orig_lang": "en",
+   "orig_text": "Where will I live? I don't know anyone here and I'm afraid to sleep alone.",
+   "answer_start": 80.19,
+   "answer_lang": "sv",
+   "answer_text": "Var ska jag bo? Jag känner ingen här och jag är rädd för att sova ensam.",
+   "end": 86.72
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 88.22,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen ordnar boende, ofta ett HVB-hem för ungdomar eller ett familjehem. Där finns personal dygnet runt.",
+   "answer_start": 106.16,
+   "answer_lang": "en",
+   "answer_text": "The municipality arranges housing, usually a youth HVB home or foster family. There are staff around the clock.",
+   "end": 114.85
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 116.35,
+   "orig_lang": "en",
+   "orig_text": "Can I go to school? I was in year nine at home and want to continue studying.",
+   "answer_start": 127.71,
+   "answer_lang": "sv",
+   "answer_text": "Får jag gå i skolan? Jag gick i nionde klass hemma och vill fortsätta studera.",
+   "end": 134.85
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 136.35,
+   "orig_lang": "sv",
+   "orig_text": "Ja, du har rätt till skola på samma villkor som andra barn i Sverige. Kommunen anmäler dig till en skola nära boendet.",
+   "answer_start": 154.65,
+   "answer_lang": "en",
+   "answer_text": "Yes, you have the right to school on the same terms as other children in Sweden. The municipality will enrol you at a school near your housing.",
+   "end": 164.41
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 165.91,
+   "orig_lang": "en",
+   "orig_text": "How does a child's asylum application proceed? Do I have to tell everything myself?",
+   "answer_start": 178.67,
+   "answer_lang": "sv",
+   "answer_text": "Hur går asylansökan till för barn? Måste jag berätta allt själv?",
+   "end": 185.56
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 187.06,
+   "orig_lang": "sv",
+   "orig_text": "Du kallas till utredning med god man och offentligt biträde. Handläggaren anpassar frågorna efter din ålder.",
+   "answer_start": 203.92,
+   "answer_lang": "en",
+   "answer_text": "You'll be summoned to an investigation with your guardian and public counsel present. The case officer adapts questions to your age.",
+   "end": 212.8
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 214.3,
+   "orig_lang": "en",
+   "orig_text": "If it's safe for them, the Migration Agency will also search for your parents through the Red Cross.",
+   "answer_start": 226.5,
+   "answer_lang": "sv",
+   "answer_text": "Migrationsverket försöker också spåra dina föräldrar genom Röda Korset, om det är säkert för dem.",
+   "end": 233.41
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 234.91,
+   "orig_lang": "sv",
+   "orig_text": "Jag vill gärna få kontakt med mamma. Jag har hennes telefonnummer utantill.",
+   "answer_start": 247.94,
+   "answer_lang": "en",
+   "answer_text": "I really want to contact my mother. I remember her phone number.",
+   "end": 253.37
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 254.87,
+   "orig_lang": "en",
+   "orig_text": "We'll note the number down. You'll also have a health check and dental care, and receive a daily allowance through your housing.",
+   "answer_start": 270.67,
+   "answer_lang": "sv",
+   "answer_text": "Vi antecknar numret. Du får också hälsoundersökning och tandvård, och dagersättning via boendet.",
+   "end": 279.81
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 281.31,
+   "orig_lang": "sv",
+   "orig_text": "Vad händer när jag fyller arton om jag fortfarande väntar på beslut?",
+   "answer_start": 290.98,
+   "answer_lang": "en",
+   "answer_text": "What happens if I turn eighteen while still waiting for a decision?",
+   "end": 295.35
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 296.85,
+   "orig_lang": "en",
+   "orig_text": "Then guardianship ends and you usually move to the Migration Agency's adult accommodation. Your counsel continues with your case.",
+   "answer_start": 313.87,
+   "answer_lang": "sv",
+   "answer_text": "Då upphör godmanskapet och du flyttar oftast till Migrationsverkets boende för vuxna. Biträdet följer ditt ärende vidare.",
+   "end": 324.25
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 325.75,
+   "orig_lang": "sv",
+   "orig_text": "Tack. Kan den gode mannen följa med mig till boendet i dag?",
+   "answer_start": 337.07,
+   "answer_lang": "en",
+   "answer_text": "Thank you. Can the guardian come with me to the housing today?",
+   "end": 342.18
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 343.68,
+   "orig_lang": "en",
+   "orig_text": "Yes, she'll meet us here in an hour. In the meantime you'll have a meal, and can call your mother with staff help.",
+   "answer_start": 358.64,
+   "answer_lang": "sv",
+   "answer_text": "Ja, hon möter oss här om en timme. Under tiden får du mat och kan ringa din mamma med hjälp av personalen.",
+   "end": 367.26
+  }
+ ],
+ "duration": 369.5
+}

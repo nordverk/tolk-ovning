@@ -1,0 +1,299 @@
+{
+ "title": "拘留 (Förvar)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Migrationsverket har beslutat att ta dig i förvar. Det betyder att du ska vistas på förvaret i Märsta tills vidare.",
+   "en": "The Migration Agency has decided to detain you. This means you'll stay temporarily at the detention centre in Märsta."
+  },
+  {
+   "speaker": "client",
+   "sv": "Varför? Jag har inte begått något brott. Jag har bara fått avslag på asylansökan.",
+   "en": "Why? I haven't committed a crime. My asylum application was just refused."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Förvar är inte ett straff. Det används när det finns risk att du håller dig undan verkställigheten av utvisningen.",
+   "en": "Detention is not a punishment. It's used when there's a risk you'll evade enforcement of expulsion."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur länge kan jag sitta här? Får jag träffa min advokat?",
+   "en": "How long can I be locked up? Can I see my lawyer?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Beslutet omprövas regelbundet, som huvudregel varannan vecka. Du har rätt till offentligt biträde och att ringa samtal.",
+   "en": "The decision is reviewed regularly, in principle every two weeks. You have the right to public counsel and to make phone calls."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag missade ett återvändandesamtal för att jag var sjuk. Är det därför?",
+   "en": "I missed a return meeting because of illness. Is that the reason?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du har också uteblivit från två anmälningstillfällen utan att meddela dig. Det bedöms som avvikanderisk.",
+   "en": "You also missed two reporting appointments without explanation. That was assessed as a risk of absconding."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag överklaga förvarsbeslutet?",
+   "en": "Can I appeal the detention decision?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, till migrationsdomstolen. Biträdet kan hjälpa dig att överklaga och begära att du i stället ställs under uppsikt.",
+   "en": "Yes, to the migration court. Your counsel can help you appeal and request supervision instead."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad betyder uppsikt? Får jag bo på anläggningen då?",
+   "en": "What does supervision mean? Could I live in the accommodation then?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Uppsikt innebär att du anmäler dig hos polisen eller Migrationsverket vissa dagar i veckan och bor på angiven adress.",
+   "en": "Supervision means you report to the police or Migration Agency on certain days each week and live at a specified address."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag besök av vänner och kan jag använda min telefon?",
+   "en": "Can friends visit me? Can I use my mobile phone?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Besök bokas i förväg och telefon får användas på avdelningen vissa tider. Personalen informerar om rutinerna.",
+   "en": "Visits must be booked in advance, and mobile phones can be used at set times in the ward area. Staff will explain the rules."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag mår dåligt psykiskt av att sitta inlåst. Finns det läkare här?",
+   "en": "Being locked up is very hard mentally. Is there a doctor here?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det finns sjuksköterska på förvaret och du kan begära läkarsamtal. Säg till personalen om du mår akut dåligt.",
+   "en": "The detention centre has a nurse, and you can ask to talk to a doctor. If you feel acutely unwell, tell the staff."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill överklaga och lova att anmäla mig varje dag om jag släpps.",
+   "en": "I want to appeal, and I promise to report every day if I'm released."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag antecknar det och kontaktar ditt biträde i dag. Du får beslutet skriftligt med tolköversättning av huvudpunkterna.",
+   "en": "I'll note that down and contact your counsel today. You'll receive the written decision with the main content translated."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Migrationsverket har beslutat att ta dig i förvar. Det betyder att du ska vistas på förvaret i Märsta tills vidare.",
+   "answer_start": 17.83,
+   "answer_lang": "en",
+   "answer_text": "The Migration Agency has decided to detain you. This means you'll stay temporarily at the detention centre in Märsta.",
+   "end": 26.5
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 28.0,
+   "orig_lang": "en",
+   "orig_text": "Why? I haven't committed a crime. My asylum application was just refused.",
+   "answer_start": 42.44,
+   "answer_lang": "sv",
+   "answer_text": "Varför? Jag har inte begått något brott. Jag har bara fått avslag på asylansökan.",
+   "end": 51.17
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 52.67,
+   "orig_lang": "sv",
+   "orig_text": "Förvar är inte ett straff. Det används när det finns risk att du håller dig undan verkställigheten av utvisningen.",
+   "answer_start": 69.19,
+   "answer_lang": "en",
+   "answer_text": "Detention is not a punishment. It's used when there's a risk you'll evade enforcement of expulsion.",
+   "end": 76.42
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 77.92,
+   "orig_lang": "en",
+   "orig_text": "How long can I be locked up? Can I see my lawyer?",
+   "answer_start": 86.94,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge kan jag sitta här? Får jag träffa min advokat?",
+   "end": 92.9
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 94.4,
+   "orig_lang": "sv",
+   "orig_text": "Beslutet omprövas regelbundet, som huvudregel varannan vecka. Du har rätt till offentligt biträde och att ringa samtal.",
+   "answer_start": 113.59,
+   "answer_lang": "en",
+   "answer_text": "The decision is reviewed regularly, in principle every two weeks. You have the right to public counsel and to make phone calls.",
+   "end": 122.64
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 124.14,
+   "orig_lang": "en",
+   "orig_text": "I missed a return meeting because of illness. Is that the reason?",
+   "answer_start": 134.09,
+   "answer_lang": "sv",
+   "answer_text": "Jag missade ett återvändandesamtal för att jag var sjuk. Är det därför?",
+   "end": 140.84
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 142.34,
+   "orig_lang": "sv",
+   "orig_text": "Du har också uteblivit från två anmälningstillfällen utan att meddela dig. Det bedöms som avvikanderisk.",
+   "answer_start": 159.57,
+   "answer_lang": "en",
+   "answer_text": "You also missed two reporting appointments without explanation. That was assessed as a risk of absconding.",
+   "end": 167.25
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 168.75,
+   "orig_lang": "en",
+   "orig_text": "Can I appeal the detention decision?",
+   "answer_start": 174.94,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag överklaga förvarsbeslutet?",
+   "end": 179.02
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 180.52,
+   "orig_lang": "sv",
+   "orig_text": "Ja, till migrationsdomstolen. Biträdet kan hjälpa dig att överklaga och begära att du i stället ställs under uppsikt.",
+   "answer_start": 199.26,
+   "answer_lang": "en",
+   "answer_text": "Yes, to the migration court. Your counsel can help you appeal and request supervision instead.",
+   "end": 206.48
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 207.98,
+   "orig_lang": "en",
+   "orig_text": "What does supervision mean? Could I live in the accommodation then?",
+   "answer_start": 217.74,
+   "answer_lang": "sv",
+   "answer_text": "Vad betyder uppsikt? Får jag bo på anläggningen då?",
+   "end": 223.7
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 225.2,
+   "orig_lang": "sv",
+   "orig_text": "Uppsikt innebär att du anmäler dig hos polisen eller Migrationsverket vissa dagar i veckan och bor på angiven adress.",
+   "answer_start": 240.29,
+   "answer_lang": "en",
+   "answer_text": "Supervision means you report to the police or Migration Agency on certain days each week and live at a specified address.",
+   "end": 248.07
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 249.57,
+   "orig_lang": "en",
+   "orig_text": "Can friends visit me? Can I use my mobile phone?",
+   "answer_start": 258.59,
+   "answer_lang": "sv",
+   "answer_text": "Får jag besök av vänner och kan jag använda min telefon?",
+   "end": 263.2
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 264.7,
+   "orig_lang": "sv",
+   "orig_text": "Besök bokas i förväg och telefon får användas på avdelningen vissa tider. Personalen informerar om rutinerna.",
+   "answer_start": 282.55,
+   "answer_lang": "en",
+   "answer_text": "Visits must be booked in advance, and mobile phones can be used at set times in the ward area. Staff will explain the rules.",
+   "end": 291.67
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 293.17,
+   "orig_lang": "en",
+   "orig_text": "Being locked up is very hard mentally. Is there a doctor here?",
+   "answer_start": 303.31,
+   "answer_lang": "sv",
+   "answer_text": "Jag mår dåligt psykiskt av att sitta inlåst. Finns det läkare här?",
+   "end": 309.99
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 311.49,
+   "orig_lang": "sv",
+   "orig_text": "Det finns sjuksköterska på förvaret och du kan begära läkarsamtal. Säg till personalen om du mår akut dåligt.",
+   "answer_start": 328.76,
+   "answer_lang": "en",
+   "answer_text": "The detention centre has a nurse, and you can ask to talk to a doctor. If you feel acutely unwell, tell the staff.",
+   "end": 337.36
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 338.86,
+   "orig_lang": "en",
+   "orig_text": "I want to appeal, and I promise to report every day if I'm released.",
+   "answer_start": 347.92,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill överklaga och lova att anmäla mig varje dag om jag släpps.",
+   "end": 353.2
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 354.7,
+   "orig_lang": "sv",
+   "orig_text": "Jag antecknar det och kontaktar ditt biträde i dag. Du får beslutet skriftligt med tolköversättning av huvudpunkterna.",
+   "answer_start": 372.83,
+   "answer_lang": "en",
+   "answer_text": "I'll note that down and contact your counsel today. You'll receive the written decision with the main content translated.",
+   "end": 380.82
+  }
+ ],
+ "duration": 383.08
+}

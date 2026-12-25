@@ -1,0 +1,282 @@
+{
+ "title": "送餐服务与营养 (Matdistribution)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har beviljats matdistribution. Matlådor levereras måndag, onsdag och fredag mellan tio och tolv.",
+   "en": "You've been granted meal delivery. The meal boxes arrive on Mondays, Wednesdays and Fridays between ten and twelve."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har dålig aptit sedan min man dog. Jag lagar bara te och smörgås.",
+   "en": "Since my husband died my appetite is poor. I just make tea and sandwiches."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är viktigt med protein för musklerna. Dietisten föreslår energirik kost och näringsdryck.",
+   "en": "Protein is important for muscles. The dietitian recommends high-energy food and nutritional drinks."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag äter inte stark mat och magen tål inte mjölk. Finns det kinesisk mat?",
+   "en": "I don't eat spicy food, and my stomach can't handle milk. Is there Chinese food?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi har specialkost: laktosfri, mild och vegetarisk. Kinesiska rätter finns ibland på menyn, till exempel wok.",
+   "en": "We have special meals: lactose-free, mild and vegetarian. The menu occasionally has Chinese dishes, like stir-fry."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur värmer jag maten? Mikrovågsugnen är svår med alla knappar.",
+   "en": "How do I heat the food? The microwave has too many buttons, it's hard to use."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Personalen kan värma och servera vid lunchbesöket om du vill. Vi sätter en enkel markering på knappen.",
+   "en": "If you'd like, staff can heat it and serve it during the midday visit. We'll mark the buttons simply."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad kostar varje matlåda? Pensionen räcker knappt till hyran.",
+   "en": "How much is each meal box? My pension barely covers the rent."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Matlådan kostar 72 kronor, men avgiften prövas mot ditt förbehållsbelopp. Du kan avbeställa dagen före.",
+   "en": "A meal box is 72 kronor, but the fee is assessed against your protected amount. You can cancel a day in advance."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har gått ner fem kilo på tre månader. Kläderna hänger på mig.",
+   "en": "I've lost five kilos in three months. My clothes hang loose."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ofrivillig viktnedgång ska utredas. Vi bokar tid på vårdcentralen och väger dig varje månad.",
+   "en": "Unintentional weight loss needs investigation. We'll book the health centre and weigh you monthly."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tänderna gör ont när jag tuggar. Kanske därför äter jag mindre.",
+   "en": "My teeth hurt when I chew. Maybe that's why I eat so little."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan ha rätt till nödvändig tandvård med samma avgift som sjukvård. Vi hjälper dig ansöka hos regionen.",
+   "en": "You may be entitled to necessary dental care at healthcare fees. We'll help you apply to the region."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag äta tillsammans med andra ibland? Det är ensamt vid köksbordet.",
+   "en": "Can I eat with others sometimes? It's lonely alone at the table."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Seniorrestaurangen på träffpunkten serverar lunch vardagar. Färdtjänst kan bokas dit.",
+   "en": "The seniors' restaurant at the activity centre serves lunch on weekdays. Special transport can be booked to get there."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det låter trevligt. Jag provar matlådorna en månad och ser om vikten går upp.",
+   "en": "That sounds nice. I'll try the meal boxes for a month first and see if my weight goes back up."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har beviljats matdistribution. Matlådor levereras måndag, onsdag och fredag mellan tio och tolv.",
+   "answer_start": 17.18,
+   "answer_lang": "en",
+   "answer_text": "You've been granted meal delivery. The meal boxes arrive on Mondays, Wednesdays and Fridays between ten and twelve.",
+   "end": 25.89
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 27.39,
+   "orig_lang": "en",
+   "orig_text": "Since my husband died my appetite is poor. I just make tea and sandwiches.",
+   "answer_start": 40.06,
+   "answer_lang": "sv",
+   "answer_text": "Jag har dålig aptit sedan min man dog. Jag lagar bara te och smörgås.",
+   "end": 47.02
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 48.52,
+   "orig_lang": "sv",
+   "orig_text": "Det är viktigt med protein för musklerna. Dietisten föreslår energirik kost och näringsdryck.",
+   "answer_start": 64.03,
+   "answer_lang": "en",
+   "answer_text": "Protein is important for muscles. The dietitian recommends high-energy food and nutritional drinks.",
+   "end": 71.49
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 72.99,
+   "orig_lang": "en",
+   "orig_text": "I don't eat spicy food, and my stomach can't handle milk. Is there Chinese food?",
+   "answer_start": 85.94,
+   "answer_lang": "sv",
+   "answer_text": "Jag äter inte stark mat och magen tål inte mjölk. Finns det kinesisk mat?",
+   "end": 93.45
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 94.95,
+   "orig_lang": "sv",
+   "orig_text": "Vi har specialkost: laktosfri, mild och vegetarisk. Kinesiska rätter finns ibland på menyn, till exempel wok.",
+   "answer_start": 115.1,
+   "answer_lang": "en",
+   "answer_text": "We have special meals: lactose-free, mild and vegetarian. The menu occasionally has Chinese dishes, like stir-fry.",
+   "end": 124.48
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 125.98,
+   "orig_lang": "en",
+   "orig_text": "How do I heat the food? The microwave has too many buttons, it's hard to use.",
+   "answer_start": 139.02,
+   "answer_lang": "sv",
+   "answer_text": "Hur värmer jag maten? Mikrovågsugnen är svår med alla knappar.",
+   "end": 145.86
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 147.36,
+   "orig_lang": "sv",
+   "orig_text": "Personalen kan värma och servera vid lunchbesöket om du vill. Vi sätter en enkel markering på knappen.",
+   "answer_start": 164.13,
+   "answer_lang": "en",
+   "answer_text": "If you'd like, staff can heat it and serve it during the midday visit. We'll mark the buttons simply.",
+   "end": 171.57
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 173.07,
+   "orig_lang": "en",
+   "orig_text": "How much is each meal box? My pension barely covers the rent.",
+   "answer_start": 183.72,
+   "answer_lang": "sv",
+   "answer_text": "Vad kostar varje matlåda? Pensionen räcker knappt till hyran.",
+   "end": 190.6
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 192.1,
+   "orig_lang": "sv",
+   "orig_text": "Matlådan kostar 72 kronor, men avgiften prövas mot ditt förbehållsbelopp. Du kan avbeställa dagen före.",
+   "answer_start": 210.97,
+   "answer_lang": "en",
+   "answer_text": "A meal box is 72 kronor, but the fee is assessed against your protected amount. You can cancel a day in advance.",
+   "end": 219.97
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 221.47,
+   "orig_lang": "en",
+   "orig_text": "I've lost five kilos in three months. My clothes hang loose.",
+   "answer_start": 232.08,
+   "answer_lang": "sv",
+   "answer_text": "Jag har gått ner fem kilo på tre månader. Kläderna hänger på mig.",
+   "end": 238.69
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 240.19,
+   "orig_lang": "sv",
+   "orig_text": "Ofrivillig viktnedgång ska utredas. Vi bokar tid på vårdcentralen och väger dig varje månad.",
+   "answer_start": 256.06,
+   "answer_lang": "en",
+   "answer_text": "Unintentional weight loss needs investigation. We'll book the health centre and weigh you monthly.",
+   "end": 263.04
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 264.54,
+   "orig_lang": "en",
+   "orig_text": "My teeth hurt when I chew. Maybe that's why I eat so little.",
+   "answer_start": 275.38,
+   "answer_lang": "sv",
+   "answer_text": "Tänderna gör ont när jag tuggar. Kanske därför äter jag mindre.",
+   "end": 281.8
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 283.3,
+   "orig_lang": "sv",
+   "orig_text": "Du kan ha rätt till nödvändig tandvård med samma avgift som sjukvård. Vi hjälper dig ansöka hos regionen.",
+   "answer_start": 300.05,
+   "answer_lang": "en",
+   "answer_text": "You may be entitled to necessary dental care at healthcare fees. We'll help you apply to the region.",
+   "end": 307.35
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 308.85,
+   "orig_lang": "en",
+   "orig_text": "Can I eat with others sometimes? It's lonely alone at the table.",
+   "answer_start": 319.36,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag äta tillsammans med andra ibland? Det är ensamt vid köksbordet.",
+   "end": 326.37
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 327.87,
+   "orig_lang": "sv",
+   "orig_text": "Seniorrestaurangen på träffpunkten serverar lunch vardagar. Färdtjänst kan bokas dit.",
+   "answer_start": 343.33,
+   "answer_lang": "en",
+   "answer_text": "The seniors' restaurant at the activity centre serves lunch on weekdays. Special transport can be booked to get there.",
+   "end": 351.51
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 353.01,
+   "orig_lang": "en",
+   "orig_text": "That sounds nice. I'll try the meal boxes for a month first and see if my weight goes back up.",
+   "answer_start": 366.85,
+   "answer_lang": "sv",
+   "answer_text": "Det låter trevligt. Jag provar matlådorna en månad och ser om vikten går upp.",
+   "end": 374.36
+  }
+ ],
+ "duration": 376.59
+}

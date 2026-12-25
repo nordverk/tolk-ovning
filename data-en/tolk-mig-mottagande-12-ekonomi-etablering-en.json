@@ -1,0 +1,282 @@
+{
+ "title": "融入期经济 (Ekonomi under etableringen)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Vi ska gå igenom din ekonomi under etableringen: ersättningar, bidrag och vad du ska anmäla.",
+   "en": "We'll go through your finances during establishment: benefits, allowances and what must be declared."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag får etableringsersättning från Försäkringskassan. Vad mer kan familjen få?",
+   "en": "I receive establishment benefit from the Social Insurance Agency. What else can the family receive?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Barnbidrag betalas för barn under sexton år som är folkbokförda. Bostadsbidrag kan sökas beroende på hyra och inkomst.",
+   "en": "Child benefit is paid for children under sixteen registered in the population register. Housing allowance can be applied for based on rent and income."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur ansöker jag om bostadsbidrag och hur mycket kan det bli?",
+   "en": "How do I apply for housing allowance, and how much can it be?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ansökan görs hos Försäkringskassan. Beloppet beror på hyran, bostadens storlek, antal barn och hushållets inkomst.",
+   "en": "Apply to the Social Insurance Agency. The amount depends on rent, floor area, number of children and family income."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min fru har börjat arbeta deltid. Ska vi anmäla inkomsten?",
+   "en": "My wife has started working part-time. Must we declare the income?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, ändrad inkomst ska anmälas till Försäkringskassan och Arbetsförmedlingen. Annars kan ni bli återbetalningsskyldiga.",
+   "en": "Yes, income changes should be declared to the Social Insurance Agency and employment service. Otherwise repayment may be required."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om pengarna inte räcker till mat och hyra en månad?",
+   "en": "What happens if one month money isn't enough for food and rent?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då kan ni ansöka om ekonomiskt bistånd hos socialtjänsten, som prövar om ni kan försörja er på annat sätt.",
+   "en": "Then you can apply to social services for financial assistance, which examines whether you can support yourselves in other ways."
+  },
+  {
+   "speaker": "client",
+   "sv": "Påverkar försörjningsstöd min ansökan om permanent uppehållstillstånd senare?",
+   "en": "Does financial assistance affect my future application for permanent residence?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "För permanent tillstånd krävs försörjning genom arbete. Långvarigt bistånd kan försvåra, så målet är egen inkomst.",
+   "en": "Permanent permits require self-sufficiency through work. Long-term assistance can make it difficult, so the goal is your own income."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ska jag betala skatt på etableringsersättningen?",
+   "en": "Is establishment benefit taxable?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, etableringsersättningen är skattepliktig och Försäkringskassan drar preliminärskatt innan utbetalning.",
+   "en": "Yes, establishment benefit is taxable, and the Social Insurance Agency deducts preliminary tax before payment."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi har öppnat bankkonto och fått bank-id. Det underlättar alla ansökningar.",
+   "en": "We've opened bank accounts and received BankID. That makes all applications easier."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra. Spara alla beslut och meddela ändringar i familj, bostad eller inkomst direkt.",
+   "en": "Good. Keep all decisions, and notify changes in family, housing or income immediately."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag ska anmäla min frus arbete direkt så att ersättningarna blir rätt från början.",
+   "en": "I'll declare my wife's work immediately so benefits are correct from the start."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vi ska gå igenom din ekonomi under etableringen: ersättningar, bidrag och vad du ska anmäla.",
+   "answer_start": 13.15,
+   "answer_lang": "en",
+   "answer_text": "We'll go through your finances during establishment: benefits, allowances and what must be declared.",
+   "end": 20.16
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 21.66,
+   "orig_lang": "en",
+   "orig_text": "I receive establishment benefit from the Social Insurance Agency. What else can the family receive?",
+   "answer_start": 35.68,
+   "answer_lang": "sv",
+   "answer_text": "Jag får etableringsersättning från Försäkringskassan. Vad mer kan familjen få?",
+   "end": 43.12
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 44.62,
+   "orig_lang": "sv",
+   "orig_text": "Barnbidrag betalas för barn under sexton år som är folkbokförda. Bostadsbidrag kan sökas beroende på hyra och inkomst.",
+   "answer_start": 63.69,
+   "answer_lang": "en",
+   "answer_text": "Child benefit is paid for children under sixteen registered in the population register. Housing allowance can be applied for based on rent and income.",
+   "end": 73.77
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 75.27,
+   "orig_lang": "en",
+   "orig_text": "How do I apply for housing allowance, and how much can it be?",
+   "answer_start": 84.1,
+   "answer_lang": "sv",
+   "answer_text": "Hur ansöker jag om bostadsbidrag och hur mycket kan det bli?",
+   "end": 88.78
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 90.28,
+   "orig_lang": "sv",
+   "orig_text": "Ansökan görs hos Försäkringskassan. Beloppet beror på hyran, bostadens storlek, antal barn och hushållets inkomst.",
+   "answer_start": 109.86,
+   "answer_lang": "en",
+   "answer_text": "Apply to the Social Insurance Agency. The amount depends on rent, floor area, number of children and family income.",
+   "end": 118.79
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 120.29,
+   "orig_lang": "en",
+   "orig_text": "My wife has started working part-time. Must we declare the income?",
+   "answer_start": 131.27,
+   "answer_lang": "sv",
+   "answer_text": "Min fru har börjat arbeta deltid. Ska vi anmäla inkomsten?",
+   "end": 138.28
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 139.78,
+   "orig_lang": "sv",
+   "orig_text": "Ja, ändrad inkomst ska anmälas till Försäkringskassan och Arbetsförmedlingen. Annars kan ni bli återbetalningsskyldiga.",
+   "answer_start": 158.14,
+   "answer_lang": "en",
+   "answer_text": "Yes, income changes should be declared to the Social Insurance Agency and employment service. Otherwise repayment may be required.",
+   "end": 167.6
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 169.1,
+   "orig_lang": "en",
+   "orig_text": "What happens if one month money isn't enough for food and rent?",
+   "answer_start": 177.51,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om pengarna inte räcker till mat och hyra en månad?",
+   "end": 182.77
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 184.27,
+   "orig_lang": "sv",
+   "orig_text": "Då kan ni ansöka om ekonomiskt bistånd hos socialtjänsten, som prövar om ni kan försörja er på annat sätt.",
+   "answer_start": 198.93,
+   "answer_lang": "en",
+   "answer_text": "Then you can apply to social services for financial assistance, which examines whether you can support yourselves in other ways.",
+   "end": 206.63
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 208.13,
+   "orig_lang": "en",
+   "orig_text": "Does financial assistance affect my future application for permanent residence?",
+   "answer_start": 218.36,
+   "answer_lang": "sv",
+   "answer_text": "Påverkar försörjningsstöd min ansökan om permanent uppehållstillstånd senare?",
+   "end": 224.94
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 226.44,
+   "orig_lang": "sv",
+   "orig_text": "För permanent tillstånd krävs försörjning genom arbete. Långvarigt bistånd kan försvåra, så målet är egen inkomst.",
+   "answer_start": 245.92,
+   "answer_lang": "en",
+   "answer_text": "Permanent permits require self-sufficiency through work. Long-term assistance can make it difficult, so the goal is your own income.",
+   "end": 255.23
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 256.73,
+   "orig_lang": "en",
+   "orig_text": "Is establishment benefit taxable?",
+   "answer_start": 262.92,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag betala skatt på etableringsersättningen?",
+   "end": 267.31
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 268.81,
+   "orig_lang": "sv",
+   "orig_text": "Ja, etableringsersättningen är skattepliktig och Försäkringskassan drar preliminärskatt innan utbetalning.",
+   "answer_start": 284.32,
+   "answer_lang": "en",
+   "answer_text": "Yes, establishment benefit is taxable, and the Social Insurance Agency deducts preliminary tax before payment.",
+   "end": 292.58
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 294.08,
+   "orig_lang": "en",
+   "orig_text": "We've opened bank accounts and received BankID. That makes all applications easier.",
+   "answer_start": 307.17,
+   "answer_lang": "sv",
+   "answer_text": "Vi har öppnat bankkonto och fått bank-id. Det underlättar alla ansökningar.",
+   "end": 314.59
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 316.09,
+   "orig_lang": "sv",
+   "orig_text": "Bra. Spara alla beslut och meddela ändringar i familj, bostad eller inkomst direkt.",
+   "answer_start": 331.5,
+   "answer_lang": "en",
+   "answer_text": "Good. Keep all decisions, and notify changes in family, housing or income immediately.",
+   "end": 338.96
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 340.46,
+   "orig_lang": "en",
+   "orig_text": "I'll declare my wife's work immediately so benefits are correct from the start.",
+   "answer_start": 350.55,
+   "answer_lang": "sv",
+   "answer_text": "Jag ska anmäla min frus arbete direkt så att ersättningarna blir rätt från början.",
+   "end": 356.53
+  }
+ ],
+ "duration": 358.78
+}

@@ -1,0 +1,299 @@
+{
+ "title": "传达困难消息 (Svåra besked)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "I dag ska ett svårt besked lämnas: ansökan har avslagits. Vi förbereder samtalet med tolken i förväg.",
+   "en": "Today we're delivering difficult news: the application has been refused. We prepared the conversation with the interpreter in advance."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har väntat i åtta månader och hoppats varje dag. Säg det rakt, jag orkar höra.",
+   "en": "I've waited eight months, hoping every day. Tell me straight, I can bear to hear it."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Beskedet ges tydligt och empatiskt, i korta avsnitt med pauser för reaktion och tolkning.",
+   "en": "The message is given clearly and empathetically, in short passages with pauses for reactions and interpreting."
+  },
+  {
+   "speaker": "client",
+   "sv": "Varför avslag? Jag förstår inte motiveringen med alla juridiska ord.",
+   "en": "Why was it refused? I don't understand all the legal words in the reasons."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Motiveringen förklaras på enkel svenska steg för steg. Skriftligt beslut med överklagandeinformation lämnas.",
+   "en": "The reasons are explained step by step in simple Swedish. The written decision is handed over with appeal information."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag gråter och kan inte ta in mer information just nu. Behöver paus.",
+   "en": "I'm crying and can't take in more information now. I need a break."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Paus erbjuds, vatten och stödperson. Viktig information upprepas och sammanfattas skriftligt.",
+   "en": "A break, water and a support person are offered. Important information is repeated with a written summary."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tolken ska översätta känslor också, inte bara ord. Min förtvivlan ska höras.",
+   "en": "The interpreter should translate feelings, not just words. My despair should be heard."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tolken förmedlar ton och känslor sakligt utan att förstärka eller förminska budskapet.",
+   "en": "The interpreter conveys tone and feelings objectively, without strengthening or diminishing the message."
+  },
+  {
+   "speaker": "client",
+   "sv": "Överklagande inom tre veckor, juridisk hjälp finns. Det ger lite hopp ändå.",
+   "en": "Appeal within three weeks, with legal help. That gives a little hope."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nästa steg konkretiseras: överklagande, ombud, tidsfrist och var hjälp finns. Ingen falsk tröst ges.",
+   "en": "Next steps are concrete: appeal, representative, deadline, where help is available. No false comfort is given."
+  },
+  {
+   "speaker": "client",
+   "sv": "Självmordstankar har jag haft när hopplösheten varit stor. Jag säger det nu.",
+   "en": "When despair is great I have suicidal thoughts. I'm saying it now."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vid risk för självmord agerar vi direkt: psykiatrisk bedömning, krisplan och anhörigkontakt med samtycke.",
+   "en": "Suicide risk is acted on directly: psychiatric assessment, crisis plan, and contact with relatives with consent."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack för att ni stannar kvar och förklarar, även om beskedet är tungt.",
+   "en": "Thank you for staying and explaining, even though the news is heavy."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Professionellt bemötande vid svåra besked kräver tid, tydlighet och uppföljning. Nytt möte bokas om en vecka.",
+   "en": "Professional handling of difficult news needs time, clarity and follow-up. A new meeting is booked in a week."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag tar med beslutet hem och läser med min syster och tolk i telefon.",
+   "en": "I'll take the decision home and read it with my sister and a telephone interpreter."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kontakta oss vid frågor. Tolken bokas även till uppföljningen för kontinuitet.",
+   "en": "Contact us if you have questions. An interpreter is also booked for the follow-up, for continuity."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I dag ska ett svårt besked lämnas: ansökan har avslagits. Vi förbereder samtalet med tolken i förväg.",
+   "answer_start": 17.88,
+   "answer_lang": "en",
+   "answer_text": "Today we're delivering difficult news: the application has been refused. We prepared the conversation with the interpreter in advance.",
+   "end": 27.05
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 28.55,
+   "orig_lang": "en",
+   "orig_text": "I've waited eight months, hoping every day. Tell me straight, I can bear to hear it.",
+   "answer_start": 41.26,
+   "answer_lang": "sv",
+   "answer_text": "Jag har väntat i åtta månader och hoppats varje dag. Säg det rakt, jag orkar höra.",
+   "end": 49.31
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 50.81,
+   "orig_lang": "sv",
+   "orig_text": "Beskedet ges tydligt och empatiskt, i korta avsnitt med pauser för reaktion och tolkning.",
+   "answer_start": 64.01,
+   "answer_lang": "en",
+   "answer_text": "The message is given clearly and empathetically, in short passages with pauses for reactions and interpreting.",
+   "end": 71.3
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 72.8,
+   "orig_lang": "en",
+   "orig_text": "Why was it refused? I don't understand all the legal words in the reasons.",
+   "answer_start": 84.86,
+   "answer_lang": "sv",
+   "answer_text": "Varför avslag? Jag förstår inte motiveringen med alla juridiska ord.",
+   "end": 92.0
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 93.5,
+   "orig_lang": "sv",
+   "orig_text": "Motiveringen förklaras på enkel svenska steg för steg. Skriftligt beslut med överklagandeinformation lämnas.",
+   "answer_start": 111.28,
+   "answer_lang": "en",
+   "answer_text": "The reasons are explained step by step in simple Swedish. The written decision is handed over with appeal information.",
+   "end": 119.78
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 121.28,
+   "orig_lang": "en",
+   "orig_text": "I'm crying and can't take in more information now. I need a break.",
+   "answer_start": 132.12,
+   "answer_lang": "sv",
+   "answer_text": "Jag gråter och kan inte ta in mer information just nu. Behöver paus.",
+   "end": 138.87
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 140.37,
+   "orig_lang": "sv",
+   "orig_text": "Paus erbjuds, vatten och stödperson. Viktig information upprepas och sammanfattas skriftligt.",
+   "answer_start": 157.51,
+   "answer_lang": "en",
+   "answer_text": "A break, water and a support person are offered. Important information is repeated with a written summary.",
+   "end": 165.38
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 166.88,
+   "orig_lang": "en",
+   "orig_text": "The interpreter should translate feelings, not just words. My despair should be heard.",
+   "answer_start": 180.15,
+   "answer_lang": "sv",
+   "answer_text": "Tolken ska översätta känslor också, inte bara ord. Min förtvivlan ska höras.",
+   "end": 188.33
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 189.83,
+   "orig_lang": "sv",
+   "orig_text": "Tolken förmedlar ton och känslor sakligt utan att förstärka eller förminska budskapet.",
+   "answer_start": 202.51,
+   "answer_lang": "en",
+   "answer_text": "The interpreter conveys tone and feelings objectively, without strengthening or diminishing the message.",
+   "end": 209.28
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 210.78,
+   "orig_lang": "en",
+   "orig_text": "Appeal within three weeks, with legal help. That gives a little hope.",
+   "answer_start": 221.99,
+   "answer_lang": "sv",
+   "answer_text": "Överklagande inom tre veckor, juridisk hjälp finns. Det ger lite hopp ändå.",
+   "end": 230.21
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 231.71,
+   "orig_lang": "sv",
+   "orig_text": "Nästa steg konkretiseras: överklagande, ombud, tidsfrist och var hjälp finns. Ingen falsk tröst ges.",
+   "answer_start": 251.01,
+   "answer_lang": "en",
+   "answer_text": "Next steps are concrete: appeal, representative, deadline, where help is available. No false comfort is given.",
+   "end": 260.32
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 261.82,
+   "orig_lang": "en",
+   "orig_text": "When despair is great I have suicidal thoughts. I'm saying it now.",
+   "answer_start": 273.13,
+   "answer_lang": "sv",
+   "answer_text": "Självmordstankar har jag haft när hopplösheten varit stor. Jag säger det nu.",
+   "end": 280.15
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 281.65,
+   "orig_lang": "sv",
+   "orig_text": "Vid risk för självmord agerar vi direkt: psykiatrisk bedömning, krisplan och anhörigkontakt med samtycke.",
+   "answer_start": 297.18,
+   "answer_lang": "en",
+   "answer_text": "Suicide risk is acted on directly: psychiatric assessment, crisis plan, and contact with relatives with consent.",
+   "end": 305.58
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 307.08,
+   "orig_lang": "en",
+   "orig_text": "Thank you for staying and explaining, even though the news is heavy.",
+   "answer_start": 315.63,
+   "answer_lang": "sv",
+   "answer_text": "Tack för att ni stannar kvar och förklarar, även om beskedet är tungt.",
+   "end": 321.44
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 322.94,
+   "orig_lang": "sv",
+   "orig_text": "Professionellt bemötande vid svåra besked kräver tid, tydlighet och uppföljning. Nytt möte bokas om en vecka.",
+   "answer_start": 341.3,
+   "answer_lang": "en",
+   "answer_text": "Professional handling of difficult news needs time, clarity and follow-up. A new meeting is booked in a week.",
+   "end": 349.49
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 350.99,
+   "orig_lang": "en",
+   "orig_text": "I'll take the decision home and read it with my sister and a telephone interpreter.",
+   "answer_start": 360.89,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar med beslutet hem och läser med min syster och tolk i telefon.",
+   "end": 366.35
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 367.85,
+   "orig_lang": "sv",
+   "orig_text": "Kontakta oss vid frågor. Tolken bokas även till uppföljningen för kontinuitet.",
+   "answer_start": 382.42,
+   "answer_lang": "en",
+   "answer_text": "Contact us if you have questions. An interpreter is also booked for the follow-up, for continuity.",
+   "end": 389.81
+  }
+ ],
+ "duration": 392.08
+}

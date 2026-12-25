@@ -1,0 +1,282 @@
+{
+ "title": "亲属移民日常 (Anhöriginvandring i vardagen)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Din fru och barnen har nu kommit till Sverige genom familjeåterförening. Vi går igenom första stegen.",
+   "en": "Your wife and children have come to Sweden through family reunification. We'll go through the first steps."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi är så glada att vara tillsammans igen efter tre år. Vad ska vi ordna först?",
+   "en": "We're very happy to be reunited after three years. What should be arranged first?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Folkbokföring hos Skatteverket, UT-kort hos Migrationsverket och anmälan till skola och förskola för barnen.",
+   "en": "Population registration at the Tax Agency, UT cards from the Migration Agency, and enrolment in school and nursery for the children."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min fru vill lära sig svenska och arbeta. Har hon rätt till etableringsprogrammet?",
+   "en": "My wife wants to learn Swedish and work. Is she entitled to join the establishment programme?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Anhöriga till flyktingar kan omfattas av etableringsinsatser om de ansöker inom viss tid efter tillståndet. Arbetsförmedlingen prövar det.",
+   "en": "Relatives of refugees can be included in establishment measures if they apply within a certain time of the permit. The employment service assesses this."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnen behöver vaccinationer och tandläkare. Vart vänder vi oss?",
+   "en": "The children need vaccinations and a dentist. Where do we go?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Boka hälsoundersökning på vårdcentralen och tandvård hos folktandvården. Ta med vaccinationskort om ni har.",
+   "en": "Book health examinations at the health centre and dental care at public dental care. Bring vaccination cards if you have them."
+  },
+  {
+   "speaker": "client",
+   "sv": "Lägenheten är trång nu när vi är fem personer. Kan kommunen hjälpa till?",
+   "en": "The flat is crowded now with five people. Can the municipality help?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Meddela kommunen att familjen anlänt. Ni kan behöva större bostad och bostadsbidraget räknas om.",
+   "en": "Notify the municipality that your family has arrived. You may need larger housing, and housing allowance will be recalculated."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min fru känner sig ensam när jag arbetar. Finns det aktiviteter för nyanlända kvinnor?",
+   "en": "My wife feels lonely while I work. Are there activities for newly arrived women?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kommunen och föreningar ordnar språkcafé, kvinnogrupper och föräldragrupper. Biblioteket har information på flera språk.",
+   "en": "The municipality and associations hold language cafés, women's groups and parent groups. The library has multilingual information."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack för stödet. Vi vill bygga vårt liv här tillsammans nu.",
+   "en": "Thank you for the support. We want to build our life here together now."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi bokar hälsoundersökning för hela familjen och anmäler barnen till skolan i morgon.",
+   "en": "We'll book health examinations for the whole family and enrol the children in school tomorrow."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bra. Ta med pass, UT-kort och familjebevis till alla besök den första tiden.",
+   "en": "Good. At first bring passports, UT cards and family certificates to all appointments."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Min fru undrar också om föräldrapenning om vi får ett barn till i Sverige.",
+   "en": "My wife also wants to know how parental benefit works if we have another child in Sweden."
+  },
+  {
+   "speaker": "client",
+   "sv": "Föräldrapenning betalas av Försäkringskassan om ni är försäkrade i Sverige. Vi kan boka ett informationsmöte om det.",
+   "en": "If you're insured in Sweden, the Social Insurance Agency pays parental benefit. We can book an information meeting."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Din fru och barnen har nu kommit till Sverige genom familjeåterförening. Vi går igenom första stegen.",
+   "answer_start": 16.15,
+   "answer_lang": "en",
+   "answer_text": "Your wife and children have come to Sweden through family reunification. We'll go through the first steps.",
+   "end": 23.78
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 25.28,
+   "orig_lang": "en",
+   "orig_text": "We're very happy to be reunited after three years. What should be arranged first?",
+   "answer_start": 38.13,
+   "answer_lang": "sv",
+   "answer_text": "Vi är så glada att vara tillsammans igen efter tre år. Vad ska vi ordna först?",
+   "end": 45.38
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 46.88,
+   "orig_lang": "sv",
+   "orig_text": "Folkbokföring hos Skatteverket, UT-kort hos Migrationsverket och anmälan till skola och förskola för barnen.",
+   "answer_start": 62.2,
+   "answer_lang": "en",
+   "answer_text": "Population registration at the Tax Agency, UT cards from the Migration Agency, and enrolment in school and nursery for the children.",
+   "end": 71.49
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 72.99,
+   "orig_lang": "en",
+   "orig_text": "My wife wants to learn Swedish and work. Is she entitled to join the establishment programme?",
+   "answer_start": 86.5,
+   "answer_lang": "sv",
+   "answer_text": "Min fru vill lära sig svenska och arbeta. Har hon rätt till etableringsprogrammet?",
+   "end": 94.33
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 95.83,
+   "orig_lang": "sv",
+   "orig_text": "Anhöriga till flyktingar kan omfattas av etableringsinsatser om de ansöker inom viss tid efter tillståndet. Arbetsförmedlingen prövar det.",
+   "answer_start": 116.34,
+   "answer_lang": "en",
+   "answer_text": "Relatives of refugees can be included in establishment measures if they apply within a certain time of the permit. The employment service assesses this.",
+   "end": 126.49
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 127.99,
+   "orig_lang": "en",
+   "orig_text": "The children need vaccinations and a dentist. Where do we go?",
+   "answer_start": 138.22,
+   "answer_lang": "sv",
+   "answer_text": "Barnen behöver vaccinationer och tandläkare. Vart vänder vi oss?",
+   "end": 145.16
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 146.66,
+   "orig_lang": "sv",
+   "orig_text": "Boka hälsoundersökning på vårdcentralen och tandvård hos folktandvården. Ta med vaccinationskort om ni har.",
+   "answer_start": 164.27,
+   "answer_lang": "en",
+   "answer_text": "Book health examinations at the health centre and dental care at public dental care. Bring vaccination cards if you have them.",
+   "end": 173.01
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 174.51,
+   "orig_lang": "en",
+   "orig_text": "The flat is crowded now with five people. Can the municipality help?",
+   "answer_start": 185.91,
+   "answer_lang": "sv",
+   "answer_text": "Lägenheten är trång nu när vi är fem personer. Kan kommunen hjälpa till?",
+   "end": 193.12
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 194.62,
+   "orig_lang": "sv",
+   "orig_text": "Meddela kommunen att familjen anlänt. Ni kan behöva större bostad och bostadsbidraget räknas om.",
+   "answer_start": 211.23,
+   "answer_lang": "en",
+   "answer_text": "Notify the municipality that your family has arrived. You may need larger housing, and housing allowance will be recalculated.",
+   "end": 220.5
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 222.0,
+   "orig_lang": "en",
+   "orig_text": "My wife feels lonely while I work. Are there activities for newly arrived women?",
+   "answer_start": 234.62,
+   "answer_lang": "sv",
+   "answer_text": "Min fru känner sig ensam när jag arbetar. Finns det aktiviteter för nyanlända kvinnor?",
+   "end": 242.61
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 244.11,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen och föreningar ordnar språkcafé, kvinnogrupper och föräldragrupper. Biblioteket har information på flera språk.",
+   "answer_start": 263.42,
+   "answer_lang": "en",
+   "answer_text": "The municipality and associations hold language cafés, women's groups and parent groups. The library has multilingual information.",
+   "end": 273.4
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 274.9,
+   "orig_lang": "en",
+   "orig_text": "Thank you for the support. We want to build our life here together now.",
+   "answer_start": 285.6,
+   "answer_lang": "sv",
+   "answer_text": "Tack för stödet. Vi vill bygga vårt liv här tillsammans nu.",
+   "end": 291.79
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 293.29,
+   "orig_lang": "sv",
+   "orig_text": "Vi bokar hälsoundersökning för hela familjen och anmäler barnen till skolan i morgon.",
+   "answer_start": 305.34,
+   "answer_lang": "en",
+   "answer_text": "We'll book health examinations for the whole family and enrol the children in school tomorrow.",
+   "end": 311.25
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 312.75,
+   "orig_lang": "en",
+   "orig_text": "Good. At first bring passports, UT cards and family certificates to all appointments.",
+   "answer_start": 326.49,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Ta med pass, UT-kort och familjebevis till alla besök den första tiden.",
+   "end": 333.77
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 335.27,
+   "orig_lang": "sv",
+   "orig_text": "Min fru undrar också om föräldrapenning om vi får ett barn till i Sverige.",
+   "answer_start": 345.76,
+   "answer_lang": "en",
+   "answer_text": "My wife also wants to know how parental benefit works if we have another child in Sweden.",
+   "end": 351.81
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 353.31,
+   "orig_lang": "en",
+   "orig_text": "If you're insured in Sweden, the Social Insurance Agency pays parental benefit. We can book an information meeting.",
+   "answer_start": 368.78,
+   "answer_lang": "sv",
+   "answer_text": "Föräldrapenning betalas av Försäkringskassan om ni är försäkrade i Sverige. Vi kan boka ett informationsmöte om det.",
+   "end": 378.25
+  }
+ ],
+ "duration": 380.47
+}

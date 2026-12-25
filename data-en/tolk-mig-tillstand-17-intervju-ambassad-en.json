@@ -1,0 +1,282 @@
+{
+ "title": "大使馆面谈 (Intervju på ambassaden)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till ambassaden. Intervjun gäller din ansökan om uppehållstillstånd på grund av anknytning till din man i Sverige.",
+   "en": "Welcome to the embassy. The interview concerns your residence permit application based on your relationship with your Swedish husband."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag är lite nervös, men jag ska svara så utförligt jag kan.",
+   "en": "Thank you. I'm a bit nervous, but will answer in as much detail as possible."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Berätta hur ni träffades och hur förhållandet utvecklats.",
+   "en": "Tell me how you met and how the relationship developed."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi träffades genom gemensamma vänner för tre år sedan när han besökte hemlandet. Sedan dess har vi pratat varje dag.",
+   "en": "Three years ago we met through mutual friends when he visited our home country. Since then we chat every day."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hur ofta har ni träffats personligen och hur länge har ni bott tillsammans?",
+   "en": "How many times have you met, and how long have you lived together?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Han har besökt mig fyra gånger, senast i somras i sex veckor. Vi gifte oss förra året här i hemlandet.",
+   "en": "He visited me four times, most recently six weeks last summer. We married in our home country last year."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vad vet du om hans liv i Sverige, arbete, bostad och familj?",
+   "en": "Do you know about his life in Sweden, work, housing and family?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Han arbetar som elektriker i Växjö, bor i en trerumslägenhet och har en syster i Malmö. Vi planerar att bo i Växjö.",
+   "en": "He works as an electrician in Växjö, lives in a three-room flat, and his sister is in Malmö. We plan to live in Växjö."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ambassaden bedömer om förhållandet är seriöst. Därför ställer vi detaljerade frågor till er båda var för sig.",
+   "en": "The embassy assesses whether the relationship is serious. Therefore we ask detailed questions of you both separately."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag förstår. Vi har bilder, flygbiljetter och chattloggar som visar vår kontakt under tre år.",
+   "en": "I understand. We have photos, flight tickets and chat records showing three years of contact."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Har du barn från tidigare förhållande som ska följa med till Sverige?",
+   "en": "Do you have children from a previous relationship who will accompany you to Sweden?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Ja, min son på sju år. Hans pappa har gett skriftligt samtycke till att han flyttar med mig.",
+   "en": "Yes, my seven-year-old son. His father has consented in writing to him moving with me."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Efter intervjun skickas protokollet till Migrationsverket, som fattar beslutet. Handläggningen kan ta flera månader.",
+   "en": "After the interview, records are sent to the Migration Agency, which decides. Processing can take a few months."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ska jag lämna fingeravtryck och foto i dag också?",
+   "en": "Do I also leave fingerprints and take photos today?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, vi tar biometri för UT-kortet. Ta med passet och vigselbeviset i original till nästa besök om komplettering behövs.",
+   "en": "Yes, we collect biometric information for the UT card. If supplements are needed, bring original passports and marriage certificate next time."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack för intervjun. Jag hoppas snart få återförenas med min man.",
+   "en": "Thank you for the interview. I hope to be reunited with my husband soon."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till ambassaden. Intervjun gäller din ansökan om uppehållstillstånd på grund av anknytning till din man i Sverige.",
+   "answer_start": 18.16,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the embassy. The interview concerns your residence permit application based on your relationship with your Swedish husband.",
+   "end": 26.97
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 28.47,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I'm a bit nervous, but will answer in as much detail as possible.",
+   "answer_start": 40.25,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag är lite nervös, men jag ska svara så utförligt jag kan.",
+   "end": 46.42
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 47.92,
+   "orig_lang": "sv",
+   "orig_text": "Berätta hur ni träffades och hur förhållandet utvecklats.",
+   "answer_start": 57.16,
+   "answer_lang": "en",
+   "answer_text": "Tell me how you met and how the relationship developed.",
+   "end": 61.02
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 62.52,
+   "orig_lang": "en",
+   "orig_text": "Three years ago we met through mutual friends when he visited our home country. Since then we chat every day.",
+   "answer_start": 77.53,
+   "answer_lang": "sv",
+   "answer_text": "Vi träffades genom gemensamma vänner för tre år sedan när han besökte hemlandet. Sedan dess har vi pratat varje dag.",
+   "end": 87.26
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 88.76,
+   "orig_lang": "sv",
+   "orig_text": "Hur ofta har ni träffats personligen och hur länge har ni bott tillsammans?",
+   "answer_start": 98.87,
+   "answer_lang": "en",
+   "answer_text": "How many times have you met, and how long have you lived together?",
+   "end": 103.12
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 104.62,
+   "orig_lang": "en",
+   "orig_text": "He visited me four times, most recently six weeks last summer. We married in our home country last year.",
+   "answer_start": 119.95,
+   "answer_lang": "sv",
+   "answer_text": "Han har besökt mig fyra gånger, senast i somras i sex veckor. Vi gifte oss förra året här i hemlandet.",
+   "end": 129.23
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 130.73,
+   "orig_lang": "sv",
+   "orig_text": "Vad vet du om hans liv i Sverige, arbete, bostad och familj?",
+   "answer_start": 141.55,
+   "answer_lang": "en",
+   "answer_text": "Do you know about his life in Sweden, work, housing and family?",
+   "end": 146.52
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 148.02,
+   "orig_lang": "en",
+   "orig_text": "He works as an electrician in Växjö, lives in a three-room flat, and his sister is in Malmö. We plan to live in Växjö.",
+   "answer_start": 165.04,
+   "answer_lang": "sv",
+   "answer_text": "Han arbetar som elektriker i Växjö, bor i en trerumslägenhet och har en syster i Malmö. Vi planerar att bo i Växjö.",
+   "end": 175.61
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 177.11,
+   "orig_lang": "sv",
+   "orig_text": "Ambassaden bedömer om förhållandet är seriöst. Därför ställer vi detaljerade frågor till er båda var för sig.",
+   "answer_start": 194.43,
+   "answer_lang": "en",
+   "answer_text": "The embassy assesses whether the relationship is serious. Therefore we ask detailed questions of you both separately.",
+   "end": 202.47
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 203.97,
+   "orig_lang": "en",
+   "orig_text": "I understand. We have photos, flight tickets and chat records showing three years of contact.",
+   "answer_start": 218.32,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår. Vi har bilder, flygbiljetter och chattloggar som visar vår kontakt under tre år.",
+   "end": 226.84
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 228.34,
+   "orig_lang": "sv",
+   "orig_text": "Har du barn från tidigare förhållande som ska följa med till Sverige?",
+   "answer_start": 237.81,
+   "answer_lang": "en",
+   "answer_text": "Do you have children from a previous relationship who will accompany you to Sweden?",
+   "end": 242.97
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 244.47,
+   "orig_lang": "en",
+   "orig_text": "Yes, my seven-year-old son. His father has consented in writing to him moving with me.",
+   "answer_start": 257.46,
+   "answer_lang": "sv",
+   "answer_text": "Ja, min son på sju år. Hans pappa har gett skriftligt samtycke till att han flyttar med mig.",
+   "end": 265.3
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 266.8,
+   "orig_lang": "sv",
+   "orig_text": "Efter intervjun skickas protokollet till Migrationsverket, som fattar beslutet. Handläggningen kan ta flera månader.",
+   "answer_start": 285.15,
+   "answer_lang": "en",
+   "answer_text": "After the interview, records are sent to the Migration Agency, which decides. Processing can take a few months.",
+   "end": 293.65
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 295.15,
+   "orig_lang": "en",
+   "orig_text": "Do I also leave fingerprints and take photos today?",
+   "answer_start": 303.14,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag lämna fingeravtryck och foto i dag också?",
+   "end": 307.25
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 308.75,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vi tar biometri för UT-kortet. Ta med passet och vigselbeviset i original till nästa besök om komplettering behövs.",
+   "answer_start": 328.84,
+   "answer_lang": "en",
+   "answer_text": "Yes, we collect biometric information for the UT card. If supplements are needed, bring original passports and marriage certificate next time.",
+   "end": 339.56
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 341.06,
+   "orig_lang": "en",
+   "orig_text": "Thank you for the interview. I hope to be reunited with my husband soon.",
+   "answer_start": 352.42,
+   "answer_lang": "sv",
+   "answer_text": "Tack för intervjun. Jag hoppas snart få återförenas med min man.",
+   "end": 359.27
+  }
+ ],
+ "duration": 361.48
+}

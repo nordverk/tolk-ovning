@@ -1,0 +1,282 @@
+{
+ "title": "因犯罪驱逐 (Utvisning på grund av brott)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du står åtalad för grov misshandel. Åklagaren yrkar också att du ska utvisas ur Sverige efter avtjänat straff.",
+   "en": "You're charged with serious assault. The prosecutor also requests deportation from Sweden after serving your sentence."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har bott här i femton år och mina barn är svenska medborgare. Kan jag verkligen utvisas?",
+   "en": "I've lived here fifteen years and my children are Swedish citizens. Will I really be deported?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Domstolen väger brottets allvar mot din anknytning till Sverige, till exempel familj, arbete och hur länge du bott här.",
+   "en": "The court weighs the offence's seriousness against your ties to Sweden, such as family, work and length of residence."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad krävs för att domstolen ska besluta om utvisning?",
+   "en": "What is required for the court to decide on deportation?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Brottet ska kunna leda till fängelse och det ska finnas risk för fortsatt brottslighet eller att brottet är särskilt allvarligt.",
+   "en": "The offence should carry imprisonment, and there should be risk of continued offending or the offence is particularly serious."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag utvisas, hur länge får jag inte komma tillbaka?",
+   "en": "If deported, how long can't I return?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Återreseförbudet kan vara tidsbegränsat, till exempel fem eller tio år, eller utan tidsbegränsning vid mycket grova brott.",
+   "en": "Re-entry bans can be time-limited, such as five or ten years, or unlimited for extremely serious offences."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vem verkställer utvisningen efter fängelsestraffet?",
+   "en": "After serving the sentence, who enforces deportation?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Polisen verkställer domstolens beslut. Du kan sitta i förvar i väntan på verkställigheten.",
+   "en": "The police enforce court decisions. While awaiting enforcement you may be detained."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag överklaga utvisningsbeslutet separat från domen?",
+   "en": "Can I appeal the deportation decision separately?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Utvisningen överklagas tillsammans med domen till hovrätten inom tre veckor. Din försvarare hjälper dig.",
+   "en": "Deportation is appealed together with the judgment to the court of appeal within three weeks. Your defence lawyer will help you."
+  },
+  {
+   "speaker": "client",
+   "sv": "Spelar det roll att jag har permanent uppehållstillstånd?",
+   "en": "Does having a permanent residence permit matter?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, ju starkare anknytning och längre vistelse, desto allvarligare brott krävs för utvisning. Men PUT är inget absolut skydd.",
+   "en": "Yes, stronger ties and longer residence require more serious offences for deportation. But PUT isn't absolute protection."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mina barn skulle förlora sin pappa. Tar domstolen hänsyn till barnens bästa?",
+   "en": "The children would lose their father. Does the court consider children's best interests?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, barnets bästa ska beaktas enligt barnkonventionen, men det vägs mot brottets allvar och samhällsskyddet.",
+   "en": "Yes, under the Convention on the Rights of the Child, children's best interests should be considered, weighed against offence seriousness and public protection."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag förstår allvaret. Jag ska prata med min försvarare om hur vi bemöter utvisningsyrkandet.",
+   "en": "I understand the seriousness. I'll talk with my defence lawyer about how to counter the deportation request."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du står åtalad för grov misshandel. Åklagaren yrkar också att du ska utvisas ur Sverige efter avtjänat straff.",
+   "answer_start": 17.74,
+   "answer_lang": "en",
+   "answer_text": "You're charged with serious assault. The prosecutor also requests deportation from Sweden after serving your sentence.",
+   "end": 26.47
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 27.97,
+   "orig_lang": "en",
+   "orig_text": "I've lived here fifteen years and my children are Swedish citizens. Will I really be deported?",
+   "answer_start": 41.67,
+   "answer_lang": "sv",
+   "answer_text": "Jag har bott här i femton år och mina barn är svenska medborgare. Kan jag verkligen utvisas?",
+   "end": 49.95
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 51.45,
+   "orig_lang": "sv",
+   "orig_text": "Domstolen väger brottets allvar mot din anknytning till Sverige, till exempel familj, arbete och hur länge du bott här.",
+   "answer_start": 67.05,
+   "answer_lang": "en",
+   "answer_text": "The court weighs the offence's seriousness against your ties to Sweden, such as family, work and length of residence.",
+   "end": 74.78
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 76.28,
+   "orig_lang": "en",
+   "orig_text": "What is required for the court to decide on deportation?",
+   "answer_start": 84.08,
+   "answer_lang": "sv",
+   "answer_text": "Vad krävs för att domstolen ska besluta om utvisning?",
+   "end": 88.79
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 90.29,
+   "orig_lang": "sv",
+   "orig_text": "Brottet ska kunna leda till fängelse och det ska finnas risk för fortsatt brottslighet eller att brottet är särskilt allvarligt.",
+   "answer_start": 105.46,
+   "answer_lang": "en",
+   "answer_text": "The offence should carry imprisonment, and there should be risk of continued offending or the offence is particularly serious.",
+   "end": 112.97
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 114.47,
+   "orig_lang": "en",
+   "orig_text": "If deported, how long can't I return?",
+   "answer_start": 121.47,
+   "answer_lang": "sv",
+   "answer_text": "Om jag utvisas, hur länge får jag inte komma tillbaka?",
+   "end": 126.05
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 127.55,
+   "orig_lang": "sv",
+   "orig_text": "Återreseförbudet kan vara tidsbegränsat, till exempel fem eller tio år, eller utan tidsbegränsning vid mycket grova brott.",
+   "answer_start": 144.38,
+   "answer_lang": "en",
+   "answer_text": "Re-entry bans can be time-limited, such as five or ten years, or unlimited for extremely serious offences.",
+   "end": 152.23
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 153.73,
+   "orig_lang": "en",
+   "orig_text": "After serving the sentence, who enforces deportation?",
+   "answer_start": 161.81,
+   "answer_lang": "sv",
+   "answer_text": "Vem verkställer utvisningen efter fängelsestraffet?",
+   "end": 166.85
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 168.35,
+   "orig_lang": "sv",
+   "orig_text": "Polisen verkställer domstolens beslut. Du kan sitta i förvar i väntan på verkställigheten.",
+   "answer_start": 183.95,
+   "answer_lang": "en",
+   "answer_text": "The police enforce court decisions. While awaiting enforcement you may be detained.",
+   "end": 190.41
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 191.91,
+   "orig_lang": "en",
+   "orig_text": "Can I appeal the deportation decision separately?",
+   "answer_start": 199.05,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag överklaga utvisningsbeslutet separat från domen?",
+   "end": 204.49
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 205.99,
+   "orig_lang": "sv",
+   "orig_text": "Utvisningen överklagas tillsammans med domen till hovrätten inom tre veckor. Din försvarare hjälper dig.",
+   "answer_start": 222.71,
+   "answer_lang": "en",
+   "answer_text": "Deportation is appealed together with the judgment to the court of appeal within three weeks. Your defence lawyer will help you.",
+   "end": 231.13
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 232.63,
+   "orig_lang": "en",
+   "orig_text": "Does having a permanent residence permit matter?",
+   "answer_start": 239.13,
+   "answer_lang": "sv",
+   "answer_text": "Spelar det roll att jag har permanent uppehållstillstånd?",
+   "end": 243.76
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 245.26,
+   "orig_lang": "sv",
+   "orig_text": "Ja, ju starkare anknytning och längre vistelse, desto allvarligare brott krävs för utvisning. Men PUT är inget absolut skydd.",
+   "answer_start": 266.2,
+   "answer_lang": "en",
+   "answer_text": "Yes, stronger ties and longer residence require more serious offences for deportation. But PUT isn't absolute protection.",
+   "end": 275.32
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 276.82,
+   "orig_lang": "en",
+   "orig_text": "The children would lose their father. Does the court consider children's best interests?",
+   "answer_start": 289.16,
+   "answer_lang": "sv",
+   "answer_text": "Mina barn skulle förlora sin pappa. Tar domstolen hänsyn till barnens bästa?",
+   "end": 296.39
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 297.89,
+   "orig_lang": "sv",
+   "orig_text": "Ja, barnets bästa ska beaktas enligt barnkonventionen, men det vägs mot brottets allvar och samhällsskyddet.",
+   "answer_start": 312.97,
+   "answer_lang": "en",
+   "answer_text": "Yes, under the Convention on the Rights of the Child, children's best interests should be considered, weighed against offence seriousness and public protection.",
+   "end": 322.95
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 324.45,
+   "orig_lang": "en",
+   "orig_text": "I understand the seriousness. I'll talk with my defence lawyer about how to counter the deportation request.",
+   "answer_start": 339.27,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår allvaret. Jag ska prata med min försvarare om hur vi bemöter utvisningsyrkandet.",
+   "end": 347.84
+  }
+ ],
+ "duration": 350.08
+}

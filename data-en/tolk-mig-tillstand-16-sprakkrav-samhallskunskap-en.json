@@ -1,0 +1,282 @@
+{
+ "title": "语言与社会知识要求 (Språk- och samhällskunskapskrav)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du frågar om de nya kraven på svenska och samhällskunskap för medborgarskap. Vi går igenom vad som gäller.",
+   "en": "You ask about new Swedish and civic knowledge requirements for citizenship. We'll go through applicable rules."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har hört att man ska klara ett prov i svenska. Jag har gått SFI kurs D, räcker det?",
+   "en": "I've heard a Swedish test must be passed. I've taken SFI course D, is that enough?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Regeringen har föreslagit krav på kunskaper i svenska och samhällskunskap. Detaljerna om prov och nivå fastställs i lag och föreskrifter.",
+   "en": "The government proposes requirements in Swedish and civic knowledge. Test and level details are set in law and regulations."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad ska samhällskunskapsprovet handla om?",
+   "en": "What does the civic knowledge test cover?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Om Sveriges demokratiska system, lagar, rättigheter och skyldigheter, till exempel yttrandefrihet och jämställdhet.",
+   "en": "Swedish democratic systems, law, rights and obligations, such as freedom of expression and gender equality."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har bott här i sju år och arbetar på svenska varje dag. Måste jag ändå göra provet?",
+   "en": "I've lived here seven years and work in Swedish every day. Must I still take tests?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Undantag kan gälla för den som redan visat kunskaper genom utbildning eller arbete, beroende på hur reglerna utformas.",
+   "en": "Depending on how rules are designed, people who have proven knowledge through education or work may be exempt."
+  },
+  {
+   "speaker": "client",
+   "sv": "Finns det undantag för äldre eller personer med funktionsnedsättning?",
+   "en": "Are there exemptions for elderly or disabled people?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, särskilda skäl som ålder, sjukdom eller funktionsnedsättning kan ge undantag från kunskaps- och språkkrav.",
+   "en": "Yes, special reasons such as age, illness or disability can exempt from knowledge and language requirements."
+  },
+  {
+   "speaker": "client",
+   "sv": "När börjar kraven gälla? Ska jag ansöka om medborgarskap redan nu?",
+   "en": "When do requirements take effect? Should I apply for citizenship now?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Övergångsregler avgör vilka ansökningar som omfattas. Kontrollera Migrationsverkets webbplats för aktuella datum innan du ansöker.",
+   "en": "Transitional rules decide which applications they apply to. Check the Migration Agency website for current dates before applying."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur kan jag förbereda mig på bästa sätt under tiden?",
+   "en": "How do I best prepare in the meantime?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Fortsätt med svenska för invandrare eller svenska som andraspråk och gå samhällsorienteringen i kommunen om du inte gjort det.",
+   "en": "Continue Swedish for Immigrants or Swedish as a second language courses, and if you haven't, take municipal civic orientation."
+  },
+  {
+   "speaker": "client",
+   "sv": "Samhällsorienteringen var hundra timmar om bland annat sjukvård, skola och demokrati. Den var mycket nyttig.",
+   "en": "Civic orientation is one hundred hours, covering healthcare, school and democracy. Very useful."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Spara intygen från kurserna. De kan bli viktiga bevis när kraven införs.",
+   "en": "Keep course certificates. They may become important evidence when requirements are implemented."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, jag anmäler mig till nästa kurs i svenska som andraspråk och följer nyheterna om provet.",
+   "en": "Thank you, I'll enrol in the next Swedish as a second language course and follow test news."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du frågar om de nya kraven på svenska och samhällskunskap för medborgarskap. Vi går igenom vad som gäller.",
+   "answer_start": 17.08,
+   "answer_lang": "en",
+   "answer_text": "You ask about new Swedish and civic knowledge requirements for citizenship. We'll go through applicable rules.",
+   "end": 25.05
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 26.55,
+   "orig_lang": "en",
+   "orig_text": "I've heard a Swedish test must be passed. I've taken SFI course D, is that enough?",
+   "answer_start": 40.01,
+   "answer_lang": "sv",
+   "answer_text": "Jag har hört att man ska klara ett prov i svenska. Jag har gått SFI kurs D, räcker det?",
+   "end": 48.73
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 50.23,
+   "orig_lang": "sv",
+   "orig_text": "Regeringen har föreslagit krav på kunskaper i svenska och samhällskunskap. Detaljerna om prov och nivå fastställs i lag och föreskrifter.",
+   "answer_start": 71.25,
+   "answer_lang": "en",
+   "answer_text": "The government proposes requirements in Swedish and civic knowledge. Test and level details are set in law and regulations.",
+   "end": 80.2
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 81.7,
+   "orig_lang": "en",
+   "orig_text": "What does the civic knowledge test cover?",
+   "answer_start": 88.01,
+   "answer_lang": "sv",
+   "answer_text": "Vad ska samhällskunskapsprovet handla om?",
+   "end": 92.02
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 93.52,
+   "orig_lang": "sv",
+   "orig_text": "Om Sveriges demokratiska system, lagar, rättigheter och skyldigheter, till exempel yttrandefrihet och jämställdhet.",
+   "answer_start": 110.81,
+   "answer_lang": "en",
+   "answer_text": "Swedish democratic systems, law, rights and obligations, such as freedom of expression and gender equality.",
+   "end": 119.09
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 120.59,
+   "orig_lang": "en",
+   "orig_text": "I've lived here seven years and work in Swedish every day. Must I still take tests?",
+   "answer_start": 133.58,
+   "answer_lang": "sv",
+   "answer_text": "Jag har bott här i sju år och arbetar på svenska varje dag. Måste jag ändå göra provet?",
+   "end": 141.49
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 142.99,
+   "orig_lang": "sv",
+   "orig_text": "Undantag kan gälla för den som redan visat kunskaper genom utbildning eller arbete, beroende på hur reglerna utformas.",
+   "answer_start": 159.01,
+   "answer_lang": "en",
+   "answer_text": "Depending on how rules are designed, people who have proven knowledge through education or work may be exempt.",
+   "end": 166.09
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 167.59,
+   "orig_lang": "en",
+   "orig_text": "Are there exemptions for elderly or disabled people?",
+   "answer_start": 175.11,
+   "answer_lang": "sv",
+   "answer_text": "Finns det undantag för äldre eller personer med funktionsnedsättning?",
+   "end": 180.59
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 182.09,
+   "orig_lang": "sv",
+   "orig_text": "Ja, särskilda skäl som ålder, sjukdom eller funktionsnedsättning kan ge undantag från kunskaps- och språkkrav.",
+   "answer_start": 198.15,
+   "answer_lang": "en",
+   "answer_text": "Yes, special reasons such as age, illness or disability can exempt from knowledge and language requirements.",
+   "end": 205.87
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 207.37,
+   "orig_lang": "en",
+   "orig_text": "When do requirements take effect? Should I apply for citizenship now?",
+   "answer_start": 218.54,
+   "answer_lang": "sv",
+   "answer_text": "När börjar kraven gälla? Ska jag ansöka om medborgarskap redan nu?",
+   "end": 225.58
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 227.08,
+   "orig_lang": "sv",
+   "orig_text": "Övergångsregler avgör vilka ansökningar som omfattas. Kontrollera Migrationsverkets webbplats för aktuella datum innan du ansöker.",
+   "answer_start": 247.58,
+   "answer_lang": "en",
+   "answer_text": "Transitional rules decide which applications they apply to. Check the Migration Agency website for current dates before applying.",
+   "end": 256.73
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 258.23,
+   "orig_lang": "en",
+   "orig_text": "How do I best prepare in the meantime?",
+   "answer_start": 264.81,
+   "answer_lang": "sv",
+   "answer_text": "Hur kan jag förbereda mig på bästa sätt under tiden?",
+   "end": 269.21
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 270.71,
+   "orig_lang": "sv",
+   "orig_text": "Fortsätt med svenska för invandrare eller svenska som andraspråk och gå samhällsorienteringen i kommunen om du inte gjort det.",
+   "answer_start": 286.25,
+   "answer_lang": "en",
+   "answer_text": "Continue Swedish for Immigrants or Swedish as a second language courses, and if you haven't, take municipal civic orientation.",
+   "end": 294.94
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 296.44,
+   "orig_lang": "en",
+   "orig_text": "Civic orientation is one hundred hours, covering healthcare, school and democracy. Very useful.",
+   "answer_start": 311.31,
+   "answer_lang": "sv",
+   "answer_text": "Samhällsorienteringen var hundra timmar om bland annat sjukvård, skola och demokrati. Den var mycket nyttig.",
+   "end": 320.89
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 322.39,
+   "orig_lang": "sv",
+   "orig_text": "Spara intygen från kurserna. De kan bli viktiga bevis när kraven införs.",
+   "answer_start": 336.21,
+   "answer_lang": "en",
+   "answer_text": "Keep course certificates. They may become important evidence when requirements are implemented.",
+   "end": 343.19
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 344.69,
+   "orig_lang": "en",
+   "orig_text": "Thank you, I'll enrol in the next Swedish as a second language course and follow test news.",
+   "answer_start": 356.14,
+   "answer_lang": "sv",
+   "answer_text": "Tack, jag anmäler mig till nästa kurs i svenska som andraspråk och följer nyheterna om provet.",
+   "end": 363.06
+  }
+ ],
+ "duration": 365.29
+}

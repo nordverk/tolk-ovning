@@ -1,0 +1,299 @@
+{
+ "title": "每日津贴与 LMA (Dagersättning enligt LMA)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "I dag ska vi gå igenom din dagersättning. Du bor på anläggning där mat ingår, så ersättningen är lägre.",
+   "en": "Today we'll go through your daily allowance. You live in accommodation with meals, so the allowance is lower."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur mycket får jag per dag? Jag behöver köpa hygienartiklar och busskort.",
+   "en": "How much do I get per day? I need to buy hygiene items and a bus pass."
+  },
+  {
+   "speaker": "soc",
+   "sv": "En ensamstående vuxen på anläggning med mat får tjugofyra kronor per dag. Utan mat på boendet är det sjuttioen kronor.",
+   "en": "A single adult in accommodation with meals receives twenty-four kronor a day. Without meals, seventy-one kronor."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det är inte mycket. Får jag extra pengar till vinterkläder till mitt barn?",
+   "en": "That's not much. Can I get extra money for children's winter clothes?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan ansöka om särskilt bidrag för nödvändiga utgifter, till exempel vinterkläder, glasögon eller barnvagn. Beslutet prövas individuellt.",
+   "en": "You can apply for a special grant for necessary expenses, such as winter clothes, glasses or a pram. Decisions are examined case by case."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur betalas pengarna ut? Jag har inget svenskt bankkonto.",
+   "en": "How is the money paid? I don't have a Swedish bank account."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ersättningen sätts in på ditt LMA-kort, som fungerar som ett betalkort i affärer. Kontanter kan tas ut i vissa butiker.",
+   "en": "The allowance is paid onto your LMA card, which works as a payment card in shops. Cash can be withdrawn in some shops."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har fått ett deltidsjobb på ett lager. Påverkar lönen dagersättningen?",
+   "en": "I've got a part-time warehouse job. Does wages affect the daily allowance?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, du ska anmäla inkomsten till Migrationsverket. Dagersättningen minskas eller upphör beroende på hur mycket du tjänar.",
+   "en": "Yes, you must declare income to the Migration Agency. Depending on how much you earn, the allowance is reduced or stops."
+  },
+  {
+   "speaker": "client",
+   "sv": "Måste jag betala för läkarbesök och medicin som asylsökande?",
+   "en": "As an asylum seeker, do I pay for healthcare and medicine?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du betalar en låg patientavgift, femtio kronor för läkarbesök, och högst femtio kronor för receptbelagd medicin.",
+   "en": "You pay a low patient fee, fifty kronor to see a doctor, and at most fifty kronor for prescription medicine."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer med ersättningen om jag flyttar till egen lägenhet hos en vän?",
+   "en": "If I move to a friend's flat, what happens to the allowance?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då får du högre dagersättning eftersom mat inte ingår, men ingen ersättning för hyran. Meddela alltid adressändring.",
+   "en": "Then the allowance is higher because meals aren't included, but there's no rent subsidy. Always notify address changes."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min dotter fyller arton nästa månad. Ändras hennes ersättning då?",
+   "en": "My daughter turns eighteen next month. Will her allowance change?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, hon räknas då som vuxen och får vuxenbelopp, men hon ska också anmäla sig som arbetssökande om hon kan arbeta.",
+   "en": "Yes, she'll then receive the adult amount, but must also register as a jobseeker if she can work."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, nu förstår jag systemet bättre. Var lämnar jag ansökan om särskilt bidrag?",
+   "en": "Thank you, I understand the system better now. Where do I submit the special grant application?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Lämna blanketten till mottagningsenheten här, med kvitton eller prisuppgifter. Beslut kommer inom några veckor.",
+   "en": "Hand the form to the reception unit here, with receipts or price information. A decision is made within a few weeks."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I dag ska vi gå igenom din dagersättning. Du bor på anläggning där mat ingår, så ersättningen är lägre.",
+   "answer_start": 16.1,
+   "answer_lang": "en",
+   "answer_text": "Today we'll go through your daily allowance. You live in accommodation with meals, so the allowance is lower.",
+   "end": 23.61
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 25.11,
+   "orig_lang": "en",
+   "orig_text": "How much do I get per day? I need to buy hygiene items and a bus pass.",
+   "answer_start": 36.79,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket får jag per dag? Jag behöver köpa hygienartiklar och busskort.",
+   "end": 43.58
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 45.08,
+   "orig_lang": "sv",
+   "orig_text": "En ensamstående vuxen på anläggning med mat får tjugofyra kronor per dag. Utan mat på boendet är det sjuttioen kronor.",
+   "answer_start": 63.26,
+   "answer_lang": "en",
+   "answer_text": "A single adult in accommodation with meals receives twenty-four kronor a day. Without meals, seventy-one kronor.",
+   "end": 71.78
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 73.28,
+   "orig_lang": "en",
+   "orig_text": "That's not much. Can I get extra money for children's winter clothes?",
+   "answer_start": 83.93,
+   "answer_lang": "sv",
+   "answer_text": "Det är inte mycket. Får jag extra pengar till vinterkläder till mitt barn?",
+   "end": 90.37
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 91.87,
+   "orig_lang": "sv",
+   "orig_text": "Du kan ansöka om särskilt bidrag för nödvändiga utgifter, till exempel vinterkläder, glasögon eller barnvagn. Beslutet prövas individuellt.",
+   "answer_start": 114.08,
+   "answer_lang": "en",
+   "answer_text": "You can apply for a special grant for necessary expenses, such as winter clothes, glasses or a pram. Decisions are examined case by case.",
+   "end": 124.57
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 126.07,
+   "orig_lang": "en",
+   "orig_text": "How is the money paid? I don't have a Swedish bank account.",
+   "answer_start": 136.35,
+   "answer_lang": "sv",
+   "answer_text": "Hur betalas pengarna ut? Jag har inget svenskt bankkonto.",
+   "end": 142.88
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 144.38,
+   "orig_lang": "sv",
+   "orig_text": "Ersättningen sätts in på ditt LMA-kort, som fungerar som ett betalkort i affärer. Kontanter kan tas ut i vissa butiker.",
+   "answer_start": 163.16,
+   "answer_lang": "en",
+   "answer_text": "The allowance is paid onto your LMA card, which works as a payment card in shops. Cash can be withdrawn in some shops.",
+   "end": 171.99
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 173.49,
+   "orig_lang": "en",
+   "orig_text": "I've got a part-time warehouse job. Does wages affect the daily allowance?",
+   "answer_start": 184.94,
+   "answer_lang": "sv",
+   "answer_text": "Jag har fått ett deltidsjobb på ett lager. Påverkar lönen dagersättningen?",
+   "end": 192.26
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 193.76,
+   "orig_lang": "sv",
+   "orig_text": "Ja, du ska anmäla inkomsten till Migrationsverket. Dagersättningen minskas eller upphör beroende på hur mycket du tjänar.",
+   "answer_start": 212.27,
+   "answer_lang": "en",
+   "answer_text": "Yes, you must declare income to the Migration Agency. Depending on how much you earn, the allowance is reduced or stops.",
+   "end": 221.36
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 222.86,
+   "orig_lang": "en",
+   "orig_text": "As an asylum seeker, do I pay for healthcare and medicine?",
+   "answer_start": 231.45,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag betala för läkarbesök och medicin som asylsökande?",
+   "end": 236.87
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 238.37,
+   "orig_lang": "sv",
+   "orig_text": "Du betalar en låg patientavgift, femtio kronor för läkarbesök, och högst femtio kronor för receptbelagd medicin.",
+   "answer_start": 254.94,
+   "answer_lang": "en",
+   "answer_text": "You pay a low patient fee, fifty kronor to see a doctor, and at most fifty kronor for prescription medicine.",
+   "end": 262.35
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 263.85,
+   "orig_lang": "en",
+   "orig_text": "If I move to a friend's flat, what happens to the allowance?",
+   "answer_start": 272.35,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer med ersättningen om jag flyttar till egen lägenhet hos en vän?",
+   "end": 277.85
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 279.35,
+   "orig_lang": "sv",
+   "orig_text": "Då får du högre dagersättning eftersom mat inte ingår, men ingen ersättning för hyran. Meddela alltid adressändring.",
+   "answer_start": 298.13,
+   "answer_lang": "en",
+   "answer_text": "Then the allowance is higher because meals aren't included, but there's no rent subsidy. Always notify address changes.",
+   "end": 306.79
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 308.29,
+   "orig_lang": "en",
+   "orig_text": "My daughter turns eighteen next month. Will her allowance change?",
+   "answer_start": 318.99,
+   "answer_lang": "sv",
+   "answer_text": "Min dotter fyller arton nästa månad. Ändras hennes ersättning då?",
+   "end": 326.1
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 327.6,
+   "orig_lang": "sv",
+   "orig_text": "Ja, hon räknas då som vuxen och får vuxenbelopp, men hon ska också anmäla sig som arbetssökande om hon kan arbeta.",
+   "answer_start": 343.61,
+   "answer_lang": "en",
+   "answer_text": "Yes, she'll then receive the adult amount, but must also register as a jobseeker if she can work.",
+   "end": 350.45
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 351.95,
+   "orig_lang": "en",
+   "orig_text": "Thank you, I understand the system better now. Where do I submit the special grant application?",
+   "answer_start": 365.88,
+   "answer_lang": "sv",
+   "answer_text": "Tack, nu förstår jag systemet bättre. Var lämnar jag ansökan om särskilt bidrag?",
+   "end": 374.0
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 375.5,
+   "orig_lang": "sv",
+   "orig_text": "Lämna blanketten till mottagningsenheten här, med kvitton eller prisuppgifter. Beslut kommer inom några veckor.",
+   "answer_start": 392.91,
+   "answer_lang": "en",
+   "answer_text": "Hand the form to the reception unit here, with receipts or price information. A decision is made within a few weeks.",
+   "end": 401.58
+  }
+ ],
+ "duration": 403.87
+}

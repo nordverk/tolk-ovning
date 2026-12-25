@@ -1,0 +1,282 @@
+{
+ "title": "外国人护照 (Främlingspass)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har uppehållstillstånd men kan inte få pass från ditt hemland. Då kan främlingspass bli aktuellt.",
+   "en": "You have a residence permit but can't obtain a home country passport. Then an alien's passport may apply."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ambassaden vägrar utfärda pass eftersom jag inte gjort militärtjänst. Jag behöver resa för mitt arbete.",
+   "en": "The embassy refuses to issue a passport because I didn't do military service. I need to travel for work."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Främlingspass utfärdas bara om det finns särskilda skäl och du inte kan få hemlandspass trots försök.",
+   "en": "Alien's passports are issued only for special reasons and if you still can't obtain a home country passport after trying."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vilka bevis ska jag visa på att ambassaden sagt nej?",
+   "en": "What evidence must I show that the embassy refused?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Skriftligt avslag från ambassaden eller dokumentation av dina försök, till exempel brev och besöksanteckningar.",
+   "en": "The embassy's written refusal or records of your attempts, such as letters and visit records."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag resa till hemlandet med främlingspass?",
+   "en": "Can I return to my home country with an alien's passport?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Främlingspasset kan begränsas så att det inte gäller för hemlandet. Det framgår av passets giltighetsområde.",
+   "en": "Alien's passports can be restricted to not apply to your home country. This is noted in the passport's validity scope."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur länge gäller främlingspasset och vad kostar det?",
+   "en": "How long is an alien's passport valid, and what does it cost?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Normalt tre år och avgiften är sjuhundrafemtio kronor. Giltigheten kan kopplas till uppehållstillståndet.",
+   "en": "Usually three years, costing seven hundred and fifty kronor. Validity can be linked to the residence permit."
+  },
+  {
+   "speaker": "client",
+   "sv": "Accepterar andra länder främlingspass för visum?",
+   "en": "Do other countries accept alien's passports for visas?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Många gör det, men reglerna varierar. Vissa länder kräver visum även om svenska medborgare är visumfria.",
+   "en": "Many countries accept them, but rules vary. Some countries require visas even where Swedish citizens are visa-free."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag senare får hemlandspass, vad händer med främlingspasset?",
+   "en": "If I later obtain a home country passport, what happens to the alien's passport?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då ska främlingspasset lämnas tillbaka till Migrationsverket. Du får inte ha båda samtidigt.",
+   "en": "Then the alien's passport should be returned to the Migration Agency. You can't hold both at once."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag bifogar ambassadens avslag och intyg från arbetsgivaren om tjänsteresorna.",
+   "en": "I'll attach the embassy's refusal letter and employer's certificate about business travel."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra. Handläggningen tar några veckor. Boka inga resor förrän passet är utfärdat.",
+   "en": "Good. Processing takes a few weeks. Don't book trips before the passport is issued."
+  },
+  {
+   "speaker": "client",
+   "sv": "Då väntar jag med att boka tjänsteresan och meddelar min chef om handläggningstiden.",
+   "en": "Then I'll postpone booking business travel and inform my manager about processing time."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har uppehållstillstånd men kan inte få pass från ditt hemland. Då kan främlingspass bli aktuellt.",
+   "answer_start": 15.73,
+   "answer_lang": "en",
+   "answer_text": "You have a residence permit but can't obtain a home country passport. Then an alien's passport may apply.",
+   "end": 23.31
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 24.81,
+   "orig_lang": "en",
+   "orig_text": "The embassy refuses to issue a passport because I didn't do military service. I need to travel for work.",
+   "answer_start": 39.49,
+   "answer_lang": "sv",
+   "answer_text": "Ambassaden vägrar utfärda pass eftersom jag inte gjort militärtjänst. Jag behöver resa för mitt arbete.",
+   "end": 48.26
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 49.76,
+   "orig_lang": "sv",
+   "orig_text": "Främlingspass utfärdas bara om det finns särskilda skäl och du inte kan få hemlandspass trots försök.",
+   "answer_start": 63.43,
+   "answer_lang": "en",
+   "answer_text": "Alien's passports are issued only for special reasons and if you still can't obtain a home country passport after trying.",
+   "end": 71.01
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 72.51,
+   "orig_lang": "en",
+   "orig_text": "What evidence must I show that the embassy refused?",
+   "answer_start": 80.03,
+   "answer_lang": "sv",
+   "answer_text": "Vilka bevis ska jag visa på att ambassaden sagt nej?",
+   "end": 84.79
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 86.29,
+   "orig_lang": "sv",
+   "orig_text": "Skriftligt avslag från ambassaden eller dokumentation av dina försök, till exempel brev och besöksanteckningar.",
+   "answer_start": 101.93,
+   "answer_lang": "en",
+   "answer_text": "The embassy's written refusal or records of your attempts, such as letters and visit records.",
+   "end": 108.09
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 109.59,
+   "orig_lang": "en",
+   "orig_text": "Can I return to my home country with an alien's passport?",
+   "answer_start": 117.67,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag resa till hemlandet med främlingspass?",
+   "end": 121.63
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 123.13,
+   "orig_lang": "sv",
+   "orig_text": "Främlingspasset kan begränsas så att det inte gäller för hemlandet. Det framgår av passets giltighetsområde.",
+   "answer_start": 140.14,
+   "answer_lang": "en",
+   "answer_text": "Alien's passports can be restricted to not apply to your home country. This is noted in the passport's validity scope.",
+   "end": 148.51
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 150.01,
+   "orig_lang": "en",
+   "orig_text": "How long is an alien's passport valid, and what does it cost?",
+   "answer_start": 158.98,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge gäller främlingspasset och vad kostar det?",
+   "end": 163.16
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 164.66,
+   "orig_lang": "sv",
+   "orig_text": "Normalt tre år och avgiften är sjuhundrafemtio kronor. Giltigheten kan kopplas till uppehållstillståndet.",
+   "answer_start": 181.94,
+   "answer_lang": "en",
+   "answer_text": "Usually three years, costing seven hundred and fifty kronor. Validity can be linked to the residence permit.",
+   "end": 189.91
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 191.41,
+   "orig_lang": "en",
+   "orig_text": "Do other countries accept alien's passports for visas?",
+   "answer_start": 199.4,
+   "answer_lang": "sv",
+   "answer_text": "Accepterar andra länder främlingspass för visum?",
+   "end": 204.2
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 205.7,
+   "orig_lang": "sv",
+   "orig_text": "Många gör det, men reglerna varierar. Vissa länder kräver visum även om svenska medborgare är visumfria.",
+   "answer_start": 223.78,
+   "answer_lang": "en",
+   "answer_text": "Many countries accept them, but rules vary. Some countries require visas even where Swedish citizens are visa-free.",
+   "end": 232.59
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 234.09,
+   "orig_lang": "en",
+   "orig_text": "If I later obtain a home country passport, what happens to the alien's passport?",
+   "answer_start": 244.84,
+   "answer_lang": "sv",
+   "answer_text": "Om jag senare får hemlandspass, vad händer med främlingspasset?",
+   "end": 250.29
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 251.79,
+   "orig_lang": "sv",
+   "orig_text": "Då ska främlingspasset lämnas tillbaka till Migrationsverket. Du får inte ha båda samtidigt.",
+   "answer_start": 267.95,
+   "answer_lang": "en",
+   "answer_text": "Then the alien's passport should be returned to the Migration Agency. You can't hold both at once.",
+   "end": 275.3
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 276.8,
+   "orig_lang": "en",
+   "orig_text": "I'll attach the embassy's refusal letter and employer's certificate about business travel.",
+   "answer_start": 287.55,
+   "answer_lang": "sv",
+   "answer_text": "Jag bifogar ambassadens avslag och intyg från arbetsgivaren om tjänsteresorna.",
+   "end": 294.39
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 295.89,
+   "orig_lang": "sv",
+   "orig_text": "Bra. Handläggningen tar några veckor. Boka inga resor förrän passet är utfärdat.",
+   "answer_start": 312.76,
+   "answer_lang": "en",
+   "answer_text": "Good. Processing takes a few weeks. Don't book trips before the passport is issued.",
+   "end": 320.05
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 321.55,
+   "orig_lang": "en",
+   "orig_text": "Then I'll postpone booking business travel and inform my manager about processing time.",
+   "answer_start": 332.53,
+   "answer_lang": "sv",
+   "answer_text": "Då väntar jag med att boka tjänsteresan och meddelar min chef om handläggningstiden.",
+   "end": 338.63
+  }
+ ],
+ "duration": 340.87
+}

@@ -1,0 +1,282 @@
+{
+ "title": "健康检查 (Hälsoundersökning för asylsökande och nyanlända)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till hälsoundersökningen. Den är avgiftsfri för asylsökande och nyanlända och frivillig.",
+   "en": "Welcome to the health examination. It's free and voluntary for asylum seekers and newly arrived people."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad ska ni undersöka? Jag känner mig frisk men har ont i en tand.",
+   "en": "What do you examine? I feel healthy but have toothache."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi pratar om din hälsa, tidigare sjukdomar, vaccinationer och tar prover för till exempel tuberkulos och hepatit.",
+   "en": "We talk about your health, previous illnesses and vaccinations, and test for tuberculosis and hepatitis, among other things."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vaccinerades som barn men har inget vaccinationskort. Vad gör vi?",
+   "en": "I was vaccinated as a child but have no vaccination card. What happens then?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi erbjuder kompletterande vaccinationer enligt det svenska programmet, särskilt för barn och unga.",
+   "en": "We offer supplementary vaccinations under the Swedish programme, especially for children and young people."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag berätta om psykiska besvär också? Jag sover dåligt och har mardrömmar.",
+   "en": "Can I also talk about mental distress? I sleep badly and have nightmares."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, det är viktigt. Vi kan remittera dig till psykiatrin eller en samtalsmottagning för traumatiserade flyktingar.",
+   "en": "Yes, that's important. We can refer you to psychiatry or a counselling clinic for traumatised refugees."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer med provsvaren? Får Migrationsverket veta om jag är sjuk?",
+   "en": "What happens to test results? Will the Migration Agency know I'm ill?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Svaren omfattas av sekretess i vården. Migrationsverket får inte dina journaluppgifter utan ditt samtycke.",
+   "en": "Results are covered by medical confidentiality. Without your consent, the Migration Agency doesn't receive your medical record information."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min dotter behöver glasögon och min son har hostat i tre veckor. Kan de undersökas?",
+   "en": "My daughter needs glasses and my son has coughed for three weeks. Can they be examined?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Barn erbjuds hälsoundersökning och fullständig sjukvård på samma villkor som barn bosatta i Sverige.",
+   "en": "Children receive health examinations and full healthcare on the same terms as children resident in Sweden."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tandvärken då? Får jag gå till tandläkaren som asylsökande?",
+   "en": "And toothache? As an asylum seeker can I see a dentist?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du har rätt till akut tandvård som inte kan vänta. Vi remitterar dig till folktandvården för bedömning.",
+   "en": "You're entitled to emergency dental care that can't wait. We'll refer you to public dental care for assessment."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. När får jag provsvaren och kallelse till vaccination?",
+   "en": "Thank you. When do I get test results and vaccination summonses?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Svaren kommer inom två veckor och vi ringer med tolk om något behöver följas upp.",
+   "en": "Results come within two weeks, and if follow-up is needed we call with an interpreter."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag tar med barnens vaccinationskort och min medicinlista till nästa besök.",
+   "en": "At the next visit I'll bring the children's vaccination cards and my medication list."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till hälsoundersökningen. Den är avgiftsfri för asylsökande och nyanlända och frivillig.",
+   "answer_start": 16.52,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the health examination. It's free and voluntary for asylum seekers and newly arrived people.",
+   "end": 24.22
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 25.72,
+   "orig_lang": "en",
+   "orig_text": "What do you examine? I feel healthy but have toothache.",
+   "answer_start": 35.11,
+   "answer_lang": "sv",
+   "answer_text": "Vad ska ni undersöka? Jag känner mig frisk men har ont i en tand.",
+   "end": 41.64
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 43.14,
+   "orig_lang": "sv",
+   "orig_text": "Vi pratar om din hälsa, tidigare sjukdomar, vaccinationer och tar prover för till exempel tuberkulos och hepatit.",
+   "answer_start": 59.58,
+   "answer_lang": "en",
+   "answer_text": "We talk about your health, previous illnesses and vaccinations, and test for tuberculosis and hepatitis, among other things.",
+   "end": 68.51
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 70.01,
+   "orig_lang": "en",
+   "orig_text": "I was vaccinated as a child but have no vaccination card. What happens then?",
+   "answer_start": 82.35,
+   "answer_lang": "sv",
+   "answer_text": "Jag vaccinerades som barn men har inget vaccinationskort. Vad gör vi?",
+   "end": 89.34
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 90.84,
+   "orig_lang": "sv",
+   "orig_text": "Vi erbjuder kompletterande vaccinationer enligt det svenska programmet, särskilt för barn och unga.",
+   "answer_start": 104.51,
+   "answer_lang": "en",
+   "answer_text": "We offer supplementary vaccinations under the Swedish programme, especially for children and young people.",
+   "end": 111.59
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 113.09,
+   "orig_lang": "en",
+   "orig_text": "Can I also talk about mental distress? I sleep badly and have nightmares.",
+   "answer_start": 125.1,
+   "answer_lang": "sv",
+   "answer_text": "Får jag berätta om psykiska besvär också? Jag sover dåligt och har mardrömmar.",
+   "end": 132.66
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 134.16,
+   "orig_lang": "sv",
+   "orig_text": "Ja, det är viktigt. Vi kan remittera dig till psykiatrin eller en samtalsmottagning för traumatiserade flyktingar.",
+   "answer_start": 151.4,
+   "answer_lang": "en",
+   "answer_text": "Yes, that's important. We can refer you to psychiatry or a counselling clinic for traumatised refugees.",
+   "end": 159.66
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 161.16,
+   "orig_lang": "en",
+   "orig_text": "What happens to test results? Will the Migration Agency know I'm ill?",
+   "answer_start": 172.37,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer med provsvaren? Får Migrationsverket veta om jag är sjuk?",
+   "end": 179.58
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 181.08,
+   "orig_lang": "sv",
+   "orig_text": "Svaren omfattas av sekretess i vården. Migrationsverket får inte dina journaluppgifter utan ditt samtycke.",
+   "answer_start": 198.46,
+   "answer_lang": "en",
+   "answer_text": "Results are covered by medical confidentiality. Without your consent, the Migration Agency doesn't receive your medical record information.",
+   "end": 208.3
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 209.8,
+   "orig_lang": "en",
+   "orig_text": "My daughter needs glasses and my son has coughed for three weeks. Can they be examined?",
+   "answer_start": 222.42,
+   "answer_lang": "sv",
+   "answer_text": "Min dotter behöver glasögon och min son har hostat i tre veckor. Kan de undersökas?",
+   "end": 230.41
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 231.91,
+   "orig_lang": "sv",
+   "orig_text": "Barn erbjuds hälsoundersökning och fullständig sjukvård på samma villkor som barn bosatta i Sverige.",
+   "answer_start": 245.46,
+   "answer_lang": "en",
+   "answer_text": "Children receive health examinations and full healthcare on the same terms as children resident in Sweden.",
+   "end": 252.44
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 253.94,
+   "orig_lang": "en",
+   "orig_text": "And toothache? As an asylum seeker can I see a dentist?",
+   "answer_start": 263.98,
+   "answer_lang": "sv",
+   "answer_text": "Tandvärken då? Får jag gå till tandläkaren som asylsökande?",
+   "end": 270.38
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 271.88,
+   "orig_lang": "sv",
+   "orig_text": "Du har rätt till akut tandvård som inte kan vänta. Vi remitterar dig till folktandvården för bedömning.",
+   "answer_start": 288.17,
+   "answer_lang": "en",
+   "answer_text": "You're entitled to emergency dental care that can't wait. We'll refer you to public dental care for assessment.",
+   "end": 296.12
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 297.62,
+   "orig_lang": "en",
+   "orig_text": "Thank you. When do I get test results and vaccination summonses?",
+   "answer_start": 308.51,
+   "answer_lang": "sv",
+   "answer_text": "Tack. När får jag provsvaren och kallelse till vaccination?",
+   "end": 314.47
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 315.97,
+   "orig_lang": "sv",
+   "orig_text": "Svaren kommer inom två veckor och vi ringer med tolk om något behöver följas upp.",
+   "answer_start": 327.44,
+   "answer_lang": "en",
+   "answer_text": "Results come within two weeks, and if follow-up is needed we call with an interpreter.",
+   "end": 333.08
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 334.58,
+   "orig_lang": "en",
+   "orig_text": "At the next visit I'll bring the children's vaccination cards and my medication list.",
+   "answer_start": 345.09,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar med barnens vaccinationskort och min medicinlista till nästa besök.",
+   "end": 350.9
+  }
+ ],
+ "duration": 353.14
+}

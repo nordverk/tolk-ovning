@@ -1,0 +1,282 @@
+{
+ "title": "定居安家 (Bosättning i kommunen)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till kommunen. I dag får du nycklarna till lägenheten och vi går igenom det praktiska.",
+   "en": "Welcome to the municipality. Today you receive the keys to your flat, and we'll go through practical matters."
+  },
+  {
+   "speaker": "client",
+   "sv": "Lägenheten är tom. Hur får jag möbler, sängar och köksutrustning till familjen?",
+   "en": "The flat is empty. How do I get furniture, beds and kitchen equipment for the family?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan ansöka om hemutrustningslån hos Centrala studiestödsnämnden, CSN, för möbler och husgeråd.",
+   "en": "You can apply to CSN, the student finance board, for a home equipment loan to buy furniture and equipment."
+  },
+  {
+   "speaker": "client",
+   "sv": "Är lånet räntefritt och hur betalas det tillbaka?",
+   "en": "Is the loan interest-free, and how is it repaid?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Lånet har låg ränta och betalas tillbaka månadsvis när du har inkomst. Beloppet beror på familjens storlek.",
+   "en": "The loan has low interest and is repaid monthly once you have income. The amount depends on family size."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad ska jag göra första veckan? Jag behöver bankkonto och personnummer.",
+   "en": "What should I do in the first week? I need a bank account and personal identity number."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi bokar tider hos Skatteverket för folkbokföring, banken för konto och Arbetsförmedlingen för etableringsplanen.",
+   "en": "We'll book population registration at the Tax Agency, a bank account, and the establishment plan at the employment service."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnen behöver börja skola och förskola. Vem anmäler dem?",
+   "en": "The children need school and nursery. Who enrols them?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kommunen anmäler barnen till skola nära bostaden. Ni får kallelse till inskrivningssamtal med tolk.",
+   "en": "The municipality enrols the children at a school near your home. You'll receive a summons to an enrolment meeting with an interpreter."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur betalar jag hyran och elen? Jag har aldrig haft svenska räkningar.",
+   "en": "How do I pay rent and electricity? I've never had Swedish bills."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hyran betalas månadsvis via banken. Vi hjälper dig att ordna autogiro och förklarar räkningarna första gången.",
+   "en": "Rent is paid monthly through the bank. We'll help you set up direct debit and explain bills the first time."
+  },
+  {
+   "speaker": "client",
+   "sv": "Finns det någon som kan visa oss runt i staden och förklara bussar och affärer?",
+   "en": "Can someone show us around town and explain buses and shops?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kommunen har flyktingguider och frivilliga som kan visa vardagslivet. Biblioteket ordnar också språkcafé.",
+   "en": "The municipality has refugee guides and volunteers who introduce everyday life. The library also holds language cafés."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack för hjälpen. Vi vill komma i ordning snabbt så barnen känner sig trygga.",
+   "en": "Thank you for the help. We want to settle quickly so the children feel safe."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är en bra inställning. Hör av dig till integrationsenheten om något är oklart den första tiden.",
+   "en": "That's a good attitude. Contact the integration department if anything is unclear at first."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag skriver upp alla tider i kalendern så att jag inte missar något möte den första veckan.",
+   "en": "I'll write all appointments in my calendar so I don't miss any meetings in the first week."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till kommunen. I dag får du nycklarna till lägenheten och vi går igenom det praktiska.",
+   "answer_start": 14.84,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the municipality. Today you receive the keys to your flat, and we'll go through practical matters.",
+   "end": 22.64
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 24.14,
+   "orig_lang": "en",
+   "orig_text": "The flat is empty. How do I get furniture, beds and kitchen equipment for the family?",
+   "answer_start": 36.95,
+   "answer_lang": "sv",
+   "answer_text": "Lägenheten är tom. Hur får jag möbler, sängar och köksutrustning till familjen?",
+   "end": 45.07
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 46.57,
+   "orig_lang": "sv",
+   "orig_text": "Du kan ansöka om hemutrustningslån hos Centrala studiestödsnämnden, CSN, för möbler och husgeråd.",
+   "answer_start": 62.3,
+   "answer_lang": "en",
+   "answer_text": "You can apply to CSN, the student finance board, for a home equipment loan to buy furniture and equipment.",
+   "end": 69.52
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 71.02,
+   "orig_lang": "en",
+   "orig_text": "Is the loan interest-free, and how is it repaid?",
+   "answer_start": 78.44,
+   "answer_lang": "sv",
+   "answer_text": "Är lånet räntefritt och hur betalas det tillbaka?",
+   "end": 82.85
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 84.35,
+   "orig_lang": "sv",
+   "orig_text": "Lånet har låg ränta och betalas tillbaka månadsvis när du har inkomst. Beloppet beror på familjens storlek.",
+   "answer_start": 102.37,
+   "answer_lang": "en",
+   "answer_text": "The loan has low interest and is repaid monthly once you have income. The amount depends on family size.",
+   "end": 110.08
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 111.58,
+   "orig_lang": "en",
+   "orig_text": "What should I do in the first week? I need a bank account and personal identity number.",
+   "answer_start": 124.11,
+   "answer_lang": "sv",
+   "answer_text": "Vad ska jag göra första veckan? Jag behöver bankkonto och personnummer.",
+   "end": 130.73
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 132.23,
+   "orig_lang": "sv",
+   "orig_text": "Vi bokar tider hos Skatteverket för folkbokföring, banken för konto och Arbetsförmedlingen för etableringsplanen.",
+   "answer_start": 147.98,
+   "answer_lang": "en",
+   "answer_text": "We'll book population registration at the Tax Agency, a bank account, and the establishment plan at the employment service.",
+   "end": 156.07
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 157.57,
+   "orig_lang": "en",
+   "orig_text": "The children need school and nursery. Who enrols them?",
+   "answer_start": 166.77,
+   "answer_lang": "sv",
+   "answer_text": "Barnen behöver börja skola och förskola. Vem anmäler dem?",
+   "end": 173.35
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 174.85,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen anmäler barnen till skola nära bostaden. Ni får kallelse till inskrivningssamtal med tolk.",
+   "answer_start": 191.15,
+   "answer_lang": "en",
+   "answer_text": "The municipality enrols the children at a school near your home. You'll receive a summons to an enrolment meeting with an interpreter.",
+   "end": 200.15
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 201.65,
+   "orig_lang": "en",
+   "orig_text": "How do I pay rent and electricity? I've never had Swedish bills.",
+   "answer_start": 212.91,
+   "answer_lang": "sv",
+   "answer_text": "Hur betalar jag hyran och elen? Jag har aldrig haft svenska räkningar.",
+   "end": 220.02
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 221.52,
+   "orig_lang": "sv",
+   "orig_text": "Hyran betalas månadsvis via banken. Vi hjälper dig att ordna autogiro och förklarar räkningarna första gången.",
+   "answer_start": 238.98,
+   "answer_lang": "en",
+   "answer_text": "Rent is paid monthly through the bank. We'll help you set up direct debit and explain bills the first time.",
+   "end": 246.81
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 248.31,
+   "orig_lang": "en",
+   "orig_text": "Can someone show us around town and explain buses and shops?",
+   "answer_start": 256.72,
+   "answer_lang": "sv",
+   "answer_text": "Finns det någon som kan visa oss runt i staden och förklara bussar och affärer?",
+   "end": 262.53
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 264.03,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen har flyktingguider och frivilliga som kan visa vardagslivet. Biblioteket ordnar också språkcafé.",
+   "answer_start": 281.22,
+   "answer_lang": "en",
+   "answer_text": "The municipality has refugee guides and volunteers who introduce everyday life. The library also holds language cafés.",
+   "end": 290.34
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 291.84,
+   "orig_lang": "en",
+   "orig_text": "Thank you for the help. We want to settle quickly so the children feel safe.",
+   "answer_start": 303.38,
+   "answer_lang": "sv",
+   "answer_text": "Tack för hjälpen. Vi vill komma i ordning snabbt så barnen känner sig trygga.",
+   "end": 310.08
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 311.58,
+   "orig_lang": "sv",
+   "orig_text": "Det är en bra inställning. Hör av dig till integrationsenheten om något är oklart den första tiden.",
+   "answer_start": 327.6,
+   "answer_lang": "en",
+   "answer_text": "That's a good attitude. Contact the integration department if anything is unclear at first.",
+   "end": 334.58
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 336.08,
+   "orig_lang": "en",
+   "orig_text": "I'll write all appointments in my calendar so I don't miss any meetings in the first week.",
+   "answer_start": 346.45,
+   "answer_lang": "sv",
+   "answer_text": "Jag skriver upp alla tider i kalendern så att jag inte missar något möte den första veckan.",
+   "end": 352.24
+  }
+ ],
+ "duration": 354.47
+}

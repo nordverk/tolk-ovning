@@ -1,0 +1,282 @@
+{
+ "title": "配额难民安置 (Kvotflykting och vidarebosättning)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till Sverige. Du har kommit som kvotflykting genom UNHCR och har redan permanent uppehållstillstånd.",
+   "en": "Welcome to Sweden. You've arrived as a quota refugee through UNHCR and already have a permanent residence permit."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Vi bodde i flyktingläger i sex år innan vi fick beskedet om Sverige.",
+   "en": "Thank you. We lived in a refugee camp for six years before receiving the news about Sweden."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Sverige tar varje år emot ett antal kvotflyktingar som UNHCR föreslår. Ni slipper asylprocessen här.",
+   "en": "Sweden receives a certain number of quota refugees proposed by UNHCR each year. You don't need to go through the asylum process here."
+  },
+  {
+   "speaker": "client",
+   "sv": "Var ska vår familj bo? Vi har tre barn och känner ingen i Sverige.",
+   "en": "Where will our family live? We have three children and don't know anyone in Sweden."
+  },
+  {
+   "speaker": "soc",
+   "sv": "En kommun har tagit emot er och ordnat en lägenhet. Kommunens flyktingsamordnare möter er i dag.",
+   "en": "A municipality has received you and arranged a flat. The municipal refugee coordinator meets you today."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer de första veckorna? Vi behöver mat, kläder och läkare till barnen.",
+   "en": "What happens in the first weeks? We need food, clothes, and the children need a doctor."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ni folkbokförs, får personnummer och hälsoundersökning. Kommunen hjälper till med det praktiska och barnen börjar skolan.",
+   "en": "You register in the population register, receive personal identity numbers and health checks. The municipality helps with practical matters, and the children start school."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag och min fru studera svenska och arbeta?",
+   "en": "Can my wife and I learn Swedish and work?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, ni skrivs in i etableringsprogrammet hos Arbetsförmedlingen med SFI, samhällsorientering och etableringsersättning.",
+   "en": "Yes, you join the employment service's establishment programme, including SFI, civic orientation and establishment benefit."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min mamma blev kvar i lägret. Kan hon komma till oss senare?",
+   "en": "My mother stayed in the refugee camp. Can she come to us later?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hon kan ansöka om anknytning, men för föräldrar till vuxna barn krävs oftast särskilda beroendeförhållanden. Vi kan titta på det.",
+   "en": "She can apply for family reunification, but parents of adult children usually need a special dependency relationship. We can look into it."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi fick information om Sverige före resan, men allt är nytt. Vem frågar vi om vardagssaker?",
+   "en": "Before departure we received information about Sweden, but everything is new. Who do we ask about everyday matters?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kommunens integrationshandläggare är er kontakt första tiden. Ni får också en guide eller fadderfamilj om ni vill.",
+   "en": "The municipal integration officer is your initial contact. If you'd like, you can also have a guide or buddy family."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnen längtar efter att börja skolan. När kan de börja?",
+   "en": "The children are eager to start school. When can they begin?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Inom några veckor, efter kartläggning av deras kunskaper. Skolan ordnar modersmålsstöd och studiehandledning.",
+   "en": "Within a few weeks, after assessing their knowledge. The school arranges mother-tongue support and study guidance."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack för mottagandet. Vi vill lära oss språket snabbt och bidra till samhället.",
+   "en": "Thank you for receiving us. We want to learn the language quickly and contribute to society."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till Sverige. Du har kommit som kvotflykting genom UNHCR och har redan permanent uppehållstillstånd.",
+   "answer_start": 16.52,
+   "answer_lang": "en",
+   "answer_text": "Welcome to Sweden. You've arrived as a quota refugee through UNHCR and already have a permanent residence permit.",
+   "end": 25.21
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 26.71,
+   "orig_lang": "en",
+   "orig_text": "Thank you. We lived in a refugee camp for six years before receiving the news about Sweden.",
+   "answer_start": 40.26,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Vi bodde i flyktingläger i sex år innan vi fick beskedet om Sverige.",
+   "end": 47.28
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 48.78,
+   "orig_lang": "sv",
+   "orig_text": "Sverige tar varje år emot ett antal kvotflyktingar som UNHCR föreslår. Ni slipper asylprocessen här.",
+   "answer_start": 66.53,
+   "answer_lang": "en",
+   "answer_text": "Sweden receives a certain number of quota refugees proposed by UNHCR each year. You don't need to go through the asylum process here.",
+   "end": 76.3
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 77.8,
+   "orig_lang": "en",
+   "orig_text": "Where will our family live? We have three children and don't know anyone in Sweden.",
+   "answer_start": 89.9,
+   "answer_lang": "sv",
+   "answer_text": "Var ska vår familj bo? Vi har tre barn och känner ingen i Sverige.",
+   "end": 96.61
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 98.11,
+   "orig_lang": "sv",
+   "orig_text": "En kommun har tagit emot er och ordnat en lägenhet. Kommunens flyktingsamordnare möter er i dag.",
+   "answer_start": 114.69,
+   "answer_lang": "en",
+   "answer_text": "A municipality has received you and arranged a flat. The municipal refugee coordinator meets you today.",
+   "end": 122.71
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 124.21,
+   "orig_lang": "en",
+   "orig_text": "What happens in the first weeks? We need food, clothes, and the children need a doctor.",
+   "answer_start": 137.39,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer de första veckorna? Vi behöver mat, kläder och läkare till barnen.",
+   "end": 144.9
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 146.4,
+   "orig_lang": "sv",
+   "orig_text": "Ni folkbokförs, får personnummer och hälsoundersökning. Kommunen hjälper till med det praktiska och barnen börjar skolan.",
+   "answer_start": 164.96,
+   "answer_lang": "en",
+   "answer_text": "You register in the population register, receive personal identity numbers and health checks. The municipality helps with practical matters, and the children start school.",
+   "end": 176.64
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 178.14,
+   "orig_lang": "en",
+   "orig_text": "Can my wife and I learn Swedish and work?",
+   "answer_start": 185.0,
+   "answer_lang": "sv",
+   "answer_text": "Får jag och min fru studera svenska och arbeta?",
+   "end": 189.49
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 190.99,
+   "orig_lang": "sv",
+   "orig_text": "Ja, ni skrivs in i etableringsprogrammet hos Arbetsförmedlingen med SFI, samhällsorientering och etableringsersättning.",
+   "answer_start": 208.37,
+   "answer_lang": "en",
+   "answer_text": "Yes, you join the employment service's establishment programme, including SFI, civic orientation and establishment benefit.",
+   "end": 217.66
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 219.16,
+   "orig_lang": "en",
+   "orig_text": "My mother stayed in the refugee camp. Can she come to us later?",
+   "answer_start": 229.58,
+   "answer_lang": "sv",
+   "answer_text": "Min mamma blev kvar i lägret. Kan hon komma till oss senare?",
+   "end": 236.04
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 237.54,
+   "orig_lang": "sv",
+   "orig_text": "Hon kan ansöka om anknytning, men för föräldrar till vuxna barn krävs oftast särskilda beroendeförhållanden. Vi kan titta på det.",
+   "answer_start": 256.6,
+   "answer_lang": "en",
+   "answer_text": "She can apply for family reunification, but parents of adult children usually need a special dependency relationship. We can look into it.",
+   "end": 266.82
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 268.32,
+   "orig_lang": "en",
+   "orig_text": "Before departure we received information about Sweden, but everything is new. Who do we ask about everyday matters?",
+   "answer_start": 284.03,
+   "answer_lang": "sv",
+   "answer_text": "Vi fick information om Sverige före resan, men allt är nytt. Vem frågar vi om vardagssaker?",
+   "end": 293.18
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 294.68,
+   "orig_lang": "sv",
+   "orig_text": "Kommunens integrationshandläggare är er kontakt första tiden. Ni får också en guide eller fadderfamilj om ni vill.",
+   "answer_start": 312.0,
+   "answer_lang": "en",
+   "answer_text": "The municipal integration officer is your initial contact. If you'd like, you can also have a guide or buddy family.",
+   "end": 320.55
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 322.05,
+   "orig_lang": "en",
+   "orig_text": "The children are eager to start school. When can they begin?",
+   "answer_start": 331.81,
+   "answer_lang": "sv",
+   "answer_text": "Barnen längtar efter att börja skolan. När kan de börja?",
+   "end": 338.11
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 339.61,
+   "orig_lang": "sv",
+   "orig_text": "Inom några veckor, efter kartläggning av deras kunskaper. Skolan ordnar modersmålsstöd och studiehandledning.",
+   "answer_start": 357.18,
+   "answer_lang": "en",
+   "answer_text": "Within a few weeks, after assessing their knowledge. The school arranges mother-tongue support and study guidance.",
+   "end": 365.17
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 366.67,
+   "orig_lang": "en",
+   "orig_text": "Thank you for receiving us. We want to learn the language quickly and contribute to society.",
+   "answer_start": 379.48,
+   "answer_lang": "sv",
+   "answer_text": "Tack för mottagandet. Vi vill lära oss språket snabbt och bidra till samhället.",
+   "end": 387.12
+  }
+ ],
+ "duration": 389.34
+}

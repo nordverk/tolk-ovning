@@ -1,0 +1,282 @@
+{
+ "title": "实习安排 praktik (Praktik)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Vi har hittat en praktikplats på ett äldreboende i sex veckor. Syftet är att pröva yrket undersköterska.",
+   "en": "We've found a six-week placement at a care home. The purpose is to try the assistant nurse profession."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har vårdutbildning från Kina men den är inte validerad i Sverige ännu.",
+   "en": "I have nursing education from China, but it isn't yet recognised in Sweden."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Praktik ger svensk arbetslivserfarenhet och referenser. Du får aktivitetsstöd från Försäkringskassan under tiden.",
+   "en": "The placement provides Swedish work experience and references. During this time you receive activity support from the Social Insurance Agency."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vilka tider och uppgifter? Jag kan inte arbeta natt på grund av barnen.",
+   "en": "What are the hours and tasks? Because of my children I can't do night shifts."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Dagtid måndag till fredag, handledare på plats. Uppgifter: måltider, promenader, social samvaro, ingen medicin.",
+   "en": "Monday to Friday daytime, with a supervisor on site. Tasks: meals, walks, social activities, no medication."
+  },
+  {
+   "speaker": "client",
+   "sv": "Är jag försäkrad om jag skadar mig på praktiken?",
+   "en": "Am I insured if I'm injured during the placement?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, du omfattas av arbetsskadeförsäkring under arbetsmarknadspolitiska program. Arbetsgivaren anmäler tillbud.",
+   "en": "Yes, you're covered by work injury insurance during labour market programmes. The employer reports accidents and hazards."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan praktiken leda till anställning eller lönestöd efteråt?",
+   "en": "Can the placement lead to employment or a wage subsidy afterwards?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Många praktikplatser leder till timanställning. Vi följer upp med arbetsgivaren efter tre veckor.",
+   "en": "Many placements lead to hourly employment. We'll follow up with the employer after three weeks."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag behöver arbetskläder och skor. Vem betalar det?",
+   "en": "I need work clothes and shoes. Who pays?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Arbetsgivaren tillhandahåller arbetskläder. Skor med bra grepp köper du själv, kvitto kan ersättas i vissa fall.",
+   "en": "The employer provides work clothes. You buy non-slip shoes yourself, and in some cases receipts can be reimbursed."
+  },
+  {
+   "speaker": "client",
+   "sv": "Svenskan på arbetsplatsen är snabb. Får jag fråga om jag inte förstår instruktioner?",
+   "en": "Swedish at the workplace is fast. If I don't understand instructions, can I ask?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Självklart, säkerheten kräver att du förstår. Handledaren anpassar språket och du får ordlista för vård.",
+   "en": "Of course, safety requires that you understand. The supervisor adapts their language, and you'll get a care vocabulary list."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag tackar ja. När börjar jag och vem möter mig första dagen?",
+   "en": "I accept. When do I start, and who meets me on the first day?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Start måndag klockan åtta, enhetschefen möter i entrén. Ta med legitimation och bankuppgifter för aktivitetsstöd.",
+   "en": "You start on Monday at eight, and the unit manager meets you at the entrance. Bring ID and bank details for the activity support."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag hoppas praktiken blir min väg in i svensk vård.",
+   "en": "Thank you. I hope the placement becomes my path into Swedish healthcare."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vi har hittat en praktikplats på ett äldreboende i sex veckor. Syftet är att pröva yrket undersköterska.",
+   "answer_start": 16.99,
+   "answer_lang": "en",
+   "answer_text": "We've found a six-week placement at a care home. The purpose is to try the assistant nurse profession.",
+   "end": 24.48
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 25.98,
+   "orig_lang": "en",
+   "orig_text": "I have nursing education from China, but it isn't yet recognised in Sweden.",
+   "answer_start": 36.17,
+   "answer_lang": "sv",
+   "answer_text": "Jag har vårdutbildning från Kina men den är inte validerad i Sverige ännu.",
+   "end": 41.64
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 43.14,
+   "orig_lang": "sv",
+   "orig_text": "Praktik ger svensk arbetslivserfarenhet och referenser. Du får aktivitetsstöd från Försäkringskassan under tiden.",
+   "answer_start": 61.65,
+   "answer_lang": "en",
+   "answer_text": "The placement provides Swedish work experience and references. During this time you receive activity support from the Social Insurance Agency.",
+   "end": 71.59
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 73.09,
+   "orig_lang": "en",
+   "orig_text": "What are the hours and tasks? Because of my children I can't do night shifts.",
+   "answer_start": 84.73,
+   "answer_lang": "sv",
+   "answer_text": "Vilka tider och uppgifter? Jag kan inte arbeta natt på grund av barnen.",
+   "end": 91.72
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 93.22,
+   "orig_lang": "sv",
+   "orig_text": "Dagtid måndag till fredag, handledare på plats. Uppgifter: måltider, promenader, social samvaro, ingen medicin.",
+   "answer_start": 114.52,
+   "answer_lang": "en",
+   "answer_text": "Monday to Friday daytime, with a supervisor on site. Tasks: meals, walks, social activities, no medication.",
+   "end": 124.65
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 126.15,
+   "orig_lang": "en",
+   "orig_text": "Am I insured if I'm injured during the placement?",
+   "answer_start": 133.15,
+   "answer_lang": "sv",
+   "answer_text": "Är jag försäkrad om jag skadar mig på praktiken?",
+   "end": 137.37
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 138.87,
+   "orig_lang": "sv",
+   "orig_text": "Ja, du omfattas av arbetsskadeförsäkring under arbetsmarknadspolitiska program. Arbetsgivaren anmäler tillbud.",
+   "answer_start": 157.9,
+   "answer_lang": "en",
+   "answer_text": "Yes, you're covered by work injury insurance during labour market programmes. The employer reports accidents and hazards.",
+   "end": 166.95
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 168.45,
+   "orig_lang": "en",
+   "orig_text": "Can the placement lead to employment or a wage subsidy afterwards?",
+   "answer_start": 177.42,
+   "answer_lang": "sv",
+   "answer_text": "Kan praktiken leda till anställning eller lönestöd efteråt?",
+   "end": 182.7
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 184.2,
+   "orig_lang": "sv",
+   "orig_text": "Många praktikplatser leder till timanställning. Vi följer upp med arbetsgivaren efter tre veckor.",
+   "answer_start": 200.37,
+   "answer_lang": "en",
+   "answer_text": "Many placements lead to hourly employment. We'll follow up with the employer after three weeks.",
+   "end": 207.49
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 208.99,
+   "orig_lang": "en",
+   "orig_text": "I need work clothes and shoes. Who pays?",
+   "answer_start": 218.01,
+   "answer_lang": "sv",
+   "answer_text": "Jag behöver arbetskläder och skor. Vem betalar det?",
+   "end": 224.07
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 225.57,
+   "orig_lang": "sv",
+   "orig_text": "Arbetsgivaren tillhandahåller arbetskläder. Skor med bra grepp köper du själv, kvitto kan ersättas i vissa fall.",
+   "answer_start": 243.68,
+   "answer_lang": "en",
+   "answer_text": "The employer provides work clothes. You buy non-slip shoes yourself, and in some cases receipts can be reimbursed.",
+   "end": 252.1
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 253.6,
+   "orig_lang": "en",
+   "orig_text": "Swedish at the workplace is fast. If I don't understand instructions, can I ask?",
+   "answer_start": 266.97,
+   "answer_lang": "sv",
+   "answer_text": "Svenskan på arbetsplatsen är snabb. Får jag fråga om jag inte förstår instruktioner?",
+   "end": 274.99
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 276.49,
+   "orig_lang": "sv",
+   "orig_text": "Självklart, säkerheten kräver att du förstår. Handledaren anpassar språket och du får ordlista för vård.",
+   "answer_start": 294.01,
+   "answer_lang": "en",
+   "answer_text": "Of course, safety requires that you understand. The supervisor adapts their language, and you'll get a care vocabulary list.",
+   "end": 303.01
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 304.51,
+   "orig_lang": "en",
+   "orig_text": "I accept. When do I start, and who meets me on the first day?",
+   "answer_start": 315.54,
+   "answer_lang": "sv",
+   "answer_text": "Jag tackar ja. När börjar jag och vem möter mig första dagen?",
+   "end": 321.84
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 323.34,
+   "orig_lang": "sv",
+   "orig_text": "Start måndag klockan åtta, enhetschefen möter i entrén. Ta med legitimation och bankuppgifter för aktivitetsstöd.",
+   "answer_start": 341.96,
+   "answer_lang": "en",
+   "answer_text": "You start on Monday at eight, and the unit manager meets you at the entrance. Bring ID and bank details for the activity support.",
+   "end": 351.18
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 352.68,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I hope the placement becomes my path into Swedish healthcare.",
+   "answer_start": 363.52,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag hoppas praktiken blir min väg in i svensk vård.",
+   "end": 369.52
+  }
+ ],
+ "duration": 371.74
+}

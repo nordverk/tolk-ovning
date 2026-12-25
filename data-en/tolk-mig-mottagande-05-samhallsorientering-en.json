@@ -1,0 +1,282 @@
+{
+ "title": "社会融入课程 (Samhällsorientering)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till samhällsorienteringen. Kursen är etthundra timmar och hålls på ditt modersmål med samhällskommunikatör.",
+   "en": "Welcome to civic orientation. The course is one hundred hours, taught in your mother tongue by a civic communicator."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad ska vi lära oss under kursen?",
+   "en": "What do we learn in the course?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Om demokrati, lagar, sjukvård, skola, arbete, bostad och dina rättigheter och skyldigheter i Sverige.",
+   "en": "About democracy, law, healthcare, school, work, housing, and your rights and obligations in Sweden."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag undrar över jämställdhet. Får min fru arbeta och bestämma över sina pengar?",
+   "en": "I have questions about gender equality. Can my wife work and decide about her own money?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, kvinnor och män har samma rättigheter i Sverige. Var och en bestämmer över sin ekonomi och sitt liv.",
+   "en": "Yes, women and men have equal rights in Sweden. Everyone decides about their own finances and life."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad gäller för barnaga? I mitt hemland får föräldrar slå barn som uppfostran.",
+   "en": "What are the rules on corporal punishment of children? In my home country parents can hit children to discipline them."
+  },
+  {
+   "speaker": "soc",
+   "sv": "I Sverige är all kroppslig bestraffning av barn förbjuden enligt lag. Socialtjänsten kan erbjuda stöd i föräldraskapet.",
+   "en": "In Sweden, all corporal punishment of children is prohibited by law. Social services can offer parenting support."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur fungerar sjukvården? Vart vänder jag mig om jag blir sjuk?",
+   "en": "How does healthcare work? Where do I go if I fall ill?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du listar dig på en vårdcentral för vanlig vård. Vid akut fara för liv ringer du etthundraelfa.",
+   "en": "You register at a health centre for routine care. In life-threatening emergencies, call 112."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag utöva min religion fritt i Sverige?",
+   "en": "Can I practise my religion freely in Sweden?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, religionsfrihet gäller för alla. Du får tro, inte tro och byta religion utan att staten ingriper.",
+   "en": "Yes, freedom of religion applies to everyone. You may believe, not believe and change religion, and the state doesn't intervene."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad ska vi göra om vi utsätts för diskriminering på arbetsplatsen?",
+   "en": "What do I do if I'm discriminated against at work?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Diskriminering är förbjuden. Du kan kontakta Diskrimineringsombudsmannen eller facket för råd och stöd.",
+   "en": "Discrimination is prohibited. You can contact the Equality Ombudsman or your union for advice and support."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kursen verkar nyttig. Får jag intyg när den är klar?",
+   "en": "The course seems useful. Is there a certificate on completion?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, du får ett intyg efter avslutad kurs. Det kan vara värdefullt för framtida ansökningar, till exempel medborgarskap.",
+   "en": "Yes, you receive a certificate after the course. It may be valuable for future applications such as citizenship."
+  },
+  {
+   "speaker": "client",
+   "sv": "Då deltar jag i alla träffar och ställer frågor om sådant jag undrar över i vardagen.",
+   "en": "Then I'll attend all sessions and ask about things I wonder about in everyday life."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till samhällsorienteringen. Kursen är etthundra timmar och hålls på ditt modersmål med samhällskommunikatör.",
+   "answer_start": 17.74,
+   "answer_lang": "en",
+   "answer_text": "Welcome to civic orientation. The course is one hundred hours, taught in your mother tongue by a civic communicator.",
+   "end": 26.23
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 27.73,
+   "orig_lang": "en",
+   "orig_text": "What do we learn in the course?",
+   "answer_start": 33.63,
+   "answer_lang": "sv",
+   "answer_text": "Vad ska vi lära oss under kursen?",
+   "end": 37.06
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 38.56,
+   "orig_lang": "sv",
+   "orig_text": "Om demokrati, lagar, sjukvård, skola, arbete, bostad och dina rättigheter och skyldigheter i Sverige.",
+   "answer_start": 57.02,
+   "answer_lang": "en",
+   "answer_text": "About democracy, law, healthcare, school, work, housing, and your rights and obligations in Sweden.",
+   "end": 64.92
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 66.42,
+   "orig_lang": "en",
+   "orig_text": "I have questions about gender equality. Can my wife work and decide about her own money?",
+   "answer_start": 78.99,
+   "answer_lang": "sv",
+   "answer_text": "Jag undrar över jämställdhet. Får min fru arbeta och bestämma över sina pengar?",
+   "end": 86.99
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 88.49,
+   "orig_lang": "sv",
+   "orig_text": "Ja, kvinnor och män har samma rättigheter i Sverige. Var och en bestämmer över sin ekonomi och sitt liv.",
+   "answer_start": 105.67,
+   "answer_lang": "en",
+   "answer_text": "Yes, women and men have equal rights in Sweden. Everyone decides about their own finances and life.",
+   "end": 113.59
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 115.09,
+   "orig_lang": "en",
+   "orig_text": "What are the rules on corporal punishment of children? In my home country parents can hit children to discipline them.",
+   "answer_start": 129.96,
+   "answer_lang": "sv",
+   "answer_text": "Vad gäller för barnaga? I mitt hemland får föräldrar slå barn som uppfostran.",
+   "end": 137.47
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 138.97,
+   "orig_lang": "sv",
+   "orig_text": "I Sverige är all kroppslig bestraffning av barn förbjuden enligt lag. Socialtjänsten kan erbjuda stöd i föräldraskapet.",
+   "answer_start": 157.85,
+   "answer_lang": "en",
+   "answer_text": "In Sweden, all corporal punishment of children is prohibited by law. Social services can offer parenting support.",
+   "end": 166.81
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 168.31,
+   "orig_lang": "en",
+   "orig_text": "How does healthcare work? Where do I go if I fall ill?",
+   "answer_start": 177.93,
+   "answer_lang": "sv",
+   "answer_text": "Hur fungerar sjukvården? Vart vänder jag mig om jag blir sjuk?",
+   "end": 184.66
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 186.16,
+   "orig_lang": "sv",
+   "orig_text": "Du listar dig på en vårdcentral för vanlig vård. Vid akut fara för liv ringer du etthundraelfa.",
+   "answer_start": 202.14,
+   "answer_lang": "en",
+   "answer_text": "You register at a health centre for routine care. In life-threatening emergencies, call 112.",
+   "end": 210.08
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 211.58,
+   "orig_lang": "en",
+   "orig_text": "Can I practise my religion freely in Sweden?",
+   "answer_start": 218.58,
+   "answer_lang": "sv",
+   "answer_text": "Får jag utöva min religion fritt i Sverige?",
+   "end": 222.83
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 224.33,
+   "orig_lang": "sv",
+   "orig_text": "Ja, religionsfrihet gäller för alla. Du får tro, inte tro och byta religion utan att staten ingriper.",
+   "answer_start": 242.64,
+   "answer_lang": "en",
+   "answer_text": "Yes, freedom of religion applies to everyone. You may believe, not believe and change religion, and the state doesn't intervene.",
+   "end": 252.1
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 253.6,
+   "orig_lang": "en",
+   "orig_text": "What do I do if I'm discriminated against at work?",
+   "answer_start": 261.26,
+   "answer_lang": "sv",
+   "answer_text": "Vad ska vi göra om vi utsätts för diskriminering på arbetsplatsen?",
+   "end": 266.62
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 268.12,
+   "orig_lang": "sv",
+   "orig_text": "Diskriminering är förbjuden. Du kan kontakta Diskrimineringsombudsmannen eller facket för råd och stöd.",
+   "answer_start": 284.97,
+   "answer_lang": "en",
+   "answer_text": "Discrimination is prohibited. You can contact the Equality Ombudsman or your union for advice and support.",
+   "end": 292.99
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 294.49,
+   "orig_lang": "en",
+   "orig_text": "The course seems useful. Is there a certificate on completion?",
+   "answer_start": 304.58,
+   "answer_lang": "sv",
+   "answer_text": "Kursen verkar nyttig. Får jag intyg när den är klar?",
+   "end": 310.58
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 312.08,
+   "orig_lang": "sv",
+   "orig_text": "Ja, du får ett intyg efter avslutad kurs. Det kan vara värdefullt för framtida ansökningar, till exempel medborgarskap.",
+   "answer_start": 331.24,
+   "answer_lang": "en",
+   "answer_text": "Yes, you receive a certificate after the course. It may be valuable for future applications such as citizenship.",
+   "end": 339.81
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 341.31,
+   "orig_lang": "en",
+   "orig_text": "Then I'll attend all sessions and ask about things I wonder about in everyday life.",
+   "answer_start": 351.68,
+   "answer_lang": "sv",
+   "answer_text": "Då deltar jag i alla träffar och ställer frågor om sådant jag undrar över i vardagen.",
+   "end": 358.04
+  }
+ ],
+ "duration": 360.28
+}

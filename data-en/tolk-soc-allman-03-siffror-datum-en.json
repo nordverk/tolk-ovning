@@ -1,0 +1,299 @@
+{
+ "title": "数字日期口译 (Siffror och datum)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Vi övar siffror i dag: ersättningen är 12 450 kronor i månaden från den 1 mars 2027.",
+   "en": "Today we'll practise numbers: the benefit is 12,450 kronor a month from 1 March 2027."
+  },
+  {
+   "speaker": "client",
+   "sv": "Personnumret är 19850312-1234. Ska jag läsa det siffra för siffra för tolken?",
+   "en": "My personal identity number is 19850312-1234. Should I read it digit by digit to the interpreter?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, personnummer, telefonnummer och kontonummer läses siffra för siffra och upprepas tillbaka.",
+   "en": "Yes, personal identity numbers, phone numbers and account numbers are read digit by digit and repeated for confirmation."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mötet är tisdagen den 14 oktober klockan 13.30 på kontoret i Växjö.",
+   "en": "The meeting is on Tuesday 14 October at 13:30 at the office in Växjö."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Datum skrivs år-månad-dag i Sverige. Kontrollera alltid veckodag och datum tillsammans.",
+   "en": "Swedish dates are year-month-day. Always check the weekday and date together."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hyran höjs med 3,2 procent till 9 850 kronor. Procent och decimaler är svåra.",
+   "en": "The rent rose by 3.2 per cent to 9,850 kronor. Percentages and decimals are difficult."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Decimalkomma på svenska: tre komma två procent. Tolken återger exakt och ber om upprepning vid osäkerhet.",
+   "en": "Swedish uses a decimal comma: three point two per cent. The interpreter conveys it accurately and asks for repetition if unsure."
+  },
+  {
+   "speaker": "client",
+   "sv": "Läkemedlet tas 2 tabletter 3 gånger dagligen i 10 dagar. Totalt 60 tabletter.",
+   "en": "The medicine is 2 tablets 3 times a day for 10 days. 60 tablets in total."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Dosering och antal kontrolleras noggrant. Missförstånd om siffror i vård kan vara farliga.",
+   "en": "Doses and quantities are checked carefully. Misunderstanding medical numbers is dangerous."
+  },
+  {
+   "speaker": "client",
+   "sv": "Överklagandet ska vara inne inom tre veckor, senast den 5 december.",
+   "en": "The appeal should be submitted within three weeks, by 5 December at the latest."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tidsfrister räknas från delgivning. Skriv sista datum tydligt och skicka i god tid.",
+   "en": "Deadlines are calculated from service of the decision. Write the final date clearly and send it early."
+  },
+  {
+   "speaker": "client",
+   "sv": "Telefonnumret till handläggaren är 0470-123 45. Riktnummer först, eller hur?",
+   "en": "The assessor's phone number is 0470-123 45. The area code comes first, right?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, och mobilnummer börjar med 07. Upprepa numret tillbaka för kontroll innan samtalet avslutas.",
+   "en": "Yes, mobile numbers start with 07. Repeat the number to check before the conversation ends."
+  },
+  {
+   "speaker": "client",
+   "sv": "Beloppet 1 250 000 kronor för huset är svårt att säga på svenska.",
+   "en": "The house costs 1,250,000 kronor, which is hard to say in Swedish."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Stora tal delas upp: en miljon tvåhundrafemtiotusen. Tolken skriver ned siffror under samtalet.",
+   "en": "Large numbers are broken down: one million two hundred and fifty thousand. The interpreter writes numbers down during the conversation."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag ska alltid be om upprepning av siffror och datum.",
+   "en": "Thank you. I'll always ask for numbers and dates to be repeated."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är professionellt att kontrollera. Bättre fråga en gång extra än missförstå beslut.",
+   "en": "Checking is professional. Asking once more is better than misunderstanding a decision."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vi övar siffror i dag: ersättningen är 12 450 kronor i månaden från den 1 mars 2027.",
+   "answer_start": 16.66,
+   "answer_lang": "en",
+   "answer_text": "Today we'll practise numbers: the benefit is 12,450 kronor a month from 1 March 2027.",
+   "end": 25.66
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 27.16,
+   "orig_lang": "en",
+   "orig_text": "My personal identity number is 19850312-1234. Should I read it digit by digit to the interpreter?",
+   "answer_start": 45.63,
+   "answer_lang": "sv",
+   "answer_text": "Personnumret är 19850312-1234. Ska jag läsa det siffra för siffra för tolken?",
+   "end": 57.99
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 59.49,
+   "orig_lang": "sv",
+   "orig_text": "Ja, personnummer, telefonnummer och kontonummer läses siffra för siffra och upprepas tillbaka.",
+   "answer_start": 74.16,
+   "answer_lang": "en",
+   "answer_text": "Yes, personal identity numbers, phone numbers and account numbers are read digit by digit and repeated for confirmation.",
+   "end": 82.53
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 84.03,
+   "orig_lang": "en",
+   "orig_text": "The meeting is on Tuesday 14 October at 13:30 at the office in Växjö.",
+   "answer_start": 95.76,
+   "answer_lang": "sv",
+   "answer_text": "Mötet är tisdagen den 14 oktober klockan 13.30 på kontoret i Växjö.",
+   "end": 102.89
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 104.39,
+   "orig_lang": "sv",
+   "orig_text": "Datum skrivs år-månad-dag i Sverige. Kontrollera alltid veckodag och datum tillsammans.",
+   "answer_start": 119.99,
+   "answer_lang": "en",
+   "answer_text": "Swedish dates are year-month-day. Always check the weekday and date together.",
+   "end": 126.11
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 127.61,
+   "orig_lang": "en",
+   "orig_text": "The rent rose by 3.2 per cent to 9,850 kronor. Percentages and decimals are difficult.",
+   "answer_start": 144.11,
+   "answer_lang": "sv",
+   "answer_text": "Hyran höjs med 3,2 procent till 9 850 kronor. Procent och decimaler är svåra.",
+   "end": 154.32
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 155.82,
+   "orig_lang": "sv",
+   "orig_text": "Decimalkomma på svenska: tre komma två procent. Tolken återger exakt och ber om upprepning vid osäkerhet.",
+   "answer_start": 173.81,
+   "answer_lang": "en",
+   "answer_text": "Swedish uses a decimal comma: three point two per cent. The interpreter conveys it accurately and asks for repetition if unsure.",
+   "end": 183.56
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 185.06,
+   "orig_lang": "en",
+   "orig_text": "The medicine is 2 tablets 3 times a day for 10 days. 60 tablets in total.",
+   "answer_start": 198.76,
+   "answer_lang": "sv",
+   "answer_text": "Läkemedlet tas 2 tabletter 3 gånger dagligen i 10 dagar. Totalt 60 tabletter.",
+   "end": 207.5
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 209.0,
+   "orig_lang": "sv",
+   "orig_text": "Dosering och antal kontrolleras noggrant. Missförstånd om siffror i vård kan vara farliga.",
+   "answer_start": 224.6,
+   "answer_lang": "en",
+   "answer_text": "Doses and quantities are checked carefully. Misunderstanding medical numbers is dangerous.",
+   "end": 231.68
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 233.18,
+   "orig_lang": "en",
+   "orig_text": "The appeal should be submitted within three weeks, by 5 December at the latest.",
+   "answer_start": 243.69,
+   "answer_lang": "sv",
+   "answer_text": "Överklagandet ska vara inne inom tre veckor, senast den 5 december.",
+   "end": 249.98
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 251.48,
+   "orig_lang": "sv",
+   "orig_text": "Tidsfrister räknas från delgivning. Skriv sista datum tydligt och skicka i god tid.",
+   "answer_start": 267.08,
+   "answer_lang": "en",
+   "answer_text": "Deadlines are calculated from service of the decision. Write the final date clearly and send it early.",
+   "end": 274.5
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 276.0,
+   "orig_lang": "en",
+   "orig_text": "The assessor's phone number is 0470-123 45. The area code comes first, right?",
+   "answer_start": 293.58,
+   "answer_lang": "sv",
+   "answer_text": "Telefonnumret till handläggaren är 0470-123 45. Riktnummer först, eller hur?",
+   "end": 304.57
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 306.07,
+   "orig_lang": "sv",
+   "orig_text": "Ja, och mobilnummer börjar med 07. Upprepa numret tillbaka för kontroll innan samtalet avslutas.",
+   "answer_start": 323.92,
+   "answer_lang": "en",
+   "answer_text": "Yes, mobile numbers start with 07. Repeat the number to check before the conversation ends.",
+   "end": 331.72
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 333.22,
+   "orig_lang": "en",
+   "orig_text": "The house costs 1,250,000 kronor, which is hard to say in Swedish.",
+   "answer_start": 345.23,
+   "answer_lang": "sv",
+   "answer_text": "Beloppet 1 250 000 kronor för huset är svårt att säga på svenska.",
+   "end": 352.34
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 353.84,
+   "orig_lang": "sv",
+   "orig_text": "Stora tal delas upp: en miljon tvåhundrafemtiotusen. Tolken skriver ned siffror under samtalet.",
+   "answer_start": 370.65,
+   "answer_lang": "en",
+   "answer_text": "Large numbers are broken down: one million two hundred and fifty thousand. The interpreter writes numbers down during the conversation.",
+   "end": 380.18
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 381.68,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I'll always ask for numbers and dates to be repeated.",
+   "answer_start": 391.96,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag ska alltid be om upprepning av siffror och datum.",
+   "end": 398.01
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 399.51,
+   "orig_lang": "sv",
+   "orig_text": "Det är professionellt att kontrollera. Bättre fråga en gång extra än missförstå beslut.",
+   "answer_start": 414.46,
+   "answer_lang": "en",
+   "answer_text": "Checking is professional. Asking once more is better than misunderstanding a decision.",
+   "end": 421.08
+  }
+ ],
+ "duration": 423.35
+}

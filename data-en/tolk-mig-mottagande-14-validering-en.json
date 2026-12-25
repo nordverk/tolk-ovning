@@ -1,0 +1,282 @@
+{
+ "title": "学历与职业技能验证 (Validering av utbildning och yrkeskunskaper)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har en universitetsexamen i ekonomi från hemlandet. Vi ska ansöka om bedömning hos Universitets- och högskolerådet, UHR.",
+   "en": "You have a university degree in economics from your home country. We'll apply to the Swedish Council for Higher Education, UHR, for assessment."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad innebär bedömningen? Får jag en svensk examen?",
+   "en": "What does assessment mean? Do I receive a Swedish degree?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "UHR jämför din utbildning med svensk utbildning och utfärdar ett utlåtande som du visar arbetsgivare.",
+   "en": "UHR compares your education with Swedish education and issues a statement you can show employers."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vilka handlingar behöver jag skicka in?",
+   "en": "What documents must be submitted?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Examensbevis och betygsutdrag på originalspråk och översatta till svenska eller engelska av auktoriserad översättare.",
+   "en": "Original degree certificates and transcripts, with translations into Swedish or English by an authorised translator."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mina original förstördes när vi flydde. Finns det någon annan väg?",
+   "en": "The originals were destroyed during flight. Is there another route?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "UHR kan göra en beskrivning av utbildningen utifrån intervju och andra bevis om handlingar saknas av godtagbara skäl.",
+   "en": "If documents are missing for acceptable reasons, UHR can describe the education based on interviews and other evidence."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har också arbetat som bokförare i fem år. Kan yrkeskunskaper valideras?",
+   "en": "I also worked five years as an accounting clerk. Can vocational skills be validated?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, validering av yrkeskunskaper sker genom Arbetsförmedlingen och branschorganisationer, ofta med praktiska prov.",
+   "en": "Yes, vocational skills validation is done through the employment service and industry organisations, often with practical tests."
+  },
+  {
+   "speaker": "client",
+   "sv": "Behöver jag komplettera med svenska kurser för att arbeta som ekonom här?",
+   "en": "Do I need supplementary Swedish courses to work as an economist here?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ofta behövs kurser i svensk redovisning och skatterätt samt goda kunskaper i svenska. Komvux och yrkeshögskolan har utbildningar.",
+   "en": "Usually Swedish accounting and tax law courses and good Swedish are needed. Adult education and higher vocational education offer courses."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång tid tar UHR:s bedömning och kostar den något?",
+   "en": "How long does UHR assessment take, and does it cost anything?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bedömningen är avgiftsfri och tar ofta några månader. Under tiden fortsätter du SFI och praktik.",
+   "en": "Assessment is free and usually takes a few months. In the meantime continue SFI and placements."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag skickar in ansökan digitalt i dag med de kopior jag har kvar.",
+   "en": "I'll submit the application online today with the remaining copies."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Under tiden kan du också gå en kort kurs i svensk bokföring för att stärka din ansökan.",
+   "en": "In the meantime you can also take a short Swedish bookkeeping course to strengthen your application."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det gör jag gärna. Jag anmäler mig till kursen och fortsätter öva svenska varje dag.",
+   "en": "I'd like that. I'll enrol in the course and keep practising Swedish every day."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har en universitetsexamen i ekonomi från hemlandet. Vi ska ansöka om bedömning hos Universitets- och högskolerådet, UHR.",
+   "answer_start": 20.17,
+   "answer_lang": "en",
+   "answer_text": "You have a university degree in economics from your home country. We'll apply to the Swedish Council for Higher Education, UHR, for assessment.",
+   "end": 30.64
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 32.14,
+   "orig_lang": "en",
+   "orig_text": "What does assessment mean? Do I receive a Swedish degree?",
+   "answer_start": 42.09,
+   "answer_lang": "sv",
+   "answer_text": "Vad innebär bedömningen? Får jag en svensk examen?",
+   "end": 48.12
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 49.62,
+   "orig_lang": "sv",
+   "orig_text": "UHR jämför din utbildning med svensk utbildning och utfärdar ett utlåtande som du visar arbetsgivare.",
+   "answer_start": 62.73,
+   "answer_lang": "en",
+   "answer_text": "UHR compares your education with Swedish education and issues a statement you can show employers.",
+   "end": 69.33
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 70.83,
+   "orig_lang": "en",
+   "orig_text": "What documents must be submitted?",
+   "answer_start": 77.02,
+   "answer_lang": "sv",
+   "answer_text": "Vilka handlingar behöver jag skicka in?",
+   "end": 80.4
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 81.9,
+   "orig_lang": "sv",
+   "orig_text": "Examensbevis och betygsutdrag på originalspråk och översatta till svenska eller engelska av auktoriserad översättare.",
+   "answer_start": 98.21,
+   "answer_lang": "en",
+   "answer_text": "Original degree certificates and transcripts, with translations into Swedish or English by an authorised translator.",
+   "end": 106.04
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 107.54,
+   "orig_lang": "en",
+   "orig_text": "The originals were destroyed during flight. Is there another route?",
+   "answer_start": 117.91,
+   "answer_lang": "sv",
+   "answer_text": "Mina original förstördes när vi flydde. Finns det någon annan väg?",
+   "end": 124.76
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 126.26,
+   "orig_lang": "sv",
+   "orig_text": "UHR kan göra en beskrivning av utbildningen utifrån intervju och andra bevis om handlingar saknas av godtagbara skäl.",
+   "answer_start": 141.75,
+   "answer_lang": "en",
+   "answer_text": "If documents are missing for acceptable reasons, UHR can describe the education based on interviews and other evidence.",
+   "end": 149.94
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 151.44,
+   "orig_lang": "en",
+   "orig_text": "I also worked five years as an accounting clerk. Can vocational skills be validated?",
+   "answer_start": 164.71,
+   "answer_lang": "sv",
+   "answer_text": "Jag har också arbetat som bokförare i fem år. Kan yrkeskunskaper valideras?",
+   "end": 172.88
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 174.38,
+   "orig_lang": "sv",
+   "orig_text": "Ja, validering av yrkeskunskaper sker genom Arbetsförmedlingen och branschorganisationer, ofta med praktiska prov.",
+   "answer_start": 190.92,
+   "answer_lang": "en",
+   "answer_text": "Yes, vocational skills validation is done through the employment service and industry organisations, often with practical tests.",
+   "end": 199.9
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 201.4,
+   "orig_lang": "en",
+   "orig_text": "Do I need supplementary Swedish courses to work as an economist here?",
+   "answer_start": 210.6,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag komplettera med svenska kurser för att arbeta som ekonom här?",
+   "end": 216.08
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 217.58,
+   "orig_lang": "sv",
+   "orig_text": "Ofta behövs kurser i svensk redovisning och skatterätt samt goda kunskaper i svenska. Komvux och yrkeshögskolan har utbildningar.",
+   "answer_start": 237.85,
+   "answer_lang": "en",
+   "answer_text": "Usually Swedish accounting and tax law courses and good Swedish are needed. Adult education and higher vocational education offer courses.",
+   "end": 247.98
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 249.48,
+   "orig_lang": "en",
+   "orig_text": "How long does UHR assessment take, and does it cost anything?",
+   "answer_start": 258.31,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid tar UHR:s bedömning och kostar den något?",
+   "end": 263.19
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 264.69,
+   "orig_lang": "sv",
+   "orig_text": "Bedömningen är avgiftsfri och tar ofta några månader. Under tiden fortsätter du SFI och praktik.",
+   "answer_start": 281.21,
+   "answer_lang": "en",
+   "answer_text": "Assessment is free and usually takes a few months. In the meantime continue SFI and placements.",
+   "end": 288.97
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 290.47,
+   "orig_lang": "en",
+   "orig_text": "I'll submit the application online today with the remaining copies.",
+   "answer_start": 299.3,
+   "answer_lang": "sv",
+   "answer_text": "Jag skickar in ansökan digitalt i dag med de kopior jag har kvar.",
+   "end": 304.61
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 306.11,
+   "orig_lang": "sv",
+   "orig_text": "Under tiden kan du också gå en kort kurs i svensk bokföring för att stärka din ansökan.",
+   "answer_start": 317.96,
+   "answer_lang": "en",
+   "answer_text": "In the meantime you can also take a short Swedish bookkeeping course to strengthen your application.",
+   "end": 324.25
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 325.75,
+   "orig_lang": "en",
+   "orig_text": "I'd like that. I'll enrol in the course and keep practising Swedish every day.",
+   "answer_start": 337.25,
+   "answer_lang": "sv",
+   "answer_text": "Det gör jag gärna. Jag anmäler mig till kursen och fortsätter öva svenska varje dag.",
+   "end": 344.65
+  }
+ ],
+ "duration": 346.86
+}

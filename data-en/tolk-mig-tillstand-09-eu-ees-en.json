@@ -1,0 +1,299 @@
+{
+ "title": "欧盟/欧洲经济区居留权 (Uppehållsrätt för EU/EES-medborgare)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du är medborgare i ett EU-land och har flyttat till Sverige för att arbeta. Då har du uppehållsrätt här.",
+   "en": "You're an EU citizen moving to Sweden for work. You have right of residence here."
+  },
+  {
+   "speaker": "client",
+   "sv": "Behöver jag ansöka om uppehållstillstånd hos Migrationsverket?",
+   "en": "Do I need to apply to the Migration Agency for a residence permit?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, EU-medborgare behöver inte tillstånd. Du folkbokför dig hos Skatteverket om du ska bo här minst ett år.",
+   "en": "No, EU citizens don't need permits. If residing at least a year, register in the population register at the Tax Agency."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min fru är inte EU-medborgare. Kan hon bo med mig i Sverige?",
+   "en": "My wife isn't an EU citizen. Can she live with me in Sweden?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, som familjemedlem till en EU-medborgare med uppehållsrätt kan hon ansöka om uppehållskort hos Migrationsverket.",
+   "en": "Yes, as a family member of an EU citizen with right of residence, she can apply to the Migration Agency for a residence card."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad krävs för att jag ska ha uppehållsrätt? Räcker det att jag söker jobb?",
+   "en": "What do I need for right of residence? Is looking for work enough?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du ska vara arbetstagare, egen företagare, student med försörjning eller ha tillräckliga tillgångar och heltäckande sjukförsäkring.",
+   "en": "You should be an employee, self-employed, a student with living costs, or have sufficient assets and comprehensive health insurance."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har fått fast anställning som sjuksköterska. Hur länge gäller min rätt?",
+   "en": "I've received a permanent nursing position. How long is my right valid?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Uppehållsrätten gäller så länge villkoren är uppfyllda. Efter fem års laglig vistelse får du permanent uppehållsrätt.",
+   "en": "Right of residence is valid as long as conditions are met. After five years' legal residence you gain permanent right of residence."
+  },
+  {
+   "speaker": "client",
+   "sv": "Behöver jag något bevis på permanent uppehållsrätt?",
+   "en": "Do I need proof of permanent right of residence?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan ansöka om intyg hos Migrationsverket. Det underlättar vid kontakter med myndigheter och banker.",
+   "en": "You can apply to the Migration Agency for proof. It makes dealings with authorities and banks easier."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag blir arbetslös, förlorar jag rätten att bo här?",
+   "en": "If I become unemployed, will I lose right of residence?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Inte omedelbart. Om du arbetat och anmäler dig som arbetssökande behåller du status som arbetstagare en tid.",
+   "en": "Not immediately. If you've worked and register as a jobseeker, you retain employee status for a period."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag bli svensk medborgare senare som EU-medborgare?",
+   "en": "As an EU citizen, can I later become a Swedish citizen?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, efter fem års hemvist kan du ansöka om medborgarskap. EU-medborgare behöver inte permanent uppehållstillstånd, permanent uppehållsrätt räcker.",
+   "en": "Yes, after five years' residence you can apply for citizenship. EU citizens don't need permanent residence permits, permanent right of residence suffices."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag folkbokför mig hos Skatteverket i morgon och min fru ansöker om uppehållskort.",
+   "en": "Tomorrow I'll register in the population register at the Tax Agency, and my wife will apply for a residence card."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ta med pass, anställningsbevis och vigselbevis. Handläggningen av uppehållskort kan ta några månader.",
+   "en": "Bring passports, employment certificates and marriage certificate. Residence card processing can take a few months."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du är medborgare i ett EU-land och har flyttat till Sverige för att arbeta. Då har du uppehållsrätt här.",
+   "answer_start": 15.21,
+   "answer_lang": "en",
+   "answer_text": "You're an EU citizen moving to Sweden for work. You have right of residence here.",
+   "end": 21.62
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 23.12,
+   "orig_lang": "en",
+   "orig_text": "Do I need to apply to the Migration Agency for a residence permit?",
+   "answer_start": 31.95,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag ansöka om uppehållstillstånd hos Migrationsverket?",
+   "end": 37.19
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 38.69,
+   "orig_lang": "sv",
+   "orig_text": "Nej, EU-medborgare behöver inte tillstånd. Du folkbokför dig hos Skatteverket om du ska bo här minst ett år.",
+   "answer_start": 57.09,
+   "answer_lang": "en",
+   "answer_text": "No, EU citizens don't need permits. If residing at least a year, register in the population register at the Tax Agency.",
+   "end": 66.71
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 68.21,
+   "orig_lang": "en",
+   "orig_text": "My wife isn't an EU citizen. Can she live with me in Sweden?",
+   "answer_start": 78.77,
+   "answer_lang": "sv",
+   "answer_text": "Min fru är inte EU-medborgare. Kan hon bo med mig i Sverige?",
+   "end": 85.3
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 86.8,
+   "orig_lang": "sv",
+   "orig_text": "Ja, som familjemedlem till en EU-medborgare med uppehållsrätt kan hon ansöka om uppehållskort hos Migrationsverket.",
+   "answer_start": 102.68,
+   "answer_lang": "en",
+   "answer_text": "Yes, as a family member of an EU citizen with right of residence, she can apply to the Migration Agency for a residence card.",
+   "end": 110.99
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 112.49,
+   "orig_lang": "en",
+   "orig_text": "What do I need for right of residence? Is looking for work enough?",
+   "answer_start": 122.96,
+   "answer_lang": "sv",
+   "answer_text": "Vad krävs för att jag ska ha uppehållsrätt? Räcker det att jag söker jobb?",
+   "end": 129.54
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 131.04,
+   "orig_lang": "sv",
+   "orig_text": "Du ska vara arbetstagare, egen företagare, student med försörjning eller ha tillräckliga tillgångar och heltäckande sjukförsäkring.",
+   "answer_start": 148.04,
+   "answer_lang": "en",
+   "answer_text": "You should be an employee, self-employed, a student with living costs, or have sufficient assets and comprehensive health insurance.",
+   "end": 156.97
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 158.47,
+   "orig_lang": "en",
+   "orig_text": "I've received a permanent nursing position. How long is my right valid?",
+   "answer_start": 169.5,
+   "answer_lang": "sv",
+   "answer_text": "Jag har fått fast anställning som sjuksköterska. Hur länge gäller min rätt?",
+   "end": 176.64
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 178.14,
+   "orig_lang": "sv",
+   "orig_text": "Uppehållsrätten gäller så länge villkoren är uppfyllda. Efter fem års laglig vistelse får du permanent uppehållsrätt.",
+   "answer_start": 195.92,
+   "answer_lang": "en",
+   "answer_text": "Right of residence is valid as long as conditions are met. After five years' legal residence you gain permanent right of residence.",
+   "end": 204.9
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 206.4,
+   "orig_lang": "en",
+   "orig_text": "Do I need proof of permanent right of residence?",
+   "answer_start": 213.54,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag något bevis på permanent uppehållsrätt?",
+   "end": 218.07
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 219.57,
+   "orig_lang": "sv",
+   "orig_text": "Du kan ansöka om intyg hos Migrationsverket. Det underlättar vid kontakter med myndigheter och banker.",
+   "answer_start": 236.8,
+   "answer_lang": "en",
+   "answer_text": "You can apply to the Migration Agency for proof. It makes dealings with authorities and banks easier.",
+   "end": 244.31
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 245.81,
+   "orig_lang": "en",
+   "orig_text": "If I become unemployed, will I lose right of residence?",
+   "answer_start": 253.75,
+   "answer_lang": "sv",
+   "answer_text": "Om jag blir arbetslös, förlorar jag rätten att bo här?",
+   "end": 258.48
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 259.98,
+   "orig_lang": "sv",
+   "orig_text": "Inte omedelbart. Om du arbetat och anmäler dig som arbetssökande behåller du status som arbetstagare en tid.",
+   "answer_start": 277.97,
+   "answer_lang": "en",
+   "answer_text": "Not immediately. If you've worked and register as a jobseeker, you retain employee status for a period.",
+   "end": 285.82
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 287.32,
+   "orig_lang": "en",
+   "orig_text": "As an EU citizen, can I later become a Swedish citizen?",
+   "answer_start": 295.87,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag bli svensk medborgare senare som EU-medborgare?",
+   "end": 300.92
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 302.42,
+   "orig_lang": "sv",
+   "orig_text": "Ja, efter fem års hemvist kan du ansöka om medborgarskap. EU-medborgare behöver inte permanent uppehållstillstånd, permanent uppehållsrätt räcker.",
+   "answer_start": 325.02,
+   "answer_lang": "en",
+   "answer_text": "Yes, after five years' residence you can apply for citizenship. EU citizens don't need permanent residence permits, permanent right of residence suffices.",
+   "end": 335.94
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 337.44,
+   "orig_lang": "en",
+   "orig_text": "Tomorrow I'll register in the population register at the Tax Agency, and my wife will apply for a residence card.",
+   "answer_start": 351.28,
+   "answer_lang": "sv",
+   "answer_text": "Jag folkbokför mig hos Skatteverket i morgon och min fru ansöker om uppehållskort.",
+   "end": 357.47
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 358.97,
+   "orig_lang": "sv",
+   "orig_text": "Ta med pass, anställningsbevis och vigselbevis. Handläggningen av uppehållskort kan ta några månader.",
+   "answer_start": 376.22,
+   "answer_lang": "en",
+   "answer_text": "Bring passports, employment certificates and marriage certificate. Residence card processing can take a few months.",
+   "end": 384.83
+  }
+ ],
+ "duration": 387.09
+}

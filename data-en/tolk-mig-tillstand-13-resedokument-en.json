@@ -1,0 +1,299 @@
+{
+ "title": "难民旅行证件 (Resedokument för flyktingar)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har flyktingstatus och ansöker om resedokument. Det utfärdas enligt 1951 års Genèvekonvention.",
+   "en": "You have refugee status and apply for a travel document. It's issued under the 1951 Geneva Convention."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag resa till andra länder med resedokumentet som med ett pass?",
+   "en": "Can I use the travel document like a passport to go to other countries?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Många länder accepterar det, men vissa kräver visum. Kontrollera alltid destinationslandets regler före resan.",
+   "en": "Many countries accept it, but some require visas. Always check destination country rules before travelling."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag resa till mitt hemland med resedokumentet?",
+   "en": "Can I return to my home country with the travel document?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, resedokumentet gäller inte för resa till hemlandet. En sådan resa kan leda till att flyktingstatusen omprövas.",
+   "en": "No, travel documents aren't valid for returning to your home country. Such travel may lead to refugee status being re-examined."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur länge gäller resedokumentet?",
+   "en": "How long is the travel document valid?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det gäller normalt i fem år, eller så länge uppehållstillståndet gäller om det är kortare.",
+   "en": "Usually five years, or the residence permit period if shorter."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad behöver jag lämna in vid ansökan?",
+   "en": "What must be submitted when applying?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ansökningsblankett, foto, ditt UT-kort och avgiften på sjuhundrafemtio kronor. Du lämnar fingeravtryck hos Migrationsverket.",
+   "en": "Application form, photo, UT card and a fee of seven hundred and fifty kronor. You leave fingerprints at the Migration Agency."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har kvar mitt gamla pass från hemlandet. Ska jag lämna in det?",
+   "en": "I still have my old home country passport. Must I submit it?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, passet omhändertas när resedokument utfärdas, eftersom du inte ska använda hemlandets pass som flykting.",
+   "en": "Yes, when a travel document is issued the passport is retained, because as a refugee you shouldn't use your home country passport."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min dotter är också flykting. Får hon eget resedokument?",
+   "en": "My daughter is also a refugee. Does she get her own travel document?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, varje person får eget dokument, även barn. Båda vårdnadshavarna ska samtycka för minderåriga.",
+   "en": "Yes, everyone has their own document, including children. Minors need both custodians' consent."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad gör jag om resedokumentet försvinner utomlands?",
+   "en": "What if the travel document is lost abroad?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Anmäl förlusten till polisen och kontakta närmaste svenska ambassad. Du kan få ett provisoriskt pass för hemresan.",
+   "en": "Report the loss to police and contact the nearest Swedish embassy. You can receive a temporary passport to return."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag vill besöka min syster i Kanada nästa år, så jag ansöker nu.",
+   "en": "Thank you. I want to visit my sister in Canada next year, so I'm applying now."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kontrollera Kanadas visumkrav för resedokument i god tid. Handläggningen här tar några veckor.",
+   "en": "Check Canada's visa requirements for travel documents in advance. Processing here takes a few weeks."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har flyktingstatus och ansöker om resedokument. Det utfärdas enligt 1951 års Genèvekonvention.",
+   "answer_start": 19.09,
+   "answer_lang": "en",
+   "answer_text": "You have refugee status and apply for a travel document. It's issued under the 1951 Geneva Convention.",
+   "end": 27.71
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 29.21,
+   "orig_lang": "en",
+   "orig_text": "Can I use the travel document like a passport to go to other countries?",
+   "answer_start": 38.46,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag resa till andra länder med resedokumentet som med ett pass?",
+   "end": 43.43
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 44.93,
+   "orig_lang": "sv",
+   "orig_text": "Många länder accepterar det, men vissa kräver visum. Kontrollera alltid destinationslandets regler före resan.",
+   "answer_start": 63.29,
+   "answer_lang": "en",
+   "answer_text": "Many countries accept it, but some require visas. Always check destination country rules before travelling.",
+   "end": 71.6
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 73.1,
+   "orig_lang": "en",
+   "orig_text": "Can I return to my home country with the travel document?",
+   "answer_start": 81.04,
+   "answer_lang": "sv",
+   "answer_text": "Får jag resa till mitt hemland med resedokumentet?",
+   "end": 85.44
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 86.94,
+   "orig_lang": "sv",
+   "orig_text": "Nej, resedokumentet gäller inte för resa till hemlandet. En sådan resa kan leda till att flyktingstatusen omprövas.",
+   "answer_start": 106.37,
+   "answer_lang": "en",
+   "answer_text": "No, travel documents aren't valid for returning to your home country. Such travel may lead to refugee status being re-examined.",
+   "end": 116.01
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 117.51,
+   "orig_lang": "en",
+   "orig_text": "How long is the travel document valid?",
+   "answer_start": 123.94,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge gäller resedokumentet?",
+   "end": 127.64
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 129.14,
+   "orig_lang": "sv",
+   "orig_text": "Det gäller normalt i fem år, eller så länge uppehållstillståndet gäller om det är kortare.",
+   "answer_start": 141.41,
+   "answer_lang": "en",
+   "answer_text": "Usually five years, or the residence permit period if shorter.",
+   "end": 146.12
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 147.62,
+   "orig_lang": "en",
+   "orig_text": "What must be submitted when applying?",
+   "answer_start": 153.83,
+   "answer_lang": "sv",
+   "answer_text": "Vad behöver jag lämna in vid ansökan?",
+   "end": 157.44
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 158.94,
+   "orig_lang": "sv",
+   "orig_text": "Ansökningsblankett, foto, ditt UT-kort och avgiften på sjuhundrafemtio kronor. Du lämnar fingeravtryck hos Migrationsverket.",
+   "answer_start": 179.72,
+   "answer_lang": "en",
+   "answer_text": "Application form, photo, UT card and a fee of seven hundred and fifty kronor. You leave fingerprints at the Migration Agency.",
+   "end": 189.58
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 191.08,
+   "orig_lang": "en",
+   "orig_text": "I still have my old home country passport. Must I submit it?",
+   "answer_start": 201.5,
+   "answer_lang": "sv",
+   "answer_text": "Jag har kvar mitt gamla pass från hemlandet. Ska jag lämna in det?",
+   "end": 208.01
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 209.51,
+   "orig_lang": "sv",
+   "orig_text": "Ja, passet omhändertas när resedokument utfärdas, eftersom du inte ska använda hemlandets pass som flykting.",
+   "answer_start": 225.29,
+   "answer_lang": "en",
+   "answer_text": "Yes, when a travel document is issued the passport is retained, because as a refugee you shouldn't use your home country passport.",
+   "end": 233.67
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 235.17,
+   "orig_lang": "en",
+   "orig_text": "My daughter is also a refugee. Does she get her own travel document?",
+   "answer_start": 246.81,
+   "answer_lang": "sv",
+   "answer_text": "Min dotter är också flykting. Får hon eget resedokument?",
+   "end": 253.18
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 254.68,
+   "orig_lang": "sv",
+   "orig_text": "Ja, varje person får eget dokument, även barn. Båda vårdnadshavarna ska samtycka för minderåriga.",
+   "answer_start": 272.09,
+   "answer_lang": "en",
+   "answer_text": "Yes, everyone has their own document, including children. Minors need both custodians' consent.",
+   "end": 279.96
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 281.46,
+   "orig_lang": "en",
+   "orig_text": "What if the travel document is lost abroad?",
+   "answer_start": 288.18,
+   "answer_lang": "sv",
+   "answer_text": "Vad gör jag om resedokumentet försvinner utomlands?",
+   "end": 292.91
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 294.41,
+   "orig_lang": "sv",
+   "orig_text": "Anmäl förlusten till polisen och kontakta närmaste svenska ambassad. Du kan få ett provisoriskt pass för hemresan.",
+   "answer_start": 312.21,
+   "answer_lang": "en",
+   "answer_text": "Report the loss to police and contact the nearest Swedish embassy. You can receive a temporary passport to return.",
+   "end": 320.18
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 321.68,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I want to visit my sister in Canada next year, so I'm applying now.",
+   "answer_start": 333.83,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag vill besöka min syster i Kanada nästa år, så jag ansöker nu.",
+   "end": 340.41
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 341.91,
+   "orig_lang": "sv",
+   "orig_text": "Kontrollera Kanadas visumkrav för resedokument i god tid. Handläggningen här tar några veckor.",
+   "answer_start": 358.16,
+   "answer_lang": "en",
+   "answer_text": "Check Canada's visa requirements for travel documents in advance. Processing here takes a few weeks.",
+   "end": 365.99
+  }
+ ],
+ "duration": 368.27
+}

@@ -1,0 +1,299 @@
+{
+ "title": "瑞典公民身份申请 (Ansökan om svenskt medborgarskap)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du ansöker om svenskt medborgarskap. Vi går igenom kraven för naturalisation.",
+   "en": "You're applying for Swedish citizenship. We'll go through naturalisation requirements."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har bott i Sverige i sex år och har permanent uppehållstillstånd sedan två år. Räcker det?",
+   "en": "I've lived in Sweden six years, with permanent residence for two years. Is that enough?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Huvudregeln är fem års hemvist i Sverige, permanent uppehållstillstånd och styrkt identitet.",
+   "en": "The main rule is five years' residence in Sweden, a permanent residence permit and confirmed identity."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min identitet är styrkt med pass från hemlandet. Behöver jag lämna in passet?",
+   "en": "My identity was confirmed with my home country passport. Must I submit the passport?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du ska visa passet i original och bifoga kopior av alla sidor med stämplar. Identiteten måste vara klarlagd.",
+   "en": "You must show the original passport and attach copies of all stamped pages. Identity must be clear."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad menas med hederligt levnadssätt? Jag har skulder hos Kronofogden från en gammal telefonräkning.",
+   "en": "What does good conduct mean? I have a debt with the Enforcement Authority for an old phone bill."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Skulder och brott kan leda till väntetid. Enstaka mindre skulder som du betalar av behöver inte hindra, men vi gör en helhetsbedömning.",
+   "en": "Debts and crime can lead to waiting periods. Individual small debts you're repaying don't necessarily block it, but we make an overall assessment."
+  },
+  {
+   "speaker": "client",
+   "sv": "Måste jag säga upp mitt gamla medborgarskap om jag blir svensk?",
+   "en": "If I become a Swedish citizen, must I give up my original nationality?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Sverige tillåter dubbelt medborgarskap. Om ditt hemland tillåter det kan du behålla båda.",
+   "en": "Sweden allows dual citizenship. If your home country allows it, you can keep both."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång tid tar handläggningen och vad kostar ansökan?",
+   "en": "How long does processing take, and what is the application fee?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ansökningsavgiften är ettusenfemhundra kronor för vuxna. Handläggningstiden kan vara ett till två år.",
+   "en": "The adult application fee is one thousand five hundred kronor. Processing can take one to two years."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag svenskt pass direkt när medborgarskapet beviljas?",
+   "en": "After citizenship is approved, do I get a Swedish passport directly?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du ansöker om pass hos polisen efter beslutet. Du får också rösträtt och kan delta i medborgarskapsceremonin i kommunen.",
+   "en": "After the decision you apply to the police for a passport. You also gain voting rights and can attend the municipal citizenship ceremony."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan mina barn bli svenska samtidigt som jag?",
+   "en": "Can my children become Swedish citizens at the same time as me?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Barn under arton år kan ingå i din ansökan om de bor hos dig och har permanent tillstånd.",
+   "en": "Children under eighteen who live with you and have permanent permits can be included in your application."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har betalat av skulden nu och bifogar kvitto. Jag hoppas få bli svensk medborgare.",
+   "en": "I've paid off the debt and attached receipts. I hope to become a Swedish citizen."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra, det stärker ansökan. Meddela oss om du reser utomlands länge eller om familjeförhållandena ändras under handläggningen.",
+   "en": "Good, that strengthens the application. During processing, notify us if you go abroad for long periods or family circumstances change."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du ansöker om svenskt medborgarskap. Vi går igenom kraven för naturalisation.",
+   "answer_start": 14.79,
+   "answer_lang": "en",
+   "answer_text": "You're applying for Swedish citizenship. We'll go through naturalisation requirements.",
+   "end": 21.44
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 22.94,
+   "orig_lang": "en",
+   "orig_text": "I've lived in Sweden six years, with permanent residence for two years. Is that enough?",
+   "answer_start": 36.21,
+   "answer_lang": "sv",
+   "answer_text": "Jag har bott i Sverige i sex år och har permanent uppehållstillstånd sedan två år. Räcker det?",
+   "end": 44.21
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 45.71,
+   "orig_lang": "sv",
+   "orig_text": "Huvudregeln är fem års hemvist i Sverige, permanent uppehållstillstånd och styrkt identitet.",
+   "answer_start": 59.54,
+   "answer_lang": "en",
+   "answer_text": "The main rule is five years' residence in Sweden, a permanent residence permit and confirmed identity.",
+   "end": 66.33
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 67.83,
+   "orig_lang": "en",
+   "orig_text": "My identity was confirmed with my home country passport. Must I submit the passport?",
+   "answer_start": 81.06,
+   "answer_lang": "sv",
+   "answer_text": "Min identitet är styrkt med pass från hemlandet. Behöver jag lämna in passet?",
+   "end": 88.91
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 90.41,
+   "orig_lang": "sv",
+   "orig_text": "Du ska visa passet i original och bifoga kopior av alla sidor med stämplar. Identiteten måste vara klarlagd.",
+   "answer_start": 107.93,
+   "answer_lang": "en",
+   "answer_text": "You must show the original passport and attach copies of all stamped pages. Identity must be clear.",
+   "end": 115.71
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 117.21,
+   "orig_lang": "en",
+   "orig_text": "What does good conduct mean? I have a debt with the Enforcement Authority for an old phone bill.",
+   "answer_start": 130.16,
+   "answer_lang": "sv",
+   "answer_text": "Vad menas med hederligt levnadssätt? Jag har skulder hos Kronofogden från en gammal telefonräkning.",
+   "end": 138.62
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 140.12,
+   "orig_lang": "sv",
+   "orig_text": "Skulder och brott kan leda till väntetid. Enstaka mindre skulder som du betalar av behöver inte hindra, men vi gör en helhetsbedömning.",
+   "answer_start": 160.15,
+   "answer_lang": "en",
+   "answer_text": "Debts and crime can lead to waiting periods. Individual small debts you're repaying don't necessarily block it, but we make an overall assessment.",
+   "end": 170.13
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 171.63,
+   "orig_lang": "en",
+   "orig_text": "If I become a Swedish citizen, must I give up my original nationality?",
+   "answer_start": 181.39,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag säga upp mitt gamla medborgarskap om jag blir svensk?",
+   "end": 186.42
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 187.92,
+   "orig_lang": "sv",
+   "orig_text": "Sverige tillåter dubbelt medborgarskap. Om ditt hemland tillåter det kan du behålla båda.",
+   "answer_start": 203.19,
+   "answer_lang": "en",
+   "answer_text": "Sweden allows dual citizenship. If your home country allows it, you can keep both.",
+   "end": 210.17
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 211.67,
+   "orig_lang": "en",
+   "orig_text": "How long does processing take, and what is the application fee?",
+   "answer_start": 220.31,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid tar handläggningen och vad kostar ansökan?",
+   "end": 225.02
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 226.52,
+   "orig_lang": "sv",
+   "orig_text": "Ansökningsavgiften är ettusenfemhundra kronor för vuxna. Handläggningstiden kan vara ett till två år.",
+   "answer_start": 243.7,
+   "answer_lang": "en",
+   "answer_text": "The adult application fee is one thousand five hundred kronor. Processing can take one to two years.",
+   "end": 251.65
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 253.15,
+   "orig_lang": "en",
+   "orig_text": "After citizenship is approved, do I get a Swedish passport directly?",
+   "answer_start": 263.15,
+   "answer_lang": "sv",
+   "answer_text": "Får jag svenskt pass direkt när medborgarskapet beviljas?",
+   "end": 268.36
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 269.86,
+   "orig_lang": "sv",
+   "orig_text": "Du ansöker om pass hos polisen efter beslutet. Du får också rösträtt och kan delta i medborgarskapsceremonin i kommunen.",
+   "answer_start": 289.06,
+   "answer_lang": "en",
+   "answer_text": "After the decision you apply to the police for a passport. You also gain voting rights and can attend the municipal citizenship ceremony.",
+   "end": 298.26
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 299.76,
+   "orig_lang": "en",
+   "orig_text": "Can my children become Swedish citizens at the same time as me?",
+   "answer_start": 308.17,
+   "answer_lang": "sv",
+   "answer_text": "Kan mina barn bli svenska samtidigt som jag?",
+   "end": 312.02
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 313.52,
+   "orig_lang": "sv",
+   "orig_text": "Barn under arton år kan ingå i din ansökan om de bor hos dig och har permanent tillstånd.",
+   "answer_start": 326.58,
+   "answer_lang": "en",
+   "answer_text": "Children under eighteen who live with you and have permanent permits can be included in your application.",
+   "end": 332.94
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 334.44,
+   "orig_lang": "en",
+   "orig_text": "I've paid off the debt and attached receipts. I hope to become a Swedish citizen.",
+   "answer_start": 346.08,
+   "answer_lang": "sv",
+   "answer_text": "Jag har betalat av skulden nu och bifogar kvitto. Jag hoppas få bli svensk medborgare.",
+   "end": 354.29
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 355.79,
+   "orig_lang": "sv",
+   "orig_text": "Bra, det stärker ansökan. Meddela oss om du reser utomlands länge eller om familjeförhållandena ändras under handläggningen.",
+   "answer_start": 374.81,
+   "answer_lang": "en",
+   "answer_text": "Good, that strengthens the application. During processing, notify us if you go abroad for long periods or family circumstances change.",
+   "end": 384.81
+  }
+ ],
+ "duration": 387.07
+}

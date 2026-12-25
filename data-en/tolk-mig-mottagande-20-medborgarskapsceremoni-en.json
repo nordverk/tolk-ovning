@@ -1,0 +1,282 @@
+{
+ "title": "公民仪式 (Medborgarskapsceremoni)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Grattis till det svenska medborgarskapet! Kommunen bjuder in dig till medborgarskapsceremonin på nationaldagen.",
+   "en": "Congratulations on Swedish citizenship! The municipality invites you to a citizenship ceremony on National Day."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack! Jag har väntat i många år på den här dagen. Vad händer på ceremonin?",
+   "en": "Thank you! I've waited many years for this day. What happens at the ceremony?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kommunalrådet håller tal, ni får ett minnesbevis och vi sjunger nationalsången tillsammans. Anhöriga är välkomna.",
+   "en": "A municipal councillor gives a speech, you receive a commemorative certificate, and we sing the national anthem together. Relatives are welcome."
+  },
+  {
+   "speaker": "client",
+   "sv": "Är ceremonin obligatorisk för att medborgarskapet ska gälla?",
+   "en": "Is the ceremony necessary for citizenship to take effect?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, medborgarskapet gäller från Migrationsverkets beslut. Ceremonin är en högtidlig välkomst till det svenska samhället.",
+   "en": "No, citizenship takes effect from the Migration Agency's decision. The ceremony is a solemn welcome into Swedish society."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad kan jag göra nu som medborgare som jag inte kunde förut?",
+   "en": "As a citizen, what can I do now that I couldn't before?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du får rösta i riksdagsvalet, ansöka om svenskt pass och kan inte utvisas ur Sverige.",
+   "en": "You can vote in parliamentary elections, apply for a Swedish passport, and can't be deported from Sweden."
+  },
+  {
+   "speaker": "client",
+   "sv": "Behåller jag mitt gamla medborgarskap också?",
+   "en": "Do I also keep my original nationality?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Sverige tillåter dubbelt medborgarskap. Kontrollera ditt andra lands regler om du reser dit.",
+   "en": "Sweden allows dual citizenship. If travelling to the other country, check its rules."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mina barn blev också medborgare. Får de vara med på ceremonin?",
+   "en": "The children also became citizens. Can they attend the ceremony?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, hela familjen är inbjuden. Barnen får också minnesbevis och det serveras fika efteråt.",
+   "en": "Yes, the whole family is invited. Children also receive commemorative certificates, and refreshments are served afterwards."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill ansöka om pass direkt. Var gör jag det?",
+   "en": "I want to apply for a passport immediately. Where is that done?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hos polisen. Ta med Migrationsverkets beslut och legitimation, så utfärdas passet inom några veckor.",
+   "en": "At the police station. Bring the Migration Agency decision and ID documents, and the passport is issued within a few weeks."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det känns stort att äntligen vara svensk medborgare efter alla år av väntan och studier.",
+   "en": "After years of waiting and studying, finally becoming a Swedish citizen feels momentous."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi är glada att välkomna dig. Anmäl dig till ceremonin senast nästa vecka så vi vet hur många som kommer.",
+   "en": "We're pleased to welcome you. Register for the ceremony by next week so we know numbers."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag anmäler hela familjen i dag och ser fram emot nationaldagen.",
+   "en": "I'll register the whole family today and look forward to National Day."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Grattis till det svenska medborgarskapet! Kommunen bjuder in dig till medborgarskapsceremonin på nationaldagen.",
+   "answer_start": 16.94,
+   "answer_lang": "en",
+   "answer_text": "Congratulations on Swedish citizenship! The municipality invites you to a citizenship ceremony on National Day.",
+   "end": 25.77
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 27.27,
+   "orig_lang": "en",
+   "orig_text": "Thank you! I've waited many years for this day. What happens at the ceremony?",
+   "answer_start": 40.64,
+   "answer_lang": "sv",
+   "answer_text": "Tack! Jag har väntat i många år på den här dagen. Vad händer på ceremonin?",
+   "end": 48.85
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 50.35,
+   "orig_lang": "sv",
+   "orig_text": "Kommunalrådet håller tal, ni får ett minnesbevis och vi sjunger nationalsången tillsammans. Anhöriga är välkomna.",
+   "answer_start": 68.52,
+   "answer_lang": "en",
+   "answer_text": "A municipal councillor gives a speech, you receive a commemorative certificate, and we sing the national anthem together. Relatives are welcome.",
+   "end": 78.17
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 79.67,
+   "orig_lang": "en",
+   "orig_text": "Is the ceremony necessary for citizenship to take effect?",
+   "answer_start": 87.75,
+   "answer_lang": "sv",
+   "answer_text": "Är ceremonin obligatorisk för att medborgarskapet ska gälla?",
+   "end": 92.93
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 94.43,
+   "orig_lang": "sv",
+   "orig_text": "Nej, medborgarskapet gäller från Migrationsverkets beslut. Ceremonin är en högtidlig välkomst till det svenska samhället.",
+   "answer_start": 114.54,
+   "answer_lang": "en",
+   "answer_text": "No, citizenship takes effect from the Migration Agency's decision. The ceremony is a solemn welcome into Swedish society.",
+   "end": 124.09
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 125.59,
+   "orig_lang": "en",
+   "orig_text": "As a citizen, what can I do now that I couldn't before?",
+   "answer_start": 133.48,
+   "answer_lang": "sv",
+   "answer_text": "Vad kan jag göra nu som medborgare som jag inte kunde förut?",
+   "end": 138.12
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 139.62,
+   "orig_lang": "sv",
+   "orig_text": "Du får rösta i riksdagsvalet, ansöka om svenskt pass och kan inte utvisas ur Sverige.",
+   "answer_start": 152.87,
+   "answer_lang": "en",
+   "answer_text": "You can vote in parliamentary elections, apply for a Swedish passport, and can't be deported from Sweden.",
+   "end": 159.9
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 161.4,
+   "orig_lang": "en",
+   "orig_text": "Do I also keep my original nationality?",
+   "answer_start": 168.4,
+   "answer_lang": "sv",
+   "answer_text": "Behåller jag mitt gamla medborgarskap också?",
+   "end": 172.32
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 173.82,
+   "orig_lang": "sv",
+   "orig_text": "Sverige tillåter dubbelt medborgarskap. Kontrollera ditt andra lands regler om du reser dit.",
+   "answer_start": 189.22,
+   "answer_lang": "en",
+   "answer_text": "Sweden allows dual citizenship. If travelling to the other country, check its rules.",
+   "end": 196.04
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 197.54,
+   "orig_lang": "en",
+   "orig_text": "The children also became citizens. Can they attend the ceremony?",
+   "answer_start": 207.77,
+   "answer_lang": "sv",
+   "answer_text": "Mina barn blev också medborgare. Får de vara med på ceremonin?",
+   "end": 214.4
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 215.9,
+   "orig_lang": "sv",
+   "orig_text": "Ja, hela familjen är inbjuden. Barnen får också minnesbevis och det serveras fika efteråt.",
+   "answer_start": 232.34,
+   "answer_lang": "en",
+   "answer_text": "Yes, the whole family is invited. Children also receive commemorative certificates, and refreshments are served afterwards.",
+   "end": 241.55
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 243.05,
+   "orig_lang": "en",
+   "orig_text": "I want to apply for a passport immediately. Where is that done?",
+   "answer_start": 253.52,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill ansöka om pass direkt. Var gör jag det?",
+   "end": 259.14
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 260.64,
+   "orig_lang": "sv",
+   "orig_text": "Hos polisen. Ta med Migrationsverkets beslut och legitimation, så utfärdas passet inom några veckor.",
+   "answer_start": 277.97,
+   "answer_lang": "en",
+   "answer_text": "At the police station. Bring the Migration Agency decision and ID documents, and the passport is issued within a few weeks.",
+   "end": 287.3
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 288.8,
+   "orig_lang": "en",
+   "orig_text": "After years of waiting and studying, finally becoming a Swedish citizen feels momentous.",
+   "answer_start": 300.25,
+   "answer_lang": "sv",
+   "answer_text": "Det känns stort att äntligen vara svensk medborgare efter alla år av väntan och studier.",
+   "end": 306.9
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 308.4,
+   "orig_lang": "sv",
+   "orig_text": "Vi är glada att välkomna dig. Anmäl dig till ceremonin senast nästa vecka så vi vet hur många som kommer.",
+   "answer_start": 324.84,
+   "answer_lang": "en",
+   "answer_text": "We're pleased to welcome you. Register for the ceremony by next week so we know numbers.",
+   "end": 331.66
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 333.16,
+   "orig_lang": "en",
+   "orig_text": "I'll register the whole family today and look forward to National Day.",
+   "answer_start": 342.13,
+   "answer_lang": "sv",
+   "answer_text": "Jag anmäler hela familjen i dag och ser fram emot nationaldagen.",
+   "end": 347.63
+  }
+ ],
+ "duration": 349.88
+}

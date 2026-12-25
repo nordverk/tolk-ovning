@@ -1,0 +1,282 @@
+{
+ "title": "活动补偿 aktivitetsersättning (Aktivitetsersättning)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du ansöker om aktivitetsersättning. Den gäller 19 till 29 år vid nedsatt arbetsförmåga på grund av sjukdom eller funktionsnedsättning.",
+   "en": "You've applied for activity compensation. It applies to people aged 19 to 29 whose work capacity is reduced due to illness or disability."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är 24 år, har autism och ångest. Jag har aldrig klarat ett heltidsarbete.",
+   "en": "I'm 24, with autism and anxiety. I've never managed full-time work."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ersättning kan ges vid förlängd skolgång eller nedsatt arbetsförmåga. Läkarutlåtande beskriver funktionsnedsättningen.",
+   "en": "Compensation can be granted for extended schooling or reduced work capacity. The doctor's statement describes the functional impairment."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill studera på folkhögskola på deltid. Får jag behålla ersättningen?",
+   "en": "I'd like to study part-time at a folk high school. Can I keep the compensation?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Aktiviteter ska uppmuntras. Du kan få aktivitetsersättning under studier som är rehabiliterande, efter prövning.",
+   "en": "Activities should be encouraged. After assessment, activity compensation can be received during rehabilitative studies."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur mycket får jag? Jag bor hemma hos föräldrarna och har ingen inkomst.",
+   "en": "How much can I get? I live with my parents and have no income."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Beloppet beror på tidigare inkomst eller garantiersättning. Bostadstillägg kan sökas om du flyttar hemifrån.",
+   "en": "The amount depends on previous income or guarantee compensation. If you move out, you can apply for housing supplement."
+  },
+  {
+   "speaker": "client",
+   "sv": "Måste jag söka jobb hos Arbetsförmedlingen samtidigt? Det stressar mig.",
+   "en": "Do I have to look for work through the employment service at the same time? That makes me anxious."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Planen görs med Försäkringskassan: aktiviteter, praktik eller studier utifrån din förmåga, utan krav du inte klarar.",
+   "en": "We'll make a plan with the Social Insurance Agency: activities, placement or studies according to ability, without demands you can't meet."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill prova praktik på bibliotek tio timmar i veckan. Lugnt och strukturerat.",
+   "en": "I'd like to try a library placement ten hours a week. Quiet and structured."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det låter lämpligt. Arbetsförmedlingen kan ordna praktik med handledare och anpassningar.",
+   "en": "That sounds suitable. The employment service can arrange a placement with a supervisor and adaptations."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer när jag fyller 30 år? Försvinner ersättningen då?",
+   "en": "What happens when I turn 30? Does the compensation disappear?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då prövas sjukersättning om arbetsförmågan är stadigvarande nedsatt, annars stöd för arbete.",
+   "en": "Then sickness compensation is examined if work capacity is reduced long-term, otherwise work support."
+  },
+  {
+   "speaker": "client",
+   "sv": "Föräldrarna oroar sig för min framtid och ekonomi när de blir gamla.",
+   "en": "My parents worry about my future and finances when they're old."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi kopplar in LSS-handläggare för daglig verksamhet och boende på sikt, samt god man om du vill.",
+   "en": "We'll contact an LSS assessor about long-term daily activities and housing, and a guardian if you'd like."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag vill ha en meningsfull vardag i min takt.",
+   "en": "Thank you. I want a meaningful everyday life at my own pace."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du ansöker om aktivitetsersättning. Den gäller 19 till 29 år vid nedsatt arbetsförmåga på grund av sjukdom eller funktionsnedsättning.",
+   "answer_start": 21.2,
+   "answer_lang": "en",
+   "answer_text": "You've applied for activity compensation. It applies to people aged 19 to 29 whose work capacity is reduced due to illness or disability.",
+   "end": 31.66
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 33.16,
+   "orig_lang": "en",
+   "orig_text": "I'm 24, with autism and anxiety. I've never managed full-time work.",
+   "answer_start": 45.45,
+   "answer_lang": "sv",
+   "answer_text": "Jag är 24 år, har autism och ångest. Jag har aldrig klarat ett heltidsarbete.",
+   "end": 54.09
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 55.59,
+   "orig_lang": "sv",
+   "orig_text": "Ersättning kan ges vid förlängd skolgång eller nedsatt arbetsförmåga. Läkarutlåtande beskriver funktionsnedsättningen.",
+   "answer_start": 73.96,
+   "answer_lang": "en",
+   "answer_text": "Compensation can be granted for extended schooling or reduced work capacity. The doctor's statement describes the functional impairment.",
+   "end": 83.53
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 85.03,
+   "orig_lang": "en",
+   "orig_text": "I'd like to study part-time at a folk high school. Can I keep the compensation?",
+   "answer_start": 96.71,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill studera på folkhögskola på deltid. Får jag behålla ersättningen?",
+   "end": 103.63
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 105.13,
+   "orig_lang": "sv",
+   "orig_text": "Aktiviteter ska uppmuntras. Du kan få aktivitetsersättning under studier som är rehabiliterande, efter prövning.",
+   "answer_start": 122.97,
+   "answer_lang": "en",
+   "answer_text": "Activities should be encouraged. After assessment, activity compensation can be received during rehabilitative studies.",
+   "end": 132.01
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 133.51,
+   "orig_lang": "en",
+   "orig_text": "How much can I get? I live with my parents and have no income.",
+   "answer_start": 144.16,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket får jag? Jag bor hemma hos föräldrarna och har ingen inkomst.",
+   "end": 150.96
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 152.46,
+   "orig_lang": "sv",
+   "orig_text": "Beloppet beror på tidigare inkomst eller garantiersättning. Bostadstillägg kan sökas om du flyttar hemifrån.",
+   "answer_start": 170.31,
+   "answer_lang": "en",
+   "answer_text": "The amount depends on previous income or guarantee compensation. If you move out, you can apply for housing supplement.",
+   "end": 178.95
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 180.45,
+   "orig_lang": "en",
+   "orig_text": "Do I have to look for work through the employment service at the same time? That makes me anxious.",
+   "answer_start": 193.44,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag söka jobb hos Arbetsförmedlingen samtidigt? Det stressar mig.",
+   "end": 200.49
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 201.99,
+   "orig_lang": "sv",
+   "orig_text": "Planen görs med Försäkringskassan: aktiviteter, praktik eller studier utifrån din förmåga, utan krav du inte klarar.",
+   "answer_start": 218.89,
+   "answer_lang": "en",
+   "answer_text": "We'll make a plan with the Social Insurance Agency: activities, placement or studies according to ability, without demands you can't meet.",
+   "end": 228.3
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 229.8,
+   "orig_lang": "en",
+   "orig_text": "I'd like to try a library placement ten hours a week. Quiet and structured.",
+   "answer_start": 241.62,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill prova praktik på bibliotek tio timmar i veckan. Lugnt och strukturerat.",
+   "end": 249.46
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 250.96,
+   "orig_lang": "sv",
+   "orig_text": "Det låter lämpligt. Arbetsförmedlingen kan ordna praktik med handledare och anpassningar.",
+   "answer_start": 265.99,
+   "answer_lang": "en",
+   "answer_text": "That sounds suitable. The employment service can arrange a placement with a supervisor and adaptations.",
+   "end": 273.72
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 275.22,
+   "orig_lang": "en",
+   "orig_text": "What happens when I turn 30? Does the compensation disappear?",
+   "answer_start": 285.92,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer när jag fyller 30 år? Försvinner ersättningen då?",
+   "end": 292.33
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 293.83,
+   "orig_lang": "sv",
+   "orig_text": "Då prövas sjukersättning om arbetsförmågan är stadigvarande nedsatt, annars stöd för arbete.",
+   "answer_start": 307.84,
+   "answer_lang": "en",
+   "answer_text": "Then sickness compensation is examined if work capacity is reduced long-term, otherwise work support.",
+   "end": 315.16
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 316.66,
+   "orig_lang": "en",
+   "orig_text": "My parents worry about my future and finances when they're old.",
+   "answer_start": 325.91,
+   "answer_lang": "sv",
+   "answer_text": "Föräldrarna oroar sig för min framtid och ekonomi när de blir gamla.",
+   "end": 331.7
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 333.2,
+   "orig_lang": "sv",
+   "orig_text": "Vi kopplar in LSS-handläggare för daglig verksamhet och boende på sikt, samt god man om du vill.",
+   "answer_start": 346.92,
+   "answer_lang": "en",
+   "answer_text": "We'll contact an LSS assessor about long-term daily activities and housing, and a guardian if you'd like.",
+   "end": 354.14
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 355.64,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I want a meaningful everyday life at my own pace.",
+   "answer_start": 365.92,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag vill ha en meningsfull vardag i min takt.",
+   "end": 371.45
+  }
+ ],
+ "duration": 373.69
+}

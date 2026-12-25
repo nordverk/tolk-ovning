@@ -1,0 +1,282 @@
+{
+ "title": "求职活动报告 (Aktivitetsrapport)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har fått en varning för att aktivitetsrapporten för mars lämnades för sent. Vi går igenom vad som hände.",
+   "en": "You received a warning because your March activity report was submitted late. Let's go through what happened."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag sökte åtta jobb men glömde rapportera före den 14:e. Datorn hemma gick sönder.",
+   "en": "I applied for eight jobs but forgot to report before the 14th. The computer at home broke."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Rapporten ska lämnas mellan den 1:a och 14:e varje månad. Vid tekniska problem kontakta oss direkt.",
+   "en": "The report should be submitted between the 1st and 14th of each month. Contact us immediately if there are technical problems."
+  },
+  {
+   "speaker": "client",
+   "sv": "Förlorar jag a-kassan nu? Hyran ska betalas nästa vecka, jag är desperat.",
+   "en": "Will I lose my unemployment benefit now? The rent is due next week, I'm desperate."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Första gången blir det varning. Upprepade missar ger avstängning från ersättning i steg: en, fem, tio dagar.",
+   "en": "The first time it's a warning. Repeated omissions gradually suspend benefit: one, five, ten days."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag kan visa ansökningarna i mejlen med datum. Räcker det som bevis?",
+   "en": "I can show email applications with dates. Is that enough as evidence?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bifoga underlagen om du begär omprövning hos a-kassan. Arbetsförmedlingen meddelar underrättelse om misskötsel.",
+   "en": "If you request a review from the unemployment insurance fund, attach the documentation. The employment service reports the failure."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag förstår inte alla ord på Mina sidor. Kan jag få hjälp på kinesiska ibland?",
+   "en": "I don't understand all the words on 'My Pages'. Can I sometimes get help in Chinese?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan boka tolk till möten och använda översättningsstöd, men rapporten lämnar du själv på svenska.",
+   "en": "You can book a meeting with an interpreter and use translation support, but you submit the report yourself in Swedish."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur skriver jag rapporten rätt? Ska jag skriva alla jobb jag sökt och intervjuer?",
+   "en": "How do I write the report correctly? Should I list all jobs applied for and interviews?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, sökta arbeten, intervjuer, mässor och andra aktiviteter som för dig närmare arbete.",
+   "en": "Yes, jobs applied for, interviews, job fairs and other activities that bring you closer to work."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag blir sjuk eller barnet är sjukt, ska jag meddela det också?",
+   "en": "If I'm ill or my child is ill, do I have to notify you too?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, förhinder anmäls till Arbetsförmedlingen och a-kassan. Sjukdom kan ge sjukpenning i stället.",
+   "en": "Yes, notify obstacles to the employment service and the unemployment insurance fund. Illness can be changed to sickness benefit."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag sätter påminnelse i telefonen den 10:e varje månad från och med nu.",
+   "en": "From now on I'll set a reminder in my phone for the 10th of each month."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra. Nästa rapport öppnar 1 april. Kom på drop-in om du behöver hjälp att fylla i.",
+   "en": "Good. The next report opens on 1 April. If you need help filling it in, come to the drop-in session."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack för förklaringen. Jag vill göra rätt och behålla ersättningen.",
+   "en": "Thank you for explaining. I want to do it right and keep my benefit."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har fått en varning för att aktivitetsrapporten för mars lämnades för sent. Vi går igenom vad som hände.",
+   "answer_start": 16.24,
+   "answer_lang": "en",
+   "answer_text": "You received a warning because your March activity report was submitted late. Let's go through what happened.",
+   "end": 23.7
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 25.2,
+   "orig_lang": "en",
+   "orig_text": "I applied for eight jobs but forgot to report before the 14th. The computer at home broke.",
+   "answer_start": 38.52,
+   "answer_lang": "sv",
+   "answer_text": "Jag sökte åtta jobb men glömde rapportera före den 14:e. Datorn hemma gick sönder.",
+   "end": 44.98
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 46.48,
+   "orig_lang": "sv",
+   "orig_text": "Rapporten ska lämnas mellan den 1:a och 14:e varje månad. Vid tekniska problem kontakta oss direkt.",
+   "answer_start": 63.29,
+   "answer_lang": "en",
+   "answer_text": "The report should be submitted between the 1st and 14th of each month. Contact us immediately if there are technical problems.",
+   "end": 72.22
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 73.72,
+   "orig_lang": "en",
+   "orig_text": "Will I lose my unemployment benefit now? The rent is due next week, I'm desperate.",
+   "answer_start": 86.99,
+   "answer_lang": "sv",
+   "answer_text": "Förlorar jag a-kassan nu? Hyran ska betalas nästa vecka, jag är desperat.",
+   "end": 94.76
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 96.26,
+   "orig_lang": "sv",
+   "orig_text": "Första gången blir det varning. Upprepade missar ger avstängning från ersättning i steg: en, fem, tio dagar.",
+   "answer_start": 114.61,
+   "answer_lang": "en",
+   "answer_text": "The first time it's a warning. Repeated omissions gradually suspend benefit: one, five, ten days.",
+   "end": 123.06
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 124.56,
+   "orig_lang": "en",
+   "orig_text": "I can show email applications with dates. Is that enough as evidence?",
+   "answer_start": 135.63,
+   "answer_lang": "sv",
+   "answer_text": "Jag kan visa ansökningarna i mejlen med datum. Räcker det som bevis?",
+   "end": 142.46
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 143.96,
+   "orig_lang": "sv",
+   "orig_text": "Bifoga underlagen om du begär omprövning hos a-kassan. Arbetsförmedlingen meddelar underrättelse om misskötsel.",
+   "answer_start": 162.13,
+   "answer_lang": "en",
+   "answer_text": "If you request a review from the unemployment insurance fund, attach the documentation. The employment service reports the failure.",
+   "end": 171.54
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 173.04,
+   "orig_lang": "en",
+   "orig_text": "I don't understand all the words on 'My Pages'. Can I sometimes get help in Chinese?",
+   "answer_start": 186.45,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår inte alla ord på Mina sidor. Kan jag få hjälp på kinesiska ibland?",
+   "end": 193.88
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 195.38,
+   "orig_lang": "sv",
+   "orig_text": "Du kan boka tolk till möten och använda översättningsstöd, men rapporten lämnar du själv på svenska.",
+   "answer_start": 208.87,
+   "answer_lang": "en",
+   "answer_text": "You can book a meeting with an interpreter and use translation support, but you submit the report yourself in Swedish.",
+   "end": 216.19
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 217.69,
+   "orig_lang": "en",
+   "orig_text": "How do I write the report correctly? Should I list all jobs applied for and interviews?",
+   "answer_start": 230.17,
+   "answer_lang": "sv",
+   "answer_text": "Hur skriver jag rapporten rätt? Ska jag skriva alla jobb jag sökt och intervjuer?",
+   "end": 237.81
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 239.31,
+   "orig_lang": "sv",
+   "orig_text": "Ja, sökta arbeten, intervjuer, mässor och andra aktiviteter som för dig närmare arbete.",
+   "answer_start": 253.68,
+   "answer_lang": "en",
+   "answer_text": "Yes, jobs applied for, interviews, job fairs and other activities that bring you closer to work.",
+   "end": 260.79
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 262.29,
+   "orig_lang": "en",
+   "orig_text": "If I'm ill or my child is ill, do I have to notify you too?",
+   "answer_start": 271.49,
+   "answer_lang": "sv",
+   "answer_text": "Om jag blir sjuk eller barnet är sjukt, ska jag meddela det också?",
+   "end": 276.49
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 277.99,
+   "orig_lang": "sv",
+   "orig_text": "Ja, förhinder anmäls till Arbetsförmedlingen och a-kassan. Sjukdom kan ge sjukpenning i stället.",
+   "answer_start": 295.03,
+   "answer_lang": "en",
+   "answer_text": "Yes, notify obstacles to the employment service and the unemployment insurance fund. Illness can be changed to sickness benefit.",
+   "end": 304.51
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 306.01,
+   "orig_lang": "en",
+   "orig_text": "From now on I'll set a reminder in my phone for the 10th of each month.",
+   "answer_start": 314.98,
+   "answer_lang": "sv",
+   "answer_text": "Jag sätter påminnelse i telefonen den 10:e varje månad från och med nu.",
+   "end": 320.62
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 322.12,
+   "orig_lang": "sv",
+   "orig_text": "Bra. Nästa rapport öppnar 1 april. Kom på drop-in om du behöver hjälp att fylla i.",
+   "answer_start": 338.71,
+   "answer_lang": "en",
+   "answer_text": "Good. The next report opens on 1 April. If you need help filling it in, come to the drop-in session.",
+   "end": 347.56
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 349.06,
+   "orig_lang": "en",
+   "orig_text": "Thank you for explaining. I want to do it right and keep my benefit.",
+   "answer_start": 359.71,
+   "answer_lang": "sv",
+   "answer_text": "Tack för förklaringen. Jag vill göra rätt och behålla ersättningen.",
+   "end": 366.1
+  }
+ ],
+ "duration": 368.32
+}

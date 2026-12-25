@@ -1,0 +1,282 @@
+{
+ "title": "无人陪伴儿童监护代理人 (God man för ensamkommande barn)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Hej, jag är din gode man. Överförmyndaren har utsett mig att hjälpa dig tills du fyller arton år.",
+   "en": "Hello, I'm your guardian. The chief guardian's office appointed me to help you until you turn eighteen."
+  },
+  {
+   "speaker": "client",
+   "sv": "Är du min nya förälder? Bestämmer du var jag ska bo?",
+   "en": "Are you my new parent? Do you decide where I live?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, jag är inte förälder eller vårdnadshavare. Jag företräder dig gentemot myndigheter och ser till att du får stöd.",
+   "en": "No, I'm not a parent or custodian. I represent you in dealings with authorities and ensure you receive support."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad hjälper du mig med konkret?",
+   "en": "What exactly do you help me with?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag följer med till Migrationsverket, skolan och läkaren, hjälper till med ansökningar och sköter din ekonomi.",
+   "en": "I accompany you to the Migration Agency, school and doctor, help with applications and manage your finances."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag bestämma själv över mina pengar? Jag vill köpa en cykel.",
+   "en": "Can I decide about money myself? I want to buy a bicycle."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi planerar inköpen tillsammans. Större köp behöver överförmyndarens tillstånd, men vardagspengar bestämmer vi gemensamt.",
+   "en": "We plan shopping together. Large purchases need the chief guardian's permission, everyday expenses we decide together."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur ofta träffas vi? Jag vill kunna ringa dig om något händer.",
+   "en": "How often do we meet? I want to be able to call you if something happens."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi träffas minst en gång i månaden och oftare i början. Du får mitt telefonnummer och kan ringa dagtid.",
+   "en": "We meet at least once a month, more often at first. You get my phone number and can call during the day."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer med godmanskapet om mina föräldrar kommer till Sverige?",
+   "en": "If my parents come to Sweden, what happens to the guardianship?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då upphör godmanskapet och föräldrarna tar över ansvaret som vårdnadshavare.",
+   "en": "Then guardianship ends and your parents take over custodial responsibility."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag inte är nöjd med dig som god man, kan jag byta?",
+   "en": "If I'm dissatisfied with you as guardian, can I change?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, du kan prata med överförmyndaren eller socialtjänsten. Det är viktigt att du känner förtroende för din gode man.",
+   "en": "Yes, you can talk to the chief guardian's office or social services. It's important that you trust your guardian."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Kan du följa med mig till asylutredningen nästa vecka?",
+   "en": "Thank you. Can you accompany me to the asylum investigation next week?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Självklart, jag och ditt offentliga biträde är med. Vi förbereder oss tillsammans dagen innan.",
+   "en": "Of course, both I and your public counsel will be present. We'll prepare together the day before."
+  },
+  {
+   "speaker": "client",
+   "sv": "Då ringer jag dig i morgon så att vi kan förbereda utredningen tillsammans.",
+   "en": "Then I'll call you tomorrow and we'll prepare for the investigation together."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, jag är din gode man. Överförmyndaren har utsett mig att hjälpa dig tills du fyller arton år.",
+   "answer_start": 15.58,
+   "answer_lang": "en",
+   "answer_text": "Hello, I'm your guardian. The chief guardian's office appointed me to help you until you turn eighteen.",
+   "end": 22.88
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 24.38,
+   "orig_lang": "en",
+   "orig_text": "Are you my new parent? Do you decide where I live?",
+   "answer_start": 33.72,
+   "answer_lang": "sv",
+   "answer_text": "Är du min nya förälder? Bestämmer du var jag ska bo?",
+   "end": 39.36
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 40.86,
+   "orig_lang": "sv",
+   "orig_text": "Nej, jag är inte förälder eller vårdnadshavare. Jag företräder dig gentemot myndigheter och ser till att du får stöd.",
+   "answer_start": 58.57,
+   "answer_lang": "en",
+   "answer_text": "No, I'm not a parent or custodian. I represent you in dealings with authorities and ensure you receive support.",
+   "end": 67.04
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 68.54,
+   "orig_lang": "en",
+   "orig_text": "What exactly do you help me with?",
+   "answer_start": 74.56,
+   "answer_lang": "sv",
+   "answer_text": "Vad hjälper du mig med konkret?",
+   "end": 77.66
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 79.16,
+   "orig_lang": "sv",
+   "orig_text": "Jag följer med till Migrationsverket, skolan och läkaren, hjälper till med ansökningar och sköter din ekonomi.",
+   "answer_start": 94.24,
+   "answer_lang": "en",
+   "answer_text": "I accompany you to the Migration Agency, school and doctor, help with applications and manage your finances.",
+   "end": 101.75
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 103.25,
+   "orig_lang": "en",
+   "orig_text": "Can I decide about money myself? I want to buy a bicycle.",
+   "answer_start": 113.39,
+   "answer_lang": "sv",
+   "answer_text": "Får jag bestämma själv över mina pengar? Jag vill köpa en cykel.",
+   "end": 119.78
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 121.28,
+   "orig_lang": "sv",
+   "orig_text": "Vi planerar inköpen tillsammans. Större köp behöver överförmyndarens tillstånd, men vardagspengar bestämmer vi gemensamt.",
+   "answer_start": 140.99,
+   "answer_lang": "en",
+   "answer_text": "We plan shopping together. Large purchases need the chief guardian's permission, everyday expenses we decide together.",
+   "end": 149.44
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 150.94,
+   "orig_lang": "en",
+   "orig_text": "How often do we meet? I want to be able to call you if something happens.",
+   "answer_start": 161.78,
+   "answer_lang": "sv",
+   "answer_text": "Hur ofta träffas vi? Jag vill kunna ringa dig om något händer.",
+   "end": 168.12
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 169.62,
+   "orig_lang": "sv",
+   "orig_text": "Vi träffas minst en gång i månaden och oftare i början. Du får mitt telefonnummer och kan ringa dagtid.",
+   "answer_start": 186.29,
+   "answer_lang": "en",
+   "answer_text": "We meet at least once a month, more often at first. You get my phone number and can call during the day.",
+   "end": 194.17
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 195.67,
+   "orig_lang": "en",
+   "orig_text": "If my parents come to Sweden, what happens to the guardianship?",
+   "answer_start": 204.36,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer med godmanskapet om mina föräldrar kommer till Sverige?",
+   "end": 209.4
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 210.9,
+   "orig_lang": "sv",
+   "orig_text": "Då upphör godmanskapet och föräldrarna tar över ansvaret som vårdnadshavare.",
+   "answer_start": 222.29,
+   "answer_lang": "en",
+   "answer_text": "Then guardianship ends and your parents take over custodial responsibility.",
+   "end": 227.38
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 228.88,
+   "orig_lang": "en",
+   "orig_text": "If I'm dissatisfied with you as guardian, can I change?",
+   "answer_start": 237.19,
+   "answer_lang": "sv",
+   "answer_text": "Om jag inte är nöjd med dig som god man, kan jag byta?",
+   "end": 241.55
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 243.05,
+   "orig_lang": "sv",
+   "orig_text": "Ja, du kan prata med överförmyndaren eller socialtjänsten. Det är viktigt att du känner förtroende för din gode man.",
+   "answer_start": 260.8,
+   "answer_lang": "en",
+   "answer_text": "Yes, you can talk to the chief guardian's office or social services. It's important that you trust your guardian.",
+   "end": 268.86
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 270.36,
+   "orig_lang": "en",
+   "orig_text": "Thank you. Can you accompany me to the asylum investigation next week?",
+   "answer_start": 281.2,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Kan du följa med mig till asylutredningen nästa vecka?",
+   "end": 287.16
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 288.66,
+   "orig_lang": "sv",
+   "orig_text": "Självklart, jag och ditt offentliga biträde är med. Vi förbereder oss tillsammans dagen innan.",
+   "answer_start": 304.76,
+   "answer_lang": "en",
+   "answer_text": "Of course, both I and your public counsel will be present. We'll prepare together the day before.",
+   "end": 311.89
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 313.39,
+   "orig_lang": "en",
+   "orig_text": "Then I'll call you tomorrow and we'll prepare for the investigation together.",
+   "answer_start": 322.03,
+   "answer_lang": "sv",
+   "answer_text": "Då ringer jag dig i morgon så att vi kan förbereda utredningen tillsammans.",
+   "end": 327.34
+  }
+ ],
+ "duration": 329.58
+}

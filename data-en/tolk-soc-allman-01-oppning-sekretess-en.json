@@ -1,0 +1,299 @@
+{
+ "title": "口译开场与保密 (Öppning och sekretess – tolkteknik)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen. Tolken presenterar sig först och förklarar sekretess och hur samtalet går till.",
+   "en": "Welcome. The interpreter will first introduce themselves and explain confidentiality and how the conversation will proceed."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är nervös för att berätta privata saker. Vem får veta vad jag säger här?",
+   "en": "I'm nervous about talking about private matters. Who will know what I say here?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tolken har tystnadsplikt och är opartisk. Allt som sägs översätts, tala direkt till varandra i jag-form.",
+   "en": "The interpreter is bound by confidentiality and is impartial. Everything is interpreted, and we speak directly to each other in the first person."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ska jag prata långa stycken eller korta meningar? Jag vill berätta hela min historia.",
+   "en": "Should I speak in long passages or short sentences? I want to tell my whole history."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tala i korta avsnitt och pausa för tolkning. Tolken kan be om förtydligande om något är oklart.",
+   "en": "Speak in short passages and pause for interpreting. If something is unclear, the interpreter may ask for clarification."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag inte förstår en fråga, kan jag be tolken förklara?",
+   "en": "If I don't understand a question, can I ask the interpreter to explain it?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tolken översätter frågan igen, men förklarar inte innehållet själv. Be mig omformulera om det behövs.",
+   "en": "The interpreter re-interprets the question but doesn't explain the content themselves. If needed, ask me to rephrase."
+  },
+  {
+   "speaker": "client",
+   "sv": "Anteckningar som tolken skriver, vad händer med dem efter mötet?",
+   "en": "What happens to the notes the interpreter writes after the meeting?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Anteckningar förstörs efter uppdraget enligt tolketiken. Inga uppgifter sparas av tolken.",
+   "en": "Notes are destroyed after the assignment in accordance with interpreter ethics. The interpreter keeps no information."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min son vill tolka åt mig i stället. Han känner familjen och språket.",
+   "en": "My son wants to interpret for me. He knows the family and the language."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Anhöriga ska inte tolka i myndighetsärenden på grund av opartiskhet och sekretess. Professionell tolk används.",
+   "en": "Relatives should not interpret in official matters, for reasons of impartiality and confidentiality. We use a professional interpreter."
+  },
+  {
+   "speaker": "client",
+   "sv": "Telefontolk eller på plats, vad är bäst för känsliga samtal?",
+   "en": "Telephone interpreting or on site — what is best for sensitive conversations?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vid känsliga samtal rekommenderas platstolk för kroppsspråk och trygghet. Du kan önska kön på tolk.",
+   "en": "For sensitive conversations, an on-site interpreter is recommended, to see body language and ensure safety. You may request the interpreter's gender."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, nu förstår jag reglerna. Jag berättar lugnt och pausar ofta.",
+   "en": "Thank you, now I understand the rules. I'll speak calmly and pause often."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra. Vi börjar med dina frågor, sedan går vi igenom beslutet steg för steg.",
+   "en": "Good. We'll start with your questions, then go through the decision step by step."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag känner mig tryggare när sekretessen är tydlig från start.",
+   "en": "I feel safer when confidentiality is clear from the start."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är syftet med inledningen. Säg till om tempot är för snabbt under samtalet.",
+   "en": "That is the purpose of the introduction. Please say if the conversation goes too fast."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen. Tolken presenterar sig först och förklarar sekretess och hur samtalet går till.",
+   "answer_start": 14.65,
+   "answer_lang": "en",
+   "answer_text": "Welcome. The interpreter will first introduce themselves and explain confidentiality and how the conversation will proceed.",
+   "end": 23.65
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 25.15,
+   "orig_lang": "en",
+   "orig_text": "I'm nervous about talking about private matters. Who will know what I say here?",
+   "answer_start": 37.07,
+   "answer_lang": "sv",
+   "answer_text": "Jag är nervös för att berätta privata saker. Vem får veta vad jag säger här?",
+   "end": 44.03
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 45.53,
+   "orig_lang": "sv",
+   "orig_text": "Tolken har tystnadsplikt och är opartisk. Allt som sägs översätts, tala direkt till varandra i jag-form.",
+   "answer_start": 63.1,
+   "answer_lang": "en",
+   "answer_text": "The interpreter is bound by confidentiality and is impartial. Everything is interpreted, and we speak directly to each other in the first person.",
+   "end": 73.47
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 74.97,
+   "orig_lang": "en",
+   "orig_text": "Should I speak in long passages or short sentences? I want to tell my whole history.",
+   "answer_start": 87.35,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag prata långa stycken eller korta meningar? Jag vill berätta hela min historia.",
+   "end": 94.81
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 96.31,
+   "orig_lang": "sv",
+   "orig_text": "Tala i korta avsnitt och pausa för tolkning. Tolken kan be om förtydligande om något är oklart.",
+   "answer_start": 112.22,
+   "answer_lang": "en",
+   "answer_text": "Speak in short passages and pause for interpreting. If something is unclear, the interpreter may ask for clarification.",
+   "end": 120.96
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 122.46,
+   "orig_lang": "en",
+   "orig_text": "If I don't understand a question, can I ask the interpreter to explain it?",
+   "answer_start": 132.22,
+   "answer_lang": "sv",
+   "answer_text": "Om jag inte förstår en fråga, kan jag be tolken förklara?",
+   "end": 137.05
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 138.55,
+   "orig_lang": "sv",
+   "orig_text": "Tolken översätter frågan igen, men förklarar inte innehållet själv. Be mig omformulera om det behövs.",
+   "answer_start": 155.61,
+   "answer_lang": "en",
+   "answer_text": "The interpreter re-interprets the question but doesn't explain the content themselves. If needed, ask me to rephrase.",
+   "end": 164.3
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 165.8,
+   "orig_lang": "en",
+   "orig_text": "What happens to the notes the interpreter writes after the meeting?",
+   "answer_start": 173.97,
+   "answer_lang": "sv",
+   "answer_text": "Anteckningar som tolken skriver, vad händer med dem efter mötet?",
+   "end": 179.66
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 181.16,
+   "orig_lang": "sv",
+   "orig_text": "Anteckningar förstörs efter uppdraget enligt tolketiken. Inga uppgifter sparas av tolken.",
+   "answer_start": 196.95,
+   "answer_lang": "en",
+   "answer_text": "Notes are destroyed after the assignment in accordance with interpreter ethics. The interpreter keeps no information.",
+   "end": 205.13
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 206.63,
+   "orig_lang": "en",
+   "orig_text": "My son wants to interpret for me. He knows the family and the language.",
+   "answer_start": 217.89,
+   "answer_lang": "sv",
+   "answer_text": "Min son vill tolka åt mig i stället. Han känner familjen och språket.",
+   "end": 225.14
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 226.64,
+   "orig_lang": "sv",
+   "orig_text": "Anhöriga ska inte tolka i myndighetsärenden på grund av opartiskhet och sekretess. Professionell tolk används.",
+   "answer_start": 244.53,
+   "answer_lang": "en",
+   "answer_text": "Relatives should not interpret in official matters, for reasons of impartiality and confidentiality. We use a professional interpreter.",
+   "end": 254.4
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 255.9,
+   "orig_lang": "en",
+   "orig_text": "Telephone interpreting or on site — what is best for sensitive conversations?",
+   "answer_start": 266.97,
+   "answer_lang": "sv",
+   "answer_text": "Telefontolk eller på plats, vad är bäst för känsliga samtal?",
+   "end": 272.65
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 274.15,
+   "orig_lang": "sv",
+   "orig_text": "Vid känsliga samtal rekommenderas platstolk för kroppsspråk och trygghet. Du kan önska kön på tolk.",
+   "answer_start": 291.1,
+   "answer_lang": "en",
+   "answer_text": "For sensitive conversations, an on-site interpreter is recommended, to see body language and ensure safety. You may request the interpreter's gender.",
+   "end": 301.73
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 303.23,
+   "orig_lang": "en",
+   "orig_text": "Thank you, now I understand the rules. I'll speak calmly and pause often.",
+   "answer_start": 315.19,
+   "answer_lang": "sv",
+   "answer_text": "Tack, nu förstår jag reglerna. Jag berättar lugnt och pausar ofta.",
+   "end": 322.17
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 323.67,
+   "orig_lang": "sv",
+   "orig_text": "Bra. Vi börjar med dina frågor, sedan går vi igenom beslutet steg för steg.",
+   "answer_start": 337.62,
+   "answer_lang": "en",
+   "answer_text": "Good. We'll start with your questions, then go through the decision step by step.",
+   "end": 343.9
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 345.4,
+   "orig_lang": "en",
+   "orig_text": "I feel safer when confidentiality is clear from the start.",
+   "answer_start": 354.23,
+   "answer_lang": "sv",
+   "answer_text": "Jag känner mig tryggare när sekretessen är tydlig från start.",
+   "end": 359.2
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 360.7,
+   "orig_lang": "sv",
+   "orig_text": "Det är syftet med inledningen. Säg till om tempot är för snabbt under samtalet.",
+   "answer_start": 375.13,
+   "answer_lang": "en",
+   "answer_text": "That is the purpose of the introduction. Please say if the conversation goes too fast.",
+   "end": 381.66
+  }
+ ],
+ "duration": 383.93
+}

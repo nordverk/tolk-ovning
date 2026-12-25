@@ -1,0 +1,282 @@
+{
+ "title": "儿童公民身份 (Medborgarskap för barn)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Din dotter är född i Sverige och har bott här hela sitt liv. Du undrar hur hon kan bli svensk medborgare.",
+   "en": "Your daughter was born in Sweden and has always lived here. You want to know how she becomes a Swedish citizen."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hon är åtta år och går i svensk skola. Både jag och hennes pappa har permanent uppehållstillstånd.",
+   "en": "She's eight and attends Swedish school. Her father and I both have permanent residence permits."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Barn som bott i Sverige i fem år, eller tre år om barnet är statslöst, kan bli medborgare genom anmälan.",
+   "en": "Children who have lived in Sweden five years, or stateless children three years, can become citizens by notification."
+  },
+  {
+   "speaker": "client",
+   "sv": "Är anmälan enklare än ansökan om naturalisation?",
+   "en": "Is notification simpler than naturalisation application?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, vid anmälan är kraven lägre och handläggningen oftast snabbare. Barnet ska ha permanent uppehållstillstånd.",
+   "en": "Yes, notification requirements are lower and processing usually faster. The child should have a permanent residence permit."
+  },
+  {
+   "speaker": "client",
+   "sv": "Behöver båda vårdnadshavarna samtycka till anmälan?",
+   "en": "Must both custodians consent to notification?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, om ni har gemensam vårdnad ska båda skriva under. Barnet över tolv år ska också samtycka.",
+   "en": "Yes, with joint custody both must sign. Children over twelve must also consent."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer med hennes gamla medborgarskap?",
+   "en": "What happens to her original nationality?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Sverige tillåter dubbelt medborgarskap, men kontrollera hemlandets regler. Vissa länder återkallar medborgarskapet automatiskt.",
+   "en": "Sweden allows dual citizenship, but check your home country's rules. Some countries automatically revoke nationality."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min son föddes i Sverige men vi föräldrar var asylsökande då. Gäller samma regler?",
+   "en": "My son was born in Sweden while we parents were asylum seekers. Are rules the same?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Barn födda i Sverige som är statslösa kan anmälas efter tre års hemvist. Annars gäller fem år och permanent tillstånd.",
+   "en": "Stateless children born in Sweden can notify after three years' residence. Otherwise five years with a permanent permit."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan barnen ingå i min egen medborgarskapsansökan i stället?",
+   "en": "Can the children be included in my own citizenship application?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, barn under arton år kan ingå i förälderns ansökan. Men anmälan kan vara snabbare om kraven redan är uppfyllda.",
+   "en": "Yes, children under eighteen can be included in a parent's application. But if requirements are already met, notification may be faster."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vilka handlingar ska vi skicka in för dottern?",
+   "en": "What documents do we submit for our daughter?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Födelseattest, personbevis, kopia på UT-kort och pass samt vårdnadshavarnas underskrifter.",
+   "en": "Birth certificate, personal certificate, UT card and passport copies, plus custodians' signatures."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, vi gör anmälan i dag. Dottern längtar efter ett svenskt pass som sina klasskamrater.",
+   "en": "Thank you, we'll notify today. Our daughter is eager to have a Swedish passport like her classmates."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Din dotter är född i Sverige och har bott här hela sitt liv. Du undrar hur hon kan bli svensk medborgare.",
+   "answer_start": 15.58,
+   "answer_lang": "en",
+   "answer_text": "Your daughter was born in Sweden and has always lived here. You want to know how she becomes a Swedish citizen.",
+   "end": 23.22
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 24.72,
+   "orig_lang": "en",
+   "orig_text": "She's eight and attends Swedish school. Her father and I both have permanent residence permits.",
+   "answer_start": 37.71,
+   "answer_lang": "sv",
+   "answer_text": "Hon är åtta år och går i svensk skola. Både jag och hennes pappa har permanent uppehållstillstånd.",
+   "end": 46.46
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 47.96,
+   "orig_lang": "sv",
+   "orig_text": "Barn som bott i Sverige i fem år, eller tre år om barnet är statslöst, kan bli medborgare genom anmälan.",
+   "answer_start": 63.28,
+   "answer_lang": "en",
+   "answer_text": "Children who have lived in Sweden five years, or stateless children three years, can become citizens by notification.",
+   "end": 71.51
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 73.01,
+   "orig_lang": "en",
+   "orig_text": "Is notification simpler than naturalisation application?",
+   "answer_start": 81.32,
+   "answer_lang": "sv",
+   "answer_text": "Är anmälan enklare än ansökan om naturalisation?",
+   "end": 86.68
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 88.18,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vid anmälan är kraven lägre och handläggningen oftast snabbare. Barnet ska ha permanent uppehållstillstånd.",
+   "answer_start": 106.08,
+   "answer_lang": "en",
+   "answer_text": "Yes, notification requirements are lower and processing usually faster. The child should have a permanent residence permit.",
+   "end": 114.89
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 116.39,
+   "orig_lang": "en",
+   "orig_text": "Must both custodians consent to notification?",
+   "answer_start": 123.77,
+   "answer_lang": "sv",
+   "answer_text": "Behöver båda vårdnadshavarna samtycka till anmälan?",
+   "end": 128.58
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 130.08,
+   "orig_lang": "sv",
+   "orig_text": "Ja, om ni har gemensam vårdnad ska båda skriva under. Barnet över tolv år ska också samtycka.",
+   "answer_start": 146.65,
+   "answer_lang": "en",
+   "answer_text": "Yes, with joint custody both must sign. Children over twelve must also consent.",
+   "end": 153.82
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 155.32,
+   "orig_lang": "en",
+   "orig_text": "What happens to her original nationality?",
+   "answer_start": 161.87,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer med hennes gamla medborgarskap?",
+   "end": 165.76
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 167.26,
+   "orig_lang": "sv",
+   "orig_text": "Sverige tillåter dubbelt medborgarskap, men kontrollera hemlandets regler. Vissa länder återkallar medborgarskapet automatiskt.",
+   "answer_start": 187.45,
+   "answer_lang": "en",
+   "answer_text": "Sweden allows dual citizenship, but check your home country's rules. Some countries automatically revoke nationality.",
+   "end": 196.52
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 198.02,
+   "orig_lang": "en",
+   "orig_text": "My son was born in Sweden while we parents were asylum seekers. Are rules the same?",
+   "answer_start": 210.73,
+   "answer_lang": "sv",
+   "answer_text": "Min son föddes i Sverige men vi föräldrar var asylsökande då. Gäller samma regler?",
+   "end": 218.75
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 220.25,
+   "orig_lang": "sv",
+   "orig_text": "Barn födda i Sverige som är statslösa kan anmälas efter tre års hemvist. Annars gäller fem år och permanent tillstånd.",
+   "answer_start": 239.12,
+   "answer_lang": "en",
+   "answer_text": "Stateless children born in Sweden can notify after three years' residence. Otherwise five years with a permanent permit.",
+   "end": 247.98
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 249.48,
+   "orig_lang": "en",
+   "orig_text": "Can the children be included in my own citizenship application?",
+   "answer_start": 257.89,
+   "answer_lang": "sv",
+   "answer_text": "Kan barnen ingå i min egen medborgarskapsansökan i stället?",
+   "end": 263.41
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 264.91,
+   "orig_lang": "sv",
+   "orig_text": "Ja, barn under arton år kan ingå i förälderns ansökan. Men anmälan kan vara snabbare om kraven redan är uppfyllda.",
+   "answer_start": 284.49,
+   "answer_lang": "en",
+   "answer_text": "Yes, children under eighteen can be included in a parent's application. But if requirements are already met, notification may be faster.",
+   "end": 294.57
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 296.07,
+   "orig_lang": "en",
+   "orig_text": "What documents do we submit for our daughter?",
+   "answer_start": 303.07,
+   "answer_lang": "sv",
+   "answer_text": "Vilka handlingar ska vi skicka in för dottern?",
+   "end": 306.77
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 308.27,
+   "orig_lang": "sv",
+   "orig_text": "Födelseattest, personbevis, kopia på UT-kort och pass samt vårdnadshavarnas underskrifter.",
+   "answer_start": 322.65,
+   "answer_lang": "en",
+   "answer_text": "Birth certificate, personal certificate, UT card and passport copies, plus custodians' signatures.",
+   "end": 330.52
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 332.02,
+   "orig_lang": "en",
+   "orig_text": "Thank you, we'll notify today. Our daughter is eager to have a Swedish passport like her classmates.",
+   "answer_start": 346.56,
+   "answer_lang": "sv",
+   "answer_text": "Tack, vi gör anmälan i dag. Dottern längtar efter ett svenskt pass som sina klasskamrater.",
+   "end": 354.91
+  }
+ ],
+ "duration": 357.14
+}

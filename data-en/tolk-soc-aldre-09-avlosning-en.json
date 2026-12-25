@@ -1,0 +1,282 @@
+{
+ "title": "家属替护短期住宿 (Avlösning – korttidsboende)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Din make har beviljats korttidsboende i två veckor för att du ska få avlösning och vila.",
+   "en": "Your husband has been granted two weeks in short-term housing, to give you respite and rest."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han har demens och vaknar fem gånger per natt. Jag har inte sovit en hel natt på ett år.",
+   "en": "He has dementia and wakes five times every night. I haven't slept through the night for a year."
+  },
+  {
+   "speaker": "soc",
+   "sv": "På korttidsenheten finns personal dygnet runt. Ta med mediciner, kläder för två veckor och hygienartiklar.",
+   "en": "The short-term unit has staff around the clock. Please bring medication, clothes for two weeks and toiletries."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han blir orolig utan mig. Kan jag hälsa på varje dag och äta lunch med honom?",
+   "en": "He becomes anxious without me. Can I visit every day and have lunch with him?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Besök är välkomna, men ibland mår den sjuke bäst av lugn de första dagarna. Personalen ringer dig dagligen.",
+   "en": "Visits are welcome, but sometimes patients need calm most during the first days. Staff will call you every day."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han äter bara kinesisk mat och förstår inte svenska längre. Hur ska personalen förstå honom?",
+   "en": "He only eats Chinese food and no longer understands Swedish. How will staff understand him?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi skriver en levnadsberättelse med viktiga ord på kinesiska, vanor, musik och mat han tycker om.",
+   "en": "We'll write a life story with important Chinese words, habits, and the music and food he likes."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad kostar korttidsboendet? Och betalar vi hyra hemma samtidigt?",
+   "en": "How much does short-term housing cost? Do we still pay the rent at home at the same time?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Avgiften är per dygn för omsorg och mat, prövad mot inkomsten. Hemmets hyra betalas som vanligt.",
+   "en": "The fee is calculated per day for care and meals, assessed against income. The rent at home is paid as usual."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om han trivs, kan det bli permanent boende senare? Jag känner skuld över tanken.",
+   "en": "If he settles in, could it become long-term housing later? I feel guilty thinking that."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Korttidsvistelse kan ge underlag för ansökan om särskilt boende, men det krävs ett nytt beslut.",
+   "en": "Short-term housing can provide a basis for applying for special housing, but that requires a new decision."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag ska själv operera knät under de två veckorna. Det är därför jag behöver hjälp nu.",
+   "en": "I myself am having knee surgery during these two weeks. That's why I need help now."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då planerar vi inskrivning dagen före din operation och hemgång när du kan belasta benet.",
+   "en": "Then we'll plan admission the day before your surgery, and he comes home when you can bear weight."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vem ansvarar för medicinerna där? Han tar blodförtunnande och insulin.",
+   "en": "Who is responsible for medication there? He takes blood thinners and insulin."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Sjuksköterskan på enheten ansvarar, med delegering till undersköterskor. Läkemedelslistan följer med.",
+   "en": "The unit nurse is responsible and authorises assistant nurses. The medication list is brought along."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag packar hans favorittröja och ett foto på oss, så han känner sig trygg.",
+   "en": "Thank you. I'll pack his favourite sweater and our photo together, so he feels safe."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Din make har beviljats korttidsboende i två veckor för att du ska få avlösning och vila.",
+   "answer_start": 11.89,
+   "answer_lang": "en",
+   "answer_text": "Your husband has been granted two weeks in short-term housing, to give you respite and rest.",
+   "end": 18.01
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 19.51,
+   "orig_lang": "en",
+   "orig_text": "He has dementia and wakes five times every night. I haven't slept through the night for a year.",
+   "answer_start": 32.69,
+   "answer_lang": "sv",
+   "answer_text": "Han har demens och vaknar fem gånger per natt. Jag har inte sovit en hel natt på ett år.",
+   "end": 41.02
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 42.52,
+   "orig_lang": "sv",
+   "orig_text": "På korttidsenheten finns personal dygnet runt. Ta med mediciner, kläder för två veckor och hygienartiklar.",
+   "answer_start": 60.37,
+   "answer_lang": "en",
+   "answer_text": "The short-term unit has staff around the clock. Please bring medication, clothes for two weeks and toiletries.",
+   "end": 68.53
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 70.03,
+   "orig_lang": "en",
+   "orig_text": "He becomes anxious without me. Can I visit every day and have lunch with him?",
+   "answer_start": 81.34,
+   "answer_lang": "sv",
+   "answer_text": "Han blir orolig utan mig. Kan jag hälsa på varje dag och äta lunch med honom?",
+   "end": 88.88
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 90.38,
+   "orig_lang": "sv",
+   "orig_text": "Besök är välkomna, men ibland mår den sjuke bäst av lugn de första dagarna. Personalen ringer dig dagligen.",
+   "answer_start": 107.85,
+   "answer_lang": "en",
+   "answer_text": "Visits are welcome, but sometimes patients need calm most during the first days. Staff will call you every day.",
+   "end": 116.34
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 117.84,
+   "orig_lang": "en",
+   "orig_text": "He only eats Chinese food and no longer understands Swedish. How will staff understand him?",
+   "answer_start": 131.91,
+   "answer_lang": "sv",
+   "answer_text": "Han äter bara kinesisk mat och förstår inte svenska längre. Hur ska personalen förstå honom?",
+   "end": 140.19
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 141.69,
+   "orig_lang": "sv",
+   "orig_text": "Vi skriver en levnadsberättelse med viktiga ord på kinesiska, vanor, musik och mat han tycker om.",
+   "answer_start": 156.45,
+   "answer_lang": "en",
+   "answer_text": "We'll write a life story with important Chinese words, habits, and the music and food he likes.",
+   "end": 163.15
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 164.65,
+   "orig_lang": "en",
+   "orig_text": "How much does short-term housing cost? Do we still pay the rent at home at the same time?",
+   "answer_start": 177.83,
+   "answer_lang": "sv",
+   "answer_text": "Vad kostar korttidsboendet? Och betalar vi hyra hemma samtidigt?",
+   "end": 185.06
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 186.56,
+   "orig_lang": "sv",
+   "orig_text": "Avgiften är per dygn för omsorg och mat, prövad mot inkomsten. Hemmets hyra betalas som vanligt.",
+   "answer_start": 203.6,
+   "answer_lang": "en",
+   "answer_text": "The fee is calculated per day for care and meals, assessed against income. The rent at home is paid as usual.",
+   "end": 211.69
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 213.19,
+   "orig_lang": "en",
+   "orig_text": "If he settles in, could it become long-term housing later? I feel guilty thinking that.",
+   "answer_start": 225.95,
+   "answer_lang": "sv",
+   "answer_text": "Om han trivs, kan det bli permanent boende senare? Jag känner skuld över tanken.",
+   "end": 233.73
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 235.23,
+   "orig_lang": "sv",
+   "orig_text": "Korttidsvistelse kan ge underlag för ansökan om särskilt boende, men det krävs ett nytt beslut.",
+   "answer_start": 248.91,
+   "answer_lang": "en",
+   "answer_text": "Short-term housing can provide a basis for applying for special housing, but that requires a new decision.",
+   "end": 255.87
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 257.37,
+   "orig_lang": "en",
+   "orig_text": "I myself am having knee surgery during these two weeks. That's why I need help now.",
+   "answer_start": 270.32,
+   "answer_lang": "sv",
+   "answer_text": "Jag ska själv operera knät under de två veckorna. Det är därför jag behöver hjälp nu.",
+   "end": 277.38
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 278.88,
+   "orig_lang": "sv",
+   "orig_text": "Då planerar vi inskrivning dagen före din operation och hemgång när du kan belasta benet.",
+   "answer_start": 291.43,
+   "answer_lang": "en",
+   "answer_text": "Then we'll plan admission the day before your surgery, and he comes home when you can bear weight.",
+   "end": 297.29
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 298.79,
+   "orig_lang": "en",
+   "orig_text": "Who is responsible for medication there? He takes blood thinners and insulin.",
+   "answer_start": 310.61,
+   "answer_lang": "sv",
+   "answer_text": "Vem ansvarar för medicinerna där? Han tar blodförtunnande och insulin.",
+   "end": 318.4
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 319.9,
+   "orig_lang": "sv",
+   "orig_text": "Sjuksköterskan på enheten ansvarar, med delegering till undersköterskor. Läkemedelslistan följer med.",
+   "answer_start": 336.76,
+   "answer_lang": "en",
+   "answer_text": "The unit nurse is responsible and authorises assistant nurses. The medication list is brought along.",
+   "end": 344.34
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 345.84,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I'll pack his favourite sweater and our photo together, so he feels safe.",
+   "answer_start": 358.69,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag packar hans favorittröja och ett foto på oss, så han känner sig trygg.",
+   "end": 365.73
+  }
+ ],
+ "duration": 367.97
+}

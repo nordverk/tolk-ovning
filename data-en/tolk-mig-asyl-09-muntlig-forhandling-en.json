@@ -1,0 +1,282 @@
+{
+ "title": "法庭口头审理 (Muntlig förhandling i migrationsdomstolen)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Förhandlingen är öppnad. Klaganden ska berätta om sina skyddsskäl. Tolken översätter allt som sägs.",
+   "en": "The hearing begins. The appellant will describe their grounds for protection. The interpreter will interpret everything said."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, herr domare. Jag flydde efter att polisen häktat och misshandlat mig för min politiska aktivitet.",
+   "en": "Thank you, Your Honour. I fled after the police detained and beat me because of my political activities."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Berätta närmare om demonstrationen den 17 maj. Hur många deltog och vilken var din roll?",
+   "en": "Tell me in detail about the demonstration on 17 May. How many people took part, and what was your role?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi var ungefär tvåhundra personer. Jag delade ut flygblad och höll i en banderoll. Polisen filmade oss.",
+   "en": "We were about two hundred people. I handed out leaflets and held a banner. The police photographed us."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Migrationsverkets processförare har ordet för frågor.",
+   "en": "I invite the Migration Agency's litigation representative to ask questions."
+  },
+  {
+   "speaker": "client",
+   "sv": "Du sa vid utredningen att du greps hemma, men i dag säger du på gatan. Vilket är riktigt?",
+   "en": "At the investigation you said you were arrested at home, today you say in the street. Which is correct?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag greps på gatan på väg hem från demonstrationen, men polisen tog mig först hem för husrannsakan. Därför blev det oklart.",
+   "en": "I was arrested in the street on my way home after the demonstration, but the police first took me home to search it. That's why the account was unclear."
+  },
+  {
+   "speaker": "client",
+   "sv": "Varför sökte du inte asyl i Tyskland, som var första EU-land du kom till?",
+   "en": "Why didn't you apply for asylum in Germany, the first EU country you reached?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Smugglaren sa att vi bara skulle passera och tog mitt pass. Jag vågade inte avvika från gruppen.",
+   "en": "The smuggler said we were only in transit and took my passport. I didn't dare leave the group."
+  },
+  {
+   "speaker": "client",
+   "sv": "Biträdet, har ni ytterligare bevisning att åberopa?",
+   "en": "Counsel, do you have any other evidence to present?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi åberopar systerns intyg, bilder på ärren och landinformation om polisens behandling av aktivister.",
+   "en": "We present the sister's statement, photos of scars, and country information about police treatment of activists."
+  },
+  {
+   "speaker": "client",
+   "sv": "Klaganden, vad tror du händer om du återvänder till hemlandet i dag?",
+   "en": "Appellant, what do you think would happen if you returned to your home country today?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag tror att jag grips vid gränsen eftersom det finns en arresteringsorder. Jag riskerar fängelse och tortyr.",
+   "en": "I think I'd be arrested at the border because there's an arrest warrant. I risk imprisonment and torture."
+  },
+  {
+   "speaker": "client",
+   "sv": "Finns det något du vill tillägga innan förhandlingen avslutas?",
+   "en": "Is there anything you'd like to add before the hearing ends?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag har berättat sanningen. Jag ber domstolen att ge mig skydd så att jag kan leva i säkerhet.",
+   "en": "I'm telling the truth. I ask the court to grant protection so I can live safely."
+  },
+  {
+   "speaker": "client",
+   "sv": "Förhandlingen är avslutad. Domen meddelas skriftligt inom tre veckor och skickas till biträdet.",
+   "en": "The hearing is concluded. Judgment will be delivered in writing within three weeks and sent to counsel."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Förhandlingen är öppnad. Klaganden ska berätta om sina skyddsskäl. Tolken översätter allt som sägs.",
+   "answer_start": 18.81,
+   "answer_lang": "en",
+   "answer_text": "The hearing begins. The appellant will describe their grounds for protection. The interpreter will interpret everything said.",
+   "end": 28.03
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 29.53,
+   "orig_lang": "en",
+   "orig_text": "Thank you, Your Honour. I fled after the police detained and beat me because of my political activities.",
+   "answer_start": 43.51,
+   "answer_lang": "sv",
+   "answer_text": "Tack, herr domare. Jag flydde efter att polisen häktat och misshandlat mig för min politiska aktivitet.",
+   "end": 52.52
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 54.02,
+   "orig_lang": "sv",
+   "orig_text": "Berätta närmare om demonstrationen den 17 maj. Hur många deltog och vilken var din roll?",
+   "answer_start": 69.28,
+   "answer_lang": "en",
+   "answer_text": "Tell me in detail about the demonstration on 17 May. How many people took part, and what was your role?",
+   "end": 77.82
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 79.32,
+   "orig_lang": "en",
+   "orig_text": "We were about two hundred people. I handed out leaflets and held a banner. The police photographed us.",
+   "answer_start": 94.98,
+   "answer_lang": "sv",
+   "answer_text": "Vi var ungefär tvåhundra personer. Jag delade ut flygblad och höll i en banderoll. Polisen filmade oss.",
+   "end": 105.59
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 107.09,
+   "orig_lang": "sv",
+   "orig_text": "Migrationsverkets processförare har ordet för frågor.",
+   "answer_start": 116.14,
+   "answer_lang": "en",
+   "answer_text": "I invite the Migration Agency's litigation representative to ask questions.",
+   "end": 121.78
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 123.28,
+   "orig_lang": "en",
+   "orig_text": "At the investigation you said you were arrested at home, today you say in the street. Which is correct?",
+   "answer_start": 136.69,
+   "answer_lang": "sv",
+   "answer_text": "Du sa vid utredningen att du greps hemma, men i dag säger du på gatan. Vilket är riktigt?",
+   "end": 145.05
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 146.55,
+   "orig_lang": "sv",
+   "orig_text": "Jag greps på gatan på väg hem från demonstrationen, men polisen tog mig först hem för husrannsakan. Därför blev det oklart.",
+   "answer_start": 165.34,
+   "answer_lang": "en",
+   "answer_text": "I was arrested in the street on my way home after the demonstration, but the police first took me home to search it. That's why the account was unclear.",
+   "end": 175.44
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 176.94,
+   "orig_lang": "en",
+   "orig_text": "Why didn't you apply for asylum in Germany, the first EU country you reached?",
+   "answer_start": 187.5,
+   "answer_lang": "sv",
+   "answer_text": "Varför sökte du inte asyl i Tyskland, som var första EU-land du kom till?",
+   "end": 193.5
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 195.0,
+   "orig_lang": "sv",
+   "orig_text": "Smugglaren sa att vi bara skulle passera och tog mitt pass. Jag vågade inte avvika från gruppen.",
+   "answer_start": 210.51,
+   "answer_lang": "en",
+   "answer_text": "The smuggler said we were only in transit and took my passport. I didn't dare leave the group.",
+   "end": 217.25
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 218.75,
+   "orig_lang": "en",
+   "orig_text": "Counsel, do you have any other evidence to present?",
+   "answer_start": 226.03,
+   "answer_lang": "sv",
+   "answer_text": "Biträdet, har ni ytterligare bevisning att åberopa?",
+   "end": 231.21
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 232.71,
+   "orig_lang": "sv",
+   "orig_text": "Vi åberopar systerns intyg, bilder på ärren och landinformation om polisens behandling av aktivister.",
+   "answer_start": 247.31,
+   "answer_lang": "en",
+   "answer_text": "We present the sister's statement, photos of scars, and country information about police treatment of activists.",
+   "end": 254.82
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 256.32,
+   "orig_lang": "en",
+   "orig_text": "Appellant, what do you think would happen if you returned to your home country today?",
+   "answer_start": 265.9,
+   "answer_lang": "sv",
+   "answer_text": "Klaganden, vad tror du händer om du återvänder till hemlandet i dag?",
+   "end": 271.56
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 273.06,
+   "orig_lang": "sv",
+   "orig_text": "Jag tror att jag grips vid gränsen eftersom det finns en arresteringsorder. Jag riskerar fängelse och tortyr.",
+   "answer_start": 289.7,
+   "answer_lang": "en",
+   "answer_text": "I think I'd be arrested at the border because there's an arrest warrant. I risk imprisonment and torture.",
+   "end": 296.81
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 298.31,
+   "orig_lang": "en",
+   "orig_text": "Is there anything you'd like to add before the hearing ends?",
+   "answer_start": 305.69,
+   "answer_lang": "sv",
+   "answer_text": "Finns det något du vill tillägga innan förhandlingen avslutas?",
+   "end": 310.57
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 312.07,
+   "orig_lang": "sv",
+   "orig_text": "Jag har berättat sanningen. Jag ber domstolen att ge mig skydd så att jag kan leva i säkerhet.",
+   "answer_start": 327.1,
+   "answer_lang": "en",
+   "answer_text": "I'm telling the truth. I ask the court to grant protection so I can live safely.",
+   "end": 333.55
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 335.05,
+   "orig_lang": "en",
+   "orig_text": "The hearing is concluded. Judgment will be delivered in writing within three weeks and sent to counsel.",
+   "answer_start": 348.65,
+   "answer_lang": "sv",
+   "answer_text": "Förhandlingen är avslutad. Domen meddelas skriftligt inom tre veckor och skickas till biträdet.",
+   "end": 357.72
+  }
+ ],
+ "duration": 359.96
+}

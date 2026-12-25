@@ -1,0 +1,282 @@
+{
+ "title": "就业局登记求职 (Arbetsförmedlingen – inskrivning)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till Arbetsförmedlingen. Du ska skriva in dig som arbetssökande. Har du legitimation och CV med dig?",
+   "en": "Welcome to the employment service. You're going to register as a jobseeker. Have you brought ID and your CV?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Ja. Jag blev uppsagd från lagret förra månaden efter tre år. Jag söker arbete inom lager och logistik.",
+   "en": "Yes. I was made redundant last month after years working in a warehouse. I'm looking for warehousing and logistics work."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi kartlägger utbildning, erfarenhet, språk och vilka arbeten du kan söka. Du får en handlingsplan.",
+   "en": "We'll go through education, experience, languages and jobs you can apply for. You'll get an action plan."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har truckkort B och körkort. Svenska talar jag på SFI D-nivå, engelska flytande.",
+   "en": "I have a category B forklift licence and a driving licence. Swedish at SFI level D, and fluent English."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du ska söka lämpliga arbeten aktivt och aktivitetsrapportera varje månad. Annars påverkas ersättningen.",
+   "en": "You should actively look for suitable work and report your activities monthly. Otherwise it affects your benefit."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur många jobb måste jag söka per månad? Jag vill inte söka jobb jag inte kan få.",
+   "en": "How many jobs must I apply for each month? I don't want to apply for jobs I can't get."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Planen anger antal och inriktning utifrån arbetsmarknaden. Kvalitet och bredd är viktiga, även pendlingsavstånd.",
+   "en": "The plan specifies numbers and direction based on the labour market. Quality and breadth matter, including commuting distance."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag få hjälp med CV och personligt brev på svenska? Jag skriver bättre på kinesiska.",
+   "en": "Can I get help with a Swedish CV and cover letter? I write better in Chinese."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, vi erbjuder CV-stöd, intervjuträning och digitala tjänster. Du kan också validera din utbildning från Kina.",
+   "en": "Yes, we offer CV support, interview training and digital services. You can also have your Chinese qualifications recognised."
+  },
+  {
+   "speaker": "client",
+   "sv": "A-kassan kräver att jag är inskriven från första arbetslösa dagen. Stämmer det?",
+   "en": "Unemployment insurance requires me to register from the first day of unemployment. Is that right?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, anmäl dig första dagen för att inte förlora ersättningsdagar. Arbetsförmedlingen meddelar a-kassan.",
+   "en": "Yes, register on the first day so you don't lose benefit days. The employment service notifies the unemployment insurance fund."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har barn på förskola och kan arbeta dagtid, men inte nätter just nu.",
+   "en": "I have children at nursery and can work daytime, but not night shifts right now."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Begränsningar skrivs i planen om de är godtagbara. Du ska stå till arbetsmarknadens förfogande.",
+   "en": "Acceptable limitations are written into the plan. You should be available to the labour market."
+  },
+  {
+   "speaker": "client",
+   "sv": "Finns det praktik eller lönestöd för arbetsgivare som anställer mig?",
+   "en": "Are there placements or wage subsidies for an employer who hires me?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Praktik, nystartsjobb och introduktionsjobb kan vara aktuella beroende på hur länge du varit arbetslös.",
+   "en": "Placements, new-start jobs and introduction jobs may apply, depending on how long you've been unemployed."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag rapporterar aktiviteter senast den 14:e varje månad, det ska jag komma ihåg.",
+   "en": "Thank you. I'll report activities by the 14th of each month at the latest, I'll remember."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till Arbetsförmedlingen. Du ska skriva in dig som arbetssökande. Har du legitimation och CV med dig?",
+   "answer_start": 19.61,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the employment service. You're going to register as a jobseeker. Have you brought ID and your CV?",
+   "end": 28.27
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 29.77,
+   "orig_lang": "en",
+   "orig_text": "Yes. I was made redundant last month after years working in a warehouse. I'm looking for warehousing and logistics work.",
+   "answer_start": 47.58,
+   "answer_lang": "sv",
+   "answer_text": "Ja. Jag blev uppsagd från lagret förra månaden efter tre år. Jag söker arbete inom lager och logistik.",
+   "end": 58.01
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 59.51,
+   "orig_lang": "sv",
+   "orig_text": "Vi kartlägger utbildning, erfarenhet, språk och vilka arbeten du kan söka. Du får en handlingsplan.",
+   "answer_start": 77.4,
+   "answer_lang": "en",
+   "answer_text": "We'll go through education, experience, languages and jobs you can apply for. You'll get an action plan.",
+   "end": 85.46
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 86.96,
+   "orig_lang": "en",
+   "orig_text": "I have a category B forklift licence and a driving licence. Swedish at SFI level D, and fluent English.",
+   "answer_start": 103.32,
+   "answer_lang": "sv",
+   "answer_text": "Jag har truckkort B och körkort. Svenska talar jag på SFI D-nivå, engelska flytande.",
+   "end": 113.45
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 114.95,
+   "orig_lang": "sv",
+   "orig_text": "Du ska söka lämpliga arbeten aktivt och aktivitetsrapportera varje månad. Annars påverkas ersättningen.",
+   "answer_start": 131.95,
+   "answer_lang": "en",
+   "answer_text": "You should actively look for suitable work and report your activities monthly. Otherwise it affects your benefit.",
+   "end": 139.73
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 141.23,
+   "orig_lang": "en",
+   "orig_text": "How many jobs must I apply for each month? I don't want to apply for jobs I can't get.",
+   "answer_start": 154.6,
+   "answer_lang": "sv",
+   "answer_text": "Hur många jobb måste jag söka per månad? Jag vill inte söka jobb jag inte kan få.",
+   "end": 161.76
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 163.26,
+   "orig_lang": "sv",
+   "orig_text": "Planen anger antal och inriktning utifrån arbetsmarknaden. Kvalitet och bredd är viktiga, även pendlingsavstånd.",
+   "answer_start": 182.12,
+   "answer_lang": "en",
+   "answer_text": "The plan specifies numbers and direction based on the labour market. Quality and breadth matter, including commuting distance.",
+   "end": 191.27
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 192.77,
+   "orig_lang": "en",
+   "orig_text": "Can I get help with a Swedish CV and cover letter? I write better in Chinese.",
+   "answer_start": 205.2,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag få hjälp med CV och personligt brev på svenska? Jag skriver bättre på kinesiska.",
+   "end": 213.49
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 214.99,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vi erbjuder CV-stöd, intervjuträning och digitala tjänster. Du kan också validera din utbildning från Kina.",
+   "answer_start": 234.08,
+   "answer_lang": "en",
+   "answer_text": "Yes, we offer CV support, interview training and digital services. You can also have your Chinese qualifications recognised.",
+   "end": 243.88
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 245.38,
+   "orig_lang": "en",
+   "orig_text": "Unemployment insurance requires me to register from the first day of unemployment. Is that right?",
+   "answer_start": 259.12,
+   "answer_lang": "sv",
+   "answer_text": "A-kassan kräver att jag är inskriven från första arbetslösa dagen. Stämmer det?",
+   "end": 266.37
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 267.87,
+   "orig_lang": "sv",
+   "orig_text": "Ja, anmäl dig första dagen för att inte förlora ersättningsdagar. Arbetsförmedlingen meddelar a-kassan.",
+   "answer_start": 285.25,
+   "answer_lang": "en",
+   "answer_text": "Yes, register on the first day so you don't lose benefit days. The employment service notifies the unemployment insurance fund.",
+   "end": 294.87
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 296.37,
+   "orig_lang": "en",
+   "orig_text": "I have children at nursery and can work daytime, but not night shifts right now.",
+   "answer_start": 307.02,
+   "answer_lang": "sv",
+   "answer_text": "Jag har barn på förskola och kan arbeta dagtid, men inte nätter just nu.",
+   "end": 313.13
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 314.63,
+   "orig_lang": "sv",
+   "orig_text": "Begränsningar skrivs i planen om de är godtagbara. Du ska stå till arbetsmarknadens förfogande.",
+   "answer_start": 330.41,
+   "answer_lang": "en",
+   "answer_text": "Acceptable limitations are written into the plan. You should be available to the labour market.",
+   "end": 337.37
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 338.87,
+   "orig_lang": "en",
+   "orig_text": "Are there placements or wage subsidies for an employer who hires me?",
+   "answer_start": 347.7,
+   "answer_lang": "sv",
+   "answer_text": "Finns det praktik eller lönestöd för arbetsgivare som anställer mig?",
+   "end": 353.2
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 354.7,
+   "orig_lang": "sv",
+   "orig_text": "Praktik, nystartsjobb och introduktionsjobb kan vara aktuella beroende på hur länge du varit arbetslös.",
+   "answer_start": 368.99,
+   "answer_lang": "en",
+   "answer_text": "Placements, new-start jobs and introduction jobs may apply, depending on how long you've been unemployed.",
+   "end": 376.4
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 377.9,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I'll report activities by the 14th of each month at the latest, I'll remember.",
+   "answer_start": 390.8,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag rapporterar aktiviteter senast den 14:e varje månad, det ska jag komma ihåg.",
+   "end": 398.58
+  }
+ ],
+ "duration": 400.83
+}

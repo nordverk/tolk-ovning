@@ -1,0 +1,299 @@
+{
+ "title": "永久居留 (Permanent uppehållstillstånd)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har haft tidsbegränsat uppehållstillstånd i tre år och ansöker nu om permanent uppehållstillstånd, PUT.",
+   "en": "You've held a temporary residence permit for three years and now apply for a permanent residence permit (PUT)."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad är fördelen med permanent jämfört med att förlänga varje gång?",
+   "en": "Compared with extending each time, what are the advantages of permanent residence?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "PUT gäller utan tidsbegränsning så länge du bor i Sverige. Du behöver inte ansöka om förlängning, men UT-kortet förnyas vart femte år.",
+   "en": "As long as you live in Sweden, PUT is valid indefinitely. No extension applications are needed, but the UT card is renewed every five years."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vilka krav ställs på mig för att få permanent tillstånd?",
+   "en": "What requirements apply for me to receive a permanent permit?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du ska kunna försörja dig genom arbete eller eget företag, ha levt skötsamt och ha haft tillstånd i minst tre år.",
+   "en": "You should support yourself through work or self-employment, have behaved well, and held a permit for at least three years."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag arbetar heltid på ett lager sedan två år. Räknas det som försörjning?",
+   "en": "I've worked full-time in a warehouse for two years. Does that count as maintenance?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, en varaktig anställning med tillräcklig lön uppfyller försörjningskravet. Vi kontrollerar anställningsform och inkomst.",
+   "en": "Yes, long-term employment with sufficient income meets maintenance requirements. We check employment form and income."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad menas med att ha levt skötsamt? Jag har en parkeringsbot från förra året.",
+   "en": "What does behaving well mean? I had a parking ticket last year."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Parkeringsböter påverkar normalt inte. Det handlar om brottslighet och misskötsel, till exempel våldsbrott eller upprepade brott.",
+   "en": "Parking tickets usually don't matter. It refers to crime and misconduct, such as violent crime or repeated offences."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag får PUT, kan jag resa fritt och bo utomlands ett tag?",
+   "en": "If I receive PUT, can I travel freely and live abroad for a while?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan resa, men om du bor utomlands mer än ett år kan tillståndet återkallas. Anmäl längre utlandsvistelse till Migrationsverket.",
+   "en": "You can travel, but if you live abroad for over a year the permit may be revoked. Notify the Migration Agency of long stays abroad."
+  },
+  {
+   "speaker": "client",
+   "sv": "Är PUT samma sak som medborgarskap? Får jag rösta i riksdagsvalet?",
+   "en": "Is PUT the same as citizenship? Can I vote in parliamentary elections?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, PUT ger inte rösträtt till riksdagen och inget svenskt pass. Medborgarskap ansöker du om separat efter längre hemvist.",
+   "en": "No, PUT doesn't give parliamentary voting rights or a Swedish passport. Citizenship requires a separate application after longer residence."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag inte uppfyller försörjningskravet ännu?",
+   "en": "What happens if I don't yet meet maintenance requirements?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då kan du få förlängt tidsbegränsat tillstånd i stället och ansöka om PUT senare när inkomsten är tillräcklig.",
+   "en": "Then you can receive an extended temporary permit and apply for PUT again when income is sufficient."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag bifogar anställningsbevis, lönespecifikationer och hyreskontrakt. När får jag besked?",
+   "en": "I'll attach employment certificates, payslips and the rental contract. When will I be notified?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Handläggningstiden är ofta flera månader. Under tiden gäller ditt nuvarande tillstånd om du ansökt i tid.",
+   "en": "Processing usually takes a few months. In the meantime, if you applied in time, your current permit remains valid."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har haft tidsbegränsat uppehållstillstånd i tre år och ansöker nu om permanent uppehållstillstånd, PUT.",
+   "answer_start": 14.84,
+   "answer_lang": "en",
+   "answer_text": "You've held a temporary residence permit for three years and now apply for a permanent residence permit (PUT).",
+   "end": 21.48
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 22.98,
+   "orig_lang": "en",
+   "orig_text": "Compared with extending each time, what are the advantages of permanent residence?",
+   "answer_start": 33.31,
+   "answer_lang": "sv",
+   "answer_text": "Vad är fördelen med permanent jämfört med att förlänga varje gång?",
+   "end": 38.48
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 39.98,
+   "orig_lang": "sv",
+   "orig_text": "PUT gäller utan tidsbegränsning så länge du bor i Sverige. Du behöver inte ansöka om förlängning, men UT-kortet förnyas vart femte år.",
+   "answer_start": 60.81,
+   "answer_lang": "en",
+   "answer_text": "As long as you live in Sweden, PUT is valid indefinitely. No extension applications are needed, but the UT card is renewed every five years.",
+   "end": 71.25
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 72.75,
+   "orig_lang": "en",
+   "orig_text": "What requirements apply for me to receive a permanent permit?",
+   "answer_start": 80.97,
+   "answer_lang": "sv",
+   "answer_text": "Vilka krav ställs på mig för att få permanent tillstånd?",
+   "end": 85.67
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 87.17,
+   "orig_lang": "sv",
+   "orig_text": "Du ska kunna försörja dig genom arbete eller eget företag, ha levt skötsamt och ha haft tillstånd i minst tre år.",
+   "answer_start": 102.83,
+   "answer_lang": "en",
+   "answer_text": "You should support yourself through work or self-employment, have behaved well, and held a permit for at least three years.",
+   "end": 110.75
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 112.25,
+   "orig_lang": "en",
+   "orig_text": "I've worked full-time in a warehouse for two years. Does that count as maintenance?",
+   "answer_start": 124.4,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetar heltid på ett lager sedan två år. Räknas det som försörjning?",
+   "end": 131.77
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 133.27,
+   "orig_lang": "sv",
+   "orig_text": "Ja, en varaktig anställning med tillräcklig lön uppfyller försörjningskravet. Vi kontrollerar anställningsform och inkomst.",
+   "answer_start": 152.75,
+   "answer_lang": "en",
+   "answer_text": "Yes, long-term employment with sufficient income meets maintenance requirements. We check employment form and income.",
+   "end": 161.61
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 163.11,
+   "orig_lang": "en",
+   "orig_text": "What does behaving well mean? I had a parking ticket last year.",
+   "answer_start": 173.3,
+   "answer_lang": "sv",
+   "answer_text": "Vad menas med att ha levt skötsamt? Jag har en parkeringsbot från förra året.",
+   "end": 180.72
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 182.22,
+   "orig_lang": "sv",
+   "orig_text": "Parkeringsböter påverkar normalt inte. Det handlar om brottslighet och misskötsel, till exempel våldsbrott eller upprepade brott.",
+   "answer_start": 201.61,
+   "answer_lang": "en",
+   "answer_text": "Parking tickets usually don't matter. It refers to crime and misconduct, such as violent crime or repeated offences.",
+   "end": 210.32
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 211.82,
+   "orig_lang": "en",
+   "orig_text": "If I receive PUT, can I travel freely and live abroad for a while?",
+   "answer_start": 221.35,
+   "answer_lang": "sv",
+   "answer_text": "Om jag får PUT, kan jag resa fritt och bo utomlands ett tag?",
+   "end": 227.07
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 228.57,
+   "orig_lang": "sv",
+   "orig_text": "Du kan resa, men om du bor utomlands mer än ett år kan tillståndet återkallas. Anmäl längre utlandsvistelse till Migrationsverket.",
+   "answer_start": 249.73,
+   "answer_lang": "en",
+   "answer_text": "You can travel, but if you live abroad for over a year the permit may be revoked. Notify the Migration Agency of long stays abroad.",
+   "end": 259.02
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 260.52,
+   "orig_lang": "en",
+   "orig_text": "Is PUT the same as citizenship? Can I vote in parliamentary elections?",
+   "answer_start": 271.5,
+   "answer_lang": "sv",
+   "answer_text": "Är PUT samma sak som medborgarskap? Får jag rösta i riksdagsvalet?",
+   "end": 279.25
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 280.75,
+   "orig_lang": "sv",
+   "orig_text": "Nej, PUT ger inte rösträtt till riksdagen och inget svenskt pass. Medborgarskap ansöker du om separat efter längre hemvist.",
+   "answer_start": 300.94,
+   "answer_lang": "en",
+   "answer_text": "No, PUT doesn't give parliamentary voting rights or a Swedish passport. Citizenship requires a separate application after longer residence.",
+   "end": 311.19
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 312.69,
+   "orig_lang": "en",
+   "orig_text": "What happens if I don't yet meet maintenance requirements?",
+   "answer_start": 320.58,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag inte uppfyller försörjningskravet ännu?",
+   "end": 325.24
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 326.74,
+   "orig_lang": "sv",
+   "orig_text": "Då kan du få förlängt tidsbegränsat tillstånd i stället och ansöka om PUT senare när inkomsten är tillräcklig.",
+   "answer_start": 342.29,
+   "answer_lang": "en",
+   "answer_text": "Then you can receive an extended temporary permit and apply for PUT again when income is sufficient.",
+   "end": 348.48
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 349.98,
+   "orig_lang": "en",
+   "orig_text": "I'll attach employment certificates, payslips and the rental contract. When will I be notified?",
+   "answer_start": 364.05,
+   "answer_lang": "sv",
+   "answer_text": "Jag bifogar anställningsbevis, lönespecifikationer och hyreskontrakt. När får jag besked?",
+   "end": 372.98
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 374.48,
+   "orig_lang": "sv",
+   "orig_text": "Handläggningstiden är ofta flera månader. Under tiden gäller ditt nuvarande tillstånd om du ansökt i tid.",
+   "answer_start": 391.06,
+   "answer_lang": "en",
+   "answer_text": "Processing usually takes a few months. In the meantime, if you applied in time, your current permit remains valid.",
+   "end": 399.46
+  }
+ ],
+ "duration": 401.75
+}

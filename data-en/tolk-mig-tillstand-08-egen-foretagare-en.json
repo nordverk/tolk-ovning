@@ -1,0 +1,299 @@
+{
+ "title": "自营企业家居留 (Uppehållstillstånd för egen företagare)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du vill starta en restaurang i Sverige och ansöker om uppehållstillstånd som egen företagare.",
+   "en": "You want to open a restaurant in Sweden and apply for a self-employed residence permit."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ja, jag har drivit restaurang i hemlandet i tio år och vill öppna en liten asiatisk restaurang i Malmö.",
+   "en": "Yes, I ran a restaurant in my home country for ten years and want to open a small Asian restaurant in Malmö."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du ska visa att du har erfarenhet av branschen, kunskaper i svenska eller engelska och en realistisk affärsplan.",
+   "en": "You must show industry experience, Swedish or English skills, and a realistic business plan."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur mycket kapital behöver jag ha?",
+   "en": "How much capital do I need?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du ska ha pengar för att starta och driva företaget samt för din och familjens försörjning de första två åren.",
+   "en": "You need funds to start and run the business, plus living costs for you and family for the first two years."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har sparat åttahundra tusen kronor och hittat en lokal. Hyran är femton tusen i månaden.",
+   "en": "I've saved eight hundred thousand kronor and found premises. Rent is fifteen thousand a month."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Affärsplanen ska innehålla budget, marknadsanalys och hur företaget ska ge vinst. Migrationsverket kan begära yttrande från experter.",
+   "en": "The business plan should include budgets, market analysis and how the business will profit. The Migration Agency may seek expert opinions."
+  },
+  {
+   "speaker": "client",
+   "sv": "Måste jag köpa ett befintligt företag eller kan jag starta nytt?",
+   "en": "Must I acquire an existing business or can I start a new one?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Båda går bra, men du ska äga minst hälften av företaget och ha det avgörande inflytandet över verksamheten.",
+   "en": "Both are possible, but you should own at least half the business and have decisive influence over operations."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur länge gäller tillståndet första gången?",
+   "en": "How long is the first permit valid?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Normalt två år. Vid förlängning kontrolleras att företaget drivs enligt planen och kan försörja dig.",
+   "en": "Usually two years. At extension, whether the business operates as planned and can support you is checked."
+  },
+  {
+   "speaker": "client",
+   "sv": "Efter fyra år som företagare kan jag få permanent tillstånd, stämmer det?",
+   "en": "After four years as an entrepreneur I can receive a permanent permit, is that right?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, efter fyra år kan permanent tillstånd prövas om företaget är lönsamt och du kan försörja dig.",
+   "en": "Yes, after four years if the business is profitable and you can support yourself, a permanent permit can be examined."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min fru vill arbeta i restaurangen. Behöver hon eget arbetstillstånd?",
+   "en": "My wife wants to work in the restaurant. Does she need her own work permit?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Som medföljande familjemedlem får hon tillstånd och rätt att arbeta, även i ditt företag.",
+   "en": "As an accompanying family member she receives a permit and right to work, and can also work in your business."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag bifogar affärsplan, bankintyg och bevis på min erfarenhet. Jag har också gått en kurs i svenska.",
+   "en": "I'll attach the business plan, bank certificates and experience documents. I've also taken Swedish courses."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra. Registrera inte företaget och börja inte driva det förrän tillståndet är beviljat.",
+   "en": "Good. Don't register or start operating the business before the permit is approved."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du vill starta en restaurang i Sverige och ansöker om uppehållstillstånd som egen företagare.",
+   "answer_start": 12.22,
+   "answer_lang": "en",
+   "answer_text": "You want to open a restaurant in Sweden and apply for a self-employed residence permit.",
+   "end": 17.78
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 19.28,
+   "orig_lang": "en",
+   "orig_text": "Yes, I ran a restaurant in my home country for ten years and want to open a small Asian restaurant in Malmö.",
+   "answer_start": 32.55,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag har drivit restaurang i hemlandet i tio år och vill öppna en liten asiatisk restaurang i Malmö.",
+   "end": 39.9
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 41.4,
+   "orig_lang": "sv",
+   "orig_text": "Du ska visa att du har erfarenhet av branschen, kunskaper i svenska eller engelska och en realistisk affärsplan.",
+   "answer_start": 56.26,
+   "answer_lang": "en",
+   "answer_text": "You must show industry experience, Swedish or English skills, and a realistic business plan.",
+   "end": 63.01
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 64.51,
+   "orig_lang": "en",
+   "orig_text": "How much capital do I need?",
+   "answer_start": 70.63,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket kapital behöver jag ha?",
+   "end": 73.85
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 75.35,
+   "orig_lang": "sv",
+   "orig_text": "Du ska ha pengar för att starta och driva företaget samt för din och familjens försörjning de första två åren.",
+   "answer_start": 89.31,
+   "answer_lang": "en",
+   "answer_text": "You need funds to start and run the business, plus living costs for you and family for the first two years.",
+   "end": 96.32
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 97.82,
+   "orig_lang": "en",
+   "orig_text": "I've saved eight hundred thousand kronor and found premises. Rent is fifteen thousand a month.",
+   "answer_start": 111.8,
+   "answer_lang": "sv",
+   "answer_text": "Jag har sparat åttahundra tusen kronor och hittat en lokal. Hyran är femton tusen i månaden.",
+   "end": 120.68
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 122.18,
+   "orig_lang": "sv",
+   "orig_text": "Affärsplanen ska innehålla budget, marknadsanalys och hur företaget ska ge vinst. Migrationsverket kan begära yttrande från experter.",
+   "answer_start": 142.93,
+   "answer_lang": "en",
+   "answer_text": "The business plan should include budgets, market analysis and how the business will profit. The Migration Agency may seek expert opinions.",
+   "end": 152.84
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 154.34,
+   "orig_lang": "en",
+   "orig_text": "Must I acquire an existing business or can I start a new one?",
+   "answer_start": 163.12,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag köpa ett befintligt företag eller kan jag starta nytt?",
+   "end": 168.04
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 169.54,
+   "orig_lang": "sv",
+   "orig_text": "Båda går bra, men du ska äga minst hälften av företaget och ha det avgörande inflytandet över verksamheten.",
+   "answer_start": 185.24,
+   "answer_lang": "en",
+   "answer_text": "Both are possible, but you should own at least half the business and have decisive influence over operations.",
+   "end": 192.2
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 193.7,
+   "orig_lang": "en",
+   "orig_text": "How long is the first permit valid?",
+   "answer_start": 199.98,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge gäller tillståndet första gången?",
+   "end": 203.95
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 205.45,
+   "orig_lang": "sv",
+   "orig_text": "Normalt två år. Vid förlängning kontrolleras att företaget drivs enligt planen och kan försörja dig.",
+   "answer_start": 221.71,
+   "answer_lang": "en",
+   "answer_text": "Usually two years. At extension, whether the business operates as planned and can support you is checked.",
+   "end": 229.56
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 231.06,
+   "orig_lang": "en",
+   "orig_text": "After four years as an entrepreneur I can receive a permanent permit, is that right?",
+   "answer_start": 241.67,
+   "answer_lang": "sv",
+   "answer_text": "Efter fyra år som företagare kan jag få permanent tillstånd, stämmer det?",
+   "end": 247.43
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 248.93,
+   "orig_lang": "sv",
+   "orig_text": "Ja, efter fyra år kan permanent tillstånd prövas om företaget är lönsamt och du kan försörja dig.",
+   "answer_start": 263.79,
+   "answer_lang": "en",
+   "answer_text": "Yes, after four years if the business is profitable and you can support yourself, a permanent permit can be examined.",
+   "end": 271.51
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 273.01,
+   "orig_lang": "en",
+   "orig_text": "My wife wants to work in the restaurant. Does she need her own work permit?",
+   "answer_start": 284.04,
+   "answer_lang": "sv",
+   "answer_text": "Min fru vill arbeta i restaurangen. Behöver hon eget arbetstillstånd?",
+   "end": 291.68
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 293.18,
+   "orig_lang": "sv",
+   "orig_text": "Som medföljande familjemedlem får hon tillstånd och rätt att arbeta, även i ditt företag.",
+   "answer_start": 306.05,
+   "answer_lang": "en",
+   "answer_text": "As an accompanying family member she receives a permit and right to work, and can also work in your business.",
+   "end": 313.09
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 314.59,
+   "orig_lang": "en",
+   "orig_text": "I'll attach the business plan, bank certificates and experience documents. I've also taken Swedish courses.",
+   "answer_start": 330.06,
+   "answer_lang": "sv",
+   "answer_text": "Jag bifogar affärsplan, bankintyg och bevis på min erfarenhet. Jag har också gått en kurs i svenska.",
+   "end": 339.34
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 340.84,
+   "orig_lang": "sv",
+   "orig_text": "Bra. Registrera inte företaget och börja inte driva det förrän tillståndet är beviljat.",
+   "answer_start": 355.5,
+   "answer_lang": "en",
+   "answer_text": "Good. Don't register or start operating the business before the permit is approved.",
+   "end": 361.83
+  }
+ ],
+ "duration": 364.09
+}

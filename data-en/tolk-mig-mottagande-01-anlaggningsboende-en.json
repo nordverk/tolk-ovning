@@ -1,0 +1,282 @@
+{
+ "title": "安置住所 (Anläggningsboende för asylsökande)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till anläggningsboendet. Du ska dela rum med en annan asylsökande och kök och badrum är gemensamma.",
+   "en": "Welcome to the accommodation centre. You share a room with another asylum seeker, and kitchen and bathroom are shared."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag låsa in mina saker? Jag har passkopior och mediciner i väskan.",
+   "en": "Can I lock up my things? My bag has passport copies and medicine."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du får ett låsbart skåp. Värdesaker ansvarar du själv för, så förvara dem i skåpet och lås alltid.",
+   "en": "You have a lockable locker. Valuables are your own responsibility, keep them in the locker and always locked."
+  },
+  {
+   "speaker": "client",
+   "sv": "Serveras mat här eller ska jag laga själv?",
+   "en": "Are meals provided here or do we cook ourselves?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "På det här boendet lagar ni mat själva i det gemensamma köket. Dagersättningen är därför högre, sjuttioen kronor per dag.",
+   "en": "At this centre you cook yourselves in the shared kitchen. That's why the daily allowance is higher, seventy-one kronor a day."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vilka regler gäller på boendet? Får jag ha besök av vänner?",
+   "en": "What are the rules at the centre? Can friends visit?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Besök är tillåtet dagtid i besöksrummet. Det ska vara tyst efter klockan tio på kvällen och rökning sker utomhus.",
+   "en": "Visitors can be received in the visiting room during the day. Keep quiet after ten in the evening, and smoke outdoors."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill flytta till min kusin i en annan stad i stället. Får jag det?",
+   "en": "I'd like to move to my cousin's in another town. Is that allowed?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan ordna eget boende, men då måste du meddela Migrationsverket ny adress och du får ingen hyresersättning.",
+   "en": "You can arrange your own housing, but must notify the Migration Agency of the new address, and there's no rent subsidy."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur får jag post och kallelser från Migrationsverket?",
+   "en": "How do I receive post and Migration Agency summonses?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Posten delas ut vid receptionen varje vardag. Det är viktigt att du hämtar den, eftersom kallelser och beslut skickas dit.",
+   "en": "Post is distributed at reception every weekday. Be sure to collect it, because summonses and decisions are sent there."
+  },
+  {
+   "speaker": "client",
+   "sv": "Finns det tvättmaskin och internet på boendet?",
+   "en": "Does the centre have a washing machine and internet?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tvättstugan bokas på listan i korridoren. Trådlöst internet finns i dagrummet.",
+   "en": "The laundry room is booked on a list in the corridor. There's wireless internet in the common room."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag blir sjuk eller känner mig otrygg på boendet, vem pratar jag med?",
+   "en": "If I fall ill or feel unsafe at the centre, who do I talk to?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Prata med boendepersonalen eller mottagningsenheten. Vid akuta hot ringer du polisen på etthundraelfa.",
+   "en": "Talk to centre staff or the reception unit. In acute threat, call the police on 112."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack för informationen. Jag ska köpa mat i dag och lära känna min rumskamrat.",
+   "en": "Thank you for the information. I'll buy food today and meet my roommate."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till anläggningsboendet. Du ska dela rum med en annan asylsökande och kök och badrum är gemensamma.",
+   "answer_start": 17.32,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the accommodation centre. You share a room with another asylum seeker, and kitchen and bathroom are shared.",
+   "end": 25.74
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 27.24,
+   "orig_lang": "en",
+   "orig_text": "Can I lock up my things? My bag has passport copies and medicine.",
+   "answer_start": 38.27,
+   "answer_lang": "sv",
+   "answer_text": "Får jag låsa in mina saker? Jag har passkopior och mediciner i väskan.",
+   "end": 45.38
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 46.88,
+   "orig_lang": "sv",
+   "orig_text": "Du får ett låsbart skåp. Värdesaker ansvarar du själv för, så förvara dem i skåpet och lås alltid.",
+   "answer_start": 63.92,
+   "answer_lang": "en",
+   "answer_text": "You have a lockable locker. Valuables are your own responsibility, keep them in the locker and always locked.",
+   "end": 71.7
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 73.2,
+   "orig_lang": "en",
+   "orig_text": "Are meals provided here or do we cook ourselves?",
+   "answer_start": 80.9,
+   "answer_lang": "sv",
+   "answer_text": "Serveras mat här eller ska jag laga själv?",
+   "end": 85.11
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 86.61,
+   "orig_lang": "sv",
+   "orig_text": "På det här boendet lagar ni mat själva i det gemensamma köket. Dagersättningen är därför högre, sjuttioen kronor per dag.",
+   "answer_start": 105.3,
+   "answer_lang": "en",
+   "answer_text": "At this centre you cook yourselves in the shared kitchen. That's why the daily allowance is higher, seventy-one kronor a day.",
+   "end": 113.85
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 115.35,
+   "orig_lang": "en",
+   "orig_text": "What are the rules at the centre? Can friends visit?",
+   "answer_start": 124.37,
+   "answer_lang": "sv",
+   "answer_text": "Vilka regler gäller på boendet? Får jag ha besök av vänner?",
+   "end": 130.88
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 132.38,
+   "orig_lang": "sv",
+   "orig_text": "Besök är tillåtet dagtid i besöksrummet. Det ska vara tyst efter klockan tio på kvällen och rökning sker utomhus.",
+   "answer_start": 151.16,
+   "answer_lang": "en",
+   "answer_text": "Visitors can be received in the visiting room during the day. Keep quiet after ten in the evening, and smoke outdoors.",
+   "end": 159.7
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 161.2,
+   "orig_lang": "en",
+   "orig_text": "I'd like to move to my cousin's in another town. Is that allowed?",
+   "answer_start": 171.39,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill flytta till min kusin i en annan stad i stället. Får jag det?",
+   "end": 178.18
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 179.68,
+   "orig_lang": "sv",
+   "orig_text": "Du kan ordna eget boende, men då måste du meddela Migrationsverket ny adress och du får ingen hyresersättning.",
+   "answer_start": 194.77,
+   "answer_lang": "en",
+   "answer_text": "You can arrange your own housing, but must notify the Migration Agency of the new address, and there's no rent subsidy.",
+   "end": 202.5
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 204.0,
+   "orig_lang": "en",
+   "orig_text": "How do I receive post and Migration Agency summonses?",
+   "answer_start": 212.45,
+   "answer_lang": "sv",
+   "answer_text": "Hur får jag post och kallelser från Migrationsverket?",
+   "end": 217.17
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 218.67,
+   "orig_lang": "sv",
+   "orig_text": "Posten delas ut vid receptionen varje vardag. Det är viktigt att du hämtar den, eftersom kallelser och beslut skickas dit.",
+   "answer_start": 237.4,
+   "answer_lang": "en",
+   "answer_text": "Post is distributed at reception every weekday. Be sure to collect it, because summonses and decisions are sent there.",
+   "end": 245.77
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 247.27,
+   "orig_lang": "en",
+   "orig_text": "Does the centre have a washing machine and internet?",
+   "answer_start": 254.04,
+   "answer_lang": "sv",
+   "answer_text": "Finns det tvättmaskin och internet på boendet?",
+   "end": 258.3
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 259.8,
+   "orig_lang": "sv",
+   "orig_text": "Tvättstugan bokas på listan i korridoren. Trådlöst internet finns i dagrummet.",
+   "answer_start": 274.45,
+   "answer_lang": "en",
+   "answer_text": "The laundry room is booked on a list in the corridor. There's wireless internet in the common room.",
+   "end": 281.19
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 282.69,
+   "orig_lang": "en",
+   "orig_text": "If I fall ill or feel unsafe at the centre, who do I talk to?",
+   "answer_start": 291.94,
+   "answer_lang": "sv",
+   "answer_text": "Om jag blir sjuk eller känner mig otrygg på boendet, vem pratar jag med?",
+   "end": 297.37
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 298.87,
+   "orig_lang": "sv",
+   "orig_text": "Prata med boendepersonalen eller mottagningsenheten. Vid akuta hot ringer du polisen på etthundraelfa.",
+   "answer_start": 316.29,
+   "answer_lang": "en",
+   "answer_text": "Talk to centre staff or the reception unit. In acute threat, call the police on 112.",
+   "end": 324.16
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 325.66,
+   "orig_lang": "en",
+   "orig_text": "Thank you for the information. I'll buy food today and meet my roommate.",
+   "answer_start": 336.92,
+   "answer_lang": "sv",
+   "answer_text": "Tack för informationen. Jag ska köpa mat i dag och lära känna min rumskamrat.",
+   "end": 344.31
+  }
+ ],
+ "duration": 346.53
+}

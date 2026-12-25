@@ -1,0 +1,282 @@
+{
+ "title": "老年人监护人申请 (God man – äldre)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har svårt att betala räkningar och förstå brev från myndigheter. Vi pratar om god man.",
+   "en": "You have difficulty paying bills and understanding official letters. Let's talk about a guardian, a god man."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag glömmer räkningar och har fått inkasso två gånger. Min son bor i Kina och kan inte hjälpa varje månad.",
+   "en": "I forget bills and have received debt collection notices twice. My son lives in China and can't help every month."
+  },
+  {
+   "speaker": "soc",
+   "sv": "En god man hjälper till att bevaka rättigheter, förvalta egendom och sörja för person, utifrån ditt behov.",
+   "en": "A god man helps, according to your needs, to safeguard your rights, manage your property and look after personal matters."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bestämmer god man över mig då? Jag vill fortfarande bestämma själv om mitt liv.",
+   "en": "Will the guardian decide for me then? I still want to decide my own life."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, godmanskap är frivilligt och du behåller din rättshandlingsförmåga. Förvaltare är mer ingripande och beslutas av tingsrätten.",
+   "en": "No, a god man is voluntary and you keep your legal capacity. A förvaltare is a stronger intervention, decided by the district court."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vem kan bli god man? Jag känner ingen i Sverige som jag litar på med pengar.",
+   "en": "Who can be a guardian? I don't know anyone in Sweden I trust with money."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Överförmyndaren föreslår en lämplig person som kontrolleras. Du får träffa personen innan tingsrätten beslutar.",
+   "en": "The chief guardian's office will recommend a vetted, suitable person. You'll meet them before the district court decides."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad kostar det? Min pension är låg och hyran har höjts.",
+   "en": "How much does it cost? My pension is low and the rent has gone up."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Arvodet betalas av dig om inkomsten överstiger gränsen, annars av kommunen. Överförmyndaren räknar ut det.",
+   "en": "If your income exceeds the threshold you pay the fee, otherwise the municipality pays. The chief guardian's office calculates it."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan god man hjälpa med ansökan om bostadstillägg och hemtjänst också?",
+   "en": "Can the guardian also help apply for housing allowance and home care?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, om uppdraget omfattar bevaka rätt. Uppdragets omfattning skrivs i beslutet från tingsrätten.",
+   "en": "Yes, if the mandate includes safeguarding rights. The scope is stated in the district court's decision."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag behöver läkarintyg, eller hur? Min läkare känner till min minnesproblematik.",
+   "en": "I need a doctor's certificate, right? My doctor knows about my memory problems."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, ansökan till överförmyndaren bifogas läkarintyg och social utredning. Handläggningen tar några månader.",
+   "en": "Yes, the application to the chief guardian's office needs a doctor's certificate and a social investigation. Processing takes a few months."
+  },
+  {
+   "speaker": "client",
+   "sv": "Under tiden, kan någon hjälpa mig med autogiro så räkningarna betalas i tid?",
+   "en": "In the meantime, can someone help me set up direct debit so bills are paid on time?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Banken kan ordna autogiro och e-faktura. Vi bokar tid med tolk på banken nästa vecka.",
+   "en": "The bank can arrange direct debit and e-invoices. We'll book the bank next week with an interpreter."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bra. Jag vill ha hjälp, men jag vill bli tillfrågad innan stora beslut tas.",
+   "en": "Okay. I want help, but I want to be consulted before major decisions."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har svårt att betala räkningar och förstå brev från myndigheter. Vi pratar om god man.",
+   "answer_start": 14.7,
+   "answer_lang": "en",
+   "answer_text": "You have difficulty paying bills and understanding official letters. Let's talk about a guardian, a god man.",
+   "end": 22.74
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 24.24,
+   "orig_lang": "en",
+   "orig_text": "I forget bills and have received debt collection notices twice. My son lives in China and can't help every month.",
+   "answer_start": 40.18,
+   "answer_lang": "sv",
+   "answer_text": "Jag glömmer räkningar och har fått inkasso två gånger. Min son bor i Kina och kan inte hjälpa varje månad.",
+   "end": 49.18
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 50.68,
+   "orig_lang": "sv",
+   "orig_text": "En god man hjälper till att bevaka rättigheter, förvalta egendom och sörja för person, utifrån ditt behov.",
+   "answer_start": 65.49,
+   "answer_lang": "en",
+   "answer_text": "A god man helps, according to your needs, to safeguard your rights, manage your property and look after personal matters.",
+   "end": 73.5
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 75.0,
+   "orig_lang": "en",
+   "orig_text": "Will the guardian decide for me then? I still want to decide my own life.",
+   "answer_start": 86.45,
+   "answer_lang": "sv",
+   "answer_text": "Bestämmer god man över mig då? Jag vill fortfarande bestämma själv om mitt liv.",
+   "end": 93.75
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 95.25,
+   "orig_lang": "sv",
+   "orig_text": "Nej, godmanskap är frivilligt och du behåller din rättshandlingsförmåga. Förvaltare är mer ingripande och beslutas av tingsrätten.",
+   "answer_start": 115.67,
+   "answer_lang": "en",
+   "answer_text": "No, a god man is voluntary and you keep your legal capacity. A förvaltare is a stronger intervention, decided by the district court.",
+   "end": 125.58
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 127.08,
+   "orig_lang": "en",
+   "orig_text": "Who can be a guardian? I don't know anyone in Sweden I trust with money.",
+   "answer_start": 137.87,
+   "answer_lang": "sv",
+   "answer_text": "Vem kan bli god man? Jag känner ingen i Sverige som jag litar på med pengar.",
+   "end": 144.87
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 146.37,
+   "orig_lang": "sv",
+   "orig_text": "Överförmyndaren föreslår en lämplig person som kontrolleras. Du får träffa personen innan tingsrätten beslutar.",
+   "answer_start": 163.93,
+   "answer_lang": "en",
+   "answer_text": "The chief guardian's office will recommend a vetted, suitable person. You'll meet them before the district court decides.",
+   "end": 172.45
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 173.95,
+   "orig_lang": "en",
+   "orig_text": "How much does it cost? My pension is low and the rent has gone up.",
+   "answer_start": 184.6,
+   "answer_lang": "sv",
+   "answer_text": "Vad kostar det? Min pension är låg och hyran har höjts.",
+   "end": 190.99
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 192.49,
+   "orig_lang": "sv",
+   "orig_text": "Arvodet betalas av dig om inkomsten överstiger gränsen, annars av kommunen. Överförmyndaren räknar ut det.",
+   "answer_start": 210.86,
+   "answer_lang": "en",
+   "answer_text": "If your income exceeds the threshold you pay the fee, otherwise the municipality pays. The chief guardian's office calculates it.",
+   "end": 220.13
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 221.63,
+   "orig_lang": "en",
+   "orig_text": "Can the guardian also help apply for housing allowance and home care?",
+   "answer_start": 230.83,
+   "answer_lang": "sv",
+   "answer_text": "Kan god man hjälpa med ansökan om bostadstillägg och hemtjänst också?",
+   "end": 236.29
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 237.79,
+   "orig_lang": "sv",
+   "orig_text": "Ja, om uppdraget omfattar bevaka rätt. Uppdragets omfattning skrivs i beslutet från tingsrätten.",
+   "answer_start": 255.06,
+   "answer_lang": "en",
+   "answer_text": "Yes, if the mandate includes safeguarding rights. The scope is stated in the district court's decision.",
+   "end": 262.98
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 264.48,
+   "orig_lang": "en",
+   "orig_text": "I need a doctor's certificate, right? My doctor knows about my memory problems.",
+   "answer_start": 276.96,
+   "answer_lang": "sv",
+   "answer_text": "Jag behöver läkarintyg, eller hur? Min läkare känner till min minnesproblematik.",
+   "end": 284.9
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 286.4,
+   "orig_lang": "sv",
+   "orig_text": "Ja, ansökan till överförmyndaren bifogas läkarintyg och social utredning. Handläggningen tar några månader.",
+   "answer_start": 305.15,
+   "answer_lang": "en",
+   "answer_text": "Yes, the application to the chief guardian's office needs a doctor's certificate and a social investigation. Processing takes a few months.",
+   "end": 314.94
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 316.44,
+   "orig_lang": "en",
+   "orig_text": "In the meantime, can someone help me set up direct debit so bills are paid on time?",
+   "answer_start": 327.23,
+   "answer_lang": "sv",
+   "answer_text": "Under tiden, kan någon hjälpa mig med autogiro så räkningarna betalas i tid?",
+   "end": 333.2
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 334.7,
+   "orig_lang": "sv",
+   "orig_text": "Banken kan ordna autogiro och e-faktura. Vi bokar tid med tolk på banken nästa vecka.",
+   "answer_start": 350.2,
+   "answer_lang": "en",
+   "answer_text": "The bank can arrange direct debit and e-invoices. We'll book the bank next week with an interpreter.",
+   "end": 357.66
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 359.16,
+   "orig_lang": "en",
+   "orig_text": "Okay. I want help, but I want to be consulted before major decisions.",
+   "answer_start": 370.84,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Jag vill ha hjälp, men jag vill bli tillfrågad innan stora beslut tas.",
+   "end": 377.93
+  }
+ ],
+ "duration": 380.15
+}

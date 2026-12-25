@@ -1,0 +1,282 @@
+{
+ "title": "疾病津贴 sjukpenning (Sjukpenning)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du ansöker om sjukpenning efter 14 dagars sjuklön från arbetsgivaren. Läkarintyget är inskickat.",
+   "en": "After the employer pays sick pay for 14 days, you apply for sickness benefit. The medical certificate has been submitted."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har utmattningssyndrom och är sjukskriven 100 procent i fyra veckor till.",
+   "en": "I have exhaustion syndrome and am on full-time sick leave for another four weeks."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Försäkringskassan bedömer arbetsförmågan mot ditt vanliga arbete de första 90 dagarna, sedan mot hela arbetsmarknaden.",
+   "en": "For the first 90 days the Social Insurance Agency assesses work capacity against your usual job, afterwards against the whole labour market."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad betyder rehabiliteringskedjan? Jag är rädd att förlora ersättningen efter 180 dagar.",
+   "en": "What does the rehabilitation chain mean? I'm afraid of losing benefit after 180 days."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vid dag 180 prövas arbetsförmågan mot normalt förekommande arbete, med undantag om återgång är sannolik.",
+   "en": "At day 180, work capacity is assessed against normally occurring work, with exceptions if return is likely."
+  },
+  {
+   "speaker": "client",
+   "sv": "Läkaren föreslår upptrappning: 25 procent arbete efter en månad med anpassade uppgifter.",
+   "en": "The doctor suggests a gradual increase: 25 per cent work after a month, with adapted tasks."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Partiell sjukskrivning är ofta bra för återgång. Arbetsgivaren ska göra rehabiliteringsplan och anpassningar.",
+   "en": "Part-time sick leave often helps return to work. The employer should draw up a rehabilitation plan and adaptations."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur mycket sjukpenning får jag? Lönen är 32 000 kronor i månaden.",
+   "en": "How much sickness benefit can I get? My salary is 32,000 kronor a month."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Sjukpenningen är knappt 80 procent av sjukpenninggrundande inkomst upp till taket, med karensavdrag första dagen.",
+   "en": "Sickness benefit is about 80 per cent of your sickness-benefit qualifying income up to a ceiling, with a qualifying deduction on the first day."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har också kollektivavtal med extra ersättning. Ska jag anmäla det?",
+   "en": "I also have supplementary compensation under the collective agreement. Do I need to declare it?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Avtalsförsäkring via AFA kan ge kompletterande ersättning. Anmäl dit separat med läkarintyg.",
+   "en": "Agreement insurance through AFA can provide supplementary compensation. Claim it separately with the medical certificate."
+  },
+  {
+   "speaker": "client",
+   "sv": "Måste jag delta i möte med Försäkringskassan och arbetsgivaren? Jag orkar knappt prata.",
+   "en": "Do I have to attend meetings with the Social Insurance Agency and employer? I hardly have energy to talk."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Avstämningsmöte planeras när det behövs för rehabiliteringen. Du kan ha stödperson och tolk med.",
+   "en": "When rehabilitation is needed, coordination meetings are planned. You can bring a support person and an interpreter."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill bli frisk och arbeta igen, men i lagom takt utan att krascha.",
+   "en": "I want to recover and work again, but at a reasonable pace without collapsing."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Beslut om sjukpenning kommer inom 30 dagar. Anmäl ändringar i arbetsförmåga direkt.",
+   "en": "The sickness benefit decision is made within 30 days. Report changes in work capacity immediately."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Skicka information om rehabilitering på kinesiska om det går.",
+   "en": "Thank you. If possible, send rehabilitation information in Chinese."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du ansöker om sjukpenning efter 14 dagars sjuklön från arbetsgivaren. Läkarintyget är inskickat.",
+   "answer_start": 16.94,
+   "answer_lang": "en",
+   "answer_text": "After the employer pays sick pay for 14 days, you apply for sickness benefit. The medical certificate has been submitted.",
+   "end": 26.01
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 27.51,
+   "orig_lang": "en",
+   "orig_text": "I have exhaustion syndrome and am on full-time sick leave for another four weeks.",
+   "answer_start": 37.65,
+   "answer_lang": "sv",
+   "answer_text": "Jag har utmattningssyndrom och är sjukskriven 100 procent i fyra veckor till.",
+   "end": 43.97
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 45.47,
+   "orig_lang": "sv",
+   "orig_text": "Försäkringskassan bedömer arbetsförmågan mot ditt vanliga arbete de första 90 dagarna, sedan mot hela arbetsmarknaden.",
+   "answer_start": 61.71,
+   "answer_lang": "en",
+   "answer_text": "For the first 90 days the Social Insurance Agency assesses work capacity against your usual job, afterwards against the whole labour market.",
+   "end": 71.34
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 72.84,
+   "orig_lang": "en",
+   "orig_text": "What does the rehabilitation chain mean? I'm afraid of losing benefit after 180 days.",
+   "answer_start": 87.42,
+   "answer_lang": "sv",
+   "answer_text": "Vad betyder rehabiliteringskedjan? Jag är rädd att förlora ersättningen efter 180 dagar.",
+   "end": 95.96
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 97.46,
+   "orig_lang": "sv",
+   "orig_text": "Vid dag 180 prövas arbetsförmågan mot normalt förekommande arbete, med undantag om återgång är sannolik.",
+   "answer_start": 113.79,
+   "answer_lang": "en",
+   "answer_text": "At day 180, work capacity is assessed against normally occurring work, with exceptions if return is likely.",
+   "end": 122.19
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 123.69,
+   "orig_lang": "en",
+   "orig_text": "The doctor suggests a gradual increase: 25 per cent work after a month, with adapted tasks.",
+   "answer_start": 137.06,
+   "answer_lang": "sv",
+   "answer_text": "Läkaren föreslår upptrappning: 25 procent arbete efter en månad med anpassade uppgifter.",
+   "end": 144.77
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 146.27,
+   "orig_lang": "sv",
+   "orig_text": "Partiell sjukskrivning är ofta bra för återgång. Arbetsgivaren ska göra rehabiliteringsplan och anpassningar.",
+   "answer_start": 163.03,
+   "answer_lang": "en",
+   "answer_text": "Part-time sick leave often helps return to work. The employer should draw up a rehabilitation plan and adaptations.",
+   "end": 171.72
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 173.22,
+   "orig_lang": "en",
+   "orig_text": "How much sickness benefit can I get? My salary is 32,000 kronor a month.",
+   "answer_start": 186.63,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket sjukpenning får jag? Lönen är 32 000 kronor i månaden.",
+   "end": 194.04
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 195.54,
+   "orig_lang": "sv",
+   "orig_text": "Sjukpenningen är knappt 80 procent av sjukpenninggrundande inkomst upp till taket, med karensavdrag första dagen.",
+   "answer_start": 210.85,
+   "answer_lang": "en",
+   "answer_text": "Sickness benefit is about 80 per cent of your sickness-benefit qualifying income up to a ceiling, with a qualifying deduction on the first day.",
+   "end": 219.78
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 221.28,
+   "orig_lang": "en",
+   "orig_text": "I also have supplementary compensation under the collective agreement. Do I need to declare it?",
+   "answer_start": 234.51,
+   "answer_lang": "sv",
+   "answer_text": "Jag har också kollektivavtal med extra ersättning. Ska jag anmäla det?",
+   "end": 241.45
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 242.95,
+   "orig_lang": "sv",
+   "orig_text": "Avtalsförsäkring via AFA kan ge kompletterande ersättning. Anmäl dit separat med läkarintyg.",
+   "answer_start": 259.62,
+   "answer_lang": "en",
+   "answer_text": "Agreement insurance through AFA can provide supplementary compensation. Claim it separately with the medical certificate.",
+   "end": 268.46
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 269.96,
+   "orig_lang": "en",
+   "orig_text": "Do I have to attend meetings with the Social Insurance Agency and employer? I hardly have energy to talk.",
+   "answer_start": 284.36,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag delta i möte med Försäkringskassan och arbetsgivaren? Jag orkar knappt prata.",
+   "end": 292.76
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 294.26,
+   "orig_lang": "sv",
+   "orig_text": "Avstämningsmöte planeras när det behövs för rehabiliteringen. Du kan ha stödperson och tolk med.",
+   "answer_start": 309.91,
+   "answer_lang": "en",
+   "answer_text": "When rehabilitation is needed, coordination meetings are planned. You can bring a support person and an interpreter.",
+   "end": 318.29
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 319.79,
+   "orig_lang": "en",
+   "orig_text": "I want to recover and work again, but at a reasonable pace without collapsing.",
+   "answer_start": 329.83,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill bli frisk och arbeta igen, men i lagom takt utan att krascha.",
+   "end": 335.6
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 337.1,
+   "orig_lang": "sv",
+   "orig_text": "Beslut om sjukpenning kommer inom 30 dagar. Anmäl ändringar i arbetsförmåga direkt.",
+   "answer_start": 352.52,
+   "answer_lang": "en",
+   "answer_text": "The sickness benefit decision is made within 30 days. Report changes in work capacity immediately.",
+   "end": 360.53
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 362.03,
+   "orig_lang": "en",
+   "orig_text": "Thank you. If possible, send rehabilitation information in Chinese.",
+   "answer_start": 373.62,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Skicka information om rehabilitering på kinesiska om det går.",
+   "end": 380.35
+  }
+ ],
+ "duration": 382.57
+}

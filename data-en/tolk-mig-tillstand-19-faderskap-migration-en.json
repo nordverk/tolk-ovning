@@ -1,0 +1,282 @@
+{
+ "title": "移民案件中的父子关系 (Faderskap i migrationsärende)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Ni har fått barn i Sverige och är inte gifta. Då ska faderskapet fastställas hos socialtjänstens familjerätt.",
+   "en": "You've had a child in Sweden and aren't married. Paternity should be confirmed at social services' family law department."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är pappan och har uppehållstillstånd. Mamman väntar på asylbeslut. Vad ska vi göra?",
+   "en": "I'm the father and have a residence permit. Mum is awaiting an asylum decision. What should we do?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ni bokar tid hos familjerätten, visar legitimation och barnets födelsebevis från sjukhuset.",
+   "en": "Book the family law department and show ID documents and the hospital's birth certificate for the child."
+  },
+  {
+   "speaker": "client",
+   "sv": "Behöver vi DNA-test för att fastställa faderskapet?",
+   "en": "Is DNA testing needed to confirm paternity?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Om ni är överens och det inte finns skäl att tvivla räcker en faderskapsbekräftelse som ni skriver under.",
+   "en": "If you agree and there's no reason for doubt, signing a paternity confirmation suffices."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad betyder fastställt faderskap för barnets uppehållstillstånd?",
+   "en": "What does paternity confirmation mean for the child's residence permit?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Barnet kan ansöka om tillstånd på grund av anknytning till dig som förälder med tillstånd, eller ingå i mammans asylärende.",
+   "en": "The child can apply for a permit based on ties to you as a parent with a permit, or be included in Mum's asylum case."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan barnet bli svensk medborgare eftersom jag har permanent tillstånd?",
+   "en": "Because I have a permanent permit, can the child become a Swedish citizen?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Barn till svensk medborgare blir medborgare vid födseln, men permanent tillstånd räcker inte. Barnet kan senare anmälas efter hemvisttid.",
+   "en": "Children of Swedish citizens are citizens from birth, but permanent permits aren't enough. The child can notify after residing for a period."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi vill ha gemensam vårdnad om barnet. Hur ordnar vi det?",
+   "en": "We want joint custody of the child. How is that arranged?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vid faderskapsbekräftelsen kan ni anmäla gemensam vårdnad till Skatteverket. Annars har mamman ensam vårdnad.",
+   "en": "When confirming paternity you can notify the Tax Agency of joint custody. Otherwise Mum has sole custody."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mamman har inget personnummer ännu, bara LMA-kort. Går det ändå?",
+   "en": "Mum doesn't have a personal identity number yet, only an LMA card. Is that okay?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, familjerätten kan fastställa faderskap även om mamman är asylsökande. Ta med LMA-kort och pass om ni har.",
+   "en": "Yes, even if Mum is an asylum seeker, the family law department can confirm paternity. Bring the LMA card and passport if available."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer med underhåll och barnbidrag?",
+   "en": "What happens with maintenance and child benefit?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Som förälder är du underhållsskyldig. Barnbidrag betalas när barnet är folkbokfört och har tillstånd.",
+   "en": "As a parent you have maintenance obligations. Child benefit is paid once the child is registered in the population register and has a permit."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi bokar tid hos familjerätten nästa vecka och tar med alla handlingar.",
+   "en": "We'll book the family law department next week and bring all documents."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ni har fått barn i Sverige och är inte gifta. Då ska faderskapet fastställas hos socialtjänstens familjerätt.",
+   "answer_start": 17.41,
+   "answer_lang": "en",
+   "answer_text": "You've had a child in Sweden and aren't married. Paternity should be confirmed at social services' family law department.",
+   "end": 25.91
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 27.41,
+   "orig_lang": "en",
+   "orig_text": "I'm the father and have a residence permit. Mum is awaiting an asylum decision. What should we do?",
+   "answer_start": 42.7,
+   "answer_lang": "sv",
+   "answer_text": "Jag är pappan och har uppehållstillstånd. Mamman väntar på asylbeslut. Vad ska vi göra?",
+   "end": 52.06
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 53.56,
+   "orig_lang": "sv",
+   "orig_text": "Ni bokar tid hos familjerätten, visar legitimation och barnets födelsebevis från sjukhuset.",
+   "answer_start": 67.34,
+   "answer_lang": "en",
+   "answer_text": "Book the family law department and show ID documents and the hospital's birth certificate for the child.",
+   "end": 74.11
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 75.61,
+   "orig_lang": "en",
+   "orig_text": "Is DNA testing needed to confirm paternity?",
+   "answer_start": 83.03,
+   "answer_lang": "sv",
+   "answer_text": "Behöver vi DNA-test för att fastställa faderskapet?",
+   "end": 87.9
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 89.4,
+   "orig_lang": "sv",
+   "orig_text": "Om ni är överens och det inte finns skäl att tvivla räcker en faderskapsbekräftelse som ni skriver under.",
+   "answer_start": 103.25,
+   "answer_lang": "en",
+   "answer_text": "If you agree and there's no reason for doubt, signing a paternity confirmation suffices.",
+   "end": 109.35
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 110.85,
+   "orig_lang": "en",
+   "orig_text": "What does paternity confirmation mean for the child's residence permit?",
+   "answer_start": 119.54,
+   "answer_lang": "sv",
+   "answer_text": "Vad betyder fastställt faderskap för barnets uppehållstillstånd?",
+   "end": 125.06
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 126.56,
+   "orig_lang": "sv",
+   "orig_text": "Barnet kan ansöka om tillstånd på grund av anknytning till dig som förälder med tillstånd, eller ingå i mammans asylärende.",
+   "answer_start": 142.3,
+   "answer_lang": "en",
+   "answer_text": "The child can apply for a permit based on ties to you as a parent with a permit, or be included in Mum's asylum case.",
+   "end": 150.1
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 151.6,
+   "orig_lang": "en",
+   "orig_text": "Because I have a permanent permit, can the child become a Swedish citizen?",
+   "answer_start": 160.9,
+   "answer_lang": "sv",
+   "answer_text": "Kan barnet bli svensk medborgare eftersom jag har permanent tillstånd?",
+   "end": 166.66
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 168.16,
+   "orig_lang": "sv",
+   "orig_text": "Barn till svensk medborgare blir medborgare vid födseln, men permanent tillstånd räcker inte. Barnet kan senare anmälas efter hemvisttid.",
+   "answer_start": 188.54,
+   "answer_lang": "en",
+   "answer_text": "Children of Swedish citizens are citizens from birth, but permanent permits aren't enough. The child can notify after residing for a period.",
+   "end": 198.67
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 200.17,
+   "orig_lang": "en",
+   "orig_text": "We want joint custody of the child. How is that arranged?",
+   "answer_start": 210.45,
+   "answer_lang": "sv",
+   "answer_text": "Vi vill ha gemensam vårdnad om barnet. Hur ordnar vi det?",
+   "end": 216.74
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 218.24,
+   "orig_lang": "sv",
+   "orig_text": "Vid faderskapsbekräftelsen kan ni anmäla gemensam vårdnad till Skatteverket. Annars har mamman ensam vårdnad.",
+   "answer_start": 235.99,
+   "answer_lang": "en",
+   "answer_text": "When confirming paternity you can notify the Tax Agency of joint custody. Otherwise Mum has sole custody.",
+   "end": 244.35
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 245.85,
+   "orig_lang": "en",
+   "orig_text": "Mum doesn't have a personal identity number yet, only an LMA card. Is that okay?",
+   "answer_start": 258.84,
+   "answer_lang": "sv",
+   "answer_text": "Mamman har inget personnummer ännu, bara LMA-kort. Går det ändå?",
+   "end": 266.15
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 267.65,
+   "orig_lang": "sv",
+   "orig_text": "Ja, familjerätten kan fastställa faderskap även om mamman är asylsökande. Ta med LMA-kort och pass om ni har.",
+   "answer_start": 286.24,
+   "answer_lang": "en",
+   "answer_text": "Yes, even if Mum is an asylum seeker, the family law department can confirm paternity. Bring the LMA card and passport if available.",
+   "end": 296.66
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 298.16,
+   "orig_lang": "en",
+   "orig_text": "What happens with maintenance and child benefit?",
+   "answer_start": 305.44,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer med underhåll och barnbidrag?",
+   "end": 309.34
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 310.84,
+   "orig_lang": "sv",
+   "orig_text": "Som förälder är du underhållsskyldig. Barnbidrag betalas när barnet är folkbokfört och har tillstånd.",
+   "answer_start": 326.96,
+   "answer_lang": "en",
+   "answer_text": "As a parent you have maintenance obligations. Child benefit is paid once the child is registered in the population register and has a permit.",
+   "end": 336.7
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 338.2,
+   "orig_lang": "en",
+   "orig_text": "We'll book the family law department next week and bring all documents.",
+   "answer_start": 347.59,
+   "answer_lang": "sv",
+   "answer_text": "Vi bokar tid hos familjerätten nästa vecka och tar med alla handlingar.",
+   "end": 353.0
+  }
+ ],
+ "duration": 355.2
+}

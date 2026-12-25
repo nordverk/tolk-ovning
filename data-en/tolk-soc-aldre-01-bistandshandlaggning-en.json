@@ -1,0 +1,282 @@
+{
+ "title": "养老援助评估面谈 (Biståndshandläggning – äldreomsorg)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen. Jag är biståndshandläggare och ska utreda ditt behov av stöd enligt socialtjänstlagen. Tolken har tystnadsplikt.",
+   "en": "Welcome. I'm a care needs assessor and will investigate what support you need under the Social Services Act. The interpreter is bound by confidentiality."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag är 82 år och bor ensam. Sedan jag föll i badrummet i mars vågar jag inte duscha själv.",
+   "en": "Thank you. I'm 82 and live alone. Since I fell in the bathroom in March, I don't dare shower on my own."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Berätta hur en vanlig dag ser ut. Vad klarar du själv och vad behöver du hjälp med?",
+   "en": "Tell me what an ordinary day looks like. What can you manage yourself, and what do you need help with?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag kan klä på mig långsamt, men knappar är svåra. Att laga mat och städa orkar jag inte längre.",
+   "en": "I can dress slowly, but buttons are difficult. I no longer have the strength to cook and clean."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Har du hemtjänst i dag, eller hjälper din dotter dig med inköp och tvätt?",
+   "en": "Do you have home care now? Or does your daughter help with shopping and laundry?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Dottern bor i Växjö och arbetar heltid. Hon handlar varannan vecka, men det räcker inte.",
+   "en": "My daughter lives in Växjö and works full-time. She helps me shop every two weeks, but it isn't enough."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi bedömer behovet individuellt: personlig omvårdnad, serviceinsatser och trygghet. Målet är att du ska kunna bo kvar hemma.",
+   "en": "We'll assess needs item by item: personal care, household services and a sense of security. The goal is for you to keep living at home."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill absolut bo kvar. Lägenheten har hiss och jag har bott här i trettio år.",
+   "en": "I very much want to stay here. The building has a lift, and I've lived here for thirty years."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag föreslår hemtjänst morgon och kväll, dusch två gånger i veckan samt städning varannan vecka. Hur låter det?",
+   "en": "I suggest home care morning and evening, showering twice a week, and cleaning every two weeks. How does that sound?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Det låter bra, men jag vill helst ha samma personal, särskilt vid duschning. Jag är blyg.",
+   "en": "That sounds good, but I'd like the same staff as much as possible, especially for showering. I'm rather shy."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi försöker ordna kontinuitet med en fast omsorgskontakt. Beslutet skickas hem inom två veckor och kan överklagas.",
+   "en": "We'll try to arrange a fixed care contact for continuity. The decision will be sent to your home within two weeks, and you can appeal."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad kostar det? Min pension är 14 200 kronor i månaden före skatt.",
+   "en": "How much does it cost? My pension is 14,200 kronor a month before tax."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Avgiften beräknas utifrån inkomst och förbehållsbelopp, så du behåller pengar till hyra och levnadskostnader. Högkostnadsskyddet gäller.",
+   "en": "The fee is calculated based on income and the protected amount, ensuring you keep enough for rent and living costs. The fee cap protection applies."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag blir sämre, kan jag få mer hjälp då, även på natten?",
+   "en": "If my health gets worse, can I get more help, including at night?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, då gör vi en ny bedömning. Det finns nattpatrull och trygghetslarm. Ring mig om behovet förändras.",
+   "en": "Yes, then we'll reassess. There are night patrols and a personal alarm. Call me if your needs change."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, det känns tryggt. Skriv gärna ner ditt telefonnummer med stora siffror.",
+   "en": "Thank you, that reassures me a lot. Please write your phone number in large digits."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen. Jag är biståndshandläggare och ska utreda ditt behov av stöd enligt socialtjänstlagen. Tolken har tystnadsplikt.",
+   "answer_start": 21.11,
+   "answer_lang": "en",
+   "answer_text": "Welcome. I'm a care needs assessor and will investigate what support you need under the Social Services Act. The interpreter is bound by confidentiality.",
+   "end": 32.05
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 33.55,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I'm 82 and live alone. Since I fell in the bathroom in March, I don't dare shower on my own.",
+   "answer_start": 50.71,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag är 82 år och bor ensam. Sedan jag föll i badrummet i mars vågar jag inte duscha själv.",
+   "end": 60.72
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 62.22,
+   "orig_lang": "sv",
+   "orig_text": "Berätta hur en vanlig dag ser ut. Vad klarar du själv och vad behöver du hjälp med?",
+   "answer_start": 75.43,
+   "answer_lang": "en",
+   "answer_text": "Tell me what an ordinary day looks like. What can you manage yourself, and what do you need help with?",
+   "end": 82.49
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 83.99,
+   "orig_lang": "en",
+   "orig_text": "I can dress slowly, but buttons are difficult. I no longer have the strength to cook and clean.",
+   "answer_start": 97.59,
+   "answer_lang": "sv",
+   "answer_text": "Jag kan klä på mig långsamt, men knappar är svåra. Att laga mat och städa orkar jag inte längre.",
+   "end": 106.4
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 107.9,
+   "orig_lang": "sv",
+   "orig_text": "Har du hemtjänst i dag, eller hjälper din dotter dig med inköp och tvätt?",
+   "answer_start": 118.63,
+   "answer_lang": "en",
+   "answer_text": "Do you have home care now? Or does your daughter help with shopping and laundry?",
+   "end": 124.27
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 125.77,
+   "orig_lang": "en",
+   "orig_text": "My daughter lives in Växjö and works full-time. She helps me shop every two weeks, but it isn't enough.",
+   "answer_start": 140.45,
+   "answer_lang": "sv",
+   "answer_text": "Dottern bor i Växjö och arbetar heltid. Hon handlar varannan vecka, men det räcker inte.",
+   "end": 148.88
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 150.38,
+   "orig_lang": "sv",
+   "orig_text": "Vi bedömer behovet individuellt: personlig omvårdnad, serviceinsatser och trygghet. Målet är att du ska kunna bo kvar hemma.",
+   "answer_start": 170.65,
+   "answer_lang": "en",
+   "answer_text": "We'll assess needs item by item: personal care, household services and a sense of security. The goal is for you to keep living at home.",
+   "end": 180.56
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 182.06,
+   "orig_lang": "en",
+   "orig_text": "I very much want to stay here. The building has a lift, and I've lived here for thirty years.",
+   "answer_start": 195.61,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill absolut bo kvar. Lägenheten har hiss och jag har bott här i trettio år.",
+   "end": 203.09
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 204.59,
+   "orig_lang": "sv",
+   "orig_text": "Jag föreslår hemtjänst morgon och kväll, dusch två gånger i veckan samt städning varannan vecka. Hur låter det?",
+   "answer_start": 221.68,
+   "answer_lang": "en",
+   "answer_text": "I suggest home care morning and evening, showering twice a week, and cleaning every two weeks. How does that sound?",
+   "end": 230.3
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 231.8,
+   "orig_lang": "en",
+   "orig_text": "That sounds good, but I'd like the same staff as much as possible, especially for showering. I'm rather shy.",
+   "answer_start": 247.04,
+   "answer_lang": "sv",
+   "answer_text": "Det låter bra, men jag vill helst ha samma personal, särskilt vid duschning. Jag är blyg.",
+   "end": 254.77
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 256.27,
+   "orig_lang": "sv",
+   "orig_text": "Vi försöker ordna kontinuitet med en fast omsorgskontakt. Beslutet skickas hem inom två veckor och kan överklagas.",
+   "answer_start": 274.77,
+   "answer_lang": "en",
+   "answer_text": "We'll try to arrange a fixed care contact for continuity. The decision will be sent to your home within two weeks, and you can appeal.",
+   "end": 283.72
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 285.22,
+   "orig_lang": "en",
+   "orig_text": "How much does it cost? My pension is 14,200 kronor a month before tax.",
+   "answer_start": 299.24,
+   "answer_lang": "sv",
+   "answer_text": "Vad kostar det? Min pension är 14 200 kronor i månaden före skatt.",
+   "end": 307.17
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 308.67,
+   "orig_lang": "sv",
+   "orig_text": "Avgiften beräknas utifrån inkomst och förbehållsbelopp, så du behåller pengar till hyra och levnadskostnader. Högkostnadsskyddet gäller.",
+   "answer_start": 329.12,
+   "answer_lang": "en",
+   "answer_text": "The fee is calculated based on income and the protected amount, ensuring you keep enough for rent and living costs. The fee cap protection applies.",
+   "end": 339.42
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 340.92,
+   "orig_lang": "en",
+   "orig_text": "If my health gets worse, can I get more help, including at night?",
+   "answer_start": 350.45,
+   "answer_lang": "sv",
+   "answer_text": "Om jag blir sämre, kan jag få mer hjälp då, även på natten?",
+   "end": 355.33
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 356.83,
+   "orig_lang": "sv",
+   "orig_text": "Ja, då gör vi en ny bedömning. Det finns nattpatrull och trygghetslarm. Ring mig om behovet förändras.",
+   "answer_start": 375.51,
+   "answer_lang": "en",
+   "answer_text": "Yes, then we'll reassess. There are night patrols and a personal alarm. Call me if your needs change.",
+   "end": 384.17
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 385.67,
+   "orig_lang": "en",
+   "orig_text": "Thank you, that reassures me a lot. Please write your phone number in large digits.",
+   "answer_start": 398.1,
+   "answer_lang": "sv",
+   "answer_text": "Tack, det känns tryggt. Skriv gärna ner ditt telefonnummer med stora siffror.",
+   "end": 405.37
+  }
+ ],
+ "duration": 407.62
+}

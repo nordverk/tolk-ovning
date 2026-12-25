@@ -1,0 +1,282 @@
+{
+ "title": "执行障碍与新申请 (Verkställighetshinder och ny prövning)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har fått avslag och beslutet har vunnit laga kraft. Nu vill du ansöka om ny prövning. Vad har förändrats?",
+   "en": "You've been refused and the decision is legally binding. Now you want to apply for a new examination. What has changed?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Efter beslutet greps min bror och polisen frågade efter mig. Min syster skickade en arresteringsorder med mitt namn.",
+   "en": "After the decision my younger brother was arrested, and the police asked where I was. My sister sent an arrest warrant with my name on it."
+  },
+  {
+   "speaker": "soc",
+   "sv": "För ny prövning krävs nya omständigheter som du inte kunnat åberopa tidigare och som utgör ett verkställighetshinder.",
+   "en": "A new examination requires new circumstances you couldn't present before, which constitute an impediment to enforcement."
+  },
+  {
+   "speaker": "client",
+   "sv": "Arresteringsordern utfärdades förra månaden, alltså efter domen. Det kunde jag inte visa tidigare.",
+   "en": "The arrest warrant was issued last month, after the judgment. I couldn't present it before."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Migrationsverket prövar först om omständigheterna är nya och om de kan antas utgöra hinder mot verkställighet.",
+   "en": "The Migration Agency first examines whether the circumstances are new and can be regarded as an impediment to enforcement."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag stanna i Sverige medan ni prövar den nya ansökan?",
+   "en": "Can I stay in Sweden while you examine the new application?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan begära inhibition, alltså att verkställigheten stoppas tills vidare. Verket beslutar om det snabbt.",
+   "en": "You can request a stay of enforcement, that is, a temporary halt to expulsion. The Migration Agency decides quickly."
+  },
+  {
+   "speaker": "client",
+   "sv": "Behöver jag ett nytt offentligt biträde för den här ansökan?",
+   "en": "Does this application need new public counsel?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Om ny prövning beviljas förordnas biträde. För själva hindersansökan får du oftast hjälp av ditt tidigare biträde eller en ideell organisation.",
+   "en": "If a new examination is granted, counsel is appointed. For the impediment application itself, your previous counsel or a non-profit organisation usually assists."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om Migrationsverket säger nej till ny prövning?",
+   "en": "What happens if the Migration Agency refuses a new examination?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då kan du överklaga till migrationsdomstolen. Verkställigheten kan ändå ske om domstolen inte beslutar om inhibition.",
+   "en": "Then you can appeal to the migration court. If the court doesn't order a stay, expulsion can still be enforced."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har också blivit sjuk, jag har fått diagnosen svår depression. Räknas det?",
+   "en": "I'm also ill, diagnosed with severe depression. Does that count?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Svår sjukdom kan i undantagsfall vara hinder, men det krävs läkarintyg som visar att resan eller vården i hemlandet är omöjlig.",
+   "en": "Serious illness can in exceptional cases constitute an impediment, but medical certificates must show that travel or treatment in the home country is impossible."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har intyg från psykiatrin. Jag bifogar det och arresteringsordern med översättning.",
+   "en": "I have a psychiatric certificate. I'll attach it with the arrest warrant and translations."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra. Skicka ansökan så snart som möjligt och behåll kopior på allt. Du får svar om inhibition inom några dagar.",
+   "en": "Good. Submit the application as soon as possible and keep copies of everything. Within a few days you'll receive an answer on the stay of enforcement."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag hoppas att ni ser att läget verkligen har förvärrats för mig.",
+   "en": "Thank you. I hope you see that my situation really has worsened."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har fått avslag och beslutet har vunnit laga kraft. Nu vill du ansöka om ny prövning. Vad har förändrats?",
+   "answer_start": 20.17,
+   "answer_lang": "en",
+   "answer_text": "You've been refused and the decision is legally binding. Now you want to apply for a new examination. What has changed?",
+   "end": 29.68
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 31.18,
+   "orig_lang": "en",
+   "orig_text": "After the decision my younger brother was arrested, and the police asked where I was. My sister sent an arrest warrant with my name on it.",
+   "answer_start": 48.53,
+   "answer_lang": "sv",
+   "answer_text": "Efter beslutet greps min bror och polisen frågade efter mig. Min syster skickade en arresteringsorder med mitt namn.",
+   "end": 58.18
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 59.68,
+   "orig_lang": "sv",
+   "orig_text": "För ny prövning krävs nya omständigheter som du inte kunnat åberopa tidigare och som utgör ett verkställighetshinder.",
+   "answer_start": 74.25,
+   "answer_lang": "en",
+   "answer_text": "A new examination requires new circumstances you couldn't present before, which constitute an impediment to enforcement.",
+   "end": 82.22
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 83.72,
+   "orig_lang": "en",
+   "orig_text": "The arrest warrant was issued last month, after the judgment. I couldn't present it before.",
+   "answer_start": 96.53,
+   "answer_lang": "sv",
+   "answer_text": "Arresteringsordern utfärdades förra månaden, alltså efter domen. Det kunde jag inte visa tidigare.",
+   "end": 105.43
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 106.93,
+   "orig_lang": "sv",
+   "orig_text": "Migrationsverket prövar först om omständigheterna är nya och om de kan antas utgöra hinder mot verkställighet.",
+   "answer_start": 121.65,
+   "answer_lang": "en",
+   "answer_text": "The Migration Agency first examines whether the circumstances are new and can be regarded as an impediment to enforcement.",
+   "end": 129.67
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 131.17,
+   "orig_lang": "en",
+   "orig_text": "Can I stay in Sweden while you examine the new application?",
+   "answer_start": 139.3,
+   "answer_lang": "sv",
+   "answer_text": "Får jag stanna i Sverige medan ni prövar den nya ansökan?",
+   "end": 143.89
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 145.39,
+   "orig_lang": "sv",
+   "orig_text": "Du kan begära inhibition, alltså att verkställigheten stoppas tills vidare. Verket beslutar om det snabbt.",
+   "answer_start": 162.71,
+   "answer_lang": "en",
+   "answer_text": "You can request a stay of enforcement, that is, a temporary halt to expulsion. The Migration Agency decides quickly.",
+   "end": 171.69
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 173.19,
+   "orig_lang": "en",
+   "orig_text": "Does this application need new public counsel?",
+   "answer_start": 180.29,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag ett nytt offentligt biträde för den här ansökan?",
+   "end": 185.07
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 186.57,
+   "orig_lang": "sv",
+   "orig_text": "Om ny prövning beviljas förordnas biträde. För själva hindersansökan får du oftast hjälp av ditt tidigare biträde eller en ideell organisation.",
+   "answer_start": 207.74,
+   "answer_lang": "en",
+   "answer_text": "If a new examination is granted, counsel is appointed. For the impediment application itself, your previous counsel or a non-profit organisation usually assists.",
+   "end": 219.47
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 220.97,
+   "orig_lang": "en",
+   "orig_text": "What happens if the Migration Agency refuses a new examination?",
+   "answer_start": 230.22,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om Migrationsverket säger nej till ny prövning?",
+   "end": 235.05
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 236.55,
+   "orig_lang": "sv",
+   "orig_text": "Då kan du överklaga till migrationsdomstolen. Verkställigheten kan ändå ske om domstolen inte beslutar om inhibition.",
+   "answer_start": 255.42,
+   "answer_lang": "en",
+   "answer_text": "Then you can appeal to the migration court. If the court doesn't order a stay, expulsion can still be enforced.",
+   "end": 263.7
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 265.2,
+   "orig_lang": "en",
+   "orig_text": "I'm also ill, diagnosed with severe depression. Does that count?",
+   "answer_start": 276.37,
+   "answer_lang": "sv",
+   "answer_text": "Jag har också blivit sjuk, jag har fått diagnosen svår depression. Räknas det?",
+   "end": 283.5
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 285.0,
+   "orig_lang": "sv",
+   "orig_text": "Svår sjukdom kan i undantagsfall vara hinder, men det krävs läkarintyg som visar att resan eller vården i hemlandet är omöjlig.",
+   "answer_start": 302.43,
+   "answer_lang": "en",
+   "answer_text": "Serious illness can in exceptional cases constitute an impediment, but medical certificates must show that travel or treatment in the home country is impossible.",
+   "end": 312.67
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 314.17,
+   "orig_lang": "en",
+   "orig_text": "I have a psychiatric certificate. I'll attach it with the arrest warrant and translations.",
+   "answer_start": 326.79,
+   "answer_lang": "sv",
+   "answer_text": "Jag har intyg från psykiatrin. Jag bifogar det och arresteringsordern med översättning.",
+   "end": 335.03
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 336.53,
+   "orig_lang": "sv",
+   "orig_text": "Bra. Skicka ansökan så snart som möjligt och behåll kopior på allt. Du får svar om inhibition inom några dagar.",
+   "answer_start": 356.71,
+   "answer_lang": "en",
+   "answer_text": "Good. Submit the application as soon as possible and keep copies of everything. Within a few days you'll receive an answer on the stay of enforcement.",
+   "end": 367.41
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 368.91,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I hope you see that my situation really has worsened.",
+   "answer_start": 379.28,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag hoppas att ni ser att läget verkligen har förvärrats för mig.",
+   "end": 385.21
+  }
+ ],
+ "duration": 387.43
+}

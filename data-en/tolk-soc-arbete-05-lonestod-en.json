@@ -1,0 +1,282 @@
+{
+ "title": "工资补贴 nystartsjobb (Lönestöd)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "En arbetsgivare vill anställa dig med lönestöd. Vi går igenom nystartsjobb och villkoren.",
+   "en": "An employer wants to hire you with a wage subsidy. We'll go through new-start jobs and the conditions."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har varit arbetslös i 14 månader. Arbetsgivaren är ett städföretag med kollektivavtal.",
+   "en": "I've been unemployed for 14 months. The employer is a cleaning company with a collective agreement."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nystartsjobb ger arbetsgivaren ekonomiskt stöd motsvarande arbetsgivaravgifter, under begränsad tid.",
+   "en": "A new-start job gives the employer financial support equivalent to employer contributions for a limited period."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag vanlig lön och samma rättigheter som andra anställda?",
+   "en": "Do I get a normal wage and the same rights as other employees?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, lön enligt kollektivavtal, semester och försäkringar gäller. Anställningen ska vara på heltid eller deltid enligt avtal.",
+   "en": "Yes, wages under the collective agreement, holiday and insurance apply. Employment is full-time or part-time as agreed."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur länge varar stödet och vad händer efteråt? Jag vill ha fast jobb.",
+   "en": "How long does the support last, and what happens afterwards? I want a permanent job."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Stödperioden beror på arbetslöshetens längd och ålder. Målet är fortsatt anställning utan stöd.",
+   "en": "The support period depends on unemployment duration and age. The goal is continued employment without support."
+  },
+  {
+   "speaker": "client",
+   "sv": "Arbetsgivaren måste väl inte säga upp andra för att anställa mig med stöd?",
+   "en": "The employer can't dismiss someone else to hire me with a subsidy, can they?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, stödet får inte tränga undan ordinarie anställningar. Arbetsförmedlingen kontrollerar arbetsgivaren.",
+   "en": "No, support must not displace ordinary employment. The employment service examines the employer."
+  },
+  {
+   "speaker": "client",
+   "sv": "Introduktionsjobb har jag hört om för nyanlända. Vad är skillnaden?",
+   "en": "I've heard about introduction jobs for newcomers. What's the difference?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Introduktionsjobb kombinerar arbete med utbildning, till exempel SFI, och har högre stödnivå.",
+   "en": "Introduction jobs combine work with education, for example SFI, and the support level is higher."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag läser SFI på kvällar. Kan jag fortsätta under anställningen?",
+   "en": "I study SFI in the evenings. Can I continue during the employment?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, utbildning vid sidan av arbete uppmuntras. Schemat anpassas så det fungerar med familjen.",
+   "en": "Yes, education alongside work is encouraged. The schedule is adapted to fit family life."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad ska jag kontrollera i anställningsavtalet innan jag skriver på?",
+   "en": "What should I check in the employment contract before signing?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Lön, arbetstid, anställningsform, uppsägningstid och kollektivavtal. Skicka kopia till Arbetsförmedlingen.",
+   "en": "Wage, working hours, form of employment, notice period and collective agreement. Send a copy to the employment service."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag börjar den 1 juni och hoppas det blir tillsvidareanställning.",
+   "en": "Thank you. I start on 1 June and hope it becomes long-term employment."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "En arbetsgivare vill anställa dig med lönestöd. Vi går igenom nystartsjobb och villkoren.",
+   "answer_start": 14.88,
+   "answer_lang": "en",
+   "answer_text": "An employer wants to hire you with a wage subsidy. We'll go through new-start jobs and the conditions.",
+   "end": 22.25
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 23.75,
+   "orig_lang": "en",
+   "orig_text": "I've been unemployed for 14 months. The employer is a cleaning company with a collective agreement.",
+   "answer_start": 37.54,
+   "answer_lang": "sv",
+   "answer_text": "Jag har varit arbetslös i 14 månader. Arbetsgivaren är ett städföretag med kollektivavtal.",
+   "end": 46.28
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 47.78,
+   "orig_lang": "sv",
+   "orig_text": "Nystartsjobb ger arbetsgivaren ekonomiskt stöd motsvarande arbetsgivaravgifter, under begränsad tid.",
+   "answer_start": 62.35,
+   "answer_lang": "en",
+   "answer_text": "A new-start job gives the employer financial support equivalent to employer contributions for a limited period.",
+   "end": 69.55
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 71.05,
+   "orig_lang": "en",
+   "orig_text": "Do I get a normal wage and the same rights as other employees?",
+   "answer_start": 79.74,
+   "answer_lang": "sv",
+   "answer_text": "Får jag vanlig lön och samma rättigheter som andra anställda?",
+   "end": 84.62
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 86.12,
+   "orig_lang": "sv",
+   "orig_text": "Ja, lön enligt kollektivavtal, semester och försäkringar gäller. Anställningen ska vara på heltid eller deltid enligt avtal.",
+   "answer_start": 106.67,
+   "answer_lang": "en",
+   "answer_text": "Yes, wages under the collective agreement, holiday and insurance apply. Employment is full-time or part-time as agreed.",
+   "end": 115.91
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 117.41,
+   "orig_lang": "en",
+   "orig_text": "How long does the support last, and what happens afterwards? I want a permanent job.",
+   "answer_start": 129.98,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge varar stödet och vad händer efteråt? Jag vill ha fast jobb.",
+   "end": 136.9
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 138.4,
+   "orig_lang": "sv",
+   "orig_text": "Stödperioden beror på arbetslöshetens längd och ålder. Målet är fortsatt anställning utan stöd.",
+   "answer_start": 155.02,
+   "answer_lang": "en",
+   "answer_text": "The support period depends on unemployment duration and age. The goal is continued employment without support.",
+   "end": 163.56
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 165.06,
+   "orig_lang": "en",
+   "orig_text": "The employer can't dismiss someone else to hire me with a subsidy, can they?",
+   "answer_start": 174.64,
+   "answer_lang": "sv",
+   "answer_text": "Arbetsgivaren måste väl inte säga upp andra för att anställa mig med stöd?",
+   "end": 180.14
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 181.64,
+   "orig_lang": "sv",
+   "orig_text": "Nej, stödet får inte tränga undan ordinarie anställningar. Arbetsförmedlingen kontrollerar arbetsgivaren.",
+   "answer_start": 199.16,
+   "answer_lang": "en",
+   "answer_text": "No, support must not displace ordinary employment. The employment service examines the employer.",
+   "end": 207.0
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 208.5,
+   "orig_lang": "en",
+   "orig_text": "I've heard about introduction jobs for newcomers. What's the difference?",
+   "answer_start": 219.39,
+   "answer_lang": "sv",
+   "answer_text": "Introduktionsjobb har jag hört om för nyanlända. Vad är skillnaden?",
+   "end": 225.97
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 227.47,
+   "orig_lang": "sv",
+   "orig_text": "Introduktionsjobb kombinerar arbete med utbildning, till exempel SFI, och har högre stödnivå.",
+   "answer_start": 241.57,
+   "answer_lang": "en",
+   "answer_text": "Introduction jobs combine work with education, for example SFI, and the support level is higher.",
+   "end": 248.89
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 250.39,
+   "orig_lang": "en",
+   "orig_text": "I study SFI in the evenings. Can I continue during the employment?",
+   "answer_start": 261.75,
+   "answer_lang": "sv",
+   "answer_text": "Jag läser SFI på kvällar. Kan jag fortsätta under anställningen?",
+   "end": 268.71
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 270.21,
+   "orig_lang": "sv",
+   "orig_text": "Ja, utbildning vid sidan av arbete uppmuntras. Schemat anpassas så det fungerar med familjen.",
+   "answer_start": 286.66,
+   "answer_lang": "en",
+   "answer_text": "Yes, education alongside work is encouraged. The schedule is adapted to fit family life.",
+   "end": 294.07
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 295.57,
+   "orig_lang": "en",
+   "orig_text": "What should I check in the employment contract before signing?",
+   "answer_start": 303.32,
+   "answer_lang": "sv",
+   "answer_text": "Vad ska jag kontrollera i anställningsavtalet innan jag skriver på?",
+   "end": 308.53
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 310.03,
+   "orig_lang": "sv",
+   "orig_text": "Lön, arbetstid, anställningsform, uppsägningstid och kollektivavtal. Skicka kopia till Arbetsförmedlingen.",
+   "answer_start": 329.28,
+   "answer_lang": "en",
+   "answer_text": "Wage, working hours, form of employment, notice period and collective agreement. Send a copy to the employment service.",
+   "end": 338.83
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 340.33,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I start on 1 June and hope it becomes long-term employment.",
+   "answer_start": 352.11,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag börjar den 1 juni och hoppas det blir tillsvidareanställning.",
+   "end": 358.64
+  }
+ ],
+ "duration": 360.88
+}

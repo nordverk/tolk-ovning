@@ -1,0 +1,282 @@
+{
+ "title": "痴呆症家属支持谈话 (Demens – anhörigsamtal)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Din fru fick diagnosen Alzheimers sjukdom förra året. Hur fungerar vardagen hemma nu?",
+   "en": "Your wife was diagnosed with Alzheimer's disease last year. How is everyday life at home now?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Hon glömmer spisen, går ut på natten och känner inte igen barnbarnen. Jag sover nästan ingenting.",
+   "en": "She forgets the stove, goes out at night, and doesn't recognise the grandchildren. I hardly sleep."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det låter som en stor belastning. Har ni hemtjänst eller dagverksamhet för personer med demens?",
+   "en": "That sounds like a heavy burden. Do you have home care or dementia day activities?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Nej, hon vägrar främmande människor i hemmet. Hon tror att de stjäl hennes saker.",
+   "en": "No, she refuses strangers in the home. She thinks they'll steal her things."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är vanligt vid demens. Vi kan börja försiktigt med samma person korta stunder, så hon vänjer sig.",
+   "en": "That's common in dementia. We can start with the same person coming for short periods, so she gradually gets used to it."
+  },
+  {
+   "speaker": "client",
+   "sv": "I förra veckan hittade polisen henne vid stationen klockan tre på natten. Hon letade efter sin mamma.",
+   "en": "Last week the police found her at the station at three in the morning. She was looking for her mother."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då behöver vi en plan för säkerheten: dörrlarm, GPS-klocka och trygghetslarm. Vi kan också ansöka om växelvård.",
+   "en": "Then we need a safety plan: a door alarm, a GPS watch and a personal alarm. We can also apply for respite care."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad är växelvård? Jag vill inte lämna bort henne för alltid.",
+   "en": "What is respite care? I don't want to send her away forever."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Växelvård betyder att hon bor på korttidsboende till exempel två veckor och hemma två veckor, så du får vila.",
+   "en": "Respite care means she stays, for example, two weeks in short-term housing and two weeks at home, so you get rest."
+  },
+  {
+   "speaker": "client",
+   "sv": "Skulle hon förstå? Hon blir orolig i nya miljöer och ropar efter mig.",
+   "en": "Will she understand? She becomes anxious in new environments and calls for me."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Personalen på demensenheten är utbildad i bemötande. Vi gör ett studiebesök tillsammans först.",
+   "en": "Staff in the dementia unit are trained to handle that. We'll go and visit together first."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har själv högt blodtryck och hjärtproblem. Läkaren säger att jag måste vila.",
+   "en": "I have high blood pressure and heart problems myself. The doctor says I must rest."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Anhörigstöd är en rättighet. Du kan få avlösning i hemmet tio timmar i månaden utan avgift i vår kommun.",
+   "en": "Support for relatives is a right. In our municipality you can get ten hours of free home respite a month."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tio timmar skulle hjälpa. Då kan jag gå till vårdcentralen och handla i lugn och ro.",
+   "en": "Ten hours would help. Then I could go to the health centre and shop in peace."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi ansöker om avlösning, dagverksamhet tre dagar i veckan och kontakt med demensteamet. Jag ringer om en vecka.",
+   "en": "We'll apply for respite, day activities three days a week, and contact the dementia team. I'll call in a week."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag älskar henne, men jag orkar inte ensam längre. Det känns som ett svek att säga det.",
+   "en": "Thank you. I love her, but I can't cope alone any more. Saying that feels like betrayal."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Din fru fick diagnosen Alzheimers sjukdom förra året. Hur fungerar vardagen hemma nu?",
+   "answer_start": 15.26,
+   "answer_lang": "en",
+   "answer_text": "Your wife was diagnosed with Alzheimer's disease last year. How is everyday life at home now?",
+   "end": 22.46
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 23.96,
+   "orig_lang": "en",
+   "orig_text": "She forgets the stove, goes out at night, and doesn't recognise the grandchildren. I hardly sleep.",
+   "answer_start": 38.26,
+   "answer_lang": "sv",
+   "answer_text": "Hon glömmer spisen, går ut på natten och känner inte igen barnbarnen. Jag sover nästan ingenting.",
+   "end": 46.68
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 48.18,
+   "orig_lang": "sv",
+   "orig_text": "Det låter som en stor belastning. Har ni hemtjänst eller dagverksamhet för personer med demens?",
+   "answer_start": 63.81,
+   "answer_lang": "en",
+   "answer_text": "That sounds like a heavy burden. Do you have home care or dementia day activities?",
+   "end": 70.29
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 71.79,
+   "orig_lang": "en",
+   "orig_text": "No, she refuses strangers in the home. She thinks they'll steal her things.",
+   "answer_start": 84.13,
+   "answer_lang": "sv",
+   "answer_text": "Nej, hon vägrar främmande människor i hemmet. Hon tror att de stjäl hennes saker.",
+   "end": 92.41
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 93.91,
+   "orig_lang": "sv",
+   "orig_text": "Det är vanligt vid demens. Vi kan börja försiktigt med samma person korta stunder, så hon vänjer sig.",
+   "answer_start": 109.37,
+   "answer_lang": "en",
+   "answer_text": "That's common in dementia. We can start with the same person coming for short periods, so she gradually gets used to it.",
+   "end": 118.04
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 119.54,
+   "orig_lang": "en",
+   "orig_text": "Last week the police found her at the station at three in the morning. She was looking for her mother.",
+   "answer_start": 132.21,
+   "answer_lang": "sv",
+   "answer_text": "I förra veckan hittade polisen henne vid stationen klockan tre på natten. Hon letade efter sin mamma.",
+   "end": 140.52
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 142.02,
+   "orig_lang": "sv",
+   "orig_text": "Då behöver vi en plan för säkerheten: dörrlarm, GPS-klocka och trygghetslarm. Vi kan också ansöka om växelvård.",
+   "answer_start": 160.75,
+   "answer_lang": "en",
+   "answer_text": "Then we need a safety plan: a door alarm, a GPS watch and a personal alarm. We can also apply for respite care.",
+   "end": 169.58
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 171.08,
+   "orig_lang": "en",
+   "orig_text": "What is respite care? I don't want to send her away forever.",
+   "answer_start": 181.31,
+   "answer_lang": "sv",
+   "answer_text": "Vad är växelvård? Jag vill inte lämna bort henne för alltid.",
+   "end": 187.12
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 188.62,
+   "orig_lang": "sv",
+   "orig_text": "Växelvård betyder att hon bor på korttidsboende till exempel två veckor och hemma två veckor, så du får vila.",
+   "answer_start": 203.24,
+   "answer_lang": "en",
+   "answer_text": "Respite care means she stays, for example, two weeks in short-term housing and two weeks at home, so you get rest.",
+   "end": 211.18
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 212.68,
+   "orig_lang": "en",
+   "orig_text": "Will she understand? She becomes anxious in new environments and calls for me.",
+   "answer_start": 224.69,
+   "answer_lang": "sv",
+   "answer_text": "Skulle hon förstå? Hon blir orolig i nya miljöer och ropar efter mig.",
+   "end": 231.48
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 232.98,
+   "orig_lang": "sv",
+   "orig_text": "Personalen på demensenheten är utbildad i bemötande. Vi gör ett studiebesök tillsammans först.",
+   "answer_start": 249.52,
+   "answer_lang": "en",
+   "answer_text": "Staff in the dementia unit are trained to handle that. We'll go and visit together first.",
+   "end": 256.46
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 257.96,
+   "orig_lang": "en",
+   "orig_text": "I have high blood pressure and heart problems myself. The doctor says I must rest.",
+   "answer_start": 270.49,
+   "answer_lang": "sv",
+   "answer_text": "Jag har själv högt blodtryck och hjärtproblem. Läkaren säger att jag måste vila.",
+   "end": 277.63
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 279.13,
+   "orig_lang": "sv",
+   "orig_text": "Anhörigstöd är en rättighet. Du kan få avlösning i hemmet tio timmar i månaden utan avgift i vår kommun.",
+   "answer_start": 297.14,
+   "answer_lang": "en",
+   "answer_text": "Support for relatives is a right. In our municipality you can get ten hours of free home respite a month.",
+   "end": 305.14
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 306.64,
+   "orig_lang": "en",
+   "orig_text": "Ten hours would help. Then I could go to the health centre and shop in peace.",
+   "answer_start": 317.85,
+   "answer_lang": "sv",
+   "answer_text": "Tio timmar skulle hjälpa. Då kan jag gå till vårdcentralen och handla i lugn och ro.",
+   "end": 325.08
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 326.58,
+   "orig_lang": "sv",
+   "orig_text": "Vi ansöker om avlösning, dagverksamhet tre dagar i veckan och kontakt med demensteamet. Jag ringer om en vecka.",
+   "answer_start": 345.14,
+   "answer_lang": "en",
+   "answer_text": "We'll apply for respite, day activities three days a week, and contact the dementia team. I'll call in a week.",
+   "end": 353.4
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 354.9,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I love her, but I can't cope alone any more. Saying that feels like betrayal.",
+   "answer_start": 370.14,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag älskar henne, men jag orkar inte ensam längre. Det känns som ett svek att säga det.",
+   "end": 379.16
+  }
+ ],
+ "duration": 381.38
+}
