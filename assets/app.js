@@ -12,15 +12,27 @@ const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&g
 const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/å|ä/g,'a').replace(/ö/g,'o').trim();
 const speed=()=>parseFloat($('#speed').value)||1;
 const TAG_LABELS=window.TAG_LABELS||{};
-const tagLabel=t=>TAG_LABELS[t]||(/[\u4e00-\u9fff]/.test(t)?t:null);
+const tagLabel=t=>{const l=TAG_LABELS[t];if(l)return l.split(' (')[0];return /[\u4e00-\u9fff]/.test(t)?t:null};
 const displayTags=e=>{const seen=new Set(),out=[];for(const t of e.tags||[]){const l=tagLabel(t);if(l&&!seen.has(l)){seen.add(l);out.push([t,l])}}return out};
 
+function termIn(hay,term){if(!term)return false;if(term.length<=3&&/^[a-z0-9]+$/.test(term))return new RegExp('(^|[^a-z0-9])'+term+'([^a-z0-9]|$)').test(hay);return hay.includes(term)}
+function stemIn(hay,term){const st=term.replace(/(en|et|na|n)$/,'');return st.length>=6&&st!==term&&hay.includes(st)}
 async function init(){
   try{const d=await(await fetch(CFG.catalog,{cache:'no-cache'})).json();EPS=d.episodes||[];SYN=d.synonyms||[];}
   catch(e){$('#list').textContent='目录加载失败，请刷新。';return}
   practiced=new Set([...practiced].filter(id=>EPS.some(e=>e.id===id)));store.set('practiced',[...practiced]);
   const MODE_ALIAS={dialogue:'情景问答 情景 对话 问答 dialogue',shadowing:'跟读 shadowing',retelling:'复述 retelling',dictation:'听写 dictation'};
-  EPS.forEach(e=>{e._search=norm([e.id,e.title,e.title_sv,e.group,e.domain,e.domain_zh,e.mode,MODE_ALIAS[e.mode]||'',(e.tags||[]).join(' ')+' '+(e.tags||[]).map(t=>TAG_LABELS[t]||'').join(' ')].join(' '))});
+  const synEntries=(SYN||[]).map(x=>({all:[x.tag,x.zh,...(x.zh||'').split(/[/、]/),...(x.aliases||[])].map(norm).filter(Boolean),zhParts:(x.zh||'').split(/[/、]/).map(norm).filter(Boolean)}));
+  EPS.forEach(e=>{
+    const base=norm([e.id,e.title,e.title_sv,e.group,e.domain,e.domain_zh,e.mode,MODE_ALIAS[e.mode]||'',(e.tags||[]).join(' ')+' '+(e.tags||[]).map(t=>TAG_LABELS[t]||'').join(' ')].join(' '));
+    const zhTokens=[e.group,e.domain_zh,...(e.tags||[])].filter(t=>t&&/[\u4e00-\u9fff]/.test(t)&&t.length>=2);
+    const extra=[];
+    for(const en of synEntries){
+      const hit=en.all.some(a=>termIn(base,a)||stemIn(base,a))||en.zhParts.some(z=>zhTokens.some(t=>z.includes(t)||t.includes(z)));
+      if(hit)extra.push(...en.all);
+    }
+    e._search=base+' '+extra.join(' ');
+  });
   buildToolbar();bindPlayer();renderAll();
   const last=store.get('last',null);
   if(last&&EPS.some(e=>e.id===last)){$('#continue').style.display='';$('#continue').onclick=()=>openEp(EPS.find(e=>e.id===last),true)}
@@ -61,7 +73,7 @@ function buildToolbar(){
   const gs=[...new Map(EPS.filter(inDomain).map(e=>[e.group,EPS.filter(x=>inDomain(x)&&x.group===e.group).length])).entries()];
   $('#deptbtn').textContent=(CFG.groupLabel||'类别')+' '+gs.length+' ▾';
   $('#deptpanel').innerHTML=`<button class="chip ${group==='all'?'on':''}" data-g="all">全部</button>`+
-    gs.map(([g,n])=>`<button class="chip ${group===g?'on':''}" data-g="${esc(g)}">${esc(g)} ${n}</button>`).join('');
+    gs.map(([g,n])=>`<button class="chip ${group===g?'on':''}" data-g="${esc(g)}">${esc(tagLabel(g)||g)} ${n}</button>`).join('');
   document.querySelectorAll('#deptpanel .chip').forEach(b=>b.onclick=()=>{group=b.dataset.g;$('#deptpanel').style.display='none';buildToolbar();render();window.scrollTo({top:0})});
 }
 function queryTerms(){
@@ -69,7 +81,7 @@ function queryTerms(){
   const terms=new Set([query]);
   for(const s of SYN){
     const all=[s.tag,s.zh,...s.aliases].map(norm);
-    if(all.some(a=>a===query||a.includes(query)||query.includes(a)&&a.length>=3)){
+    if(all.some(a=>a===query||(/[一-鿿]/.test(query)&&a.includes(query))||(query.length>=4&&a.startsWith(query))||(a.length>=6&&query.includes(a)))){
       all.forEach(a=>terms.add(a));
     }
   }
@@ -77,7 +89,7 @@ function queryTerms(){
 }
 function matches(e,terms){
   if(!terms)return true;
-  if(terms.some(t=>e._search.includes(t)))return true;
+  if(terms.some(t=>termIn(e._search,t)))return true;
   // synonym canonical tag may appear in episode tags/title via zh label
   return false;
 }
@@ -130,7 +142,7 @@ function render(){
     <input type="checkbox" data-id="${e.id}" ${practiced.has(e.id)?'checked':''} title="练完打勾" aria-label="练完打勾">
     <div class="t" data-open="${e.id}" role="button" tabindex="0">
     <div class="title">${esc(e.title)} ${e.mode==='dictation'?'<span class="badge">听写 · 等待更长（约4倍，写完点下一句）</span>':''}</div>
-    <div class="meta">${esc(e.domain_zh)} · ${esc(e.group)} · ${fmt(e.duration)}${e.title_sv?' · '+esc(e.title_sv):''}</div>
+    <div class="meta">${esc(e.domain_zh)} · ${esc(tagLabel(e.group)||e.group)} · ${fmt(e.duration)}${e.title_sv?' · '+esc(e.title_sv):''}</div>
     <div>${displayTags(e).slice(0,6).map(([t,l])=>`<span class="tag" data-tag="${esc(t)}">${esc(l)}</span>`).join('')}</div></div></div>`).join('')
     ||'<p>没有符合的集，换个关键词试试。</p>';
   document.querySelectorAll('[data-open]').forEach(el=>{
