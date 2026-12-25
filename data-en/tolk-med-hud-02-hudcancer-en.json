@@ -1,0 +1,316 @@
+{
+ "title": "皮肤科：皮肤癌手术 (Hud – hudcanceroperation)",
+ "lang": "en",
+ "priority": 72,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Den pigmenterade förändringen på ryggen har vuxit till nio millimeter, är asymmetrisk och har flera färger. Dermatoskopi talar för malignt melanom.",
+   "en": "The pigmented change on your back has grown to nine millimetres, is asymmetrical and has several colours. Dermoscopy suggests malignant melanoma."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är 55 år och har solat mycket. Måste den opereras bort direkt?",
+   "en": "I am fifty-five years old and have sunbathed a lot. Does it have to be operated out straight away?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, excision med två millimeters marginal för diagnos. Ingreppet görs i lokalbedövning och tar cirka 30 minuter.",
+   "en": "Yes, excision with a two-millimetre margin for diagnosis. The procedure is done under local anaesthetic and takes about thirty minutes."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När får jag patologsvaret?",
+   "en": "When do I get the pathology result?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Inom två till tre veckor. Viktigast är Breslowtjocklek, ulceration och om marginalerna är fria.",
+   "en": "Within two to three weeks. Most important are Breslow thickness, ulceration and whether the margins are clear."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer om det verkligen är melanom?",
+   "en": "What happens if it really is melanoma?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid tjocklek över 0,8 millimeter diskuteras utvidgad excision med en centimeters marginal och sentinel node-biopsi av portvaktskörteln.",
+   "en": "With thickness over zero point eight millimetres, wider excision with a one-centimetre margin and sentinel node biopsy of the sentinel lymph node are discussed."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Varför undersöka lymfkörteln om den inte känns förstorad?",
+   "en": "Why examine the lymph node if it does not feel enlarged?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Mikrometastaser kan finnas utan palpabel förstoring. Resultatet styr stadieindelning, uppföljning och eventuell immunterapi eller målriktad behandling.",
+   "en": "Micrometastases can exist without palpable enlargement. The result determines staging, follow-up and possible immunotherapy or targeted treatment."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur sköter jag såret efter operationen?",
+   "en": "How do I care for the wound after the operation?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Håll förbandet torrt 48 timmar, duscha sedan försiktigt. Stygnen tas efter tio till fjorton dagar på ryggen. Sök vid ökande smärta, rodnad eller feber.",
+   "en": "Keep the dressing dry for forty-eight hours, then shower gently. Stitches on the back are removed after ten to fourteen days. Seek care with increasing pain, redness or fever."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Har mina barn ökad risk?",
+   "en": "Do my children have an increased risk?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, särskilt vid många nevi, ljus hud och familjehistoria. De bör kontrollera huden och undvika solbränna och solarium helt.",
+   "en": "Yes, especially with many moles, fair skin and family history. They should check their skin and avoid sunburn and sunbeds completely."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur ska jag skydda mig framöver?",
+   "en": "How should I protect myself in future?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Skugga mitt på dagen, kläder och hatt, solskydd SPF 50 som förnyas varannan timme utomhus. Undersök huden var tredje månad efter ABCDE-regeln.",
+   "en": "Shade in the middle of the day, clothes and a hat, sunscreen SPF fifty renewed every two hours outdoors. Examine your skin every three months according to the ABCDE rule."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur ofta blir det uppföljning om melanomet är tunt?",
+   "en": "How often is follow-up if the melanoma is thin?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid melanom under 0,8 millimeter utan ulceration ofta klinisk kontroll i fem år enligt nationellt vårdprogram, med helkroppsundersökning och lymfkörtelpalpation.",
+   "en": "With melanoma under zero point eight millimetres without ulceration, often clinical checks for five years according to the national care programme, with whole-body examination and lymph node palpation."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är orolig men vill göra allt som behövs. Boka operationen så snart som möjligt.",
+   "en": "I am worried but want to do everything needed. Book the operation as soon as possible."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Den pigmenterade förändringen på ryggen har vuxit till nio millimeter, är asymmetrisk och har flera färger. Dermatoskopi talar för malignt melanom.",
+   "answer_start": 21.25,
+   "answer_lang": "en",
+   "answer_text": "The pigmented change on your back has grown to nine millimetres, is asymmetrical and has several colours. Dermoscopy suggests malignant melanoma.",
+   "end": 31.64
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 33.14,
+   "orig_lang": "en",
+   "orig_text": "I am fifty-five years old and have sunbathed a lot. Does it have to be operated out straight away?",
+   "answer_start": 46.79,
+   "answer_lang": "sv",
+   "answer_text": "Jag är 55 år och har solat mycket. Måste den opereras bort direkt?",
+   "end": 54.24
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 55.74,
+   "orig_lang": "sv",
+   "orig_text": "Ja, excision med två millimeters marginal för diagnos. Ingreppet görs i lokalbedövning och tar cirka 30 minuter.",
+   "answer_start": 75.07,
+   "answer_lang": "en",
+   "answer_text": "Yes, excision with a two-millimetre margin for diagnosis. The procedure is done under local anaesthetic and takes about thirty minutes.",
+   "end": 84.98
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 86.48,
+   "orig_lang": "en",
+   "orig_text": "When do I get the pathology result?",
+   "answer_start": 92.69,
+   "answer_lang": "sv",
+   "answer_text": "När får jag patologsvaret?",
+   "end": 95.96
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 97.46,
+   "orig_lang": "sv",
+   "orig_text": "Inom två till tre veckor. Viktigast är Breslowtjocklek, ulceration och om marginalerna är fria.",
+   "answer_start": 114.27,
+   "answer_lang": "en",
+   "answer_text": "Within two to three weeks. Most important are Breslow thickness, ulceration and whether the margins are clear.",
+   "end": 122.45
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 123.95,
+   "orig_lang": "en",
+   "orig_text": "What happens if it really is melanoma?",
+   "answer_start": 130.47,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om det verkligen är melanom?",
+   "end": 134.3
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 135.8,
+   "orig_lang": "sv",
+   "orig_text": "Vid tjocklek över 0,8 millimeter diskuteras utvidgad excision med en centimeters marginal och sentinel node-biopsi av portvaktskörteln.",
+   "answer_start": 154.53,
+   "answer_lang": "en",
+   "answer_text": "With thickness over zero point eight millimetres, wider excision with a one-centimetre margin and sentinel node biopsy of the sentinel lymph node are discussed.",
+   "end": 164.68
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 166.18,
+   "orig_lang": "en",
+   "orig_text": "Why examine the lymph node if it does not feel enlarged?",
+   "answer_start": 174.31,
+   "answer_lang": "sv",
+   "answer_text": "Varför undersöka lymfkörteln om den inte känns förstorad?",
+   "end": 179.31
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 180.81,
+   "orig_lang": "sv",
+   "orig_text": "Mikrometastaser kan finnas utan palpabel förstoring. Resultatet styr stadieindelning, uppföljning och eventuell immunterapi eller målriktad behandling.",
+   "answer_start": 204.07,
+   "answer_lang": "en",
+   "answer_text": "Micrometastases can exist without palpable enlargement. The result determines staging, follow-up and possible immunotherapy or targeted treatment.",
+   "end": 214.87
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 216.37,
+   "orig_lang": "en",
+   "orig_text": "How do I care for the wound after the operation?",
+   "answer_start": 223.65,
+   "answer_lang": "sv",
+   "answer_text": "Hur sköter jag såret efter operationen?",
+   "end": 227.53
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 229.03,
+   "orig_lang": "sv",
+   "orig_text": "Håll förbandet torrt 48 timmar, duscha sedan försiktigt. Stygnen tas efter tio till fjorton dagar på ryggen. Sök vid ökande smärta, rodnad eller feber.",
+   "answer_start": 255.29,
+   "answer_lang": "en",
+   "answer_text": "Keep the dressing dry for forty-eight hours, then shower gently. Stitches on the back are removed after ten to fourteen days. Seek care with increasing pain, redness or fever.",
+   "end": 268.37
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 269.87,
+   "orig_lang": "en",
+   "orig_text": "Do my children have an increased risk?",
+   "answer_start": 276.2,
+   "answer_lang": "sv",
+   "answer_text": "Har mina barn ökad risk?",
+   "end": 279.52
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 281.02,
+   "orig_lang": "sv",
+   "orig_text": "Ja, särskilt vid många nevi, ljus hud och familjehistoria. De bör kontrollera huden och undvika solbränna och solarium helt.",
+   "answer_start": 301.76,
+   "answer_lang": "en",
+   "answer_text": "Yes, especially with many moles, fair skin and family history. They should check their skin and avoid sunburn and sunbeds completely.",
+   "end": 311.72
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 313.22,
+   "orig_lang": "en",
+   "orig_text": "How should I protect myself in future?",
+   "answer_start": 319.77,
+   "answer_lang": "sv",
+   "answer_text": "Hur ska jag skydda mig framöver?",
+   "end": 322.94
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 324.44,
+   "orig_lang": "sv",
+   "orig_text": "Skugga mitt på dagen, kläder och hatt, solskydd SPF 50 som förnyas varannan timme utomhus. Undersök huden var tredje månad efter ABCDE-regeln.",
+   "answer_start": 347.86,
+   "answer_lang": "en",
+   "answer_text": "Shade in the middle of the day, clothes and a hat, sunscreen SPF fifty renewed every two hours outdoors. Examine your skin every three months according to the ABCDE rule.",
+   "end": 360.6
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 362.1,
+   "orig_lang": "en",
+   "orig_text": "How often is follow-up if the melanoma is thin?",
+   "answer_start": 369.29,
+   "answer_lang": "sv",
+   "answer_text": "Hur ofta blir det uppföljning om melanomet är tunt?",
+   "end": 374.12
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 375.62,
+   "orig_lang": "sv",
+   "orig_text": "Vid melanom under 0,8 millimeter utan ulceration ofta klinisk kontroll i fem år enligt nationellt vårdprogram, med helkroppsundersökning och lymfkörtelpalpation.",
+   "answer_start": 397.25,
+   "answer_lang": "en",
+   "answer_text": "With melanoma under zero point eight millimetres without ulceration, often clinical checks for five years according to the national care programme, with whole-body examination and lymph node palpation.",
+   "end": 409.83
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 411.33,
+   "orig_lang": "en",
+   "orig_text": "I am worried but want to do everything needed. Book the operation as soon as possible.",
+   "answer_start": 423.29,
+   "answer_lang": "sv",
+   "answer_text": "Jag är orolig men vill göra allt som behövs. Boka operationen så snart som möjligt.",
+   "end": 431.15
+  }
+ ],
+ "duration": 433.47
+}

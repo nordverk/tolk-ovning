@@ -1,0 +1,316 @@
+{
+ "title": "妇科：宫颈筛查异常 (Gynekologi – avvikande cellprov)",
+ "lang": "en",
+ "priority": 81,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Ditt cellprov visade höggradiga cellförändringar, HSIL, och HPV typ sexton. Därför har vi kallat dig för kolposkopi.",
+   "en": "Your cervical smear showed high-grade cell changes, HSIL, and HPV type sixteen. That is why we have called you for colposcopy."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Betyder det att jag har livmoderhalscancer? Jag är trettiotvå år och har två små barn.",
+   "en": "Does that mean I have cervical cancer? I am thirty-two years old and have two small children."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, cellförändringar är förstadier, inte cancer. Syftet med screeningen är att hitta och behandla dem innan cancer utvecklas.",
+   "en": "No, cell changes are precursors, not cancer. The purpose of screening is to find and treat them before cancer develops."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer vid kolposkopin i dag? Gör det ont och hur lång tid tar det?",
+   "en": "What happens at the colposcopy today? Does it hurt and how long does it take?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag tittar på livmodertappen med mikroskop, penslar på ättiksyra och tar två till tre små vävnadsprov. Det tar femton minuter och kan svida lite.",
+   "en": "I look at the cervix with a microscope, paint on acetic acid and take two to three small tissue samples. It takes fifteen minutes and can sting a little."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har aldrig rökt och tog HPV-vaccin som vuxen. Hur kunde jag ändå få HPV sexton?",
+   "en": "I have never smoked and had the HPV vaccine as an adult. How could I still get HPV sixteen?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vaccinet skyddar mot nya infektioner men läker inte en infektion man redan fått. HPV är mycket vanligt och försvinner oftast inom två år.",
+   "en": "The vaccine protects against new infections but does not cure an infection you have already got. HPV is very common and usually disappears within two years."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om vävnadsproverna visar CIN två, vad gör ni då?",
+   "en": "If the tissue samples show CIN two, what do you do then?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid CIN två eller tre rekommenderar vi konisering, att ta bort en liten konformad bit av livmodertappen med elslinga, oftast i lokalbedövning.",
+   "en": "With CIN two or three we recommend conisation, removing a small cone-shaped piece of the cervix with an electric loop, usually under local anaesthetic."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Påverkar konisering mina chanser att bli gravid eller bära ett barn?",
+   "en": "Does conisation affect my chances of becoming pregnant or carrying a child?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Fertiliteten påverkas sällan. Risken för för tidig förlossning ökar något, från cirka fem till åtta procent, så vi informerar barnmorskan vid graviditet.",
+   "en": "Fertility is rarely affected. The risk of preterm birth increases somewhat, from about five to eight percent, so we inform the midwife in pregnancy."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur länge ska jag undvika samlag och tampong efteråt?",
+   "en": "How long should I avoid intercourse and tampons afterwards?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Undvik samlag, tampong och bad i fyra veckor medan såret läker. Lite blödning i tio till fjorton dagar är normalt.",
+   "en": "Avoid intercourse, tampons and baths for four weeks while the wound heals. A little bleeding for ten to fourteen days is normal."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När får jag svar, och hur följs jag upp efter behandlingen?",
+   "en": "When do I get the result, and how am I followed up after treatment?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Svaret kommer inom tre veckor. Sedan tar vi nytt HPV-prov efter sex månader; om det är negativt återgår du till screening vart tredje år.",
+   "en": "The result comes within three weeks. Then we take a new HPV test after six months; if it is negative you return to screening every three years."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska min partner också testas eller behandlas för HPV?",
+   "en": "Should my partner also be tested or treated for HPV?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det finns inget rutinprov för män och ingen behandling mot själva viruset. Kondom minskar smittrisken men skyddar inte helt.",
+   "en": "There is no routine test for men and no treatment against the virus itself. Condoms reduce the risk of transmission but do not protect completely."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack för förklaringen. Jag är fortfarande nervös, men nu förstår jag att det inte är cancer.",
+   "en": "Thank you for the explanation. I am still nervous, but now I understand it is not cancer."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ditt cellprov visade höggradiga cellförändringar, HSIL, och HPV typ sexton. Därför har vi kallat dig för kolposkopi.",
+   "answer_start": 19.61,
+   "answer_lang": "en",
+   "answer_text": "Your cervical smear showed high-grade cell changes, HSIL, and HPV type sixteen. That is why we have called you for colposcopy.",
+   "end": 29.71
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 31.21,
+   "orig_lang": "en",
+   "orig_text": "Does that mean I have cervical cancer? I am thirty-two years old and have two small children.",
+   "answer_start": 44.34,
+   "answer_lang": "sv",
+   "answer_text": "Betyder det att jag har livmoderhalscancer? Jag är trettiotvå år och har två små barn.",
+   "end": 52.34
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 53.84,
+   "orig_lang": "sv",
+   "orig_text": "Nej, cellförändringar är förstadier, inte cancer. Syftet med screeningen är att hitta och behandla dem innan cancer utvecklas.",
+   "answer_start": 74.13,
+   "answer_lang": "en",
+   "answer_text": "No, cell changes are precursors, not cancer. The purpose of screening is to find and treat them before cancer develops.",
+   "end": 83.22
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 84.72,
+   "orig_lang": "en",
+   "orig_text": "What happens at the colposcopy today? Does it hurt and how long does it take?",
+   "answer_start": 96.26,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer vid kolposkopin i dag? Gör det ont och hur lång tid tar det?",
+   "end": 103.35
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 104.85,
+   "orig_lang": "sv",
+   "orig_text": "Jag tittar på livmodertappen med mikroskop, penslar på ättiksyra och tar två till tre små vävnadsprov. Det tar femton minuter och kan svida lite.",
+   "answer_start": 126.05,
+   "answer_lang": "en",
+   "answer_text": "I look at the cervix with a microscope, paint on acetic acid and take two to three small tissue samples. It takes fifteen minutes and can sting a little.",
+   "end": 136.83
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 138.33,
+   "orig_lang": "en",
+   "orig_text": "I have never smoked and had the HPV vaccine as an adult. How could I still get HPV sixteen?",
+   "answer_start": 153.38,
+   "answer_lang": "sv",
+   "answer_text": "Jag har aldrig rökt och tog HPV-vaccin som vuxen. Hur kunde jag ändå få HPV sexton?",
+   "end": 162.08
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 163.58,
+   "orig_lang": "sv",
+   "orig_text": "Vaccinet skyddar mot nya infektioner men läker inte en infektion man redan fått. HPV är mycket vanligt och försvinner oftast inom två år.",
+   "answer_start": 184.45,
+   "answer_lang": "en",
+   "answer_text": "The vaccine protects against new infections but does not cure an infection you have already got. HPV is very common and usually disappears within two years.",
+   "end": 195.66
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 197.16,
+   "orig_lang": "en",
+   "orig_text": "If the tissue samples show CIN two, what do you do then?",
+   "answer_start": 206.13,
+   "answer_lang": "sv",
+   "answer_text": "Om vävnadsproverna visar CIN två, vad gör ni då?",
+   "end": 211.36
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 212.86,
+   "orig_lang": "sv",
+   "orig_text": "Vid CIN två eller tre rekommenderar vi konisering, att ta bort en liten konformad bit av livmodertappen med elslinga, oftast i lokalbedövning.",
+   "answer_start": 232.45,
+   "answer_lang": "en",
+   "answer_text": "With CIN two or three we recommend conisation, removing a small cone-shaped piece of the cervix with an electric loop, usually under local anaesthetic.",
+   "end": 242.86
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 244.36,
+   "orig_lang": "en",
+   "orig_text": "Does conisation affect my chances of becoming pregnant or carrying a child?",
+   "answer_start": 254.36,
+   "answer_lang": "sv",
+   "answer_text": "Påverkar konisering mina chanser att bli gravid eller bära ett barn?",
+   "end": 259.96
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 261.46,
+   "orig_lang": "sv",
+   "orig_text": "Fertiliteten påverkas sällan. Risken för för tidig förlossning ökar något, från cirka fem till åtta procent, så vi informerar barnmorskan vid graviditet.",
+   "answer_start": 284.82,
+   "answer_lang": "en",
+   "answer_text": "Fertility is rarely affected. The risk of preterm birth increases somewhat, from about five to eight percent, so we inform the midwife in pregnancy.",
+   "end": 295.35
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 296.85,
+   "orig_lang": "en",
+   "orig_text": "How long should I avoid intercourse and tampons afterwards?",
+   "answer_start": 305.12,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge ska jag undvika samlag och tampong efteråt?",
+   "end": 309.73
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 311.23,
+   "orig_lang": "sv",
+   "orig_text": "Undvik samlag, tampong och bad i fyra veckor medan såret läker. Lite blödning i tio till fjorton dagar är normalt.",
+   "answer_start": 330.86,
+   "answer_lang": "en",
+   "answer_text": "Avoid intercourse, tampons and baths for four weeks while the wound heals. A little bleeding for ten to fourteen days is normal.",
+   "end": 340.43
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 341.93,
+   "orig_lang": "en",
+   "orig_text": "When do I get the result, and how am I followed up after treatment?",
+   "answer_start": 350.62,
+   "answer_lang": "sv",
+   "answer_text": "När får jag svar, och hur följs jag upp efter behandlingen?",
+   "end": 355.33
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 356.83,
+   "orig_lang": "sv",
+   "orig_text": "Svaret kommer inom tre veckor. Sedan tar vi nytt HPV-prov efter sex månader; om det är negativt återgår du till screening vart tredje år.",
+   "answer_start": 378.23,
+   "answer_lang": "en",
+   "answer_text": "The result comes within three weeks. Then we take a new HPV test after six months; if it is negative you return to screening every three years.",
+   "end": 388.95
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 390.45,
+   "orig_lang": "en",
+   "orig_text": "Should my partner also be tested or treated for HPV?",
+   "answer_start": 399.23,
+   "answer_lang": "sv",
+   "answer_text": "Ska min partner också testas eller behandlas för HPV?",
+   "end": 404.23
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 405.73,
+   "orig_lang": "sv",
+   "orig_text": "Det finns inget rutinprov för män och ingen behandling mot själva viruset. Kondom minskar smittrisken men skyddar inte helt.",
+   "answer_start": 424.27,
+   "answer_lang": "en",
+   "answer_text": "There is no routine test for men and no treatment against the virus itself. Condoms reduce the risk of transmission but do not protect completely.",
+   "end": 434.64
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 436.14,
+   "orig_lang": "en",
+   "orig_text": "Thank you for the explanation. I am still nervous, but now I understand it is not cancer.",
+   "answer_start": 449.6,
+   "answer_lang": "sv",
+   "answer_text": "Tack för förklaringen. Jag är fortfarande nervös, men nu förstår jag att det inte är cancer.",
+   "end": 457.29
+  }
+ ],
+ "duration": 459.62
+}

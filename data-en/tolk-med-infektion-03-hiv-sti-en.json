@@ -1,0 +1,316 @@
+{
+ "title": "感染科：HIV与性传播感染 (Infektion – hiv och sexuellt överförbara infektioner)",
+ "lang": "en",
+ "priority": 70,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Ditt hivtest är bekräftat positivt. Jag förstår att beskedet är tungt; vi går igenom det steg för steg och du får stöd av kurator.",
+   "en": "Your HIV test is confirmed positive. I understand the news is heavy; we will go through it step by step and you will get support from a social worker."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är 30 år och testade mig efter oskyddat sex för tre månader sedan. Hur sjuk är jag?",
+   "en": "I am thirty years old and tested myself after unprotected sex three months ago. How ill am I?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "CD4-talet är 380 celler per mikroliter och virusmängden 45 000 kopior per milliliter. Det är inte aids, men behandling ska starta snarast.",
+   "en": "Your CD4 count is three hundred eighty cells per microlitre and viral load forty-five thousand copies per millilitre. It is not AIDS, but treatment should start as soon as possible."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilken behandling får jag?",
+   "en": "Which treatment do I get?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "En tablett dagligen med bictegravir, tenofoviralafenamid och emtricitabin. Målet är omätbar virusmängd under 50 kopior inom tre till sex månader.",
+   "en": "One tablet daily with bictegravir, tenofovir alafenamide and emtricitabine. The goal is an undetectable viral load below fifty copies within three to six months."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag smitta min partner om viruset blir omätbart?",
+   "en": "Can I infect my partner if the virus becomes undetectable?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid stabil omätbar virusmängd sker ingen sexuell överföring, U lika med U. Kondom skyddar fortfarande mot andra könssjukdomar och graviditet.",
+   "en": "With a stable undetectable viral load there is no sexual transmission — U equals U. Condoms still protect against other sexually transmitted infections and pregnancy."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka andra prover behövs?",
+   "en": "What other tests are needed?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Syfilis, klamydia och gonorré från svalg, rektum och urin, hepatit A, B och C, njurfunktion, lipider, blodsocker och resistensprov.",
+   "en": "Syphilis, chlamydia and gonorrhoea from throat, rectum and urine, hepatitis A, B and C, kidney function, lipids, blood sugar and resistance testing."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Måste jag berätta för tidigare partner?",
+   "en": "Do I have to tell previous partners?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Enligt smittskyddslagen ska partner informeras och erbjudas testning. Vi kan göra partnernotifiering anonymt utan att nämna ditt namn.",
+   "en": "Under the Communicable Diseases Act, partners should be informed and offered testing. We can do partner notification anonymously without mentioning your name."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan min nuvarande partner få förebyggande medicin?",
+   "en": "Can my current partner get preventive medicine?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "PrEP, preexpositionsprofylax, kan erbjudas vid fortsatt risk tills din virusmängd är stabilt omätbar. Partnern testas först för hiv och njurfunktion.",
+   "en": "PrEP, pre-exposure prophylaxis, can be offered with continued risk until your viral load is stably undetectable. Your partner is first tested for HIV and kidney function."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur ofta följs jag upp?",
+   "en": "How often am I followed up?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Virusmängd efter fyra veckor, sedan var tredje till sjätte månad. Vi vaccinerar mot hepatit B, pneumokocker, influensa och HPV enligt schema.",
+   "en": "Viral load after four weeks, then every three to six months. We vaccinate against hepatitis B, pneumococcal disease, influenza and HPV according to schedule."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag leva ett normalt liv och få barn?",
+   "en": "Can I live a normal life and have children?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, med modern behandling är livslängden nära normal. Vid omätbar virusmängd kan ni skaffa barn utan att överföra hiv, med specialiststöd.",
+   "en": "Yes, with modern treatment life expectancy is near normal. With an undetectable viral load you can have children without transmitting HIV, with specialist support."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Jag vill börja behandlingen i dag och få hjälp att berätta för min partner.",
+   "en": "Thank you. I want to start treatment today and get help telling my partner."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ditt hivtest är bekräftat positivt. Jag förstår att beskedet är tungt; vi går igenom det steg för steg och du får stöd av kurator.",
+   "answer_start": 19.56,
+   "answer_lang": "en",
+   "answer_text": "Your HIV test is confirmed positive. I understand the news is heavy; we will go through it step by step and you will get support from a social worker.",
+   "end": 29.59
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 31.09,
+   "orig_lang": "en",
+   "orig_text": "I am thirty years old and tested myself after unprotected sex three months ago. How ill am I?",
+   "answer_start": 45.39,
+   "answer_lang": "sv",
+   "answer_text": "Jag är 30 år och testade mig efter oskyddat sex för tre månader sedan. Hur sjuk är jag?",
+   "end": 53.8
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 55.3,
+   "orig_lang": "sv",
+   "orig_text": "CD4-talet är 380 celler per mikroliter och virusmängden 45 000 kopior per milliliter. Det är inte aids, men behandling ska starta snarast.",
+   "answer_start": 79.56,
+   "answer_lang": "en",
+   "answer_text": "Your CD4 count is three hundred eighty cells per microlitre and viral load forty-five thousand copies per millilitre. It is not AIDS, but treatment should start as soon as possible.",
+   "end": 92.09
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 93.59,
+   "orig_lang": "en",
+   "orig_text": "Which treatment do I get?",
+   "answer_start": 99.32,
+   "answer_lang": "sv",
+   "answer_text": "Vilken behandling får jag?",
+   "end": 102.37
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 103.87,
+   "orig_lang": "sv",
+   "orig_text": "En tablett dagligen med bictegravir, tenofoviralafenamid och emtricitabin. Målet är omätbar virusmängd under 50 kopior inom tre till sex månader.",
+   "answer_start": 127.47,
+   "answer_lang": "en",
+   "answer_text": "One tablet daily with bictegravir, tenofovir alafenamide and emtricitabine. The goal is an undetectable viral load below fifty copies within three to six months.",
+   "end": 139.69
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 141.19,
+   "orig_lang": "en",
+   "orig_text": "Can I infect my partner if the virus becomes undetectable?",
+   "answer_start": 149.46,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag smitta min partner om viruset blir omätbart?",
+   "end": 154.31
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 155.81,
+   "orig_lang": "sv",
+   "orig_text": "Vid stabil omätbar virusmängd sker ingen sexuell överföring, U lika med U. Kondom skyddar fortfarande mot andra könssjukdomar och graviditet.",
+   "answer_start": 175.06,
+   "answer_lang": "en",
+   "answer_text": "With a stable undetectable viral load there is no sexual transmission — U equals U. Condoms still protect against other sexually transmitted infections and pregnancy.",
+   "end": 186.27
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 187.77,
+   "orig_lang": "en",
+   "orig_text": "What other tests are needed?",
+   "answer_start": 193.6,
+   "answer_lang": "sv",
+   "answer_text": "Vilka andra prover behövs?",
+   "end": 197.08
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 198.58,
+   "orig_lang": "sv",
+   "orig_text": "Syfilis, klamydia och gonorré från svalg, rektum och urin, hepatit A, B och C, njurfunktion, lipider, blodsocker och resistensprov.",
+   "answer_start": 221.63,
+   "answer_lang": "en",
+   "answer_text": "Syphilis, chlamydia and gonorrhoea from throat, rectum and urine, hepatitis A, B and C, kidney function, lipids, blood sugar and resistance testing.",
+   "end": 233.79
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 235.29,
+   "orig_lang": "en",
+   "orig_text": "Do I have to tell previous partners?",
+   "answer_start": 241.6,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag berätta för tidigare partner?",
+   "end": 245.32
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 246.82,
+   "orig_lang": "sv",
+   "orig_text": "Enligt smittskyddslagen ska partner informeras och erbjudas testning. Vi kan göra partnernotifiering anonymt utan att nämna ditt namn.",
+   "answer_start": 266.5,
+   "answer_lang": "en",
+   "answer_text": "Under the Communicable Diseases Act, partners should be informed and offered testing. We can do partner notification anonymously without mentioning your name.",
+   "end": 277.18
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 278.68,
+   "orig_lang": "en",
+   "orig_text": "Can my current partner get preventive medicine?",
+   "answer_start": 285.45,
+   "answer_lang": "sv",
+   "answer_text": "Kan min nuvarande partner få förebyggande medicin?",
+   "end": 289.99
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 291.49,
+   "orig_lang": "sv",
+   "orig_text": "PrEP, preexpositionsprofylax, kan erbjudas vid fortsatt risk tills din virusmängd är stabilt omätbar. Partnern testas först för hiv och njurfunktion.",
+   "answer_start": 316.21,
+   "answer_lang": "en",
+   "answer_text": "PrEP, pre-exposure prophylaxis, can be offered with continued risk until your viral load is stably undetectable. Your partner is first tested for HIV and kidney function.",
+   "end": 328.09
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 329.59,
+   "orig_lang": "en",
+   "orig_text": "How often am I followed up?",
+   "answer_start": 335.44,
+   "answer_lang": "sv",
+   "answer_text": "Hur ofta följs jag upp?",
+   "end": 338.56
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 340.06,
+   "orig_lang": "sv",
+   "orig_text": "Virusmängd efter fyra veckor, sedan var tredje till sjätte månad. Vi vaccinerar mot hepatit B, pneumokocker, influensa och HPV enligt schema.",
+   "answer_start": 363.71,
+   "answer_lang": "en",
+   "answer_text": "Viral load after four weeks, then every three to six months. We vaccinate against hepatitis B, pneumococcal disease, influenza and HPV according to schedule.",
+   "end": 376.24
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 377.74,
+   "orig_lang": "en",
+   "orig_text": "Can I live a normal life and have children?",
+   "answer_start": 384.32,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag leva ett normalt liv och få barn?",
+   "end": 388.41
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 389.91,
+   "orig_lang": "sv",
+   "orig_text": "Ja, med modern behandling är livslängden nära normal. Vid omätbar virusmängd kan ni skaffa barn utan att överföra hiv, med specialiststöd.",
+   "answer_start": 412.42,
+   "answer_lang": "en",
+   "answer_text": "Yes, with modern treatment life expectancy is near normal. With an undetectable viral load you can have children without transmitting HIV, with specialist support.",
+   "end": 423.92
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 425.42,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I want to start treatment today and get help telling my partner.",
+   "answer_start": 436.54,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag vill börja behandlingen i dag och få hjälp att berätta för min partner.",
+   "end": 443.19
+  }
+ ],
+ "duration": 445.52
+}

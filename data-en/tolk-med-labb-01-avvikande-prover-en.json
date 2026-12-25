@@ -1,0 +1,316 @@
+{
+ "title": "检验科：异常化验结果解释 (Laboratorium – avvikande provsvar)",
+ "lang": "en",
+ "priority": 103,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Dina blodprover från förra veckan visar flera avvikelser som vi behöver gå igenom tillsammans.",
+   "en": "Your blood tests from last week show several abnormalities we need to go through together."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag såg röda markeringar på 1177 och blev rädd. Är det något allvarligt?",
+   "en": "I saw red marks on eleven seventy-seven and became frightened. Is it something serious?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hemoglobinet är nittioåtta, alltså blodbrist, anemi. Ferritinet är åtta, vilket visar järnbrist som orsak.",
+   "en": "Haemoglobin is ninety-eight, that is, anaemia. Ferritin is eight, which shows iron deficiency as the cause."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har varit trött och blek i månader och tappar hår. Kan det hänga ihop?",
+   "en": "I have been tired and pale for months and lose hair. Can that be connected?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, järnbrist ger trötthet, håravfall och andfåddhet. Hos en man i din ålder måste vi leta efter blödning i mag-tarmkanalen.",
+   "en": "Yes, iron deficiency causes tiredness, hair loss and shortness of breath. In a man of your age we must look for bleeding in the gastrointestinal tract."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har svart avföring ibland, men jag trodde det var järntabletterna min fru gav mig.",
+   "en": "I have black stools sometimes, but I thought it was the iron tablets my wife gave me."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Svart avföring kan vara blod, melena, och ska alltid utredas. Jag remitterar dig till gastroskopi och koloskopi inom två veckor.",
+   "en": "Black stools can be blood, melaena, and should always be investigated. I will refer you for gastroscopy and colonoscopy within two weeks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Sköldkörtelprovet var också avvikande, TSH tolv. Vad betyder det?",
+   "en": "The thyroid test was also abnormal, TSH twelve. What does that mean?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Högt TSH med lågt fritt T4 betyder underfunktion, hypotyreos. Det kan förstärka tröttheten och behandlas med levotyroxin.",
+   "en": "High TSH with low free T4 means underfunction, hypothyroidism. It can reinforce tiredness and is treated with levothyroxine."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kalium var fem komma sex med en varning. Är hjärtat i fara?",
+   "en": "Potassium was five point six with a warning. Is my heart in danger?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Provet var hemolyserat, blodkroppar hade gått sönder, vilket falskt höjer kalium. Vi tar om det i dag med EKG för säkerhets skull.",
+   "en": "The sample was haemolysed — blood cells had broken down, which falsely raises potassium. We will retake it today with an ECG to be safe."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Levervärdet ALAT var sextioåtta. Jag dricker två glas vin på fredagar.",
+   "en": "Liver value ALT was sixty-eight. I drink two glasses of wine on Fridays."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Lätt förhöjt ALAT kan bero på fettlever, alkohol eller läkemedel. Vi kontrollerar om sex veckor och du avstår alkohol tills dess.",
+   "en": "Slightly raised ALT can be due to fatty liver, alcohol or medicines. We check again in six weeks and you abstain from alcohol until then."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag börja med järntabletter direkt?",
+   "en": "Should I start iron tablets straight away?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, järnsulfat en tablett om dagen på fastande mage med C-vitamin. Svart avföring och förstoppning är vanliga biverkningar, men utredningen ska ändå göras.",
+   "en": "Yes, iron sulfate, one tablet a day on an empty stomach with vitamin C. Black stools and constipation are common side effects, but the investigation should still be done."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När tar vi nya prover för att se om det hjälper?",
+   "en": "When do we take new tests to see if it helps?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hemoglobinet ska stiga med ungefär tio enheter på fyra veckor. Nya prover om en månad, och ring om du får bröstsmärta, svimning eller synligt blod.",
+   "en": "Haemoglobin should rise by about ten units in four weeks. New tests in a month, and call if you get chest pain, fainting or visible blood."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, nu förstår jag siffrorna bättre och vad som händer härnäst.",
+   "en": "Thank you, now I understand the numbers better and what happens next."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Dina blodprover från förra veckan visar flera avvikelser som vi behöver gå igenom tillsammans.",
+   "answer_start": 12.64,
+   "answer_lang": "en",
+   "answer_text": "Your blood tests from last week show several abnormalities we need to go through together.",
+   "end": 18.44
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 19.94,
+   "orig_lang": "en",
+   "orig_text": "I saw red marks on eleven seventy-seven and became frightened. Is it something serious?",
+   "answer_start": 33.17,
+   "answer_lang": "sv",
+   "answer_text": "Jag såg röda markeringar på 1177 och blev rädd. Är det något allvarligt?",
+   "end": 41.31
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 42.81,
+   "orig_lang": "sv",
+   "orig_text": "Hemoglobinet är nittioåtta, alltså blodbrist, anemi. Ferritinet är åtta, vilket visar järnbrist som orsak.",
+   "answer_start": 62.29,
+   "answer_lang": "en",
+   "answer_text": "Haemoglobin is ninety-eight, that is, anaemia. Ferritin is eight, which shows iron deficiency as the cause.",
+   "end": 71.32
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 72.82,
+   "orig_lang": "en",
+   "orig_text": "I have been tired and pale for months and lose hair. Can that be connected?",
+   "answer_start": 83.99,
+   "answer_lang": "sv",
+   "answer_text": "Jag har varit trött och blek i månader och tappar hår. Kan det hänga ihop?",
+   "end": 91.05
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 92.55,
+   "orig_lang": "sv",
+   "orig_text": "Ja, järnbrist ger trötthet, håravfall och andfåddhet. Hos en man i din ålder måste vi leta efter blödning i mag-tarmkanalen.",
+   "answer_start": 113.62,
+   "answer_lang": "en",
+   "answer_text": "Yes, iron deficiency causes tiredness, hair loss and shortness of breath. In a man of your age we must look for bleeding in the gastrointestinal tract.",
+   "end": 124.66
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 126.16,
+   "orig_lang": "en",
+   "orig_text": "I have black stools sometimes, but I thought it was the iron tablets my wife gave me.",
+   "answer_start": 136.95,
+   "answer_lang": "sv",
+   "answer_text": "Jag har svart avföring ibland, men jag trodde det var järntabletterna min fru gav mig.",
+   "end": 143.18
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 144.68,
+   "orig_lang": "sv",
+   "orig_text": "Svart avföring kan vara blod, melena, och ska alltid utredas. Jag remitterar dig till gastroskopi och koloskopi inom två veckor.",
+   "answer_start": 165.24,
+   "answer_lang": "en",
+   "answer_text": "Black stools can be blood, melaena, and should always be investigated. I will refer you for gastroscopy and colonoscopy within two weeks.",
+   "end": 175.27
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 176.77,
+   "orig_lang": "en",
+   "orig_text": "The thyroid test was also abnormal, TSH twelve. What does that mean?",
+   "answer_start": 189.34,
+   "answer_lang": "sv",
+   "answer_text": "Sköldkörtelprovet var också avvikande, TSH tolv. Vad betyder det?",
+   "end": 197.1
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 198.6,
+   "orig_lang": "sv",
+   "orig_text": "Högt TSH med lågt fritt T4 betyder underfunktion, hypotyreos. Det kan förstärka tröttheten och behandlas med levotyroxin.",
+   "answer_start": 219.95,
+   "answer_lang": "en",
+   "answer_text": "High TSH with low free T4 means underfunction, hypothyroidism. It can reinforce tiredness and is treated with levothyroxine.",
+   "end": 230.29
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 231.79,
+   "orig_lang": "en",
+   "orig_text": "Potassium was five point six with a warning. Is my heart in danger?",
+   "answer_start": 243.24,
+   "answer_lang": "sv",
+   "answer_text": "Kalium var fem komma sex med en varning. Är hjärtat i fara?",
+   "end": 249.89
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 251.39,
+   "orig_lang": "sv",
+   "orig_text": "Provet var hemolyserat, blodkroppar hade gått sönder, vilket falskt höjer kalium. Vi tar om det i dag med EKG för säkerhets skull.",
+   "answer_start": 271.95,
+   "answer_lang": "en",
+   "answer_text": "The sample was haemolysed — blood cells had broken down, which falsely raises potassium. We will retake it today with an ECG to be safe.",
+   "end": 282.44
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 283.94,
+   "orig_lang": "en",
+   "orig_text": "Liver value ALT was sixty-eight. I drink two glasses of wine on Fridays.",
+   "answer_start": 297.12,
+   "answer_lang": "sv",
+   "answer_text": "Levervärdet ALAT var sextioåtta. Jag dricker två glas vin på fredagar.",
+   "end": 304.71
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 306.21,
+   "orig_lang": "sv",
+   "orig_text": "Lätt förhöjt ALAT kan bero på fettlever, alkohol eller läkemedel. Vi kontrollerar om sex veckor och du avstår alkohol tills dess.",
+   "answer_start": 327.0,
+   "answer_lang": "en",
+   "answer_text": "Slightly raised ALT can be due to fatty liver, alcohol or medicines. We check again in six weeks and you abstain from alcohol until then.",
+   "end": 337.53
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 339.03,
+   "orig_lang": "en",
+   "orig_text": "Should I start iron tablets straight away?",
+   "answer_start": 345.8,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag börja med järntabletter direkt?",
+   "end": 349.35
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 350.85,
+   "orig_lang": "sv",
+   "orig_text": "Ja, järnsulfat en tablett om dagen på fastande mage med C-vitamin. Svart avföring och förstoppning är vanliga biverkningar, men utredningen ska ändå göras.",
+   "answer_start": 375.16,
+   "answer_lang": "en",
+   "answer_text": "Yes, iron sulfate, one tablet a day on an empty stomach with vitamin C. Black stools and constipation are common side effects, but the investigation should still be done.",
+   "end": 386.71
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 388.21,
+   "orig_lang": "en",
+   "orig_text": "When do we take new tests to see if it helps?",
+   "answer_start": 395.45,
+   "answer_lang": "sv",
+   "answer_text": "När tar vi nya prover för att se om det hjälper?",
+   "end": 399.54
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 401.04,
+   "orig_lang": "sv",
+   "orig_text": "Hemoglobinet ska stiga med ungefär tio enheter på fyra veckor. Nya prover om en månad, och ring om du får bröstsmärta, svimning eller synligt blod.",
+   "answer_start": 423.55,
+   "answer_lang": "en",
+   "answer_text": "Haemoglobin should rise by about ten units in four weeks. New tests in a month, and call if you get chest pain, fainting or visible blood.",
+   "end": 433.85
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 435.35,
+   "orig_lang": "en",
+   "orig_text": "Thank you, now I understand the numbers better and what happens next.",
+   "answer_start": 444.51,
+   "answer_lang": "sv",
+   "answer_text": "Tack, nu förstår jag siffrorna bättre och vad som händer härnäst.",
+   "end": 449.86
+  }
+ ],
+ "duration": 452.17
+}

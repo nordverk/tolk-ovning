@@ -1,0 +1,316 @@
+{
+ "title": "儿童疫苗：BVC 接种计划与补种 (Vaccination barn – BVC-program och ikappvaccination)",
+ "lang": "en",
+ "priority": 120,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Välkomna till barnavårdscentralen. Er dotter är arton månader och ska få MPR-vaccin mot mässling, påssjuka och röda hund enligt programmet.",
+   "en": "Welcome to the child health centre. Your daughter is eighteen months old and will receive MMR vaccine against measles, mumps and rubella according to the programme."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vi flyttade till Sverige för ett halvår sedan. Hon fick några vacciner i Kina, men vi är osäkra på vad som saknas.",
+   "en": "We moved to Sweden six months ago. She received some vaccines in China, but we are unsure what is missing."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ta med vaccinationskortet så jämför vi med det svenska programmet och planerar ikappvaccination. Inget behöver göras om i onödan om doserna är dokumenterade.",
+   "en": "Bring the vaccination card so we compare with the Swedish programme and plan catch-up vaccination. Nothing needs to be repeated unnecessarily if doses are documented."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är vaccinerna gratis, och är det obligatoriskt i Sverige?",
+   "en": "Are vaccines free, and are they compulsory in Sweden?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Barnvaccinationer i programmet är kostnadsfria och frivilliga, men starkt rekommenderade. Ni som vårdnadshavare samtycker, och vi dokumenterar i journalen.",
+   "en": "Child vaccinations in the programme are free of charge and voluntary, but strongly recommended. You as guardians consent, and we document in the record."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har läst på internet att MPR kan orsaka autism. Är det sant?",
+   "en": "I have read on the internet that MMR can cause autism. Is that true?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, stora studier har inte visat något samband mellan MPR-vaccin och autism. Däremot kan mässling ge allvarliga komplikationer som lung- och hjärninflammation.",
+   "en": "No, large studies have shown no link between MMR vaccine and autism. Measles, however, can give serious complications such as pneumonia and encephalitis."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka biverkningar kan hon få efter sprutan i dag?",
+   "en": "What side effects can she get after the injection today?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vanligt är rodnad och ömhet på stickstället och lätt feber. Efter MPR kan feber och utslag komma efter ungefär en vecka, och det går oftast över av sig själv.",
+   "en": "Common are redness and tenderness at the injection site and mild fever. After MMR, fever and rash can come after about a week, and usually pass by themselves."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hon hade feber i går men är pigg nu. Ska vi vänta med vaccinationen?",
+   "en": "She had fever yesterday but is lively now. Should we wait with vaccination?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid lindrig förkylning utan feber kan vi vaccinera. Vid hög feber eller om hon är ordentligt sjuk skjuter vi upp några dagar för att inte blanda ihop symtomen.",
+   "en": "With mild cold without fever we can vaccinate. With high fever or if she is properly ill we postpone a few days so as not to confuse symptoms."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur många sprutor får hon totalt, och mot vilka sjukdomar?",
+   "en": "How many injections does she get in total, and against which diseases?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Programmet skyddar mot bland annat difteri, stelkramp, kikhosta, polio, Hib, hepatit B, pneumokocker, rotavirus och MPR. Flera skydd kombineras i samma spruta för att minska antalet stick.",
+   "en": "The programme protects against, among others, diphtheria, tetanus, whooping cough, polio, Hib, hepatitis B, pneumococci, rotavirus and MMR. Several protections are combined in the same injection to reduce the number of pricks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad gör vi om hon får hög feber eller blir mycket slö efter vaccinationen?",
+   "en": "What do we do if she gets high fever or becomes very drowsy after vaccination?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ge febernedsättande enligt vikt om hon är besvärad, och se till att hon dricker. Kontakta 1177 eller sök vård om hon är svår att väcka, andas tungt eller får kramper.",
+   "en": "Give fever-reducing medicine according to weight if she is bothered, and make sure she drinks. Contact eleven seventy-seven or seek care if she is hard to wake, breathes heavily or has seizures."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Skrivs vaccinationen in någonstans så skolan kan se det senare?",
+   "en": "Is vaccination recorded somewhere so school can see it later?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, den registreras i barnets journal och i det nationella vaccinationsregistret. Ni får också ett vaccinationskort att spara.",
+   "en": "Yes, it is registered in the child's record and in the national vaccination register. You also get a vaccination card to keep."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, då vaccinerar vi i dag och bokar nästa BVC-besök med tolk.",
+   "en": "Thank you, then we vaccinate today and book the next child health visit with an interpreter."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkomna till barnavårdscentralen. Er dotter är arton månader och ska få MPR-vaccin mot mässling, påssjuka och röda hund enligt programmet.",
+   "answer_start": 21.01,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the child health centre. Your daughter is eighteen months old and will receive MMR vaccine against measles, mumps and rubella according to the programme.",
+   "end": 32.05
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 33.55,
+   "orig_lang": "en",
+   "orig_text": "We moved to Sweden six months ago. She received some vaccines in China, but we are unsure what is missing.",
+   "answer_start": 49.12,
+   "answer_lang": "sv",
+   "answer_text": "Vi flyttade till Sverige för ett halvår sedan. Hon fick några vacciner i Kina, men vi är osäkra på vad som saknas.",
+   "end": 58.6
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 60.1,
+   "orig_lang": "sv",
+   "orig_text": "Ta med vaccinationskortet så jämför vi med det svenska programmet och planerar ikappvaccination. Inget behöver göras om i onödan om doserna är dokumenterade.",
+   "answer_start": 82.63,
+   "answer_lang": "en",
+   "answer_text": "Bring the vaccination card so we compare with the Swedish programme and plan catch-up vaccination. Nothing needs to be repeated unnecessarily if doses are documented.",
+   "end": 93.86
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 95.36,
+   "orig_lang": "en",
+   "orig_text": "Are vaccines free, and are they compulsory in Sweden?",
+   "answer_start": 103.3,
+   "answer_lang": "sv",
+   "answer_text": "Är vaccinerna gratis, och är det obligatoriskt i Sverige?",
+   "end": 108.46
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 109.96,
+   "orig_lang": "sv",
+   "orig_text": "Barnvaccinationer i programmet är kostnadsfria och frivilliga, men starkt rekommenderade. Ni som vårdnadshavare samtycker, och vi dokumenterar i journalen.",
+   "answer_start": 132.77,
+   "answer_lang": "en",
+   "answer_text": "Child vaccinations in the programme are free of charge and voluntary, but strongly recommended. You as guardians consent, and we document in the record.",
+   "end": 143.24
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 144.74,
+   "orig_lang": "en",
+   "orig_text": "I have read on the internet that MMR can cause autism. Is that true?",
+   "answer_start": 155.95,
+   "answer_lang": "sv",
+   "answer_text": "Jag har läst på internet att MPR kan orsaka autism. Är det sant?",
+   "end": 162.82
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 164.32,
+   "orig_lang": "sv",
+   "orig_text": "Nej, stora studier har inte visat något samband mellan MPR-vaccin och autism. Däremot kan mässling ge allvarliga komplikationer som lung- och hjärninflammation.",
+   "answer_start": 188.03,
+   "answer_lang": "en",
+   "answer_text": "No, large studies have shown no link between MMR vaccine and autism. Measles, however, can give serious complications such as pneumonia and encephalitis.",
+   "end": 199.88
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 201.38,
+   "orig_lang": "en",
+   "orig_text": "What side effects can she get after the injection today?",
+   "answer_start": 209.65,
+   "answer_lang": "sv",
+   "answer_text": "Vilka biverkningar kan hon få efter sprutan i dag?",
+   "end": 214.14
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 215.64,
+   "orig_lang": "sv",
+   "orig_text": "Vanligt är rodnad och ömhet på stickstället och lätt feber. Efter MPR kan feber och utslag komma efter ungefär en vecka, och det går oftast över av sig själv.",
+   "answer_start": 238.68,
+   "answer_lang": "en",
+   "answer_text": "Common are redness and tenderness at the injection site and mild fever. After MMR, fever and rash can come after about a week, and usually pass by themselves.",
+   "end": 250.3
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 251.8,
+   "orig_lang": "en",
+   "orig_text": "She had fever yesterday but is lively now. Should we wait with vaccination?",
+   "answer_start": 263.86,
+   "answer_lang": "sv",
+   "answer_text": "Hon hade feber i går men är pigg nu. Ska vi vänta med vaccinationen?",
+   "end": 270.71
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 272.21,
+   "orig_lang": "sv",
+   "orig_text": "Vid lindrig förkylning utan feber kan vi vaccinera. Vid hög feber eller om hon är ordentligt sjuk skjuter vi upp några dagar för att inte blanda ihop symtomen.",
+   "answer_start": 293.83,
+   "answer_lang": "en",
+   "answer_text": "With mild cold without fever we can vaccinate. With high fever or if she is properly ill we postpone a few days so as not to confuse symptoms.",
+   "end": 303.94
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 305.44,
+   "orig_lang": "en",
+   "orig_text": "How many injections does she get in total, and against which diseases?",
+   "answer_start": 315.02,
+   "answer_lang": "sv",
+   "answer_text": "Hur många sprutor får hon totalt, och mot vilka sjukdomar?",
+   "end": 320.4
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 321.9,
+   "orig_lang": "sv",
+   "orig_text": "Programmet skyddar mot bland annat difteri, stelkramp, kikhosta, polio, Hib, hepatit B, pneumokocker, rotavirus och MPR. Flera skydd kombineras i samma spruta för att minska antalet stick.",
+   "answer_start": 353.6,
+   "answer_lang": "en",
+   "answer_text": "The programme protects against, among others, diphtheria, tetanus, whooping cough, polio, Hib, hepatitis B, pneumococci, rotavirus and MMR. Several protections are combined in the same injection to reduce the number of pricks.",
+   "end": 371.52
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 373.02,
+   "orig_lang": "en",
+   "orig_text": "What do we do if she gets high fever or becomes very drowsy after vaccination?",
+   "answer_start": 383.67,
+   "answer_lang": "sv",
+   "answer_text": "Vad gör vi om hon får hög feber eller blir mycket slö efter vaccinationen?",
+   "end": 389.45
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 390.95,
+   "orig_lang": "sv",
+   "orig_text": "Ge febernedsättande enligt vikt om hon är besvärad, och se till att hon dricker. Kontakta 1177 eller sök vård om hon är svår att väcka, andas tungt eller får kramper.",
+   "answer_start": 415.57,
+   "answer_lang": "en",
+   "answer_text": "Give fever-reducing medicine according to weight if she is bothered, and make sure she drinks. Contact eleven seventy-seven or seek care if she is hard to wake, breathes heavily or has seizures.",
+   "end": 428.1
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 429.6,
+   "orig_lang": "en",
+   "orig_text": "Is vaccination recorded somewhere so school can see it later?",
+   "answer_start": 438.38,
+   "answer_lang": "sv",
+   "answer_text": "Skrivs vaccinationen in någonstans så skolan kan se det senare?",
+   "end": 444.14
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 445.64,
+   "orig_lang": "sv",
+   "orig_text": "Ja, den registreras i barnets journal och i det nationella vaccinationsregistret. Ni får också ett vaccinationskort att spara.",
+   "answer_start": 464.99,
+   "answer_lang": "en",
+   "answer_text": "Yes, it is registered in the child's record and in the national vaccination register. You also get a vaccination card to keep.",
+   "end": 473.96
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 475.46,
+   "orig_lang": "en",
+   "orig_text": "Thank you, then we vaccinate today and book the next child health visit with an interpreter.",
+   "answer_start": 486.53,
+   "answer_lang": "sv",
+   "answer_text": "Tack, då vaccinerar vi i dag och bokar nästa BVC-besök med tolk.",
+   "end": 492.78
+  }
+ ],
+ "duration": 495.09
+}

@@ -1,0 +1,316 @@
+{
+ "title": "血液科：血栓与抗凝治疗 (Hematologi – blodpropp och antikoagulation)",
+ "lang": "en",
+ "priority": 67,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du sökte för svullen vänster vad och andfåddhet. Ultraljud visar djup ventrombos och datortomografi visar lungemboli i en segmentartär.",
+   "en": "You came in with a swollen left calf and shortness of breath. Ultrasound shows deep vein thrombosis and CT shows pulmonary embolism in a segmental artery."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är 61 år och flög tio timmar förra veckan. Är det farligt? Syresättningen var 93 procent.",
+   "en": "I am sixty-one years old and flew ten hours last week. Is it dangerous? My oxygen saturation was ninety-three percent."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är allvarligt men du är cirkulatoriskt stabil. Blodtryck 132 över 80, puls 96, troponin lätt förhöjt. Vi startar antikoagulation direkt.",
+   "en": "It is serious but you are circulatorily stable. Blood pressure one hundred thirty-two over eighty, pulse ninety-six, troponin slightly raised. We start anticoagulation straight away."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilken medicin får jag och hur länge?",
+   "en": "Which medicine do I get and for how long?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Apixaban tio milligram två gånger dagligen i sju dagar, sedan fem milligram två gånger dagligen. Minst tre till sex månader, därefter omprövar vi.",
+   "en": "Apixaban, ten milligrams twice daily for seven days, then five milligrams twice daily. At least three to six months; after that we reassess."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Varför inte warfarin som min far hade?",
+   "en": "Why not warfarin, which my father had?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Direkta orala antikoagulantia har färre interaktioner och kräver inga INR-kontroller. Vid svår njursvikt eller antifosfolipidsyndrom kan warfarin ändå vara bättre.",
+   "en": "Direct oral anticoagulants have fewer interactions and require no INR checks. With severe kidney failure or antiphospholipid syndrome, warfarin may still be better."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka blödningssymtom ska jag vara uppmärksam på?",
+   "en": "Which bleeding symptoms should I watch out for?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blod i urin eller avföring, svart avföring, ovanliga blåmärken, näsblod över tio minuter eller svår huvudvärk. Undvik NSAID och alkohol i stora mängder.",
+   "en": "Blood in urine or stool, black stools, unusual bruising, nosebleed over ten minutes or severe headache. Avoid NSAIDs and alcohol in large amounts."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag undersökas för cancer eller ärftlig trombofili?",
+   "en": "Do I need to be investigated for cancer or hereditary thrombophilia?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi gör åldersanpassad cancerutredning med prover och röntgen vid symtom. Trombofiliprov tas inte rutinmässigt eftersom det sällan ändrar behandlingen.",
+   "en": "We do age-appropriate cancer investigation with tests and imaging if there are symptoms. Thrombophilia testing is not routine because it rarely changes treatment."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag använder östrogenplåster. Ska jag sluta?",
+   "en": "I use oestrogen patches. Should I stop?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, östrogen ökar trombosrisken och bör sättas ut. Diskutera alternativ mot klimakteriebesvär med gynekolog.",
+   "en": "Yes, oestrogen increases the thrombosis risk and should be stopped. Discuss alternatives for menopause symptoms with a gynaecologist."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När kan jag flyga igen?",
+   "en": "When can I fly again?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Undvik långflygningar första månaden. Därefter rörelse varje timme, vätska och kompression. Ta medicinen exakt var tolfte timme.",
+   "en": "Avoid long flights for the first month. After that, move every hour, drink fluids and use compression. Take the medicine exactly every twelve hours."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer om jag glömmer en dos?",
+   "en": "What happens if I forget a dose?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ta den så snart du minns samma dag, ta aldrig dubbel dos nästa gång. Vid upprepade missar ökar risken för ny propp.",
+   "en": "Take it as soon as you remember the same day; never take a double dose next time. With repeated misses the risk of a new clot increases."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag förstår, jag sätter larm på mobilen.",
+   "en": "I understand; I will set an alarm on my phone."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du sökte för svullen vänster vad och andfåddhet. Ultraljud visar djup ventrombos och datortomografi visar lungemboli i en segmentartär.",
+   "answer_start": 21.39,
+   "answer_lang": "en",
+   "answer_text": "You came in with a swollen left calf and shortness of breath. Ultrasound shows deep vein thrombosis and CT shows pulmonary embolism in a segmental artery.",
+   "end": 32.52
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 34.02,
+   "orig_lang": "en",
+   "orig_text": "I am sixty-one years old and flew ten hours last week. Is it dangerous? My oxygen saturation was ninety-three percent.",
+   "answer_start": 52.86,
+   "answer_lang": "sv",
+   "answer_text": "Jag är 61 år och flög tio timmar förra veckan. Är det farligt? Syresättningen var 93 procent.",
+   "end": 63.44
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 64.94,
+   "orig_lang": "sv",
+   "orig_text": "Det är allvarligt men du är cirkulatoriskt stabil. Blodtryck 132 över 80, puls 96, troponin lätt förhöjt. Vi startar antikoagulation direkt.",
+   "answer_start": 92.97,
+   "answer_lang": "en",
+   "answer_text": "It is serious but you are circulatorily stable. Blood pressure one hundred thirty-two over eighty, pulse ninety-six, troponin slightly raised. We start anticoagulation straight away.",
+   "end": 106.89
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 108.39,
+   "orig_lang": "en",
+   "orig_text": "Which medicine do I get and for how long?",
+   "answer_start": 115.02,
+   "answer_lang": "sv",
+   "answer_text": "Vilken medicin får jag och hur länge?",
+   "end": 118.99
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 120.49,
+   "orig_lang": "sv",
+   "orig_text": "Apixaban tio milligram två gånger dagligen i sju dagar, sedan fem milligram två gånger dagligen. Minst tre till sex månader, därefter omprövar vi.",
+   "answer_start": 142.86,
+   "answer_lang": "en",
+   "answer_text": "Apixaban, ten milligrams twice daily for seven days, then five milligrams twice daily. At least three to six months; after that we reassess.",
+   "end": 154.04
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 155.54,
+   "orig_lang": "en",
+   "orig_text": "Why not warfarin, which my father had?",
+   "answer_start": 162.59,
+   "answer_lang": "sv",
+   "answer_text": "Varför inte warfarin som min far hade?",
+   "end": 166.29
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 167.79,
+   "orig_lang": "sv",
+   "orig_text": "Direkta orala antikoagulantia har färre interaktioner och kräver inga INR-kontroller. Vid svår njursvikt eller antifosfolipidsyndrom kan warfarin ändå vara bättre.",
+   "answer_start": 192.37,
+   "answer_lang": "en",
+   "answer_text": "Direct oral anticoagulants have fewer interactions and require no INR checks. With severe kidney failure or antiphospholipid syndrome, warfarin may still be better.",
+   "end": 204.78
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 206.28,
+   "orig_lang": "en",
+   "orig_text": "Which bleeding symptoms should I watch out for?",
+   "answer_start": 212.91,
+   "answer_lang": "sv",
+   "answer_text": "Vilka blödningssymtom ska jag vara uppmärksam på?",
+   "end": 217.28
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 218.78,
+   "orig_lang": "sv",
+   "orig_text": "Blod i urin eller avföring, svart avföring, ovanliga blåmärken, näsblod över tio minuter eller svår huvudvärk. Undvik NSAID och alkohol i stora mängder.",
+   "answer_start": 245.14,
+   "answer_lang": "en",
+   "answer_text": "Blood in urine or stool, black stools, unusual bruising, nosebleed over ten minutes or severe headache. Avoid NSAIDs and alcohol in large amounts.",
+   "end": 256.95
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 258.45,
+   "orig_lang": "en",
+   "orig_text": "Do I need to be investigated for cancer or hereditary thrombophilia?",
+   "answer_start": 267.7,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag undersökas för cancer eller ärftlig trombofili?",
+   "end": 272.89
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 274.39,
+   "orig_lang": "sv",
+   "orig_text": "Vi gör åldersanpassad cancerutredning med prover och röntgen vid symtom. Trombofiliprov tas inte rutinmässigt eftersom det sällan ändrar behandlingen.",
+   "answer_start": 296.39,
+   "answer_lang": "en",
+   "answer_text": "We do age-appropriate cancer investigation with tests and imaging if there are symptoms. Thrombophilia testing is not routine because it rarely changes treatment.",
+   "end": 307.31
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 308.81,
+   "orig_lang": "en",
+   "orig_text": "I use oestrogen patches. Should I stop?",
+   "answer_start": 317.31,
+   "answer_lang": "sv",
+   "answer_text": "Jag använder östrogenplåster. Ska jag sluta?",
+   "end": 323.17
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 324.67,
+   "orig_lang": "sv",
+   "orig_text": "Ja, östrogen ökar trombosrisken och bör sättas ut. Diskutera alternativ mot klimakteriebesvär med gynekolog.",
+   "answer_start": 344.43,
+   "answer_lang": "en",
+   "answer_text": "Yes, oestrogen increases the thrombosis risk and should be stopped. Discuss alternatives for menopause symptoms with a gynaecologist.",
+   "end": 353.86
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 355.36,
+   "orig_lang": "en",
+   "orig_text": "When can I fly again?",
+   "answer_start": 361.04,
+   "answer_lang": "sv",
+   "answer_text": "När kan jag flyga igen?",
+   "end": 363.84
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 365.34,
+   "orig_lang": "sv",
+   "orig_text": "Undvik långflygningar första månaden. Därefter rörelse varje timme, vätska och kompression. Ta medicinen exakt var tolfte timme.",
+   "answer_start": 388.09,
+   "answer_lang": "en",
+   "answer_text": "Avoid long flights for the first month. After that, move every hour, drink fluids and use compression. Take the medicine exactly every twelve hours.",
+   "end": 400.14
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 401.64,
+   "orig_lang": "en",
+   "orig_text": "What happens if I forget a dose?",
+   "answer_start": 407.83,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag glömmer en dos?",
+   "end": 411.36
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 412.86,
+   "orig_lang": "sv",
+   "orig_text": "Ta den så snart du minns samma dag, ta aldrig dubbel dos nästa gång. Vid upprepade missar ökar risken för ny propp.",
+   "answer_start": 430.75,
+   "answer_lang": "en",
+   "answer_text": "Take it as soon as you remember the same day; never take a double dose next time. With repeated misses the risk of a new clot increases.",
+   "end": 440.31
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 441.81,
+   "orig_lang": "en",
+   "orig_text": "I understand; I will set an alarm on my phone.",
+   "answer_start": 449.42,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår, jag sätter larm på mobilen.",
+   "end": 453.33
+  }
+ ],
+ "duration": 455.67
+}

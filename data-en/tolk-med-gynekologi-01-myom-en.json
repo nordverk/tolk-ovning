@@ -1,0 +1,316 @@
+{
+ "title": "妇科：子宫肌瘤 (Gynekologi – myom)",
+ "lang": "en",
+ "priority": 79,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Ultraljudet visar ett myom, en godartad muskelknuta, på sex centimeter i livmoderväggen. Berätta om blödningarna.",
+   "en": "The ultrasound shows a fibroid, a benign muscle lump, of six centimetres in the wall of the uterus. Tell me about the bleeding."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag blöder åtta dagar varje månad, med stora klumpar. Jag byter binda varje timme de första tre dagarna.",
+   "en": "I bleed eight days every month, with large clots. I change pads every hour for the first three days."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blodvärdet, hemoglobin, är nittioåtta och järndepåerna är låga, ferritin åtta. Det förklarar tröttheten och yrseln.",
+   "en": "Your blood count, haemoglobin, is ninety-eight and iron stores are low, ferritin eight. That explains the tiredness and dizziness."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är myom farliga? Kan de bli cancer, och måste hela livmodern tas bort?",
+   "en": "Are fibroids dangerous? Can they become cancer, and does the whole uterus have to be removed?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Myom är nästan alltid godartade och blir inte cancer. Behandlingen beror på symtom och om du vill bli gravid igen.",
+   "en": "Fibroids are almost always benign and do not become cancer. Treatment depends on symptoms and whether you want to become pregnant again."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är trettioåtta år och vi hoppas på ett barn till. Jag vill helst behålla livmodern.",
+   "en": "I am thirty-eight years old and we hope for another child. I would very much like to keep my uterus."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då är myomenukleation, att bara ta bort knutan, ett alternativ. Men först försöker vi minska blödningen med medicin.",
+   "en": "Then myomectomy, removing only the lump, is an alternative. But first we try to reduce the bleeding with medicine."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka mediciner finns det? P-piller gjorde mig illamående förut.",
+   "en": "Which medicines are there? Contraceptive pills made me nauseous before."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tranexamsyra en gram tre gånger dagligen under blödningsdagarna minskar blödningen med ungefär fyrtio procent. Dessutom järntabletter varannan dag.",
+   "en": "Tranexamic acid, one gram three times daily during the bleeding days, reduces bleeding by about forty percent. In addition, iron tablets every other day."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det hormonspiral? Min syster blev nästan blödningsfri med den.",
+   "en": "Is there a hormonal coil? My sister became almost free of bleeding with it."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hormonspiral hjälper ofta, men ditt myom buktar in i livmoderhålan, så spiralen kan stötas ut. Vi kan ändå diskutera det efter magnetkamera.",
+   "en": "A hormonal coil often helps, but your fibroid bulges into the uterine cavity, so the coil can be expelled. We can still discuss it after an MRI."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad är embolisering som jag läste om på internet?",
+   "en": "What is embolisation, which I read about on the internet?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "En röntgenläkare täpper till blodkärlen till myomet så att det krymper. Det rekommenderas oftast inte om man planerar graviditet.",
+   "en": "A radiologist blocks the blood vessels to the fibroid so it shrinks. It is usually not recommended if you are planning pregnancy."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om jag opereras, hur lång tid tar det innan jag kan försöka bli gravid?",
+   "en": "If I have surgery, how long before I can try to become pregnant?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Efter en öppen myomenukleation väntar vi vanligtvis sex månader, eftersom livmoderväggen måste läka starkt.",
+   "en": "After an open myomectomy we usually wait six months, because the uterine wall must heal strongly."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag får också tryck mot blåsan och kissar tio gånger om dagen. Beror det på myomet?",
+   "en": "I also get pressure on my bladder and urinate ten times a day. Is that due to the fibroid?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, sex centimeter kan trycka mot blåsan. Vi kontrollerar blodvärdet om fyra veckor och bokar magnetkamera inom två veckor.",
+   "en": "Yes, six centimetres can press on the bladder. We check your blood count in four weeks and book an MRI within two weeks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, då börjar jag med tranexamsyra och järn i dag och återkommer efter magnetkameran.",
+   "en": "Thank you, then I will start tranexamic acid and iron today and come back after the MRI."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ultraljudet visar ett myom, en godartad muskelknuta, på sex centimeter i livmoderväggen. Berätta om blödningarna.",
+   "answer_start": 18.86,
+   "answer_lang": "en",
+   "answer_text": "The ultrasound shows a fibroid, a benign muscle lump, of six centimetres in the wall of the uterus. Tell me about the bleeding.",
+   "end": 28.56
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 30.06,
+   "orig_lang": "en",
+   "orig_text": "I bleed eight days every month, with large clots. I change pads every hour for the first three days.",
+   "answer_start": 44.78,
+   "answer_lang": "sv",
+   "answer_text": "Jag blöder åtta dagar varje månad, med stora klumpar. Jag byter binda varje timme de första tre dagarna.",
+   "end": 54.34
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 55.84,
+   "orig_lang": "sv",
+   "orig_text": "Blodvärdet, hemoglobin, är nittioåtta och järndepåerna är låga, ferritin åtta. Det förklarar tröttheten och yrseln.",
+   "answer_start": 76.08,
+   "answer_lang": "en",
+   "answer_text": "Your blood count, haemoglobin, is ninety-eight and iron stores are low, ferritin eight. That explains the tiredness and dizziness.",
+   "end": 85.71
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 87.21,
+   "orig_lang": "en",
+   "orig_text": "Are fibroids dangerous? Can they become cancer, and does the whole uterus have to be removed?",
+   "answer_start": 100.81,
+   "answer_lang": "sv",
+   "answer_text": "Är myom farliga? Kan de bli cancer, och måste hela livmodern tas bort?",
+   "end": 108.2
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 109.7,
+   "orig_lang": "sv",
+   "orig_text": "Myom är nästan alltid godartade och blir inte cancer. Behandlingen beror på symtom och om du vill bli gravid igen.",
+   "answer_start": 126.81,
+   "answer_lang": "en",
+   "answer_text": "Fibroids are almost always benign and do not become cancer. Treatment depends on symptoms and whether you want to become pregnant again.",
+   "end": 136.02
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 137.52,
+   "orig_lang": "en",
+   "orig_text": "I am thirty-eight years old and we hope for another child. I would very much like to keep my uterus.",
+   "answer_start": 151.4,
+   "answer_lang": "sv",
+   "answer_text": "Jag är trettioåtta år och vi hoppas på ett barn till. Jag vill helst behålla livmodern.",
+   "end": 158.72
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 160.22,
+   "orig_lang": "sv",
+   "orig_text": "Då är myomenukleation, att bara ta bort knutan, ett alternativ. Men först försöker vi minska blödningen med medicin.",
+   "answer_start": 179.71,
+   "answer_lang": "en",
+   "answer_text": "Then myomectomy, removing only the lump, is an alternative. But first we try to reduce the bleeding with medicine.",
+   "end": 188.47
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 189.97,
+   "orig_lang": "en",
+   "orig_text": "Which medicines are there? Contraceptive pills made me nauseous before.",
+   "answer_start": 201.18,
+   "answer_lang": "sv",
+   "answer_text": "Vilka mediciner finns det? P-piller gjorde mig illamående förut.",
+   "end": 208.15
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 209.65,
+   "orig_lang": "sv",
+   "orig_text": "Tranexamsyra en gram tre gånger dagligen under blödningsdagarna minskar blödningen med ungefär fyrtio procent. Dessutom järntabletter varannan dag.",
+   "answer_start": 230.87,
+   "answer_lang": "en",
+   "answer_text": "Tranexamic acid, one gram three times daily during the bleeding days, reduces bleeding by about forty percent. In addition, iron tablets every other day.",
+   "end": 242.53
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 244.03,
+   "orig_lang": "en",
+   "orig_text": "Is there a hormonal coil? My sister became almost free of bleeding with it.",
+   "answer_start": 255.71,
+   "answer_lang": "sv",
+   "answer_text": "Finns det hormonspiral? Min syster blev nästan blödningsfri med den.",
+   "end": 262.48
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 263.98,
+   "orig_lang": "sv",
+   "orig_text": "Hormonspiral hjälper ofta, men ditt myom buktar in i livmoderhålan, så spiralen kan stötas ut. Vi kan ändå diskutera det efter magnetkamera.",
+   "answer_start": 286.09,
+   "answer_lang": "en",
+   "answer_text": "A hormonal coil often helps, but your fibroid bulges into the uterine cavity, so the coil can be expelled. We can still discuss it after an MRI.",
+   "end": 296.98
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 298.48,
+   "orig_lang": "en",
+   "orig_text": "What is embolisation, which I read about on the internet?",
+   "answer_start": 306.14,
+   "answer_lang": "sv",
+   "answer_text": "Vad är embolisering som jag läste om på internet?",
+   "end": 310.15
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 311.65,
+   "orig_lang": "sv",
+   "orig_text": "En röntgenläkare täpper till blodkärlen till myomet så att det krymper. Det rekommenderas oftast inte om man planerar graviditet.",
+   "answer_start": 330.95,
+   "answer_lang": "en",
+   "answer_text": "A radiologist blocks the blood vessels to the fibroid so it shrinks. It is usually not recommended if you are planning pregnancy.",
+   "end": 340.07
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 341.57,
+   "orig_lang": "en",
+   "orig_text": "If I have surgery, how long before I can try to become pregnant?",
+   "answer_start": 351.05,
+   "answer_lang": "sv",
+   "answer_text": "Om jag opereras, hur lång tid tar det innan jag kan försöka bli gravid?",
+   "end": 356.37
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 357.87,
+   "orig_lang": "sv",
+   "orig_text": "Efter en öppen myomenukleation väntar vi vanligtvis sex månader, eftersom livmoderväggen måste läka starkt.",
+   "answer_start": 373.46,
+   "answer_lang": "en",
+   "answer_text": "After an open myomectomy we usually wait six months, because the uterine wall must heal strongly.",
+   "end": 380.28
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 381.78,
+   "orig_lang": "en",
+   "orig_text": "I also get pressure on my bladder and urinate ten times a day. Is that due to the fibroid?",
+   "answer_start": 395.62,
+   "answer_lang": "sv",
+   "answer_text": "Jag får också tryck mot blåsan och kissar tio gånger om dagen. Beror det på myomet?",
+   "end": 403.23
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 404.73,
+   "orig_lang": "sv",
+   "orig_text": "Ja, sex centimeter kan trycka mot blåsan. Vi kontrollerar blodvärdet om fyra veckor och bokar magnetkamera inom två veckor.",
+   "answer_start": 424.87,
+   "answer_lang": "en",
+   "answer_text": "Yes, six centimetres can press on the bladder. We check your blood count in four weeks and book an MRI within two weeks.",
+   "end": 433.63
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 435.13,
+   "orig_lang": "en",
+   "orig_text": "Thank you, then I will start tranexamic acid and iron today and come back after the MRI.",
+   "answer_start": 446.91,
+   "answer_lang": "sv",
+   "answer_text": "Tack, då börjar jag med tranexamsyra och järn i dag och återkommer efter magnetkameran.",
+   "end": 454.07
+  }
+ ],
+ "duration": 456.38
+}

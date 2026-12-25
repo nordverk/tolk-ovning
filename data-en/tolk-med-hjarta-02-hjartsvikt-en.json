@@ -1,0 +1,316 @@
+{
+ "title": "心脏专科：心力衰竭 (Hjärtmottagning – hjärtsvikt)",
+ "lang": "en",
+ "priority": 46,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du remitteras för andfåddhet och svullna ben. Berätta hur vardagen fungerar nu jämfört med för ett halvår sedan.",
+   "en": "You are referred for shortness of breath and swollen legs. Tell me how everyday life works now compared with six months ago."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Förr gick jag tre kilometer utan paus. Nu blir jag andfådd efter hundra meter och måste sova med tre kuddar.",
+   "en": "Before, I walked three kilometres without a break. Now I get short of breath after one hundred metres and have to sleep with three pillows."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vaknar du på natten av andnöd? Har vikten ökat snabbt, och hur mycket vätska dricker du per dygn?",
+   "en": "Do you wake at night with breathlessness? Has your weight increased quickly, and how much fluid do you drink per day?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, två gånger i veckan vaknar jag och måste sitta upp. Jag har gått upp fyra kilo på tio dagar och dricker cirka två liter.",
+   "en": "Yes, twice a week I wake up and have to sit up. I have gained four kilos in ten days and drink about two litres."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ultraljudet visar att vänster kammares ejektionsfraktion är 32 procent, normalt över 50. Det betyder nedsatt pumpförmåga, alltså hjärtsvikt.",
+   "en": "The ultrasound shows that the left ventricle's ejection fraction is thirty-two percent, normally over fifty. That means reduced pumping ability, that is, heart failure."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är det därför benen svullnar ända upp till knäna på kvällen?",
+   "en": "Is that why my legs swell all the way up to my knees in the evening?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, vätska samlas i kroppen. NT-proBNP var 2 400, kreatinin 118 och kalium 4,6. Vi måste avlasta hjärtat och minska vätskan.",
+   "en": "Yes, fluid collects in the body. NT-proBNP was two thousand four hundred, creatinine one hundred eighteen and potassium four point six. We must relieve the heart and reduce the fluid."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tar redan furosemid 40 milligram, men jag måste springa på toaletten hela förmiddagen.",
+   "en": "I already take furosemide, forty milligrams, but I have to run to the toilet all morning."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi höjer till 40 milligram morgon och lunch i fem dagar, sedan återgår vi till en dos. Väg dig varje morgon och ring om vikten ökar mer än två kilo på tre dagar.",
+   "en": "We will increase to forty milligrams in the morning and at lunch for five days, then return to one dose. Weigh yourself every morning and call if your weight increases by more than two kilos in three days."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det mediciner som förbättrar hjärtats funktion på lång sikt?",
+   "en": "Are there medicines that improve the heart's function in the long term?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, fyra läkemedelsgrupper: betablockerare, ACE-hämmare eller ARNI, mineralokortikoidantagonist och SGLT2-hämmare. Vi trappar upp långsamt varannan vecka.",
+   "en": "Yes, four drug groups: beta blockers, ACE inhibitors or ARNI, mineralocorticoid antagonists and SGLT2 inhibitors. We increase slowly every two weeks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Mitt blodtryck brukar vara lågt, runt 105 genom 65. Tål jag det?",
+   "en": "My blood pressure is usually low, around one hundred five over sixty-five. Can I tolerate it?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi kontrollerar blodtryck, njurfunktion och kalium en vecka efter varje ändring. Res dig långsamt och meddela yrsel eller svimning.",
+   "en": "We check blood pressure, kidney function and potassium one week after each change. Get up slowly and report dizziness or fainting."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur mycket salt och vätska får jag ta? Jag älskar sill och ost.",
+   "en": "How much salt and fluid may I have? I love herring and cheese."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Begränsa vätskan till en och en halv liter per dygn och undvik extra salt. Alkohol bör du avstå helt tills vi vet orsaken.",
+   "en": "Limit fluid to one and a half litres per day and avoid extra salt. You should abstain from alcohol completely until we know the cause."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag en pacemaker eller operation?",
+   "en": "Do I need a pacemaker or an operation?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Först utreder vi kranskärlen och rytmen med långtids-EKG. Om ejektionsfraktionen förblir under 35 procent trots medicin kan en implanterbar defibrillator övervägas.",
+   "en": "First we investigate the coronary arteries and the rhythm with long-term ECG. If the ejection fraction remains below thirty-five percent despite medicine, an implantable defibrillator can be considered."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då börjar jag med daglig vägning och vätskelista redan i kväll.",
+   "en": "Then I will start daily weighing and a fluid list this evening."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du remitteras för andfåddhet och svullna ben. Berätta hur vardagen fungerar nu jämfört med för ett halvår sedan.",
+   "answer_start": 17.18,
+   "answer_lang": "en",
+   "answer_text": "You are referred for shortness of breath and swollen legs. Tell me how everyday life works now compared with six months ago.",
+   "end": 25.96
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 27.46,
+   "orig_lang": "en",
+   "orig_text": "Before, I walked three kilometres without a break. Now I get short of breath after one hundred metres and have to sleep with three pillows.",
+   "answer_start": 45.6,
+   "answer_lang": "sv",
+   "answer_text": "Förr gick jag tre kilometer utan paus. Nu blir jag andfådd efter hundra meter och måste sova med tre kuddar.",
+   "end": 54.82
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 56.32,
+   "orig_lang": "sv",
+   "orig_text": "Vaknar du på natten av andnöd? Har vikten ökat snabbt, och hur mycket vätska dricker du per dygn?",
+   "answer_start": 71.92,
+   "answer_lang": "en",
+   "answer_text": "Do you wake at night with breathlessness? Has your weight increased quickly, and how much fluid do you drink per day?",
+   "end": 79.64
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 81.14,
+   "orig_lang": "en",
+   "orig_text": "Yes, twice a week I wake up and have to sit up. I have gained four kilos in ten days and drink about two litres.",
+   "answer_start": 97.18,
+   "answer_lang": "sv",
+   "answer_text": "Ja, två gånger i veckan vaknar jag och måste sitta upp. Jag har gått upp fyra kilo på tio dagar och dricker cirka två liter.",
+   "end": 106.98
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 108.48,
+   "orig_lang": "sv",
+   "orig_text": "Ultraljudet visar att vänster kammares ejektionsfraktion är 32 procent, normalt över 50. Det betyder nedsatt pumpförmåga, alltså hjärtsvikt.",
+   "answer_start": 131.14,
+   "answer_lang": "en",
+   "answer_text": "The ultrasound shows that the left ventricle's ejection fraction is thirty-two percent, normally over fifty. That means reduced pumping ability, that is, heart failure.",
+   "end": 143.02
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 144.52,
+   "orig_lang": "en",
+   "orig_text": "Is that why my legs swell all the way up to my knees in the evening?",
+   "answer_start": 153.21,
+   "answer_lang": "sv",
+   "answer_text": "Är det därför benen svullnar ända upp till knäna på kvällen?",
+   "end": 158.04
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 159.54,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vätska samlas i kroppen. NT-proBNP var 2 400, kreatinin 118 och kalium 4,6. Vi måste avlasta hjärtat och minska vätskan.",
+   "answer_start": 187.11,
+   "answer_lang": "en",
+   "answer_text": "Yes, fluid collects in the body. NT-proBNP was two thousand four hundred, creatinine one hundred eighteen and potassium four point six. We must relieve the heart and reduce the fluid.",
+   "end": 201.11
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 202.61,
+   "orig_lang": "en",
+   "orig_text": "I already take furosemide, forty milligrams, but I have to run to the toilet all morning.",
+   "answer_start": 214.67,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar redan furosemid 40 milligram, men jag måste springa på toaletten hela förmiddagen.",
+   "end": 221.52
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 223.02,
+   "orig_lang": "sv",
+   "orig_text": "Vi höjer till 40 milligram morgon och lunch i fem dagar, sedan återgår vi till en dos. Väg dig varje morgon och ring om vikten ökar mer än två kilo på tre dagar.",
+   "answer_start": 246.19,
+   "answer_lang": "en",
+   "answer_text": "We will increase to forty milligrams in the morning and at lunch for five days, then return to one dose. Weigh yourself every morning and call if your weight increases by more than two kilos in three days.",
+   "end": 259.19
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 260.69,
+   "orig_lang": "en",
+   "orig_text": "Are there medicines that improve the heart's function in the long term?",
+   "answer_start": 269.47,
+   "answer_lang": "sv",
+   "answer_text": "Finns det mediciner som förbättrar hjärtats funktion på lång sikt?",
+   "end": 274.7
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 276.2,
+   "orig_lang": "sv",
+   "orig_text": "Ja, fyra läkemedelsgrupper: betablockerare, ACE-hämmare eller ARNI, mineralokortikoidantagonist och SGLT2-hämmare. Vi trappar upp långsamt varannan vecka.",
+   "answer_start": 303.13,
+   "answer_lang": "en",
+   "answer_text": "Yes, four drug groups: beta blockers, ACE inhibitors or ARNI, mineralocorticoid antagonists and SGLT2 inhibitors. We increase slowly every two weeks.",
+   "end": 316.45
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 317.95,
+   "orig_lang": "en",
+   "orig_text": "My blood pressure is usually low, around one hundred five over sixty-five. Can I tolerate it?",
+   "answer_start": 332.07,
+   "answer_lang": "sv",
+   "answer_text": "Mitt blodtryck brukar vara lågt, runt 105 genom 65. Tål jag det?",
+   "end": 340.28
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 341.78,
+   "orig_lang": "sv",
+   "orig_text": "Vi kontrollerar blodtryck, njurfunktion och kalium en vecka efter varje ändring. Res dig långsamt och meddela yrsel eller svimning.",
+   "answer_start": 362.01,
+   "answer_lang": "en",
+   "answer_text": "We check blood pressure, kidney function and potassium one week after each change. Get up slowly and report dizziness or fainting.",
+   "end": 371.85
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 373.35,
+   "orig_lang": "en",
+   "orig_text": "How much salt and fluid may I have? I love herring and cheese.",
+   "answer_start": 384.52,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket salt och vätska får jag ta? Jag älskar sill och ost.",
+   "end": 391.06
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 392.56,
+   "orig_lang": "sv",
+   "orig_text": "Begränsa vätskan till en och en halv liter per dygn och undvik extra salt. Alkohol bör du avstå helt tills vi vet orsaken.",
+   "answer_start": 411.14,
+   "answer_lang": "en",
+   "answer_text": "Limit fluid to one and a half litres per day and avoid extra salt. You should abstain from alcohol completely until we know the cause.",
+   "end": 420.74
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 422.24,
+   "orig_lang": "en",
+   "orig_text": "Do I need a pacemaker or an operation?",
+   "answer_start": 428.74,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag en pacemaker eller operation?",
+   "end": 432.84
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 434.34,
+   "orig_lang": "sv",
+   "orig_text": "Först utreder vi kranskärlen och rytmen med långtids-EKG. Om ejektionsfraktionen förblir under 35 procent trots medicin kan en implanterbar defibrillator övervägas.",
+   "answer_start": 459.5,
+   "answer_lang": "en",
+   "answer_text": "First we investigate the coronary arteries and the rhythm with long-term ECG. If the ejection fraction remains below thirty-five percent despite medicine, an implantable defibrillator can be considered.",
+   "end": 473.13
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 474.63,
+   "orig_lang": "en",
+   "orig_text": "Then I will start daily weighing and a fluid list this evening.",
+   "answer_start": 482.57,
+   "answer_lang": "sv",
+   "answer_text": "Då börjar jag med daglig vägning och vätskelista redan i kväll.",
+   "end": 487.35
+  }
+ ],
+ "duration": 489.68
+}

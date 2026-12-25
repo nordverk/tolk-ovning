@@ -1,0 +1,333 @@
+{
+ "title": "精神科门诊随访：抑郁、药物与危机计划 (Psykiatri öppenvård – uppföljning vid depression)",
+ "lang": "en",
+ "priority": 121,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, välkommen till öppenvårdspsykiatrin för uppföljning. Du har tagit antidepressiv medicin i sex veckor. Hur har måendet förändrats?",
+   "en": "Hello, welcome to outpatient psychiatry for follow-up. You have taken antidepressant medicine for six weeks. How has your mood changed?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Lite bättre. Jag orkar duscha och gå promenader, men jag är fortfarande nedstämd och har svårt att känna glädje.",
+   "en": "A little better. I manage to shower and go for walks, but I am still low and have difficulty feeling joy."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är vanligt att orken återkommer före glädjen. Hur är sömn, aptit och koncentration?",
+   "en": "It is common for energy to return before joy. How are sleep, appetite and concentration?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vaknar klockan fyra och kan inte somna om. Aptiten är bättre, men jag glömmer saker på jobbet.",
+   "en": "I wake at four o'clock and cannot fall asleep again. Appetite is better, but I forget things at work."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tidigt uppvaknande är vanligt vid depression. Vi kan se över sömnrutiner och om medicinens tidpunkt eller dos behöver justeras. Har du biverkningar?",
+   "en": "Early waking is common in depression. We can review sleep routines and whether medicine timing or dose needs adjusting. Do you have side effects?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag hade illamående första veckan, nu mest muntorrhet. Sexlusten har minskat, vilket stör mig.",
+   "en": "I had nausea the first week, now mostly dry mouth. Libido has decreased, which bothers me."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tack för att du berättar. Sexuella biverkningar är vanliga med SSRI; vi kan diskutera dosändring eller byte om det kvarstår, men avbryt inte medicinen tvärt.",
+   "en": "Thank you for telling me. Sexual side effects are common with SSRIs; we can discuss dose change or switching if it persists, but do not stop the medicine abruptly."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur länge ska jag ta medicinen? Jag vill inte bli beroende.",
+   "en": "How long should I take the medicine? I do not want to become dependent."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Antidepressiva är inte beroendeframkallande på samma sätt som lugnande medel, men utsättning ska ske gradvis. Vid första depressionen rekommenderas ofta minst sex månader efter att man blivit bättre.",
+   "en": "Antidepressants are not addictive in the same way as sedatives, but discontinuation should be gradual. With a first depression, at least six months after becoming better is often recommended."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag måste fråga: har du tankar på att skada dig själv eller att inte vilja leva?",
+   "en": "I must ask: do you have thoughts of harming yourself or not wanting to live?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ibland tänker jag att familjen skulle ha det bättre utan mig, men jag har inga planer och vill inte dö. Barnen håller mig kvar.",
+   "en": "Sometimes I think the family would be better off without me, but I have no plans and do not want to die. The children keep me here."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är viktigt att du berättar det. Vi gör en krisplan tillsammans: varningstecken, vad du kan göra själv, vem du ringer och när du söker akut hjälp.",
+   "en": "It is important that you tell me that. We make a crisis plan together: warning signs, what you can do yourself, who you call and when you seek emergency help."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vem kan jag ringa på natten om tankarna blir starka?",
+   "en": "Who can I call at night if thoughts become strong?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du kan ringa psykiatriska akutmottagningen dygnet runt, 1177 för råd, eller 112 vid akut fara. Självmordslinjen på telefon noll nio noll nio ett har stöd dygnet runt.",
+   "en": "You can call the psychiatric emergency department around the clock, eleven seventy-seven for advice, or one one two in acute danger. The Suicide Line on telephone nine zero one zero one has support around the clock."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är sjukskriven på halvtid. Chefen frågar när jag kan arbeta heltid igen.",
+   "en": "I am on sick leave half-time. My boss asks when I can work full-time again."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Återgång bör ske stegvis med anpassade arbetsuppgifter. Vi skriver ett läkarintyg och kan, med ditt samtycke, ha ett avstämningsmöte med arbetsgivaren och Försäkringskassan.",
+   "en": "Return should be stepwise with adapted work tasks. We write a medical certificate and can, with your consent, have a coordination meeting with your employer and the Swedish Social Insurance Agency."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ses vi igen, och vad ska jag vara uppmärksam på?",
+   "en": "When do we meet again, and what should I watch for?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi ses om fyra veckor, och sjuksköterskan ringer om två veckor. Hör av dig tidigare om måendet försämras snabbt, sömnen kollapsar eller självmordstankarna blir konkreta.",
+   "en": "We meet in four weeks, and the nurse calls in two weeks. Contact us earlier if mood deteriorates quickly, sleep collapses or suicidal thoughts become concrete."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, krisplanen i mobilen känns trygg att ha.",
+   "en": "Thank you, the crisis plan on my phone feels reassuring to have."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, välkommen till öppenvårdspsykiatrin för uppföljning. Du har tagit antidepressiv medicin i sex veckor. Hur har måendet förändrats?",
+   "answer_start": 22.89,
+   "answer_lang": "en",
+   "answer_text": "Hello, welcome to outpatient psychiatry for follow-up. You have taken antidepressant medicine for six weeks. How has your mood changed?",
+   "end": 33.42
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 34.92,
+   "orig_lang": "en",
+   "orig_text": "A little better. I manage to shower and go for walks, but I am still low and have difficulty feeling joy.",
+   "answer_start": 49.79,
+   "answer_lang": "sv",
+   "answer_text": "Lite bättre. Jag orkar duscha och gå promenader, men jag är fortfarande nedstämd och har svårt att känna glädje.",
+   "end": 58.91
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 60.41,
+   "orig_lang": "sv",
+   "orig_text": "Det är vanligt att orken återkommer före glädjen. Hur är sömn, aptit och koncentration?",
+   "answer_start": 76.06,
+   "answer_lang": "en",
+   "answer_text": "It is common for energy to return before joy. How are sleep, appetite and concentration?",
+   "end": 83.21
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 84.71,
+   "orig_lang": "en",
+   "orig_text": "I wake at four o'clock and cannot fall asleep again. Appetite is better, but I forget things at work.",
+   "answer_start": 98.97,
+   "answer_lang": "sv",
+   "answer_text": "Jag vaknar klockan fyra och kan inte somna om. Aptiten är bättre, men jag glömmer saker på jobbet.",
+   "end": 107.73
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 109.23,
+   "orig_lang": "sv",
+   "orig_text": "Tidigt uppvaknande är vanligt vid depression. Vi kan se över sömnrutiner och om medicinens tidpunkt eller dos behöver justeras. Har du biverkningar?",
+   "answer_start": 133.77,
+   "answer_lang": "en",
+   "answer_text": "Early waking is common in depression. We can review sleep routines and whether medicine timing or dose needs adjusting. Do you have side effects?",
+   "end": 144.53
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 146.03,
+   "orig_lang": "en",
+   "orig_text": "I had nausea the first week, now mostly dry mouth. Libido has decreased, which bothers me.",
+   "answer_start": 160.19,
+   "answer_lang": "sv",
+   "answer_text": "Jag hade illamående första veckan, nu mest muntorrhet. Sexlusten har minskat, vilket stör mig.",
+   "end": 169.42
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 170.92,
+   "orig_lang": "sv",
+   "orig_text": "Tack för att du berättar. Sexuella biverkningar är vanliga med SSRI; vi kan diskutera dosändring eller byte om det kvarstår, men avbryt inte medicinen tvärt.",
+   "answer_start": 194.1,
+   "answer_lang": "en",
+   "answer_text": "Thank you for telling me. Sexual side effects are common with SSRIs; we can discuss dose change or switching if it persists, but do not stop the medicine abruptly.",
+   "end": 205.67
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 207.17,
+   "orig_lang": "en",
+   "orig_text": "How long should I take the medicine? I do not want to become dependent.",
+   "answer_start": 217.82,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge ska jag ta medicinen? Jag vill inte bli beroende.",
+   "end": 223.57
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 225.07,
+   "orig_lang": "sv",
+   "orig_text": "Antidepressiva är inte beroendeframkallande på samma sätt som lugnande medel, men utsättning ska ske gradvis. Vid första depressionen rekommenderas ofta minst sex månader efter att man blivit bättre.",
+   "answer_start": 251.38,
+   "answer_lang": "en",
+   "answer_text": "Antidepressants are not addictive in the same way as sedatives, but discontinuation should be gradual. With a first depression, at least six months after becoming better is often recommended.",
+   "end": 264.54
+  },
+  {
+   "turn": 10,
+   "speaker": "doctor",
+   "direction": "en->sv",
+   "start": 266.04,
+   "orig_lang": "en",
+   "orig_text": "I must ask: do you have thoughts of harming yourself or not wanting to live?",
+   "answer_start": 276.51,
+   "answer_lang": "sv",
+   "answer_text": "Jag måste fråga: har du tankar på att skada dig själv eller att inte vilja leva?",
+   "end": 281.86
+  },
+  {
+   "turn": 11,
+   "speaker": "patient",
+   "direction": "sv->en",
+   "start": 283.36,
+   "orig_lang": "sv",
+   "orig_text": "Ibland tänker jag att familjen skulle ha det bättre utan mig, men jag har inga planer och vill inte dö. Barnen håller mig kvar.",
+   "answer_start": 302.2,
+   "answer_lang": "en",
+   "answer_text": "Sometimes I think the family would be better off without me, but I have no plans and do not want to die. The children keep me here.",
+   "end": 310.55
+  },
+  {
+   "turn": 12,
+   "speaker": "doctor",
+   "direction": "en->sv",
+   "start": 312.05,
+   "orig_lang": "en",
+   "orig_text": "It is important that you tell me that. We make a crisis plan together: warning signs, what you can do yourself, who you call and when you seek emergency help.",
+   "answer_start": 333.51,
+   "answer_lang": "sv",
+   "answer_text": "Det är viktigt att du berättar det. Vi gör en krisplan tillsammans: varningstecken, vad du kan göra själv, vem du ringer och när du söker akut hjälp.",
+   "end": 344.01
+  },
+  {
+   "turn": 13,
+   "speaker": "patient",
+   "direction": "sv->en",
+   "start": 345.51,
+   "orig_lang": "sv",
+   "orig_text": "Vem kan jag ringa på natten om tankarna blir starka?",
+   "answer_start": 354.37,
+   "answer_lang": "en",
+   "answer_text": "Who can I call at night if thoughts become strong?",
+   "end": 357.8
+  },
+  {
+   "turn": 14,
+   "speaker": "doctor",
+   "direction": "en->sv",
+   "start": 359.3,
+   "orig_lang": "en",
+   "orig_text": "You can call the psychiatric emergency department around the clock, eleven seventy-seven for advice, or one one two in acute danger. The Suicide Line on telephone nine zero one zero one has support around the clock.",
+   "answer_start": 388.21,
+   "answer_lang": "sv",
+   "answer_text": "Du kan ringa psykiatriska akutmottagningen dygnet runt, 1177 för råd, eller 112 vid akut fara. Självmordslinjen på telefon noll nio noll nio ett har stöd dygnet runt.",
+   "end": 402.25
+  },
+  {
+   "turn": 15,
+   "speaker": "patient",
+   "direction": "sv->en",
+   "start": 403.75,
+   "orig_lang": "sv",
+   "orig_text": "Jag är sjukskriven på halvtid. Chefen frågar när jag kan arbeta heltid igen.",
+   "answer_start": 418.75,
+   "answer_lang": "en",
+   "answer_text": "I am on sick leave half-time. My boss asks when I can work full-time again.",
+   "end": 424.87
+  },
+  {
+   "turn": 16,
+   "speaker": "doctor",
+   "direction": "en->sv",
+   "start": 426.37,
+   "orig_lang": "en",
+   "orig_text": "Return should be stepwise with adapted work tasks. We write a medical certificate and can, with your consent, have a coordination meeting with your employer and the Swedish Social Insurance Agency.",
+   "answer_start": 452.23,
+   "answer_lang": "sv",
+   "answer_text": "Återgång bör ske stegvis med anpassade arbetsuppgifter. Vi skriver ett läkarintyg och kan, med ditt samtycke, ha ett avstämningsmöte med arbetsgivaren och Försäkringskassan.",
+   "end": 464.51
+  },
+  {
+   "turn": 17,
+   "speaker": "patient",
+   "direction": "sv->en",
+   "start": 466.01,
+   "orig_lang": "sv",
+   "orig_text": "När ses vi igen, och vad ska jag vara uppmärksam på?",
+   "answer_start": 475.0,
+   "answer_lang": "en",
+   "answer_text": "When do we meet again, and what should I watch for?",
+   "end": 478.53
+  },
+  {
+   "turn": 18,
+   "speaker": "doctor",
+   "direction": "en->sv",
+   "start": 480.03,
+   "orig_lang": "en",
+   "orig_text": "We meet in four weeks, and the nurse calls in two weeks. Contact us earlier if mood deteriorates quickly, sleep collapses or suicidal thoughts become concrete.",
+   "answer_start": 503.18,
+   "answer_lang": "sv",
+   "answer_text": "Vi ses om fyra veckor, och sjuksköterskan ringer om två veckor. Hör av dig tidigare om måendet försämras snabbt, sömnen kollapsar eller självmordstankarna blir konkreta.",
+   "end": 515.33
+  },
+  {
+   "turn": 19,
+   "speaker": "patient",
+   "direction": "sv->en",
+   "start": 516.83,
+   "orig_lang": "sv",
+   "orig_text": "Tack, krisplanen i mobilen känns trygg att ha.",
+   "answer_start": 526.2,
+   "answer_lang": "en",
+   "answer_text": "Thank you, the crisis plan on my phone feels reassuring to have.",
+   "end": 530.9
+  }
+ ],
+ "duration": 533.23
+}

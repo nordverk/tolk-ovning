@@ -1,0 +1,316 @@
+{
+ "title": "感染科：结核病 (Infektion – tuberkulos)",
+ "lang": "en",
+ "priority": 69,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du har hostat i sex veckor, gått ned fem kilo och svettas på nätterna. Lungröntgen visar en kavern i höger ovanlob.",
+   "en": "You have coughed for six weeks, lost five kilos and sweat at night. The chest X-ray shows a cavity in the right upper lobe."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är 35 år och hade tuberkulos i familjen som barn. Är jag smittsam?",
+   "en": "I am thirty-five years old and had tuberculosis in the family as a child. Am I infectious?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Upphostningsprov är PCR-positivt för Mycobacterium tuberculosis. Ja, du är smittsam via luftburen droppsmitta och ska isoleras initialt.",
+   "en": "The sputum sample is PCR-positive for Mycobacterium tuberculosis. Yes, you are infectious via airborne droplet spread and should be isolated initially."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur länge måste jag vara isolerad?",
+   "en": "How long do I have to be isolated?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tills du fått effektiv behandling i minst två veckor, hostan minskat och proverna förbättrats. Smittskyddsläkaren beslutar och kontaktspårning startas.",
+   "en": "Until you have had effective treatment for at least two weeks, the cough has decreased and the samples have improved. The infectious-disease doctor decides and contact tracing is started."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka mediciner ingår i behandlingen?",
+   "en": "Which medicines are included in the treatment?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Fyra läkemedel i två månader: isoniazid, rifampicin, pyrazinamid och etambutol. Därefter isoniazid och rifampicin i fyra månader, totalt sex månader.",
+   "en": "Four medicines for two months: isoniazid, rifampicin, pyrazinamide and ethambutol. Then isoniazid and rifampicin for four months, six months in total."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka biverkningar ska jag känna till?",
+   "en": "Which side effects should I know about?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Leverpåverkan, illamående, orange urin av rifampicin och synpåverkan av etambutol. Vi kontrollerar leverprover, syn och färgseende samt ger pyridoxin mot nervskada.",
+   "en": "Liver effects, nausea, orange urine from rifampicin and visual effects from ethambutol. We check liver tests, vision and colour vision, and give pyridoxine against nerve damage."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Måste någon se att jag tar tabletterna?",
+   "en": "Does someone have to see that I take the tablets?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid risk för avbrott används direkt observerad behandling, DOT, via sjuksköterska eller video. Fullföljd behandling förhindrar resistens.",
+   "en": "With a risk of interruption, directly observed treatment, DOT, is used via a nurse or video. Completed treatment prevents resistance."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer med mina barn och kollegor?",
+   "en": "What happens to my children and colleagues?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nära kontakter erbjuds IGRA-blodprov och lungröntgen. Barn under fem år bedöms akut och kan få förebyggande behandling.",
+   "en": "Close contacts are offered IGRA blood tests and chest X-rays. Children under five years are assessed urgently and may get preventive treatment."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan tuberkulos finnas utanför lungorna?",
+   "en": "Can tuberculosis be outside the lungs?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, i lymfkörtlar, skelett, njurar eller hjärnhinnor. Du har inga sådana symtom, men vi testar HIV eftersom samsjuklighet påverkar behandlingen.",
+   "en": "Yes, in lymph nodes, skeleton, kidneys or meninges. You have no such symptoms, but we test for HIV because co-infection affects treatment."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur vet vi att behandlingen fungerar?",
+   "en": "How do we know the treatment works?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Symtom, vikt, lungröntgen och upprepade sputumodlingar. Odlingssvar tar veckor och visar också läkemedelskänslighet.",
+   "en": "Symptoms, weight, chest X-ray and repeated sputum cultures. Culture results take weeks and also show drug sensitivity."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag ska ta alla doser. Jag vill inte smitta mina barn.",
+   "en": "I will take all the doses. I do not want to infect my children."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har hostat i sex veckor, gått ned fem kilo och svettas på nätterna. Lungröntgen visar en kavern i höger ovanlob.",
+   "answer_start": 18.11,
+   "answer_lang": "en",
+   "answer_text": "You have coughed for six weeks, lost five kilos and sweat at night. The chest X-ray shows a cavity in the right upper lobe.",
+   "end": 26.92
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 28.42,
+   "orig_lang": "en",
+   "orig_text": "I am thirty-five years old and had tuberculosis in the family as a child. Am I infectious?",
+   "answer_start": 42.16,
+   "answer_lang": "sv",
+   "answer_text": "Jag är 35 år och hade tuberkulos i familjen som barn. Är jag smittsam?",
+   "end": 49.48
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 50.98,
+   "orig_lang": "sv",
+   "orig_text": "Upphostningsprov är PCR-positivt för Mycobacterium tuberculosis. Ja, du är smittsam via luftburen droppsmitta och ska isoleras initialt.",
+   "answer_start": 73.42,
+   "answer_lang": "en",
+   "answer_text": "The sputum sample is PCR-positive for Mycobacterium tuberculosis. Yes, you are infectious via airborne droplet spread and should be isolated initially.",
+   "end": 85.13
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 86.63,
+   "orig_lang": "en",
+   "orig_text": "How long do I have to be isolated?",
+   "answer_start": 92.91,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge måste jag vara isolerad?",
+   "end": 96.48
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 97.98,
+   "orig_lang": "sv",
+   "orig_text": "Tills du fått effektiv behandling i minst två veckor, hostan minskat och proverna förbättrats. Smittskyddsläkaren beslutar och kontaktspårning startas.",
+   "answer_start": 119.7,
+   "answer_lang": "en",
+   "answer_text": "Until you have had effective treatment for at least two weeks, the cough has decreased and the samples have improved. The infectious-disease doctor decides and contact tracing is started.",
+   "end": 131.44
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 132.94,
+   "orig_lang": "en",
+   "orig_text": "Which medicines are included in the treatment?",
+   "answer_start": 139.49,
+   "answer_lang": "sv",
+   "answer_text": "Vilka mediciner ingår i behandlingen?",
+   "end": 143.67
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 145.17,
+   "orig_lang": "sv",
+   "orig_text": "Fyra läkemedel i två månader: isoniazid, rifampicin, pyrazinamid och etambutol. Därefter isoniazid och rifampicin i fyra månader, totalt sex månader.",
+   "answer_start": 172.23,
+   "answer_lang": "en",
+   "answer_text": "Four medicines for two months: isoniazid, rifampicin, pyrazinamide and ethambutol. Then isoniazid and rifampicin for four months, six months in total.",
+   "end": 184.5
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 186.0,
+   "orig_lang": "en",
+   "orig_text": "Which side effects should I know about?",
+   "answer_start": 192.21,
+   "answer_lang": "sv",
+   "answer_text": "Vilka biverkningar ska jag känna till?",
+   "end": 195.84
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 197.34,
+   "orig_lang": "sv",
+   "orig_text": "Leverpåverkan, illamående, orange urin av rifampicin och synpåverkan av etambutol. Vi kontrollerar leverprover, syn och färgseende samt ger pyridoxin mot nervskada.",
+   "answer_start": 224.63,
+   "answer_lang": "en",
+   "answer_text": "Liver effects, nausea, orange urine from rifampicin and visual effects from ethambutol. We check liver tests, vision and colour vision, and give pyridoxine against nerve damage.",
+   "end": 237.88
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 239.38,
+   "orig_lang": "en",
+   "orig_text": "Does someone have to see that I take the tablets?",
+   "answer_start": 245.96,
+   "answer_lang": "sv",
+   "answer_text": "Måste någon se att jag tar tabletterna?",
+   "end": 249.69
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 251.19,
+   "orig_lang": "sv",
+   "orig_text": "Vid risk för avbrott används direkt observerad behandling, DOT, via sjuksköterska eller video. Fullföljd behandling förhindrar resistens.",
+   "answer_start": 272.58,
+   "answer_lang": "en",
+   "answer_text": "With a risk of interruption, directly observed treatment, DOT, is used via a nurse or video. Completed treatment prevents resistance.",
+   "end": 282.97
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 284.47,
+   "orig_lang": "en",
+   "orig_text": "What happens to my children and colleagues?",
+   "answer_start": 291.02,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer med mina barn och kollegor?",
+   "end": 294.75
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 296.25,
+   "orig_lang": "sv",
+   "orig_text": "Nära kontakter erbjuds IGRA-blodprov och lungröntgen. Barn under fem år bedöms akut och kan få förebyggande behandling.",
+   "answer_start": 314.88,
+   "answer_lang": "en",
+   "answer_text": "Close contacts are offered IGRA blood tests and chest X-rays. Children under five years are assessed urgently and may get preventive treatment.",
+   "end": 325.15
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 326.65,
+   "orig_lang": "en",
+   "orig_text": "Can tuberculosis be outside the lungs?",
+   "answer_start": 333.56,
+   "answer_lang": "sv",
+   "answer_text": "Kan tuberkulos finnas utanför lungorna?",
+   "end": 337.81
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 339.31,
+   "orig_lang": "sv",
+   "orig_text": "Ja, i lymfkörtlar, skelett, njurar eller hjärnhinnor. Du har inga sådana symtom, men vi testar HIV eftersom samsjuklighet påverkar behandlingen.",
+   "answer_start": 364.04,
+   "answer_lang": "en",
+   "answer_text": "Yes, in lymph nodes, skeleton, kidneys or meninges. You have no such symptoms, but we test for HIV because co-infection affects treatment.",
+   "end": 375.1
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 376.6,
+   "orig_lang": "en",
+   "orig_text": "How do we know the treatment works?",
+   "answer_start": 382.86,
+   "answer_lang": "sv",
+   "answer_text": "Hur vet vi att behandlingen fungerar?",
+   "end": 386.37
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 387.87,
+   "orig_lang": "sv",
+   "orig_text": "Symtom, vikt, lungröntgen och upprepade sputumodlingar. Odlingssvar tar veckor och visar också läkemedelskänslighet.",
+   "answer_start": 408.19,
+   "answer_lang": "en",
+   "answer_text": "Symptoms, weight, chest X-ray and repeated sputum cultures. Culture results take weeks and also show drug sensitivity.",
+   "end": 417.96
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 419.46,
+   "orig_lang": "en",
+   "orig_text": "I will take all the doses. I do not want to infect my children.",
+   "answer_start": 430.07,
+   "answer_lang": "sv",
+   "answer_text": "Jag ska ta alla doser. Jag vill inte smitta mina barn.",
+   "end": 435.74
+  }
+ ],
+ "duration": 438.06
+}

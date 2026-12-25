@@ -1,0 +1,316 @@
+{
+ "title": "急性牙科：牙痛、肿胀与拔牙/根管 (Tandvård akut – tandvärk, svullnad och behandling)",
+ "lang": "en",
+ "priority": 122,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, välkommen till akuttandvården. Du har tandvärk sedan i går. Var sitter smärtan och hur stark är den?",
+   "en": "Hello, welcome to emergency dental care. You have had toothache since yesterday. Where is the pain and how strong is it?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Nere till höger, en kindtand. Det dunkar hela natten och jag kunde inte sova. Kallt vatten hjälper en stund, varmt gör värre.",
+   "en": "Down on the right, a molar. It throbs all night and I could not sleep. Cold water helps for a while, warm makes it worse."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det kan tyda på inflammation i tandnerven. Har du svullnad, feber eller svårt att öppna munnen och svälja?",
+   "en": "That can indicate inflammation in the tooth nerve. Do you have swelling, fever or difficulty opening your mouth and swallowing?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kinden är lite svullen och jag har trettioåtta i feber. Jag kan öppna munnen, men det gör ont att bita ihop.",
+   "en": "My cheek is a little swollen and I have a fever of thirty-eight. I can open my mouth, but it hurts to bite together."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi tar en röntgenbild för att se roten och om det finns en infektion runt rotspetsen. Är du allergisk mot någon medicin eller bedövning?",
+   "en": "We take an X-ray to see the root and whether there is infection around the root tip. Are you allergic to any medicine or anaesthetic?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Röntgen visar djup karies in till nerven och en infektion vid roten. Alternativen är rotbehandling för att rädda tanden eller att dra ut den.",
+   "en": "The X-ray shows deep caries into the nerve and infection at the root. Alternatives are root canal treatment to save the tooth or extracting it."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad är skillnaden i pris och hållbarhet? Jag vill helst behålla tanden.",
+   "en": "What is the difference in price and durability? I would prefer to keep the tooth."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Rotbehandling tar flera besök och kostar mer, och tanden kan senare behöva en krona. Utdragning är billigare och snabbare, men du förlorar tanden och kan senare behöva implantat eller bro.",
+   "en": "Root canal treatment takes several visits and costs more, and the tooth may later need a crown. Extraction is cheaper and faster, but you lose the tooth and may later need an implant or bridge."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag något tandvårdsstöd, och kan jag få en kostnadsberäkning först?",
+   "en": "Do I get any dental support, and can I get a cost estimate first?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, du har rätt till en skriftlig kostnadsberäkning. Det statliga tandvårdsstödet med högkostnadsskydd kan minska din kostnad beroende på åtgärd och referenspris.",
+   "en": "Yes, you are entitled to a written cost estimate. State dental support with high-cost protection can reduce your cost depending on procedure and reference price."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag antibiotika för svullnaden?",
+   "en": "Do I need antibiotics for the swelling?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Antibiotika ersätter inte tandbehandling, men vid feber och spridd svullnad kan det behövas som komplement. Det viktigaste är att dränera eller behandla orsaken i tanden.",
+   "en": "Antibiotics do not replace dental treatment, but with fever and spreading swelling they may be needed as a complement. Most important is to drain or treat the cause in the tooth."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Efteråt, vad kan jag ta mot smärtan och vad ska jag undvika?",
+   "en": "Afterwards, what can I take for pain and what should I avoid?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Paracetamol, eventuellt kombinerat med ibuprofen om du tål det och det passar med dina andra mediciner. Undvik att tugga på den sidan, och skölj försiktigt med ljummet saltvatten efter ett dygn.",
+   "en": "Paracetamol, possibly combined with ibuprofen if you tolerate it and it fits with your other medicines. Avoid chewing on that side, and rinse gently with lukewarm salt water after a day."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag söka akut igen?",
+   "en": "When should I seek emergency care again?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om svullnaden ökar, du får svårt att andas eller svälja, febern stiger eller smärtan inte går att lindra ska du kontakta akuttandvården eller akutmottagningen direkt.",
+   "en": "If swelling increases, you have difficulty breathing or swallowing, fever rises or pain cannot be relieved you should contact emergency dental care or the emergency department straight away."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag väljer rotbehandling om tanden går att rädda. Kan vi börja i dag för att lindra smärtan?",
+   "en": "I choose root canal treatment if the tooth can be saved. Can we start today to relieve the pain?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, i dag öppnar vi tanden, tar bort den inflammerade nerven och lägger ett tillfälligt förband. Nästa besök slutför vi rotfyllningen och planerar kronan.",
+   "en": "Yes, today we open the tooth, remove the inflamed nerve and place a temporary dressing. Next visit we complete the root filling and plan the crown."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, välkommen till akuttandvården. Du har tandvärk sedan i går. Var sitter smärtan och hur stark är den?",
+   "answer_start": 19.42,
+   "answer_lang": "en",
+   "answer_text": "Hello, welcome to emergency dental care. You have had toothache since yesterday. Where is the pain and how strong is it?",
+   "end": 28.81
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 30.31,
+   "orig_lang": "en",
+   "orig_text": "Down on the right, a molar. It throbs all night and I could not sleep. Cold water helps for a while, warm makes it worse.",
+   "answer_start": 49.2,
+   "answer_lang": "sv",
+   "answer_text": "Nere till höger, en kindtand. Det dunkar hela natten och jag kunde inte sova. Kallt vatten hjälper en stund, varmt gör värre.",
+   "end": 61.01
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 62.51,
+   "orig_lang": "sv",
+   "orig_text": "Det kan tyda på inflammation i tandnerven. Har du svullnad, feber eller svårt att öppna munnen och svälja?",
+   "answer_start": 79.75,
+   "answer_lang": "en",
+   "answer_text": "That can indicate inflammation in the tooth nerve. Do you have swelling, fever or difficulty opening your mouth and swallowing?",
+   "end": 88.44
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 89.94,
+   "orig_lang": "en",
+   "orig_text": "My cheek is a little swollen and I have a fever of thirty-eight. I can open my mouth, but it hurts to bite together.",
+   "answer_start": 105.32,
+   "answer_lang": "sv",
+   "answer_text": "Kinden är lite svullen och jag har trettioåtta i feber. Jag kan öppna munnen, men det gör ont att bita ihop.",
+   "end": 114.25
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 115.75,
+   "orig_lang": "sv",
+   "orig_text": "Vi tar en röntgenbild för att se roten och om det finns en infektion runt rotspetsen. Är du allergisk mot någon medicin eller bedövning?",
+   "answer_start": 135.75,
+   "answer_lang": "en",
+   "answer_text": "We take an X-ray to see the root and whether there is infection around the root tip. Are you allergic to any medicine or anaesthetic?",
+   "end": 144.56
+  },
+  {
+   "turn": 6,
+   "speaker": "doctor",
+   "direction": "en->sv",
+   "start": 146.06,
+   "orig_lang": "en",
+   "orig_text": "The X-ray shows deep caries into the nerve and infection at the root. Alternatives are root canal treatment to save the tooth or extracting it.",
+   "answer_start": 166.17,
+   "answer_lang": "sv",
+   "answer_text": "Röntgen visar djup karies in till nerven och en infektion vid roten. Alternativen är rotbehandling för att rädda tanden eller att dra ut den.",
+   "end": 176.3
+  },
+  {
+   "turn": 7,
+   "speaker": "patient",
+   "direction": "sv->en",
+   "start": 177.8,
+   "orig_lang": "sv",
+   "orig_text": "Vad är skillnaden i pris och hållbarhet? Jag vill helst behålla tanden.",
+   "answer_start": 191.81,
+   "answer_lang": "en",
+   "answer_text": "What is the difference in price and durability? I would prefer to keep the tooth.",
+   "end": 197.57
+  },
+  {
+   "turn": 8,
+   "speaker": "doctor",
+   "direction": "en->sv",
+   "start": 199.07,
+   "orig_lang": "en",
+   "orig_text": "Root canal treatment takes several visits and costs more, and the tooth may later need a crown. Extraction is cheaper and faster, but you lose the tooth and may later need an implant or bridge.",
+   "answer_start": 224.93,
+   "answer_lang": "sv",
+   "answer_text": "Rotbehandling tar flera besök och kostar mer, och tanden kan senare behöva en krona. Utdragning är billigare och snabbare, men du förlorar tanden och kan senare behöva implantat eller bro.",
+   "end": 238.05
+  },
+  {
+   "turn": 9,
+   "speaker": "patient",
+   "direction": "sv->en",
+   "start": 239.55,
+   "orig_lang": "sv",
+   "orig_text": "Får jag något tandvårdsstöd, och kan jag få en kostnadsberäkning först?",
+   "answer_start": 250.37,
+   "answer_lang": "en",
+   "answer_text": "Do I get any dental support, and can I get a cost estimate first?",
+   "end": 255.03
+  },
+  {
+   "turn": 10,
+   "speaker": "doctor",
+   "direction": "en->sv",
+   "start": 256.53,
+   "orig_lang": "en",
+   "orig_text": "Yes, you are entitled to a written cost estimate. State dental support with high-cost protection can reduce your cost depending on procedure and reference price.",
+   "answer_start": 278.6,
+   "answer_lang": "sv",
+   "answer_text": "Ja, du har rätt till en skriftlig kostnadsberäkning. Det statliga tandvårdsstödet med högkostnadsskydd kan minska din kostnad beroende på åtgärd och referenspris.",
+   "end": 290.05
+  },
+  {
+   "turn": 11,
+   "speaker": "patient",
+   "direction": "sv->en",
+   "start": 291.55,
+   "orig_lang": "sv",
+   "orig_text": "Behöver jag antibiotika för svullnaden?",
+   "answer_start": 299.8,
+   "answer_lang": "en",
+   "answer_text": "Do I need antibiotics for the swelling?",
+   "end": 302.8
+  },
+  {
+   "turn": 12,
+   "speaker": "doctor",
+   "direction": "en->sv",
+   "start": 304.3,
+   "orig_lang": "en",
+   "orig_text": "Antibiotics do not replace dental treatment, but with fever and spreading swelling they may be needed as a complement. Most important is to drain or treat the cause in the tooth.",
+   "answer_start": 327.68,
+   "answer_lang": "sv",
+   "answer_text": "Antibiotika ersätter inte tandbehandling, men vid feber och spridd svullnad kan det behövas som komplement. Det viktigaste är att dränera eller behandla orsaken i tanden.",
+   "end": 339.49
+  },
+  {
+   "turn": 13,
+   "speaker": "patient",
+   "direction": "sv->en",
+   "start": 340.99,
+   "orig_lang": "sv",
+   "orig_text": "Efteråt, vad kan jag ta mot smärtan och vad ska jag undvika?",
+   "answer_start": 350.69,
+   "answer_lang": "en",
+   "answer_text": "Afterwards, what can I take for pain and what should I avoid?",
+   "end": 354.77
+  },
+  {
+   "turn": 14,
+   "speaker": "doctor",
+   "direction": "en->sv",
+   "start": 356.27,
+   "orig_lang": "en",
+   "orig_text": "Paracetamol, possibly combined with ibuprofen if you tolerate it and it fits with your other medicines. Avoid chewing on that side, and rinse gently with lukewarm salt water after a day.",
+   "answer_start": 381.2,
+   "answer_lang": "sv",
+   "answer_text": "Paracetamol, eventuellt kombinerat med ibuprofen om du tål det och det passar med dina andra mediciner. Undvik att tugga på den sidan, och skölj försiktigt med ljummet saltvatten efter ett dygn.",
+   "end": 394.52
+  },
+  {
+   "turn": 15,
+   "speaker": "patient",
+   "direction": "sv->en",
+   "start": 396.02,
+   "orig_lang": "sv",
+   "orig_text": "När ska jag söka akut igen?",
+   "answer_start": 402.56,
+   "answer_lang": "en",
+   "answer_text": "When should I seek emergency care again?",
+   "end": 405.59
+  },
+  {
+   "turn": 16,
+   "speaker": "doctor",
+   "direction": "en->sv",
+   "start": 407.09,
+   "orig_lang": "en",
+   "orig_text": "If swelling increases, you have difficulty breathing or swallowing, fever rises or pain cannot be relieved you should contact emergency dental care or the emergency department straight away.",
+   "answer_start": 430.38,
+   "answer_lang": "sv",
+   "answer_text": "Om svullnaden ökar, du får svårt att andas eller svälja, febern stiger eller smärtan inte går att lindra ska du kontakta akuttandvården eller akutmottagningen direkt.",
+   "end": 440.97
+  },
+  {
+   "turn": 17,
+   "speaker": "patient",
+   "direction": "sv->en",
+   "start": 442.47,
+   "orig_lang": "sv",
+   "orig_text": "Jag väljer rotbehandling om tanden går att rädda. Kan vi börja i dag för att lindra smärtan?",
+   "answer_start": 458.67,
+   "answer_lang": "en",
+   "answer_text": "I choose root canal treatment if the tooth can be saved. Can we start today to relieve the pain?",
+   "end": 465.37
+  },
+  {
+   "turn": 18,
+   "speaker": "doctor",
+   "direction": "en->sv",
+   "start": 466.87,
+   "orig_lang": "en",
+   "orig_text": "Yes, today we open the tooth, remove the inflamed nerve and place a temporary dressing. Next visit we complete the root filling and plan the crown.",
+   "answer_start": 487.63,
+   "answer_lang": "sv",
+   "answer_text": "Ja, i dag öppnar vi tanden, tar bort den inflammerade nerven och lägger ett tillfälligt förband. Nästa besök slutför vi rotfyllningen och planerar kronan.",
+   "end": 498.99
+  }
+ ],
+ "duration": 501.3
+}

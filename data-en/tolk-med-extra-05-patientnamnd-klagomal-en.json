@@ -1,0 +1,316 @@
+{
+ "title": "患者委员会：投诉、解释与赔偿途径 (Patientnämnden – klagomål, förklaring och ersättning)",
+ "lang": "en",
+ "priority": 117,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Välkommen till patientnämnden. Vi är en fristående instans som hjälper patienter att framföra klagomål och få svar från vården. Vad har hänt?",
+   "en": "Welcome to the Patient Board. We are an independent body that helps patients put forward complaints and get answers from healthcare. What has happened?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag sökte vårdcentralen tre gånger för magsmärta men skickades hem. Först efter fyra månader upptäcktes gallsten, och jag fick opereras akut. Ingen har förklarat varför det dröjde.",
+   "en": "I sought care at the health centre three times for abdominal pain but was sent home. Only after four months were gallstones discovered, and I had emergency surgery. No one has explained why it took so long."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag beklagar det du har varit med om. Vill du främst ha en förklaring och ursäkt, eller vill du också att händelsen utreds för patientsäkerheten?",
+   "en": "I am sorry for what you have been through. Do you mainly want an explanation and apology, or do you also want the event investigated for patient safety?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Båda delarna. Jag vill också veta om jag kan få ersättning för inkomstbortfall och extra kostnader.",
+   "en": "Both parts. I also want to know if I can get compensation for loss of income and extra costs."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Patientnämnden kan kontakta verksamheten, be om en redogörelse och förmedla svaret till dig. Vi avgör inte om fel begåtts och betalar ingen ersättning, men vi kan stödja dig genom processen.",
+   "en": "The Patient Board can contact the service, ask for an account and convey the answer to you. We do not decide whether errors were made and pay no compensation, but we can support you through the process."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad är skillnaden mot IVO, Inspektionen för vård och omsorg?",
+   "en": "What is the difference from IVO, the Health and Social Care Inspectorate?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "IVO är tillsynsmyndighet och utreder allvarliga händelser och risker för patientsäkerheten. Du kan anmäla dit också, särskilt om du menar att vården brustit allvarligt.",
+   "en": "IVO is the supervisory authority and investigates serious events and risks to patient safety. You can report there too, especially if you believe care failed seriously."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vill läsa min journal för att se vad läkarna skrev vid besöken. Hur gör jag?",
+   "en": "I want to read my medical record to see what the doctors wrote at the visits. How do I do that?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du har rätt att ta del av din journal, till exempel via 1177 eller genom att begära kopior från vårdgivaren. Om något är felaktigt kan du begära rättelse eller att din egen kommentar läggs till.",
+   "en": "You have the right to access your record, for example via eleven seventy-seven or by requesting copies from the care provider. If something is incorrect you can request correction or that your own comment be added."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag få ersättning om behandlingen fördröjdes?",
+   "en": "Can I get compensation if treatment was delayed?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du kan anmäla skada till patientförsäkringen, Löf, som prövar om skadan hade kunnat undvikas och om ersättning ska betalas för till exempel inkomstförlust och sveda och värk.",
+   "en": "You can report injury to the patient insurance, Löf, which examines whether the injury could have been avoided and whether compensation should be paid for, for example, loss of income and pain and suffering."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är rädd att personalen blir arg och att jag får sämre vård om jag klagar.",
+   "en": "I am afraid staff will be angry and I will get worse care if I complain."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du har rätt att klaga utan att det ska påverka din vård negativt. Vi kan också framföra synpunkterna på ett sätt som fokuserar på händelsen och vad som kan förbättras.",
+   "en": "You have the right to complain without it affecting your care negatively. We can also convey views in a way focusing on the event and what can be improved."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur lång tid tar det att få svar från vårdcentralen?",
+   "en": "How long does it take to get an answer from the health centre?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Verksamheten bör svara skyndsamt; ofta tar det några veckor. Vi bevakar ärendet och hör av oss till dig när svaret kommer, och du får möjlighet att kommentera det.",
+   "en": "The service should answer promptly; often it takes a few weeks. We monitor the case and contact you when the answer comes, and you get the opportunity to comment on it."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan ni hjälpa mig att skriva klagomålet? Jag vill ha med datumen och vad jag önskar för svar.",
+   "en": "Can you help me write the complaint? I want to include the dates and what answer I wish for."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, vi formulerar det tillsammans: vad som hände, hur det påverkade dig och vilka frågor du vill ha besvarade. Du godkänner texten innan vi skickar den.",
+   "en": "Yes, we formulate it together: what happened, how it affected you and which questions you want answered. You approve the text before we send it."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, det känns bra att någon lyssnar och att det kan leda till förbättring för andra.",
+   "en": "Thank you, it feels good that someone listens and that it can lead to improvement for others."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till patientnämnden. Vi är en fristående instans som hjälper patienter att framföra klagomål och få svar från vården. Vad har hänt?",
+   "answer_start": 23.31,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the Patient Board. We are an independent body that helps patients put forward complaints and get answers from healthcare. What has happened?",
+   "end": 34.06
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 35.56,
+   "orig_lang": "en",
+   "orig_text": "I sought care at the health centre three times for abdominal pain but was sent home. Only after four months were gallstones discovered, and I had emergency surgery. No one has explained why it took so long.",
+   "answer_start": 61.61,
+   "answer_lang": "sv",
+   "answer_text": "Jag sökte vårdcentralen tre gånger för magsmärta men skickades hem. Först efter fyra månader upptäcktes gallsten, och jag fick opereras akut. Ingen har förklarat varför det dröjde.",
+   "end": 76.81
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 78.31,
+   "orig_lang": "sv",
+   "orig_text": "Jag beklagar det du har varit med om. Vill du främst ha en förklaring och ursäkt, eller vill du också att händelsen utreds för patientsäkerheten?",
+   "answer_start": 99.0,
+   "answer_lang": "en",
+   "answer_text": "I am sorry for what you have been through. Do you mainly want an explanation and apology, or do you also want the event investigated for patient safety?",
+   "end": 109.2
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 110.7,
+   "orig_lang": "en",
+   "orig_text": "Both parts. I also want to know if I can get compensation for loss of income and extra costs.",
+   "answer_start": 124.58,
+   "answer_lang": "sv",
+   "answer_text": "Båda delarna. Jag vill också veta om jag kan få ersättning för inkomstbortfall och extra kostnader.",
+   "end": 132.96
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 134.46,
+   "orig_lang": "sv",
+   "orig_text": "Patientnämnden kan kontakta verksamheten, be om en redogörelse och förmedla svaret till dig. Vi avgör inte om fel begåtts och betalar ingen ersättning, men vi kan stödja dig genom processen.",
+   "answer_start": 160.4,
+   "answer_lang": "en",
+   "answer_text": "The Patient Board can contact the service, ask for an account and convey the answer to you. We do not decide whether errors were made and pay no compensation, but we can support you through the process.",
+   "end": 173.24
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 174.74,
+   "orig_lang": "en",
+   "orig_text": "What is the difference from IVO, the Health and Social Care Inspectorate?",
+   "answer_start": 184.55,
+   "answer_lang": "sv",
+   "answer_text": "Vad är skillnaden mot IVO, Inspektionen för vård och omsorg?",
+   "end": 189.93
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 191.43,
+   "orig_lang": "sv",
+   "orig_text": "IVO är tillsynsmyndighet och utreder allvarliga händelser och risker för patientsäkerheten. Du kan anmäla dit också, särskilt om du menar att vården brustit allvarligt.",
+   "answer_start": 215.64,
+   "answer_lang": "en",
+   "answer_text": "IVO is the supervisory authority and investigates serious events and risks to patient safety. You can report there too, especially if you believe care failed seriously.",
+   "end": 227.57
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 229.07,
+   "orig_lang": "en",
+   "orig_text": "I want to read my medical record to see what the doctors wrote at the visits. How do I do that?",
+   "answer_start": 242.16,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill läsa min journal för att se vad läkarna skrev vid besöken. Hur gör jag?",
+   "end": 249.41
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 250.91,
+   "orig_lang": "sv",
+   "orig_text": "Du har rätt att ta del av din journal, till exempel via 1177 eller genom att begära kopior från vårdgivaren. Om något är felaktigt kan du begära rättelse eller att din egen kommentar läggs till.",
+   "answer_start": 277.79,
+   "answer_lang": "en",
+   "answer_text": "You have the right to access your record, for example via eleven seventy-seven or by requesting copies from the care provider. If something is incorrect you can request correction or that your own comment be added.",
+   "end": 291.04
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 292.54,
+   "orig_lang": "en",
+   "orig_text": "Can I get compensation if treatment was delayed?",
+   "answer_start": 299.73,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag få ersättning om behandlingen fördröjdes?",
+   "end": 304.12
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 305.62,
+   "orig_lang": "sv",
+   "orig_text": "Du kan anmäla skada till patientförsäkringen, Löf, som prövar om skadan hade kunnat undvikas och om ersättning ska betalas för till exempel inkomstförlust och sveda och värk.",
+   "answer_start": 327.08,
+   "answer_lang": "en",
+   "answer_text": "You can report injury to the patient insurance, Löf, which examines whether the injury could have been avoided and whether compensation should be paid for, for example, loss of income and pain and suffering.",
+   "end": 339.49
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 340.99,
+   "orig_lang": "en",
+   "orig_text": "I am afraid staff will be angry and I will get worse care if I complain.",
+   "answer_start": 350.57,
+   "answer_lang": "sv",
+   "answer_text": "Jag är rädd att personalen blir arg och att jag får sämre vård om jag klagar.",
+   "end": 355.98
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 357.48,
+   "orig_lang": "sv",
+   "orig_text": "Du har rätt att klaga utan att det ska påverka din vård negativt. Vi kan också framföra synpunkterna på ett sätt som fokuserar på händelsen och vad som kan förbättras.",
+   "answer_start": 379.71,
+   "answer_lang": "en",
+   "answer_text": "You have the right to complain without it affecting your care negatively. We can also convey views in a way focusing on the event and what can be improved.",
+   "end": 389.5
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 391.0,
+   "orig_lang": "en",
+   "orig_text": "How long does it take to get an answer from the health centre?",
+   "answer_start": 398.7,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid tar det att få svar från vårdcentralen?",
+   "end": 402.96
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 404.46,
+   "orig_lang": "sv",
+   "orig_text": "Verksamheten bör svara skyndsamt; ofta tar det några veckor. Vi bevakar ärendet och hör av oss till dig när svaret kommer, och du får möjlighet att kommentera det.",
+   "answer_start": 426.47,
+   "answer_lang": "en",
+   "answer_text": "The service should answer promptly; often it takes a few weeks. We monitor the case and contact you when the answer comes, and you get the opportunity to comment on it.",
+   "end": 437.3
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 438.8,
+   "orig_lang": "en",
+   "orig_text": "Can you help me write the complaint? I want to include the dates and what answer I wish for.",
+   "answer_start": 451.23,
+   "answer_lang": "sv",
+   "answer_text": "Kan ni hjälpa mig att skriva klagomålet? Jag vill ha med datumen och vad jag önskar för svar.",
+   "end": 458.91
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 460.41,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vi formulerar det tillsammans: vad som hände, hur det påverkade dig och vilka frågor du vill ha besvarade. Du godkänner texten innan vi skickar den.",
+   "answer_start": 481.77,
+   "answer_lang": "en",
+   "answer_text": "Yes, we formulate it together: what happened, how it affected you and which questions you want answered. You approve the text before we send it.",
+   "end": 491.59
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 493.09,
+   "orig_lang": "en",
+   "orig_text": "Thank you, it feels good that someone listens and that it can lead to improvement for others.",
+   "answer_start": 503.98,
+   "answer_lang": "sv",
+   "answer_text": "Tack, det känns bra att någon lyssnar och att det kan leda till förbättring för andra.",
+   "end": 509.67
+  }
+ ],
+ "duration": 511.98
+}

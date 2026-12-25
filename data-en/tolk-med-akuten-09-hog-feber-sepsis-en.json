@@ -1,0 +1,299 @@
+{
+ "title": "急诊：高烧怀疑脓毒症 (Akuten – hög feber, misstänkt sepsis)",
+ "lang": "en",
+ "priority": 39,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du har hög feber och frossa. Hur hög har temperaturen varit hemma och hur länge?",
+   "en": "Hello, you have a high fever and shivering. How high has your temperature been at home and for how long?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Trettionio komma åtta sedan i går kväll. Jag skakar så tänderna skallrar och känner mig väldigt sjuk.",
+   "en": "Thirty-nine point eight since last night. I shake so my teeth chatter and I feel very ill."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du hosta, ont när du kissar, magsmärta, sår eller stel nacke och huvudvärk?",
+   "en": "Do you have a cough, pain when you urinate, stomach pain, a wound, or a stiff neck and headache?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det svider när jag kissar och det värker i ryggen på höger sida. Urinen luktar starkt.",
+   "en": "It stings when I urinate and it aches in my back on the right side. My urine smells strong."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Temperaturen här är trettionio komma fem, blodtrycket nittiofem över sextio, pulsen hundraarton och andningsfrekvensen tjugofyra. Det oroar mig för sepsis.",
+   "en": "Your temperature here is thirty-nine point five, blood pressure ninety-five over sixty, pulse one hundred eighteen and respiratory rate twenty-four. That worries me for sepsis."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad är sepsis? Är det blodförgiftning?",
+   "en": "What is sepsis? Is it blood poisoning?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, det är när infektionen påverkar hela kroppen och blodtrycket sjunker. Vi tar blododlingar och urinodling, laktat och ger antibiotika inom en timme.",
+   "en": "Yes, it is when the infection affects the whole body and the blood pressure falls. We will take blood cultures and a urine culture, lactate, and give antibiotics within an hour."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är allergisk mot penicillin, jag fick andnöd en gång.",
+   "en": "I am allergic to penicillin — I got shortness of breath once."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Viktigt att veta, då väljer vi ett annat antibiotikum och övervakar dig noga. Har du diabetes eller nedsatt immunförsvar?",
+   "en": "Important to know; then we choose another antibiotic and monitor you closely. Do you have diabetes or a weakened immune system?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Diabetes typ två. Jag tar metformin och insulin vid behov.",
+   "en": "Type two diabetes. I take metformin and insulin when needed."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Laktat är tre komma två, vilket visar att vävnaderna får för lite syre. Du får en liter dropp snabbt och syrgas.",
+   "en": "Lactate is three point two, which shows the tissues are getting too little oxygen. You will get a litre of drip quickly and oxygen."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kommer jag att behöva intensivvård?",
+   "en": "Will I need intensive care?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi bedömer efter vätska och antibiotika. Om blodtrycket inte stiger eller du blir förvirrad kopplar vi in intensivvården tidigt.",
+   "en": "We will assess after fluids and antibiotics. If your blood pressure does not rise or you become confused, we involve intensive care early."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag känner mig yr när jag sitter upp och kissar nästan ingenting.",
+   "en": "I feel dizzy when I sit up and urinate almost nothing."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Lite urin kan tyda på att njurarna påverkas. Vi sätter urinkateter för att mäta timurin och följer blodprover tätt.",
+   "en": "Little urine can suggest the kidneys are affected. We will insert a urinary catheter to measure hourly urine and follow blood tests closely."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är det njurbäckeninflammation då?",
+   "en": "Is it a kidney infection, then?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Troligen, alltså infektion som gått från urinblåsan upp till njuren och vidare till blodet. Ultraljud av njurarna görs för att utesluta stopp i urinvägarna.",
+   "en": "Probably, that is, infection that has gone from the bladder up to the kidney and on into the blood. An ultrasound of the kidneys is done to rule out blockage in the urinary tract."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du har hög feber och frossa. Hur hög har temperaturen varit hemma och hur länge?",
+   "answer_start": 14.98,
+   "answer_lang": "en",
+   "answer_text": "Hello, you have a high fever and shivering. How high has your temperature been at home and for how long?",
+   "end": 22.3
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 23.8,
+   "orig_lang": "en",
+   "orig_text": "Thirty-nine point eight since last night. I shake so my teeth chatter and I feel very ill.",
+   "answer_start": 37.12,
+   "answer_lang": "sv",
+   "answer_text": "Trettionio komma åtta sedan i går kväll. Jag skakar så tänderna skallrar och känner mig väldigt sjuk.",
+   "end": 45.81
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 47.31,
+   "orig_lang": "sv",
+   "orig_text": "Har du hosta, ont när du kissar, magsmärta, sår eller stel nacke och huvudvärk?",
+   "answer_start": 60.85,
+   "answer_lang": "en",
+   "answer_text": "Do you have a cough, pain when you urinate, stomach pain, a wound, or a stiff neck and headache?",
+   "end": 67.69
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 69.19,
+   "orig_lang": "en",
+   "orig_text": "It stings when I urinate and it aches in my back on the right side. My urine smells strong.",
+   "answer_start": 82.74,
+   "answer_lang": "sv",
+   "answer_text": "Det svider när jag kissar och det värker i ryggen på höger sida. Urinen luktar starkt.",
+   "end": 90.62
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 92.12,
+   "orig_lang": "sv",
+   "orig_text": "Temperaturen här är trettionio komma fem, blodtrycket nittiofem över sextio, pulsen hundraarton och andningsfrekvensen tjugofyra. Det oroar mig för sepsis.",
+   "answer_start": 115.17,
+   "answer_lang": "en",
+   "answer_text": "Your temperature here is thirty-nine point five, blood pressure ninety-five over sixty, pulse one hundred eighteen and respiratory rate twenty-four. That worries me for sepsis.",
+   "end": 127.1
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 128.6,
+   "orig_lang": "en",
+   "orig_text": "What is sepsis? Is it blood poisoning?",
+   "answer_start": 136.49,
+   "answer_lang": "sv",
+   "answer_text": "Vad är sepsis? Är det blodförgiftning?",
+   "end": 141.53
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 143.03,
+   "orig_lang": "sv",
+   "orig_text": "Ja, det är när infektionen påverkar hela kroppen och blodtrycket sjunker. Vi tar blododlingar och urinodling, laktat och ger antibiotika inom en timme.",
+   "answer_start": 166.03,
+   "answer_lang": "en",
+   "answer_text": "Yes, it is when the infection affects the whole body and the blood pressure falls. We will take blood cultures and a urine culture, lactate, and give antibiotics within an hour.",
+   "end": 177.98
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 179.48,
+   "orig_lang": "en",
+   "orig_text": "I am allergic to penicillin — I got shortness of breath once.",
+   "answer_start": 188.31,
+   "answer_lang": "sv",
+   "answer_text": "Jag är allergisk mot penicillin, jag fick andnöd en gång.",
+   "end": 193.54
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 195.04,
+   "orig_lang": "sv",
+   "orig_text": "Viktigt att veta, då väljer vi ett annat antibiotikum och övervakar dig noga. Har du diabetes eller nedsatt immunförsvar?",
+   "answer_start": 214.39,
+   "answer_lang": "en",
+   "answer_text": "Important to know; then we choose another antibiotic and monitor you closely. Do you have diabetes or a weakened immune system?",
+   "end": 223.54
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 225.04,
+   "orig_lang": "en",
+   "orig_text": "Type two diabetes. I take metformin and insulin when needed.",
+   "answer_start": 236.25,
+   "answer_lang": "sv",
+   "answer_text": "Diabetes typ två. Jag tar metformin och insulin vid behov.",
+   "end": 243.17
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 244.67,
+   "orig_lang": "sv",
+   "orig_text": "Laktat är tre komma två, vilket visar att vävnaderna får för lite syre. Du får en liter dropp snabbt och syrgas.",
+   "answer_start": 263.18,
+   "answer_lang": "en",
+   "answer_text": "Lactate is three point two, which shows the tissues are getting too little oxygen. You will get a litre of drip quickly and oxygen.",
+   "end": 272.35
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 273.85,
+   "orig_lang": "en",
+   "orig_text": "Will I need intensive care?",
+   "answer_start": 279.65,
+   "answer_lang": "sv",
+   "answer_text": "Kommer jag att behöva intensivvård?",
+   "end": 283.17
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 284.67,
+   "orig_lang": "sv",
+   "orig_text": "Vi bedömer efter vätska och antibiotika. Om blodtrycket inte stiger eller du blir förvirrad kopplar vi in intensivvården tidigt.",
+   "answer_start": 304.47,
+   "answer_lang": "en",
+   "answer_text": "We will assess after fluids and antibiotics. If your blood pressure does not rise or you become confused, we involve intensive care early.",
+   "end": 314.31
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 315.81,
+   "orig_lang": "en",
+   "orig_text": "I feel dizzy when I sit up and urinate almost nothing.",
+   "answer_start": 323.61,
+   "answer_lang": "sv",
+   "answer_text": "Jag känner mig yr när jag sitter upp och kissar nästan ingenting.",
+   "end": 328.29
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 329.79,
+   "orig_lang": "sv",
+   "orig_text": "Lite urin kan tyda på att njurarna påverkas. Vi sätter urinkateter för att mäta timurin och följer blodprover tätt.",
+   "answer_start": 349.04,
+   "answer_lang": "en",
+   "answer_text": "Little urine can suggest the kidneys are affected. We will insert a urinary catheter to measure hourly urine and follow blood tests closely.",
+   "end": 358.67
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 360.17,
+   "orig_lang": "en",
+   "orig_text": "Is it a kidney infection, then?",
+   "answer_start": 366.36,
+   "answer_lang": "sv",
+   "answer_text": "Är det njurbäckeninflammation då?",
+   "end": 369.75
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 371.25,
+   "orig_lang": "sv",
+   "orig_text": "Troligen, alltså infektion som gått från urinblåsan upp till njuren och vidare till blodet. Ultraljud av njurarna görs för att utesluta stopp i urinvägarna.",
+   "answer_start": 394.52,
+   "answer_lang": "en",
+   "answer_text": "Probably, that is, infection that has gone from the bladder up to the kidney and on into the blood. An ultrasound of the kidneys is done to rule out blockage in the urinary tract.",
+   "end": 406.16
+  }
+ ],
+ "duration": 408.42
+}

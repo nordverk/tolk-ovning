@@ -1,0 +1,299 @@
+{
+ "title": "急诊：癫痫发作 (Akuten – epileptiskt anfall)",
+ "lang": "en",
+ "priority": 37,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du fördes hit efter ett krampanfall på jobbet. Vad minns du själv av händelsen?",
+   "en": "Hello, you were brought here after a seizure at work. What do you yourself remember of the event?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ingenting. Kollegorna sa att jag föll, skakade i hela kroppen i två minuter och bet mig i tungan.",
+   "en": "Nothing. My colleagues said I fell, shook all over my body for two minutes and bit my tongue."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kissade du på dig, och hur länge var du förvirrad och trött efteråt?",
+   "en": "Did you wet yourself, and how long were you confused and tired afterwards?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, byxorna var våta. Efteråt sov jag nästan en timme och har ont i musklerna nu.",
+   "en": "Yes, my trousers were wet. Afterwards I slept for almost an hour and my muscles ache now."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du haft epilepsi eller krampanfall tidigare? Någon i familjen med epilepsi?",
+   "en": "Have you had epilepsy or seizures before? Anyone in the family with epilepsy?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Aldrig förut. Min morbror har epilepsi sedan barndomen.",
+   "en": "Never before. My uncle has had epilepsy since childhood."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du sovit dåligt, druckit alkohol, slutat med någon medicin eller haft feber och infektion?",
+   "en": "Have you slept badly, drunk alcohol, stopped any medicine, or had fever and infection?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har jobbat nattskift tre nätter och sovit fyra timmar per dygn. Alkohol dricker jag sällan.",
+   "en": "I have worked night shifts for three nights and slept four hours a day. I rarely drink alcohol."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi tar blodprover med salter, kalcium och blodsocker, EKG och datortomografi av hjärnan. Senare behövs EEG och magnetkamera.",
+   "en": "We will take blood tests with salts, calcium and blood sugar, an ECG and a CT scan of the brain. Later an EEG and MRI are needed."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag börja med epilepsimedicin direkt?",
+   "en": "Do I need to start epilepsy medicine straight away?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Efter ett första oprovocerat anfall väntar vi oftast på EEG och magnetkamera och neurologens bedömning, om inte risken för nytt anfall bedöms hög.",
+   "en": "After a first unprovoked seizure we usually wait for EEG and MRI and the neurologist's assessment, unless the risk of a new seizure is judged high."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag köra bil till jobbet i morgon? Jag har B-körkort.",
+   "en": "Can I drive to work tomorrow? I have a category B licence."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej. Efter ett krampanfall gäller körförbud tills neurolog och Transportstyrelsen bedömt det, vanligtvis minst sex månader vid första anfallet.",
+   "en": "No. After a seizure there is a driving ban until a neurologist and the Swedish Transport Agency have assessed it, usually at least six months for a first seizure."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det är hårt. Vad ska familjen göra om det händer igen?",
+   "en": "That is harsh. What should my family do if it happens again?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Skydda huvudet, lägg något mjukt under, stoppa inget i munnen, ta tid och ring 112 om anfallet varar över fem minuter eller upprepas.",
+   "en": "Protect the head, put something soft under it, put nothing in the mouth, time it, and call one one two if the seizure lasts over five minutes or is repeated."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag stanna på sjukhuset i natt?",
+   "en": "Should I stay in hospital tonight?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, för observation minst ett dygn, eftersom det är första anfallet och vi väntar på röntgensvar.",
+   "en": "Yes, for observation for at least a day, since it is the first seizure and we are waiting for the scan result."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du fördes hit efter ett krampanfall på jobbet. Vad minns du själv av händelsen?",
+   "answer_start": 14.51,
+   "answer_lang": "en",
+   "answer_text": "Hello, you were brought here after a seizure at work. What do you yourself remember of the event?",
+   "end": 21.49
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 22.99,
+   "orig_lang": "en",
+   "orig_text": "Nothing. My colleagues said I fell, shook all over my body for two minutes and bit my tongue.",
+   "answer_start": 36.5,
+   "answer_lang": "sv",
+   "answer_text": "Ingenting. Kollegorna sa att jag föll, skakade i hela kroppen i två minuter och bet mig i tungan.",
+   "end": 44.9
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 46.4,
+   "orig_lang": "sv",
+   "orig_text": "Kissade du på dig, och hur länge var du förvirrad och trött efteråt?",
+   "answer_start": 56.72,
+   "answer_lang": "en",
+   "answer_text": "Did you wet yourself, and how long were you confused and tired afterwards?",
+   "end": 61.68
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 63.18,
+   "orig_lang": "en",
+   "orig_text": "Yes, my trousers were wet. Afterwards I slept for almost an hour and my muscles ache now.",
+   "answer_start": 76.97,
+   "answer_lang": "sv",
+   "answer_text": "Ja, byxorna var våta. Efteråt sov jag nästan en timme och har ont i musklerna nu.",
+   "end": 84.59
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 86.09,
+   "orig_lang": "sv",
+   "orig_text": "Har du haft epilepsi eller krampanfall tidigare? Någon i familjen med epilepsi?",
+   "answer_start": 100.27,
+   "answer_lang": "en",
+   "answer_text": "Have you had epilepsy or seizures before? Anyone in the family with epilepsy?",
+   "end": 106.44
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 107.94,
+   "orig_lang": "en",
+   "orig_text": "Never before. My uncle has had epilepsy since childhood.",
+   "answer_start": 118.36,
+   "answer_lang": "sv",
+   "answer_text": "Aldrig förut. Min morbror har epilepsi sedan barndomen.",
+   "end": 124.98
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 126.48,
+   "orig_lang": "sv",
+   "orig_text": "Har du sovit dåligt, druckit alkohol, slutat med någon medicin eller haft feber och infektion?",
+   "answer_start": 140.5,
+   "answer_lang": "en",
+   "answer_text": "Have you slept badly, drunk alcohol, stopped any medicine, or had fever and infection?",
+   "end": 146.96
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 148.46,
+   "orig_lang": "en",
+   "orig_text": "I have worked night shifts for three nights and slept four hours a day. I rarely drink alcohol.",
+   "answer_start": 162.06,
+   "answer_lang": "sv",
+   "answer_text": "Jag har jobbat nattskift tre nätter och sovit fyra timmar per dygn. Alkohol dricker jag sällan.",
+   "end": 170.1
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 171.6,
+   "orig_lang": "sv",
+   "orig_text": "Vi tar blodprover med salter, kalcium och blodsocker, EKG och datortomografi av hjärnan. Senare behövs EEG och magnetkamera.",
+   "answer_start": 193.52,
+   "answer_lang": "en",
+   "answer_text": "We will take blood tests with salts, calcium and blood sugar, an ECG and a CT scan of the brain. Later an EEG and MRI are needed.",
+   "end": 204.23
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 205.73,
+   "orig_lang": "en",
+   "orig_text": "Do I need to start epilepsy medicine straight away?",
+   "answer_start": 213.48,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag börja med epilepsimedicin direkt?",
+   "end": 217.83
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 219.33,
+   "orig_lang": "sv",
+   "orig_text": "Efter ett första oprovocerat anfall väntar vi oftast på EEG och magnetkamera och neurologens bedömning, om inte risken för nytt anfall bedöms hög.",
+   "answer_start": 238.81,
+   "answer_lang": "en",
+   "answer_text": "After a first unprovoked seizure we usually wait for EEG and MRI and the neurologist's assessment, unless the risk of a new seizure is judged high.",
+   "end": 248.58
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 250.08,
+   "orig_lang": "en",
+   "orig_text": "Can I drive to work tomorrow? I have a category B licence.",
+   "answer_start": 260.41,
+   "answer_lang": "sv",
+   "answer_text": "Får jag köra bil till jobbet i morgon? Jag har B-körkort.",
+   "end": 266.7
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 268.2,
+   "orig_lang": "sv",
+   "orig_text": "Nej. Efter ett krampanfall gäller körförbud tills neurolog och Transportstyrelsen bedömt det, vanligtvis minst sex månader vid första anfallet.",
+   "answer_start": 288.76,
+   "answer_lang": "en",
+   "answer_text": "No. After a seizure there is a driving ban until a neurologist and the Swedish Transport Agency have assessed it, usually at least six months for a first seizure.",
+   "end": 300.11
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 301.61,
+   "orig_lang": "en",
+   "orig_text": "That is harsh. What should my family do if it happens again?",
+   "answer_start": 311.8,
+   "answer_lang": "sv",
+   "answer_text": "Det är hårt. Vad ska familjen göra om det händer igen?",
+   "end": 317.59
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 319.09,
+   "orig_lang": "sv",
+   "orig_text": "Skydda huvudet, lägg något mjukt under, stoppa inget i munnen, ta tid och ring 112 om anfallet varar över fem minuter eller upprepas.",
+   "answer_start": 338.57,
+   "answer_lang": "en",
+   "answer_text": "Protect the head, put something soft under it, put nothing in the mouth, time it, and call one one two if the seizure lasts over five minutes or is repeated.",
+   "end": 349.01
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 350.51,
+   "orig_lang": "en",
+   "orig_text": "Should I stay in hospital tonight?",
+   "answer_start": 356.65,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag stanna på sjukhuset i natt?",
+   "end": 360.11
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 361.61,
+   "orig_lang": "sv",
+   "orig_text": "Ja, för observation minst ett dygn, eftersom det är första anfallet och vi väntar på röntgensvar.",
+   "answer_start": 375.48,
+   "answer_lang": "en",
+   "answer_text": "Yes, for observation for at least a day, since it is the first seizure and we are waiting for the scan result.",
+   "end": 382.72
+  }
+ ],
+ "duration": 384.99
+}

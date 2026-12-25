@@ -1,0 +1,316 @@
+{
+ "title": "内分泌专科：1型糖尿病与胰岛素泵 (Endokrinmottagning – diabetes typ 1 och insulinpump)",
+ "lang": "en",
+ "priority": 54,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du har haft typ 1-diabetes i fjorton år. HbA1c är 68 millimol per mol; målet är under 52. Hur ser blodsockret ut hemma?",
+   "en": "You have had type one diabetes for fourteen years. HbA1c is sixty-eight millimoles per mole; the target is below fifty-two. What does your blood sugar look like at home?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Sensorn visar ofta 12 till 16 på morgonen och låga värden under 3,5 efter träning. Jag har känningar två gånger i veckan.",
+   "en": "The sensor often shows twelve to sixteen in the morning and low values under three point five after exercise. I have hypos twice a week."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tiden i målområdet 3,9 till 10 är bara 48 procent. En insulinpump med automatisk dosjustering kan jämna ut kurvan.",
+   "en": "Time in the target range, three point nine to ten, is only forty-eight percent. An insulin pump with automatic dose adjustment can smooth the curve."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur fungerar pumpen? Måste jag fortfarande räkna kolhydrater?",
+   "en": "How does the pump work? Do I still have to count carbohydrates?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Pumpen ger snabbverkande insulin kontinuerligt som basal och bolus till måltider. Du anger kolhydrater i gram; kvoten är nu en enhet per tio gram.",
+   "en": "The pump gives fast-acting insulin continuously as basal and bolus with meals. You enter carbohydrates in grams; the ratio is now one unit per ten grams."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer om slangen knickas eller nålen åker ut?",
+   "en": "What happens if the tubing kinks or the needle comes out?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då stiger sockret snabbt och ketoner kan bildas inom fyra till sex timmar. Mät ketoner vid värde över 15 och byt infusionsset direkt.",
+   "en": "Then the sugar rises quickly and ketones can form within four to six hours. Measure ketones with a value over fifteen and change the infusion set straight away."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag fick ketoacidos en gång med pH 7,18 och låg på intensiven i två dygn. Jag är rädd för det igen.",
+   "en": "I had ketoacidosis once with pH seven point one eight and was in intensive care for two days. I am afraid of it again."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Därför får du ketonmätare, reservpennor och skriftlig plan. Vid ketoner över 1,5 eller kräkningar kontaktar du akuten.",
+   "en": "That is why you get a ketone meter, spare pens and a written plan. With ketones over one point five or vomiting, contact the emergency department."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur ofta byter jag infusionsset och sensor? Kan jag simma med dem?",
+   "en": "How often do I change the infusion set and sensor? Can I swim with them?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Infusionsset varannan till var tredje dag, sensor var tionde dag. De är vattentäta på en meters djup i trettio minuter.",
+   "en": "Infusion set every two to three days, sensor every ten days. They are waterproof at one metre's depth for thirty minutes."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vid träning sjunker sockret. Ska jag äta extra eller sänka basalen?",
+   "en": "During exercise my sugar falls. Should I eat extra or lower the basal?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Sätt aktivitetsläge nittio minuter före löpning och ta 15 gram snabba kolhydrater vid värde under 7. Kontrollera även efteråt eftersom effekten sitter i tolv timmar.",
+   "en": "Set activity mode ninety minutes before running and take fifteen grams of fast carbohydrates with a value under seven. Check afterwards too, because the effect lasts twelve hours."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min syn har blivit sämre och fötterna domnar på natten. Är det komplikationer?",
+   "en": "My vision has become worse and my feet go numb at night. Are those complications?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ögonbottenfoto visar begynnande retinopati och monofilamenttestet är nedsatt. Årlig ögonkontroll, fotvård och blodtryck under 130 genom 80 är viktigt.",
+   "en": "The retinal photograph shows early retinopathy and the monofilament test is reduced. Annual eye checks, foot care and blood pressure below one hundred thirty over eighty are important."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När börjar pumpstarten och hur länge är utbildningen?",
+   "en": "When does the pump start and how long is the training?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Start om tre veckor med två dagars utbildning i grupp och telefonuppföljning efter 48 timmar, en vecka och en månad.",
+   "en": "Start in three weeks with two days of group training and telephone follow-up after forty-eight hours, one week and one month."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då övar jag kolhydraträkning med appen tills dess.",
+   "en": "Then I will practise carbohydrate counting with the app until then."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har haft typ 1-diabetes i fjorton år. HbA1c är 68 millimol per mol; målet är under 52. Hur ser blodsockret ut hemma?",
+   "answer_start": 24.62,
+   "answer_lang": "en",
+   "answer_text": "You have had type one diabetes for fourteen years. HbA1c is sixty-eight millimoles per mole; the target is below fifty-two. What does your blood sugar look like at home?",
+   "end": 37.87
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 39.37,
+   "orig_lang": "en",
+   "orig_text": "The sensor often shows twelve to sixteen in the morning and low values under three point five after exercise. I have hypos twice a week.",
+   "answer_start": 57.89,
+   "answer_lang": "sv",
+   "answer_text": "Sensorn visar ofta 12 till 16 på morgonen och låga värden under 3,5 efter träning. Jag har känningar två gånger i veckan.",
+   "end": 68.5
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 70.0,
+   "orig_lang": "sv",
+   "orig_text": "Tiden i målområdet 3,9 till 10 är bara 48 procent. En insulinpump med automatisk dosjustering kan jämna ut kurvan.",
+   "answer_start": 91.64,
+   "answer_lang": "en",
+   "answer_text": "Time in the target range, three point nine to ten, is only forty-eight percent. An insulin pump with automatic dose adjustment can smooth the curve.",
+   "end": 102.39
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 103.89,
+   "orig_lang": "en",
+   "orig_text": "How does the pump work? Do I still have to count carbohydrates?",
+   "answer_start": 114.5,
+   "answer_lang": "sv",
+   "answer_text": "Hur fungerar pumpen? Måste jag fortfarande räkna kolhydrater?",
+   "end": 121.32
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 122.82,
+   "orig_lang": "sv",
+   "orig_text": "Pumpen ger snabbverkande insulin kontinuerligt som basal och bolus till måltider. Du anger kolhydrater i gram; kvoten är nu en enhet per tio gram.",
+   "answer_start": 146.09,
+   "answer_lang": "en",
+   "answer_text": "The pump gives fast-acting insulin continuously as basal and bolus with meals. You enter carbohydrates in grams; the ratio is now one unit per ten grams.",
+   "end": 157.66
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 159.16,
+   "orig_lang": "en",
+   "orig_text": "What happens if the tubing kinks or the needle comes out?",
+   "answer_start": 167.19,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om slangen knickas eller nålen åker ut?",
+   "end": 171.99
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 173.49,
+   "orig_lang": "sv",
+   "orig_text": "Då stiger sockret snabbt och ketoner kan bildas inom fyra till sex timmar. Mät ketoner vid värde över 15 och byt infusionsset direkt.",
+   "answer_start": 194.76,
+   "answer_lang": "en",
+   "answer_text": "Then the sugar rises quickly and ketones can form within four to six hours. Measure ketones with a value over fifteen and change the infusion set straight away.",
+   "end": 205.94
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 207.44,
+   "orig_lang": "en",
+   "orig_text": "I had ketoacidosis once with pH seven point one eight and was in intensive care for two days. I am afraid of it again.",
+   "answer_start": 224.93,
+   "answer_lang": "sv",
+   "answer_text": "Jag fick ketoacidos en gång med pH 7,18 och låg på intensiven i två dygn. Jag är rädd för det igen.",
+   "end": 234.25
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 235.75,
+   "orig_lang": "sv",
+   "orig_text": "Därför får du ketonmätare, reservpennor och skriftlig plan. Vid ketoner över 1,5 eller kräkningar kontaktar du akuten.",
+   "answer_start": 255.78,
+   "answer_lang": "en",
+   "answer_text": "That is why you get a ketone meter, spare pens and a written plan. With ketones over one point five or vomiting, contact the emergency department.",
+   "end": 266.42
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 267.92,
+   "orig_lang": "en",
+   "orig_text": "How often do I change the infusion set and sensor? Can I swim with them?",
+   "answer_start": 279.13,
+   "answer_lang": "sv",
+   "answer_text": "Hur ofta byter jag infusionsset och sensor? Kan jag simma med dem?",
+   "end": 286.01
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 287.51,
+   "orig_lang": "sv",
+   "orig_text": "Infusionsset varannan till var tredje dag, sensor var tionde dag. De är vattentäta på en meters djup i trettio minuter.",
+   "answer_start": 306.52,
+   "answer_lang": "en",
+   "answer_text": "Infusion set every two to three days, sensor every ten days. They are waterproof at one metre's depth for thirty minutes.",
+   "end": 315.83
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 317.33,
+   "orig_lang": "en",
+   "orig_text": "During exercise my sugar falls. Should I eat extra or lower the basal?",
+   "answer_start": 329.25,
+   "answer_lang": "sv",
+   "answer_text": "Vid träning sjunker sockret. Ska jag äta extra eller sänka basalen?",
+   "end": 336.53
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 338.03,
+   "orig_lang": "sv",
+   "orig_text": "Sätt aktivitetsläge nittio minuter före löpning och ta 15 gram snabba kolhydrater vid värde under 7. Kontrollera även efteråt eftersom effekten sitter i tolv timmar.",
+   "answer_start": 362.18,
+   "answer_lang": "en",
+   "answer_text": "Set activity mode ninety minutes before running and take fifteen grams of fast carbohydrates with a value under seven. Check afterwards too, because the effect lasts twelve hours.",
+   "end": 374.71
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 376.21,
+   "orig_lang": "en",
+   "orig_text": "My vision has become worse and my feet go numb at night. Are those complications?",
+   "answer_start": 388.31,
+   "answer_lang": "sv",
+   "answer_text": "Min syn har blivit sämre och fötterna domnar på natten. Är det komplikationer?",
+   "end": 395.47
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 396.97,
+   "orig_lang": "sv",
+   "orig_text": "Ögonbottenfoto visar begynnande retinopati och monofilamenttestet är nedsatt. Årlig ögonkontroll, fotvård och blodtryck under 130 genom 80 är viktigt.",
+   "answer_start": 421.99,
+   "answer_lang": "en",
+   "answer_text": "The retinal photograph shows early retinopathy and the monofilament test is reduced. Annual eye checks, foot care and blood pressure below one hundred thirty over eighty are important.",
+   "end": 434.3
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 435.8,
+   "orig_lang": "en",
+   "orig_text": "When does the pump start and how long is the training?",
+   "answer_start": 442.94,
+   "answer_lang": "sv",
+   "answer_text": "När börjar pumpstarten och hur länge är utbildningen?",
+   "end": 447.78
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 449.28,
+   "orig_lang": "sv",
+   "orig_text": "Start om tre veckor med två dagars utbildning i grupp och telefonuppföljning efter 48 timmar, en vecka och en månad.",
+   "answer_start": 466.14,
+   "answer_lang": "en",
+   "answer_text": "Start in three weeks with two days of group training and telephone follow-up after forty-eight hours, one week and one month.",
+   "end": 474.46
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 475.96,
+   "orig_lang": "en",
+   "orig_text": "Then I will practise carbohydrate counting with the app until then.",
+   "answer_start": 484.51,
+   "answer_lang": "sv",
+   "answer_text": "Då övar jag kolhydraträkning med appen tills dess.",
+   "end": 489.12
+  }
+ ],
+ "duration": 491.42
+}

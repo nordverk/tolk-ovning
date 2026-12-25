@@ -1,0 +1,299 @@
+{
+ "title": "急诊：出血、黑便与呕血 (Akuten – blödning, melena och hematemes)",
+ "lang": "en",
+ "priority": 40,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du kom in för att du kräktes blod. Hur mycket och hur såg det ut?",
+   "en": "Hello, you came in because you vomited blood. How much and what did it look like?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ungefär tre deciliter, mörkrött med klumpar, som kaffesump. Sedan blev jag yr och kallsvettig.",
+   "en": "About three decilitres, dark red with clumps, like coffee grounds. Then I became dizzy and cold-sweaty."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har avföringen varit svart och tjärliknande? Har du ont i magen?",
+   "en": "Have your stools been black and tar-like? Do you have stomach pain?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, svart avföring i två dagar. Det värker högt upp i magen, särskilt på natten.",
+   "en": "Yes, black stools for two days. It aches high up in my stomach, especially at night."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blodtrycket är hundra över sextiofem och pulsen hundratolv när du ligger. Vi sätter två grova infarter och tar blodprover inklusive blodgrupp och bastest.",
+   "en": "Your blood pressure is one hundred over sixty-five and your pulse one hundred twelve when you lie down. We will insert two wide cannulas and take blood tests including blood group and cross-matching."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tar jag mediciner som kan orsaka det här? Jag äter ibuprofen mot ryggvärk varje dag.",
+   "en": "Do I take medicines that can cause this? I take ibuprofen for back pain every day."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, antiinflammatoriska läkemedel som ibuprofen ökar risken för magsår och blödning kraftigt. Tar du blodförtunnande eller kortison också?",
+   "en": "Yes, anti-inflammatory medicines such as ibuprofen greatly increase the risk of stomach ulcer and bleeding. Do you take blood thinners or cortisone as well?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tar acetylsalicylsyra sjuttiofem milligram efter en hjärtinfarkt för tre år sedan.",
+   "en": "I take acetylsalicylic acid, seventy-five milligrams, after a heart attack three years ago."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hemoglobinet är nittioåtta, lågt. Vi ger blodtransfusion om det sjunker ytterligare eller du blir instabil, och hög dos syrahämmande läkemedel i dropp.",
+   "en": "Your haemoglobin is ninety-eight, low. We will give a blood transfusion if it falls further or you become unstable, and a high dose of acid-suppressing medicine in a drip."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver ni titta ner i magen med kamera?",
+   "en": "Do you need to look down into my stomach with a camera?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, gastroskopi inom tjugofyra timmar, snabbare om blödningen fortsätter. Då kan vi stoppa blödningen med clips eller injektion.",
+   "en": "Yes, gastroscopy within twenty-four hours, sooner if the bleeding continues. Then we can stop the bleeding with clips or injection."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag dricker alkohol nästan varje dag, kanske fyra öl. Spelar det roll?",
+   "en": "I drink alcohol almost every day, maybe four beers. Does that matter?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det kan ge åderbråck i matstrupen, varicer, som blöder kraftigt. Därför frågar vi och undersöker levern med prover och ultraljud.",
+   "en": "It can cause varicose veins in the oesophagus, varices, which bleed heavily. That is why we ask and examine the liver with tests and ultrasound."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer om blödningen inte går att stoppa?",
+   "en": "What happens if the bleeding cannot be stopped?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då kan röntgenläkaren stänga kärlet via kateter eller kirurgen operera. Men de flesta blödningar stoppas vid gastroskopin.",
+   "en": "Then the radiologist can close the vessel via catheter or the surgeon can operate. But most bleeds are stopped at gastroscopy."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag sluta med ibuprofen för gott?",
+   "en": "Should I stop ibuprofen for good?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, undvik det och diskutera alternativ för ryggen. Acetylsalicylsyran pausar vi tillfälligt i samråd med kardiologen.",
+   "en": "Yes, avoid it and discuss alternatives for your back. We will pause the acetylsalicylic acid temporarily in consultation with the cardiologist."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du kom in för att du kräktes blod. Hur mycket och hur såg det ut?",
+   "answer_start": 12.92,
+   "answer_lang": "en",
+   "answer_text": "Hello, you came in because you vomited blood. How much and what did it look like?",
+   "end": 19.06
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 20.56,
+   "orig_lang": "en",
+   "orig_text": "About three decilitres, dark red with clumps, like coffee grounds. Then I became dizzy and cold-sweaty.",
+   "answer_start": 35.57,
+   "answer_lang": "sv",
+   "answer_text": "Ungefär tre deciliter, mörkrött med klumpar, som kaffesump. Sedan blev jag yr och kallsvettig.",
+   "end": 45.37
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 46.87,
+   "orig_lang": "sv",
+   "orig_text": "Har avföringen varit svart och tjärliknande? Har du ont i magen?",
+   "answer_start": 59.93,
+   "answer_lang": "en",
+   "answer_text": "Have your stools been black and tar-like? Do you have stomach pain?",
+   "end": 65.26
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 66.76,
+   "orig_lang": "en",
+   "orig_text": "Yes, black stools for two days. It aches high up in my stomach, especially at night.",
+   "answer_start": 80.31,
+   "answer_lang": "sv",
+   "answer_text": "Ja, svart avföring i två dagar. Det värker högt upp i magen, särskilt på natten.",
+   "end": 88.87
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 90.37,
+   "orig_lang": "sv",
+   "orig_text": "Blodtrycket är hundra över sextiofem och pulsen hundratolv när du ligger. Vi sätter två grova infarter och tar blodprover inklusive blodgrupp och bastest.",
+   "answer_start": 113.26,
+   "answer_lang": "en",
+   "answer_text": "Your blood pressure is one hundred over sixty-five and your pulse one hundred twelve when you lie down. We will insert two wide cannulas and take blood tests including blood group and cross-matching.",
+   "end": 125.7
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 127.2,
+   "orig_lang": "en",
+   "orig_text": "Do I take medicines that can cause this? I take ibuprofen for back pain every day.",
+   "answer_start": 140.24,
+   "answer_lang": "sv",
+   "answer_text": "Tar jag mediciner som kan orsaka det här? Jag äter ibuprofen mot ryggvärk varje dag.",
+   "end": 148.1
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 149.6,
+   "orig_lang": "sv",
+   "orig_text": "Ja, antiinflammatoriska läkemedel som ibuprofen ökar risken för magsår och blödning kraftigt. Tar du blodförtunnande eller kortison också?",
+   "answer_start": 172.2,
+   "answer_lang": "en",
+   "answer_text": "Yes, anti-inflammatory medicines such as ibuprofen greatly increase the risk of stomach ulcer and bleeding. Do you take blood thinners or cortisone as well?",
+   "end": 183.05
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 184.55,
+   "orig_lang": "en",
+   "orig_text": "I take acetylsalicylic acid, seventy-five milligrams, after a heart attack three years ago.",
+   "answer_start": 197.45,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar acetylsalicylsyra sjuttiofem milligram efter en hjärtinfarkt för tre år sedan.",
+   "end": 204.24
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 205.74,
+   "orig_lang": "sv",
+   "orig_text": "Hemoglobinet är nittioåtta, lågt. Vi ger blodtransfusion om det sjunker ytterligare eller du blir instabil, och hög dos syrahämmande läkemedel i dropp.",
+   "answer_start": 228.23,
+   "answer_lang": "en",
+   "answer_text": "Your haemoglobin is ninety-eight, low. We will give a blood transfusion if it falls further or you become unstable, and a high dose of acid-suppressing medicine in a drip.",
+   "end": 240.04
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 241.54,
+   "orig_lang": "en",
+   "orig_text": "Do you need to look down into my stomach with a camera?",
+   "answer_start": 248.78,
+   "answer_lang": "sv",
+   "answer_text": "Behöver ni titta ner i magen med kamera?",
+   "end": 252.72
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 254.22,
+   "orig_lang": "sv",
+   "orig_text": "Ja, gastroskopi inom tjugofyra timmar, snabbare om blödningen fortsätter. Då kan vi stoppa blödningen med clips eller injektion.",
+   "answer_start": 275.01,
+   "answer_lang": "en",
+   "answer_text": "Yes, gastroscopy within twenty-four hours, sooner if the bleeding continues. Then we can stop the bleeding with clips or injection.",
+   "end": 284.54
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 286.04,
+   "orig_lang": "en",
+   "orig_text": "I drink alcohol almost every day, maybe four beers. Does that matter?",
+   "answer_start": 298.1,
+   "answer_lang": "sv",
+   "answer_text": "Jag dricker alkohol nästan varje dag, kanske fyra öl. Spelar det roll?",
+   "end": 305.36
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 306.86,
+   "orig_lang": "sv",
+   "orig_text": "Det kan ge åderbråck i matstrupen, varicer, som blöder kraftigt. Därför frågar vi och undersöker levern med prover och ultraljud.",
+   "answer_start": 327.54,
+   "answer_lang": "en",
+   "answer_text": "It can cause varicose veins in the oesophagus, varices, which bleed heavily. That is why we ask and examine the liver with tests and ultrasound.",
+   "end": 337.89
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 339.39,
+   "orig_lang": "en",
+   "orig_text": "What happens if the bleeding cannot be stopped?",
+   "answer_start": 346.11,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om blödningen inte går att stoppa?",
+   "end": 350.24
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 351.74,
+   "orig_lang": "sv",
+   "orig_text": "Då kan röntgenläkaren stänga kärlet via kateter eller kirurgen operera. Men de flesta blödningar stoppas vid gastroskopin.",
+   "answer_start": 370.85,
+   "answer_lang": "en",
+   "answer_text": "Then the radiologist can close the vessel via catheter or the surgeon can operate. But most bleeds are stopped at gastroscopy.",
+   "end": 379.99
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 381.49,
+   "orig_lang": "en",
+   "orig_text": "Should I stop ibuprofen for good?",
+   "answer_start": 387.73,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag sluta med ibuprofen för gott?",
+   "end": 391.64
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 393.14,
+   "orig_lang": "sv",
+   "orig_text": "Ja, undvik det och diskutera alternativ för ryggen. Acetylsalicylsyran pausar vi tillfälligt i samråd med kardiologen.",
+   "answer_start": 412.49,
+   "answer_lang": "en",
+   "answer_text": "Yes, avoid it and discuss alternatives for your back. We will pause the acetylsalicylic acid temporarily in consultation with the cardiologist.",
+   "end": 422.79
+  }
+ ],
+ "duration": 425.05
+}

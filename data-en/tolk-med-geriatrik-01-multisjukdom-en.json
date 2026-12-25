@@ -1,0 +1,299 @@
+{
+ "title": "老年医学：多病共存与多重用药 (Geriatrik – multisjukdom och polyfarmaci)",
+ "lang": "en",
+ "priority": 94,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Välkommen till geriatriska mottagningen. Vi ska göra en läkemedelsgenomgång eftersom du tar elva olika läkemedel.",
+   "en": "Welcome to the geriatric clinic. We will do a medication review since you take eleven different medicines."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är åttiofyra år och har hjärtsvikt, diabetes typ två, högt blodtryck och förmaksflimmer. Ibland blir jag yr när jag reser mig.",
+   "en": "I am eighty-four years old and have heart failure, type two diabetes, high blood pressure and atrial fibrillation. Sometimes I get dizzy when I get up."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Yrseln kan bero på blodtrycksfall när du står upp, så kallad ortostatism. Blodtrycket var hundrafyrtioåtta över åttiotvå liggande och hundratjugotvå över sjuttio stående.",
+   "en": "The dizziness may be due to blood pressure falling when you stand up, so-called orthostatism. Blood pressure was one hundred forty-eight over eighty-two lying down and one hundred twenty-two over seventy standing."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har också gått ner fyra kilo på tre månader fastän jag inte försöker banta. Aptiten är dålig.",
+   "en": "I have also lost four kilos in three months even though I am not trying to diet. My appetite is poor."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ofrivillig viktnedgång måste utredas. Ditt HbA1c är femtioåtta och njurfunktionen, eGFR, är trettioåtta, så vissa doser behöver anpassas.",
+   "en": "Involuntary weight loss must be investigated. Your HbA1c is fifty-eight and kidney function, eGFR, is thirty-eight, so some doses need adjusting."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tar ibuprofen nästan varje dag mot knäsmärtan. Är det farligt med mina andra mediciner?",
+   "en": "I take ibuprofen almost every day for knee pain. Is it dangerous with my other medicines?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, NSAID som ibuprofen kan försämra hjärtsvikt och njurar och öka blödningsrisken tillsammans med apixaban. Vi sätter ut det och provar paracetamol och sjukgymnastik i stället.",
+   "en": "Yes, NSAIDs such as ibuprofen can worsen heart failure and kidneys and increase bleeding risk together with apixaban. We will stop it and try paracetamol and physiotherapy instead."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag glömmer ibland morgondosen och tar ibland dubbelt på kvällen för säkerhets skull.",
+   "en": "I sometimes forget the morning dose and sometimes take double in the evening to be safe."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Att ta dubbel dos är riskabelt, särskilt med blodförtunnande och hjärtmediciner. Jag föreslår dosdispensering i påsar, ApoDos, så att varje tillfälle är förpackat.",
+   "en": "Taking a double dose is risky, especially with blood thinners and heart medicines. I suggest dose dispensing in sachets, ApoDos, so each occasion is pre-packed."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min dotter hjälper mig med inköp, men hon arbetar heltid och kan inte komma varje dag.",
+   "en": "My daughter helps me with shopping, but she works full time and cannot come every day."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då ansöker vi om hemtjänst två gånger om dagen för läkemedel och måltider, och en arbetsterapeut ser över fallriskerna hemma.",
+   "en": "Then we apply for home care twice a day for medicines and meals, and an occupational therapist reviews fall risks at home."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag känner mig också nedstämd och sover dåligt, men jag vill inte ha fler tabletter.",
+   "en": "I also feel low and sleep badly, but I do not want more tablets."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi gör en depressionsskattning och en minnestest i dag. Sömntabletter undviker vi hos äldre eftersom de ökar risken för fall och förvirring.",
+   "en": "We will do a depression rating and a memory test today. We avoid sleeping tablets in older people because they increase the risk of falls and confusion."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer om jag blir akut sämre, till exempel andfådd på natten?",
+   "en": "What happens if I become acutely worse, for example short of breath at night?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid andnöd, bröstsmärta eller snabb viktuppgång på två kilo på tre dagar ska du ringa 1177 eller 112. Det kan vara vätska i lungorna.",
+   "en": "With breathlessness, chest pain or rapid weight gain of two kilos in three days, call one one seven seven or one one two. It may be fluid in the lungs."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Så planen är färre mediciner, påsar från apoteket och hjälp hemma?",
+   "en": "So the plan is fewer medicines, sachets from the pharmacy and help at home?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Precis. Vi minskar blodtrycksmedicinen, kontrollerar prover om två veckor och träffas igen om en månad tillsammans med din dotter.",
+   "en": "Exactly. We reduce the blood pressure medicine, check tests in two weeks and meet again in a month together with your daughter."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till geriatriska mottagningen. Vi ska göra en läkemedelsgenomgång eftersom du tar elva olika läkemedel.",
+   "answer_start": 17.92,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the geriatric clinic. We will do a medication review since you take eleven different medicines.",
+   "end": 25.75
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 27.25,
+   "orig_lang": "en",
+   "orig_text": "I am eighty-four years old and have heart failure, type two diabetes, high blood pressure and atrial fibrillation. Sometimes I get dizzy when I get up.",
+   "answer_start": 47.22,
+   "answer_lang": "sv",
+   "answer_text": "Jag är åttiofyra år och har hjärtsvikt, diabetes typ två, högt blodtryck och förmaksflimmer. Ibland blir jag yr när jag reser mig.",
+   "end": 58.36
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 59.86,
+   "orig_lang": "sv",
+   "orig_text": "Yrseln kan bero på blodtrycksfall när du står upp, så kallad ortostatism. Blodtrycket var hundrafyrtioåtta över åttiotvå liggande och hundratjugotvå över sjuttio stående.",
+   "answer_start": 83.37,
+   "answer_lang": "en",
+   "answer_text": "The dizziness may be due to blood pressure falling when you stand up, so-called orthostatism. Blood pressure was one hundred forty-eight over eighty-two lying down and one hundred twenty-two over seventy standing.",
+   "end": 97.09
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 98.59,
+   "orig_lang": "en",
+   "orig_text": "I have also lost four kilos in three months even though I am not trying to diet. My appetite is poor.",
+   "answer_start": 113.22,
+   "answer_lang": "sv",
+   "answer_text": "Jag har också gått ner fyra kilo på tre månader fastän jag inte försöker banta. Aptiten är dålig.",
+   "end": 121.65
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 123.15,
+   "orig_lang": "sv",
+   "orig_text": "Ofrivillig viktnedgång måste utredas. Ditt HbA1c är femtioåtta och njurfunktionen, eGFR, är trettioåtta, så vissa doser behöver anpassas.",
+   "answer_start": 147.21,
+   "answer_lang": "en",
+   "answer_text": "Involuntary weight loss must be investigated. Your HbA1c is fifty-eight and kidney function, eGFR, is thirty-eight, so some doses need adjusting.",
+   "end": 159.12
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 160.62,
+   "orig_lang": "en",
+   "orig_text": "I take ibuprofen almost every day for knee pain. Is it dangerous with my other medicines?",
+   "answer_start": 174.41,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar ibuprofen nästan varje dag mot knäsmärtan. Är det farligt med mina andra mediciner?",
+   "end": 182.82
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 184.32,
+   "orig_lang": "sv",
+   "orig_text": "Ja, NSAID som ibuprofen kan försämra hjärtsvikt och njurar och öka blödningsrisken tillsammans med apixaban. Vi sätter ut det och provar paracetamol och sjukgymnastik i stället.",
+   "answer_start": 211.14,
+   "answer_lang": "en",
+   "answer_text": "Yes, NSAIDs such as ibuprofen can worsen heart failure and kidneys and increase bleeding risk together with apixaban. We will stop it and try paracetamol and physiotherapy instead.",
+   "end": 224.34
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 225.84,
+   "orig_lang": "en",
+   "orig_text": "I sometimes forget the morning dose and sometimes take double in the evening to be safe.",
+   "answer_start": 236.59,
+   "answer_lang": "sv",
+   "answer_text": "Jag glömmer ibland morgondosen och tar ibland dubbelt på kvällen för säkerhets skull.",
+   "end": 242.74
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 244.24,
+   "orig_lang": "sv",
+   "orig_text": "Att ta dubbel dos är riskabelt, särskilt med blodförtunnande och hjärtmediciner. Jag föreslår dosdispensering i påsar, ApoDos, så att varje tillfälle är förpackat.",
+   "answer_start": 269.33,
+   "answer_lang": "en",
+   "answer_text": "Taking a double dose is risky, especially with blood thinners and heart medicines. I suggest dose dispensing in sachets, ApoDos, so each occasion is pre-packed.",
+   "end": 281.29
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 282.79,
+   "orig_lang": "en",
+   "orig_text": "My daughter helps me with shopping, but she works full time and cannot come every day.",
+   "answer_start": 293.54,
+   "answer_lang": "sv",
+   "answer_text": "Min dotter hjälper mig med inköp, men hon arbetar heltid och kan inte komma varje dag.",
+   "end": 300.05
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 301.55,
+   "orig_lang": "sv",
+   "orig_text": "Då ansöker vi om hemtjänst två gånger om dagen för läkemedel och måltider, och en arbetsterapeut ser över fallriskerna hemma.",
+   "answer_start": 318.17,
+   "answer_lang": "en",
+   "answer_text": "Then we apply for home care twice a day for medicines and meals, and an occupational therapist reviews fall risks at home.",
+   "end": 326.12
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 327.62,
+   "orig_lang": "en",
+   "orig_text": "I also feel low and sleep badly, but I do not want more tablets.",
+   "answer_start": 337.52,
+   "answer_lang": "sv",
+   "answer_text": "Jag känner mig också nedstämd och sover dåligt, men jag vill inte ha fler tabletter.",
+   "end": 343.44
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 344.94,
+   "orig_lang": "sv",
+   "orig_text": "Vi gör en depressionsskattning och en minnestest i dag. Sömntabletter undviker vi hos äldre eftersom de ökar risken för fall och förvirring.",
+   "answer_start": 364.65,
+   "answer_lang": "en",
+   "answer_text": "We will do a depression rating and a memory test today. We avoid sleeping tablets in older people because they increase the risk of falls and confusion.",
+   "end": 374.88
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 376.38,
+   "orig_lang": "en",
+   "orig_text": "What happens if I become acutely worse, for example short of breath at night?",
+   "answer_start": 386.66,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag blir akut sämre, till exempel andfådd på natten?",
+   "end": 392.11
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 393.61,
+   "orig_lang": "sv",
+   "orig_text": "Vid andnöd, bröstsmärta eller snabb viktuppgång på två kilo på tre dagar ska du ringa 1177 eller 112. Det kan vara vätska i lungorna.",
+   "answer_start": 415.62,
+   "answer_lang": "en",
+   "answer_text": "With breathlessness, chest pain or rapid weight gain of two kilos in three days, call one one seven seven or one one two. It may be fluid in the lungs.",
+   "end": 427.24
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 428.74,
+   "orig_lang": "en",
+   "orig_text": "So the plan is fewer medicines, sachets from the pharmacy and help at home?",
+   "answer_start": 439.02,
+   "answer_lang": "sv",
+   "answer_text": "Så planen är färre mediciner, påsar från apoteket och hjälp hemma?",
+   "end": 445.36
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 446.86,
+   "orig_lang": "sv",
+   "orig_text": "Precis. Vi minskar blodtrycksmedicinen, kontrollerar prover om två veckor och träffas igen om en månad tillsammans med din dotter.",
+   "answer_start": 466.25,
+   "answer_lang": "en",
+   "answer_text": "Exactly. We reduce the blood pressure medicine, check tests in two weeks and meet again in a month together with your daughter.",
+   "end": 475.22
+  }
+ ],
+ "duration": 477.48
+}

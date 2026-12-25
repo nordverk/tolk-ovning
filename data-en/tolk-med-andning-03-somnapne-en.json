@@ -1,0 +1,316 @@
+{
+ "title": "呼吸专科：睡眠呼吸暂停 (Sömnmottagning – sömnapné)",
+ "lang": "en",
+ "priority": 50,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Din partner beskriver höga snarkningar och andningsuppehåll. Hur trött är du dagtid, till exempel vid bilkörning?",
+   "en": "Your partner describes loud snoring and pauses in breathing. How tired are you during the day, for example when driving?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag somnar framför teven varje kväll och har nickat till vid ratten två gånger. Jag vaknar med huvudvärk och torr mun.",
+   "en": "I fall asleep in front of the television every evening and have nodded off at the wheel twice. I wake up with a headache and dry mouth."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Sömnregistreringen visar AHI 34, alltså 34 apnéer och hypopnéer per timme. Över 30 klassas som svår sömnapné.",
+   "en": "The sleep recording shows AHI thirty-four, that is, thirty-four apnoeas and hypopnoeas per hour. Over thirty is classed as severe sleep apnoea."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Syret sjönk visst till 78 procent. Är det farligt för hjärtat?",
+   "en": "My oxygen apparently fell to seventy-eight percent. Is that dangerous for the heart?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, obehandlad apné ökar risken för högt blodtryck, förmaksflimmer, stroke och trafikolyckor. Ditt blodtryck är 148 genom 92.",
+   "en": "Yes, untreated apnoea increases the risk of high blood pressure, atrial fibrillation, stroke and traffic accidents. Your blood pressure is one hundred forty-eight over ninety-two."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag väger 102 kilo och är 175 centimeter. Hjälper det att gå ner i vikt?",
+   "en": "I weigh one hundred two kilos and am one hundred seventy-five centimetres. Does losing weight help?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "BMI är 33. En viktnedgång på tio procent kan minska AHI betydligt, men vid svår apné börjar vi CPAP direkt.",
+   "en": "Your BMI is thirty-three. A weight loss of ten percent can reduce AHI considerably, but with severe apnoea we start CPAP straight away."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad är CPAP? Jag är rädd att inte kunna sova med mask.",
+   "en": "What is CPAP? I am afraid I will not be able to sleep with a mask."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "En apparat blåser luft med övertryck, här inställt på 9 centimeter vatten, via näsmask och håller luftvägen öppen. De flesta vänjer sig på två till fyra veckor.",
+   "en": "A machine blows air at positive pressure, here set at nine centimetres of water, through a nasal mask and keeps the airway open. Most people get used to it in two to four weeks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Måste jag använda den hela natten varje natt, även på resa?",
+   "en": "Do I have to use it all night every night, even when travelling?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Målet är minst fyra timmar per natt, helst hela natten. Apparaten väger 1,3 kilo och får tas som handbagage med intyg.",
+   "en": "The goal is at least four hours per night, preferably the whole night. The machine weighs one point three kilos and may be taken as hand luggage with a certificate."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag dricker två öl på kvällen för att somna. Ska jag sluta?",
+   "en": "I drink two beers in the evening to fall asleep. Should I stop?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Alkohol och sömntabletter förvärrar apnén. Undvik alkohol tre timmar före sänggåendet och sov helst på sidan.",
+   "en": "Alcohol and sleeping tablets worsen apnoea. Avoid alcohol for three hours before bedtime and preferably sleep on your side."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag köra bil i mitt arbete som chaufför innan behandlingen fungerar?",
+   "en": "Can I drive in my work as a driver before the treatment works?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid uttalad dagtrötthet kan körförbud bli aktuellt tills CPAP använts effektivt i minst fyra veckor. Vi bedömer och dokumenterar detta.",
+   "en": "With pronounced daytime tiredness, a driving ban may become relevant until CPAP has been used effectively for at least four weeks. We assess and document this."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur följer ni upp om masken läcker eller näsan blir torr?",
+   "en": "How do you follow up if the mask leaks or my nose becomes dry?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Apparaten skickar data om användning och läckage. Vi ringer efter en vecka, justerar fuktaren och provar annan mask vid behov.",
+   "en": "The machine sends data on use and leakage. We call after a week, adjust the humidifier and try another mask if needed."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då provar jag CPAP från i natt och för dagbok över tröttheten.",
+   "en": "Then I will try CPAP from tonight and keep a diary of my tiredness."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Din partner beskriver höga snarkningar och andningsuppehåll. Hur trött är du dagtid, till exempel vid bilkörning?",
+   "answer_start": 17.88,
+   "answer_lang": "en",
+   "answer_text": "Your partner describes loud snoring and pauses in breathing. How tired are you during the day, for example when driving?",
+   "end": 26.54
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 28.04,
+   "orig_lang": "en",
+   "orig_text": "I fall asleep in front of the television every evening and have nodded off at the wheel twice. I wake up with a headache and dry mouth.",
+   "answer_start": 44.26,
+   "answer_lang": "sv",
+   "answer_text": "Jag somnar framför teven varje kväll och har nickat till vid ratten två gånger. Jag vaknar med huvudvärk och torr mun.",
+   "end": 53.7
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 55.2,
+   "orig_lang": "sv",
+   "orig_text": "Sömnregistreringen visar AHI 34, alltså 34 apnéer och hypopnéer per timme. Över 30 klassas som svår sömnapné.",
+   "answer_start": 76.55,
+   "answer_lang": "en",
+   "answer_text": "The sleep recording shows AHI thirty-four, that is, thirty-four apnoeas and hypopnoeas per hour. Over thirty is classed as severe sleep apnoea.",
+   "end": 87.2
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 88.7,
+   "orig_lang": "en",
+   "orig_text": "My oxygen apparently fell to seventy-eight percent. Is that dangerous for the heart?",
+   "answer_start": 101.13,
+   "answer_lang": "sv",
+   "answer_text": "Syret sjönk visst till 78 procent. Är det farligt för hjärtat?",
+   "end": 108.1
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 109.6,
+   "orig_lang": "sv",
+   "orig_text": "Ja, obehandlad apné ökar risken för högt blodtryck, förmaksflimmer, stroke och trafikolyckor. Ditt blodtryck är 148 genom 92.",
+   "answer_start": 133.94,
+   "answer_lang": "en",
+   "answer_text": "Yes, untreated apnoea increases the risk of high blood pressure, atrial fibrillation, stroke and traffic accidents. Your blood pressure is one hundred forty-eight over ninety-two.",
+   "end": 146.92
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 148.42,
+   "orig_lang": "en",
+   "orig_text": "I weigh one hundred two kilos and am one hundred seventy-five centimetres. Does losing weight help?",
+   "answer_start": 162.54,
+   "answer_lang": "sv",
+   "answer_text": "Jag väger 102 kilo och är 175 centimeter. Hjälper det att gå ner i vikt?",
+   "end": 170.99
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 172.49,
+   "orig_lang": "sv",
+   "orig_text": "BMI är 33. En viktnedgång på tio procent kan minska AHI betydligt, men vid svår apné börjar vi CPAP direkt.",
+   "answer_start": 192.12,
+   "answer_lang": "en",
+   "answer_text": "Your BMI is thirty-three. A weight loss of ten percent can reduce AHI considerably, but with severe apnoea we start CPAP straight away.",
+   "end": 202.2
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 203.7,
+   "orig_lang": "en",
+   "orig_text": "What is CPAP? I am afraid I will not be able to sleep with a mask.",
+   "answer_start": 214.87,
+   "answer_lang": "sv",
+   "answer_text": "Vad är CPAP? Jag är rädd att inte kunna sova med mask.",
+   "end": 220.54
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 222.04,
+   "orig_lang": "sv",
+   "orig_text": "En apparat blåser luft med övertryck, här inställt på 9 centimeter vatten, via näsmask och håller luftvägen öppen. De flesta vänjer sig på två till fyra veckor.",
+   "answer_start": 245.64,
+   "answer_lang": "en",
+   "answer_text": "A machine blows air at positive pressure, here set at nine centimetres of water, through a nasal mask and keeps the airway open. Most people get used to it in two to four weeks.",
+   "end": 257.64
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 259.14,
+   "orig_lang": "en",
+   "orig_text": "Do I have to use it all night every night, even when travelling?",
+   "answer_start": 267.55,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag använda den hela natten varje natt, även på resa?",
+   "end": 272.57
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 274.07,
+   "orig_lang": "sv",
+   "orig_text": "Målet är minst fyra timmar per natt, helst hela natten. Apparaten väger 1,3 kilo och får tas som handbagage med intyg.",
+   "answer_start": 293.83,
+   "answer_lang": "en",
+   "answer_text": "The goal is at least four hours per night, preferably the whole night. The machine weighs one point three kilos and may be taken as hand luggage with a certificate.",
+   "end": 304.8
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 306.3,
+   "orig_lang": "en",
+   "orig_text": "I drink two beers in the evening to fall asleep. Should I stop?",
+   "answer_start": 316.67,
+   "answer_lang": "sv",
+   "answer_text": "Jag dricker två öl på kvällen för att somna. Ska jag sluta?",
+   "end": 322.65
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 324.15,
+   "orig_lang": "sv",
+   "orig_text": "Alkohol och sömntabletter förvärrar apnén. Undvik alkohol tre timmar före sänggåendet och sov helst på sidan.",
+   "answer_start": 342.23,
+   "answer_lang": "en",
+   "answer_text": "Alcohol and sleeping tablets worsen apnoea. Avoid alcohol for three hours before bedtime and preferably sleep on your side.",
+   "end": 351.47
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 352.97,
+   "orig_lang": "en",
+   "orig_text": "Can I drive in my work as a driver before the treatment works?",
+   "answer_start": 361.61,
+   "answer_lang": "sv",
+   "answer_text": "Får jag köra bil i mitt arbete som chaufför innan behandlingen fungerar?",
+   "end": 367.42
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 368.92,
+   "orig_lang": "sv",
+   "orig_text": "Vid uttalad dagtrötthet kan körförbud bli aktuellt tills CPAP använts effektivt i minst fyra veckor. Vi bedömer och dokumenterar detta.",
+   "answer_start": 389.86,
+   "answer_lang": "en",
+   "answer_text": "With pronounced daytime tiredness, a driving ban may become relevant until CPAP has been used effectively for at least four weeks. We assess and document this.",
+   "end": 400.51
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 402.01,
+   "orig_lang": "en",
+   "orig_text": "How do you follow up if the mask leaks or my nose becomes dry?",
+   "answer_start": 410.84,
+   "answer_lang": "sv",
+   "answer_text": "Hur följer ni upp om masken läcker eller näsan blir torr?",
+   "end": 415.86
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 417.36,
+   "orig_lang": "sv",
+   "orig_text": "Apparaten skickar data om användning och läckage. Vi ringer efter en vecka, justerar fuktaren och provar annan mask vid behov.",
+   "answer_start": 436.56,
+   "answer_lang": "en",
+   "answer_text": "The machine sends data on use and leakage. We call after a week, adjust the humidifier and try another mask if needed.",
+   "end": 445.54
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 447.04,
+   "orig_lang": "en",
+   "orig_text": "Then I will try CPAP from tonight and keep a diary of my tiredness.",
+   "answer_start": 456.1,
+   "answer_lang": "sv",
+   "answer_text": "Då provar jag CPAP från i natt och för dagbok över tröttheten.",
+   "end": 461.51
+  }
+ ],
+ "duration": 463.83
+}

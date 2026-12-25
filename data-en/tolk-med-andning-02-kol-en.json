@@ -1,0 +1,316 @@
+{
+ "title": "呼吸专科：慢性阻塞性肺病 (Lungmottagning – KOL)",
+ "lang": "en",
+ "priority": 49,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du har rökt i trettiofem år och remitterats för kronisk hosta och andfåddhet. Hur många paketår blir det ungefär?",
+   "en": "You have smoked for thirty-five years and are referred for chronic cough and shortness of breath. About how many pack-years is that?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ett paket om dagen i trettio år, så trettio paketår. Nu orkar jag knappt gå till brevlådan, femtio meter.",
+   "en": "One pack a day for thirty years, so thirty pack-years. Now I can hardly walk to the mailbox, fifty metres."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Spirometrin visar FEV1/FVC 0,58 efter luftrörsvidgande och FEV1 44 procent av förväntat. Det motsvarar KOL stadium 3.",
+   "en": "Spirometry shows FEV1 over FVC zero point five eight after bronchodilator and FEV1 forty-four percent of expected. That corresponds to COPD stage three."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är lungorna förstörda för alltid? Jag har försökt sluta röka tre gånger.",
+   "en": "Are my lungs destroyed forever? I have tried to stop smoking three times."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Skadan är delvis irreversibel, men rökstopp bromsar försämringen mest av allt. Vi erbjuder nikotinläkemedel och rökavvänjning i grupp.",
+   "en": "The damage is partly irreversible, but stopping smoking slows the deterioration most of all. We offer nicotine replacement and group smoking cessation."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag hostar upp grått slem varje morgon och hade två lunginflammationer förra året.",
+   "en": "I cough up grey mucus every morning and had two pneumonias last year."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Exacerbationer, alltså försämringsepisoder, ska förebyggas. Du får Spiriva en inhalation dagligen och Symbicort två gånger dagligen.",
+   "en": "Exacerbations, that is, episodes of worsening, should be prevented. You will get Spiriva, one inhalation daily, and Symbicort twice daily."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad ska jag göra när andningen plötsligt blir mycket sämre och slemmet blir grönt?",
+   "en": "What should I do when breathing suddenly becomes much worse and the mucus turns green?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Öka akutinhalatorn, börja prednisolon 30 milligram i fem dagar enligt din plan och ring oss. Vid feber över 38,5 eller blod i slemmet sök akut.",
+   "en": "Increase the rescue inhaler, start prednisolone, thirty milligrams for five days according to your plan, and call us. With fever over thirty-eight point five or blood in the mucus, seek emergency care."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Syremättnaden var 91 procent på vårdcentralen. Behöver jag syrgas hemma?",
+   "en": "My oxygen saturation was ninety-one percent at the health centre. Do I need oxygen at home?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi mäter arteriell blodgas. Långtidssyrgas övervägs vid PaO2 under 7,3 kilopascal i stabilt skede, minst 15 timmar per dygn.",
+   "en": "We will measure arterial blood gas. Long-term oxygen is considered with PaO2 below seven point three kilopascals in a stable phase, at least fifteen hours per day."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har gått ner sex kilo och aptiten är dålig. Är det vanligt?",
+   "en": "I have lost six kilos and my appetite is poor. Is that common?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, men vi utesluter andra orsaker. Dietist, proteintillskott och lungrehabilitering två gånger i veckan kan stärka musklerna.",
+   "en": "Yes, but we rule out other causes. A dietitian, protein supplements and lung rehabilitation twice a week can strengthen the muscles."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag flyga till Spanien i sommar? Flygresan tar fyra timmar.",
+   "en": "Can I fly to Spain this summer? The flight takes four hours."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi gör ett hypoxitest före resan. Om syret sjunker för mycket ordnar vi syrgas ombord och intyg till flygbolaget.",
+   "en": "We will do a hypoxia test before the trip. If your oxygen falls too much we arrange oxygen on board and a certificate for the airline."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka vaccinationer rekommenderar ni?",
+   "en": "Which vaccinations do you recommend?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Influensa varje år, pneumokocker, covid enligt schema och RS-vaccin eftersom du är över 75. Nästa kontroll med spirometri om sex månader.",
+   "en": "Influenza every year, pneumococcal, COVID according to schedule, and RSV vaccine since you are over seventy-five. Next check with spirometry in six months."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag sätter rökstoppdatum till måndag och tar med inhalatorerna nästa gång så ni kan kontrollera tekniken.",
+   "en": "I will set my quit date for Monday and bring the inhalers next time so you can check my technique."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har rökt i trettiofem år och remitterats för kronisk hosta och andfåddhet. Hur många paketår blir det ungefär?",
+   "answer_start": 17.64,
+   "answer_lang": "en",
+   "answer_text": "You have smoked for thirty-five years and are referred for chronic cough and shortness of breath. About how many pack-years is that?",
+   "end": 26.09
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 27.59,
+   "orig_lang": "en",
+   "orig_text": "One pack a day for thirty years, so thirty pack-years. Now I can hardly walk to the mailbox, fifty metres.",
+   "answer_start": 44.23,
+   "answer_lang": "sv",
+   "answer_text": "Ett paket om dagen i trettio år, så trettio paketår. Nu orkar jag knappt gå till brevlådan, femtio meter.",
+   "end": 54.34
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 55.84,
+   "orig_lang": "sv",
+   "orig_text": "Spirometrin visar FEV1/FVC 0,58 efter luftrörsvidgande och FEV1 44 procent av förväntat. Det motsvarar KOL stadium 3.",
+   "answer_start": 81.28,
+   "answer_lang": "en",
+   "answer_text": "Spirometry shows FEV1 over FVC zero point five eight after bronchodilator and FEV1 forty-four percent of expected. That corresponds to COPD stage three.",
+   "end": 93.62
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 95.12,
+   "orig_lang": "en",
+   "orig_text": "Are my lungs destroyed forever? I have tried to stop smoking three times.",
+   "answer_start": 107.41,
+   "answer_lang": "sv",
+   "answer_text": "Är lungorna förstörda för alltid? Jag har försökt sluta röka tre gånger.",
+   "end": 114.59
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 116.09,
+   "orig_lang": "sv",
+   "orig_text": "Skadan är delvis irreversibel, men rökstopp bromsar försämringen mest av allt. Vi erbjuder nikotinläkemedel och rökavvänjning i grupp.",
+   "answer_start": 137.68,
+   "answer_lang": "en",
+   "answer_text": "The damage is partly irreversible, but stopping smoking slows the deterioration most of all. We offer nicotine replacement and group smoking cessation.",
+   "end": 148.5
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 150.0,
+   "orig_lang": "en",
+   "orig_text": "I cough up grey mucus every morning and had two pneumonias last year.",
+   "answer_start": 159.81,
+   "answer_lang": "sv",
+   "answer_text": "Jag hostar upp grått slem varje morgon och hade två lunginflammationer förra året.",
+   "end": 165.76
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 167.26,
+   "orig_lang": "sv",
+   "orig_text": "Exacerbationer, alltså försämringsepisoder, ska förebyggas. Du får Spiriva en inhalation dagligen och Symbicort två gånger dagligen.",
+   "answer_start": 188.44,
+   "answer_lang": "en",
+   "answer_text": "Exacerbations, that is, episodes of worsening, should be prevented. You will get Spiriva, one inhalation daily, and Symbicort twice daily.",
+   "end": 199.36
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 200.86,
+   "orig_lang": "en",
+   "orig_text": "What should I do when breathing suddenly becomes much worse and the mucus turns green?",
+   "answer_start": 211.37,
+   "answer_lang": "sv",
+   "answer_text": "Vad ska jag göra när andningen plötsligt blir mycket sämre och slemmet blir grönt?",
+   "end": 216.85
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 218.35,
+   "orig_lang": "sv",
+   "orig_text": "Öka akutinhalatorn, börja prednisolon 30 milligram i fem dagar enligt din plan och ring oss. Vid feber över 38,5 eller blod i slemmet sök akut.",
+   "answer_start": 242.97,
+   "answer_lang": "en",
+   "answer_text": "Increase the rescue inhaler, start prednisolone, thirty milligrams for five days according to your plan, and call us. With fever over thirty-eight point five or blood in the mucus, seek emergency care.",
+   "end": 256.99
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 258.49,
+   "orig_lang": "en",
+   "orig_text": "My oxygen saturation was ninety-one percent at the health centre. Do I need oxygen at home?",
+   "answer_start": 272.04,
+   "answer_lang": "sv",
+   "answer_text": "Syremättnaden var 91 procent på vårdcentralen. Behöver jag syrgas hemma?",
+   "end": 279.78
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 281.28,
+   "orig_lang": "sv",
+   "orig_text": "Vi mäter arteriell blodgas. Långtidssyrgas övervägs vid PaO2 under 7,3 kilopascal i stabilt skede, minst 15 timmar per dygn.",
+   "answer_start": 303.57,
+   "answer_lang": "en",
+   "answer_text": "We will measure arterial blood gas. Long-term oxygen is considered with PaO2 below seven point three kilopascals in a stable phase, at least fifteen hours per day.",
+   "end": 315.74
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 317.24,
+   "orig_lang": "en",
+   "orig_text": "I have lost six kilos and my appetite is poor. Is that common?",
+   "answer_start": 327.94,
+   "answer_lang": "sv",
+   "answer_text": "Jag har gått ner sex kilo och aptiten är dålig. Är det vanligt?",
+   "end": 334.47
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 335.97,
+   "orig_lang": "sv",
+   "orig_text": "Ja, men vi utesluter andra orsaker. Dietist, proteintillskott och lungrehabilitering två gånger i veckan kan stärka musklerna.",
+   "answer_start": 357.09,
+   "answer_lang": "en",
+   "answer_text": "Yes, but we rule out other causes. A dietitian, protein supplements and lung rehabilitation twice a week can strengthen the muscles.",
+   "end": 367.41
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 368.91,
+   "orig_lang": "en",
+   "orig_text": "Can I fly to Spain this summer? The flight takes four hours.",
+   "answer_start": 379.05,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag flyga till Spanien i sommar? Flygresan tar fyra timmar.",
+   "end": 385.72
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 387.22,
+   "orig_lang": "sv",
+   "orig_text": "Vi gör ett hypoxitest före resan. Om syret sjunker för mycket ordnar vi syrgas ombord och intyg till flygbolaget.",
+   "answer_start": 405.96,
+   "answer_lang": "en",
+   "answer_text": "We will do a hypoxia test before the trip. If your oxygen falls too much we arrange oxygen on board and a certificate for the airline.",
+   "end": 415.4
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 416.9,
+   "orig_lang": "en",
+   "orig_text": "Which vaccinations do you recommend?",
+   "answer_start": 423.21,
+   "answer_lang": "sv",
+   "answer_text": "Vilka vaccinationer rekommenderar ni?",
+   "end": 427.07
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 428.57,
+   "orig_lang": "sv",
+   "orig_text": "Influensa varje år, pneumokocker, covid enligt schema och RS-vaccin eftersom du är över 75. Nästa kontroll med spirometri om sex månader.",
+   "answer_start": 451.11,
+   "answer_lang": "en",
+   "answer_text": "Influenza every year, pneumococcal, COVID according to schedule, and RSV vaccine since you are over seventy-five. Next check with spirometry in six months.",
+   "end": 463.08
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 464.58,
+   "orig_lang": "en",
+   "orig_text": "I will set my quit date for Monday and bring the inhalers next time so you can check my technique.",
+   "answer_start": 476.31,
+   "answer_lang": "sv",
+   "answer_text": "Jag sätter rökstoppdatum till måndag och tar med inhalatorerna nästa gång så ni kan kontrollera tekniken.",
+   "end": 483.52
+  }
+ ],
+ "duration": 485.84
+}

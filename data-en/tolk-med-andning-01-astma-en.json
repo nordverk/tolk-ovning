@@ -1,0 +1,316 @@
+{
+ "title": "呼吸专科：哮喘 (Lungmottagning – astma)",
+ "lang": "en",
+ "priority": 48,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Välkommen till lungmottagningen. Du har astma sedan barndomen; hur ofta har du symtom och nattliga uppvaknanden nu?",
+   "en": "Welcome to the lung clinic. You have had asthma since childhood; how often do you have symptoms and night-time awakenings now?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag hostar nästan varje natt och använder Ventoline fyra till fem gånger i veckan. Pollen och kall luft förvärrar det.",
+   "en": "I cough almost every night and use Ventoline four to five times a week. Pollen and cold air make it worse."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Spirometrin visar FEV1 68 procent av förväntat, med 16 procents förbättring efter luftrörsvidgande. Det bekräftar reversibel obstruktion.",
+   "en": "Spirometry shows FEV1 sixty-eight percent of expected, with sixteen percent improvement after bronchodilator. That confirms reversible obstruction."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tar Symbicort en inhalation morgon och kväll, men ibland glömmer jag kvällsdosen.",
+   "en": "I take Symbicort, one inhalation morning and evening, but sometimes I forget the evening dose."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kontrollera inhalationstekniken: andas ut, slut tätt om munstycket och andas in kraftigt. Skölj munnen efteråt för att undvika svamp.",
+   "en": "Check the inhalation technique: breathe out, seal tightly around the mouthpiece and breathe in forcefully. Rinse your mouth afterwards to avoid thrush."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är det farligt att behöva akutinhalatorn så ofta?",
+   "en": "Is it dangerous to need the rescue inhaler so often?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, mer än två gånger i veckan tyder på otillräcklig kontroll. Vi ökar Symbicort till två inhalationer två gånger dagligen i tre månader.",
+   "en": "Yes, more than twice a week suggests insufficient control. We will increase Symbicort to two inhalations twice daily for three months."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag fick prednisolon 30 milligram i fem dagar på akuten förra månaden. Kan jag få en egen plan?",
+   "en": "I got prednisolone, thirty milligrams for five days, in the emergency department last month. Can I have my own plan?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, en skriftlig astmaplan med grön, gul och röd zon utifrån PEF. Din bästa PEF är 420 liter per minut.",
+   "en": "Yes, a written asthma plan with green, yellow and red zones based on PEF. Your best PEF is four hundred twenty litres per minute."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag söka akut i stället för att vänta hemma?",
+   "en": "When should I seek emergency care instead of waiting at home?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om PEF är under 250, om du inte kan tala hela meningar eller om akutmedicinen inte hjälper inom tjugo minuter, ring 112.",
+   "en": "If PEF is below two hundred fifty, if you cannot speak in whole sentences, or if the rescue medicine does not help within twenty minutes, call one one two."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har också hösnuva och eksem. Spelar allergin roll?",
+   "en": "I also have hay fever and eczema. Does the allergy matter?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blodprovet visar förhöjda eosinofiler, 0,45, och allergi mot björk och katt. Nasal steroid och antihistamin kan förbättra kontrollen.",
+   "en": "The blood test shows raised eosinophils, zero point four five, and allergy to birch and cat. Nasal steroid and antihistamine can improve control."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag träna löpning, eller skadar det lungorna?",
+   "en": "Can I train running, or does it damage the lungs?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Träning rekommenderas. Ta en inhalation 15 minuter före vid behov, värm upp långsamt och undvik hård träning vid infektion.",
+   "en": "Exercise is recommended. Take an inhalation fifteen minutes beforehand if needed, warm up slowly and avoid hard training during infection."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag influensa- och pneumokockvaccin?",
+   "en": "Do I need influenza and pneumococcal vaccines?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, influensavaccin varje höst och pneumokockvaccin enligt schema. Vi ses om sex veckor med symtomdagbok och PEF-mätningar.",
+   "en": "Yes, influenza vaccine every autumn and pneumococcal vaccine according to schedule. We will meet in six weeks with a symptom diary and PEF measurements."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då ställer jag larm för kvällsdosen och skriver upp varje Ventoline-dos.",
+   "en": "Then I will set an alarm for the evening dose and write down every Ventoline dose."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till lungmottagningen. Du har astma sedan barndomen; hur ofta har du symtom och nattliga uppvaknanden nu?",
+   "answer_start": 17.97,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the lung clinic. You have had asthma since childhood; how often do you have symptoms and night-time awakenings now?",
+   "end": 26.56
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 28.06,
+   "orig_lang": "en",
+   "orig_text": "I cough almost every night and use Ventoline four to five times a week. Pollen and cold air make it worse.",
+   "answer_start": 42.97,
+   "answer_lang": "sv",
+   "answer_text": "Jag hostar nästan varje natt och använder Ventoline fyra till fem gånger i veckan. Pollen och kall luft förvärrar det.",
+   "end": 52.5
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 54.0,
+   "orig_lang": "sv",
+   "orig_text": "Spirometrin visar FEV1 68 procent av förväntat, med 16 procents förbättring efter luftrörsvidgande. Det bekräftar reversibel obstruktion.",
+   "answer_start": 77.42,
+   "answer_lang": "en",
+   "answer_text": "Spirometry shows FEV1 sixty-eight percent of expected, with sixteen percent improvement after bronchodilator. That confirms reversible obstruction.",
+   "end": 88.36
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 89.86,
+   "orig_lang": "en",
+   "orig_text": "I take Symbicort, one inhalation morning and evening, but sometimes I forget the evening dose.",
+   "answer_start": 101.96,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar Symbicort en inhalation morgon och kväll, men ibland glömmer jag kvällsdosen.",
+   "end": 108.75
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 110.25,
+   "orig_lang": "sv",
+   "orig_text": "Kontrollera inhalationstekniken: andas ut, slut tätt om munstycket och andas in kraftigt. Skölj munnen efteråt för att undvika svamp.",
+   "answer_start": 131.87,
+   "answer_lang": "en",
+   "answer_text": "Check the inhalation technique: breathe out, seal tightly around the mouthpiece and breathe in forcefully. Rinse your mouth afterwards to avoid thrush.",
+   "end": 142.16
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 143.66,
+   "orig_lang": "en",
+   "orig_text": "Is it dangerous to need the rescue inhaler so often?",
+   "answer_start": 151.46,
+   "answer_lang": "sv",
+   "answer_text": "Är det farligt att behöva akutinhalatorn så ofta?",
+   "end": 155.92
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 157.42,
+   "orig_lang": "sv",
+   "orig_text": "Ja, mer än två gånger i veckan tyder på otillräcklig kontroll. Vi ökar Symbicort till två inhalationer två gånger dagligen i tre månader.",
+   "answer_start": 178.51,
+   "answer_lang": "en",
+   "answer_text": "Yes, more than twice a week suggests insufficient control. We will increase Symbicort to two inhalations twice daily for three months.",
+   "end": 188.47
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 189.97,
+   "orig_lang": "en",
+   "orig_text": "I got prednisolone, thirty milligrams for five days, in the emergency department last month. Can I have my own plan?",
+   "answer_start": 206.66,
+   "answer_lang": "sv",
+   "answer_text": "Jag fick prednisolon 30 milligram i fem dagar på akuten förra månaden. Kan jag få en egen plan?",
+   "end": 215.66
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 217.16,
+   "orig_lang": "sv",
+   "orig_text": "Ja, en skriftlig astmaplan med grön, gul och röd zon utifrån PEF. Din bästa PEF är 420 liter per minut.",
+   "answer_start": 238.75,
+   "answer_lang": "en",
+   "answer_text": "Yes, a written asthma plan with green, yellow and red zones based on PEF. Your best PEF is four hundred twenty litres per minute.",
+   "end": 249.05
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 250.55,
+   "orig_lang": "en",
+   "orig_text": "When should I seek emergency care instead of waiting at home?",
+   "answer_start": 258.82,
+   "answer_lang": "sv",
+   "answer_text": "När ska jag söka akut i stället för att vänta hemma?",
+   "end": 263.09
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 264.59,
+   "orig_lang": "sv",
+   "orig_text": "Om PEF är under 250, om du inte kan tala hela meningar eller om akutmedicinen inte hjälper inom tjugo minuter, ring 112.",
+   "answer_start": 284.41,
+   "answer_lang": "en",
+   "answer_text": "If PEF is below two hundred fifty, if you cannot speak in whole sentences, or if the rescue medicine does not help within twenty minutes, call one one two.",
+   "end": 295.35
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 296.85,
+   "orig_lang": "en",
+   "orig_text": "I also have hay fever and eczema. Does the allergy matter?",
+   "answer_start": 306.57,
+   "answer_lang": "sv",
+   "answer_text": "Jag har också hösnuva och eksem. Spelar allergin roll?",
+   "end": 313.17
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 314.67,
+   "orig_lang": "sv",
+   "orig_text": "Blodprovet visar förhöjda eosinofiler, 0,45, och allergi mot björk och katt. Nasal steroid och antihistamin kan förbättra kontrollen.",
+   "answer_start": 337.72,
+   "answer_lang": "en",
+   "answer_text": "The blood test shows raised eosinophils, zero point four five, and allergy to birch and cat. Nasal steroid and antihistamine can improve control.",
+   "end": 348.78
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 350.28,
+   "orig_lang": "en",
+   "orig_text": "Can I train running, or does it damage the lungs?",
+   "answer_start": 357.61,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag träna löpning, eller skadar det lungorna?",
+   "end": 362.11
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 363.61,
+   "orig_lang": "sv",
+   "orig_text": "Träning rekommenderas. Ta en inhalation 15 minuter före vid behov, värm upp långsamt och undvik hård träning vid infektion.",
+   "answer_start": 383.45,
+   "answer_lang": "en",
+   "answer_text": "Exercise is recommended. Take an inhalation fifteen minutes beforehand if needed, warm up slowly and avoid hard training during infection.",
+   "end": 393.67
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 395.17,
+   "orig_lang": "en",
+   "orig_text": "Do I need influenza and pneumococcal vaccines?",
+   "answer_start": 403.11,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag influensa- och pneumokockvaccin?",
+   "end": 407.34
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 408.84,
+   "orig_lang": "sv",
+   "orig_text": "Ja, influensavaccin varje höst och pneumokockvaccin enligt schema. Vi ses om sex veckor med symtomdagbok och PEF-mätningar.",
+   "answer_start": 430.1,
+   "answer_lang": "en",
+   "answer_text": "Yes, influenza vaccine every autumn and pneumococcal vaccine according to schedule. We will meet in six weeks with a symptom diary and PEF measurements.",
+   "end": 440.99
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 442.49,
+   "orig_lang": "en",
+   "orig_text": "Then I will set an alarm for the evening dose and write down every Ventoline dose.",
+   "answer_start": 452.91,
+   "answer_lang": "sv",
+   "answer_text": "Då ställer jag larm för kvällsdosen och skriver upp varje Ventoline-dos.",
+   "end": 458.7
+  }
+ ],
+ "duration": 461.04
+}

@@ -1,0 +1,299 @@
+{
+ "title": "急诊：头部外伤与脑震荡 (Akuten – skallskada och hjärnskakning)",
+ "lang": "en",
+ "priority": 35,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du cyklade omkull och slog i huvudet. Bar du hjälm och var du avsvimmad?",
+   "en": "Hello, you came off your bicycle and hit your head. Were you wearing a helmet and did you lose consciousness?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag hade hjälm, men den sprack. Jag tror jag var borta några sekunder. Nu har jag huvudvärk och mår illa.",
+   "en": "I had a helmet, but it cracked. I think I was out for a few seconds. Now I have a headache and feel sick."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du kräkts, haft kramper eller läcker det klar vätska ur näsan eller örat?",
+   "en": "Have you vomited, had seizures, or is clear fluid leaking from your nose or ear?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag kräktes en gång i ambulansen. Ingen vätska, men det ringer i höger öra.",
+   "en": "I vomited once in the ambulance. No fluid, but there is ringing in my right ear."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Minns du själva olyckan och vad som hände efteråt? Vilken dag är det i dag?",
+   "en": "Do you remember the accident itself and what happened afterwards? What day is it today?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag minns bromsen låste sig, sedan vaknade jag på asfalten. Det är lördag, tror jag. Jag känner mig lite förvirrad.",
+   "en": "I remember the brake locked, then I woke up on the asphalt. It is Saturday, I think. I feel a little confused."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Pupillerna är lika stora och reagerar på ljus, du rör alla extremiteter och Glasgow coma scale är femton. Det är betryggande.",
+   "en": "Your pupils are equal in size and react to light, you move all your limbs and your Glasgow coma scale is fifteen. That is reassuring."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag röntga hjärnan?",
+   "en": "Do I need a brain scan?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Med kräkning, kort medvetslöshet och minneslucka uppfyller du kriterier för datortomografi av skallen. Tar du blodförtunnande medicin?",
+   "en": "With vomiting, brief unconsciousness and a memory gap you meet the criteria for a CT scan of the skull. Do you take blood-thinning medicine?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Nej, bara blodtrycksmedicin. Jag drack två öl tidigare i kväll, spelar det roll?",
+   "en": "No, only blood pressure medicine. I drank two beers earlier this evening — does that matter?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Alkohol kan försvåra bedömningen, så vi observerar dig minst sex timmar och gör upprepade neurologiska kontroller.",
+   "en": "Alcohol can make assessment harder, so we will observe you for at least six hours and do repeated neurological checks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag sova hemma i natt om allt ser bra ut?",
+   "en": "Can I sleep at home tonight if everything looks good?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om datortomografin är normal och du mår bättre kan du åka hem, men någon vuxen ska vara hos dig första natten och väcka dig en gång.",
+   "en": "If the CT scan is normal and you feel better you can go home, but an adult should be with you the first night and wake you once."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka symtom ska jag vara uppmärksam på?",
+   "en": "Which symptoms should I watch out for?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tilltagande huvudvärk, upprepade kräkningar, sluddrigt tal, svaghet i arm eller ben, kramper eller att du blir svår att väcka. Då ringer du 112 direkt.",
+   "en": "Increasing headache, repeated vomiting, slurred speech, weakness in an arm or leg, seizures, or becoming hard to wake. Then call one one two straight away."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur länge ska jag vila från jobbet och träning?",
+   "en": "How long should I rest from work and exercise?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Undvik skärmar och ansträngning ett till två dygn, sedan öka gradvis. Ingen kontaktsport på minst en vecka och sjukskrivning tre dagar till att börja med.",
+   "en": "Avoid screens and exertion for one to two days, then increase gradually. No contact sports for at least a week, and a sick note for three days to begin with."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du cyklade omkull och slog i huvudet. Bar du hjälm och var du avsvimmad?",
+   "answer_start": 13.9,
+   "answer_lang": "en",
+   "answer_text": "Hello, you came off your bicycle and hit your head. Were you wearing a helmet and did you lose consciousness?",
+   "end": 21.39
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 22.89,
+   "orig_lang": "en",
+   "orig_text": "I had a helmet, but it cracked. I think I was out for a few seconds. Now I have a headache and feel sick.",
+   "answer_start": 39.44,
+   "answer_lang": "sv",
+   "answer_text": "Jag hade hjälm, men den sprack. Jag tror jag var borta några sekunder. Nu har jag huvudvärk och mår illa.",
+   "end": 49.66
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 51.16,
+   "orig_lang": "sv",
+   "orig_text": "Har du kräkts, haft kramper eller läcker det klar vätska ur näsan eller örat?",
+   "answer_start": 62.89,
+   "answer_lang": "en",
+   "answer_text": "Have you vomited, had seizures, or is clear fluid leaking from your nose or ear?",
+   "end": 68.74
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 70.24,
+   "orig_lang": "en",
+   "orig_text": "I vomited once in the ambulance. No fluid, but there is ringing in my right ear.",
+   "answer_start": 82.95,
+   "answer_lang": "sv",
+   "answer_text": "Jag kräktes en gång i ambulansen. Ingen vätska, men det ringer i höger öra.",
+   "end": 90.85
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 92.35,
+   "orig_lang": "sv",
+   "orig_text": "Minns du själva olyckan och vad som hände efteråt? Vilken dag är det i dag?",
+   "answer_start": 105.56,
+   "answer_lang": "en",
+   "answer_text": "Do you remember the accident itself and what happened afterwards? What day is it today?",
+   "end": 112.04
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 113.54,
+   "orig_lang": "en",
+   "orig_text": "I remember the brake locked, then I woke up on the asphalt. It is Saturday, I think. I feel a little confused.",
+   "answer_start": 131.03,
+   "answer_lang": "sv",
+   "answer_text": "Jag minns bromsen låste sig, sedan vaknade jag på asfalten. Det är lördag, tror jag. Jag känner mig lite förvirrad.",
+   "end": 141.88
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 143.38,
+   "orig_lang": "sv",
+   "orig_text": "Pupillerna är lika stora och reagerar på ljus, du rör alla extremiteter och Glasgow coma scale är femton. Det är betryggande.",
+   "answer_start": 163.52,
+   "answer_lang": "en",
+   "answer_text": "Your pupils are equal in size and react to light, you move all your limbs and your Glasgow coma scale is fifteen. That is reassuring.",
+   "end": 172.93
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 174.43,
+   "orig_lang": "en",
+   "orig_text": "Do I need a brain scan?",
+   "answer_start": 180.26,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag röntga hjärnan?",
+   "end": 183.2
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 184.7,
+   "orig_lang": "sv",
+   "orig_text": "Med kräkning, kort medvetslöshet och minneslucka uppfyller du kriterier för datortomografi av skallen. Tar du blodförtunnande medicin?",
+   "answer_start": 206.32,
+   "answer_lang": "en",
+   "answer_text": "With vomiting, brief unconsciousness and a memory gap you meet the criteria for a CT scan of the skull. Do you take blood-thinning medicine?",
+   "end": 216.01
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 217.51,
+   "orig_lang": "en",
+   "orig_text": "No, only blood pressure medicine. I drank two beers earlier this evening — does that matter?",
+   "answer_start": 230.83,
+   "answer_lang": "sv",
+   "answer_text": "Nej, bara blodtrycksmedicin. Jag drack två öl tidigare i kväll, spelar det roll?",
+   "end": 239.12
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 240.62,
+   "orig_lang": "sv",
+   "orig_text": "Alkohol kan försvåra bedömningen, så vi observerar dig minst sex timmar och gör upprepade neurologiska kontroller.",
+   "answer_start": 255.78,
+   "answer_lang": "en",
+   "answer_text": "Alcohol can make assessment harder, so we will observe you for at least six hours and do repeated neurological checks.",
+   "end": 263.63
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 265.13,
+   "orig_lang": "en",
+   "orig_text": "Can I sleep at home tonight if everything looks good?",
+   "answer_start": 272.27,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag sova hemma i natt om allt ser bra ut?",
+   "end": 276.55
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 278.05,
+   "orig_lang": "sv",
+   "orig_text": "Om datortomografin är normal och du mår bättre kan du åka hem, men någon vuxen ska vara hos dig första natten och väcka dig en gång.",
+   "answer_start": 294.31,
+   "answer_lang": "en",
+   "answer_text": "If the CT scan is normal and you feel better you can go home, but an adult should be with you the first night and wake you once.",
+   "end": 302.11
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 303.61,
+   "orig_lang": "en",
+   "orig_text": "Which symptoms should I watch out for?",
+   "answer_start": 309.8,
+   "answer_lang": "sv",
+   "answer_text": "Vilka symtom ska jag vara uppmärksam på?",
+   "end": 313.69
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 315.19,
+   "orig_lang": "sv",
+   "orig_text": "Tilltagande huvudvärk, upprepade kräkningar, sluddrigt tal, svaghet i arm eller ben, kramper eller att du blir svår att väcka. Då ringer du 112 direkt.",
+   "answer_start": 339.92,
+   "answer_lang": "en",
+   "answer_text": "Increasing headache, repeated vomiting, slurred speech, weakness in an arm or leg, seizures, or becoming hard to wake. Then call one one two straight away.",
+   "end": 351.92
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 353.42,
+   "orig_lang": "en",
+   "orig_text": "How long should I rest from work and exercise?",
+   "answer_start": 360.56,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge ska jag vila från jobbet och träning?",
+   "end": 364.48
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 365.98,
+   "orig_lang": "sv",
+   "orig_text": "Undvik skärmar och ansträngning ett till två dygn, sedan öka gradvis. Ingen kontaktsport på minst en vecka och sjukskrivning tre dagar till att börja med.",
+   "answer_start": 387.72,
+   "answer_lang": "en",
+   "answer_text": "Avoid screens and exertion for one to two days, then increase gradually. No contact sports for at least a week, and a sick note for three days to begin with.",
+   "end": 398.86
+  }
+ ],
+ "duration": 401.13
+}

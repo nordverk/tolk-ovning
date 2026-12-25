@@ -1,0 +1,316 @@
+{
+ "title": "心脏专科：心房颤动与抗凝治疗 (Hjärtmottagning – förmaksflimmer och antikoagulation)",
+ "lang": "en",
+ "priority": 47,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "EKG på akuten visade förmaksflimmer med puls 128. Hur mår du i dag, och känner du hjärtklappningen?",
+   "en": "The ECG in the emergency department showed atrial fibrillation with a pulse of one hundred twenty-eight. How are you today, and do you feel the palpitations?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Pulsen är oregelbunden och jag blir andfådd i trappor. Ibland känns det som om hjärtat hoppar över slag.",
+   "en": "My pulse is irregular and I get short of breath on stairs. Sometimes it feels as if my heart skips beats."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du haft bröstsmärta, svimning eller symtom på stroke, som svaghet i arm eller talrubbning?",
+   "en": "Have you had chest pain, fainting or symptoms of stroke, such as weakness in an arm or speech disturbance?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Nej, men min mor fick en stroke vid sjuttiofyra. Jag är sextioåtta och har högt blodtryck och diabetes.",
+   "en": "No, but my mother had a stroke at seventy-four. I am sixty-eight and have high blood pressure and diabetes."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då är risken för blodpropp i hjärnan förhöjd. Din CHA2DS2-VASc-poäng är fyra, så blodförtunnande behandling rekommenderas starkt.",
+   "en": "Then the risk of a blood clot in the brain is raised. Your CHA2DS2-VASc score is four, so blood-thinning treatment is strongly recommended."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tog warfarin förut och tröttnade på alla PK-prov. Finns det alternativ?",
+   "en": "I took warfarin before and got tired of all the INR tests. Is there an alternative?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, apixaban 5 milligram två gånger dagligen, utan rutinmässiga PK-kontroller. Njurfunktionen är god med eGFR 68.",
+   "en": "Yes, apixaban, five milligrams twice daily, without routine INR checks. Your kidney function is good with an eGFR of sixty-eight."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer om jag glömmer en tablett eller ska dra ut en tand?",
+   "en": "What happens if I forget a tablet or need a tooth pulled?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ta den så snart du minns samma dag, men aldrig dubbel dos. Inför tandutdragning kontaktar du oss; oftast pausas apixaban ett till två dygn.",
+   "en": "Take it as soon as you remember the same day, but never a double dose. Before tooth extraction, contact us; apixaban is usually paused for one to two days."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tar också ibuprofen mot knäsmärta flera gånger i veckan. Är det okej?",
+   "en": "I also take ibuprofen for knee pain several times a week. Is that okay?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, NSAID ökar blödningsrisken. Använd paracetamol högst tre gram per dygn och undvik alkohol i större mängd.",
+   "en": "No, NSAIDs increase the risk of bleeding. Use paracetamol, at most three grams per day, and avoid alcohol in larger amounts."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska pulsen sänkas med medicin, eller kan ni elkonvertera hjärtat?",
+   "en": "Should the pulse be lowered with medicine, or can you cardiovert the heart?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi börjar med metoprolol 100 milligram dagligen och siktar på vilopuls under 90. Ultraljud och sköldkörtelprov avgör om elkonvertering är lämplig.",
+   "en": "We will start metoprolol, one hundred milligrams daily, and aim for a resting pulse below ninety. Ultrasound and thyroid tests decide whether cardioversion is suitable."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om rytmen blir normal igen kan jag sluta med blodförtunnande då?",
+   "en": "If the rhythm becomes normal again, can I stop the blood thinner then?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, inte på egen hand. Flimret kan återkomma utan symtom och strokerisken kvarstår utifrån din poäng.",
+   "en": "No, not on your own. The fibrillation can return without symptoms and the stroke risk remains based on your score."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka varningstecken på blödning ska jag vara uppmärksam på?",
+   "en": "Which warning signs of bleeding should I watch out for?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Svart avföring, blod i urinen, ovanliga blåmärken eller näsblödning längre än tjugo minuter kräver akut kontakt.",
+   "en": "Black stools, blood in the urine, unusual bruising or a nosebleed longer than twenty minutes require urgent contact."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag förstår. Jag tar apixaban klockan åtta och tjugo varje dag och bokar ultraljud.",
+   "en": "I understand. I will take apixaban at eight o'clock and twenty o'clock every day and book an ultrasound."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "EKG på akuten visade förmaksflimmer med puls 128. Hur mår du i dag, och känner du hjärtklappningen?",
+   "answer_start": 18.11,
+   "answer_lang": "en",
+   "answer_text": "The ECG in the emergency department showed atrial fibrillation with a pulse of one hundred twenty-eight. How are you today, and do you feel the palpitations?",
+   "end": 29.39
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 30.89,
+   "orig_lang": "en",
+   "orig_text": "My pulse is irregular and I get short of breath on stairs. Sometimes it feels as if my heart skips beats.",
+   "answer_start": 45.8,
+   "answer_lang": "sv",
+   "answer_text": "Pulsen är oregelbunden och jag blir andfådd i trappor. Ibland känns det som om hjärtat hoppar över slag.",
+   "end": 55.05
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 56.55,
+   "orig_lang": "sv",
+   "orig_text": "Har du haft bröstsmärta, svimning eller symtom på stroke, som svaghet i arm eller talrubbning?",
+   "answer_start": 70.68,
+   "answer_lang": "en",
+   "answer_text": "Have you had chest pain, fainting or symptoms of stroke, such as weakness in an arm or speech disturbance?",
+   "end": 77.84
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 79.34,
+   "orig_lang": "en",
+   "orig_text": "No, but my mother had a stroke at seventy-four. I am sixty-eight and have high blood pressure and diabetes.",
+   "answer_start": 94.77,
+   "answer_lang": "sv",
+   "answer_text": "Nej, men min mor fick en stroke vid sjuttiofyra. Jag är sextioåtta och har högt blodtryck och diabetes.",
+   "end": 103.99
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 105.49,
+   "orig_lang": "sv",
+   "orig_text": "Då är risken för blodpropp i hjärnan förhöjd. Din CHA2DS2-VASc-poäng är fyra, så blodförtunnande behandling rekommenderas starkt.",
+   "answer_start": 127.97,
+   "answer_lang": "en",
+   "answer_text": "Then the risk of a blood clot in the brain is raised. Your CHA2DS2-VASc score is four, so blood-thinning treatment is strongly recommended.",
+   "end": 138.98
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 140.48,
+   "orig_lang": "en",
+   "orig_text": "I took warfarin before and got tired of all the INR tests. Is there an alternative?",
+   "answer_start": 153.19,
+   "answer_lang": "sv",
+   "answer_text": "Jag tog warfarin förut och tröttnade på alla PK-prov. Finns det alternativ?",
+   "end": 160.93
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 162.43,
+   "orig_lang": "sv",
+   "orig_text": "Ja, apixaban 5 milligram två gånger dagligen, utan rutinmässiga PK-kontroller. Njurfunktionen är god med eGFR 68.",
+   "answer_start": 184.24,
+   "answer_lang": "en",
+   "answer_text": "Yes, apixaban, five milligrams twice daily, without routine INR checks. Your kidney function is good with an eGFR of sixty-eight.",
+   "end": 194.77
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 196.27,
+   "orig_lang": "en",
+   "orig_text": "What happens if I forget a tablet or need a tooth pulled?",
+   "answer_start": 204.3,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag glömmer en tablett eller ska dra ut en tand?",
+   "end": 209.2
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 210.7,
+   "orig_lang": "sv",
+   "orig_text": "Ta den så snart du minns samma dag, men aldrig dubbel dos. Inför tandutdragning kontaktar du oss; oftast pausas apixaban ett till två dygn.",
+   "answer_start": 232.01,
+   "answer_lang": "en",
+   "answer_text": "Take it as soon as you remember the same day, but never a double dose. Before tooth extraction, contact us; apixaban is usually paused for one to two days.",
+   "end": 243.72
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 245.22,
+   "orig_lang": "en",
+   "orig_text": "I also take ibuprofen for knee pain several times a week. Is that okay?",
+   "answer_start": 257.18,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar också ibuprofen mot knäsmärta flera gånger i veckan. Är det okej?",
+   "end": 264.06
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 265.56,
+   "orig_lang": "sv",
+   "orig_text": "Nej, NSAID ökar blödningsrisken. Använd paracetamol högst tre gram per dygn och undvik alkohol i större mängd.",
+   "answer_start": 285.32,
+   "answer_lang": "en",
+   "answer_text": "No, NSAIDs increase the risk of bleeding. Use paracetamol, at most three grams per day, and avoid alcohol in larger amounts.",
+   "end": 296.07
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 297.57,
+   "orig_lang": "en",
+   "orig_text": "Should the pulse be lowered with medicine, or can you cardiovert the heart?",
+   "answer_start": 307.1,
+   "answer_lang": "sv",
+   "answer_text": "Ska pulsen sänkas med medicin, eller kan ni elkonvertera hjärtat?",
+   "end": 312.99
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 314.49,
+   "orig_lang": "sv",
+   "orig_text": "Vi börjar med metoprolol 100 milligram dagligen och siktar på vilopuls under 90. Ultraljud och sköldkörtelprov avgör om elkonvertering är lämplig.",
+   "answer_start": 337.19,
+   "answer_lang": "en",
+   "answer_text": "We will start metoprolol, one hundred milligrams daily, and aim for a resting pulse below ninety. Ultrasound and thyroid tests decide whether cardioversion is suitable.",
+   "end": 349.43
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 350.93,
+   "orig_lang": "en",
+   "orig_text": "If the rhythm becomes normal again, can I stop the blood thinner then?",
+   "answer_start": 359.99,
+   "answer_lang": "sv",
+   "answer_text": "Om rytmen blir normal igen kan jag sluta med blodförtunnande då?",
+   "end": 365.2
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 366.7,
+   "orig_lang": "sv",
+   "orig_text": "Nej, inte på egen hand. Flimret kan återkomma utan symtom och strokerisken kvarstår utifrån din poäng.",
+   "answer_start": 384.83,
+   "answer_lang": "en",
+   "answer_text": "No, not on your own. The fibrillation can return without symptoms and the stroke risk remains based on your score.",
+   "end": 393.2
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 394.7,
+   "orig_lang": "en",
+   "orig_text": "Which warning signs of bleeding should I watch out for?",
+   "answer_start": 402.36,
+   "answer_lang": "sv",
+   "answer_text": "Vilka varningstecken på blödning ska jag vara uppmärksam på?",
+   "end": 407.04
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 408.54,
+   "orig_lang": "sv",
+   "orig_text": "Svart avföring, blod i urinen, ovanliga blåmärken eller näsblödning längre än tjugo minuter kräver akut kontakt.",
+   "answer_start": 425.41,
+   "answer_lang": "en",
+   "answer_text": "Black stools, blood in the urine, unusual bruising or a nosebleed longer than twenty minutes require urgent contact.",
+   "end": 433.4
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 434.9,
+   "orig_lang": "en",
+   "orig_text": "I understand. I will take apixaban at eight o'clock and twenty o'clock every day and book an ultrasound.",
+   "answer_start": 449.53,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår. Jag tar apixaban klockan åtta och tjugo varje dag och bokar ultraljud.",
+   "end": 457.64
+  }
+ ],
+ "duration": 459.98
+}

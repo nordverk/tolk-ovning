@@ -1,0 +1,316 @@
+{
+ "title": "皮肤科：银屑病与生物制剂 (Hud – psoriasis och biologisk behandling)",
+ "lang": "en",
+ "priority": 71,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du har plackpsoriasis sedan tio år. PASI är 18, kroppsyta 25 procent och DLQI 16, vilket betyder svår sjukdom med stor livskvalitetspåverkan.",
+   "en": "You have had plaque psoriasis for ten years. PASI is eighteen, body surface twenty-five percent and DLQI sixteen, which means severe disease with great impact on quality of life."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är 38 år. Salvor och metotrexat 20 milligram i veckan hjälpte bara delvis och jag mår illa.",
+   "en": "I am thirty-eight years old. Ointments and methotrexate, twenty milligrams a week, only helped partly and I feel sick."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då är du kandidat för biologisk behandling. Vi diskuterar IL-23-hämmare som risankizumab eller TNF-hämmare beroende på leder och andra sjukdomar.",
+   "en": "Then you are a candidate for biological treatment. We discuss IL-twenty-three inhibitors such as risankizumab or TNF inhibitors depending on joints and other diseases."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Har jag psoriasisartrit också? Fingrarna svullnar ibland.",
+   "en": "Do I have psoriatic arthritis too? My fingers swell sometimes."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Möjligt. Vi undersöker leder, naglar och senfästen och remitterar vid behov till reumatolog. Tidig behandling förhindrar ledskada.",
+   "en": "Possibly. We examine joints, nails and tendon insertions and refer to a rheumatologist if needed. Early treatment prevents joint damage."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka prover krävs innan biologisk behandling?",
+   "en": "What tests are required before biological treatment?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Screening för tuberkulos med IGRA, hepatit B och C, hiv, blodstatus, lever och njure. Vaccinationer ses över; levande vacciner undviks under behandling.",
+   "en": "Screening for tuberculosis with IGRA, hepatitis B and C, HIV, blood status, liver and kidney. Vaccinations are reviewed; live vaccines are avoided during treatment."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur ges risankizumab?",
+   "en": "How is risankizumab given?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Injektion under huden vecka noll och fyra, därefter var tolfte vecka. Många uppnår PASI 90, alltså 90 procents förbättring, inom 16 veckor.",
+   "en": "Injection under the skin at week zero and four, then every twelve weeks. Many achieve PASI ninety, that is, ninety percent improvement, within sixteen weeks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka risker finns?",
+   "en": "What risks are there?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ökad infektionsrisk, reaktion vid injektionsstället och sällsynta allvarliga infektioner. Sök vid feber över 38,5, hosta eller smärtsam hudrodnad och pausa vid svår infektion efter läkarkontakt.",
+   "en": "Increased risk of infection, reaction at the injection site and rare serious infections. Seek care with fever over thirty-eight point five, cough or painful skin redness, and pause with severe infection after contacting a doctor."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Påverkar psoriasis hjärtat?",
+   "en": "Does psoriasis affect the heart?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, svår psoriasis ökar hjärt-kärlrisk. Vi följer blodtryck, lipider, blodsocker, vikt, rökning och alkohol och behandlar riskfaktorerna.",
+   "en": "Yes, severe psoriasis increases cardiovascular risk. We follow blood pressure, lipids, blood sugar, weight, smoking and alcohol and treat the risk factors."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag fortsätta med salvor och ljusbehandling?",
+   "en": "Should I continue with ointments and light treatment?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Mjukgörande och kortison med D-vitaminanalog kan användas på kvarvarande fläckar. Ljusbehandling kombineras sällan med biologiskt läkemedel.",
+   "en": "Emollients and steroid with a vitamin D analogue can be used on remaining patches. Light treatment is rarely combined with a biological medicine."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När utvärderar vi effekten?",
+   "en": "When do we evaluate the effect?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Efter 16 veckor med PASI och DLQI. Målet är PASI under tre och DLQI noll till ett. Annars byter vi preparatklass.",
+   "en": "After sixteen weeks with PASI and DLQI. The goal is PASI below three and DLQI zero to one. Otherwise we change drug class."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag hoppas kunna gå i kortärmat utan att skämmas i sommar.",
+   "en": "I hope to be able to wear short sleeves without feeling ashamed this summer."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har plackpsoriasis sedan tio år. PASI är 18, kroppsyta 25 procent och DLQI 16, vilket betyder svår sjukdom med stor livskvalitetspåverkan.",
+   "answer_start": 24.8,
+   "answer_lang": "en",
+   "answer_text": "You have had plaque psoriasis for ten years. PASI is eighteen, body surface twenty-five percent and DLQI sixteen, which means severe disease with great impact on quality of life.",
+   "end": 37.57
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 39.07,
+   "orig_lang": "en",
+   "orig_text": "I am thirty-eight years old. Ointments and methotrexate, twenty milligrams a week, only helped partly and I feel sick.",
+   "answer_start": 56.09,
+   "answer_lang": "sv",
+   "answer_text": "Jag är 38 år. Salvor och metotrexat 20 milligram i veckan hjälpte bara delvis och jag mår illa.",
+   "end": 65.65
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 67.15,
+   "orig_lang": "sv",
+   "orig_text": "Då är du kandidat för biologisk behandling. Vi diskuterar IL-23-hämmare som risankizumab eller TNF-hämmare beroende på leder och andra sjukdomar.",
+   "answer_start": 90.51,
+   "answer_lang": "en",
+   "answer_text": "Then you are a candidate for biological treatment. We discuss IL-twenty-three inhibitors such as risankizumab or TNF inhibitors depending on joints and other diseases.",
+   "end": 102.08
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 103.58,
+   "orig_lang": "en",
+   "orig_text": "Do I have psoriatic arthritis too? My fingers swell sometimes.",
+   "answer_start": 114.94,
+   "answer_lang": "sv",
+   "answer_text": "Har jag psoriasisartrit också? Fingrarna svullnar ibland.",
+   "end": 121.6
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 123.1,
+   "orig_lang": "sv",
+   "orig_text": "Möjligt. Vi undersöker leder, naglar och senfästen och remitterar vid behov till reumatolog. Tidig behandling förhindrar ledskada.",
+   "answer_start": 146.92,
+   "answer_lang": "en",
+   "answer_text": "Possibly. We examine joints, nails and tendon insertions and refer to a rheumatologist if needed. Early treatment prevents joint damage.",
+   "end": 158.15
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 159.65,
+   "orig_lang": "en",
+   "orig_text": "What tests are required before biological treatment?",
+   "answer_start": 167.64,
+   "answer_lang": "sv",
+   "answer_text": "Vilka prover krävs innan biologisk behandling?",
+   "end": 172.33
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 173.83,
+   "orig_lang": "sv",
+   "orig_text": "Screening för tuberkulos med IGRA, hepatit B och C, hiv, blodstatus, lever och njure. Vaccinationer ses över; levande vacciner undviks under behandling.",
+   "answer_start": 200.88,
+   "answer_lang": "en",
+   "answer_text": "Screening for tuberculosis with IGRA, hepatitis B and C, HIV, blood status, liver and kidney. Vaccinations are reviewed; live vaccines are avoided during treatment.",
+   "end": 214.46
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 215.96,
+   "orig_lang": "en",
+   "orig_text": "How is risankizumab given?",
+   "answer_start": 222.17,
+   "answer_lang": "sv",
+   "answer_text": "Hur ges risankizumab?",
+   "end": 225.44
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 226.94,
+   "orig_lang": "sv",
+   "orig_text": "Injektion under huden vecka noll och fyra, därefter var tolfte vecka. Många uppnår PASI 90, alltså 90 procents förbättring, inom 16 veckor.",
+   "answer_start": 249.51,
+   "answer_lang": "en",
+   "answer_text": "Injection under the skin at week zero and four, then every twelve weeks. Many achieve PASI ninety, that is, ninety percent improvement, within sixteen weeks.",
+   "end": 261.43
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 262.93,
+   "orig_lang": "en",
+   "orig_text": "What risks are there?",
+   "answer_start": 268.3,
+   "answer_lang": "sv",
+   "answer_text": "Vilka risker finns?",
+   "end": 271.09
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 272.59,
+   "orig_lang": "sv",
+   "orig_text": "Ökad infektionsrisk, reaktion vid injektionsstället och sällsynta allvarliga infektioner. Sök vid feber över 38,5, hosta eller smärtsam hudrodnad och pausa vid svår infektion efter läkarkontakt.",
+   "answer_start": 302.04,
+   "answer_lang": "en",
+   "answer_text": "Increased risk of infection, reaction at the injection site and rare serious infections. Seek care with fever over thirty-eight point five, cough or painful skin redness, and pause with severe infection after contacting a doctor.",
+   "end": 317.61
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 319.11,
+   "orig_lang": "en",
+   "orig_text": "Does psoriasis affect the heart?",
+   "answer_start": 325.18,
+   "answer_lang": "sv",
+   "answer_text": "Påverkar psoriasis hjärtat?",
+   "end": 328.83
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 330.33,
+   "orig_lang": "sv",
+   "orig_text": "Ja, svår psoriasis ökar hjärt-kärlrisk. Vi följer blodtryck, lipider, blodsocker, vikt, rökning och alkohol och behandlar riskfaktorerna.",
+   "answer_start": 354.82,
+   "answer_lang": "en",
+   "answer_text": "Yes, severe psoriasis increases cardiovascular risk. We follow blood pressure, lipids, blood sugar, weight, smoking and alcohol and treat the risk factors.",
+   "end": 367.33
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 368.83,
+   "orig_lang": "en",
+   "orig_text": "Should I continue with ointments and light treatment?",
+   "answer_start": 375.79,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag fortsätta med salvor och ljusbehandling?",
+   "end": 379.92
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 381.42,
+   "orig_lang": "sv",
+   "orig_text": "Mjukgörande och kortison med D-vitaminanalog kan användas på kvarvarande fläckar. Ljusbehandling kombineras sällan med biologiskt läkemedel.",
+   "answer_start": 404.98,
+   "answer_lang": "en",
+   "answer_text": "Emollients and steroid with a vitamin D analogue can be used on remaining patches. Light treatment is rarely combined with a biological medicine.",
+   "end": 415.13
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 416.63,
+   "orig_lang": "en",
+   "orig_text": "When do we evaluate the effect?",
+   "answer_start": 422.67,
+   "answer_lang": "sv",
+   "answer_text": "När utvärderar vi effekten?",
+   "end": 426.21
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 427.71,
+   "orig_lang": "sv",
+   "orig_text": "Efter 16 veckor med PASI och DLQI. Målet är PASI under tre och DLQI noll till ett. Annars byter vi preparatklass.",
+   "answer_start": 451.22,
+   "answer_lang": "en",
+   "answer_text": "After sixteen weeks with PASI and DLQI. The goal is PASI below three and DLQI zero to one. Otherwise we change drug class.",
+   "end": 462.31
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 463.81,
+   "orig_lang": "en",
+   "orig_text": "I hope to be able to wear short sleeves without feeling ashamed this summer.",
+   "answer_start": 473.01,
+   "answer_lang": "sv",
+   "answer_text": "Jag hoppas kunna gå i kortärmat utan att skämmas i sommar.",
+   "end": 477.7
+  }
+ ],
+ "duration": 480.02
+}

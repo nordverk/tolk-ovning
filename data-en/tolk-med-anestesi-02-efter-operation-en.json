@@ -1,0 +1,316 @@
+{
+ "title": "麻醉科：术后疼痛与恢复 (Anestesi – postoperativ smärta och återhämtning)",
+ "lang": "en",
+ "priority": 101,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du är på uppvakningsavdelningen efter tarmoperationen. Hur ont har du på en skala från noll till tio?",
+   "en": "You are in the recovery ward after bowel surgery. How much pain do you have on a scale from zero to ten?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Sju av tio i såret, och jag mår illa. Det känns som att jag måste kräkas.",
+   "en": "Seven out of ten in the wound, and I feel sick. It feels as if I have to vomit."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag ger ondansetron mot illamåendet och morfin i små doser intravenöst. Epiduralkatetern i ryggen ska också lindra smärtan.",
+   "en": "I will give ondansetron for the nausea and morphine in small doses intravenously. The epidural catheter in your back should also relieve pain."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Benen känns tunga och domnade. Är det normalt med epiduralen?",
+   "en": "My legs feel heavy and numb. Is that normal with the epidural?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, bedövningen kan ge tyngdkänsla i benen några timmar. Vi kontrollerar blodtrycket var femtonde minut eftersom det kan sjunka.",
+   "en": "Yes, the anaesthetic can give a heavy feeling in the legs for a few hours. We check blood pressure every fifteen minutes because it can fall."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är så törstig och munnen är torr. Får jag dricka vatten?",
+   "en": "I am so thirsty and my mouth is dry. Can I drink water?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du får små klunkar vatten nu när du är vaken och kan svälja. Tarmarna behöver komma igång innan du äter fast föda.",
+   "en": "You may have small sips of water now that you are awake and can swallow. The bowels need to start working before you eat solid food."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har inte kissat sedan operationen. Blåsan känns full.",
+   "en": "I have not urinated since the operation. My bladder feels full."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Urinretention är vanligt efter narkos och morfin. Vi skannar blåsan; vid över fyrahundra milliliter sätter vi en tillfällig kateter.",
+   "en": "Urinary retention is common after anaesthesia and morphine. We scan the bladder; with over four hundred millilitres we insert a temporary catheter."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Dränaget på magen har röd vätska. Är det blod?",
+   "en": "The drain on my abdomen has red fluid. Is it blood?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Lite blodtillblandad vätska första dygnet är normalt. Vi mäter mängden varje timme och kontaktar kirurgen om den ökar snabbt.",
+   "en": "A little blood-stained fluid on the first day is normal. We measure the amount every hour and contact the surgeon if it increases quickly."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag gå upp ur sängen? Jag är rädd att såret ska spricka.",
+   "en": "When should I get out of bed? I am afraid the wound will burst."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tidig mobilisering minskar risken för blodpropp och lunginflammation. Sjukgymnasten hjälper dig att sitta och stå redan i kväll; såret håller med stygn och agraffer.",
+   "en": "Early mobilisation reduces the risk of blood clots and pneumonia. The physiotherapist helps you sit and stand this evening; the wound is held with stitches and staples."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag blodförtunnande sprutor också?",
+   "en": "Do I get blood-thinning injections too?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, fragmin en gång om dagen i magfettet som trombosprofylax, plus stödstrumpor tills du går ordentligt.",
+   "en": "Yes, Fragmin once a day in the abdominal fat as thrombosis prophylaxis, plus support stockings until you walk properly."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur länge stannar jag på uppvaket?",
+   "en": "How long do I stay in recovery?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "När smärtan är under fyra, illamåendet borta och blodtrycket stabilt flyttas du till vårdavdelningen, oftast efter två till fyra timmar.",
+   "en": "When pain is below four, nausea gone and blood pressure stable you move to the ward, usually after two to four hours."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Illamåendet är redan bättre och smärtan är nere på fyra.",
+   "en": "Thank you. The nausea is already better and pain is down to four."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du är på uppvakningsavdelningen efter tarmoperationen. Hur ont har du på en skala från noll till tio?",
+   "answer_start": 16.75,
+   "answer_lang": "en",
+   "answer_text": "You are in the recovery ward after bowel surgery. How much pain do you have on a scale from zero to ten?",
+   "end": 24.43
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 25.93,
+   "orig_lang": "en",
+   "orig_text": "Seven out of ten in the wound, and I feel sick. It feels as if I have to vomit.",
+   "answer_start": 38.46,
+   "answer_lang": "sv",
+   "answer_text": "Sju av tio i såret, och jag mår illa. Det känns som att jag måste kräkas.",
+   "end": 46.02
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 47.52,
+   "orig_lang": "sv",
+   "orig_text": "Jag ger ondansetron mot illamåendet och morfin i små doser intravenöst. Epiduralkatetern i ryggen ska också lindra smärtan.",
+   "answer_start": 67.85,
+   "answer_lang": "en",
+   "answer_text": "I will give ondansetron for the nausea and morphine in small doses intravenously. The epidural catheter in your back should also relieve pain.",
+   "end": 77.62
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 79.12,
+   "orig_lang": "en",
+   "orig_text": "My legs feel heavy and numb. Is that normal with the epidural?",
+   "answer_start": 89.68,
+   "answer_lang": "sv",
+   "answer_text": "Benen känns tunga och domnade. Är det normalt med epiduralen?",
+   "end": 96.57
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 98.07,
+   "orig_lang": "sv",
+   "orig_text": "Ja, bedövningen kan ge tyngdkänsla i benen några timmar. Vi kontrollerar blodtrycket var femtonde minut eftersom det kan sjunka.",
+   "answer_start": 118.49,
+   "answer_lang": "en",
+   "answer_text": "Yes, the anaesthetic can give a heavy feeling in the legs for a few hours. We check blood pressure every fifteen minutes because it can fall.",
+   "end": 128.11
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 129.61,
+   "orig_lang": "en",
+   "orig_text": "I am so thirsty and my mouth is dry. Can I drink water?",
+   "answer_start": 140.26,
+   "answer_lang": "sv",
+   "answer_text": "Jag är så törstig och munnen är torr. Får jag dricka vatten?",
+   "end": 146.16
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 147.66,
+   "orig_lang": "sv",
+   "orig_text": "Du får små klunkar vatten nu när du är vaken och kan svälja. Tarmarna behöver komma igång innan du äter fast föda.",
+   "answer_start": 165.16,
+   "answer_lang": "en",
+   "answer_text": "You may have small sips of water now that you are awake and can swallow. The bowels need to start working before you eat solid food.",
+   "end": 174.12
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 175.62,
+   "orig_lang": "en",
+   "orig_text": "I have not urinated since the operation. My bladder feels full.",
+   "answer_start": 186.51,
+   "answer_lang": "sv",
+   "answer_text": "Jag har inte kissat sedan operationen. Blåsan känns full.",
+   "end": 192.44
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 193.94,
+   "orig_lang": "sv",
+   "orig_text": "Urinretention är vanligt efter narkos och morfin. Vi skannar blåsan; vid över fyrahundra milliliter sätter vi en tillfällig kateter.",
+   "answer_start": 214.69,
+   "answer_lang": "en",
+   "answer_text": "Urinary retention is common after anaesthesia and morphine. We scan the bladder; with over four hundred millilitres we insert a temporary catheter.",
+   "end": 225.06
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 226.56,
+   "orig_lang": "en",
+   "orig_text": "The drain on my abdomen has red fluid. Is it blood?",
+   "answer_start": 236.18,
+   "answer_lang": "sv",
+   "answer_text": "Dränaget på magen har röd vätska. Är det blod?",
+   "end": 242.01
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 243.51,
+   "orig_lang": "sv",
+   "orig_text": "Lite blodtillblandad vätska första dygnet är normalt. Vi mäter mängden varje timme och kontaktar kirurgen om den ökar snabbt.",
+   "answer_start": 262.69,
+   "answer_lang": "en",
+   "answer_text": "A little blood-stained fluid on the first day is normal. We measure the amount every hour and contact the surgeon if it increases quickly.",
+   "end": 271.81
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 273.31,
+   "orig_lang": "en",
+   "orig_text": "When should I get out of bed? I am afraid the wound will burst.",
+   "answer_start": 283.87,
+   "answer_lang": "sv",
+   "answer_text": "När ska jag gå upp ur sängen? Jag är rädd att såret ska spricka.",
+   "end": 289.93
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 291.43,
+   "orig_lang": "sv",
+   "orig_text": "Tidig mobilisering minskar risken för blodpropp och lunginflammation. Sjukgymnasten hjälper dig att sitta och stå redan i kväll; såret håller med stygn och agraffer.",
+   "answer_start": 313.84,
+   "answer_lang": "en",
+   "answer_text": "Early mobilisation reduces the risk of blood clots and pneumonia. The physiotherapist helps you sit and stand this evening; the wound is held with stitches and staples.",
+   "end": 325.48
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 326.98,
+   "orig_lang": "en",
+   "orig_text": "Do I get blood-thinning injections too?",
+   "answer_start": 333.46,
+   "answer_lang": "sv",
+   "answer_text": "Får jag blodförtunnande sprutor också?",
+   "end": 337.13
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 338.63,
+   "orig_lang": "sv",
+   "orig_text": "Ja, fragmin en gång om dagen i magfettet som trombosprofylax, plus stödstrumpor tills du går ordentligt.",
+   "answer_start": 354.47,
+   "answer_lang": "en",
+   "answer_text": "Yes, Fragmin once a day in the abdominal fat as thrombosis prophylaxis, plus support stockings until you walk properly.",
+   "end": 362.92
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 364.42,
+   "orig_lang": "en",
+   "orig_text": "How long do I stay in recovery?",
+   "answer_start": 370.46,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge stannar jag på uppvaket?",
+   "end": 374.0
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 375.5,
+   "orig_lang": "sv",
+   "orig_text": "När smärtan är under fyra, illamåendet borta och blodtrycket stabilt flyttas du till vårdavdelningen, oftast efter två till fyra timmar.",
+   "answer_start": 393.63,
+   "answer_lang": "en",
+   "answer_text": "When pain is below four, nausea gone and blood pressure stable you move to the ward, usually after two to four hours.",
+   "end": 401.64
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 403.14,
+   "orig_lang": "en",
+   "orig_text": "Thank you. The nausea is already better and pain is down to four.",
+   "answer_start": 414.03,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Illamåendet är redan bättre och smärtan är nere på fyra.",
+   "end": 420.42
+  }
+ ],
+ "duration": 422.73
+}

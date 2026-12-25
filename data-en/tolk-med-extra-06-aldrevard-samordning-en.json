@@ -1,0 +1,333 @@
+{
+ "title": "老年医疗衔接：出院、居家护理与协调计划 (Äldrevård – samordnad vårdplanering efter sjukhusvistelse)",
+ "lang": "en",
+ "priority": 118,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, vi har samordnad vårdplanering inför din utskrivning efter höftoperationen. Med är biståndshandläggare från kommunen, fysioterapeut och din dotter via telefon.",
+   "en": "Hello, we have coordinated care planning before your discharge after hip surgery. Present are the municipal care assessor, physiotherapist and your daughter by telephone."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vill hem till min lägenhet, men jag är rädd att ramla igen. Jag bor ensam och har trappor utan hiss.",
+   "en": "I want to go home to my flat, but I am afraid of falling again. I live alone and have stairs without a lift."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Målet är att du ska kunna bo hemma tryggt. Fysioterapeuten bedömer gångförmågan, och kommunen kan bevilja hemtjänst för dusch, mat och städning under en period.",
+   "en": "The goal is that you can live at home safely. The physiotherapist assesses walking ability, and the municipality can grant home care for shower, food and cleaning for a period."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag behöver hjälp med medicinerna också. Det är många tabletter och jag ser dåligt.",
+   "en": "I need help with medicines too. There are many tablets and I see poorly."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Distriktssköterskan i hemsjukvården kan dela dosett eller ordna dosdispenserade läkemedel från apoteket. Vi skickar en uppdaterad läkemedelslista till vårdcentralen och apoteket.",
+   "en": "The district nurse in home healthcare can fill a dosette or arrange dose-dispensed medicines from the pharmacy. We send an updated medication list to the health centre and pharmacy."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer med rehabiliteringen efter utskrivningen? Ska hon träna hemma?",
+   "en": "What happens with rehabilitation after discharge? Will she train at home?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, fysioterapeuten ger ett träningsprogram och hemrehabiliteringen följer upp. Hon får rollator och förhöjd toalettstol som hjälpmedel innan hon åker hem.",
+   "en": "Yes, the physiotherapist gives a training programme and home rehabilitation follows up. She gets a rollator and raised toilet seat as aids before she goes home."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag få trygghetslarm om jag ramlar på natten och inte når telefonen?",
+   "en": "Can I get a safety alarm if I fall at night and cannot reach the telephone?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, kommunen kan installera trygghetslarm som du bär på armen. Larmet går till personal dygnet runt, och de har nyckel för att komma in.",
+   "en": "Yes, the municipality can install a safety alarm you wear on your arm. The alarm goes to staff around the clock, and they have a key to get in."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vem ansvarar för vad: sjukhuset, vårdcentralen eller kommunen? Det känns rörigt.",
+   "en": "Who is responsible for what: the hospital, health centre or municipality? It feels messy."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Sjukhuset ansvarar för operationen och utskrivningsinformationen, vårdcentralen för den fortsatta medicinska uppföljningen och kommunen för hemtjänst och hemsjukvård. Vi dokumenterar allt i en samordnad individuell plan, SIP.",
+   "en": "The hospital is responsible for surgery and discharge information, the health centre for continued medical follow-up and the municipality for home care and home healthcare. We document everything in a coordinated individual plan, SIP."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska stygnen tas och såret kontrolleras?",
+   "en": "When should stitches be removed and the wound checked?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Distriktssköterskan kontrollerar såret hemma efter en vecka och tar agrafferna enligt operationsberättelsen. Vid feber, rodnad eller ökad smärta kontaktar du vårdcentralen eller 1177.",
+   "en": "The district nurse checks the wound at home after a week and removes the staples according to the operation report. With fever, redness or increased pain you contact the health centre or eleven seventy-seven."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om mamma inte klarar sig hemma trots hjälp, finns det korttidsboende?",
+   "en": "If Mum cannot manage at home despite help, is there short-term accommodation?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, kommunen kan bevilja korttidsvistelse för återhämtning och bedömning. Det prövas utifrån behovet, och målet kan fortfarande vara att återvända hem.",
+   "en": "Yes, the municipality can grant short-term stay for recovery and assessment. It is assessed based on need, and the goal can still be to return home."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vill gärna ha en fast kontaktperson så jag slipper ringa runt.",
+   "en": "I would like a fixed contact person so I do not have to ring around."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du får en fast vårdkontakt på vårdcentralen och en kontaktperson i hemtjänsten. Namn och telefonnummer skrivs i planen som du och din dotter får kopia av.",
+   "en": "You get a fixed care contact at the health centre and a contact person in home care. Names and telephone numbers are written in the plan, of which you and your daughter get a copy."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det låter tryggt. När kan jag åka hem, och vem möter mig där?",
+   "en": "That sounds reassuring. When can I go home, and who meets me there?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om blodvärdena är stabila åker du hem i morgon efter lunch. Hemtjänsten möter upp, sätter in mat i kylen och kontrollerar att hjälpmedlen är på plats.",
+   "en": "If blood values are stable you go home tomorrow after lunch. Home care meets you, puts food in the fridge and checks aids are in place."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, vi har samordnad vårdplanering inför din utskrivning efter höftoperationen. Med är biståndshandläggare från kommunen, fysioterapeut och din dotter via telefon.",
+   "answer_start": 23.73,
+   "answer_lang": "en",
+   "answer_text": "Hello, we have coordinated care planning before your discharge after hip surgery. Present are the municipal care assessor, physiotherapist and your daughter by telephone.",
+   "end": 35.1
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 36.6,
+   "orig_lang": "en",
+   "orig_text": "I want to go home to my flat, but I am afraid of falling again. I live alone and have stairs without a lift.",
+   "answer_start": 51.7,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill hem till min lägenhet, men jag är rädd att ramla igen. Jag bor ensam och har trappor utan hiss.",
+   "end": 60.28
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 61.78,
+   "orig_lang": "sv",
+   "orig_text": "Målet är att du ska kunna bo hemma tryggt. Fysioterapeuten bedömer gångförmågan, och kommunen kan bevilja hemtjänst för dusch, mat och städning under en period.",
+   "answer_start": 84.66,
+   "answer_lang": "en",
+   "answer_text": "The goal is that you can live at home safely. The physiotherapist assesses walking ability, and the municipality can grant home care for shower, food and cleaning for a period.",
+   "end": 96.76
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 98.26,
+   "orig_lang": "en",
+   "orig_text": "I need help with medicines too. There are many tablets and I see poorly.",
+   "answer_start": 109.62,
+   "answer_lang": "sv",
+   "answer_text": "Jag behöver hjälp med medicinerna också. Det är många tabletter och jag ser dåligt.",
+   "end": 116.97
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 118.47,
+   "orig_lang": "sv",
+   "orig_text": "Distriktssköterskan i hemsjukvården kan dela dosett eller ordna dosdispenserade läkemedel från apoteket. Vi skickar en uppdaterad läkemedelslista till vårdcentralen och apoteket.",
+   "answer_start": 144.12,
+   "answer_lang": "en",
+   "answer_text": "The district nurse in home healthcare can fill a dosette or arrange dose-dispensed medicines from the pharmacy. We send an updated medication list to the health centre and pharmacy.",
+   "end": 155.5
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 157.0,
+   "orig_lang": "en",
+   "orig_text": "What happens with rehabilitation after discharge? Will she train at home?",
+   "answer_start": 168.73,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer med rehabiliteringen efter utskrivningen? Ska hon träna hemma?",
+   "end": 175.71
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 177.21,
+   "orig_lang": "sv",
+   "orig_text": "Ja, fysioterapeuten ger ett träningsprogram och hemrehabiliteringen följer upp. Hon får rollator och förhöjd toalettstol som hjälpmedel innan hon åker hem.",
+   "answer_start": 199.7,
+   "answer_lang": "en",
+   "answer_text": "Yes, the physiotherapist gives a training programme and home rehabilitation follows up. She gets a rollator and raised toilet seat as aids before she goes home.",
+   "end": 210.74
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 212.24,
+   "orig_lang": "en",
+   "orig_text": "Can I get a safety alarm if I fall at night and cannot reach the telephone?",
+   "answer_start": 221.58,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag få trygghetslarm om jag ramlar på natten och inte når telefonen?",
+   "end": 226.74
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 228.24,
+   "orig_lang": "sv",
+   "orig_text": "Ja, kommunen kan installera trygghetslarm som du bär på armen. Larmet går till personal dygnet runt, och de har nyckel för att komma in.",
+   "answer_start": 248.29,
+   "answer_lang": "en",
+   "answer_text": "Yes, the municipality can install a safety alarm you wear on your arm. The alarm goes to staff around the clock, and they have a key to get in.",
+   "end": 258.35
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 259.85,
+   "orig_lang": "en",
+   "orig_text": "Who is responsible for what: the hospital, health centre or municipality? It feels messy.",
+   "answer_start": 274.01,
+   "answer_lang": "sv",
+   "answer_text": "Vem ansvarar för vad: sjukhuset, vårdcentralen eller kommunen? Det känns rörigt.",
+   "end": 282.69
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 284.19,
+   "orig_lang": "sv",
+   "orig_text": "Sjukhuset ansvarar för operationen och utskrivningsinformationen, vårdcentralen för den fortsatta medicinska uppföljningen och kommunen för hemtjänst och hemsjukvård. Vi dokumenterar allt i en samordnad individuell plan, SIP.",
+   "answer_start": 315.18,
+   "answer_lang": "en",
+   "answer_text": "The hospital is responsible for surgery and discharge information, the health centre for continued medical follow-up and the municipality for home care and home healthcare. We document everything in a coordinated individual plan, SIP.",
+   "end": 330.92
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 332.42,
+   "orig_lang": "en",
+   "orig_text": "When should stitches be removed and the wound checked?",
+   "answer_start": 339.42,
+   "answer_lang": "sv",
+   "answer_text": "När ska stygnen tas och såret kontrolleras?",
+   "end": 343.86
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 345.36,
+   "orig_lang": "sv",
+   "orig_text": "Distriktssköterskan kontrollerar såret hemma efter en vecka och tar agrafferna enligt operationsberättelsen. Vid feber, rodnad eller ökad smärta kontaktar du vårdcentralen eller 1177.",
+   "answer_start": 371.68,
+   "answer_lang": "en",
+   "answer_text": "The district nurse checks the wound at home after a week and removes the staples according to the operation report. With fever, redness or increased pain you contact the health centre or eleven seventy-seven.",
+   "end": 385.05
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 386.55,
+   "orig_lang": "en",
+   "orig_text": "If Mum cannot manage at home despite help, is there short-term accommodation?",
+   "answer_start": 396.64,
+   "answer_lang": "sv",
+   "answer_text": "Om mamma inte klarar sig hemma trots hjälp, finns det korttidsboende?",
+   "end": 402.41
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 403.91,
+   "orig_lang": "sv",
+   "orig_text": "Ja, kommunen kan bevilja korttidsvistelse för återhämtning och bedömning. Det prövas utifrån behovet, och målet kan fortfarande vara att återvända hem.",
+   "answer_start": 426.51,
+   "answer_lang": "en",
+   "answer_text": "Yes, the municipality can grant short-term stay for recovery and assessment. It is assessed based on need, and the goal can still be to return home.",
+   "end": 437.17
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 438.67,
+   "orig_lang": "en",
+   "orig_text": "I would like a fixed contact person so I do not have to ring around.",
+   "answer_start": 447.87,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill gärna ha en fast kontaktperson så jag slipper ringa runt.",
+   "end": 452.67
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 454.17,
+   "orig_lang": "sv",
+   "orig_text": "Du får en fast vårdkontakt på vårdcentralen och en kontaktperson i hemtjänsten. Namn och telefonnummer skrivs i planen som du och din dotter får kopia av.",
+   "answer_start": 476.09,
+   "answer_lang": "en",
+   "answer_text": "You get a fixed care contact at the health centre and a contact person in home care. Names and telephone numbers are written in the plan, of which you and your daughter get a copy.",
+   "end": 487.2
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 488.7,
+   "orig_lang": "en",
+   "orig_text": "That sounds reassuring. When can I go home, and who meets me there?",
+   "answer_start": 499.45,
+   "answer_lang": "sv",
+   "answer_text": "Det låter tryggt. När kan jag åka hem, och vem möter mig där?",
+   "end": 505.43
+  },
+  {
+   "turn": 19,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 506.93,
+   "orig_lang": "sv",
+   "orig_text": "Om blodvärdena är stabila åker du hem i morgon efter lunch. Hemtjänsten möter upp, sätter in mat i kylen och kontrollerar att hjälpmedlen är på plats.",
+   "answer_start": 528.52,
+   "answer_lang": "en",
+   "answer_text": "If blood values are stable you go home tomorrow after lunch. Home care meets you, puts food in the fridge and checks aids are in place.",
+   "end": 537.95
+  }
+ ],
+ "duration": 540.33
+}

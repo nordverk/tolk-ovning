@@ -1,0 +1,316 @@
+{
+ "title": "妇科：子宫内膜异位症 (Gynekologi – endometrios)",
+ "lang": "en",
+ "priority": 80,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du har haft svår mensvärk i många år. Beskriv smärtan på en skala från noll till tio.",
+   "en": "You have had severe period pain for many years. Describe the pain on a scale from zero to ten."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Första två dagarna är det åtta av tio. Jag kräks ibland och måste stanna hemma från jobbet två dagar varje månad.",
+   "en": "For the first two days it is eight out of ten. I sometimes vomit and have to stay home from work two days every month."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du ont vid samlag, vid tarmtömning eller när du kissar under mensen?",
+   "en": "Do you have pain during intercourse, bowel movements or when you urinate during your period?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, djup smärta vid samlag och det gör ont att bajsa under mensen. Vi har försökt bli gravida i arton månader.",
+   "en": "Yes, deep pain during intercourse and it hurts to poo during my period. We have been trying to become pregnant for eighteen months."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ultraljudet visar en cysta på fyra centimeter på vänster äggstock med gammalt blod, ett endometriom. Det talar starkt för endometrios.",
+   "en": "The ultrasound shows a cyst of four centimetres on the left ovary with old blood, an endometrioma. That strongly suggests endometriosis."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad är endometrios egentligen, och varför har ingen upptäckt det tidigare?",
+   "en": "What is endometriosis really, and why has no one discovered it earlier?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vävnad som liknar livmoderslemhinnan växer utanför livmodern och blöder vid mens, vilket ger inflammation och sammanväxningar. Diagnosen tar i genomsnitt sju år.",
+   "en": "Tissue similar to the lining of the uterus grows outside the uterus and bleeds during periods, causing inflammation and adhesions. Diagnosis takes on average seven years."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Måste jag göra titthålsoperation för att få diagnos och behandling?",
+   "en": "Do I need keyhole surgery for diagnosis and treatment?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Inte alltid. Vi kan börja med hormonbehandling, men eftersom du vill bli gravid och har en cysta på fyra centimeter bör en specialist bedöma operation.",
+   "en": "Not always. We can start with hormone treatment, but since you want to become pregnant and have a cyst of four centimetres, a specialist should assess surgery."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka hormoner hjälper mot smärtan om jag inte försöker bli gravid just nu?",
+   "en": "Which hormones help the pain if I am not trying to become pregnant right now?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kontinuerliga p-piller utan uppehåll eller dienogest två milligram dagligen gör de flesta blödningsfria och minskar smärtan efter tre månader.",
+   "en": "Continuous contraceptive pills without a break, or dienogest, two milligrams daily, make most people free of bleeding and reduce pain after three months."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tar redan ibuprofen sexhundra milligram tre gånger dagligen, men magen värker.",
+   "en": "I already take ibuprofen, six hundred milligrams three times daily, but my stomach aches."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kombinera med paracetamol ett gram fyra gånger dagligen och ta ibuprofen med mat. Om magen fortsätter värka lägger vi till magskydd.",
+   "en": "Combine it with paracetamol, one gram four times daily, and take ibuprofen with food. If your stomach continues to ache we add stomach protection."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan operationen skada äggstocken och minska mina chanser att bli gravid?",
+   "en": "Can surgery damage the ovary and reduce my chances of becoming pregnant?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, borttagning av endometriom kan sänka äggreserven. Därför mäter vi AMH och diskuterar om äggfrysning eller IVF bör komma före operation.",
+   "en": "Yes, removal of an endometrioma can lower the egg reserve. Therefore we measure AMH and discuss whether egg freezing or IVF should come before surgery."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min partner har lämnat spermaprov, det var normalt. Hur snabbt kan vi få remiss till fertilitetskliniken?",
+   "en": "My partner has given a sperm sample; it was normal. How quickly can we get a referral to the fertility clinic?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag skickar remiss i dag, väntetiden är ungefär tre månader. Samtidigt bokar jag uppföljning här om sex veckor för smärtplanen.",
+   "en": "I will send the referral today; the waiting time is about three months. At the same time I will book follow-up here in six weeks for the pain plan."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det känns skönt att bli tagen på allvar äntligen. Jag vill ha planen skriftligt på svenska och kinesiska.",
+   "en": "It feels good to finally be taken seriously. I want the plan in writing in Swedish and Chinese."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har haft svår mensvärk i många år. Beskriv smärtan på en skala från noll till tio.",
+   "answer_start": 15.21,
+   "answer_lang": "en",
+   "answer_text": "You have had severe period pain for many years. Describe the pain on a scale from zero to ten.",
+   "end": 22.53
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 24.03,
+   "orig_lang": "en",
+   "orig_text": "For the first two days it is eight out of ten. I sometimes vomit and have to stay home from work two days every month.",
+   "answer_start": 39.97,
+   "answer_lang": "sv",
+   "answer_text": "Första två dagarna är det åtta av tio. Jag kräks ibland och måste stanna hemma från jobbet två dagar varje månad.",
+   "end": 49.48
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 50.98,
+   "orig_lang": "sv",
+   "orig_text": "Har du ont vid samlag, vid tarmtömning eller när du kissar under mensen?",
+   "answer_start": 61.99,
+   "answer_lang": "en",
+   "answer_text": "Do you have pain during intercourse, bowel movements or when you urinate during your period?",
+   "end": 68.2
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 69.7,
+   "orig_lang": "en",
+   "orig_text": "Yes, deep pain during intercourse and it hurts to poo during my period. We have been trying to become pregnant for eighteen months.",
+   "answer_start": 86.39,
+   "answer_lang": "sv",
+   "answer_text": "Ja, djup smärta vid samlag och det gör ont att bajsa under mensen. Vi har försökt bli gravida i arton månader.",
+   "end": 96.28
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 97.78,
+   "orig_lang": "sv",
+   "orig_text": "Ultraljudet visar en cysta på fyra centimeter på vänster äggstock med gammalt blod, ett endometriom. Det talar starkt för endometrios.",
+   "answer_start": 119.04,
+   "answer_lang": "en",
+   "answer_text": "The ultrasound shows a cyst of four centimetres on the left ovary with old blood, an endometrioma. That strongly suggests endometriosis.",
+   "end": 129.44
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 130.94,
+   "orig_lang": "en",
+   "orig_text": "What is endometriosis really, and why has no one discovered it earlier?",
+   "answer_start": 140.94,
+   "answer_lang": "sv",
+   "answer_text": "Vad är endometrios egentligen, och varför har ingen upptäckt det tidigare?",
+   "end": 146.61
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 148.11,
+   "orig_lang": "sv",
+   "orig_text": "Vävnad som liknar livmoderslemhinnan växer utanför livmodern och blöder vid mens, vilket ger inflammation och sammanväxningar. Diagnosen tar i genomsnitt sju år.",
+   "answer_start": 172.13,
+   "answer_lang": "en",
+   "answer_text": "Tissue similar to the lining of the uterus grows outside the uterus and bleeds during periods, causing inflammation and adhesions. Diagnosis takes on average seven years.",
+   "end": 184.39
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 185.89,
+   "orig_lang": "en",
+   "orig_text": "Do I need keyhole surgery for diagnosis and treatment?",
+   "answer_start": 194.16,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag göra titthålsoperation för att få diagnos och behandling?",
+   "end": 199.16
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 200.66,
+   "orig_lang": "sv",
+   "orig_text": "Inte alltid. Vi kan börja med hormonbehandling, men eftersom du vill bli gravid och har en cysta på fyra centimeter bör en specialist bedöma operation.",
+   "answer_start": 221.54,
+   "answer_lang": "en",
+   "answer_text": "Not always. We can start with hormone treatment, but since you want to become pregnant and have a cyst of four centimetres, a specialist should assess surgery.",
+   "end": 232.22
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 233.72,
+   "orig_lang": "en",
+   "orig_text": "Which hormones help the pain if I am not trying to become pregnant right now?",
+   "answer_start": 243.2,
+   "answer_lang": "sv",
+   "answer_text": "Vilka hormoner hjälper mot smärtan om jag inte försöker bli gravid just nu?",
+   "end": 248.57
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 250.07,
+   "orig_lang": "sv",
+   "orig_text": "Kontinuerliga p-piller utan uppehåll eller dienogest två milligram dagligen gör de flesta blödningsfria och minskar smärtan efter tre månader.",
+   "answer_start": 268.14,
+   "answer_lang": "en",
+   "answer_text": "Continuous contraceptive pills without a break, or dienogest, two milligrams daily, make most people free of bleeding and reduce pain after three months.",
+   "end": 278.56
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 280.06,
+   "orig_lang": "en",
+   "orig_text": "I already take ibuprofen, six hundred milligrams three times daily, but my stomach aches.",
+   "answer_start": 292.73,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar redan ibuprofen sexhundra milligram tre gånger dagligen, men magen värker.",
+   "end": 299.58
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 301.08,
+   "orig_lang": "sv",
+   "orig_text": "Kombinera med paracetamol ett gram fyra gånger dagligen och ta ibuprofen med mat. Om magen fortsätter värka lägger vi till magskydd.",
+   "answer_start": 321.25,
+   "answer_lang": "en",
+   "answer_text": "Combine it with paracetamol, one gram four times daily, and take ibuprofen with food. If your stomach continues to ache we add stomach protection.",
+   "end": 332.17
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 333.67,
+   "orig_lang": "en",
+   "orig_text": "Can surgery damage the ovary and reduce my chances of becoming pregnant?",
+   "answer_start": 343.48,
+   "answer_lang": "sv",
+   "answer_text": "Kan operationen skada äggstocken och minska mina chanser att bli gravid?",
+   "end": 349.15
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 350.65,
+   "orig_lang": "sv",
+   "orig_text": "Ja, borttagning av endometriom kan sänka äggreserven. Därför mäter vi AMH och diskuterar om äggfrysning eller IVF bör komma före operation.",
+   "answer_start": 373.87,
+   "answer_lang": "en",
+   "answer_text": "Yes, removal of an endometrioma can lower the egg reserve. Therefore we measure AMH and discuss whether egg freezing or IVF should come before surgery.",
+   "end": 385.01
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 386.51,
+   "orig_lang": "en",
+   "orig_text": "My partner has given a sperm sample; it was normal. How quickly can we get a referral to the fertility clinic?",
+   "answer_start": 401.75,
+   "answer_lang": "sv",
+   "answer_text": "Min partner har lämnat spermaprov, det var normalt. Hur snabbt kan vi få remiss till fertilitetskliniken?",
+   "end": 411.01
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 412.51,
+   "orig_lang": "sv",
+   "orig_text": "Jag skickar remiss i dag, väntetiden är ungefär tre månader. Samtidigt bokar jag uppföljning här om sex veckor för smärtplanen.",
+   "answer_start": 432.1,
+   "answer_lang": "en",
+   "answer_text": "I will send the referral today; the waiting time is about three months. At the same time I will book follow-up here in six weeks for the pain plan.",
+   "end": 442.2
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 443.7,
+   "orig_lang": "en",
+   "orig_text": "It feels good to finally be taken seriously. I want the plan in writing in Swedish and Chinese.",
+   "answer_start": 457.86,
+   "answer_lang": "sv",
+   "answer_text": "Det känns skönt att bli tagen på allvar äntligen. Jag vill ha planen skriftligt på svenska och kinesiska.",
+   "end": 466.39
+  }
+ ],
+ "duration": 468.7
+}

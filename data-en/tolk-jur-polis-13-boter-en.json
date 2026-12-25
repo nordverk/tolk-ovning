@@ -1,0 +1,282 @@
+{
+ "title": "罚款 Böter",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till polisen. I dag ska vi gå igenom dagsböter efter en fortkörning och ordningsbot. Tolken tolkar allt som sägs och har tystnadsplikt. Har du några frågor innan vi börjar?",
+   "en": "Welcome to the police. Today we'll deal with day-fines and fixed penalties after speeding. The interpreter will translate everything said and is bound by confidentiality. Do you have any questions before we start?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag körde åttioåtta kilometer i timmen där gränsen var sjuttio. Polisen sa att boten kan bli flera tusen kronor.",
+   "en": "I drove at eighty-eight kilometres an hour in a seventy limit. Police said the fine could be several thousand kronor."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kan du berätta mer detaljerat: när hände det, var befann du dig, och vilka andra personer var inblandade? Det är viktigt att skilja på vad du själv såg och vad andra har berättat.",
+   "en": "Can you tell me in more detail: when did it happen, where were you at the time, and who else was involved? It's important to distinguish what you saw yourself from what others told you."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det var den tjugoförsta maj, ungefär klockan tjugo. Jag minns det tydligt eftersom jag ringde min syster direkt efteråt. Hon kan bekräfta tidpunkten.",
+   "en": "It was on 21 May at about eight in the evening. I remember clearly because I called my sister immediately afterwards. She can confirm the time."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Den rättsliga grunden finns främst i BrB, RB. Det betyder att vi måste pröva omständigheterna noggrant och att beslutet ska motiveras skriftligt.",
+   "en": "The legal basis is mainly in BrB and RB. This means we must examine the circumstances carefully, and the decision must state reasons in writing."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är orolig för konsekvenserna. Kan det här påverka mitt arbete, min bostad eller mitt uppehållstillstånd? Jag har aldrig varit i en sådan här situation förut.",
+   "en": "I'm worried about the consequences. Will this affect my work, housing or residence permit? I've never been in this situation before."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag förstår oron. Nästa steg är att polisen går igenom underlaget, hör berörda personer och därefter fattar beslut eller lämnar ärendet vidare. Du kommer att få besked skriftligt.",
+   "en": "I understand your concern. The next step is that the police review the material, hear those concerned, then make a decision or refer the case on. You'll receive written notification."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad kostar det för mig? Jag har hört belopp som trettiofem tusen kronor, men jag vet inte om det gäller mig eller motparten.",
+   "en": "How much do I have to pay? I've heard an amount of 35,000 kronor mentioned, but don't know if it concerns me or the other party."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kostnaden beror på ärendets utgång och på reglerna om avgifter och ersättning. I vissa fall kan rättshjälp, försäkring eller staten stå för kostnaden. Vi kontrollerar det innan något krav skickas till dig.",
+   "en": "Costs depend on the outcome of the case and the rules on fees and compensation. In some cases legal aid, insurance or the state can cover costs. We'll check before sending you any payment request."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har tagit med inkomstuppgifter och botföreläggandet. Räcker det, eller behöver ni original och översättningar också?",
+   "en": "I've brought income information and the fine order. Are these enough, or do you also need originals and translations?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är bra underlag. Lämna kopior i dag och behåll originalen tills vi ber om dem. Handlingar på andra språk ska som regel översättas, och översättningen ska vara korrekt och fullständig.",
+   "en": "These documents are good. Hand in copies today and keep originals until we ask for them. Documents in other languages usually need translation, and translations must be accurate and complete."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det här påverkar hela familjen. Barnen märker att jag är stressad, och jag har svårt att koncentrera mig på jobbet.",
+   "en": "This has affected the whole family. The children notice I'm under great stress, and I find it hard to concentrate at work."
+  },
+  {
+   "speaker": "soc",
+   "sv": "När det gäller utgången: dagsböter bestäms efter brottets allvar och din ekonomiska förmåga, och kan betalas i delbetalningar efter ansökan. Inget är avgjort i förväg, och bedömningen bygger på bevisningen och de uppgifter som kommer fram.",
+   "en": "Regarding the outcome: day-fines are set according to offence seriousness and your financial capacity, and can be paid in instalments on application. Nothing is decided in advance; assessment is based on the evidence and information presented."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag inte är nöjd med beslutet, kan jag överklaga då? Hur gör jag och hur lång tid har jag på mig?",
+   "en": "If I'm dissatisfied with the decision, can I appeal? How do I do that, and how long do I have?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "I de flesta fall kan beslutet överklagas inom tre veckor från den dag du fick del av det. Överklagandet ska vara skriftligt, ange vilket beslut det gäller och varför du anser att det är fel. Anvisningar följer med beslutet.",
+   "en": "In most cases you can appeal within three weeks of receiving the decision. The appeal must be in writing, stating which decision it concerns and why you think it's wrong. Instructions are enclosed with the decision."
+  },
+  {
+   "speaker": "client",
+   "sv": "Då sammanfattar jag: jag lämnar inkomstuppgifter och botföreläggandet i dag, väntar på skriftligt besked och kontaktar er om något ändras. Stämmer det?",
+   "en": "So to summarise: today I submit income information and the fine order, wait for written notification, and contact you if anything changes. Is that right?"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till polisen. I dag ska vi gå igenom dagsböter efter en fortkörning och ordningsbot. Tolken tolkar allt som sägs och har tystnadsplikt. Har du några frågor innan vi börjar?",
+   "answer_start": 29.48,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the police. Today we'll deal with day-fines and fixed penalties after speeding. The interpreter will translate everything said and is bound by confidentiality. Do you have any questions before we start?",
+   "end": 44.72
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 46.22,
+   "orig_lang": "en",
+   "orig_text": "I drove at eighty-eight kilometres an hour in a seventy limit. Police said the fine could be several thousand kronor.",
+   "answer_start": 61.32,
+   "answer_lang": "sv",
+   "answer_text": "Jag körde åttioåtta kilometer i timmen där gränsen var sjuttio. Polisen sa att boten kan bli flera tusen kronor.",
+   "end": 70.56
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 72.06,
+   "orig_lang": "sv",
+   "orig_text": "Kan du berätta mer detaljerat: när hände det, var befann du dig, och vilka andra personer var inblandade? Det är viktigt att skilja på vad du själv såg och vad andra har berättat.",
+   "answer_start": 95.2,
+   "answer_lang": "en",
+   "answer_text": "Can you tell me in more detail: when did it happen, where were you at the time, and who else was involved? It's important to distinguish what you saw yourself from what others told you.",
+   "end": 106.82
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 108.32,
+   "orig_lang": "en",
+   "orig_text": "It was on 21 May at about eight in the evening. I remember clearly because I called my sister immediately afterwards. She can confirm the time.",
+   "answer_start": 129.22,
+   "answer_lang": "sv",
+   "answer_text": "Det var den tjugoförsta maj, ungefär klockan tjugo. Jag minns det tydligt eftersom jag ringde min syster direkt efteråt. Hon kan bekräfta tidpunkten.",
+   "end": 141.8
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 143.3,
+   "orig_lang": "sv",
+   "orig_text": "Den rättsliga grunden finns främst i BrB, RB. Det betyder att vi måste pröva omständigheterna noggrant och att beslutet ska motiveras skriftligt.",
+   "answer_start": 165.03,
+   "answer_lang": "en",
+   "answer_text": "The legal basis is mainly in BrB and RB. This means we must examine the circumstances carefully, and the decision must state reasons in writing.",
+   "end": 176.12
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 177.62,
+   "orig_lang": "en",
+   "orig_text": "I'm worried about the consequences. Will this affect my work, housing or residence permit? I've never been in this situation before.",
+   "answer_start": 196.74,
+   "answer_lang": "sv",
+   "answer_text": "Jag är orolig för konsekvenserna. Kan det här påverka mitt arbete, min bostad eller mitt uppehållstillstånd? Jag har aldrig varit i en sådan här situation förut.",
+   "end": 210.48
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 211.98,
+   "orig_lang": "sv",
+   "orig_text": "Jag förstår oron. Nästa steg är att polisen går igenom underlaget, hör berörda personer och därefter fattar beslut eller lämnar ärendet vidare. Du kommer att få besked skriftligt.",
+   "answer_start": 239.28,
+   "answer_lang": "en",
+   "answer_text": "I understand your concern. The next step is that the police review the material, hear those concerned, then make a decision or refer the case on. You'll receive written notification.",
+   "end": 252.14
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 253.64,
+   "orig_lang": "en",
+   "orig_text": "How much do I have to pay? I've heard an amount of 35,000 kronor mentioned, but don't know if it concerns me or the other party.",
+   "answer_start": 271.5,
+   "answer_lang": "sv",
+   "answer_text": "Vad kostar det för mig? Jag har hört belopp som trettiofem tusen kronor, men jag vet inte om det gäller mig eller motparten.",
+   "end": 280.64
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 282.14,
+   "orig_lang": "sv",
+   "orig_text": "Kostnaden beror på ärendets utgång och på reglerna om avgifter och ersättning. I vissa fall kan rättshjälp, försäkring eller staten stå för kostnaden. Vi kontrollerar det innan något krav skickas till dig.",
+   "answer_start": 311.42,
+   "answer_lang": "en",
+   "answer_text": "Costs depend on the outcome of the case and the rules on fees and compensation. In some cases legal aid, insurance or the state can cover costs. We'll check before sending you any payment request.",
+   "end": 325.99
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 327.49,
+   "orig_lang": "en",
+   "orig_text": "I've brought income information and the fine order. Are these enough, or do you also need originals and translations?",
+   "answer_start": 342.54,
+   "answer_lang": "sv",
+   "answer_text": "Jag har tagit med inkomstuppgifter och botföreläggandet. Räcker det, eller behöver ni original och översättningar också?",
+   "end": 352.72
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 354.22,
+   "orig_lang": "sv",
+   "orig_text": "Det är bra underlag. Lämna kopior i dag och behåll originalen tills vi ber om dem. Handlingar på andra språk ska som regel översättas, och översättningen ska vara korrekt och fullständig.",
+   "answer_start": 381.52,
+   "answer_lang": "en",
+   "answer_text": "These documents are good. Hand in copies today and keep originals until we ask for them. Documents in other languages usually need translation, and translations must be accurate and complete.",
+   "end": 395.36
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 396.86,
+   "orig_lang": "en",
+   "orig_text": "This has affected the whole family. The children notice I'm under great stress, and I find it hard to concentrate at work.",
+   "answer_start": 413.04,
+   "answer_lang": "sv",
+   "answer_text": "Det här påverkar hela familjen. Barnen märker att jag är stressad, och jag har svårt att koncentrera mig på jobbet.",
+   "end": 422.09
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 423.59,
+   "orig_lang": "sv",
+   "orig_text": "När det gäller utgången: dagsböter bestäms efter brottets allvar och din ekonomiska förmåga, och kan betalas i delbetalningar efter ansökan. Inget är avgjort i förväg, och bedömningen bygger på bevisningen och de uppgifter som kommer fram.",
+   "answer_start": 454.68,
+   "answer_lang": "en",
+   "answer_text": "Regarding the outcome: day-fines are set according to offence seriousness and your financial capacity, and can be paid in instalments on application. Nothing is decided in advance; assessment is based on the evidence and information presented.",
+   "end": 470.59
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 472.09,
+   "orig_lang": "en",
+   "orig_text": "If I'm dissatisfied with the decision, can I appeal? How do I do that, and how long do I have?",
+   "answer_start": 486.44,
+   "answer_lang": "sv",
+   "answer_text": "Om jag inte är nöjd med beslutet, kan jag överklaga då? Hur gör jag och hur lång tid har jag på mig?",
+   "end": 495.04
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 496.54,
+   "orig_lang": "sv",
+   "orig_text": "I de flesta fall kan beslutet överklagas inom tre veckor från den dag du fick del av det. Överklagandet ska vara skriftligt, ange vilket beslut det gäller och varför du anser att det är fel. Anvisningar följer med beslutet.",
+   "answer_start": 527.48,
+   "answer_lang": "en",
+   "answer_text": "In most cases you can appeal within three weeks of receiving the decision. The appeal must be in writing, stating which decision it concerns and why you think it's wrong. Instructions are enclosed with the decision.",
+   "end": 541.71
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 543.21,
+   "orig_lang": "en",
+   "orig_text": "So to summarise: today I submit income information and the fine order, wait for written notification, and contact you if anything changes. Is that right?",
+   "answer_start": 563.55,
+   "answer_lang": "sv",
+   "answer_text": "Då sammanfattar jag: jag lämnar inkomstuppgifter och botföreläggandet i dag, väntar på skriftligt besked och kontaktar er om något ändras. Stämmer det?",
+   "end": 575.6
+  }
+ ],
+ "duration": 577.84
+}

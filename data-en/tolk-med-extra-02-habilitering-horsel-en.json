@@ -1,0 +1,316 @@
+{
+ "title": "听力康复：听力下降、助听器与耳鸣 (Habilitering hörsel – hörselnedsättning, hörapparat och tinnitus)",
+ "lang": "en",
+ "priority": 114,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Välkommen till hörselhabiliteringen. Hörseltestet visar en måttlig hörselnedsättning på båda öronen, mest för ljusa toner som konsonanter.",
+   "en": "Welcome to hearing rehabilitation. The hearing test shows moderate hearing loss in both ears, mostly for high tones such as consonants."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det förklarar varför jag hör att folk pratar men inte förstår orden, särskilt i bullriga miljöer. Jag har också ett pipande ljud i öronen på kvällarna.",
+   "en": "That explains why I hear people talking but do not understand the words, especially in noisy environments. I also have a whistling sound in my ears in the evenings."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det pipande ljudet kallas tinnitus och är vanligt vid hörselnedsättning. Har du yrsel, ensidig hörselnedsättning eller plötsliga förändringar?",
+   "en": "That whistling sound is called tinnitus and is common with hearing loss. Do you have dizziness, one-sided hearing loss or sudden changes?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Nej, det har kommit långsamt under flera år. Jag arbetade länge i en bullrig verkstad utan hörselskydd.",
+   "en": "No, it has come slowly over several years. I worked for a long time in a noisy workshop without hearing protection."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Bullerskador kan bidra. Vi föreslår hörapparater på båda öronen; de förstärker tal och kan också göra tinnitus mindre påtaglig.",
+   "en": "Noise damage can contribute. We suggest hearing aids in both ears; they amplify speech and can also make tinnitus less noticeable."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kommer jag att höra normalt igen med hörapparat, och syns den mycket?",
+   "en": "Will I hear normally again with hearing aids, and are they very visible?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Den återställer inte normal hörsel, men gör tal tydligare. Modellen bakom örat är liten, och vi provar ut den efter ditt audiogram.",
+   "en": "They do not restore normal hearing, but make speech clearer. The behind-the-ear model is small, and we fit it according to your audiogram."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad kostar hörapparaten och batterierna? Jag har begränsad pension.",
+   "en": "What do the hearing aids and batteries cost? I have a limited pension."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "I regionen betalar du en utprovningsavgift, medan själva hjälpmedlet lånas ut. Laddningsbara modeller slipper batterikostnad, och vi går igenom avgiften innan du bestämmer dig.",
+   "en": "In the region you pay a fitting fee, while the aid itself is lent out. Rechargeable models avoid battery costs, and we go through the fee before you decide."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur lång tid tar det att vänja sig? Jag är rädd att ljuden blir för starka.",
+   "en": "How long does it take to get used to them? I am afraid sounds will be too strong."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hjärnan behöver några veckor. Börja några timmar hemma, öka gradvis och kom på återbesök om två veckor så justerar vi volym och program.",
+   "en": "The brain needs a few weeks. Start a few hours at home, increase gradually and come for follow-up in two weeks so we adjust volume and programmes."
+  },
+  {
+   "speaker": "patient",
+   "sv": "På jobbmöten och familjemiddagar missar jag mycket. Finns det andra hjälpmedel?",
+   "en": "At work meetings and family dinners I miss a lot. Are there other aids?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, en samtalsförstärkare eller mikrofon som kopplas till hörapparaterna kan hjälpa. Vi kan också ge råd om placering, belysning och att be andra tala en i taget.",
+   "en": "Yes, a conversation amplifier or microphone connected to the hearing aids can help. We can also advise on seating, lighting and asking others to speak one at a time."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min fru säger att tv:n är på högsta volym. Kan jag få ljudet direkt i hörapparaterna?",
+   "en": "My wife says the television is at maximum volume. Can I get the sound directly in the hearing aids?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, med en tv-adapter eller bluetooth kan ljudet strömmas direkt. Vi visar hur du byter program med knappen eller mobilappen.",
+   "en": "Yes, with a television adapter or Bluetooth the sound can be streamed directly. We show how to change programme with the button or mobile app."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad ska jag göra om tinnitusen blir värre och stör sömnen?",
+   "en": "What should I do if tinnitus gets worse and disturbs sleep?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Undvik total tystnad, använd lågt bakgrundsljud på natten och skydda öronen mot starkt buller. Om tinnitusen är ensidig eller pulserande ska du söka vård för ny bedömning.",
+   "en": "Avoid total silence, use low background sound at night and protect your ears against loud noise. If tinnitus is one-sided or pulsating you should seek care for new assessment."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, då provar vi hörapparaterna i dag och bokar uppföljning.",
+   "en": "Thank you, then we will try the hearing aids today and book follow-up."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till hörselhabiliteringen. Hörseltestet visar en måttlig hörselnedsättning på båda öronen, mest för ljusa toner som konsonanter.",
+   "answer_start": 20.17,
+   "answer_lang": "en",
+   "answer_text": "Welcome to hearing rehabilitation. The hearing test shows moderate hearing loss in both ears, mostly for high tones such as consonants.",
+   "end": 29.96
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 31.46,
+   "orig_lang": "en",
+   "orig_text": "That explains why I hear people talking but do not understand the words, especially in noisy environments. I also have a whistling sound in my ears in the evenings.",
+   "answer_start": 52.92,
+   "answer_lang": "sv",
+   "answer_text": "Det förklarar varför jag hör att folk pratar men inte förstår orden, särskilt i bullriga miljöer. Jag har också ett pipande ljud i öronen på kvällarna.",
+   "end": 64.34
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 65.84,
+   "orig_lang": "sv",
+   "orig_text": "Det pipande ljudet kallas tinnitus och är vanligt vid hörselnedsättning. Har du yrsel, ensidig hörselnedsättning eller plötsliga förändringar?",
+   "answer_start": 85.82,
+   "answer_lang": "en",
+   "answer_text": "That whistling sound is called tinnitus and is common with hearing loss. Do you have dizziness, one-sided hearing loss or sudden changes?",
+   "end": 95.57
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 97.07,
+   "orig_lang": "en",
+   "orig_text": "No, it has come slowly over several years. I worked for a long time in a noisy workshop without hearing protection.",
+   "answer_start": 113.39,
+   "answer_lang": "sv",
+   "answer_text": "Nej, det har kommit långsamt under flera år. Jag arbetade länge i en bullrig verkstad utan hörselskydd.",
+   "end": 122.63
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 124.13,
+   "orig_lang": "sv",
+   "orig_text": "Bullerskador kan bidra. Vi föreslår hörapparater på båda öronen; de förstärker tal och kan också göra tinnitus mindre påtaglig.",
+   "answer_start": 144.55,
+   "answer_lang": "en",
+   "answer_text": "Noise damage can contribute. We suggest hearing aids in both ears; they amplify speech and can also make tinnitus less noticeable.",
+   "end": 154.15
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 155.65,
+   "orig_lang": "en",
+   "orig_text": "Will I hear normally again with hearing aids, and are they very visible?",
+   "answer_start": 164.71,
+   "answer_lang": "sv",
+   "answer_text": "Kommer jag att höra normalt igen med hörapparat, och syns den mycket?",
+   "end": 170.24
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 171.74,
+   "orig_lang": "sv",
+   "orig_text": "Den återställer inte normal hörsel, men gör tal tydligare. Modellen bakom örat är liten, och vi provar ut den efter ditt audiogram.",
+   "answer_start": 192.15,
+   "answer_lang": "en",
+   "answer_text": "They do not restore normal hearing, but make speech clearer. The behind-the-ear model is small, and we fit it according to your audiogram.",
+   "end": 201.77
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 203.27,
+   "orig_lang": "en",
+   "orig_text": "What do the hearing aids and batteries cost? I have a limited pension.",
+   "answer_start": 214.06,
+   "answer_lang": "sv",
+   "answer_text": "Vad kostar hörapparaten och batterierna? Jag har begränsad pension.",
+   "end": 221.21
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 222.71,
+   "orig_lang": "sv",
+   "orig_text": "I regionen betalar du en utprovningsavgift, medan själva hjälpmedlet lånas ut. Laddningsbara modeller slipper batterikostnad, och vi går igenom avgiften innan du bestämmer dig.",
+   "answer_start": 247.09,
+   "answer_lang": "en",
+   "answer_text": "In the region you pay a fitting fee, while the aid itself is lent out. Rechargeable models avoid battery costs, and we go through the fee before you decide.",
+   "end": 257.84
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 259.34,
+   "orig_lang": "en",
+   "orig_text": "How long does it take to get used to them? I am afraid sounds will be too strong.",
+   "answer_start": 271.07,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid tar det att vänja sig? Jag är rädd att ljuden blir för starka.",
+   "end": 277.82
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 279.32,
+   "orig_lang": "sv",
+   "orig_text": "Hjärnan behöver några veckor. Börja några timmar hemma, öka gradvis och kom på återbesök om två veckor så justerar vi volym och program.",
+   "answer_start": 300.01,
+   "answer_lang": "en",
+   "answer_text": "The brain needs a few weeks. Start a few hours at home, increase gradually and come for follow-up in two weeks so we adjust volume and programmes.",
+   "end": 310.36
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 311.86,
+   "orig_lang": "en",
+   "orig_text": "At work meetings and family dinners I miss a lot. Are there other aids?",
+   "answer_start": 322.89,
+   "answer_lang": "sv",
+   "answer_text": "På jobbmöten och familjemiddagar missar jag mycket. Finns det andra hjälpmedel?",
+   "end": 330.34
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 331.84,
+   "orig_lang": "sv",
+   "orig_text": "Ja, en samtalsförstärkare eller mikrofon som kopplas till hörapparaterna kan hjälpa. Vi kan också ge råd om placering, belysning och att be andra tala en i taget.",
+   "answer_start": 355.57,
+   "answer_lang": "en",
+   "answer_text": "Yes, a conversation amplifier or microphone connected to the hearing aids can help. We can also advise on seating, lighting and asking others to speak one at a time.",
+   "end": 367.14
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 368.64,
+   "orig_lang": "en",
+   "orig_text": "My wife says the television is at maximum volume. Can I get the sound directly in the hearing aids?",
+   "answer_start": 382.48,
+   "answer_lang": "sv",
+   "answer_text": "Min fru säger att tv:n är på högsta volym. Kan jag få ljudet direkt i hörapparaterna?",
+   "end": 390.35
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 391.85,
+   "orig_lang": "sv",
+   "orig_text": "Ja, med en tv-adapter eller bluetooth kan ljudet strömmas direkt. Vi visar hur du byter program med knappen eller mobilappen.",
+   "answer_start": 411.48,
+   "answer_lang": "en",
+   "answer_text": "Yes, with a television adapter or Bluetooth the sound can be streamed directly. We show how to change programme with the button or mobile app.",
+   "end": 421.06
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 422.56,
+   "orig_lang": "en",
+   "orig_text": "What should I do if tinnitus gets worse and disturbs sleep?",
+   "answer_start": 430.64,
+   "answer_lang": "sv",
+   "answer_text": "Vad ska jag göra om tinnitusen blir värre och stör sömnen?",
+   "end": 435.59
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 437.09,
+   "orig_lang": "sv",
+   "orig_text": "Undvik total tystnad, använd lågt bakgrundsljud på natten och skydda öronen mot starkt buller. Om tinnitusen är ensidig eller pulserande ska du söka vård för ny bedömning.",
+   "answer_start": 461.57,
+   "answer_lang": "en",
+   "answer_text": "Avoid total silence, use low background sound at night and protect your ears against loud noise. If tinnitus is one-sided or pulsating you should seek care for new assessment.",
+   "end": 473.74
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 475.24,
+   "orig_lang": "en",
+   "orig_text": "Thank you, then we will try the hearing aids today and book follow-up.",
+   "answer_start": 484.35,
+   "answer_lang": "sv",
+   "answer_text": "Tack, då provar vi hörapparaterna i dag och bokar uppföljning.",
+   "end": 490.0
+  }
+ ],
+ "duration": 492.31
+}

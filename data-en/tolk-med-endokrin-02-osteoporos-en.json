@@ -1,0 +1,316 @@
+{
+ "title": "内分泌专科：骨质疏松 (Endokrinmottagning – osteoporos)",
+ "lang": "en",
+ "priority": 55,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du bröt handleden efter ett fall från stående höjd. Bentäthetsmätningen DXA visar T-värde minus 2,8 i höften.",
+   "en": "You broke your wrist after a fall from standing height. The bone density measurement, DXA, shows a T-score of minus two point eight in the hip."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Betyder det benskörhet? Jag är sextiotvå år och min mor bröt lårbenshalsen vid sjuttioåtta.",
+   "en": "Does that mean osteoporosis? I am sixty-two years old and my mother broke her femoral neck at seventy-eight."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, T-värde under minus 2,5 är osteoporos. FRAX beräknar 28 procents risk för allvarlig fraktur inom tio år.",
+   "en": "Yes, a T-score below minus two point five is osteoporosis. FRAX calculates a twenty-eight percent risk of a serious fracture within ten years."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Varför har jag fått det? Jag dricker mjölk varje dag.",
+   "en": "Why have I got it? I drink milk every day."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Menopausen vid fyrtioåtta, lågt BMI 19, kortisonbehandling i två år och D-vitamin 32 bidrar. Vi kontrollerar kalcium, PTH och sköldkörteln.",
+   "en": "Menopause at forty-eight, low BMI of nineteen, cortisone treatment for two years and vitamin D of thirty-two contribute. We check calcium, PTH and the thyroid."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag medicin, eller räcker kalcium och träning?",
+   "en": "Do I need medicine, or are calcium and exercise enough?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Efter fraktur och T-värde minus 2,8 rekommenderas läkemedel. Alendronat 70 milligram en gång i veckan är förstahandsval.",
+   "en": "After a fracture and a T-score of minus two point eight, medicine is recommended. Alendronate, seventy milligrams once a week, is the first choice."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur tar jag den? Jag har reflux och tar omeprazol.",
+   "en": "How do I take it? I have reflux and take omeprazole."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "På fastande mage med ett helt glas vatten, sitt upprätt i trettio minuter och ät inget under tiden. Vid svår reflux överväger vi intravenös zoledronsyra en gång om året.",
+   "en": "On an empty stomach with a whole glass of water, sit upright for thirty minutes and eat nothing meanwhile. With severe reflux we consider intravenous zoledronic acid once a year."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har hört om käkbensnekros och atypiska lårbensfrakturer. Hur vanliga är de?",
+   "en": "I have heard about jaw bone necrosis and atypical femur fractures. How common are they?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Mycket ovanliga, under en på tiotusen behandlingsår vid osteoporosdos. God tandhygien och tandläkarkontroll före start minskar risken.",
+   "en": "Very uncommon, under one per ten thousand treatment-years at osteoporosis dose. Good dental hygiene and a dental check before starting reduce the risk."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur mycket kalcium och D-vitamin ska jag ta?",
+   "en": "How much calcium and vitamin D should I take?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Totalt 1 000 milligram kalcium per dygn, helst via kosten, och D-vitamin 800 enheter dagligen. Överskott ger ingen extra nytta.",
+   "en": "A total of one thousand milligrams of calcium per day, preferably through diet, and vitamin D, eight hundred units daily. Excess gives no extra benefit."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilken träning stärker skelettet utan att jag ramlar?",
+   "en": "What exercise strengthens the skeleton without me falling?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Belastande träning tre gånger i veckan, styrka för ben och rygg samt balansträning dagligen. Undvik tunga framåtböjningar om du har kotkompression.",
+   "en": "Weight-bearing exercise three times a week, strength for legs and back, and balance training daily. Avoid heavy forward bending if you have vertebral compression."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur länge ska behandlingen pågå och när görs ny DXA?",
+   "en": "How long should the treatment continue and when is a new DXA done?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vanligen tre till fem år, sedan pausbedömning. Ny DXA om två år och längdmätning årligen; du har krympt tre centimeter.",
+   "en": "Usually three to five years, then a pause assessment. New DXA in two years and height measurement yearly; you have shrunk three centimetres."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då bokar jag tandläkare, börjar D-vitamin och går med i balansträningsgruppen.",
+   "en": "Then I will book a dentist, start vitamin D and join the balance training group."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du bröt handleden efter ett fall från stående höjd. Bentäthetsmätningen DXA visar T-värde minus 2,8 i höften.",
+   "answer_start": 19.52,
+   "answer_lang": "en",
+   "answer_text": "You broke your wrist after a fall from standing height. The bone density measurement, DXA, shows a T-score of minus two point eight in the hip.",
+   "end": 29.81
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 31.31,
+   "orig_lang": "en",
+   "orig_text": "Does that mean osteoporosis? I am sixty-two years old and my mother broke her femoral neck at seventy-eight.",
+   "answer_start": 46.5,
+   "answer_lang": "sv",
+   "answer_text": "Betyder det benskörhet? Jag är sextiotvå år och min mor bröt lårbenshalsen vid sjuttioåtta.",
+   "end": 55.12
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 56.62,
+   "orig_lang": "sv",
+   "orig_text": "Ja, T-värde under minus 2,5 är osteoporos. FRAX beräknar 28 procents risk för allvarlig fraktur inom tio år.",
+   "answer_start": 77.93,
+   "answer_lang": "en",
+   "answer_text": "Yes, a T-score below minus two point five is osteoporosis. FRAX calculates a twenty-eight percent risk of a serious fracture within ten years.",
+   "end": 89.3
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 90.8,
+   "orig_lang": "en",
+   "orig_text": "Why have I got it? I drink milk every day.",
+   "answer_start": 99.58,
+   "answer_lang": "sv",
+   "answer_text": "Varför har jag fått det? Jag dricker mjölk varje dag.",
+   "end": 105.17
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 106.67,
+   "orig_lang": "sv",
+   "orig_text": "Menopausen vid fyrtioåtta, lågt BMI 19, kortisonbehandling i två år och D-vitamin 32 bidrar. Vi kontrollerar kalcium, PTH och sköldkörteln.",
+   "answer_start": 132.81,
+   "answer_lang": "en",
+   "answer_text": "Menopause at forty-eight, low BMI of nineteen, cortisone treatment for two years and vitamin D of thirty-two contribute. We check calcium, PTH and the thyroid.",
+   "end": 145.41
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 146.91,
+   "orig_lang": "en",
+   "orig_text": "Do I need medicine, or are calcium and exercise enough?",
+   "answer_start": 155.46,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag medicin, eller räcker kalcium och träning?",
+   "end": 160.55
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 162.05,
+   "orig_lang": "sv",
+   "orig_text": "Efter fraktur och T-värde minus 2,8 rekommenderas läkemedel. Alendronat 70 milligram en gång i veckan är förstahandsval.",
+   "answer_start": 182.52,
+   "answer_lang": "en",
+   "answer_text": "After a fracture and a T-score of minus two point eight, medicine is recommended. Alendronate, seventy milligrams once a week, is the first choice.",
+   "end": 193.49
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 194.99,
+   "orig_lang": "en",
+   "orig_text": "How do I take it? I have reflux and take omeprazole.",
+   "answer_start": 204.8,
+   "answer_lang": "sv",
+   "answer_text": "Hur tar jag den? Jag har reflux och tar omeprazol.",
+   "end": 210.82
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 212.32,
+   "orig_lang": "sv",
+   "orig_text": "På fastande mage med ett helt glas vatten, sitt upprätt i trettio minuter och ät inget under tiden. Vid svår reflux överväger vi intravenös zoledronsyra en gång om året.",
+   "answer_start": 237.39,
+   "answer_lang": "en",
+   "answer_text": "On an empty stomach with a whole glass of water, sit upright for thirty minutes and eat nothing meanwhile. With severe reflux we consider intravenous zoledronic acid once a year.",
+   "end": 249.65
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 251.15,
+   "orig_lang": "en",
+   "orig_text": "I have heard about jaw bone necrosis and atypical femur fractures. How common are they?",
+   "answer_start": 264.38,
+   "answer_lang": "sv",
+   "answer_text": "Jag har hört om käkbensnekros och atypiska lårbensfrakturer. Hur vanliga är de?",
+   "end": 272.78
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 274.28,
+   "orig_lang": "sv",
+   "orig_text": "Mycket ovanliga, under en på tiotusen behandlingsår vid osteoporosdos. God tandhygien och tandläkarkontroll före start minskar risken.",
+   "answer_start": 296.2,
+   "answer_lang": "en",
+   "answer_text": "Very uncommon, under one per ten thousand treatment-years at osteoporosis dose. Good dental hygiene and a dental check before starting reduce the risk.",
+   "end": 307.29
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 308.79,
+   "orig_lang": "en",
+   "orig_text": "How much calcium and vitamin D should I take?",
+   "answer_start": 316.03,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket kalcium och D-vitamin ska jag ta?",
+   "end": 321.22
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 322.72,
+   "orig_lang": "sv",
+   "orig_text": "Totalt 1 000 milligram kalcium per dygn, helst via kosten, och D-vitamin 800 enheter dagligen. Överskott ger ingen extra nytta.",
+   "answer_start": 345.57,
+   "answer_lang": "en",
+   "answer_text": "A total of one thousand milligrams of calcium per day, preferably through diet, and vitamin D, eight hundred units daily. Excess gives no extra benefit.",
+   "end": 357.25
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 358.75,
+   "orig_lang": "en",
+   "orig_text": "What exercise strengthens the skeleton without me falling?",
+   "answer_start": 366.92,
+   "answer_lang": "sv",
+   "answer_text": "Vilken träning stärker skelettet utan att jag ramlar?",
+   "end": 371.58
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 373.08,
+   "orig_lang": "sv",
+   "orig_text": "Belastande träning tre gånger i veckan, styrka för ben och rygg samt balansträning dagligen. Undvik tunga framåtböjningar om du har kotkompression.",
+   "answer_start": 394.48,
+   "answer_lang": "en",
+   "answer_text": "Weight-bearing exercise three times a week, strength for legs and back, and balance training daily. Avoid heavy forward bending if you have vertebral compression.",
+   "end": 405.45
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 406.95,
+   "orig_lang": "en",
+   "orig_text": "How long should the treatment continue and when is a new DXA done?",
+   "answer_start": 416.11,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge ska behandlingen pågå och när görs ny DXA?",
+   "end": 420.84
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 422.34,
+   "orig_lang": "sv",
+   "orig_text": "Vanligen tre till fem år, sedan pausbedömning. Ny DXA om två år och längdmätning årligen; du har krympt tre centimeter.",
+   "answer_start": 442.62,
+   "answer_lang": "en",
+   "answer_text": "Usually three to five years, then a pause assessment. New DXA in two years and height measurement yearly; you have shrunk three centimetres.",
+   "end": 452.99
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 454.49,
+   "orig_lang": "en",
+   "orig_text": "Then I will book a dentist, start vitamin D and join the balance training group.",
+   "answer_start": 465.1,
+   "answer_lang": "sv",
+   "answer_text": "Då bokar jag tandläkare, börjar D-vitamin och går med i balansträningsgruppen.",
+   "end": 472.62
+  }
+ ],
+ "duration": 474.95
+}

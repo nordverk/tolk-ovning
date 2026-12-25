@@ -1,0 +1,282 @@
+{
+ "title": "报案 Polisanmälan",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till polisen. I dag ska vi gå igenom en polisanmälan om stöld av din cykel och väska. Tolken tolkar allt som sägs och har tystnadsplikt. Har du några frågor innan vi börjar?",
+   "en": "Welcome to the police. Today we'll deal with a report about theft of your bicycle and bag. The interpreter will translate everything said and is bound by confidentiality. Do you have any questions before we start?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Cykeln stod låst utanför stationen i går kväll, och när jag kom tillbaka vid tjugotretiden var låset uppklippt. I väskan låg passet och bankkortet.",
+   "en": "Last night the bicycle was locked outside the station, and when I returned at eleven the lock had been cut. My passport and bank card were in the bag."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kan du berätta mer detaljerat: när hände det, var befann du dig, och vilka andra personer var inblandade? Det är viktigt att skilja på vad du själv såg och vad andra har berättat.",
+   "en": "Can you tell me in more detail: when did it happen, where were you at the time, and who else was involved? It's important to distinguish what you saw yourself from what others told you."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det var den fjortonde februari, ungefär klockan tjugo. Jag minns det tydligt eftersom jag ringde min syster direkt efteråt. Hon kan bekräfta tidpunkten.",
+   "en": "It was on 14 February at about eight in the evening. I remember clearly because I called my sister immediately afterwards. She can confirm the time."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Den rättsliga grunden finns främst i RB, BrB. Det betyder att vi måste pröva omständigheterna noggrant och att beslutet ska motiveras skriftligt.",
+   "en": "The legal basis is mainly in RB and BrB. This means we must examine the circumstances carefully, and the decision must state reasons in writing."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är orolig för konsekvenserna. Kan det här påverka mitt arbete, min bostad eller mitt uppehållstillstånd? Jag har aldrig varit i en sådan här situation förut.",
+   "en": "I'm worried about the consequences. Will this affect my work, housing or residence permit? I've never been in this situation before."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag förstår oron. Nästa steg är att polisen går igenom underlaget, hör berörda personer och därefter fattar beslut eller lämnar ärendet vidare. Du kommer att få besked skriftligt.",
+   "en": "I understand your concern. The next step is that the police review the material, hear those concerned, then make a decision or refer the case on. You'll receive written notification."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad kostar det för mig? Jag har hört belopp som fyra tusen femhundra kronor, men jag vet inte om det gäller mig eller motparten.",
+   "en": "How much do I have to pay? I've heard an amount of 4,500 kronor mentioned, but don't know if it concerns me or the other party."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kostnaden beror på ärendets utgång och på reglerna om avgifter och ersättning. I vissa fall kan rättshjälp, försäkring eller staten stå för kostnaden. Vi kontrollerar det innan något krav skickas till dig.",
+   "en": "Costs depend on the outcome of the case and the rules on fees and compensation. In some cases legal aid, insurance or the state can cover costs. We'll check before sending you any payment request."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har tagit med kvitton, ramnummer och fotografier på cykeln. Räcker det, eller behöver ni original och översättningar också?",
+   "en": "I've brought receipts, frame number and bicycle photos. Are these enough, or do you also need originals and translations?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är bra underlag. Lämna kopior i dag och behåll originalen tills vi ber om dem. Handlingar på andra språk ska som regel översättas, och översättningen ska vara korrekt och fullständig.",
+   "en": "These documents are good. Hand in copies today and keep originals until we ask for them. Documents in other languages usually need translation, and translations must be accurate and complete."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det här påverkar hela familjen. Barnen märker att jag är stressad, och jag har svårt att koncentrera mig på jobbet.",
+   "en": "This has affected the whole family. The children notice I'm under great stress, and I find it hard to concentrate at work."
+  },
+  {
+   "speaker": "soc",
+   "sv": "När det gäller utgången: en förundersökning inleds om det finns anledning att anta att brott har begåtts, annars läggs ärendet ned med ett skriftligt beslut. Inget är avgjort i förväg, och bedömningen bygger på bevisningen och de uppgifter som kommer fram.",
+   "en": "Regarding the outcome: if there's reason to suspect an offence occurred, a preliminary investigation is opened, otherwise the case is closed by written decision. Nothing is decided in advance; assessment is based on the evidence and information presented."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag inte är nöjd med beslutet, kan jag överklaga då? Hur gör jag och hur lång tid har jag på mig?",
+   "en": "If I'm dissatisfied with the decision, can I appeal? How do I do that, and how long do I have?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "I de flesta fall kan beslutet överklagas inom tre veckor från den dag du fick del av det. Överklagandet ska vara skriftligt, ange vilket beslut det gäller och varför du anser att det är fel. Anvisningar följer med beslutet.",
+   "en": "In most cases you can appeal within three weeks of receiving the decision. The appeal must be in writing, stating which decision it concerns and why you think it's wrong. Instructions are enclosed with the decision."
+  },
+  {
+   "speaker": "client",
+   "sv": "Då sammanfattar jag: jag lämnar kvitton, ramnummer och fotografier på cykeln i dag, väntar på skriftligt besked och kontaktar er om något ändras. Stämmer det?",
+   "en": "So to summarise: today I submit receipts, frame number and bicycle photos, wait for written notification, and contact you if anything changes. Is that right?"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till polisen. I dag ska vi gå igenom en polisanmälan om stöld av din cykel och väska. Tolken tolkar allt som sägs och har tystnadsplikt. Har du några frågor innan vi börjar?",
+   "answer_start": 30.05,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the police. Today we'll deal with a report about theft of your bicycle and bag. The interpreter will translate everything said and is bound by confidentiality. Do you have any questions before we start?",
+   "end": 45.0
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 46.5,
+   "orig_lang": "en",
+   "orig_text": "Last night the bicycle was locked outside the station, and when I returned at eleven the lock had been cut. My passport and bank card were in the bag.",
+   "answer_start": 64.92,
+   "answer_lang": "sv",
+   "answer_text": "Cykeln stod låst utanför stationen i går kväll, och när jag kom tillbaka vid tjugotretiden var låset uppklippt. I väskan låg passet och bankkortet.",
+   "end": 76.44
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 77.94,
+   "orig_lang": "sv",
+   "orig_text": "Kan du berätta mer detaljerat: när hände det, var befann du dig, och vilka andra personer var inblandade? Det är viktigt att skilja på vad du själv såg och vad andra har berättat.",
+   "answer_start": 101.08,
+   "answer_lang": "en",
+   "answer_text": "Can you tell me in more detail: when did it happen, where were you at the time, and who else was involved? It's important to distinguish what you saw yourself from what others told you.",
+   "end": 112.7
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 114.2,
+   "orig_lang": "en",
+   "orig_text": "It was on 14 February at about eight in the evening. I remember clearly because I called my sister immediately afterwards. She can confirm the time.",
+   "answer_start": 135.29,
+   "answer_lang": "sv",
+   "answer_text": "Det var den fjortonde februari, ungefär klockan tjugo. Jag minns det tydligt eftersom jag ringde min syster direkt efteråt. Hon kan bekräfta tidpunkten.",
+   "end": 148.18
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 149.68,
+   "orig_lang": "sv",
+   "orig_text": "Den rättsliga grunden finns främst i RB, BrB. Det betyder att vi måste pröva omständigheterna noggrant och att beslutet ska motiveras skriftligt.",
+   "answer_start": 171.36,
+   "answer_lang": "en",
+   "answer_text": "The legal basis is mainly in RB and BrB. This means we must examine the circumstances carefully, and the decision must state reasons in writing.",
+   "end": 182.43
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 183.93,
+   "orig_lang": "en",
+   "orig_text": "I'm worried about the consequences. Will this affect my work, housing or residence permit? I've never been in this situation before.",
+   "answer_start": 203.05,
+   "answer_lang": "sv",
+   "answer_text": "Jag är orolig för konsekvenserna. Kan det här påverka mitt arbete, min bostad eller mitt uppehållstillstånd? Jag har aldrig varit i en sådan här situation förut.",
+   "end": 216.79
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 218.29,
+   "orig_lang": "sv",
+   "orig_text": "Jag förstår oron. Nästa steg är att polisen går igenom underlaget, hör berörda personer och därefter fattar beslut eller lämnar ärendet vidare. Du kommer att få besked skriftligt.",
+   "answer_start": 245.59,
+   "answer_lang": "en",
+   "answer_text": "I understand your concern. The next step is that the police review the material, hear those concerned, then make a decision or refer the case on. You'll receive written notification.",
+   "end": 258.45
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 259.95,
+   "orig_lang": "en",
+   "orig_text": "How much do I have to pay? I've heard an amount of 4,500 kronor mentioned, but don't know if it concerns me or the other party.",
+   "answer_start": 278.33,
+   "answer_lang": "sv",
+   "answer_text": "Vad kostar det för mig? Jag har hört belopp som fyra tusen femhundra kronor, men jag vet inte om det gäller mig eller motparten.",
+   "end": 287.84
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 289.34,
+   "orig_lang": "sv",
+   "orig_text": "Kostnaden beror på ärendets utgång och på reglerna om avgifter och ersättning. I vissa fall kan rättshjälp, försäkring eller staten stå för kostnaden. Vi kontrollerar det innan något krav skickas till dig.",
+   "answer_start": 318.6,
+   "answer_lang": "en",
+   "answer_text": "Costs depend on the outcome of the case and the rules on fees and compensation. In some cases legal aid, insurance or the state can cover costs. We'll check before sending you any payment request.",
+   "end": 333.17
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 334.67,
+   "orig_lang": "en",
+   "orig_text": "I've brought receipts, frame number and bicycle photos. Are these enough, or do you also need originals and translations?",
+   "answer_start": 351.59,
+   "answer_lang": "sv",
+   "answer_text": "Jag har tagit med kvitton, ramnummer och fotografier på cykeln. Räcker det, eller behöver ni original och översättningar också?",
+   "end": 362.16
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 363.66,
+   "orig_lang": "sv",
+   "orig_text": "Det är bra underlag. Lämna kopior i dag och behåll originalen tills vi ber om dem. Handlingar på andra språk ska som regel översättas, och översättningen ska vara korrekt och fullständig.",
+   "answer_start": 390.96,
+   "answer_lang": "en",
+   "answer_text": "These documents are good. Hand in copies today and keep originals until we ask for them. Documents in other languages usually need translation, and translations must be accurate and complete.",
+   "end": 404.81
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 406.31,
+   "orig_lang": "en",
+   "orig_text": "This has affected the whole family. The children notice I'm under great stress, and I find it hard to concentrate at work.",
+   "answer_start": 422.49,
+   "answer_lang": "sv",
+   "answer_text": "Det här påverkar hela familjen. Barnen märker att jag är stressad, och jag har svårt att koncentrera mig på jobbet.",
+   "end": 431.54
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 433.04,
+   "orig_lang": "sv",
+   "orig_text": "När det gäller utgången: en förundersökning inleds om det finns anledning att anta att brott har begåtts, annars läggs ärendet ned med ett skriftligt beslut. Inget är avgjort i förväg, och bedömningen bygger på bevisningen och de uppgifter som kommer fram.",
+   "answer_start": 464.32,
+   "answer_lang": "en",
+   "answer_text": "Regarding the outcome: if there's reason to suspect an offence occurred, a preliminary investigation is opened, otherwise the case is closed by written decision. Nothing is decided in advance; assessment is based on the evidence and information presented.",
+   "end": 480.85
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 482.35,
+   "orig_lang": "en",
+   "orig_text": "If I'm dissatisfied with the decision, can I appeal? How do I do that, and how long do I have?",
+   "answer_start": 496.7,
+   "answer_lang": "sv",
+   "answer_text": "Om jag inte är nöjd med beslutet, kan jag överklaga då? Hur gör jag och hur lång tid har jag på mig?",
+   "end": 505.3
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 506.8,
+   "orig_lang": "sv",
+   "orig_text": "I de flesta fall kan beslutet överklagas inom tre veckor från den dag du fick del av det. Överklagandet ska vara skriftligt, ange vilket beslut det gäller och varför du anser att det är fel. Anvisningar följer med beslutet.",
+   "answer_start": 537.74,
+   "answer_lang": "en",
+   "answer_text": "In most cases you can appeal within three weeks of receiving the decision. The appeal must be in writing, stating which decision it concerns and why you think it's wrong. Instructions are enclosed with the decision.",
+   "end": 551.97
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 553.47,
+   "orig_lang": "en",
+   "orig_text": "So to summarise: today I submit receipts, frame number and bicycle photos, wait for written notification, and contact you if anything changes. Is that right?",
+   "answer_start": 575.21,
+   "answer_lang": "sv",
+   "answer_text": "Då sammanfattar jag: jag lämnar kvitton, ramnummer och fotografier på cykeln i dag, väntar på skriftligt besked och kontaktar er om något ändras. Stämmer det?",
+   "end": 587.82
+  }
+ ],
+ "duration": 590.04
+}

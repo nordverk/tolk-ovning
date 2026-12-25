@@ -1,0 +1,299 @@
+{
+ "title": "急诊：中风症状与FAST评估 (Akuten – strokesymtom, FAST)",
+ "lang": "en",
+ "priority": 36,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, ambulansen larmade om misstänkt stroke. När sågs du senast helt frisk och normal?",
+   "en": "Hello, the ambulance alerted us about a suspected stroke. When were you last seen completely well and normal?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Klockan halv åtta i morse åt jag frukost som vanligt. Vid åtta hängde munnen och höger arm blev svag.",
+   "en": "At half past seven this morning I ate breakfast as usual. At eight my mouth drooped and my right arm became weak."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är avgörande, för trombolys kan ges inom fyra och en halv timme. Kan du le, lyfta båda armarna och säga en enkel mening?",
+   "en": "That is crucial, because thrombolysis can be given within four and a half hours. Can you smile, lift both arms and say a simple sentence?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Höger arm sjunker ner och orden kommer fel. Jag förstår vad du säger men hittar inte orden.",
+   "en": "My right arm sinks down and the words come out wrong. I understand what you say but cannot find the words."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det stämmer med FAST: ansikte, arm och tal påverkat, tid att larma. Vi gör datortomografi av hjärnan direkt för att utesluta blödning.",
+   "en": "That fits FAST: face, arm and speech affected, time to alert. We will do a CT scan of the brain straight away to rule out bleeding."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är det en propp eller en blödning?",
+   "en": "Is it a clot or a bleed?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det vet vi efter röntgen. Blodtrycket är hundraåttiofem över hundrafem och blodsockret sju komma två, så lågt socker förklarar det inte.",
+   "en": "We will know after the scan. Your blood pressure is one hundred eighty-five over one hundred five and your blood sugar seven point two, so low sugar does not explain it."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har förmaksflimmer och tar apixaban. Senaste dosen tog jag i går kväll.",
+   "en": "I have atrial fibrillation and take apixaban. I took the last dose last night."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det påverkar om vi kan ge propplösande läkemedel, trombolys. Strokejouren bedömer tillsammans med röntgenläkaren om trombektomi, att dra ut proppen via kateter, är möjlig.",
+   "en": "That affects whether we can give clot-dissolving medicine, thrombolysis. The stroke doctor on call will assess together with the radiologist whether thrombectomy, pulling the clot out via catheter, is possible."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kommer jag att kunna prata och gå igen?",
+   "en": "Will I be able to speak and walk again?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det beror på hur stor skadan är och hur snabbt blodflödet återställs. Vi poängsätter symtomen med NIHSS, just nu nio poäng.",
+   "en": "That depends on how big the damage is and how quickly blood flow is restored. We score the symptoms with NIHSS, currently nine points."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag känner domningar i höger ben också, men ingen huvudvärk.",
+   "en": "I feel numbness in my right leg too, but no headache."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ingen huvudvärk talar mer för propp än blödning, men bara röntgen avgör. Du ska inte äta eller dricka förrän vi testat sväljningen.",
+   "en": "No headache points more to a clot than a bleed, but only the scan decides. You must not eat or drink until we have tested your swallowing."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Varför testar ni sväljningen?",
+   "en": "Why do you test swallowing?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid stroke är risken stor att mat hamnar i luftvägarna och ger lunginflammation. Logopeden hjälper oss senare.",
+   "en": "With stroke there is a big risk that food ends up in the airways and causes pneumonia. The speech therapist will help us later."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min man är på väg hit. Får han vara med när ni berättar resultatet?",
+   "en": "My husband is on his way here. Can he be present when you tell me the result?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Absolut. Vi kör dig till röntgen nu, sedan till strokeavdelningen för övervakning av blodtryck, puls och neurologi varje kvart i början.",
+   "en": "Absolutely. We will take you to the scan now, then to the stroke ward for monitoring of blood pressure, pulse and neurology every fifteen minutes at first."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, ambulansen larmade om misstänkt stroke. När sågs du senast helt frisk och normal?",
+   "answer_start": 15.73,
+   "answer_lang": "en",
+   "answer_text": "Hello, the ambulance alerted us about a suspected stroke. When were you last seen completely well and normal?",
+   "end": 24.01
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 25.51,
+   "orig_lang": "en",
+   "orig_text": "At half past seven this morning I ate breakfast as usual. At eight my mouth drooped and my right arm became weak.",
+   "answer_start": 40.7,
+   "answer_lang": "sv",
+   "answer_text": "Klockan halv åtta i morse åt jag frukost som vanligt. Vid åtta hängde munnen och höger arm blev svag.",
+   "end": 49.83
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 51.33,
+   "orig_lang": "sv",
+   "orig_text": "Det är avgörande, för trombolys kan ges inom fyra och en halv timme. Kan du le, lyfta båda armarna och säga en enkel mening?",
+   "answer_start": 71.03,
+   "answer_lang": "en",
+   "answer_text": "That is crucial, because thrombolysis can be given within four and a half hours. Can you smile, lift both arms and say a simple sentence?",
+   "end": 81.11
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 82.61,
+   "orig_lang": "en",
+   "orig_text": "My right arm sinks down and the words come out wrong. I understand what you say but cannot find the words.",
+   "answer_start": 97.29,
+   "answer_lang": "sv",
+   "answer_text": "Höger arm sjunker ner och orden kommer fel. Jag förstår vad du säger men hittar inte orden.",
+   "end": 105.07
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 106.57,
+   "orig_lang": "sv",
+   "orig_text": "Det stämmer med FAST: ansikte, arm och tal påverkat, tid att larma. Vi gör datortomografi av hjärnan direkt för att utesluta blödning.",
+   "answer_start": 128.44,
+   "answer_lang": "en",
+   "answer_text": "That fits FAST: face, arm and speech affected, time to alert. We will do a CT scan of the brain straight away to rule out bleeding.",
+   "end": 139.02
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 140.52,
+   "orig_lang": "en",
+   "orig_text": "Is it a clot or a bleed?",
+   "answer_start": 146.35,
+   "answer_lang": "sv",
+   "answer_text": "Är det en propp eller en blödning?",
+   "end": 149.5
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 151.0,
+   "orig_lang": "sv",
+   "orig_text": "Det vet vi efter röntgen. Blodtrycket är hundraåttiofem över hundrafem och blodsockret sju komma två, så lågt socker förklarar det inte.",
+   "answer_start": 170.71,
+   "answer_lang": "en",
+   "answer_text": "We will know after the scan. Your blood pressure is one hundred eighty-five over one hundred five and your blood sugar seven point two, so low sugar does not explain it.",
+   "end": 182.04
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 183.54,
+   "orig_lang": "en",
+   "orig_text": "I have atrial fibrillation and take apixaban. I took the last dose last night.",
+   "answer_start": 196.11,
+   "answer_lang": "sv",
+   "answer_text": "Jag har förmaksflimmer och tar apixaban. Senaste dosen tog jag i går kväll.",
+   "end": 203.55
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 205.05,
+   "orig_lang": "sv",
+   "orig_text": "Det påverkar om vi kan ge propplösande läkemedel, trombolys. Strokejouren bedömer tillsammans med röntgenläkaren om trombektomi, att dra ut proppen via kateter, är möjlig.",
+   "answer_start": 230.01,
+   "answer_lang": "en",
+   "answer_text": "That affects whether we can give clot-dissolving medicine, thrombolysis. The stroke doctor on call will assess together with the radiologist whether thrombectomy, pulling the clot out via catheter, is possible.",
+   "end": 243.36
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 244.86,
+   "orig_lang": "en",
+   "orig_text": "Will I be able to speak and walk again?",
+   "answer_start": 251.17,
+   "answer_lang": "sv",
+   "answer_text": "Kommer jag att kunna prata och gå igen?",
+   "end": 254.7
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 256.2,
+   "orig_lang": "sv",
+   "orig_text": "Det beror på hur stor skadan är och hur snabbt blodflödet återställs. Vi poängsätter symtomen med NIHSS, just nu nio poäng.",
+   "answer_start": 274.98,
+   "answer_lang": "en",
+   "answer_text": "That depends on how big the damage is and how quickly blood flow is restored. We score the symptoms with NIHSS, currently nine points.",
+   "end": 284.51
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 286.01,
+   "orig_lang": "en",
+   "orig_text": "I feel numbness in my right leg too, but no headache.",
+   "answer_start": 294.18,
+   "answer_lang": "sv",
+   "answer_text": "Jag känner domningar i höger ben också, men ingen huvudvärk.",
+   "end": 299.66
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 301.16,
+   "orig_lang": "sv",
+   "orig_text": "Ingen huvudvärk talar mer för propp än blödning, men bara röntgen avgör. Du ska inte äta eller dricka förrän vi testat sväljningen.",
+   "answer_start": 321.24,
+   "answer_lang": "en",
+   "answer_text": "No headache points more to a clot than a bleed, but only the scan decides. You must not eat or drink until we have tested your swallowing.",
+   "end": 330.58
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 332.08,
+   "orig_lang": "en",
+   "orig_text": "Why do you test swallowing?",
+   "answer_start": 337.84,
+   "answer_lang": "sv",
+   "answer_text": "Varför testar ni sväljningen?",
+   "end": 341.27
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 342.77,
+   "orig_lang": "sv",
+   "orig_text": "Vid stroke är risken stor att mat hamnar i luftvägarna och ger lunginflammation. Logopeden hjälper oss senare.",
+   "answer_start": 359.78,
+   "answer_lang": "en",
+   "answer_text": "With stroke there is a big risk that food ends up in the airways and causes pneumonia. The speech therapist will help us later.",
+   "end": 368.66
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 370.16,
+   "orig_lang": "en",
+   "orig_text": "My husband is on his way here. Can he be present when you tell me the result?",
+   "answer_start": 381.33,
+   "answer_lang": "sv",
+   "answer_text": "Min man är på väg hit. Får han vara med när ni berättar resultatet?",
+   "end": 388.18
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 389.68,
+   "orig_lang": "sv",
+   "orig_text": "Absolut. Vi kör dig till röntgen nu, sedan till strokeavdelningen för övervakning av blodtryck, puls och neurologi varje kvart i början.",
+   "answer_start": 410.46,
+   "answer_lang": "en",
+   "answer_text": "Absolutely. We will take you to the scan now, then to the stroke ward for monitoring of blood pressure, pulse and neurology every fifteen minutes at first.",
+   "end": 421.09
+  }
+ ],
+ "duration": 423.37
+}

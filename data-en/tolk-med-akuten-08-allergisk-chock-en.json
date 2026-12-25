@@ -1,0 +1,299 @@
+{
+ "title": "急诊：严重过敏性休克 (Akuten – anafylaktisk chock)",
+ "lang": "en",
+ "priority": 38,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du kom in med svår allergisk reaktion efter lunch. Vad åt du och hur snabbt kom symtomen?",
+   "en": "Hello, you came in with a severe allergic reaction after lunch. What did you eat and how quickly did the symptoms come?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag åt en sallad som visade sig innehålla jordnötter. Efter fem minuter kliade det i munnen och läpparna svullnade.",
+   "en": "I ate a salad that turned out to contain peanuts. After five minutes it itched in my mouth and my lips swelled."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du svårt att andas, pip i bröstet eller känner du dig yr och svimfärdig?",
+   "en": "Do you have difficulty breathing, wheezing in your chest, or do you feel dizzy and faint?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det är trångt i halsen, jag hostar och rummet snurrar. Hela kroppen kliar och är röd.",
+   "en": "It is tight in my throat, I cough and the room is spinning. My whole body itches and is red."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blodtrycket är åttiofem över femtio och pulsen hundratjugo. Det här är anafylaxi, allergisk chock. Vi ger adrenalin i lårmuskeln direkt, noll komma fem milligram.",
+   "en": "Your blood pressure is eighty-five over fifty and your pulse one hundred twenty. This is anaphylaxis, allergic shock. We will give adrenaline into the thigh muscle straight away, zero point five milligrams."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har astma också. Hjälper min inhalator?",
+   "en": "I have asthma too. Does my inhaler help?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Adrenalin är viktigast, inhalatorn är bara komplement. Vi ger syrgas, dropp snabbt och övervakar hjärta och syremättnad.",
+   "en": "Adrenaline is most important; the inhaler is only a supplement. We will give oxygen, a drip quickly, and monitor your heart and oxygen saturation."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det känns lite lättare att andas nu, men jag skakar i hela kroppen.",
+   "en": "It feels a little easier to breathe now, but I am shaking all over."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Skakningar och hjärtklappning är vanliga efter adrenalin. Om blodtrycket inte stiger upprepar vi dosen efter fem minuter.",
+   "en": "Shaking and palpitations are common after adrenaline. If your blood pressure does not rise we repeat the dose after five minutes."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Har jag varit allergisk förut? Jag visste inte om jordnötter.",
+   "en": "Have I been allergic before? I did not know about peanuts."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi tar blodprov för tryptas och remitterar till allergimottagningen för utredning. Antihistamin och kortison ges också, men de ersätter aldrig adrenalin.",
+   "en": "We will take a blood test for tryptase and refer you to the allergy clinic for investigation. Antihistamine and cortisone are also given, but they never replace adrenaline."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Måste jag stanna länge? Symtomen går ju tillbaka.",
+   "en": "Do I have to stay long? The symptoms are going away."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Minst sex till tolv timmar för observation, eftersom reaktionen kan komma tillbaka, så kallad bifasisk reaktion, särskilt vid astma.",
+   "en": "At least six to twelve hours for observation, because the reaction can come back, a so-called biphasic reaction, especially with asthma."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag en sådan där penna att ha med mig?",
+   "en": "Can I get one of those pens to carry with me?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, du får recept på adrenalinpenna, två stycken, och vi övar tillsammans hur du sätter den i låret och ringer 112 efteråt.",
+   "en": "Yes, you will get a prescription for adrenaline pens, two of them, and we will practise together how you put it in your thigh and call one one two afterwards."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag undvika alla nötter nu?",
+   "en": "Should I avoid all nuts now?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Undvik jordnötter helt och läs innehållsförteckningar noggrant tills allergiutredningen är klar. Berätta för restauranger om allergin.",
+   "en": "Avoid peanuts completely and read ingredient lists carefully until the allergy investigation is finished. Tell restaurants about the allergy."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du kom in med svår allergisk reaktion efter lunch. Vad åt du och hur snabbt kom symtomen?",
+   "answer_start": 15.91,
+   "answer_lang": "en",
+   "answer_text": "Hello, you came in with a severe allergic reaction after lunch. What did you eat and how quickly did the symptoms come?",
+   "end": 24.26
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 25.76,
+   "orig_lang": "en",
+   "orig_text": "I ate a salad that turned out to contain peanuts. After five minutes it itched in my mouth and my lips swelled.",
+   "answer_start": 40.72,
+   "answer_lang": "sv",
+   "answer_text": "Jag åt en sallad som visade sig innehålla jordnötter. Efter fem minuter kliade det i munnen och läpparna svullnade.",
+   "end": 50.06
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 51.56,
+   "orig_lang": "sv",
+   "orig_text": "Har du svårt att andas, pip i bröstet eller känner du dig yr och svimfärdig?",
+   "answer_start": 62.76,
+   "answer_lang": "en",
+   "answer_text": "Do you have difficulty breathing, wheezing in your chest, or do you feel dizzy and faint?",
+   "end": 68.64
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 70.14,
+   "orig_lang": "en",
+   "orig_text": "It is tight in my throat, I cough and the room is spinning. My whole body itches and is red.",
+   "answer_start": 83.51,
+   "answer_lang": "sv",
+   "answer_text": "Det är trångt i halsen, jag hostar och rummet snurrar. Hela kroppen kliar och är röd.",
+   "end": 91.82
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 93.32,
+   "orig_lang": "sv",
+   "orig_text": "Blodtrycket är åttiofem över femtio och pulsen hundratjugo. Det här är anafylaxi, allergisk chock. Vi ger adrenalin i lårmuskeln direkt, noll komma fem milligram.",
+   "answer_start": 120.99,
+   "answer_lang": "en",
+   "answer_text": "Your blood pressure is eighty-five over fifty and your pulse one hundred twenty. This is anaphylaxis, allergic shock. We will give adrenaline into the thigh muscle straight away, zero point five milligrams.",
+   "end": 135.41
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 136.91,
+   "orig_lang": "en",
+   "orig_text": "I have asthma too. Does my inhaler help?",
+   "answer_start": 145.41,
+   "answer_lang": "sv",
+   "answer_text": "Jag har astma också. Hjälper min inhalator?",
+   "end": 151.05
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 152.55,
+   "orig_lang": "sv",
+   "orig_text": "Adrenalin är viktigast, inhalatorn är bara komplement. Vi ger syrgas, dropp snabbt och övervakar hjärta och syremättnad.",
+   "answer_start": 173.02,
+   "answer_lang": "en",
+   "answer_text": "Adrenaline is most important; the inhaler is only a supplement. We will give oxygen, a drip quickly, and monitor your heart and oxygen saturation.",
+   "end": 183.77
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 185.27,
+   "orig_lang": "en",
+   "orig_text": "It feels a little easier to breathe now, but I am shaking all over.",
+   "answer_start": 194.47,
+   "answer_lang": "sv",
+   "answer_text": "Det känns lite lättare att andas nu, men jag skakar i hela kroppen.",
+   "end": 199.9
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 201.4,
+   "orig_lang": "sv",
+   "orig_text": "Skakningar och hjärtklappning är vanliga efter adrenalin. Om blodtrycket inte stiger upprepar vi dosen efter fem minuter.",
+   "answer_start": 220.64,
+   "answer_lang": "en",
+   "answer_text": "Shaking and palpitations are common after adrenaline. If your blood pressure does not rise we repeat the dose after five minutes.",
+   "end": 229.62
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 231.12,
+   "orig_lang": "en",
+   "orig_text": "Have I been allergic before? I did not know about peanuts.",
+   "answer_start": 241.31,
+   "answer_lang": "sv",
+   "answer_text": "Har jag varit allergisk förut? Jag visste inte om jordnötter.",
+   "end": 247.87
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 249.37,
+   "orig_lang": "sv",
+   "orig_text": "Vi tar blodprov för tryptas och remitterar till allergimottagningen för utredning. Antihistamin och kortison ges också, men de ersätter aldrig adrenalin.",
+   "answer_start": 271.89,
+   "answer_lang": "en",
+   "answer_text": "We will take a blood test for tryptase and refer you to the allergy clinic for investigation. Antihistamine and cortisone are also given, but they never replace adrenaline.",
+   "end": 283.21
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 284.71,
+   "orig_lang": "en",
+   "orig_text": "Do I have to stay long? The symptoms are going away.",
+   "answer_start": 293.87,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag stanna länge? Symtomen går ju tillbaka.",
+   "end": 299.63
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 301.13,
+   "orig_lang": "sv",
+   "orig_text": "Minst sex till tolv timmar för observation, eftersom reaktionen kan komma tillbaka, så kallad bifasisk reaktion, särskilt vid astma.",
+   "answer_start": 319.26,
+   "answer_lang": "en",
+   "answer_text": "At least six to twelve hours for observation, because the reaction can come back, a so-called biphasic reaction, especially with asthma.",
+   "end": 328.5
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 330.0,
+   "orig_lang": "en",
+   "orig_text": "Can I get one of those pens to carry with me?",
+   "answer_start": 336.5,
+   "answer_lang": "sv",
+   "answer_text": "Får jag en sådan där penna att ha med mig?",
+   "end": 339.92
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 341.42,
+   "orig_lang": "sv",
+   "orig_text": "Ja, du får recept på adrenalinpenna, två stycken, och vi övar tillsammans hur du sätter den i låret och ringer 112 efteråt.",
+   "answer_start": 359.06,
+   "answer_lang": "en",
+   "answer_text": "Yes, you will get a prescription for adrenaline pens, two of them, and we will practise together how you put it in your thigh and call one one two afterwards.",
+   "end": 368.85
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 370.35,
+   "orig_lang": "en",
+   "orig_text": "Should I avoid all nuts now?",
+   "answer_start": 376.35,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag undvika alla nötter nu?",
+   "end": 379.74
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 381.24,
+   "orig_lang": "sv",
+   "orig_text": "Undvik jordnötter helt och läs innehållsförteckningar noggrant tills allergiutredningen är klar. Berätta för restauranger om allergin.",
+   "answer_start": 401.47,
+   "answer_lang": "en",
+   "answer_text": "Avoid peanuts completely and read ingredient lists carefully until the allergy investigation is finished. Tell restaurants about the allergy.",
+   "end": 411.14
+  }
+ ],
+ "duration": 413.43
+}

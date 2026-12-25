@@ -1,0 +1,316 @@
+{
+ "title": "儿科：儿童哮喘与过敏 (Barnmedicin – astma och allergi)",
+ "lang": "en",
+ "priority": 85,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Din son är sex år och har hostat och pipit i bröstet flera gånger. Berätta om senaste anfallet.",
+   "en": "Your son is six years old and has coughed and wheezed several times. Tell me about the latest attack."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Förra veckan vaknade han klockan tre på natten, andades snabbt och det pep när han andades ut. Vi åkte till akuten.",
+   "en": "Last week he woke up at three at night, breathed fast and wheezed when he breathed out. We went to the emergency department."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Spirometrin i dag visar FEV1 sjuttioåtta procent av förväntat, som förbättrades tolv procent efter luftrörsvidgande. Det talar för astma.",
+   "en": "Spirometry today shows FEV1 seventy-eight percent of expected, which improved twelve percent after bronchodilator. That suggests asthma."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Han har också eksem och blir snorig varje vår. Kan allergi utlösa astman?",
+   "en": "He also has eczema and gets a runny nose every spring. Can allergy trigger the asthma?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, blodprovet visar höga IgE mot björkpollen och kvalster. Pollen, förkylning och ansträngning är vanliga triggers hos barn.",
+   "en": "Yes, the blood test shows high IgE against birch pollen and house dust mites. Pollen, colds and exertion are common triggers in children."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka inhalatorer ska han ha varje dag, och vilken är bara vid behov?",
+   "en": "Which inhalers should he have every day, and which is only when needed?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Budesonid tvåhundra mikrogram morgon och kväll är förebyggande. Salbutamol är akutmedicinen vid pip och hosta, max åtta puffar per dygn hemma.",
+   "en": "Budesonide, two hundred micrograms morning and evening, is preventive. Salbutamol is the rescue medicine for wheezing and cough, at most eight puffs per day at home."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Han har svårt att koordinera inhalatorn. Ska vi använda spacer, andningsbehållare?",
+   "en": "He has difficulty coordinating the inhaler. Should we use a spacer?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, alltid spacer vid hans ålder. Skaka, ett puff i taget, fem lugna andetag. Skölj munnen efter budesonid för att undvika svamp.",
+   "en": "Yes, always a spacer at his age. Shake it, one puff at a time, five calm breaths. Rinse his mouth after budesonide to avoid thrush."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Påverkar kortisoninhalationen hans tillväxt om han använder den i flera år?",
+   "en": "Does the cortisone inhalation affect his growth if he uses it for several years?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid den här dosen är effekten mycket liten, ungefär en halv centimeter första året, och vi följer längd och vikt var sjätte månad.",
+   "en": "At this dose the effect is very small, about half a centimetre in the first year, and we follow height and weight every six months."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad ska förskolan och skolan göra om han får ett anfall på idrotten?",
+   "en": "What should preschool and school do if he has an attack during sports?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi skriver en astmaplan: ge två puffar salbutamol via spacer, upprepa efter tio minuter, ring er och 112 om läpparna blir blå eller han inte orkar prata.",
+   "en": "We will write an asthma plan: give two puffs of salbutamol via spacer, repeat after ten minutes, call you and one one two if his lips turn blue or he cannot manage to talk."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver vi ta bort mattor och tvätta sängkläderna varmt mot kvalster?",
+   "en": "Do we need to remove carpets and wash bedding hot against mites?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tvätta sängkläder i sextio grader varje vecka och vädra sovrummet. Att ta bort husdjur rekommenderar vi bara om symtomen tydligt kopplas till djuret.",
+   "en": "Wash bedding at sixty degrees every week and air the bedroom. We only recommend removing pets if symptoms are clearly linked to the animal."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan han få allergivaccination, immunterapi, mot pollen?",
+   "en": "Can he have allergy vaccination, immunotherapy, against pollen?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Från cirka fem års ålder kan tablettimmunterapi övervägas om mediciner inte räcker. Behandlingen pågår tre år och minskar symtomen långsiktigt.",
+   "en": "From about five years of age, tablet immunotherapy can be considered if medicines are not enough. Treatment lasts three years and reduces symptoms in the long term."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, då hämtar vi spacern på apoteket i dag och lämnar astmaplanen till skolan i morgon.",
+   "en": "Thank you, then we will pick up the spacer at the pharmacy today and give the asthma plan to the school tomorrow."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Din son är sex år och har hostat och pipit i bröstet flera gånger. Berätta om senaste anfallet.",
+   "answer_start": 16.47,
+   "answer_lang": "en",
+   "answer_text": "Your son is six years old and has coughed and wheezed several times. Tell me about the latest attack.",
+   "end": 23.84
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 25.34,
+   "orig_lang": "en",
+   "orig_text": "Last week he woke up at three at night, breathed fast and wheezed when he breathed out. We went to the emergency department.",
+   "answer_start": 41.56,
+   "answer_lang": "sv",
+   "answer_text": "Förra veckan vaknade han klockan tre på natten, andades snabbt och det pep när han andades ut. Vi åkte till akuten.",
+   "end": 51.19
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 52.69,
+   "orig_lang": "sv",
+   "orig_text": "Spirometrin i dag visar FEV1 sjuttioåtta procent av förväntat, som förbättrades tolv procent efter luftrörsvidgande. Det talar för astma.",
+   "answer_start": 74.55,
+   "answer_lang": "en",
+   "answer_text": "Spirometry today shows FEV1 seventy-eight percent of expected, which improved twelve percent after bronchodilator. That suggests asthma.",
+   "end": 84.95
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 86.45,
+   "orig_lang": "en",
+   "orig_text": "He also has eczema and gets a runny nose every spring. Can allergy trigger the asthma?",
+   "answer_start": 99.07,
+   "answer_lang": "sv",
+   "answer_text": "Han har också eksem och blir snorig varje vår. Kan allergi utlösa astman?",
+   "end": 106.94
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 108.44,
+   "orig_lang": "sv",
+   "orig_text": "Ja, blodprovet visar höga IgE mot björkpollen och kvalster. Pollen, förkylning och ansträngning är vanliga triggers hos barn.",
+   "answer_start": 129.71,
+   "answer_lang": "en",
+   "answer_text": "Yes, the blood test shows high IgE against birch pollen and house dust mites. Pollen, colds and exertion are common triggers in children.",
+   "end": 140.39
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 141.89,
+   "orig_lang": "en",
+   "orig_text": "Which inhalers should he have every day, and which is only when needed?",
+   "answer_start": 151.0,
+   "answer_lang": "sv",
+   "answer_text": "Vilka inhalatorer ska han ha varje dag, och vilken är bara vid behov?",
+   "end": 156.76
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 158.26,
+   "orig_lang": "sv",
+   "orig_text": "Budesonid tvåhundra mikrogram morgon och kväll är förebyggande. Salbutamol är akutmedicinen vid pip och hosta, max åtta puffar per dygn hemma.",
+   "answer_start": 180.18,
+   "answer_lang": "en",
+   "answer_text": "Budesonide, two hundred micrograms morning and evening, is preventive. Salbutamol is the rescue medicine for wheezing and cough, at most eight puffs per day at home.",
+   "end": 191.99
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 193.49,
+   "orig_lang": "en",
+   "orig_text": "He has difficulty coordinating the inhaler. Should we use a spacer?",
+   "answer_start": 204.52,
+   "answer_lang": "sv",
+   "answer_text": "Han har svårt att koordinera inhalatorn. Ska vi använda spacer, andningsbehållare?",
+   "end": 212.81
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 214.31,
+   "orig_lang": "sv",
+   "orig_text": "Ja, alltid spacer vid hans ålder. Skaka, ett puff i taget, fem lugna andetag. Skölj munnen efter budesonid för att undvika svamp.",
+   "answer_start": 239.07,
+   "answer_lang": "en",
+   "answer_text": "Yes, always a spacer at his age. Shake it, one puff at a time, five calm breaths. Rinse his mouth after budesonide to avoid thrush.",
+   "end": 250.52
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 252.02,
+   "orig_lang": "en",
+   "orig_text": "Does the cortisone inhalation affect his growth if he uses it for several years?",
+   "answer_start": 262.3,
+   "answer_lang": "sv",
+   "answer_text": "Påverkar kortisoninhalationen hans tillväxt om han använder den i flera år?",
+   "end": 268.86
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 270.36,
+   "orig_lang": "sv",
+   "orig_text": "Vid den här dosen är effekten mycket liten, ungefär en halv centimeter första året, och vi följer längd och vikt var sjätte månad.",
+   "answer_start": 287.54,
+   "answer_lang": "en",
+   "answer_text": "At this dose the effect is very small, about half a centimetre in the first year, and we follow height and weight every six months.",
+   "end": 296.2
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 297.7,
+   "orig_lang": "en",
+   "orig_text": "What should preschool and school do if he has an attack during sports?",
+   "answer_start": 306.81,
+   "answer_lang": "sv",
+   "answer_text": "Vad ska förskolan och skolan göra om han får ett anfall på idrotten?",
+   "end": 312.14
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 313.64,
+   "orig_lang": "sv",
+   "orig_text": "Vi skriver en astmaplan: ge två puffar salbutamol via spacer, upprepa efter tio minuter, ring er och 112 om läpparna blir blå eller han inte orkar prata.",
+   "answer_start": 335.46,
+   "answer_lang": "en",
+   "answer_text": "We will write an asthma plan: give two puffs of salbutamol via spacer, repeat after ten minutes, call you and one one two if his lips turn blue or he cannot manage to talk.",
+   "end": 347.08
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 348.58,
+   "orig_lang": "en",
+   "orig_text": "Do we need to remove carpets and wash bedding hot against mites?",
+   "answer_start": 356.94,
+   "answer_lang": "sv",
+   "answer_text": "Behöver vi ta bort mattor och tvätta sängkläderna varmt mot kvalster?",
+   "end": 362.4
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 363.9,
+   "orig_lang": "sv",
+   "orig_text": "Tvätta sängkläder i sextio grader varje vecka och vädra sovrummet. Att ta bort husdjur rekommenderar vi bara om symtomen tydligt kopplas till djuret.",
+   "answer_start": 385.28,
+   "answer_lang": "en",
+   "answer_text": "Wash bedding at sixty degrees every week and air the bedroom. We only recommend removing pets if symptoms are clearly linked to the animal.",
+   "end": 394.48
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 395.98,
+   "orig_lang": "en",
+   "orig_text": "Can he have allergy vaccination, immunotherapy, against pollen?",
+   "answer_start": 405.0,
+   "answer_lang": "sv",
+   "answer_text": "Kan han få allergivaccination, immunterapi, mot pollen?",
+   "end": 410.59
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 412.09,
+   "orig_lang": "sv",
+   "orig_text": "Från cirka fem års ålder kan tablettimmunterapi övervägas om mediciner inte räcker. Behandlingen pågår tre år och minskar symtomen långsiktigt.",
+   "answer_start": 434.06,
+   "answer_lang": "en",
+   "answer_text": "From about five years of age, tablet immunotherapy can be considered if medicines are not enough. Treatment lasts three years and reduces symptoms in the long term.",
+   "end": 445.46
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 446.96,
+   "orig_lang": "en",
+   "orig_text": "Thank you, then we will pick up the spacer at the pharmacy today and give the asthma plan to the school tomorrow.",
+   "answer_start": 459.49,
+   "answer_lang": "sv",
+   "answer_text": "Tack, då hämtar vi spacern på apoteket i dag och lämnar astmaplanen till skolan i morgon.",
+   "end": 466.19
+  }
+ ],
+ "duration": 468.51
+}

@@ -1,0 +1,316 @@
+{
+ "title": "心脏专科：心绞痛 (Hjärtmottagning – kärlkramp / angina pectoris)",
+ "lang": "en",
+ "priority": 45,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Välkommen till hjärtmottagningen. Remissen gäller bröstsmärta vid ansträngning. Kan du beskriva besvären?",
+   "en": "Welcome to the cardiology clinic. The referral concerns chest pain on exertion. Can you describe the symptoms?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "När jag går uppför backen till bussen får jag ett tryck mitt i bröstet, som strålar ut i vänster arm. Det går över efter tre till fem minuters vila.",
+   "en": "When I walk up the hill to the bus I get a pressure in the middle of my chest, which radiates into my left arm. It goes away after three to five minutes of rest."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hur länge har det pågått, och har smärtan förändrats? Får du den även i vila eller på natten?",
+   "en": "How long has it been going on, and has the pain changed? Do you get it at rest or at night as well?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det började för ungefär två månader sedan. Nu räcker det med tvåhundra meter på plan mark, men i vila har jag aldrig ont.",
+   "en": "It started about two months ago. Now two hundred metres on flat ground is enough, but at rest I never have pain."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blir du andfådd, kallsvettig eller illamående samtidigt? Har du svimmat eller känt hjärtklappning?",
+   "en": "Do you get short of breath, cold-sweaty or nauseous at the same time? Have you fainted or felt palpitations?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag blir lite andfådd och svettig. Ingen svimning, men pulsen känns snabb. Jag röker tio cigaretter om dagen sedan tjugo år.",
+   "en": "I get a little short of breath and sweaty. No fainting, but my pulse feels fast. I have smoked ten cigarettes a day for twenty years."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ditt blodtryck är 152 genom 88 och EKG visar inga akuta förändringar. Kolesterolet var 5,8 och LDL 3,6, vilket är för högt.",
+   "en": "Your blood pressure is one hundred fifty-two over eighty-eight and the ECG shows no acute changes. Cholesterol was five point eight and LDL three point six, which is too high."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Betyder det att jag har haft en hjärtinfarkt? Min far fick en infarkt vid femtiosju års ålder.",
+   "en": "Does that mean I have had a heart attack? My father had an infarction at the age of fifty-seven."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, troponinet var normalt och mönstret talar för stabil kärlkramp, alltså förträngningar i kranskärlen, inte en akut infarkt.",
+   "en": "No, troponin was normal and the pattern suggests stable angina, that is, narrowings in the coronary arteries, not an acute infarction."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka undersökningar behövs? Jag är rädd för en operation.",
+   "en": "Which examinations are needed? I am afraid of an operation."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi gör ett arbets-EKG och en datortomografi av kranskärlen inom två veckor. Vid svår förträngning kan ballongvidgning med stent bli aktuellt.",
+   "en": "We will do an exercise ECG and a CT scan of the coronary arteries within two weeks. With severe narrowing, balloon dilation with a stent may become relevant."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det medicin som hjälper direkt när smärtan kommer?",
+   "en": "Is there medicine that helps straight away when the pain comes?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, nitroglycerinspray under tungan, en till två doser. Sitt ner och vänta fem minuter. Hjälper det inte ska du ringa 112 direkt.",
+   "en": "Yes, nitroglycerin spray under the tongue, one to two doses. Sit down and wait five minutes. If it does not help, call one one two straight away."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag ta andra tabletter varje dag också?",
+   "en": "Should I take other tablets every day as well?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi sätter in acetylsalicylsyra 75 milligram dagligen, atorvastatin 40 milligram till natten och metoprolol 50 milligram på morgonen.",
+   "en": "We will start acetylsalicylic acid, seventy-five milligrams daily, atorvastatin, forty milligrams at night, and metoprolol, fifty milligrams in the morning."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag fortsätta arbeta som lagerarbetare och träna?",
+   "en": "Can I continue working as a warehouse worker and exercising?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Undvik tung ansträngning som utlöser smärta tills undersökningarna är klara. Sluta röka helt; vi erbjuder rökavvänjning. Återbesök om fyra veckor.",
+   "en": "Avoid heavy exertion that triggers pain until the examinations are finished. Stop smoking completely; we offer smoking cessation help. Follow-up in four weeks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag förstår. Om smärtan varar mer än femton minuter i vila ringer jag 112.",
+   "en": "I understand. If the pain lasts more than fifteen minutes at rest I will call one one two."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till hjärtmottagningen. Remissen gäller bröstsmärta vid ansträngning. Kan du beskriva besvären?",
+   "answer_start": 19.05,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the cardiology clinic. The referral concerns chest pain on exertion. Can you describe the symptoms?",
+   "end": 28.34
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 29.84,
+   "orig_lang": "en",
+   "orig_text": "When I walk up the hill to the bus I get a pressure in the middle of my chest, which radiates into my left arm. It goes away after three to five minutes of rest.",
+   "answer_start": 49.24,
+   "answer_lang": "sv",
+   "answer_text": "När jag går uppför backen till bussen får jag ett tryck mitt i bröstet, som strålar ut i vänster arm. Det går över efter tre till fem minuters vila.",
+   "end": 60.25
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 61.75,
+   "orig_lang": "sv",
+   "orig_text": "Hur länge har det pågått, och har smärtan förändrats? Får du den även i vila eller på natten?",
+   "answer_start": 77.34,
+   "answer_lang": "en",
+   "answer_text": "How long has it been going on, and has the pain changed? Do you get it at rest or at night as well?",
+   "end": 84.61
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 86.11,
+   "orig_lang": "en",
+   "orig_text": "It started about two months ago. Now two hundred metres on flat ground is enough, but at rest I never have pain.",
+   "answer_start": 101.86,
+   "answer_lang": "sv",
+   "answer_text": "Det började för ungefär två månader sedan. Nu räcker det med tvåhundra meter på plan mark, men i vila har jag aldrig ont.",
+   "end": 111.85
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 113.35,
+   "orig_lang": "sv",
+   "orig_text": "Blir du andfådd, kallsvettig eller illamående samtidigt? Har du svimmat eller känt hjärtklappning?",
+   "answer_start": 130.27,
+   "answer_lang": "en",
+   "answer_text": "Do you get short of breath, cold-sweaty or nauseous at the same time? Have you fainted or felt palpitations?",
+   "end": 138.5
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 140.0,
+   "orig_lang": "en",
+   "orig_text": "I get a little short of breath and sweaty. No fainting, but my pulse feels fast. I have smoked ten cigarettes a day for twenty years.",
+   "answer_start": 160.15,
+   "answer_lang": "sv",
+   "answer_text": "Jag blir lite andfådd och svettig. Ingen svimning, men pulsen känns snabb. Jag röker tio cigaretter om dagen sedan tjugo år.",
+   "end": 172.0
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 173.5,
+   "orig_lang": "sv",
+   "orig_text": "Ditt blodtryck är 152 genom 88 och EKG visar inga akuta förändringar. Kolesterolet var 5,8 och LDL 3,6, vilket är för högt.",
+   "answer_start": 198.92,
+   "answer_lang": "en",
+   "answer_text": "Your blood pressure is one hundred fifty-two over eighty-eight and the ECG shows no acute changes. Cholesterol was five point eight and LDL three point six, which is too high.",
+   "end": 211.49
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 212.99,
+   "orig_lang": "en",
+   "orig_text": "Does that mean I have had a heart attack? My father had an infarction at the age of fifty-seven.",
+   "answer_start": 226.03,
+   "answer_lang": "sv",
+   "answer_text": "Betyder det att jag har haft en hjärtinfarkt? Min far fick en infarkt vid femtiosju års ålder.",
+   "end": 234.12
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 235.62,
+   "orig_lang": "sv",
+   "orig_text": "Nej, troponinet var normalt och mönstret talar för stabil kärlkramp, alltså förträngningar i kranskärlen, inte en akut infarkt.",
+   "answer_start": 253.93,
+   "answer_lang": "en",
+   "answer_text": "No, troponin was normal and the pattern suggests stable angina, that is, narrowings in the coronary arteries, not an acute infarction.",
+   "end": 263.75
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 265.25,
+   "orig_lang": "en",
+   "orig_text": "Which examinations are needed? I am afraid of an operation.",
+   "answer_start": 275.62,
+   "answer_lang": "sv",
+   "answer_text": "Vilka undersökningar behövs? Jag är rädd för en operation.",
+   "end": 281.91
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 283.41,
+   "orig_lang": "sv",
+   "orig_text": "Vi gör ett arbets-EKG och en datortomografi av kranskärlen inom två veckor. Vid svår förträngning kan ballongvidgning med stent bli aktuellt.",
+   "answer_start": 304.95,
+   "answer_lang": "en",
+   "answer_text": "We will do an exercise ECG and a CT scan of the coronary arteries within two weeks. With severe narrowing, balloon dilation with a stent may become relevant.",
+   "end": 316.38
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 317.88,
+   "orig_lang": "en",
+   "orig_text": "Is there medicine that helps straight away when the pain comes?",
+   "answer_start": 325.96,
+   "answer_lang": "sv",
+   "answer_text": "Finns det medicin som hjälper direkt när smärtan kommer?",
+   "end": 330.55
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 332.05,
+   "orig_lang": "sv",
+   "orig_text": "Ja, nitroglycerinspray under tungan, en till två doser. Sitt ner och vänta fem minuter. Hjälper det inte ska du ringa 112 direkt.",
+   "answer_start": 356.39,
+   "answer_lang": "en",
+   "answer_text": "Yes, nitroglycerin spray under the tongue, one to two doses. Sit down and wait five minutes. If it does not help, call one one two straight away.",
+   "end": 368.56
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 370.06,
+   "orig_lang": "en",
+   "orig_text": "Should I take other tablets every day as well?",
+   "answer_start": 376.61,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag ta andra tabletter varje dag också?",
+   "end": 380.48
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 381.98,
+   "orig_lang": "sv",
+   "orig_text": "Vi sätter in acetylsalicylsyra 75 milligram dagligen, atorvastatin 40 milligram till natten och metoprolol 50 milligram på morgonen.",
+   "answer_start": 400.57,
+   "answer_lang": "en",
+   "answer_text": "We will start acetylsalicylic acid, seventy-five milligrams daily, atorvastatin, forty milligrams at night, and metoprolol, fifty milligrams in the morning.",
+   "end": 412.06
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 413.56,
+   "orig_lang": "en",
+   "orig_text": "Can I continue working as a warehouse worker and exercising?",
+   "answer_start": 421.73,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag fortsätta arbeta som lagerarbetare och träna?",
+   "end": 426.56
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 428.06,
+   "orig_lang": "sv",
+   "orig_text": "Undvik tung ansträngning som utlöser smärta tills undersökningarna är klara. Sluta röka helt; vi erbjuder rökavvänjning. Återbesök om fyra veckor.",
+   "answer_start": 453.11,
+   "answer_lang": "en",
+   "answer_text": "Avoid heavy exertion that triggers pain until the examinations are finished. Stop smoking completely; we offer smoking cessation help. Follow-up in four weeks.",
+   "end": 465.56
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 467.06,
+   "orig_lang": "en",
+   "orig_text": "I understand. If the pain lasts more than fifteen minutes at rest I will call one one two.",
+   "answer_start": 480.66,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår. Om smärtan varar mer än femton minuter i vila ringer jag 112.",
+   "end": 488.65
+  }
+ ],
+ "duration": 490.98
+}

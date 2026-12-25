@@ -1,0 +1,316 @@
+{
+ "title": "感染科：乙型与丙型肝炎 (Infektion – hepatit B och C)",
+ "lang": "en",
+ "priority": 68,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Proverna visar HBsAg positivt, alltså kronisk hepatit B, och antikroppar mot hepatit C. Vi behöver komplettera med virusmängder.",
+   "en": "The tests show HBsAg positive, that is, chronic hepatitis B, and antibodies against hepatitis C. We need to supplement with viral loads."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är 40 år och föddes i ett land där hepatit B är vanligt. Betyder det att levern är skadad?",
+   "en": "I am forty years old and was born in a country where hepatitis B is common. Does that mean my liver is damaged?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "ALAT är 78, HBV-DNA 25 000 enheter per milliliter och HBeAg negativt. Fibroskanning visar 8,5 kilopascal, måttlig fibros, inte cirros.",
+   "en": "ALT is seventy-eight, HBV DNA twenty-five thousand units per millilitre and HBeAg negative. Fibroscan shows eight point five kilopascals, moderate fibrosis, not cirrhosis."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag medicin mot hepatit B?",
+   "en": "Do I need medicine against hepatitis B?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, med förhöjt ALAT, hög virusmängd och fibros rekommenderas entekavir 0,5 milligram dagligen eller tenofovir. Behandlingen undertrycker viruset men botar sällan helt.",
+   "en": "Yes, with raised ALT, high viral load and fibrosis, entecavir, zero point five milligrams daily, or tenofovir is recommended. Treatment suppresses the virus but rarely cures it completely."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Och hepatit C, kan den botas?",
+   "en": "And hepatitis C — can it be cured?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "HCV-RNA är positivt. Direkta antivirala medel, till exempel sofosbuvir och velpatasvir i tolv veckor, botar över 95 procent. Vi kontrollerar interaktioner och genotyp vid behov.",
+   "en": "HCV RNA is positive. Direct antiviral agents, for example sofosbuvir and velpatasvir for twelve weeks, cure over ninety-five percent. We check interactions and genotype if needed."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur smittar det till min familj?",
+   "en": "How does it spread to my family?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Via blod och oskyddat sex, inte via mat, kramar eller gemensam toalett. Partner och barn ska testas och vaccineras mot hepatit B med tre doser.",
+   "en": "Via blood and unprotected sex, not via food, hugs or a shared toilet. Partner and children should be tested and vaccinated against hepatitis B with three doses."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag dricka alkohol eller ta paracetamol?",
+   "en": "Can I drink alcohol or take paracetamol?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Undvik alkohol helt vid fibros. Paracetamol upp till två gram per dygn är oftast säkert, men undvik överdos och vissa naturläkemedel.",
+   "en": "Avoid alcohol completely with fibrosis. Paracetamol up to two grams per day is usually safe, but avoid overdose and certain herbal medicines."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur följer ni levern framöver?",
+   "en": "How do you follow the liver in future?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blodprover var tredje till sjätte månad, ultraljud var sjätte månad för att upptäcka levercancer tidigt, samt AFP. Alfafetoprotein ensamt räcker inte.",
+   "en": "Blood tests every three to six months, ultrasound every six months to detect liver cancer early, and AFP. Alpha-fetoprotein alone is not enough."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag bli smittsam igen efter hepatit C-behandling?",
+   "en": "Can I become infectious again after hepatitis C treatment?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid utläkning är viruset borta, men du kan smittas på nytt vid ny blodexponering. Antikroppar förblir positiva livet ut.",
+   "en": "When cured the virus is gone, but you can be infected anew with new blood exposure. Antibodies remain positive for life."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När börjar vi behandlingen?",
+   "en": "When do we start treatment?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Efter prov för HIV, njurfunktion och graviditetstest nästa vecka. Sjuksköterskan bokar uppföljning om fyra veckor.",
+   "en": "After tests for HIV, kidney function and a pregnancy test next week. The nurse will book follow-up in four weeks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, jag tar med min partner för testning.",
+   "en": "Thank you, I will bring my partner for testing."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Proverna visar HBsAg positivt, alltså kronisk hepatit B, och antikroppar mot hepatit C. Vi behöver komplettera med virusmängder.",
+   "answer_start": 20.69,
+   "answer_lang": "en",
+   "answer_text": "The tests show HBsAg positive, that is, chronic hepatitis B, and antibodies against hepatitis C. We need to supplement with viral loads.",
+   "end": 32.33
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 33.83,
+   "orig_lang": "en",
+   "orig_text": "I am forty years old and was born in a country where hepatitis B is common. Does that mean my liver is damaged?",
+   "answer_start": 49.35,
+   "answer_lang": "sv",
+   "answer_text": "Jag är 40 år och föddes i ett land där hepatit B är vanligt. Betyder det att levern är skadad?",
+   "end": 58.48
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 59.98,
+   "orig_lang": "sv",
+   "orig_text": "ALAT är 78, HBV-DNA 25 000 enheter per milliliter och HBeAg negativt. Fibroskanning visar 8,5 kilopascal, måttlig fibros, inte cirros.",
+   "answer_start": 86.89,
+   "answer_lang": "en",
+   "answer_text": "ALT is seventy-eight, HBV DNA twenty-five thousand units per millilitre and HBeAg negative. Fibroscan shows eight point five kilopascals, moderate fibrosis, not cirrhosis.",
+   "end": 101.36
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 102.86,
+   "orig_lang": "en",
+   "orig_text": "Do I need medicine against hepatitis B?",
+   "answer_start": 109.63,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag medicin mot hepatit B?",
+   "end": 113.62
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 115.12,
+   "orig_lang": "sv",
+   "orig_text": "Ja, med förhöjt ALAT, hög virusmängd och fibros rekommenderas entekavir 0,5 milligram dagligen eller tenofovir. Behandlingen undertrycker viruset men botar sällan helt.",
+   "answer_start": 142.65,
+   "answer_lang": "en",
+   "answer_text": "Yes, with raised ALT, high viral load and fibrosis, entecavir, zero point five milligrams daily, or tenofovir is recommended. Treatment suppresses the virus but rarely cures it completely.",
+   "end": 157.33
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 158.83,
+   "orig_lang": "en",
+   "orig_text": "And hepatitis C — can it be cured?",
+   "answer_start": 165.46,
+   "answer_lang": "sv",
+   "answer_text": "Och hepatit C, kan den botas?",
+   "end": 169.37
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 170.87,
+   "orig_lang": "sv",
+   "orig_text": "HCV-RNA är positivt. Direkta antivirala medel, till exempel sofosbuvir och velpatasvir i tolv veckor, botar över 95 procent. Vi kontrollerar interaktioner och genotyp vid behov.",
+   "answer_start": 202.44,
+   "answer_lang": "en",
+   "answer_text": "HCV RNA is positive. Direct antiviral agents, for example sofosbuvir and velpatasvir for twelve weeks, cure over ninety-five percent. We check interactions and genotype if needed.",
+   "end": 217.34
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 218.84,
+   "orig_lang": "en",
+   "orig_text": "How does it spread to my family?",
+   "answer_start": 224.79,
+   "answer_lang": "sv",
+   "answer_text": "Hur smittar det till min familj?",
+   "end": 227.89
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 229.39,
+   "orig_lang": "sv",
+   "orig_text": "Via blod och oskyddat sex, inte via mat, kramar eller gemensam toalett. Partner och barn ska testas och vaccineras mot hepatit B med tre doser.",
+   "answer_start": 252.9,
+   "answer_lang": "en",
+   "answer_text": "Via blood and unprotected sex, not via food, hugs or a shared toilet. Partner and children should be tested and vaccinated against hepatitis B with three doses.",
+   "end": 264.97
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 266.47,
+   "orig_lang": "en",
+   "orig_text": "Can I drink alcohol or take paracetamol?",
+   "answer_start": 273.19,
+   "answer_lang": "sv",
+   "answer_text": "Får jag dricka alkohol eller ta paracetamol?",
+   "end": 277.54
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 279.04,
+   "orig_lang": "sv",
+   "orig_text": "Undvik alkohol helt vid fibros. Paracetamol upp till två gram per dygn är oftast säkert, men undvik överdos och vissa naturläkemedel.",
+   "answer_start": 300.48,
+   "answer_lang": "en",
+   "answer_text": "Avoid alcohol completely with fibrosis. Paracetamol up to two grams per day is usually safe, but avoid overdose and certain herbal medicines.",
+   "end": 311.55
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 313.05,
+   "orig_lang": "en",
+   "orig_text": "How do you follow the liver in future?",
+   "answer_start": 319.41,
+   "answer_lang": "sv",
+   "answer_text": "Hur följer ni levern framöver?",
+   "end": 323.06
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 324.56,
+   "orig_lang": "sv",
+   "orig_text": "Blodprover var tredje till sjätte månad, ultraljud var sjätte månad för att upptäcka levercancer tidigt, samt AFP. Alfafetoprotein ensamt räcker inte.",
+   "answer_start": 347.46,
+   "answer_lang": "en",
+   "answer_text": "Blood tests every three to six months, ultrasound every six months to detect liver cancer early, and AFP. Alpha-fetoprotein alone is not enough.",
+   "end": 358.84
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 360.34,
+   "orig_lang": "en",
+   "orig_text": "Can I become infectious again after hepatitis C treatment?",
+   "answer_start": 368.79,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag bli smittsam igen efter hepatit C-behandling?",
+   "end": 373.38
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 374.88,
+   "orig_lang": "sv",
+   "orig_text": "Vid utläkning är viruset borta, men du kan smittas på nytt vid ny blodexponering. Antikroppar förblir positiva livet ut.",
+   "answer_start": 394.56,
+   "answer_lang": "en",
+   "answer_text": "When cured the virus is gone, but you can be infected anew with new blood exposure. Antibodies remain positive for life.",
+   "end": 403.52
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 405.02,
+   "orig_lang": "en",
+   "orig_text": "When do we start treatment?",
+   "answer_start": 410.78,
+   "answer_lang": "sv",
+   "answer_text": "När börjar vi behandlingen?",
+   "end": 414.0
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 415.5,
+   "orig_lang": "sv",
+   "orig_text": "Efter prov för HIV, njurfunktion och graviditetstest nästa vecka. Sjuksköterskan bokar uppföljning om fyra veckor.",
+   "answer_start": 434.93,
+   "answer_lang": "en",
+   "answer_text": "After tests for HIV, kidney function and a pregnancy test next week. The nurse will book follow-up in four weeks.",
+   "end": 443.77
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 445.27,
+   "orig_lang": "en",
+   "orig_text": "Thank you, I will bring my partner for testing.",
+   "answer_start": 452.46,
+   "answer_lang": "sv",
+   "answer_text": "Tack, jag tar med min partner för testning.",
+   "end": 456.4
+  }
+ ],
+ "duration": 458.71
+}

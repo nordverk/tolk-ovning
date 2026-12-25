@@ -1,0 +1,316 @@
+{
+ "title": "儿科：儿童发育评估 (Barnmedicin – utvecklingsbedömning)",
+ "lang": "en",
+ "priority": 86,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Er dotter är två och ett halvt år. Barnavårdscentralen remitterade för sen språkutveckling. Vad kan hon säga i dag?",
+   "en": "Your daughter is two and a half years old. The child health centre referred her for late language development. What can she say today?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hon säger kanske tio ord, som mamma, vatten och boll, men inga tvåordssatser. Hon pekar mycket i stället.",
+   "en": "She says maybe ten words, like mummy, water and ball, but no two-word sentences. She points a lot instead."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Förstår hon enkla uppmaningar, till exempel hämta skorna, utan att ni pekar?",
+   "en": "Does she understand simple instructions, for example fetch your shoes, without you pointing?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, hon förstår det mesta och hämtar rätt sak. Hon leker med dockor och matar dem låtsas.",
+   "en": "Yes, she understands most things and fetches the right item. She plays with dolls and pretends to feed them."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är bra tecken för förståelse och lek. Har hörseln kontrollerats, och hade hon många öroninflammationer?",
+   "en": "Those are good signs for understanding and play. Has her hearing been checked, and did she have many ear infections?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hon hade vätska bakom trumhinnan förra året och fick rör i öronen. Hörseltestet efteråt var normalt.",
+   "en": "She had fluid behind the eardrum last year and got tubes in her ears. The hearing test afterwards was normal."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi gör en utvecklingsbedömning med lekobservation, och logopeden testar språkförståelse och uttryck. Det tar ungefär fyrtiofem minuter.",
+   "en": "We will do a developmental assessment with play observation, and the speech therapist tests language understanding and expression. It takes about forty-five minutes."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är det autism? Hon tittar oss i ögonen men leker helst ensam på förskolan.",
+   "en": "Is it autism? She looks us in the eyes but prefers to play alone at preschool."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ensamlek är vanligt vid två och ett halvt år. Vi screenar ändå social kommunikation, men jag ser ögonkontakt, delad glädje och pekande för att visa saker.",
+   "en": "Playing alone is common at two and a half years. We still screen social communication, but I see eye contact, shared joy and pointing to show things."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hon gick vid fjorton månader och springer nu, men snubblar ofta. Ska motoriken också bedömas?",
+   "en": "She walked at fourteen months and runs now, but often trips. Should motor skills also be assessed?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, fysioterapeut och arbetsterapeut ingår i teamet. Vi kontrollerar också syn, tillväxt och om hon äter varierat.",
+   "en": "Yes, a physiotherapist and occupational therapist are part of the team. We also check vision, growth and whether she eats a varied diet."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad kan vi göra hemma för att hjälpa språket? Vi talar kinesiska hemma och svenska på förskolan.",
+   "en": "What can we do at home to help language? We speak Chinese at home and Swedish at preschool."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Fortsätt med båda språken, flerspråkighet försenar inte utvecklingen. Läs bilderböcker femton minuter dagligen, benämn saker och vänta på hennes svar.",
+   "en": "Continue with both languages — multilingualism does not delay development. Read picture books fifteen minutes daily, name things and wait for her answer."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska vi begränsa skärmtid? Hon tittar på surfplatta en timme varje kväll.",
+   "en": "Should we limit screen time? She watches a tablet for an hour every evening."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "För barn under tre år rekommenderas högst en timme, helst tillsammans med en vuxen som pratar om innehållet.",
+   "en": "For children under three years, at most one hour is recommended, preferably together with an adult who talks about the content."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När får vi svar på bedömningen och eventuell träning hos logoped?",
+   "en": "When do we get the assessment result and possible speech therapy?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Teamet sammanfattar om tre veckor. Om språkförseningen kvarstår erbjuder vi logopedträning varannan vecka och handledning till förskolan.",
+   "en": "The team summarises in three weeks. If the language delay persists we offer speech therapy every two weeks and guidance to the preschool."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, det känns bra att flera specialister tittar tillsammans i stället för att vi väntar.",
+   "en": "Thank you, it feels good that several specialists look together instead of us waiting."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Er dotter är två och ett halvt år. Barnavårdscentralen remitterade för sen språkutveckling. Vad kan hon säga i dag?",
+   "answer_start": 20.12,
+   "answer_lang": "en",
+   "answer_text": "Your daughter is two and a half years old. The child health centre referred her for late language development. What can she say today?",
+   "end": 29.92
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 31.42,
+   "orig_lang": "en",
+   "orig_text": "She says maybe ten words, like mummy, water and ball, but no two-word sentences. She points a lot instead.",
+   "answer_start": 48.53,
+   "answer_lang": "sv",
+   "answer_text": "Hon säger kanske tio ord, som mamma, vatten och boll, men inga tvåordssatser. Hon pekar mycket i stället.",
+   "end": 58.73
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 60.23,
+   "orig_lang": "sv",
+   "orig_text": "Förstår hon enkla uppmaningar, till exempel hämta skorna, utan att ni pekar?",
+   "answer_start": 72.28,
+   "answer_lang": "en",
+   "answer_text": "Does she understand simple instructions, for example fetch your shoes, without you pointing?",
+   "end": 78.54
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 80.04,
+   "orig_lang": "en",
+   "orig_text": "Yes, she understands most things and fetches the right item. She plays with dolls and pretends to feed them.",
+   "answer_start": 95.23,
+   "answer_lang": "sv",
+   "answer_text": "Ja, hon förstår det mesta och hämtar rätt sak. Hon leker med dockor och matar dem låtsas.",
+   "end": 103.57
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 105.07,
+   "orig_lang": "sv",
+   "orig_text": "Det är bra tecken för förståelse och lek. Har hörseln kontrollerats, och hade hon många öroninflammationer?",
+   "answer_start": 122.38,
+   "answer_lang": "en",
+   "answer_text": "Those are good signs for understanding and play. Has her hearing been checked, and did she have many ear infections?",
+   "end": 130.69
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 132.19,
+   "orig_lang": "en",
+   "orig_text": "She had fluid behind the eardrum last year and got tubes in her ears. The hearing test afterwards was normal.",
+   "answer_start": 147.52,
+   "answer_lang": "sv",
+   "answer_text": "Hon hade vätska bakom trumhinnan förra året och fick rör i öronen. Hörseltestet efteråt var normalt.",
+   "end": 156.46
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 157.96,
+   "orig_lang": "sv",
+   "orig_text": "Vi gör en utvecklingsbedömning med lekobservation, och logopeden testar språkförståelse och uttryck. Det tar ungefär fyrtiofem minuter.",
+   "answer_start": 178.61,
+   "answer_lang": "en",
+   "answer_text": "We will do a developmental assessment with play observation, and the speech therapist tests language understanding and expression. It takes about forty-five minutes.",
+   "end": 189.87
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 191.37,
+   "orig_lang": "en",
+   "orig_text": "Is it autism? She looks us in the eyes but prefers to play alone at preschool.",
+   "answer_start": 203.1,
+   "answer_lang": "sv",
+   "answer_text": "Är det autism? Hon tittar oss i ögonen men leker helst ensam på förskolan.",
+   "end": 210.56
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 212.06,
+   "orig_lang": "sv",
+   "orig_text": "Ensamlek är vanligt vid två och ett halvt år. Vi screenar ändå social kommunikation, men jag ser ögonkontakt, delad glädje och pekande för att visa saker.",
+   "answer_start": 235.68,
+   "answer_lang": "en",
+   "answer_text": "Playing alone is common at two and a half years. We still screen social communication, but I see eye contact, shared joy and pointing to show things.",
+   "end": 246.48
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 247.98,
+   "orig_lang": "en",
+   "orig_text": "She walked at fourteen months and runs now, but often trips. Should motor skills also be assessed?",
+   "answer_start": 262.47,
+   "answer_lang": "sv",
+   "answer_text": "Hon gick vid fjorton månader och springer nu, men snubblar ofta. Ska motoriken också bedömas?",
+   "end": 271.19
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 272.69,
+   "orig_lang": "sv",
+   "orig_text": "Ja, fysioterapeut och arbetsterapeut ingår i teamet. Vi kontrollerar också syn, tillväxt och om hon äter varierat.",
+   "answer_start": 292.77,
+   "answer_lang": "en",
+   "answer_text": "Yes, a physiotherapist and occupational therapist are part of the team. We also check vision, growth and whether she eats a varied diet.",
+   "end": 302.92
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 304.42,
+   "orig_lang": "en",
+   "orig_text": "What can we do at home to help language? We speak Chinese at home and Swedish at preschool.",
+   "answer_start": 317.83,
+   "answer_lang": "sv",
+   "answer_text": "Vad kan vi göra hemma för att hjälpa språket? Vi talar kinesiska hemma och svenska på förskolan.",
+   "end": 326.1
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 327.6,
+   "orig_lang": "sv",
+   "orig_text": "Fortsätt med båda språken, flerspråkighet försenar inte utvecklingen. Läs bilderböcker femton minuter dagligen, benämn saker och vänta på hennes svar.",
+   "answer_start": 350.03,
+   "answer_lang": "en",
+   "answer_text": "Continue with both languages — multilingualism does not delay development. Read picture books fifteen minutes daily, name things and wait for her answer.",
+   "end": 360.88
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 362.38,
+   "orig_lang": "en",
+   "orig_text": "Should we limit screen time? She watches a tablet for an hour every evening.",
+   "answer_start": 374.06,
+   "answer_lang": "sv",
+   "answer_text": "Ska vi begränsa skärmtid? Hon tittar på surfplatta en timme varje kväll.",
+   "end": 381.32
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 382.82,
+   "orig_lang": "sv",
+   "orig_text": "För barn under tre år rekommenderas högst en timme, helst tillsammans med en vuxen som pratar om innehållet.",
+   "answer_start": 397.42,
+   "answer_lang": "en",
+   "answer_text": "For children under three years, at most one hour is recommended, preferably together with an adult who talks about the content.",
+   "end": 405.87
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 407.37,
+   "orig_lang": "en",
+   "orig_text": "When do we get the assessment result and possible speech therapy?",
+   "answer_start": 415.68,
+   "answer_lang": "sv",
+   "answer_text": "När får vi svar på bedömningen och eventuell träning hos logoped?",
+   "end": 421.05
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 422.55,
+   "orig_lang": "sv",
+   "orig_text": "Teamet sammanfattar om tre veckor. Om språkförseningen kvarstår erbjuder vi logopedträning varannan vecka och handledning till förskolan.",
+   "answer_start": 442.82,
+   "answer_lang": "en",
+   "answer_text": "The team summarises in three weeks. If the language delay persists we offer speech therapy every two weeks and guidance to the preschool.",
+   "end": 452.23
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 453.73,
+   "orig_lang": "en",
+   "orig_text": "Thank you, it feels good that several specialists look together instead of us waiting.",
+   "answer_start": 464.01,
+   "answer_lang": "sv",
+   "answer_text": "Tack, det känns bra att flera specialister tittar tillsammans i stället för att vi väntar.",
+   "end": 470.27
+  }
+ ],
+ "duration": 472.58
+}

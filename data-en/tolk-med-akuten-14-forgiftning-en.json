@@ -1,0 +1,299 @@
+{
+ "title": "急诊：中毒与服药过量 (Akuten – förgiftning, läkemedelsöverdos)",
+ "lang": "en",
+ "priority": 44,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du fördes hit efter att ha tagit för många tabletter. Vad tog du, hur många och när?",
+   "en": "Hello, you were brought here after taking too many tablets. What did you take, how many, and when?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Paracetamol, tjugo tabletter om femhundra milligram, för ungefär en timme sedan. Jag ångrar mig och blev rädd.",
+   "en": "Paracetamol, twenty tablets of five hundred milligrams, about an hour ago. I regret it and became frightened."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är tio gram, en farlig dos för levern. Tog du något annat, alkohol eller lugnande? Var det i suicidsyfte?",
+   "en": "That is ten grams, a dangerous dose for the liver. Did you take anything else, alcohol or sedatives? Was it with suicidal intent?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Bara paracetamol och ett glas vin. Jag ville försvinna en stund, men nu vill jag leva. Jag ringde själv 112.",
+   "en": "Only paracetamol and a glass of wine. I wanted to disappear for a while, but now I want to live. I called one one two myself."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det var bra att du larmade snabbt. Är du illamående, yr eller har du ont i magen? Hur mycket väger du?",
+   "en": "It was good that you alerted quickly. Are you nauseous, dizzy or do you have stomach pain? How much do you weigh?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Lite illamående. Jag väger sextioåtta kilo. Inga allergier.",
+   "en": "A little nauseous. I weigh sixty-eight kilos. No allergies."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Eftersom det gått en timme kan aktivt kol fortfarande hjälpa till att binda läkemedlet i magen. Det smakar illa men minskar upptaget.",
+   "en": "Since an hour has passed, activated charcoal can still help bind the medicine in the stomach. It tastes bad but reduces absorption."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kommer levern att skadas? Jag känner mig nästan normal.",
+   "en": "Will my liver be damaged? I feel almost normal."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Paracetamolskada syns inte direkt, den kommer efter ett till två dygn. Vi tar paracetamolhalt i blodet fyra timmar efter intaget och leverprover.",
+   "en": "Paracetamol damage does not show straight away; it comes after one to two days. We will take the paracetamol level in blood four hours after ingestion, and liver tests."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det motgift?",
+   "en": "Is there an antidote?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, acetylcystein i dropp skyddar levern mycket effektivt om det ges tidigt, helst inom åtta timmar. Vi startar det utifrån provsvar och dos.",
+   "en": "Yes, acetylcysteine in a drip protects the liver very effectively if given early, preferably within eight hours. We start it based on test results and dose."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur länge måste jag stanna? Jag skäms och vill hem.",
+   "en": "How long do I have to stay? I feel ashamed and want to go home."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Minst ett dygn för observation, upprepade prover och dropp i cirka tjugoen timmar om motgift behövs. Vi övervakar puls, blodtryck och medvetande.",
+   "en": "At least a day for observation, repeated tests and a drip for about twenty-one hours if the antidote is needed. We monitor pulse, blood pressure and consciousness."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag prata med psykiatrin också?",
+   "en": "Do I need to talk to psychiatry as well?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, när du är medicinskt stabil gör psykiatrijouren en bedömning av mående och suicidrisk, och vi planerar stöd och uppföljning tillsammans.",
+   "en": "Yes, when you are medically stable the psychiatric doctor on call will assess your mental state and suicide risk, and we will plan support and follow-up together."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Bra plan. Giftinformationscentralen är också konsulterad för dosberäkningen. Säg till om illamåendet ökar eller du får ont under höger revbensbåge.",
+   "en": "Good plan. The Poisons Information Centre has also been consulted for the dose calculation. Tell us if the nausea increases or you get pain under your right rib cage."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack för att ni inte dömer mig. Jag ska ta emot hjälpen.",
+   "en": "Thank you for not judging me. I will accept the help."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du fördes hit efter att ha tagit för många tabletter. Vad tog du, hur många och när?",
+   "answer_start": 15.4,
+   "answer_lang": "en",
+   "answer_text": "Hello, you were brought here after taking too many tablets. What did you take, how many, and when?",
+   "end": 23.34
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 24.84,
+   "orig_lang": "en",
+   "orig_text": "Paracetamol, twenty tablets of five hundred milligrams, about an hour ago. I regret it and became frightened.",
+   "answer_start": 40.97,
+   "answer_lang": "sv",
+   "answer_text": "Paracetamol, tjugo tabletter om femhundra milligram, för ungefär en timme sedan. Jag ångrar mig och blev rädd.",
+   "end": 51.22
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 52.72,
+   "orig_lang": "sv",
+   "orig_text": "Det är tio gram, en farlig dos för levern. Tog du något annat, alkohol eller lugnande? Var det i suicidsyfte?",
+   "answer_start": 73.98,
+   "answer_lang": "en",
+   "answer_text": "That is ten grams, a dangerous dose for the liver. Did you take anything else, alcohol or sedatives? Was it with suicidal intent?",
+   "end": 84.64
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 86.14,
+   "orig_lang": "en",
+   "orig_text": "Only paracetamol and a glass of wine. I wanted to disappear for a while, but now I want to live. I called one one two myself.",
+   "answer_start": 105.5,
+   "answer_lang": "sv",
+   "answer_text": "Bara paracetamol och ett glas vin. Jag ville försvinna en stund, men nu vill jag leva. Jag ringde själv 112.",
+   "end": 116.74
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 118.24,
+   "orig_lang": "sv",
+   "orig_text": "Det var bra att du larmade snabbt. Är du illamående, yr eller har du ont i magen? Hur mycket väger du?",
+   "answer_start": 136.82,
+   "answer_lang": "en",
+   "answer_text": "It was good that you alerted quickly. Are you nauseous, dizzy or do you have stomach pain? How much do you weigh?",
+   "end": 145.61
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 147.11,
+   "orig_lang": "en",
+   "orig_text": "A little nauseous. I weigh sixty-eight kilos. No allergies.",
+   "answer_start": 159.73,
+   "answer_lang": "sv",
+   "answer_text": "Lite illamående. Jag väger sextioåtta kilo. Inga allergier.",
+   "end": 168.11
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 169.61,
+   "orig_lang": "sv",
+   "orig_text": "Eftersom det gått en timme kan aktivt kol fortfarande hjälpa till att binda läkemedlet i magen. Det smakar illa men minskar upptaget.",
+   "answer_start": 189.42,
+   "answer_lang": "en",
+   "answer_text": "Since an hour has passed, activated charcoal can still help bind the medicine in the stomach. It tastes bad but reduces absorption.",
+   "end": 199.09
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 200.59,
+   "orig_lang": "en",
+   "orig_text": "Will my liver be damaged? I feel almost normal.",
+   "answer_start": 209.75,
+   "answer_lang": "sv",
+   "answer_text": "Kommer levern att skadas? Jag känner mig nästan normal.",
+   "end": 215.85
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 217.35,
+   "orig_lang": "sv",
+   "orig_text": "Paracetamolskada syns inte direkt, den kommer efter ett till två dygn. Vi tar paracetamolhalt i blodet fyra timmar efter intaget och leverprover.",
+   "answer_start": 239.87,
+   "answer_lang": "en",
+   "answer_text": "Paracetamol damage does not show straight away; it comes after one to two days. We will take the paracetamol level in blood four hours after ingestion, and liver tests.",
+   "end": 252.11
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 253.61,
+   "orig_lang": "en",
+   "orig_text": "Is there an antidote?",
+   "answer_start": 259.08,
+   "answer_lang": "sv",
+   "answer_text": "Finns det motgift?",
+   "end": 261.8
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 263.3,
+   "orig_lang": "sv",
+   "orig_text": "Ja, acetylcystein i dropp skyddar levern mycket effektivt om det ges tidigt, helst inom åtta timmar. Vi startar det utifrån provsvar och dos.",
+   "answer_start": 285.67,
+   "answer_lang": "en",
+   "answer_text": "Yes, acetylcysteine in a drip protects the liver very effectively if given early, preferably within eight hours. We start it based on test results and dose.",
+   "end": 297.03
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 298.53,
+   "orig_lang": "en",
+   "orig_text": "How long do I have to stay? I feel ashamed and want to go home.",
+   "answer_start": 309.09,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge måste jag stanna? Jag skäms och vill hem.",
+   "end": 314.83
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 316.33,
+   "orig_lang": "sv",
+   "orig_text": "Minst ett dygn för observation, upprepade prover och dropp i cirka tjugoen timmar om motgift behövs. Vi övervakar puls, blodtryck och medvetande.",
+   "answer_start": 339.18,
+   "answer_lang": "en",
+   "answer_text": "At least a day for observation, repeated tests and a drip for about twenty-one hours if the antidote is needed. We monitor pulse, blood pressure and consciousness.",
+   "end": 350.77
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 352.27,
+   "orig_lang": "en",
+   "orig_text": "Do I need to talk to psychiatry as well?",
+   "answer_start": 358.77,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag prata med psykiatrin också?",
+   "end": 362.52
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 364.02,
+   "orig_lang": "sv",
+   "orig_text": "Ja, när du är medicinskt stabil gör psykiatrijouren en bedömning av mående och suicidrisk, och vi planerar stöd och uppföljning tillsammans.",
+   "answer_start": 382.89,
+   "answer_lang": "en",
+   "answer_text": "Yes, when you are medically stable the psychiatric doctor on call will assess your mental state and suicide risk, and we will plan support and follow-up together.",
+   "end": 392.66
+  },
+  {
+   "turn": 16,
+   "speaker": "doctor",
+   "direction": "en->sv",
+   "start": 394.16,
+   "orig_lang": "en",
+   "orig_text": "Good plan. The Poisons Information Centre has also been consulted for the dose calculation. Tell us if the nausea increases or you get pain under your right rib cage.",
+   "answer_start": 418.71,
+   "answer_lang": "sv",
+   "answer_text": "Bra plan. Giftinformationscentralen är också konsulterad för dosberäkningen. Säg till om illamåendet ökar eller du får ont under höger revbensbåge.",
+   "end": 431.2
+  },
+  {
+   "turn": 17,
+   "speaker": "patient",
+   "direction": "sv->en",
+   "start": 432.7,
+   "orig_lang": "sv",
+   "orig_text": "Tack för att ni inte dömer mig. Jag ska ta emot hjälpen.",
+   "answer_start": 444.17,
+   "answer_lang": "en",
+   "answer_text": "Thank you for not judging me. I will accept the help.",
+   "end": 448.63
+  }
+ ],
+ "duration": 450.91
+}

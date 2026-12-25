@@ -1,0 +1,299 @@
+{
+ "title": "急诊：肾结石绞痛 (Akuten – njurstensanfall)",
+ "lang": "en",
+ "priority": 41,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du har svår smärta i sidan. Beskriv smärtan och var den strålar.",
+   "en": "Hello, you have severe pain in your side. Describe the pain and where it radiates."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det kommer i vågor från höger flank ner mot ljumsken. Det är den värsta smärta jag haft, tio av tio. Jag kan inte ligga still.",
+   "en": "It comes in waves from my right flank down towards my groin. It is the worst pain I have had, ten out of ten. I cannot lie still."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du illamående, kräkningar eller blod i urinen? Kan du kissa normalt?",
+   "en": "Do you have nausea, vomiting or blood in your urine? Can you urinate normally?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag mår illa och kräktes en gång. Urinen är rosa. Jag kissar små skvättar ofta.",
+   "en": "I feel sick and vomited once. My urine is pink. I urinate small amounts often."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du feber eller frossa? Det är viktigt, för sten med infektion är akut farligt.",
+   "en": "Do you have fever or shivering? That is important, because a stone with infection is acutely dangerous."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ingen feber, trettiosju komma fyra. Jag har haft njursten en gång för fem år sedan.",
+   "en": "No fever, thirty-seven point four. I had a kidney stone once five years ago."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det här låter som njurstensanfall, njurkolik. Vi ger diklofenak som stolpiller eller injektion, det hjälper bäst vid sten, plus morfin vid behov.",
+   "en": "This sounds like a kidney stone attack, renal colic. We will give diclofenac as a suppository or injection — it helps best for stones — plus morphine if needed."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tål inte diklofenak, jag får magkatarr. Finns det annat?",
+   "en": "I cannot tolerate diclofenac; I get gastritis. Is there anything else?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då ger vi paracetamol och morfin i stället och läkemedel mot illamående. Vi tar urinprov, blodprover med kreatinin och lågdos datortomografi av urinvägarna.",
+   "en": "Then we will give paracetamol and morphine instead, and medicine for nausea. We will take a urine sample, blood tests with creatinine, and a low-dose CT scan of the urinary tract."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad visar datortomografin?",
+   "en": "What does the CT scan show?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Stenens storlek och läge och om njuren är svullen av stopp, hydronefros. Stenar under fem millimeter passerar oftast själva.",
+   "en": "The stone's size and position and whether the kidney is swollen from blockage, hydronephrosis. Stones under five millimetres usually pass by themselves."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min sten förra gången var fyra millimeter och kom ut efter tre dagar. Jag silade urinen.",
+   "en": "My stone last time was four millimetres and came out after three days. I strained my urine."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Bra, sila urinen den här gången också så vi kan analysera stenen. Den här gången är stenen sex millimeter i urinledaren.",
+   "en": "Good, strain your urine this time too so we can analyse the stone. This time the stone is six millimetres in the ureter."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver den opereras bort?",
+   "en": "Does it need to be operated out?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Sex millimeter kan passera men tar längre tid. Urologen bedömer om du behöver stötvågsbehandling eller ureteroskopi, särskilt om smärtan inte släpper.",
+   "en": "Six millimetres can pass but takes longer. The urologist will assess whether you need shock-wave treatment or ureteroscopy, especially if the pain does not ease."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag söka igen akut?",
+   "en": "When should I seek emergency care again?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid feber över trettioåtta och fem, frossa, om du inte kan kissa, kräks så du inte får i dig medicin eller smärtan blir okontrollerbar. Då kan det behövas avlastning med kateter i njuren.",
+   "en": "With fever over thirty-eight point five, shivering, if you cannot urinate, vomit so you cannot take medicine, or the pain becomes uncontrollable. Then drainage with a catheter in the kidney may be needed."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du har svår smärta i sidan. Beskriv smärtan och var den strålar.",
+   "answer_start": 13.34,
+   "answer_lang": "en",
+   "answer_text": "Hello, you have severe pain in your side. Describe the pain and where it radiates.",
+   "end": 19.91
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 21.41,
+   "orig_lang": "en",
+   "orig_text": "It comes in waves from my right flank down towards my groin. It is the worst pain I have had, ten out of ten. I cannot lie still.",
+   "answer_start": 41.19,
+   "answer_lang": "sv",
+   "answer_text": "Det kommer i vågor från höger flank ner mot ljumsken. Det är den värsta smärta jag haft, tio av tio. Jag kan inte ligga still.",
+   "end": 52.29
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 53.79,
+   "orig_lang": "sv",
+   "orig_text": "Har du illamående, kräkningar eller blod i urinen? Kan du kissa normalt?",
+   "answer_start": 68.01,
+   "answer_lang": "en",
+   "answer_text": "Do you have nausea, vomiting or blood in your urine? Can you urinate normally?",
+   "end": 74.18
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 75.68,
+   "orig_lang": "en",
+   "orig_text": "I feel sick and vomited once. My urine is pink. I urinate small amounts often.",
+   "answer_start": 90.59,
+   "answer_lang": "sv",
+   "answer_text": "Jag mår illa och kräktes en gång. Urinen är rosa. Jag kissar små skvättar ofta.",
+   "end": 99.86
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 101.36,
+   "orig_lang": "sv",
+   "orig_text": "Har du feber eller frossa? Det är viktigt, för sten med infektion är akut farligt.",
+   "answer_start": 116.02,
+   "answer_lang": "en",
+   "answer_text": "Do you have fever or shivering? That is important, because a stone with infection is acutely dangerous.",
+   "end": 123.67
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 125.17,
+   "orig_lang": "en",
+   "orig_text": "No fever, thirty-seven point four. I had a kidney stone once five years ago.",
+   "answer_start": 137.93,
+   "answer_lang": "sv",
+   "answer_text": "Ingen feber, trettiosju komma fyra. Jag har haft njursten en gång för fem år sedan.",
+   "end": 146.31
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 147.81,
+   "orig_lang": "sv",
+   "orig_text": "Det här låter som njurstensanfall, njurkolik. Vi ger diklofenak som stolpiller eller injektion, det hjälper bäst vid sten, plus morfin vid behov.",
+   "answer_start": 170.61,
+   "answer_lang": "en",
+   "answer_text": "This sounds like a kidney stone attack, renal colic. We will give diclofenac as a suppository or injection — it helps best for stones — plus morphine if needed.",
+   "end": 182.16
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 183.66,
+   "orig_lang": "en",
+   "orig_text": "I cannot tolerate diclofenac; I get gastritis. Is there anything else?",
+   "answer_start": 195.67,
+   "answer_lang": "sv",
+   "answer_text": "Jag tål inte diklofenak, jag får magkatarr. Finns det annat?",
+   "end": 202.83
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 204.33,
+   "orig_lang": "sv",
+   "orig_text": "Då ger vi paracetamol och morfin i stället och läkemedel mot illamående. Vi tar urinprov, blodprover med kreatinin och lågdos datortomografi av urinvägarna.",
+   "answer_start": 228.86,
+   "answer_lang": "en",
+   "answer_text": "Then we will give paracetamol and morphine instead, and medicine for nausea. We will take a urine sample, blood tests with creatinine, and a low-dose CT scan of the urinary tract.",
+   "end": 241.87
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 243.37,
+   "orig_lang": "en",
+   "orig_text": "What does the CT scan show?",
+   "answer_start": 249.44,
+   "answer_lang": "sv",
+   "answer_text": "Vad visar datortomografin?",
+   "end": 252.75
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 254.25,
+   "orig_lang": "sv",
+   "orig_text": "Stenens storlek och läge och om njuren är svullen av stopp, hydronefros. Stenar under fem millimeter passerar oftast själva.",
+   "answer_start": 275.01,
+   "answer_lang": "en",
+   "answer_text": "The stone's size and position and whether the kidney is swollen from blockage, hydronephrosis. Stones under five millimetres usually pass by themselves.",
+   "end": 286.0
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 287.5,
+   "orig_lang": "en",
+   "orig_text": "My stone last time was four millimetres and came out after three days. I strained my urine.",
+   "answer_start": 301.24,
+   "answer_lang": "sv",
+   "answer_text": "Min sten förra gången var fyra millimeter och kom ut efter tre dagar. Jag silade urinen.",
+   "end": 309.96
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 311.46,
+   "orig_lang": "sv",
+   "orig_text": "Bra, sila urinen den här gången också så vi kan analysera stenen. Den här gången är stenen sex millimeter i urinledaren.",
+   "answer_start": 331.49,
+   "answer_lang": "en",
+   "answer_text": "Good, strain your urine this time too so we can analyse the stone. This time the stone is six millimetres in the ureter.",
+   "end": 340.4
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 341.9,
+   "orig_lang": "en",
+   "orig_text": "Does it need to be operated out?",
+   "answer_start": 347.87,
+   "answer_lang": "sv",
+   "answer_text": "Behöver den opereras bort?",
+   "end": 351.13
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 352.63,
+   "orig_lang": "sv",
+   "orig_text": "Sex millimeter kan passera men tar längre tid. Urologen bedömer om du behöver stötvågsbehandling eller ureteroskopi, särskilt om smärtan inte släpper.",
+   "answer_start": 375.68,
+   "answer_lang": "en",
+   "answer_text": "Six millimetres can pass but takes longer. The urologist will assess whether you need shock-wave treatment or ureteroscopy, especially if the pain does not ease.",
+   "end": 386.92
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 388.42,
+   "orig_lang": "en",
+   "orig_text": "When should I seek emergency care again?",
+   "answer_start": 394.85,
+   "answer_lang": "sv",
+   "answer_text": "När ska jag söka igen akut?",
+   "end": 398.19
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 399.69,
+   "orig_lang": "sv",
+   "orig_text": "Vid feber över trettioåtta och fem, frossa, om du inte kan kissa, kräks så du inte får i dig medicin eller smärtan blir okontrollerbar. Då kan det behövas avlastning med kateter i njuren.",
+   "answer_start": 426.52,
+   "answer_lang": "en",
+   "answer_text": "With fever over thirty-eight point five, shivering, if you cannot urinate, vomit so you cannot take medicine, or the pain becomes uncontrollable. Then drainage with a catheter in the kidney may be needed.",
+   "end": 440.2
+  }
+ ],
+ "duration": 442.48
+}

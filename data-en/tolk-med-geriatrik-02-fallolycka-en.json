@@ -1,0 +1,316 @@
+{
+ "title": "老年医学：跌倒事故 (Geriatrik – fallolycka)",
+ "lang": "en",
+ "priority": 95,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du kom in med ambulans efter ett fall hemma i natt. Kan du berätta vad som hände?",
+   "en": "You came in by ambulance after a fall at home last night. Can you tell me what happened?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag gick upp för att gå på toaletten klockan tre. Det svartnade för ögonen och jag föll mot badkarskanten.",
+   "en": "I got up to go to the toilet at three o'clock. Everything went black before my eyes and I fell against the edge of the bath."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du slagit i huvudet, och tar du blodförtunnande läkemedel?",
+   "en": "Did you hit your head, and do you take blood-thinning medicine?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har en bula i pannan och tar apixaban fem milligram två gånger om dagen för förmaksflimmer.",
+   "en": "I have a bump on my forehead and take apixaban, five milligrams twice a day, for atrial fibrillation."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då gör vi en datortomografi av hjärnan för att utesluta blödning, och röntgen av höften och handleden eftersom du har ont där.",
+   "en": "Then we do a CT scan of the brain to rule out bleeding, and X-rays of hip and wrist since you have pain there."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Höften gör ont med sju av tio, men jag kan röra benet lite. Har jag brutit något?",
+   "en": "My hip hurts seven out of ten, but I can move my leg a little. Have I broken anything?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Röntgen visar ingen höftfraktur, bara en kraftig stukning och blåmärken. Handleden är inte heller bruten.",
+   "en": "The X-ray shows no hip fracture, only a severe sprain and bruising. Your wrist is not broken either."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det var skönt. Jag var rädd för en operation och att aldrig komma hem igen.",
+   "en": "That is a relief. I was afraid of surgery and never coming home again."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi tar blodprover, EKG och blodtryck liggande och stående. Ditt blodvärde är lågt, nittioåtta, vilket kan bidra till yrsel.",
+   "en": "We take blood tests, ECG and blood pressure lying and standing. Your blood count is low, ninety-eight, which can contribute to dizziness."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tar zopiklon för att sova. Kan den ha gjort mig vinglig?",
+   "en": "I take zopiclone to sleep. Can it have made me unsteady?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, sömnmedel ökar fallrisken hos äldre. Vi trappar ner den långsamt och ser över alla läkemedel som sänker blodtrycket.",
+   "en": "Yes, sleeping medicines increase fall risk in older people. We taper it slowly and review all medicines that lower blood pressure."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag bor ensam i en tvåa på tredje våningen utan hiss. Trapporna är tunga.",
+   "en": "I live alone in a two-room flat on the third floor without a lift. The stairs are hard."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Fysioterapeuten provar ut en rollator och tränar trappgång med dig. Kommunen kan installera trygghetslarm och handtag i badrummet.",
+   "en": "The physiotherapist will fit a rollator and practise stair walking with you. The municipality can install a safety alarm and handles in the bathroom."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag undersökas för benskörhet? Min syster bröt lårbenshalsen förra året.",
+   "en": "Do I need to be investigated for osteoporosis? My sister broke her femoral neck last year."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, efter ett fall med låg energi gör vi bentäthetsmätning, DEXA, och kontrollerar D-vitamin och kalcium.",
+   "en": "Yes, after a low-energy fall we do bone density measurement, DEXA, and check vitamin D and calcium."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När får jag åka hem?",
+   "en": "When can I go home?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om datortomografin är normal och du kan gå med rollatorn får du åka hem i morgon med hemtjänst den första veckan.",
+   "en": "If the CT scan is normal and you can walk with the rollator, you can go home tomorrow with home care for the first week."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Jag ska tända lampan och sitta en stund på sängkanten innan jag går upp på natten.",
+   "en": "Thank you. I will turn on the light and sit a while on the edge of the bed before getting up at night."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du kom in med ambulans efter ett fall hemma i natt. Kan du berätta vad som hände?",
+   "answer_start": 13.53,
+   "answer_lang": "en",
+   "answer_text": "You came in by ambulance after a fall at home last night. Can you tell me what happened?",
+   "end": 20.25
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 21.75,
+   "orig_lang": "en",
+   "orig_text": "I got up to go to the toilet at three o'clock. Everything went black before my eyes and I fell against the edge of the bath.",
+   "answer_start": 37.18,
+   "answer_lang": "sv",
+   "answer_text": "Jag gick upp för att gå på toaletten klockan tre. Det svartnade för ögonen och jag föll mot badkarskanten.",
+   "end": 45.75
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 47.25,
+   "orig_lang": "sv",
+   "orig_text": "Har du slagit i huvudet, och tar du blodförtunnande läkemedel?",
+   "answer_start": 57.28,
+   "answer_lang": "en",
+   "answer_text": "Did you hit your head, and do you take blood-thinning medicine?",
+   "end": 61.31
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 62.81,
+   "orig_lang": "en",
+   "orig_text": "I have a bump on my forehead and take apixaban, five milligrams twice a day, for atrial fibrillation.",
+   "answer_start": 76.6,
+   "answer_lang": "sv",
+   "answer_text": "Jag har en bula i pannan och tar apixaban fem milligram två gånger om dagen för förmaksflimmer.",
+   "end": 83.59
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 85.09,
+   "orig_lang": "sv",
+   "orig_text": "Då gör vi en datortomografi av hjärnan för att utesluta blödning, och röntgen av höften och handleden eftersom du har ont där.",
+   "answer_start": 101.43,
+   "answer_lang": "en",
+   "answer_text": "Then we do a CT scan of the brain to rule out bleeding, and X-rays of hip and wrist since you have pain there.",
+   "end": 108.46
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 109.96,
+   "orig_lang": "en",
+   "orig_text": "My hip hurts seven out of ten, but I can move my leg a little. Have I broken anything?",
+   "answer_start": 122.95,
+   "answer_lang": "sv",
+   "answer_text": "Höften gör ont med sju av tio, men jag kan röra benet lite. Har jag brutit något?",
+   "end": 130.95
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 132.45,
+   "orig_lang": "sv",
+   "orig_text": "Röntgen visar ingen höftfraktur, bara en kraftig stukning och blåmärken. Handleden är inte heller bruten.",
+   "answer_start": 149.65,
+   "answer_lang": "en",
+   "answer_text": "The X-ray shows no hip fracture, only a severe sprain and bruising. Your wrist is not broken either.",
+   "end": 157.47
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 158.97,
+   "orig_lang": "en",
+   "orig_text": "That is a relief. I was afraid of surgery and never coming home again.",
+   "answer_start": 169.76,
+   "answer_lang": "sv",
+   "answer_text": "Det var skönt. Jag var rädd för en operation och att aldrig komma hem igen.",
+   "end": 176.42
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 177.92,
+   "orig_lang": "sv",
+   "orig_text": "Vi tar blodprover, EKG och blodtryck liggande och stående. Ditt blodvärde är lågt, nittioåtta, vilket kan bidra till yrsel.",
+   "answer_start": 199.0,
+   "answer_lang": "en",
+   "answer_text": "We take blood tests, ECG and blood pressure lying and standing. Your blood count is low, ninety-eight, which can contribute to dizziness.",
+   "end": 209.34
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 210.84,
+   "orig_lang": "en",
+   "orig_text": "I take zopiclone to sleep. Can it have made me unsteady?",
+   "answer_start": 220.56,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar zopiklon för att sova. Kan den ha gjort mig vinglig?",
+   "end": 226.47
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 227.97,
+   "orig_lang": "sv",
+   "orig_text": "Ja, sömnmedel ökar fallrisken hos äldre. Vi trappar ner den långsamt och ser över alla läkemedel som sänker blodtrycket.",
+   "answer_start": 247.82,
+   "answer_lang": "en",
+   "answer_text": "Yes, sleeping medicines increase fall risk in older people. We taper it slowly and review all medicines that lower blood pressure.",
+   "end": 257.25
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 258.75,
+   "orig_lang": "en",
+   "orig_text": "I live alone in a two-room flat on the third floor without a lift. The stairs are hard.",
+   "answer_start": 271.65,
+   "answer_lang": "sv",
+   "answer_text": "Jag bor ensam i en tvåa på tredje våningen utan hiss. Trapporna är tunga.",
+   "end": 279.33
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 280.83,
+   "orig_lang": "sv",
+   "orig_text": "Fysioterapeuten provar ut en rollator och tränar trappgång med dig. Kommunen kan installera trygghetslarm och handtag i badrummet.",
+   "answer_start": 300.37,
+   "answer_lang": "en",
+   "answer_text": "The physiotherapist will fit a rollator and practise stair walking with you. The municipality can install a safety alarm and handles in the bathroom.",
+   "end": 310.64
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 312.14,
+   "orig_lang": "en",
+   "orig_text": "Do I need to be investigated for osteoporosis? My sister broke her femoral neck last year.",
+   "answer_start": 326.07,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag undersökas för benskörhet? Min syster bröt lårbenshalsen förra året.",
+   "end": 334.35
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 335.85,
+   "orig_lang": "sv",
+   "orig_text": "Ja, efter ett fall med låg energi gör vi bentäthetsmätning, DEXA, och kontrollerar D-vitamin och kalcium.",
+   "answer_start": 353.42,
+   "answer_lang": "en",
+   "answer_text": "Yes, after a low-energy fall we do bone density measurement, DEXA, and check vitamin D and calcium.",
+   "end": 361.08
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 362.58,
+   "orig_lang": "en",
+   "orig_text": "When can I go home?",
+   "answer_start": 368.14,
+   "answer_lang": "sv",
+   "answer_text": "När får jag åka hem?",
+   "end": 371.11
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 372.61,
+   "orig_lang": "sv",
+   "orig_text": "Om datortomografin är normal och du kan gå med rollatorn får du åka hem i morgon med hemtjänst den första veckan.",
+   "answer_start": 387.03,
+   "answer_lang": "en",
+   "answer_text": "If the CT scan is normal and you can walk with the rollator, you can go home tomorrow with home care for the first week.",
+   "end": 394.56
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 396.06,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I will turn on the light and sit a while on the edge of the bed before getting up at night.",
+   "answer_start": 409.19,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag ska tända lampan och sitta en stund på sängkanten innan jag går upp på natten.",
+   "end": 416.22
+  }
+ ],
+ "duration": 418.53
+}

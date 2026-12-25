@@ -1,0 +1,282 @@
+{
+ "title": "儿童讯问 Förhör med barn",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "God dag. Ärendet gäller ett förhör med ditt tolvåriga barn, som kan ha bevittnat våld hemma. Jag kommer att ställa frågor och förklara vad som händer steg för steg. Säg till om något är oklart.",
+   "en": "Hello. This case concerns questioning your twelve-year-old child, who may have witnessed violence at home. I'll ask questions and explain step by step what happens next. Please tell me if anything is unclear."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mitt barn har varit tyst och rädd sedan förra veckan. Jag vill inte att förhöret ska göra henne ännu mer orolig.",
+   "en": "My child has been silent and frightened since last week. I don't want questioning to upset her further."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kan du berätta mer detaljerat: när hände det, var befann du dig, och vilka andra personer var inblandade? Det är viktigt att skilja på vad du själv såg och vad andra har berättat.",
+   "en": "Can you tell me in more detail: when did it happen, where were you at the time, and who else was involved? It's important to distinguish what you saw yourself from what others told you."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det var den artonde november, ungefär klockan tjugo. Jag minns det tydligt eftersom jag ringde min syster direkt efteråt. Hon kan bekräfta tidpunkten.",
+   "en": "It was on 18 November at about eight in the evening. I remember clearly because I called my sister immediately afterwards. She can confirm the time."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Den rättsliga grunden finns främst i RB, SoL. Det betyder att vi måste pröva omständigheterna noggrant och att beslutet ska motiveras skriftligt.",
+   "en": "The legal basis is mainly in RB and SoL. This means we must examine the circumstances carefully, and the decision must state reasons in writing."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång tid tar det här? Jag sover dåligt och tänker på ärendet hela tiden. Min familj frågar varje dag vad som händer.",
+   "en": "How long will this take? I sleep badly and think about it all day. My family asks every day how it's progressing."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag förstår oron. Nästa steg är att polisen går igenom underlaget, hör berörda personer och därefter fattar beslut eller lämnar ärendet vidare. Du kommer att få besked skriftligt.",
+   "en": "I understand your concern. The next step is that the police review the material, hear those concerned, then make a decision or refer the case on. You'll receive written notification."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad kostar det för mig? Jag har hört belopp som sextiotvå tusen kronor, men jag vet inte om det gäller mig eller motparten.",
+   "en": "How much do I have to pay? I've heard an amount of 62,000 kronor mentioned, but don't know if it concerns me or the other party."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kostnaden beror på ärendets utgång och på reglerna om avgifter och ersättning. I vissa fall kan rättshjälp, försäkring eller staten stå för kostnaden. Vi kontrollerar det innan något krav skickas till dig.",
+   "en": "Costs depend on the outcome of the case and the rules on fees and compensation. In some cases legal aid, insurance or the state can cover costs. We'll check before sending you any payment request."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har tagit med barnets trygghetsperson och information om skola och hälsa. Räcker det, eller behöver ni original och översättningar också?",
+   "en": "I've brought information about a trusted accompanying person for the child, plus school and health circumstances. Are these enough, or do you also need originals and translations?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är bra underlag. Lämna kopior i dag och behåll originalen tills vi ber om dem. Handlingar på andra språk ska som regel översättas, och översättningen ska vara korrekt och fullständig.",
+   "en": "These documents are good. Hand in copies today and keep originals until we ask for them. Documents in other languages usually need translation, and translations must be accurate and complete."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det här påverkar hela familjen. Barnen märker att jag är stressad, och jag har svårt att koncentrera mig på jobbet.",
+   "en": "This has affected the whole family. The children notice I'm under great stress, and I find it hard to concentrate at work."
+  },
+  {
+   "speaker": "soc",
+   "sv": "När det gäller utgången: förhöret hålls av en särskilt utbildad förhörsledare, spelas in på video och socialtjänsten kan närvara. Inget är avgjort i förväg, och bedömningen bygger på bevisningen och de uppgifter som kommer fram.",
+   "en": "Regarding the outcome: questioning is conducted by specially trained interviewers, is video-recorded, and social services staff can be present. Nothing is decided in advance; assessment is based on the evidence and information presented."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag inte är nöjd med beslutet, kan jag överklaga då? Hur gör jag och hur lång tid har jag på mig?",
+   "en": "If I'm dissatisfied with the decision, can I appeal? How do I do that, and how long do I have?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "I de flesta fall kan beslutet överklagas inom tre veckor från den dag du fick del av det. Överklagandet ska vara skriftligt, ange vilket beslut det gäller och varför du anser att det är fel. Anvisningar följer med beslutet.",
+   "en": "In most cases you can appeal within three weeks of receiving the decision. The appeal must be in writing, stating which decision it concerns and why you think it's wrong. Instructions are enclosed with the decision."
+  },
+  {
+   "speaker": "client",
+   "sv": "Då sammanfattar jag: jag lämnar barnets trygghetsperson och information om skola och hälsa i dag, väntar på skriftligt besked och kontaktar er om något ändras. Stämmer det?",
+   "en": "So to summarise: today I submit information about a trusted accompanying person for the child, plus school and health circumstances, wait for written notification, and contact you if anything changes. Is that right?"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "God dag. Ärendet gäller ett förhör med ditt tolvåriga barn, som kan ha bevittnat våld hemma. Jag kommer att ställa frågor och förklara vad som händer steg för steg. Säg till om något är oklart.",
+   "answer_start": 29.3,
+   "answer_lang": "en",
+   "answer_text": "Hello. This case concerns questioning your twelve-year-old child, who may have witnessed violence at home. I'll ask questions and explain step by step what happens next. Please tell me if anything is unclear.",
+   "end": 44.51
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 46.01,
+   "orig_lang": "en",
+   "orig_text": "My child has been silent and frightened since last week. I don't want questioning to upset her further.",
+   "answer_start": 60.13,
+   "answer_lang": "sv",
+   "answer_text": "Mitt barn har varit tyst och rädd sedan förra veckan. Jag vill inte att förhöret ska göra henne ännu mer orolig.",
+   "end": 68.8
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 70.3,
+   "orig_lang": "sv",
+   "orig_text": "Kan du berätta mer detaljerat: när hände det, var befann du dig, och vilka andra personer var inblandade? Det är viktigt att skilja på vad du själv såg och vad andra har berättat.",
+   "answer_start": 93.43,
+   "answer_lang": "en",
+   "answer_text": "Can you tell me in more detail: when did it happen, where were you at the time, and who else was involved? It's important to distinguish what you saw yourself from what others told you.",
+   "end": 105.04
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 106.54,
+   "orig_lang": "en",
+   "orig_text": "It was on 18 November at about eight in the evening. I remember clearly because I called my sister immediately afterwards. She can confirm the time.",
+   "answer_start": 127.68,
+   "answer_lang": "sv",
+   "answer_text": "Det var den artonde november, ungefär klockan tjugo. Jag minns det tydligt eftersom jag ringde min syster direkt efteråt. Hon kan bekräfta tidpunkten.",
+   "end": 140.77
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 142.27,
+   "orig_lang": "sv",
+   "orig_text": "Den rättsliga grunden finns främst i RB, SoL. Det betyder att vi måste pröva omständigheterna noggrant och att beslutet ska motiveras skriftligt.",
+   "answer_start": 163.61,
+   "answer_lang": "en",
+   "answer_text": "The legal basis is mainly in RB and SoL. This means we must examine the circumstances carefully, and the decision must state reasons in writing.",
+   "end": 174.36
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 175.86,
+   "orig_lang": "en",
+   "orig_text": "How long will this take? I sleep badly and think about it all day. My family asks every day how it's progressing.",
+   "answer_start": 193.72,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid tar det här? Jag sover dåligt och tänker på ärendet hela tiden. Min familj frågar varje dag vad som händer.",
+   "end": 205.08
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 206.58,
+   "orig_lang": "sv",
+   "orig_text": "Jag förstår oron. Nästa steg är att polisen går igenom underlaget, hör berörda personer och därefter fattar beslut eller lämnar ärendet vidare. Du kommer att få besked skriftligt.",
+   "answer_start": 233.87,
+   "answer_lang": "en",
+   "answer_text": "I understand your concern. The next step is that the police review the material, hear those concerned, then make a decision or refer the case on. You'll receive written notification.",
+   "end": 246.73
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 248.23,
+   "orig_lang": "en",
+   "orig_text": "How much do I have to pay? I've heard an amount of 62,000 kronor mentioned, but don't know if it concerns me or the other party.",
+   "answer_start": 265.81,
+   "answer_lang": "sv",
+   "answer_text": "Vad kostar det för mig? Jag har hört belopp som sextiotvå tusen kronor, men jag vet inte om det gäller mig eller motparten.",
+   "end": 274.98
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 276.48,
+   "orig_lang": "sv",
+   "orig_text": "Kostnaden beror på ärendets utgång och på reglerna om avgifter och ersättning. I vissa fall kan rättshjälp, försäkring eller staten stå för kostnaden. Vi kontrollerar det innan något krav skickas till dig.",
+   "answer_start": 305.75,
+   "answer_lang": "en",
+   "answer_text": "Costs depend on the outcome of the case and the rules on fees and compensation. In some cases legal aid, insurance or the state can cover costs. We'll check before sending you any payment request.",
+   "end": 320.31
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 321.81,
+   "orig_lang": "en",
+   "orig_text": "I've brought information about a trusted accompanying person for the child, plus school and health circumstances. Are these enough, or do you also need originals and translations?",
+   "answer_start": 343.27,
+   "answer_lang": "sv",
+   "answer_text": "Jag har tagit med barnets trygghetsperson och information om skola och hälsa. Räcker det, eller behöver ni original och översättningar också?",
+   "end": 354.37
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 355.87,
+   "orig_lang": "sv",
+   "orig_text": "Det är bra underlag. Lämna kopior i dag och behåll originalen tills vi ber om dem. Handlingar på andra språk ska som regel översättas, och översättningen ska vara korrekt och fullständig.",
+   "answer_start": 383.17,
+   "answer_lang": "en",
+   "answer_text": "These documents are good. Hand in copies today and keep originals until we ask for them. Documents in other languages usually need translation, and translations must be accurate and complete.",
+   "end": 397.02
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 398.52,
+   "orig_lang": "en",
+   "orig_text": "This has affected the whole family. The children notice I'm under great stress, and I find it hard to concentrate at work.",
+   "answer_start": 414.7,
+   "answer_lang": "sv",
+   "answer_text": "Det här påverkar hela familjen. Barnen märker att jag är stressad, och jag har svårt att koncentrera mig på jobbet.",
+   "end": 423.75
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 425.25,
+   "orig_lang": "sv",
+   "orig_text": "När det gäller utgången: förhöret hålls av en särskilt utbildad förhörsledare, spelas in på video och socialtjänsten kan närvara. Inget är avgjort i förväg, och bedömningen bygger på bevisningen och de uppgifter som kommer fram.",
+   "answer_start": 454.61,
+   "answer_lang": "en",
+   "answer_text": "Regarding the outcome: questioning is conducted by specially trained interviewers, is video-recorded, and social services staff can be present. Nothing is decided in advance; assessment is based on the evidence and information presented.",
+   "end": 470.81
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 472.31,
+   "orig_lang": "en",
+   "orig_text": "If I'm dissatisfied with the decision, can I appeal? How do I do that, and how long do I have?",
+   "answer_start": 486.66,
+   "answer_lang": "sv",
+   "answer_text": "Om jag inte är nöjd med beslutet, kan jag överklaga då? Hur gör jag och hur lång tid har jag på mig?",
+   "end": 495.25
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 496.75,
+   "orig_lang": "sv",
+   "orig_text": "I de flesta fall kan beslutet överklagas inom tre veckor från den dag du fick del av det. Överklagandet ska vara skriftligt, ange vilket beslut det gäller och varför du anser att det är fel. Anvisningar följer med beslutet.",
+   "answer_start": 527.71,
+   "answer_lang": "en",
+   "answer_text": "In most cases you can appeal within three weeks of receiving the decision. The appeal must be in writing, stating which decision it concerns and why you think it's wrong. Instructions are enclosed with the decision.",
+   "end": 541.94
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 543.44,
+   "orig_lang": "en",
+   "orig_text": "So to summarise: today I submit information about a trusted accompanying person for the child, plus school and health circumstances, wait for written notification, and contact you if anything changes. Is that right?",
+   "answer_start": 570.1,
+   "answer_lang": "sv",
+   "answer_text": "Då sammanfattar jag: jag lämnar barnets trygghetsperson och information om skola och hälsa i dag, väntar på skriftligt besked och kontaktar er om något ändras. Stämmer det?",
+   "end": 583.13
+  }
+ ],
+ "duration": 585.37
+}

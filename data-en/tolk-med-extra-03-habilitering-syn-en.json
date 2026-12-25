@@ -1,0 +1,316 @@
+{
+ "title": "视力康复：低视力、辅助器具与定向行走 (Habilitering syn – synnedsättning, hjälpmedel och orientering)",
+ "lang": "en",
+ "priority": 115,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Välkommen till syncentralen. Ögonläkaren har remitterat dig eftersom synskärpan är nedsatt trots glasögon. Vad är svårast i vardagen?",
+   "en": "Welcome to the vision centre. The eye doctor referred you because visual acuity is reduced despite glasses. What is hardest in everyday life?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag kan inte läsa post eller tidningen, och jag känner inte igen ansikten på avstånd. I starkt ljus blir det ännu sämre.",
+   "en": "I cannot read post or the newspaper, and I do not recognise faces at a distance. In strong light it becomes even worse."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi mäter synskärpa, kontrastseende och synfält, och provar förstoringshjälpmedel. Har du diabetes eller någon annan sjukdom som påverkar ögonen?",
+   "en": "We measure visual acuity, contrast vision and visual field, and try magnifying aids. Do you have diabetes or another disease affecting the eyes?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har åldersförändringar i gula fläcken. Injektionerna har bromsat det, men läsningen är fortfarande svår.",
+   "en": "I have age-related macular degeneration. Injections have slowed it, but reading is still difficult."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då kan en förstorande kamera med skärm, så kallad CCTV, göra text stor och öka kontrasten. Ett handförstoringsglas med belysning kan passa för etiketter och priser.",
+   "en": "Then a magnifying camera with screen, so-called CCTV, can make text large and increase contrast. A hand magnifier with lighting can suit labels and prices."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hemma snubblar jag på trösklar och hittar inte saker i köket. Vad kan jag göra?",
+   "en": "At home I trip on thresholds and cannot find things in the kitchen. What can I do?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Bra och jämn belysning, kontrastmarkeringar på trappsteg och kanter samt fasta platser för saker hjälper. Arbetsterapeuten kan göra ett hembesök och föreslå anpassningar.",
+   "en": "Good, even lighting, contrast markings on steps and edges, and fixed places for things help. The occupational therapist can make a home visit and suggest adaptations."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vågar inte gå till affären ensam längre, särskilt när det är mörkt.",
+   "en": "I no longer dare go to the shop alone, especially when it is dark."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vår orienteringsinstruktör kan träna en säker väg med dig, med eller utan vit käpp. Käppen visar också för andra att du ser dåligt.",
+   "en": "Our orientation instructor can train a safe route with you, with or without a white cane. The cane also shows others that you see poorly."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag ansöka om färdtjänst eller ledsagare för längre resor?",
+   "en": "Can I apply for transport service or a companion for longer journeys?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, kommunen beslutar om färdtjänst efter ansökan och läkarintyg om funktionsnedsättningen. Vi kan skriva ett intyg som beskriver dina svårigheter att resa kollektivt.",
+   "en": "Yes, the municipality decides on transport service after application and a doctor's certificate about the functional impairment. We can write a certificate describing your difficulties travelling by public transport."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag saknar att läsa böcker. Finns det talböcker på kinesiska?",
+   "en": "I miss reading books. Are there audiobooks in Chinese?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Biblioteket kan hjälpa dig med talböcker via Legimus om du har en läsnedsättning, och utbudet på andra språk växer. Vi visar också talsyntes i mobilen.",
+   "en": "The library can help you with audiobooks via Legimus if you have a reading impairment, and the range in other languages is growing. We also show text-to-speech on your phone."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Mobilen är svår eftersom texten är liten. Kan ni ställa in större text och röststyrning?",
+   "en": "The phone is difficult because text is small. Can you set larger text and voice control?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, vi går igenom förstoring, hög kontrast och skärmläsare steg för steg, och skriver en enkel instruktion med stor stil.",
+   "en": "Yes, we go through magnification, high contrast and screen reader step by step, and write simple instructions in large print."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur ofta ska jag komma tillbaka, och vad händer om synen försämras snabbt?",
+   "en": "How often should I come back, and what happens if vision deteriorates quickly?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi följer upp om tre månader. Vid plötslig synförlust, en skugga i synfältet eller många nya blixtar ska du kontakta ögonakuten samma dag.",
+   "en": "We follow up in three months. With sudden vision loss, a shadow in the visual field or many new flashes you should contact eye emergency care the same day."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, det känns tryggt att få träna i lugn takt.",
+   "en": "Thank you, it feels reassuring to train at a calm pace."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till syncentralen. Ögonläkaren har remitterat dig eftersom synskärpan är nedsatt trots glasögon. Vad är svårast i vardagen?",
+   "answer_start": 23.12,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the vision centre. The eye doctor referred you because visual acuity is reduced despite glasses. What is hardest in everyday life?",
+   "end": 34.09
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 35.59,
+   "orig_lang": "en",
+   "orig_text": "I cannot read post or the newspaper, and I do not recognise faces at a distance. In strong light it becomes even worse.",
+   "answer_start": 52.28,
+   "answer_lang": "sv",
+   "answer_text": "Jag kan inte läsa post eller tidningen, och jag känner inte igen ansikten på avstånd. I starkt ljus blir det ännu sämre.",
+   "end": 61.65
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 63.15,
+   "orig_lang": "sv",
+   "orig_text": "Vi mäter synskärpa, kontrastseende och synfält, och provar förstoringshjälpmedel. Har du diabetes eller någon annan sjukdom som påverkar ögonen?",
+   "answer_start": 85.9,
+   "answer_lang": "en",
+   "answer_text": "We measure visual acuity, contrast vision and visual field, and try magnifying aids. Do you have diabetes or another disease affecting the eyes?",
+   "end": 96.84
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 98.34,
+   "orig_lang": "en",
+   "orig_text": "I have age-related macular degeneration. Injections have slowed it, but reading is still difficult.",
+   "answer_start": 112.74,
+   "answer_lang": "sv",
+   "answer_text": "Jag har åldersförändringar i gula fläcken. Injektionerna har bromsat det, men läsningen är fortfarande svår.",
+   "end": 122.56
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 124.06,
+   "orig_lang": "sv",
+   "orig_text": "Då kan en förstorande kamera med skärm, så kallad CCTV, göra text stor och öka kontrasten. Ett handförstoringsglas med belysning kan passa för etiketter och priser.",
+   "answer_start": 148.88,
+   "answer_lang": "en",
+   "answer_text": "Then a magnifying camera with screen, so-called CCTV, can make text large and increase contrast. A hand magnifier with lighting can suit labels and prices.",
+   "end": 161.02
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 162.52,
+   "orig_lang": "en",
+   "orig_text": "At home I trip on thresholds and cannot find things in the kitchen. What can I do?",
+   "answer_start": 174.81,
+   "answer_lang": "sv",
+   "answer_text": "Hemma snubblar jag på trösklar och hittar inte saker i köket. Vad kan jag göra?",
+   "end": 182.04
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 183.54,
+   "orig_lang": "sv",
+   "orig_text": "Bra och jämn belysning, kontrastmarkeringar på trappsteg och kanter samt fasta platser för saker hjälper. Arbetsterapeuten kan göra ett hembesök och föreslå anpassningar.",
+   "answer_start": 206.9,
+   "answer_lang": "en",
+   "answer_text": "Good, even lighting, contrast markings on steps and edges, and fixed places for things help. The occupational therapist can make a home visit and suggest adaptations.",
+   "end": 219.12
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 220.62,
+   "orig_lang": "en",
+   "orig_text": "I no longer dare go to the shop alone, especially when it is dark.",
+   "answer_start": 229.73,
+   "answer_lang": "sv",
+   "answer_text": "Jag vågar inte gå till affären ensam längre, särskilt när det är mörkt.",
+   "end": 235.23
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 236.73,
+   "orig_lang": "sv",
+   "orig_text": "Vår orienteringsinstruktör kan träna en säker väg med dig, med eller utan vit käpp. Käppen visar också för andra att du ser dåligt.",
+   "answer_start": 257.15,
+   "answer_lang": "en",
+   "answer_text": "Our orientation instructor can train a safe route with you, with or without a white cane. The cane also shows others that you see poorly.",
+   "end": 266.75
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 268.25,
+   "orig_lang": "en",
+   "orig_text": "Can I apply for transport service or a companion for longer journeys?",
+   "answer_start": 277.59,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag ansöka om färdtjänst eller ledsagare för längre resor?",
+   "end": 282.76
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 284.26,
+   "orig_lang": "sv",
+   "orig_text": "Ja, kommunen beslutar om färdtjänst efter ansökan och läkarintyg om funktionsnedsättningen. Vi kan skriva ett intyg som beskriver dina svårigheter att resa kollektivt.",
+   "answer_start": 308.74,
+   "answer_lang": "en",
+   "answer_text": "Yes, the municipality decides on transport service after application and a doctor's certificate about the functional impairment. We can write a certificate describing your difficulties travelling by public transport.",
+   "end": 322.78
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 324.28,
+   "orig_lang": "en",
+   "orig_text": "I miss reading books. Are there audiobooks in Chinese?",
+   "answer_start": 334.0,
+   "answer_lang": "sv",
+   "answer_text": "Jag saknar att läsa böcker. Finns det talböcker på kinesiska?",
+   "end": 340.63
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 342.13,
+   "orig_lang": "sv",
+   "orig_text": "Biblioteket kan hjälpa dig med talböcker via Legimus om du har en läsnedsättning, och utbudet på andra språk växer. Vi visar också talsyntes i mobilen.",
+   "answer_start": 364.65,
+   "answer_lang": "en",
+   "answer_text": "The library can help you with audiobooks via Legimus if you have a reading impairment, and the range in other languages is growing. We also show text-to-speech on your phone.",
+   "end": 375.74
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 377.24,
+   "orig_lang": "en",
+   "orig_text": "The phone is difficult because text is small. Can you set larger text and voice control?",
+   "answer_start": 390.28,
+   "answer_lang": "sv",
+   "answer_text": "Mobilen är svår eftersom texten är liten. Kan ni ställa in större text och röststyrning?",
+   "end": 398.59
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 400.09,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vi går igenom förstoring, hög kontrast och skärmläsare steg för steg, och skriver en enkel instruktion med stor stil.",
+   "answer_start": 416.38,
+   "answer_lang": "en",
+   "answer_text": "Yes, we go through magnification, high contrast and screen reader step by step, and write simple instructions in large print.",
+   "end": 425.34
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 426.84,
+   "orig_lang": "en",
+   "orig_text": "How often should I come back, and what happens if vision deteriorates quickly?",
+   "answer_start": 436.56,
+   "answer_lang": "sv",
+   "answer_text": "Hur ofta ska jag komma tillbaka, och vad händer om synen försämras snabbt?",
+   "end": 442.3
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 443.8,
+   "orig_lang": "sv",
+   "orig_text": "Vi följer upp om tre månader. Vid plötslig synförlust, en skugga i synfältet eller många nya blixtar ska du kontakta ögonakuten samma dag.",
+   "answer_start": 465.34,
+   "answer_lang": "en",
+   "answer_text": "We follow up in three months. With sudden vision loss, a shadow in the visual field or many new flashes you should contact eye emergency care the same day.",
+   "end": 476.07
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 477.57,
+   "orig_lang": "en",
+   "orig_text": "Thank you, it feels reassuring to train at a calm pace.",
+   "answer_start": 486.07,
+   "answer_lang": "sv",
+   "answer_text": "Tack, det känns tryggt att få träna i lugn takt.",
+   "end": 490.44
+  }
+ ],
+ "duration": 492.75
+}

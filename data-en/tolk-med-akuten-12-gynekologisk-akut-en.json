@@ -1,0 +1,299 @@
+{
+ "title": "急诊：宫外孕妇科急症 (Akuten – gynekologisk akut, misstänkt utomkvedshavandeskap)",
+ "lang": "en",
+ "priority": 42,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du sökte för magsmärta och blödning. När hade du senaste mens och har du gjort graviditetstest?",
+   "en": "Hello, you have come in with stomach pain and bleeding. When was your last period and have you done a pregnancy test?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Senaste mensen var för sju veckor sedan. Testet i morse var positivt, men jag blöder brunt och har ont på vänster sida.",
+   "en": "My last period was seven weeks ago. The test this morning was positive, but I am bleeding brown and have pain on the left side."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hur stark är smärtan och har du varit yr, svimmat eller har ont i axeln?",
+   "en": "How strong is the pain, and have you been dizzy, fainted, or have pain in your shoulder?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Smärtan är sju av tio och kommer i vågor. Jag blev yr på toaletten och det sticker i vänster axel.",
+   "en": "The pain is seven out of ten and comes in waves. I became dizzy on the toilet and it stabs in my left shoulder."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blodtrycket är hundra över sextio och pulsen hundraåtta. Axelssmärta och yrsel kan tyda på blod i buken. Vi tar graviditetshormon, hCG, blodprover och blodgrupp direkt.",
+   "en": "Your blood pressure is one hundred over sixty and your pulse one hundred eight. Shoulder pain and dizziness can suggest blood in the abdomen. We will take pregnancy hormone, hCG, blood tests and blood group straight away."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan det vara missfall? Vi har försökt bli gravida i ett år.",
+   "en": "Could it be a miscarriage? We have been trying to become pregnant for a year."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det kan vara missfall, men vi måste utesluta utomkvedshavandeskap, alltså graviditet i äggledaren. Gynekologen gör vaginalt ultraljud nu.",
+   "en": "It could be a miscarriage, but we must rule out an ectopic pregnancy, that is, pregnancy in the fallopian tube. The gynaecologist will do a vaginal ultrasound now."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad ser ni på ultraljudet?",
+   "en": "What do you see on the ultrasound?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Livmodern är tom och det finns vätska, troligen blod, i buken och en förändring vid vänster äggledare. Det talar starkt för utomkvedshavandeskap.",
+   "en": "The uterus is empty and there is fluid, probably blood, in the abdomen and a change by the left fallopian tube. That strongly suggests an ectopic pregnancy."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är det farligt? Vad händer med graviditeten?",
+   "en": "Is it dangerous? What happens to the pregnancy?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, äggledaren kan spricka och ge livshotande blödning. Tyvärr kan graviditeten inte fortsätta eller flyttas till livmodern. Jag beklagar verkligen.",
+   "en": "Yes, the fallopian tube can rupture and cause life-threatening bleeding. Unfortunately the pregnancy cannot continue or be moved to the uterus. I am truly sorry."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Måste jag opereras?",
+   "en": "Do I need an operation?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Med smärta, yrsel och blod i buken rekommenderar vi titthålsoperation direkt. Ibland kan läkemedlet metotrexat användas vid små, stabila fall utan blödning, men inte här.",
+   "en": "With pain, dizziness and blood in the abdomen we recommend keyhole surgery straight away. Sometimes the medicine methotrexate can be used in small, stable cases without bleeding, but not here."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kommer ni att ta bort äggledaren? Kan jag bli gravid igen?",
+   "en": "Will you remove the fallopian tube? Can I become pregnant again?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om äggledaren är skadad tar vi bort den, annars försöker vi bevara den. Med en frisk äggledare kvar kan de flesta bli gravida igen, men risken för ny utomkvedshavandeskap är förhöjd.",
+   "en": "If the fallopian tube is damaged we remove it; otherwise we try to preserve it. With one healthy fallopian tube left, most people can become pregnant again, but the risk of a new ectopic pregnancy is raised."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vill ringa min partner innan operationen. Får han komma in?",
+   "en": "I want to call my partner before the operation. Can he come in?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Självklart. Du ska vara fastande, vi sätter dropp och beställer blod. Narkosläkaren kommer och pratar med dig om sövningen.",
+   "en": "Of course. You must fast; we will set up a drip and order blood. The anaesthetist will come and talk to you about the anaesthesia."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du sökte för magsmärta och blödning. När hade du senaste mens och har du gjort graviditetstest?",
+   "answer_start": 16.66,
+   "answer_lang": "en",
+   "answer_text": "Hello, you have come in with stomach pain and bleeding. When was your last period and have you done a pregnancy test?",
+   "end": 24.68
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 26.18,
+   "orig_lang": "en",
+   "orig_text": "My last period was seven weeks ago. The test this morning was positive, but I am bleeding brown and have pain on the left side.",
+   "answer_start": 43.53,
+   "answer_lang": "sv",
+   "answer_text": "Senaste mensen var för sju veckor sedan. Testet i morse var positivt, men jag blöder brunt och har ont på vänster sida.",
+   "end": 53.83
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 55.33,
+   "orig_lang": "sv",
+   "orig_text": "Hur stark är smärtan och har du varit yr, svimmat eller har ont i axeln?",
+   "answer_start": 66.57,
+   "answer_lang": "en",
+   "answer_text": "How strong is the pain, and have you been dizzy, fainted, or have pain in your shoulder?",
+   "end": 72.43
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 73.93,
+   "orig_lang": "en",
+   "orig_text": "The pain is seven out of ten and comes in waves. I became dizzy on the toilet and it stabs in my left shoulder.",
+   "answer_start": 89.45,
+   "answer_lang": "sv",
+   "answer_text": "Smärtan är sju av tio och kommer i vågor. Jag blev yr på toaletten och det sticker i vänster axel.",
+   "end": 98.38
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 99.88,
+   "orig_lang": "sv",
+   "orig_text": "Blodtrycket är hundra över sextio och pulsen hundraåtta. Axelssmärta och yrsel kan tyda på blod i buken. Vi tar graviditetshormon, hCG, blodprover och blodgrupp direkt.",
+   "answer_start": 129.15,
+   "answer_lang": "en",
+   "answer_text": "Your blood pressure is one hundred over sixty and your pulse one hundred eight. Shoulder pain and dizziness can suggest blood in the abdomen. We will take pregnancy hormone, hCG, blood tests and blood group straight away.",
+   "end": 144.96
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 146.46,
+   "orig_lang": "en",
+   "orig_text": "Could it be a miscarriage? We have been trying to become pregnant for a year.",
+   "answer_start": 157.25,
+   "answer_lang": "sv",
+   "answer_text": "Kan det vara missfall? Vi har försökt bli gravida i ett år.",
+   "end": 163.7
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 165.2,
+   "orig_lang": "sv",
+   "orig_text": "Det kan vara missfall, men vi måste utesluta utomkvedshavandeskap, alltså graviditet i äggledaren. Gynekologen gör vaginalt ultraljud nu.",
+   "answer_start": 187.43,
+   "answer_lang": "en",
+   "answer_text": "It could be a miscarriage, but we must rule out an ectopic pregnancy, that is, pregnancy in the fallopian tube. The gynaecologist will do a vaginal ultrasound now.",
+   "end": 199.48
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 200.98,
+   "orig_lang": "en",
+   "orig_text": "What do you see on the ultrasound?",
+   "answer_start": 207.17,
+   "answer_lang": "sv",
+   "answer_text": "Vad ser ni på ultraljudet?",
+   "end": 210.53
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 212.03,
+   "orig_lang": "sv",
+   "orig_text": "Livmodern är tom och det finns vätska, troligen blod, i buken och en förändring vid vänster äggledare. Det talar starkt för utomkvedshavandeskap.",
+   "answer_start": 233.81,
+   "answer_lang": "en",
+   "answer_text": "The uterus is empty and there is fluid, probably blood, in the abdomen and a change by the left fallopian tube. That strongly suggests an ectopic pregnancy.",
+   "end": 245.19
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 246.69,
+   "orig_lang": "en",
+   "orig_text": "Is it dangerous? What happens to the pregnancy?",
+   "answer_start": 255.52,
+   "answer_lang": "sv",
+   "answer_text": "Är det farligt? Vad händer med graviditeten?",
+   "end": 260.78
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 262.28,
+   "orig_lang": "sv",
+   "orig_text": "Ja, äggledaren kan spricka och ge livshotande blödning. Tyvärr kan graviditeten inte fortsätta eller flyttas till livmodern. Jag beklagar verkligen.",
+   "answer_start": 287.05,
+   "answer_lang": "en",
+   "answer_text": "Yes, the fallopian tube can rupture and cause life-threatening bleeding. Unfortunately the pregnancy cannot continue or be moved to the uterus. I am truly sorry.",
+   "end": 299.34
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 300.84,
+   "orig_lang": "en",
+   "orig_text": "Do I need an operation?",
+   "answer_start": 306.48,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag opereras?",
+   "end": 309.34
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 310.84,
+   "orig_lang": "sv",
+   "orig_text": "Med smärta, yrsel och blod i buken rekommenderar vi titthålsoperation direkt. Ibland kan läkemedlet metotrexat användas vid små, stabila fall utan blödning, men inte här.",
+   "answer_start": 337.39,
+   "answer_lang": "en",
+   "answer_text": "With pain, dizziness and blood in the abdomen we recommend keyhole surgery straight away. Sometimes the medicine methotrexate can be used in small, stable cases without bleeding, but not here.",
+   "end": 351.07
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 352.57,
+   "orig_lang": "en",
+   "orig_text": "Will you remove the fallopian tube? Can I become pregnant again?",
+   "answer_start": 362.71,
+   "answer_lang": "sv",
+   "answer_text": "Kommer ni att ta bort äggledaren? Kan jag bli gravid igen?",
+   "end": 368.59
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 370.09,
+   "orig_lang": "sv",
+   "orig_text": "Om äggledaren är skadad tar vi bort den, annars försöker vi bevara den. Med en frisk äggledare kvar kan de flesta bli gravida igen, men risken för ny utomkvedshavandeskap är förhöjd.",
+   "answer_start": 395.62,
+   "answer_lang": "en",
+   "answer_text": "If the fallopian tube is damaged we remove it; otherwise we try to preserve it. With one healthy fallopian tube left, most people can become pregnant again, but the risk of a new ectopic pregnancy is raised.",
+   "end": 410.26
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 411.76,
+   "orig_lang": "en",
+   "orig_text": "I want to call my partner before the operation. Can he come in?",
+   "answer_start": 421.85,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill ringa min partner innan operationen. Får han komma in?",
+   "end": 427.87
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 429.37,
+   "orig_lang": "sv",
+   "orig_text": "Självklart. Du ska vara fastande, vi sätter dropp och beställer blod. Narkosläkaren kommer och pratar med dig om sövningen.",
+   "answer_start": 450.13,
+   "answer_lang": "en",
+   "answer_text": "Of course. You must fast; we will set up a drip and order blood. The anaesthetist will come and talk to you about the anaesthesia.",
+   "end": 460.04
+  }
+ ],
+ "duration": 462.3
+}

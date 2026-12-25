@@ -1,0 +1,333 @@
+{
+ "title": "言语治疗：中风后失语与吞咽训练 (Logopedi – afasi och sväljning efter stroke)",
+ "lang": "en",
+ "priority": 116,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, jag är logoped. Efter stroken har du svårt att hitta ord och ibland hostar du när du dricker. Vi ska bedöma både språk och sväljning.",
+   "en": "Hello, I am a speech therapist. After the stroke you have difficulty finding words and sometimes cough when you drink. We will assess both language and swallowing."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja … orden … försvinner. Jag förstår … men kan inte … säga. Det är frustrerande.",
+   "en": "Yes... the words... disappear. I understand... but cannot... say. It is frustrating."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det kallas afasi och beror på skadan i hjärnans språkområden, inte på intelligensen. Vi använder korta meningar, bilder och gester som stöd.",
+   "en": "That is called aphasia and is due to damage in the brain's language areas, not intelligence. We use short sentences, pictures and gestures as support."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hemma talar vi kinesiska. Ska träningen vara på svenska eller kinesiska?",
+   "en": "At home we speak Chinese. Should training be in Swedish or Chinese?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Båda språken kan påverkas, och träning på det språk du använder mest är viktig. Vi kan använda tolk och material på kinesiska, och din fru får övningar att göra hemma.",
+   "en": "Both languages can be affected, and training in the language you use most is important. We can use an interpreter and material in Chinese, and your wife gets exercises to do at home."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nu tittar vi på sväljningen. Hostar du av vatten, mat eller mediciner, och har du haft lunginflammation?",
+   "en": "Now we look at swallowing. Do you cough from water, food or medicines, and have you had pneumonia?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vatten … går fel. Mat … bättre. Ingen … lunginflammation.",
+   "en": "Water... goes wrong. Food... better. No... pneumonia."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tunn vätska är ofta svårast. Vi gör en sväljbedömning och kan behöva en röntgenundersökning av sväljningen för att se om vätska går ner i luftvägarna.",
+   "en": "Thin liquid is often hardest. We do a swallowing assessment and may need an X-ray examination of swallowing to see if liquid goes into the airways."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tills vidare, ska han dricka förtjockad vätska och sitta upprätt när han äter?",
+   "en": "For now, should he drink thickened liquid and sit upright when he eats?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, sitt helt upprätt, ta små klunkar och tugor, ät långsamt och sitt kvar upprätt trettio minuter efter måltiden. Vi provar vilken konsistens som är säker.",
+   "en": "Yes, sit fully upright, take small sips and mouthfuls, eat slowly and remain upright thirty minutes after the meal. We test which consistency is safe."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan han träna upp talet igen, eller är det permanent?",
+   "en": "Can he train speech again, or is it permanent?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Många förbättras mest under de första månaderna, men träning hjälper även senare. Vi sätter mål tillsammans, till exempel att beställa mat och ringa barnen.",
+   "en": "Many improve most during the first months, but training helps later too. We set goals together, for example ordering food and calling the children."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vill … ringa … dotter. Och … säga … vad jag vill.",
+   "en": "I want to... call... my daughter. And... say... what I want."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Bra mål. Vi tränar ord för familj, mat och känslor, och använder en kommunikationsbok med bilder som du kan peka på.",
+   "en": "Good goals. We train words for family, food and feelings, and use a communication book with pictures you can point to."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur ofta kommer vi hit, och vad gör vi hemma mellan besöken?",
+   "en": "How often do we come here, and what do we do at home between visits?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi ses en gång i veckan till en början. Hemma tränar ni femton minuter om dagen med namngivning, upprepning och samtal om bilder, utan att pressa för hårt.",
+   "en": "We meet once a week to begin with. At home you train fifteen minutes a day with naming, repetition and conversation about pictures, without pushing too hard."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om han sätter i halsen ordentligt, vad ska jag göra då?",
+   "en": "If he chokes properly, what should I do then?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Uppmuntra hosta om han kan andas. Om han inte får luft eller blir blå, ring ett ett två direkt och börja första hjälpen vid luftvägsstopp.",
+   "en": "Encourage coughing if he can breathe. If he cannot get air or turns blue, call one one two straight away and start first aid for airway obstruction."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Långsamt … men jag … vill träna.",
+   "en": "Thank you. Slowly... but I... want to train."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, jag är logoped. Efter stroken har du svårt att hitta ord och ibland hostar du när du dricker. Vi ska bedöma både språk och sväljning.",
+   "answer_start": 22.14,
+   "answer_lang": "en",
+   "answer_text": "Hello, I am a speech therapist. After the stroke you have difficulty finding words and sometimes cough when you drink. We will assess both language and swallowing.",
+   "end": 33.54
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 35.04,
+   "orig_lang": "en",
+   "orig_text": "Yes... the words... disappear. I understand... but cannot... say. It is frustrating.",
+   "answer_start": 51.31,
+   "answer_lang": "sv",
+   "answer_text": "Ja … orden … försvinner. Jag förstår … men kan inte … säga. Det är frustrerande.",
+   "end": 60.07
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 61.57,
+   "orig_lang": "sv",
+   "orig_text": "Det kallas afasi och beror på skadan i hjärnans språkområden, inte på intelligensen. Vi använder korta meningar, bilder och gester som stöd.",
+   "answer_start": 82.98,
+   "answer_lang": "en",
+   "answer_text": "That is called aphasia and is due to damage in the brain's language areas, not intelligence. We use short sentences, pictures and gestures as support.",
+   "end": 94.04
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 95.54,
+   "orig_lang": "en",
+   "orig_text": "At home we speak Chinese. Should training be in Swedish or Chinese?",
+   "answer_start": 107.22,
+   "answer_lang": "sv",
+   "answer_text": "Hemma talar vi kinesiska. Ska träningen vara på svenska eller kinesiska?",
+   "end": 114.66
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 116.16,
+   "orig_lang": "sv",
+   "orig_text": "Båda språken kan påverkas, och träning på det språk du använder mest är viktig. Vi kan använda tolk och material på kinesiska, och din fru får övningar att göra hemma.",
+   "answer_start": 139.63,
+   "answer_lang": "en",
+   "answer_text": "Both languages can be affected, and training in the language you use most is important. We can use an interpreter and material in Chinese, and your wife gets exercises to do at home.",
+   "end": 151.84
+  },
+  {
+   "turn": 6,
+   "speaker": "doctor",
+   "direction": "en->sv",
+   "start": 153.34,
+   "orig_lang": "en",
+   "orig_text": "Now we look at swallowing. Do you cough from water, food or medicines, and have you had pneumonia?",
+   "answer_start": 168.39,
+   "answer_lang": "sv",
+   "answer_text": "Nu tittar vi på sväljningen. Hostar du av vatten, mat eller mediciner, och har du haft lunginflammation?",
+   "end": 177.06
+  },
+  {
+   "turn": 7,
+   "speaker": "patient",
+   "direction": "sv->en",
+   "start": 178.56,
+   "orig_lang": "sv",
+   "orig_text": "Vatten … går fel. Mat … bättre. Ingen … lunginflammation.",
+   "answer_start": 194.85,
+   "answer_lang": "en",
+   "answer_text": "Water... goes wrong. Food... better. No... pneumonia.",
+   "end": 201.96
+  },
+  {
+   "turn": 8,
+   "speaker": "doctor",
+   "direction": "en->sv",
+   "start": 203.46,
+   "orig_lang": "en",
+   "orig_text": "Thin liquid is often hardest. We do a swallowing assessment and may need an X-ray examination of swallowing to see if liquid goes into the airways.",
+   "answer_start": 223.57,
+   "answer_lang": "sv",
+   "answer_text": "Tunn vätska är ofta svårast. Vi gör en sväljbedömning och kan behöva en röntgenundersökning av sväljningen för att se om vätska går ner i luftvägarna.",
+   "end": 234.15
+  },
+  {
+   "turn": 9,
+   "speaker": "patient",
+   "direction": "sv->en",
+   "start": 235.65,
+   "orig_lang": "sv",
+   "orig_text": "Tills vidare, ska han dricka förtjockad vätska och sitta upprätt när han äter?",
+   "answer_start": 247.42,
+   "answer_lang": "en",
+   "answer_text": "For now, should he drink thickened liquid and sit upright when he eats?",
+   "end": 251.84
+  },
+  {
+   "turn": 10,
+   "speaker": "doctor",
+   "direction": "en->sv",
+   "start": 253.34,
+   "orig_lang": "en",
+   "orig_text": "Yes, sit fully upright, take small sips and mouthfuls, eat slowly and remain upright thirty minutes after the meal. We test which consistency is safe.",
+   "answer_start": 275.79,
+   "answer_lang": "sv",
+   "answer_text": "Ja, sitt helt upprätt, ta små klunkar och tugor, ät långsamt och sitt kvar upprätt trettio minuter efter måltiden. Vi provar vilken konsistens som är säker.",
+   "end": 288.13
+  },
+  {
+   "turn": 11,
+   "speaker": "patient",
+   "direction": "sv->en",
+   "start": 289.63,
+   "orig_lang": "sv",
+   "orig_text": "Kan han träna upp talet igen, eller är det permanent?",
+   "answer_start": 299.38,
+   "answer_lang": "en",
+   "answer_text": "Can he train speech again, or is it permanent?",
+   "end": 302.83
+  },
+  {
+   "turn": 12,
+   "speaker": "doctor",
+   "direction": "en->sv",
+   "start": 304.33,
+   "orig_lang": "en",
+   "orig_text": "Many improve most during the first months, but training helps later too. We set goals together, for example ordering food and calling the children.",
+   "answer_start": 325.28,
+   "answer_lang": "sv",
+   "answer_text": "Många förbättras mest under de första månaderna, men träning hjälper även senare. Vi sätter mål tillsammans, till exempel att beställa mat och ringa barnen.",
+   "end": 336.59
+  },
+  {
+   "turn": 13,
+   "speaker": "patient",
+   "direction": "sv->en",
+   "start": 338.09,
+   "orig_lang": "sv",
+   "orig_text": "Jag vill … ringa … dotter. Och … säga … vad jag vill.",
+   "answer_start": 349.66,
+   "answer_lang": "en",
+   "answer_text": "I want to... call... my daughter. And... say... what I want.",
+   "end": 355.2
+  },
+  {
+   "turn": 14,
+   "speaker": "doctor",
+   "direction": "en->sv",
+   "start": 356.7,
+   "orig_lang": "en",
+   "orig_text": "Good goals. We train words for family, food and feelings, and use a communication book with pictures you can point to.",
+   "answer_start": 374.42,
+   "answer_lang": "sv",
+   "answer_text": "Bra mål. Vi tränar ord för familj, mat och känslor, och använder en kommunikationsbok med bilder som du kan peka på.",
+   "end": 383.81
+  },
+  {
+   "turn": 15,
+   "speaker": "patient",
+   "direction": "sv->en",
+   "start": 385.31,
+   "orig_lang": "sv",
+   "orig_text": "Hur ofta kommer vi hit, och vad gör vi hemma mellan besöken?",
+   "answer_start": 395.19,
+   "answer_lang": "en",
+   "answer_text": "How often do we come here, and what do we do at home between visits?",
+   "end": 399.61
+  },
+  {
+   "turn": 16,
+   "speaker": "doctor",
+   "direction": "en->sv",
+   "start": 401.11,
+   "orig_lang": "en",
+   "orig_text": "We meet once a week to begin with. At home you train fifteen minutes a day with naming, repetition and conversation about pictures, without pushing too hard.",
+   "answer_start": 422.76,
+   "answer_lang": "sv",
+   "answer_text": "Vi ses en gång i veckan till en början. Hemma tränar ni femton minuter om dagen med namngivning, upprepning och samtal om bilder, utan att pressa för hårt.",
+   "end": 433.97
+  },
+  {
+   "turn": 17,
+   "speaker": "patient",
+   "direction": "sv->en",
+   "start": 435.47,
+   "orig_lang": "sv",
+   "orig_text": "Om han sätter i halsen ordentligt, vad ska jag göra då?",
+   "answer_start": 444.42,
+   "answer_lang": "en",
+   "answer_text": "If he chokes properly, what should I do then?",
+   "end": 447.64
+  },
+  {
+   "turn": 18,
+   "speaker": "doctor",
+   "direction": "en->sv",
+   "start": 449.14,
+   "orig_lang": "en",
+   "orig_text": "Encourage coughing if he can breathe. If he cannot get air or turns blue, call one one two straight away and start first aid for airway obstruction.",
+   "answer_start": 469.48,
+   "answer_lang": "sv",
+   "answer_text": "Uppmuntra hosta om han kan andas. Om han inte får luft eller blir blå, ring ett ett två direkt och börja första hjälpen vid luftvägsstopp.",
+   "end": 479.3
+  },
+  {
+   "turn": 19,
+   "speaker": "patient",
+   "direction": "sv->en",
+   "start": 480.8,
+   "orig_lang": "sv",
+   "orig_text": "Tack. Långsamt … men jag … vill träna.",
+   "answer_start": 491.25,
+   "answer_lang": "en",
+   "answer_text": "Thank you. Slowly... but I... want to train.",
+   "end": 495.88
+  }
+ ],
+ "duration": 498.26
+}

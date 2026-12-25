@@ -1,0 +1,316 @@
+{
+ "title": "儿科：ADHD评估 (Barn- och ungdomspsykiatri – ADHD-utredning)",
+ "lang": "en",
+ "priority": 87,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Er son är tio år och skolan har beskrivit koncentrationssvårigheter. Berätta hur det märks hemma och i skolan.",
+   "en": "Your son is ten years old and the school has described concentration difficulties. Tell me how it shows at home and at school."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Han glömmer läxor, tappar bort pennor och kan inte sitta still vid middagen mer än fem minuter. Läraren säger att han avbryter ofta.",
+   "en": "He forgets homework, loses pencils and cannot sit still at dinner for more than five minutes. The teacher says he often interrupts."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Utredningen omfattar intervjuer med er och lärare, skattningsskalor som SNAP-IV, psykologtest och läkarundersökning. Symtomen ska ha funnits före tolv års ålder och i minst två miljöer.",
+   "en": "The assessment includes interviews with you and teachers, rating scales such as SNAP-IV, psychologist testing and a doctor's examination. Symptoms should have been present before twelve years of age and in at least two environments."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Han var redan som femåring väldigt aktiv på förskolan. Betyder det att det är ADHD och inte bara omognad?",
+   "en": "He was already very active at preschool at five years old. Does that mean it is ADHD and not just immaturity?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tidig debut talar för ADHD, men vi utesluter också sömnbrist, ångest, inlärningssvårigheter och sköldkörtelproblem med blodprov.",
+   "en": "Early onset suggests ADHD, but we also rule out sleep deficiency, anxiety, learning difficulties and thyroid problems with blood tests."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Han sover bara sju timmar och spelar datorspel till klockan elva. Kan det förklara allt?",
+   "en": "He sleeps only seven hours and plays computer games until eleven o'clock. Can that explain everything?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Sömnbrist förvärrar uppmärksamheten tydligt. Vi börjar med sömnhygien: skärmstopp en timme före läggdags och tio timmars sömn för hans ålder.",
+   "en": "Sleep deficiency clearly worsens attention. We start with sleep hygiene: screens off one hour before bedtime and ten hours of sleep for his age."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om diagnosen blir ADHD, måste han ta mediciner resten av livet?",
+   "en": "If the diagnosis is ADHD, does he have to take medicines for the rest of his life?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, medicin är ett verktyg, ofta under skoltiden. Först ger vi föräldrastöd, skolstrategier som korta instruktioner och sittplats nära läraren.",
+   "en": "No, medicine is a tool, often during school years. First we give parent support and school strategies such as short instructions and a seat near the teacher."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilken medicin används först, och vilka biverkningar ska vi vara uppmärksamma på?",
+   "en": "Which medicine is used first, and what side effects should we watch out for?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Metylfenidat är förstahandsval, vi börjar med tio milligram och höjer långsamt varje vecka. Aptitminskning, magont och insomningssvårigheter är vanligast.",
+   "en": "Methylphenidate is the first choice; we start with ten milligrams and increase slowly every week. Reduced appetite, stomach ache and difficulty falling asleep are most common."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Påverkar medicinen hjärtat eller tillväxten? Han är redan smal, trettio kilo.",
+   "en": "Does the medicine affect the heart or growth? He is already slim, thirty kilos."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi mäter puls, blodtryck, längd och vikt före start och var sjätte månad. Vid hjärtsymtom i familjen gör vi EKG först.",
+   "en": "We measure pulse, blood pressure, height and weight before starting and every six months. With heart symptoms in the family we do an ECG first."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan han få stöd i skolan utan diagnos, till exempel extra tid på prov?",
+   "en": "Can he get support at school without a diagnosis, for example extra time in tests?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, skolan ska ge stöd utifrån behov, inte diagnos. Åtgärdsprogram kan innehålla bildschema, rörelsepauser var tjugonde minut och mindre grupp vid prov.",
+   "en": "Yes, the school should give support based on need, not diagnosis. An action programme can include a picture schedule, movement breaks every twenty minutes and a smaller group for tests."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag oroar mig för stigmatisering. Får han svårare att ta körkort eller göra värnplikt senare?",
+   "en": "I worry about stigma. Will he have more difficulty getting a driving licence or doing military service later?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Diagnosen i sig hindrar inte körkort, men vid medicinering och samsjuklighet kan läkarintyg behövas. Vi dokumenterar funktion, inte bara etiketten.",
+   "en": "The diagnosis itself does not prevent a driving licence, but with medication and co-morbidity a doctor's certificate may be needed. We document function, not just the label."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då fyller vi i skalorna i kväll och pratar med läraren om sömnrutinerna direkt.",
+   "en": "Then we will fill in the scales tonight and talk to the teacher about sleep routines straight away."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Er son är tio år och skolan har beskrivit koncentrationssvårigheter. Berätta hur det märks hemma och i skolan.",
+   "answer_start": 17.13,
+   "answer_lang": "en",
+   "answer_text": "Your son is ten years old and the school has described concentration difficulties. Tell me how it shows at home and at school.",
+   "end": 25.79
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 27.29,
+   "orig_lang": "en",
+   "orig_text": "He forgets homework, loses pencils and cannot sit still at dinner for more than five minutes. The teacher says he often interrupts.",
+   "answer_start": 44.4,
+   "answer_lang": "sv",
+   "answer_text": "Han glömmer läxor, tappar bort pennor och kan inte sitta still vid middagen mer än fem minuter. Läraren säger att han avbryter ofta.",
+   "end": 55.01
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 56.51,
+   "orig_lang": "sv",
+   "orig_text": "Utredningen omfattar intervjuer med er och lärare, skattningsskalor som SNAP-IV, psykologtest och läkarundersökning. Symtomen ska ha funnits före tolv års ålder och i minst två miljöer.",
+   "answer_start": 83.34,
+   "answer_lang": "en",
+   "answer_text": "The assessment includes interviews with you and teachers, rating scales such as SNAP-IV, psychologist testing and a doctor's examination. Symptoms should have been present before twelve years of age and in at least two environments.",
+   "end": 98.15
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 99.65,
+   "orig_lang": "en",
+   "orig_text": "He was already very active at preschool at five years old. Does that mean it is ADHD and not just immaturity?",
+   "answer_start": 115.78,
+   "answer_lang": "sv",
+   "answer_text": "Han var redan som femåring väldigt aktiv på förskolan. Betyder det att det är ADHD och inte bara omognad?",
+   "end": 124.9
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 126.4,
+   "orig_lang": "sv",
+   "orig_text": "Tidig debut talar för ADHD, men vi utesluter också sömnbrist, ångest, inlärningssvårigheter och sköldkörtelproblem med blodprov.",
+   "answer_start": 145.51,
+   "answer_lang": "en",
+   "answer_text": "Early onset suggests ADHD, but we also rule out sleep deficiency, anxiety, learning difficulties and thyroid problems with blood tests.",
+   "end": 155.88
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 157.38,
+   "orig_lang": "en",
+   "orig_text": "He sleeps only seven hours and plays computer games until eleven o'clock. Can that explain everything?",
+   "answer_start": 171.4,
+   "answer_lang": "sv",
+   "answer_text": "Han sover bara sju timmar och spelar datorspel till klockan elva. Kan det förklara allt?",
+   "end": 179.49
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 180.99,
+   "orig_lang": "sv",
+   "orig_text": "Sömnbrist förvärrar uppmärksamheten tydligt. Vi börjar med sömnhygien: skärmstopp en timme före läggdags och tio timmars sömn för hans ålder.",
+   "answer_start": 202.21,
+   "answer_lang": "en",
+   "answer_text": "Sleep deficiency clearly worsens attention. We start with sleep hygiene: screens off one hour before bedtime and ten hours of sleep for his age.",
+   "end": 212.79
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 214.29,
+   "orig_lang": "en",
+   "orig_text": "If the diagnosis is ADHD, does he have to take medicines for the rest of his life?",
+   "answer_start": 225.69,
+   "answer_lang": "sv",
+   "answer_text": "Om diagnosen blir ADHD, måste han ta mediciner resten av livet?",
+   "end": 231.62
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 233.12,
+   "orig_lang": "sv",
+   "orig_text": "Nej, medicin är ett verktyg, ofta under skoltiden. Först ger vi föräldrastöd, skolstrategier som korta instruktioner och sittplats nära läraren.",
+   "answer_start": 256.58,
+   "answer_lang": "en",
+   "answer_text": "No, medicine is a tool, often during school years. First we give parent support and school strategies such as short instructions and a seat near the teacher.",
+   "end": 267.79
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 269.29,
+   "orig_lang": "en",
+   "orig_text": "Which medicine is used first, and what side effects should we watch out for?",
+   "answer_start": 279.01,
+   "answer_lang": "sv",
+   "answer_text": "Vilken medicin används först, och vilka biverkningar ska vi vara uppmärksamma på?",
+   "end": 285.64
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 287.14,
+   "orig_lang": "sv",
+   "orig_text": "Metylfenidat är förstahandsval, vi börjar med tio milligram och höjer långsamt varje vecka. Aptitminskning, magont och insomningssvårigheter är vanligast.",
+   "answer_start": 311.16,
+   "answer_lang": "en",
+   "answer_text": "Methylphenidate is the first choice; we start with ten milligrams and increase slowly every week. Reduced appetite, stomach ache and difficulty falling asleep are most common.",
+   "end": 323.59
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 325.09,
+   "orig_lang": "en",
+   "orig_text": "Does the medicine affect the heart or growth? He is already slim, thirty kilos.",
+   "answer_start": 337.62,
+   "answer_lang": "sv",
+   "answer_text": "Påverkar medicinen hjärtat eller tillväxten? Han är redan smal, trettio kilo.",
+   "end": 345.86
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 347.36,
+   "orig_lang": "sv",
+   "orig_text": "Vi mäter puls, blodtryck, längd och vikt före start och var sjätte månad. Vid hjärtsymtom i familjen gör vi EKG först.",
+   "answer_start": 367.54,
+   "answer_lang": "en",
+   "answer_text": "We measure pulse, blood pressure, height and weight before starting and every six months. With heart symptoms in the family we do an ECG first.",
+   "end": 378.0
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 379.5,
+   "orig_lang": "en",
+   "orig_text": "Can he get support at school without a diagnosis, for example extra time in tests?",
+   "answer_start": 390.67,
+   "answer_lang": "sv",
+   "answer_text": "Kan han få stöd i skolan utan diagnos, till exempel extra tid på prov?",
+   "end": 397.15
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 398.65,
+   "orig_lang": "sv",
+   "orig_text": "Ja, skolan ska ge stöd utifrån behov, inte diagnos. Åtgärdsprogram kan innehålla bildschema, rörelsepauser var tjugonde minut och mindre grupp vid prov.",
+   "answer_start": 422.4,
+   "answer_lang": "en",
+   "answer_text": "Yes, the school should give support based on need, not diagnosis. An action programme can include a picture schedule, movement breaks every twenty minutes and a smaller group for tests.",
+   "end": 435.21
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 436.71,
+   "orig_lang": "en",
+   "orig_text": "I worry about stigma. Will he have more difficulty getting a driving licence or doing military service later?",
+   "answer_start": 451.62,
+   "answer_lang": "sv",
+   "answer_text": "Jag oroar mig för stigmatisering. Får han svårare att ta körkort eller göra värnplikt senare?",
+   "end": 460.05
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 461.55,
+   "orig_lang": "sv",
+   "orig_text": "Diagnosen i sig hindrar inte körkort, men vid medicinering och samsjuklighet kan läkarintyg behövas. Vi dokumenterar funktion, inte bara etiketten.",
+   "answer_start": 485.15,
+   "answer_lang": "en",
+   "answer_text": "The diagnosis itself does not prevent a driving licence, but with medication and co-morbidity a doctor's certificate may be needed. We document function, not just the label.",
+   "end": 497.41
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 498.91,
+   "orig_lang": "en",
+   "orig_text": "Then we will fill in the scales tonight and talk to the teacher about sleep routines straight away.",
+   "answer_start": 510.31,
+   "answer_lang": "sv",
+   "answer_text": "Då fyller vi i skalorna i kväll och pratar med läraren om sömnrutinerna direkt.",
+   "end": 516.21
+  }
+ ],
+ "duration": 518.55
+}

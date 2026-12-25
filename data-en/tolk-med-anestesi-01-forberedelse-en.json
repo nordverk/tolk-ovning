@@ -1,0 +1,316 @@
+{
+ "title": "麻醉科：术前麻醉评估 (Anestesi – preoperativ bedömning)",
+ "lang": "en",
+ "priority": 100,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Jag är narkosläkare och ska bedöma dig inför galloperationen på torsdag. Har du blivit sövd förut?",
+   "en": "I am an anaesthetist and will assess you before gallbladder surgery on Thursday. Have you had general anaesthesia before?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, för tio år sedan för knäet. Jag mådde mycket illa och kräktes efteråt.",
+   "en": "Yes, ten years ago for my knee. I felt very sick and vomited afterwards."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det antecknar vi som risk för postoperativt illamående, PONV. Du får förebyggande medicin och vi väljer läkemedel som ger mindre illamående.",
+   "en": "We note that as a risk of postoperative nausea, PONV. You will get preventive medicine and we choose drugs that cause less nausea."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har högt blodtryck och tar metoprolol och enalapril. Ska jag ta dem på operationsdagen?",
+   "en": "I have high blood pressure and take metoprolol and enalapril. Should I take them on the day of surgery?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ta metoprolol som vanligt med en liten klunk vatten, men hoppa över enalapril på morgonen eftersom den kan sänka blodtrycket för mycket under narkos.",
+   "en": "Take metoprolol as usual with a small sip of water, but skip enalapril in the morning because it can lower blood pressure too much during anaesthesia."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har också diabetes och tar metformin. Och jag tar apixaban för förmaksflimmer.",
+   "en": "I also have diabetes and take metformin. And I take apixaban for atrial fibrillation."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Metformin pausas operationsdagen. Apixaban ska sättas ut fyrtioåtta timmar före eftersom blödningsrisken annars blir för hög; kirurgen har godkänt det.",
+   "en": "Metformin is paused on the day of surgery. Apixaban should be stopped forty-eight hours before because the bleeding risk otherwise becomes too high; the surgeon has approved it."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur länge måste jag fasta? Jag blir så törstig.",
+   "en": "How long do I have to fast? I get so thirsty."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ingen fast föda sex timmar före och ingen dryck två timmar före. Klara drycker som vatten och saft är okej fram till två timmar innan.",
+   "en": "No solid food for six hours before and no drink for two hours before. Clear drinks such as water and cordial are okay until two hours before."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är allergisk mot latex och fick utslag av penicillin som barn.",
+   "en": "I am allergic to latex and got a rash from penicillin as a child."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi använder latexfria handskar och material, och antibiotikavalet anpassas. Har du lösa tänder, tandprotes eller svårt att gapa?",
+   "en": "We use latex-free gloves and materials, and the antibiotic choice is adapted. Do you have loose teeth, dentures or difficulty opening your mouth?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har en krona framtill men inga lösa tänder. Nacken är lite stel efter en bilolycka.",
+   "en": "I have a crown at the front but no loose teeth. My neck is a little stiff after a car accident."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag undersöker luftvägen, munöppningen och nackrörligheten. Din ASA-klass är tre på grund av hjärt- och lungsjukdomarna.",
+   "en": "I will examine your airway, mouth opening and neck mobility. Your ASA class is three because of the heart and lung diseases."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kommer jag att få ryggbedövning eller bli helt sövd?",
+   "en": "Will I get spinal anaesthesia or be fully asleep?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid titthålsoperation av gallan behövs generell anestesi med andningstub. Du sover djupt, känner ingenting och vi övervakar hjärta, blodtryck och syresättning hela tiden.",
+   "en": "For keyhole gallbladder surgery, general anaesthesia with a breathing tube is needed. You sleep deeply, feel nothing, and we monitor heart, blood pressure and oxygen saturation all the time."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag röker tio cigaretter om dagen och dricker vin på helgerna. Måste jag sluta?",
+   "en": "I smoke ten cigarettes a day and drink wine at weekends. Do I have to stop?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Rökstopp även några dagar före minskar risken för hosta och lungkomplikationer. Alkohol ska undvikas dygnet före operationen.",
+   "en": "Stopping smoking even a few days before reduces the risk of cough and lung complications. Alcohol should be avoided for the day before surgery."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, nu känner jag mig lugnare. Jag fastar från midnatt och tar bara metoprolol på morgonen.",
+   "en": "Thank you, now I feel calmer. I will fast from midnight and take only metoprolol in the morning."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag är narkosläkare och ska bedöma dig inför galloperationen på torsdag. Har du blivit sövd förut?",
+   "answer_start": 15.82,
+   "answer_lang": "en",
+   "answer_text": "I am an anaesthetist and will assess you before gallbladder surgery on Thursday. Have you had general anaesthesia before?",
+   "end": 24.31
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 25.81,
+   "orig_lang": "en",
+   "orig_text": "Yes, ten years ago for my knee. I felt very sick and vomited afterwards.",
+   "answer_start": 38.1,
+   "answer_lang": "sv",
+   "answer_text": "Ja, för tio år sedan för knäet. Jag mådde mycket illa och kräktes efteråt.",
+   "end": 46.12
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 47.62,
+   "orig_lang": "sv",
+   "orig_text": "Det antecknar vi som risk för postoperativt illamående, PONV. Du får förebyggande medicin och vi väljer läkemedel som ger mindre illamående.",
+   "answer_start": 68.88,
+   "answer_lang": "en",
+   "answer_text": "We note that as a risk of postoperative nausea, PONV. You will get preventive medicine and we choose drugs that cause less nausea.",
+   "end": 78.62
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 80.12,
+   "orig_lang": "en",
+   "orig_text": "I have high blood pressure and take metoprolol and enalapril. Should I take them on the day of surgery?",
+   "answer_start": 93.58,
+   "answer_lang": "sv",
+   "answer_text": "Jag har högt blodtryck och tar metoprolol och enalapril. Ska jag ta dem på operationsdagen?",
+   "end": 102.03
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 103.53,
+   "orig_lang": "sv",
+   "orig_text": "Ta metoprolol som vanligt med en liten klunk vatten, men hoppa över enalapril på morgonen eftersom den kan sänka blodtrycket för mycket under narkos.",
+   "answer_start": 122.45,
+   "answer_lang": "en",
+   "answer_text": "Take metoprolol as usual with a small sip of water, but skip enalapril in the morning because it can lower blood pressure too much during anaesthesia.",
+   "end": 131.81
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 133.31,
+   "orig_lang": "en",
+   "orig_text": "I also have diabetes and take metformin. And I take apixaban for atrial fibrillation.",
+   "answer_start": 147.1,
+   "answer_lang": "sv",
+   "answer_text": "Jag har också diabetes och tar metformin. Och jag tar apixaban för förmaksflimmer.",
+   "end": 154.98
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 156.48,
+   "orig_lang": "sv",
+   "orig_text": "Metformin pausas operationsdagen. Apixaban ska sättas ut fyrtioåtta timmar före eftersom blödningsrisken annars blir för hög; kirurgen har godkänt det.",
+   "answer_start": 179.18,
+   "answer_lang": "en",
+   "answer_text": "Metformin is paused on the day of surgery. Apixaban should be stopped forty-eight hours before because the bleeding risk otherwise becomes too high; the surgeon has approved it.",
+   "end": 190.61
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 192.11,
+   "orig_lang": "en",
+   "orig_text": "How long do I have to fast? I get so thirsty.",
+   "answer_start": 201.31,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge måste jag fasta? Jag blir så törstig.",
+   "end": 206.83
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 208.33,
+   "orig_lang": "sv",
+   "orig_text": "Ingen fast föda sex timmar före och ingen dryck två timmar före. Klara drycker som vatten och saft är okej fram till två timmar innan.",
+   "answer_start": 228.38,
+   "answer_lang": "en",
+   "answer_text": "No solid food for six hours before and no drink for two hours before. Clear drinks such as water and cordial are okay until two hours before.",
+   "end": 238.84
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 240.34,
+   "orig_lang": "en",
+   "orig_text": "I am allergic to latex and got a rash from penicillin as a child.",
+   "answer_start": 249.5,
+   "answer_lang": "sv",
+   "answer_text": "Jag är allergisk mot latex och fick utslag av penicillin som barn.",
+   "end": 255.15
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 256.65,
+   "orig_lang": "sv",
+   "orig_text": "Vi använder latexfria handskar och material, och antibiotikavalet anpassas. Har du lösa tänder, tandprotes eller svårt att gapa?",
+   "answer_start": 277.9,
+   "answer_lang": "en",
+   "answer_text": "We use latex-free gloves and materials, and the antibiotic choice is adapted. Do you have loose teeth, dentures or difficulty opening your mouth?",
+   "end": 288.39
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 289.89,
+   "orig_lang": "en",
+   "orig_text": "I have a crown at the front but no loose teeth. My neck is a little stiff after a car accident.",
+   "answer_start": 303.59,
+   "answer_lang": "sv",
+   "answer_text": "Jag har en krona framtill men inga lösa tänder. Nacken är lite stel efter en bilolycka.",
+   "end": 311.92
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 313.42,
+   "orig_lang": "sv",
+   "orig_text": "Jag undersöker luftvägen, munöppningen och nackrörligheten. Din ASA-klass är tre på grund av hjärt- och lungsjukdomarna.",
+   "answer_start": 332.39,
+   "answer_lang": "en",
+   "answer_text": "I will examine your airway, mouth opening and neck mobility. Your ASA class is three because of the heart and lung diseases.",
+   "end": 341.61
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 343.11,
+   "orig_lang": "en",
+   "orig_text": "Will I get spinal anaesthesia or be fully asleep?",
+   "answer_start": 350.77,
+   "answer_lang": "sv",
+   "answer_text": "Kommer jag att få ryggbedövning eller bli helt sövd?",
+   "end": 355.17
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 356.67,
+   "orig_lang": "sv",
+   "orig_text": "Vid titthålsoperation av gallan behövs generell anestesi med andningstub. Du sover djupt, känner ingenting och vi övervakar hjärta, blodtryck och syresättning hela tiden.",
+   "answer_start": 382.04,
+   "answer_lang": "en",
+   "answer_text": "For keyhole gallbladder surgery, general anaesthesia with a breathing tube is needed. You sleep deeply, feel nothing, and we monitor heart, blood pressure and oxygen saturation all the time.",
+   "end": 395.67
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 397.17,
+   "orig_lang": "en",
+   "orig_text": "I smoke ten cigarettes a day and drink wine at weekends. Do I have to stop?",
+   "answer_start": 409.51,
+   "answer_lang": "sv",
+   "answer_text": "Jag röker tio cigaretter om dagen och dricker vin på helgerna. Måste jag sluta?",
+   "end": 416.64
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 418.14,
+   "orig_lang": "sv",
+   "orig_text": "Rökstopp även några dagar före minskar risken för hosta och lungkomplikationer. Alkohol ska undvikas dygnet före operationen.",
+   "answer_start": 437.67,
+   "answer_lang": "en",
+   "answer_text": "Stopping smoking even a few days before reduces the risk of cough and lung complications. Alcohol should be avoided for the day before surgery.",
+   "end": 447.82
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 449.32,
+   "orig_lang": "en",
+   "orig_text": "Thank you, now I feel calmer. I will fast from midnight and take only metoprolol in the morning.",
+   "answer_start": 463.53,
+   "answer_lang": "sv",
+   "answer_text": "Tack, nu känner jag mig lugnare. Jag fastar från midnatt och tar bara metoprolol på morgonen.",
+   "end": 472.03
+  }
+ ],
+ "duration": 474.37
+}
