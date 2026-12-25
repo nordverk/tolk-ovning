@@ -16,9 +16,11 @@ const tagLabel=t=>TAG_LABELS[t]||(/[\u4e00-\u9fff]/.test(t)?t:null);
 const displayTags=e=>{const seen=new Set(),out=[];for(const t of e.tags||[]){const l=tagLabel(t);if(l&&!seen.has(l)){seen.add(l);out.push([t,l])}}return out};
 
 async function init(){
-  try{const d=await(await fetch(CFG.catalog)).json();EPS=d.episodes||[];SYN=d.synonyms||[];}
+  try{const d=await(await fetch(CFG.catalog,{cache:'no-cache'})).json();EPS=d.episodes||[];SYN=d.synonyms||[];}
   catch(e){$('#list').textContent='目录加载失败，请刷新。';return}
-  EPS.forEach(e=>{e._search=norm([e.title,e.title_sv,e.group,e.domain_zh,(e.tags||[]).join(' ')+' '+(e.tags||[]).map(t=>TAG_LABELS[t]||'').join(' ')].join(' '))});
+  practiced=new Set([...practiced].filter(id=>EPS.some(e=>e.id===id)));store.set('practiced',[...practiced]);
+  const MODE_ALIAS={dialogue:'情景问答 情景 对话 问答 dialogue',shadowing:'跟读 shadowing',retelling:'复述 retelling',dictation:'听写 dictation'};
+  EPS.forEach(e=>{e._search=norm([e.id,e.title,e.title_sv,e.group,e.domain,e.domain_zh,e.mode,MODE_ALIAS[e.mode]||'',(e.tags||[]).join(' ')+' '+(e.tags||[]).map(t=>TAG_LABELS[t]||'').join(' ')].join(' '))});
   buildToolbar();bindPlayer();renderAll();
   const last=store.get('last',null);
   if(last&&EPS.some(e=>e.id===last)){$('#continue').style.display='';$('#continue').onclick=()=>openEp(EPS.find(e=>e.id===last),true)}
@@ -79,14 +81,14 @@ function matches(e,terms){
   // synonym canonical tag may appear in episode tags/title via zh label
   return false;
 }
-function visible(){
+function visible(ignorePracticedFilter){
   const terms=queryTerms();
   const searching=!!query||!!deptTag;
   return EPS.filter(e=>{
     if(searching&&cross){/* all domains */}
     else if(!inDomain(e))return false;
     if(group!=='all'&&e.group!==group)return false;
-    if(filter!=='all'&&(filter==='done')!==practiced.has(e.id))return false;
+    if(!ignorePracticedFilter&&filter!=='all'&&(filter==='done')!==practiced.has(e.id))return false;
     if(deptTag&&!norm((e.tags||[]).join(' ')+' '+(e.tags||[]).map(t=>TAG_LABELS[t]||'').join(' ')+' '+e.group).includes(norm(deptTag)))return false;
     return matches(e,terms);
   }).sort((a,b)=>{
@@ -106,7 +108,24 @@ function render(){
     const other=EPS.filter(e=>!inDomain(e)&&matches(e,terms)).length;
     if(other)hint=`（其他类别还有 ${other} 集，打开「跨类别」一起看）`;
   }
-  $('#count').textContent=`共 ${list.length} 集 · 已练 ${practiced.size}/${EPS.length} ${hint}`;
+  const doneIn=eps=>eps.filter(e=>practiced.has(e.id)).length;
+  const scope=visible(true);
+  const domainEps=domain==='all'?EPS:EPS.filter(e=>e.domain===domain);
+  const domainZh=domain==='all'?'全部':(domains().find(d=>d[0]===domain)||[])[1]||domain;
+  const uniEps=EPS.filter(e=>e.domain==='universal');
+  const narrowed=!!query||!!deptTag||group!=='all'||filter!=='all';
+  let countText;
+  if(narrowed){
+    countText=`筛选结果 ${list.length} 集 · 本范围已练 ${doneIn(scope)}/${scope.length}`;
+  }else if(domain==='all'){
+    countText=`共 ${EPS.length} 集 · 已练 ${doneIn(EPS)}/${EPS.length}`;
+  }else if(CFG.universalTop&&domain!=='universal'&&uniEps.length){
+    countText=`${domainZh} ${domainEps.length} 集 + 通用 ${uniEps.length} 集（置顶）· 本页已练 ${doneIn(scope)}/${scope.length}`;
+  }else{
+    countText=`${domainZh} ${domainEps.length} 集 · 已练 ${doneIn(domainEps)}/${domainEps.length}`;
+  }
+  if(!(domain==='all'&&!narrowed))countText+=` · 总已练 ${doneIn(EPS)}/${EPS.length}`;
+  $('#count').textContent=countText+(hint?' '+hint:'');
   $('#list').innerHTML=list.map(e=>`<div class="ep ${cur&&cur.id===e.id?'playing':''}">
     <input type="checkbox" data-id="${e.id}" ${practiced.has(e.id)?'checked':''} title="练完打勾" aria-label="练完打勾">
     <div class="t" data-open="${e.id}" role="button" tabindex="0">
