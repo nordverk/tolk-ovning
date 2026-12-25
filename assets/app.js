@@ -35,7 +35,7 @@ function applyStatic(){
   const f=$('#filter');if(f)f.innerHTML='<option value="all">All</option><option value="todo">Not done</option><option value="done">Done</option>';
   const foot=document.querySelector('.foot');if(foot)foot.textContent='Simulated dialogues for practice only; medical/legal content is not professional advice.';
 }
-async function init(){applyStatic();
+async function init(){applyStatic();bindPlayer();syncToggles();
   try{const d=await(await fetch(CFG.catalog,{cache:'no-cache'})).json();EPS=d.episodes||[];SYN=d.synonyms||[];}
   catch(e){$('#list').textContent=T('目录加载失败，请刷新。','Failed to load catalogue. Please refresh.');return}
   practiced=new Set([...practiced].filter(id=>EPS.some(e=>e.id===id)));store.set('practiced',[...practiced]);
@@ -51,7 +51,7 @@ async function init(){applyStatic();
     }
     e._search=base+' '+extra.join(' ');
   });
-  buildToolbar();bindPlayer();renderAll();
+  buildToolbar();renderAll();
   const last=store.get('last',null);
   if(last&&EPS.some(e=>e.id===last)){const le=EPS.find(e=>e.id===last);$('#continue').style.display='block';$('#continue').innerHTML=T('▶ 继续练习','▶ Continue')+'<span>'+esc(le.title)+'</span>';$('#continue').onclick=()=>{view='list';domain=le.domain;group='all';expandedGroup=null;buildToolbar();openEp(le,true)}}
   $('#search').addEventListener('input',e=>{query=norm(e.target.value);$('#clear').style.display=query?'':'none';if(query){view='list';expandedGroup=null;shownByGroup={}}render()});
@@ -150,11 +150,14 @@ const pct=(a,b)=>b?Math.round(a/b*100):0;
 function epHTML(e){return `<div class="ep ${cur&&cur.id===e.id?'playing':''}">
     <input type="checkbox" data-id="${e.id}" ${practiced.has(e.id)?'checked':''} title="${T('练完打勾','Mark done')}" aria-label="${T('练完打勾','Mark done')}">
     <div class="t" data-open="${e.id}" role="button" tabindex="0">
-    <div class="title">${esc(e.title)} ${e.mode==='dictation'?'<span class="badge">听写 · 等待更长（约4倍，写完点下一句）</span>':''}</div>
+    <div class="title">${esc(e.title)} ${e.mode==='dictation'?'<span class="badge">'+T('听写 · 等待更长（约4倍，写完点下一句）','Dictation · longer wait (~4x)')+'</span>':''}</div>
     <div class="meta">${esc(e.domain_zh)} · ${esc(tagLabel(e.group)||e.group)} · ${fmt(e.duration)}${e.title_sv?' · '+esc(e.title_sv):''}</div>
     <div>${displayTags(e).slice(0,6).map(([t,l])=>`<span class="tag" data-tag="${esc(t)}">${esc(l)}</span>`).join('')}</div></div></div>`}
 function cardHTML(title,desc,eps,attrs){
   const d=doneIn(eps);
+  if(!eps.length)return `<button class="catcard" disabled aria-disabled="true"><span class="catname">${esc(title)}</span>
+  <span class="catdesc">${esc(desc)}</span>
+  <span class="catmeta">${T('即将推出','Coming soon')}</span></button>`;
   return `<button class="catcard" ${attrs}><span class="catname">${esc(title)}</span>
   <span class="catdesc">${esc(desc)}</span>
   <span class="catmeta">${eps.length} ${T('集 · 已练','episodes · Done')} ${d}/${eps.length}</span>
@@ -275,7 +278,8 @@ async function openEp(ep,resume){
   $('#ptitle').textContent=ep.title;$('#sub').innerHTML=T('加载字幕…','Loading subtitles…');
   if(ep.mode==='dictation'){sentenceMode=true;autoSkip=false;if(waitFactor<4)waitFactor=4;store.set('sentence',true);store.set('autoskip',false)}
   syncToggles();syncDone();render();
-  try{const d=await(await fetch(ep.data)).json();tl=d.timeline||[]}catch(e){tl=[];$('#sub').textContent=T('字幕加载失败，音频仍可播放。','Subtitles failed to load; audio still plays.')}
+  try{const du=new URL(ep.data,new URL(CFG.catalog,location.href));const r=await fetch(du);if(!r.ok)throw new Error(r.status);const d=await r.json();tl=d.timeline||d.turns||[]}catch(e){tl=[];$('#sub').textContent=T('字幕加载失败，音频仍可播放。','Subtitles failed to load; audio still plays.')}
+  audio.onerror=()=>{$('#sub').textContent=T('音频加载失败，请检查网络后重试。','Audio failed to load. Check your connection and retry.')};
   audio.src=ep.audio;audio.playbackRate=speed();
   const pos=resume?store.get('pos:'+ep.id,0):0;
   audio.onloadedmetadata=()=>{if(pos>3&&pos<audio.duration-5)audio.currentTime=pos;tick()};
@@ -286,8 +290,8 @@ function turnAt(t){return tl.findIndex(x=>t>=x.start&&t<x.end)}
 function clearExtend(){if(extendTimer){clearInterval(extendTimer);extendTimer=null}extendUntil=0}
 function bindPlayer(){
   const play=$('#play');
-  play.onclick=()=>{if(audio.paused){clearExtend();audio.play()}else audio.pause()};
-  $('#miniplay').onclick=()=>audio.paused?audio.play():audio.pause();
+  play.onclick=()=>{if(!cur)return;if(audio.paused){clearExtend();audio.play().catch(()=>{})}else audio.pause()};
+  $('#miniplay').onclick=()=>{if(!cur)return;audio.paused?audio.play().catch(()=>{}):audio.pause()};
   audio.onplay=()=>{play.textContent=T('⏸ 暂停','⏸ Pause');$('#miniplay').textContent='⏸';startRaf()};
   audio.onpause=()=>{play.textContent=T('▶ 播放','▶ Play');$('#miniplay').textContent='▶'};
   $('#back').onclick=()=>seekTo(audio.currentTime-10);
@@ -298,14 +302,14 @@ function bindPlayer(){
   $('#prev').onclick=prevSentence;
   $('#next').onclick=nextSentence;
   $('#skip').onclick=skipWait;
-  $('#nextep').onclick=()=>{const list=visible();const i=list.indexOf(cur);const nxt=list[i+1]||EPS[EPS.indexOf(cur)+1];if(nxt)openEp(nxt)};
+  $('#nextep').onclick=()=>{if(!cur)return;const list=visible();const i=list.indexOf(cur);const nxt=list[i+1]||EPS[EPS.indexOf(cur)+1];if(nxt)openEp(nxt)};
   $('#done').onclick=()=>{if(!cur)return;practiced.has(cur.id)?practiced.delete(cur.id):practiced.add(cur.id);store.set('practiced',[...practiced]);syncDone();buildToolbar();render()};
   $('#subbtn').onclick=()=>{subMode=(subMode+1)%3;store.set('sub',subMode);syncToggles();tick(true)};
   $('#autoskip').onclick=()=>{autoSkip=!autoSkip;if(autoSkip)sentenceMode=false;store.set('autoskip',autoSkip);store.set('sentence',sentenceMode);syncToggles()};
   $('#sentence').onclick=()=>{sentenceMode=!sentenceMode;if(sentenceMode)autoSkip=false;store.set('sentence',sentenceMode);store.set('autoskip',autoSkip);syncToggles()};
   $('#wminus').onclick=()=>setWait(waitFactor/1.2);
   $('#wplus').onclick=()=>setWait(waitFactor*1.2);
-  $('#minibtn').onclick=()=>{$('#player').classList.toggle('mini');$('#minibtn').textContent=$('#player').classList.contains('mini')?'展开':'收起'};
+  $('#minibtn').onclick=()=>{$('#player').classList.toggle('mini');$('#minibtn').textContent=$('#player').classList.contains('mini')?T('展开','Expand'):T('收起','Minimise')};
   $('#closeplayer').onclick=()=>{audio.pause();$('#player').style.display='none'};
   audio.addEventListener('timeupdate',()=>tick());
   audio.addEventListener('seeked',()=>tick(true));
@@ -318,7 +322,7 @@ function syncToggles(){
   $('#autoskip').classList.toggle('on',autoSkip);$('#autoskip').textContent=T('自动跳过等待 ','Auto-skip wait ')+(autoSkip?T('开','On'):T('关','Off'));
   $('#sentence').classList.toggle('on',sentenceMode);$('#sentence').textContent=T('逐句模式 ','Sentence mode ')+(sentenceMode?T('开','On'):T('关','Off'));
   $('#subbtn').textContent=T('字幕：','Subtitles: ')+[T('关','Off'),CFG.sub1,CFG.sub2][subMode];
-  $('#waitlabel').textContent=T('等待 ×','Wait ×')+waitFactor.toFixed(1)+(cur&&cur.mode==='dictation'?'（听写约4倍）':'');
+  $('#waitlabel').textContent=T('等待 ×','Wait ×')+waitFactor.toFixed(1)+(cur&&cur.mode==='dictation'?T('（听写约4倍）',' (dictation ~4x)'):'' );
 }
 function inWait(){const i=turnAt(audio.currentTime);return i>=0&&audio.currentTime>=origEnd(tl[i])&&audio.currentTime<tl[i].answer_start}
 function skipWait(){
@@ -327,7 +331,7 @@ function skipWait(){
   if(i>=0&&audio.currentTime<tl[i].answer_start){audio.currentTime=tl[i].answer_start;audio.playbackRate=speed();audio.play();tick(true)}
 }
 function prevSentence(){
-  if(!tl.length)return;
+  if(!tl.length){seekTo(audio.currentTime-15);return}
   clearExtend();sentencePausedAt=-1;
   const t=audio.currentTime;let i=turnAt(t);
   if(i<0)i=tl.findIndex(x=>x.start>t)-1;
@@ -335,7 +339,7 @@ function prevSentence(){
   if(tl[Math.max(0,j)]){audio.currentTime=tl[Math.max(0,j)].start;audio.playbackRate=speed();audio.play();tick(true)}
 }
 function nextSentence(){
-  if(!tl.length)return;
+  if(!tl.length){seekTo(audio.currentTime+15);return}
   clearExtend();
   if(sentencePausedAt>=0){const j=sentencePausedAt+1;sentencePausedAt=-1;if(tl[j]){audio.currentTime=tl[j].start;audio.play();tick(true)}return}
   const i=turnAt(audio.currentTime);
@@ -373,7 +377,7 @@ function tick(force){
   // sentence mode: pause at end of answer
   if(sentenceMode&&tl[i+1]&&t>=x.end-0.2&&sentencePausedAt!==i&&!audio.paused){
     sentencePausedAt=i;audio.pause();
-    sub.innerHTML=subtitle(x,'answer')+'<div class="wait">逐句模式：点「下一句」继续</div>';return;
+    sub.innerHTML=subtitle(x,'answer')+'<div class="wait">'+T('逐句模式：点「下一句」继续','Sentence mode: tap Next to continue')+'</div>';return;
   }
   if(sentencePausedAt===i&&audio.paused)return;
   if(t<oe)sub.innerHTML=subtitle(x,'orig');

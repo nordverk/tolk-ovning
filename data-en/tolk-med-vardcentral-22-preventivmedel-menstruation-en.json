@@ -1,0 +1,316 @@
+{
+ "title": "社区门诊：避孕与月经问题 (Vårdcentral – preventivmedel och menstruationsbesvär)",
+ "lang": "en",
+ "priority": 22,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej och välkommen till barnmorskemottagningen. Du ville diskutera preventivmedel och oregelbunden mens. Berätta mer.",
+   "en": "Hello, and welcome to the midwife clinic. You wanted to discuss contraception and irregular periods. Tell me more."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är tjugofem år och mensen kommer var tjugofemte till fyrtionde dag. Ibland har jag mellanblödningar och svår mensvärk första dagen.",
+   "en": "I am twenty-five years old and my period comes every twenty-five to forty days. Sometimes I have bleeding between periods and severe period pain on the first day."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Använder du något preventivmedel nu? Har du haft oskyddat sex, flytningar eller feber som kan tyda på infektion?",
+   "en": "Are you using any contraception now? Have you had unprotected sex, discharge or fever that could suggest infection?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vi använder kondom ibland, men inte alltid. Inga flytningar eller feber. Jag vill ha något säkrare men är rädd för hormoner.",
+   "en": "We use condoms sometimes, but not always. No discharge or fever. I want something safer but I am afraid of hormones."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi tar ett graviditetstest i dag och klamydiaprov för säkerhets skull. Röker du, har du migrän med aura eller högt blodtryck?",
+   "en": "We will take a pregnancy test today and a chlamydia test to be safe. Do you smoke, have migraine with aura or high blood pressure?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag röker inte. Ibland får jag migrän med flimmer framför ögonen, kanske fyra gånger om året.",
+   "en": "I do not smoke. Sometimes I get migraine with flickering in front of my eyes, maybe four times a year."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då ska du inte ha kombinerade p-piller med östrogen, eftersom risken för blodpropp och stroke ökar vid migrän med aura. Alternativ är hormonspiral, p-stav eller minipiller.",
+   "en": "Then you should not have combined pills with oestrogen, because the risk of blood clots and stroke increases with migraine with aura. Alternatives are a hormonal coil, an implant or progestogen-only pills."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har hört att hormonspiral kan göra mensen mindre. Gör det ont att sätta in den?",
+   "en": "I have heard that a hormonal coil can make periods lighter. Does it hurt to have it inserted?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, blödningen minskar ofta kraftigt och mensvärken lindras. Insättningen tar några minuter och kan kännas som mensvärk; du kan ta ibuprofen en timme innan.",
+   "en": "Yes, bleeding often decreases a lot and period pain eases. Insertion takes a few minutes and can feel like period pain; you can take ibuprofen an hour beforehand."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur länge sitter den, och kan jag bli gravid direkt efter att den tas ut?",
+   "en": "How long does it stay in, and can I become pregnant straight after it is taken out?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Den vanligaste typen sitter i åtta år för preventivmedel. Fertiliteten återkommer snabbt efter uttag, ofta redan nästa cykel.",
+   "en": "The most common type stays in for eight years for contraception. Fertility returns quickly after removal, often already in the next cycle."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan min partner känna trådarna? Och skyddar den mot könssjukdomar?",
+   "en": "Can my partner feel the threads? And does it protect against sexually transmitted infections?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Trådarna är mjuka och känns sällan; om de stör kan vi korta dem. Spiral skyddar inte mot infektioner, så kondom behövs vid nya partners.",
+   "en": "The threads are soft and rarely felt; if they bother you we can shorten them. A coil does not protect against infections, so condoms are needed with new partners."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer om jag får mellanblödningar med spiralen? Det har jag redan nu.",
+   "en": "What happens if I get bleeding between periods with the coil? I already have that now."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Småblödningar är vanliga de första tre till sex månaderna. Men eftersom du redan har mellanblödningar undersöker läkaren livmoderhalsen och tar cellprov innan insättning.",
+   "en": "Light bleeding is common for the first three to six months. But since you already have bleeding between periods, the doctor will examine your cervix and take a cervical smear before insertion."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När kan jag få tid för insättning, och vad kostar det?",
+   "en": "When can I get an appointment for insertion, and what does it cost?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi har tid den tolfte februari klockan tio. Preventivmedel är subventionerat för dig under tjugosex, och besöket kostar som ett vanligt vårdbesök. Ring om du får kraftig smärta eller feber efteråt.",
+   "en": "We have an appointment on the twelfth of February at ten o'clock. Contraception is subsidised for you under twenty-six, and the visit costs the same as an ordinary healthcare visit. Call if you get severe pain or fever afterwards."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, då bokar jag den tiden och tar med mig listan på mina mediciner.",
+   "en": "Thank you, then I will book that appointment and bring the list of my medicines."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej och välkommen till barnmorskemottagningen. Du ville diskutera preventivmedel och oregelbunden mens. Berätta mer.",
+   "answer_start": 20.59,
+   "answer_lang": "en",
+   "answer_text": "Hello, and welcome to the midwife clinic. You wanted to discuss contraception and irregular periods. Tell me more.",
+   "end": 30.17
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 31.67,
+   "orig_lang": "en",
+   "orig_text": "I am twenty-five years old and my period comes every twenty-five to forty days. Sometimes I have bleeding between periods and severe period pain on the first day.",
+   "answer_start": 52.67,
+   "answer_lang": "sv",
+   "answer_text": "Jag är tjugofem år och mensen kommer var tjugofemte till fyrtionde dag. Ibland har jag mellanblödningar och svår mensvärk första dagen.",
+   "end": 63.19
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 64.69,
+   "orig_lang": "sv",
+   "orig_text": "Använder du något preventivmedel nu? Har du haft oskyddat sex, flytningar eller feber som kan tyda på infektion?",
+   "answer_start": 83.04,
+   "answer_lang": "en",
+   "answer_text": "Are you using any contraception now? Have you had unprotected sex, discharge or fever that could suggest infection?",
+   "end": 91.68
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 93.18,
+   "orig_lang": "en",
+   "orig_text": "We use condoms sometimes, but not always. No discharge or fever. I want something safer but I am afraid of hormones.",
+   "answer_start": 112.49,
+   "answer_lang": "sv",
+   "answer_text": "Vi använder kondom ibland, men inte alltid. Inga flytningar eller feber. Jag vill ha något säkrare men är rädd för hormoner.",
+   "end": 124.49
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 125.99,
+   "orig_lang": "sv",
+   "orig_text": "Vi tar ett graviditetstest i dag och klamydiaprov för säkerhets skull. Röker du, har du migrän med aura eller högt blodtryck?",
+   "answer_start": 145.24,
+   "answer_lang": "en",
+   "answer_text": "We will take a pregnancy test today and a chlamydia test to be safe. Do you smoke, have migraine with aura or high blood pressure?",
+   "end": 154.39
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 155.89,
+   "orig_lang": "en",
+   "orig_text": "I do not smoke. Sometimes I get migraine with flickering in front of my eyes, maybe four times a year.",
+   "answer_start": 170.9,
+   "answer_lang": "sv",
+   "answer_text": "Jag röker inte. Ibland får jag migrän med flimmer framför ögonen, kanske fyra gånger om året.",
+   "end": 179.23
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 180.73,
+   "orig_lang": "sv",
+   "orig_text": "Då ska du inte ha kombinerade p-piller med östrogen, eftersom risken för blodpropp och stroke ökar vid migrän med aura. Alternativ är hormonspiral, p-stav eller minipiller.",
+   "answer_start": 205.64,
+   "answer_lang": "en",
+   "answer_text": "Then you should not have combined pills with oestrogen, because the risk of blood clots and stroke increases with migraine with aura. Alternatives are a hormonal coil, an implant or progestogen-only pills.",
+   "end": 219.06
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 220.56,
+   "orig_lang": "en",
+   "orig_text": "I have heard that a hormonal coil can make periods lighter. Does it hurt to have it inserted?",
+   "answer_start": 233.51,
+   "answer_lang": "sv",
+   "answer_text": "Jag har hört att hormonspiral kan göra mensen mindre. Gör det ont att sätta in den?",
+   "end": 240.74
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 242.24,
+   "orig_lang": "sv",
+   "orig_text": "Ja, blödningen minskar ofta kraftigt och mensvärken lindras. Insättningen tar några minuter och kan kännas som mensvärk; du kan ta ibuprofen en timme innan.",
+   "answer_start": 266.16,
+   "answer_lang": "en",
+   "answer_text": "Yes, bleeding often decreases a lot and period pain eases. Insertion takes a few minutes and can feel like period pain; you can take ibuprofen an hour beforehand.",
+   "end": 278.0
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 279.5,
+   "orig_lang": "en",
+   "orig_text": "How long does it stay in, and can I become pregnant straight after it is taken out?",
+   "answer_start": 289.78,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge sitter den, och kan jag bli gravid direkt efter att den tas ut?",
+   "end": 295.3
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 296.8,
+   "orig_lang": "sv",
+   "orig_text": "Den vanligaste typen sitter i åtta år för preventivmedel. Fertiliteten återkommer snabbt efter uttag, ofta redan nästa cykel.",
+   "answer_start": 316.48,
+   "answer_lang": "en",
+   "answer_text": "The most common type stays in for eight years for contraception. Fertility returns quickly after removal, often already in the next cycle.",
+   "end": 326.58
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 328.08,
+   "orig_lang": "en",
+   "orig_text": "Can my partner feel the threads? And does it protect against sexually transmitted infections?",
+   "answer_start": 341.26,
+   "answer_lang": "sv",
+   "answer_text": "Kan min partner känna trådarna? Och skyddar den mot könssjukdomar?",
+   "end": 347.94
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 349.44,
+   "orig_lang": "sv",
+   "orig_text": "Trådarna är mjuka och känns sällan; om de stör kan vi korta dem. Spiral skyddar inte mot infektioner, så kondom behövs vid nya partners.",
+   "answer_start": 370.36,
+   "answer_lang": "en",
+   "answer_text": "The threads are soft and rarely felt; if they bother you we can shorten them. A coil does not protect against infections, so condoms are needed with new partners.",
+   "end": 381.45
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 382.95,
+   "orig_lang": "en",
+   "orig_text": "What happens if I get bleeding between periods with the coil? I already have that now.",
+   "answer_start": 395.38,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag får mellanblödningar med spiralen? Det har jag redan nu.",
+   "end": 402.11
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 403.61,
+   "orig_lang": "sv",
+   "orig_text": "Småblödningar är vanliga de första tre till sex månaderna. Men eftersom du redan har mellanblödningar undersöker läkaren livmoderhalsen och tar cellprov innan insättning.",
+   "answer_start": 427.24,
+   "answer_lang": "en",
+   "answer_text": "Light bleeding is common for the first three to six months. But since you already have bleeding between periods, the doctor will examine your cervix and take a cervical smear before insertion.",
+   "end": 439.82
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 441.32,
+   "orig_lang": "en",
+   "orig_text": "When can I get an appointment for insertion, and what does it cost?",
+   "answer_start": 450.01,
+   "answer_lang": "sv",
+   "answer_text": "När kan jag få tid för insättning, och vad kostar det?",
+   "end": 454.19
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 455.69,
+   "orig_lang": "sv",
+   "orig_text": "Vi har tid den tolfte februari klockan tio. Preventivmedel är subventionerat för dig under tjugosex, och besöket kostar som ett vanligt vårdbesök. Ring om du får kraftig smärta eller feber efteråt.",
+   "answer_start": 485.28,
+   "answer_lang": "en",
+   "answer_text": "We have an appointment on the twelfth of February at ten o'clock. Contraception is subsidised for you under twenty-six, and the visit costs the same as an ordinary healthcare visit. Call if you get severe pain or fever afterwards.",
+   "end": 500.57
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 502.07,
+   "orig_lang": "en",
+   "orig_text": "Thank you, then I will book that appointment and bring the list of my medicines.",
+   "answer_start": 511.65,
+   "answer_lang": "sv",
+   "answer_text": "Tack, då bokar jag den tiden och tar med mig listan på mina mediciner.",
+   "end": 517.1
+  }
+ ],
+ "duration": 519.41
+}

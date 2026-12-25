@@ -1,0 +1,299 @@
+{
+ "title": "社区门诊：肠易激、便秘与腹泻 (Vårdcentral – IBS, förstoppning och diarré)",
+ "lang": "en",
+ "priority": 17,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej och välkommen. Du sökte för besvär med magen sedan en längre tid. Berätta hur det började.",
+   "en": "Hello, and welcome. You have come in with stomach trouble for a long time. Tell me how it started."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Sedan ungefär åtta månader växlar det mellan förstoppning och diarré. Ibland går jag inte på toaletten på fyra dagar, sedan blir det löst flera gånger om dagen.",
+   "en": "For about eight months it has alternated between constipation and diarrhoea. Sometimes I do not go to the toilet for four days, then it becomes loose several times a day."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du magsmärtor, uppblåsthet eller slem i avföringen? Har du sett blod eller gått ner i vikt utan att försöka?",
+   "en": "Do you have stomach pain, bloating or mucus in your stool? Have you seen blood, or lost weight without trying?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag blir väldigt uppblåst på kvällarna och får krampaktig smärta nere till vänster. Inget blod, och vikten är ungefär densamma, runt sjuttio kilo.",
+   "en": "I get very bloated in the evenings and get cramping pain low on the left side. No blood, and my weight is about the same, around seventy kilos."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blir smärtan bättre efter att du har varit på toaletten? Märker du samband med stress eller vissa livsmedel, till exempel mjölk eller vete?",
+   "en": "Does the pain get better after you have been to the toilet? Do you notice a connection with stress or certain foods, for example milk or wheat?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, det lättar oftast efter toalettbesök. Det blir värre när jag är stressad på jobbet och efter stora måltider med mycket lök och bönor.",
+   "en": "Yes, it usually eases after going to the toilet. It gets worse when I am stressed at work and after large meals with a lot of onion and beans."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det låter som irritabel tarm, IBS. Men först ska vi utesluta inflammation och celiaki. Jag beställer blodprover och ett avföringsprov, kalprotektin.",
+   "en": "It sounds like irritable bowel syndrome, IBS. But first we will rule out inflammation and coeliac disease. I will order blood tests and a stool sample, calprotectin."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur lämnar jag avföringsprovet, och hur länge dröjer svaret? Ska jag undvika något innan?",
+   "en": "How do I hand in the stool sample, and how long does the result take? Should I avoid anything beforehand?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du får en provtagningsburk i receptionen och lämnar den inom tre dagar. Svaret kommer inom en till två veckor, och jag ringer dig senast den femtonde januari.",
+   "en": "You will get a sample pot at reception and hand it in within three days. The result comes within one to two weeks, and I will call you by the fifteenth of January at the latest."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har provat bulkmedel från apoteket, men det gjorde mig ännu mer uppblåst. Finns det något annat mot förstoppningen?",
+   "en": "I have tried bulk-forming agents from the pharmacy, but they made me even more bloated. Is there anything else for the constipation?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi kan prova makrogol, en dospåse om dagen i två veckor, och öka sedan vid behov. Drick tillräckligt med vatten och rör på dig dagligen.",
+   "en": "We can try macrogol, one sachet a day for two weeks, and increase later if needed. Drink enough water and move every day."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Och när jag har diarré, vågar jag ta stoppande medicin om jag ska resa till jobbet med buss i fyrtio minuter?",
+   "en": "And when I have diarrhoea, dare I take anti-diarrhoeal medicine if I have to travel to work by bus for forty minutes?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid behov kan du ta loperamid tillfälligt, men inte regelbundet och inte om du har feber eller blod i avföringen. Då ska du söka vård samma dag.",
+   "en": "If needed you can take loperamide temporarily, but not regularly and not if you have fever or blood in your stool. Then you should seek care the same day."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag följa någon särskild diet? Jag har läst om FODMAP på internet.",
+   "en": "Should I follow a special diet? I have read about FODMAP on the internet."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "En dietist kan hjälpa dig med FODMAP i begränsad tid, så att du inte utesluter för mycket. Jag skickar en remiss, väntetiden är ungefär sex veckor.",
+   "en": "A dietitian can help you with FODMAP for a limited time, so that you do not exclude too much. I will send a referral; the waiting time is about six weeks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad ska jag vara uppmärksam på under tiden?",
+   "en": "What should I watch out for in the meantime?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Sök akut om du får blod i avföringen, feber över trettioåtta och en halv, kraftig smärta eller om du går ner mer än fem kilo. Annars ses vi för uppföljning om sex veckor.",
+   "en": "Seek emergency care if you get blood in your stool, fever over thirty-eight point five, severe pain, or if you lose more than five kilos. Otherwise we will meet for follow-up in six weeks."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej och välkommen. Du sökte för besvär med magen sedan en längre tid. Berätta hur det började.",
+   "answer_start": 18.02,
+   "answer_lang": "en",
+   "answer_text": "Hello, and welcome. You have come in with stomach trouble for a long time. Tell me how it started.",
+   "end": 26.32
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 27.82,
+   "orig_lang": "en",
+   "orig_text": "For about eight months it has alternated between constipation and diarrhoea. Sometimes I do not go to the toilet for four days, then it becomes loose several times a day.",
+   "answer_start": 48.91,
+   "answer_lang": "sv",
+   "answer_text": "Sedan ungefär åtta månader växlar det mellan förstoppning och diarré. Ibland går jag inte på toaletten på fyra dagar, sedan blir det löst flera gånger om dagen.",
+   "end": 61.01
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 62.51,
+   "orig_lang": "sv",
+   "orig_text": "Har du magsmärtor, uppblåsthet eller slem i avföringen? Har du sett blod eller gått ner i vikt utan att försöka?",
+   "answer_start": 81.06,
+   "answer_lang": "en",
+   "answer_text": "Do you have stomach pain, bloating or mucus in your stool? Have you seen blood, or lost weight without trying?",
+   "end": 89.12
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 90.62,
+   "orig_lang": "en",
+   "orig_text": "I get very bloated in the evenings and get cramping pain low on the left side. No blood, and my weight is about the same, around seventy kilos.",
+   "answer_start": 109.74,
+   "answer_lang": "sv",
+   "answer_text": "Jag blir väldigt uppblåst på kvällarna och får krampaktig smärta nere till vänster. Inget blod, och vikten är ungefär densamma, runt sjuttio kilo.",
+   "end": 121.23
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 122.73,
+   "orig_lang": "sv",
+   "orig_text": "Blir smärtan bättre efter att du har varit på toaletten? Märker du samband med stress eller vissa livsmedel, till exempel mjölk eller vete?",
+   "answer_start": 142.3,
+   "answer_lang": "en",
+   "answer_text": "Does the pain get better after you have been to the toilet? Do you notice a connection with stress or certain foods, for example milk or wheat?",
+   "end": 151.58
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 153.08,
+   "orig_lang": "en",
+   "orig_text": "Yes, it usually eases after going to the toilet. It gets worse when I am stressed at work and after large meals with a lot of onion and beans.",
+   "answer_start": 171.03,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det lättar oftast efter toalettbesök. Det blir värre när jag är stressad på jobbet och efter stora måltider med mycket lök och bönor.",
+   "end": 181.72
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 183.22,
+   "orig_lang": "sv",
+   "orig_text": "Det låter som irritabel tarm, IBS. Men först ska vi utesluta inflammation och celiaki. Jag beställer blodprover och ett avföringsprov, kalprotektin.",
+   "answer_start": 209.17,
+   "answer_lang": "en",
+   "answer_text": "It sounds like irritable bowel syndrome, IBS. But first we will rule out inflammation and coeliac disease. I will order blood tests and a stool sample, calprotectin.",
+   "end": 222.25
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 223.75,
+   "orig_lang": "en",
+   "orig_text": "How do I hand in the stool sample, and how long does the result take? Should I avoid anything beforehand?",
+   "answer_start": 238.05,
+   "answer_lang": "sv",
+   "answer_text": "Hur lämnar jag avföringsprovet, och hur länge dröjer svaret? Ska jag undvika något innan?",
+   "end": 246.56
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 248.06,
+   "orig_lang": "sv",
+   "orig_text": "Du får en provtagningsburk i receptionen och lämnar den inom tre dagar. Svaret kommer inom en till två veckor, och jag ringer dig senast den femtonde januari.",
+   "answer_start": 270.68,
+   "answer_lang": "en",
+   "answer_text": "You will get a sample pot at reception and hand it in within three days. The result comes within one to two weeks, and I will call you by the fifteenth of January at the latest.",
+   "end": 282.03
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 283.53,
+   "orig_lang": "en",
+   "orig_text": "I have tried bulk-forming agents from the pharmacy, but they made me even more bloated. Is there anything else for the constipation?",
+   "answer_start": 299.75,
+   "answer_lang": "sv",
+   "answer_text": "Jag har provat bulkmedel från apoteket, men det gjorde mig ännu mer uppblåst. Finns det något annat mot förstoppningen?",
+   "end": 309.41
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 310.91,
+   "orig_lang": "sv",
+   "orig_text": "Vi kan prova makrogol, en dospåse om dagen i två veckor, och öka sedan vid behov. Drick tillräckligt med vatten och rör på dig dagligen.",
+   "answer_start": 331.69,
+   "answer_lang": "en",
+   "answer_text": "We can try macrogol, one sachet a day for two weeks, and increase later if needed. Drink enough water and move every day.",
+   "end": 340.95
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 342.45,
+   "orig_lang": "en",
+   "orig_text": "And when I have diarrhoea, dare I take anti-diarrhoeal medicine if I have to travel to work by bus for forty minutes?",
+   "answer_start": 356.24,
+   "answer_lang": "sv",
+   "answer_text": "Och när jag har diarré, vågar jag ta stoppande medicin om jag ska resa till jobbet med buss i fyrtio minuter?",
+   "end": 363.27
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 364.77,
+   "orig_lang": "sv",
+   "orig_text": "Vid behov kan du ta loperamid tillfälligt, men inte regelbundet och inte om du har feber eller blod i avföringen. Då ska du söka vård samma dag.",
+   "answer_start": 386.04,
+   "answer_lang": "en",
+   "answer_text": "If needed you can take loperamide temporarily, but not regularly and not if you have fever or blood in your stool. Then you should seek care the same day.",
+   "end": 396.29
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 397.79,
+   "orig_lang": "en",
+   "orig_text": "Should I follow a special diet? I have read about FODMAP on the internet.",
+   "answer_start": 409.0,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag följa någon särskild diet? Jag har läst om FODMAP på internet.",
+   "end": 415.98
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 417.48,
+   "orig_lang": "sv",
+   "orig_text": "En dietist kan hjälpa dig med FODMAP i begränsad tid, så att du inte utesluter för mycket. Jag skickar en remiss, väntetiden är ungefär sex veckor.",
+   "answer_start": 439.06,
+   "answer_lang": "en",
+   "answer_text": "A dietitian can help you with FODMAP for a limited time, so that you do not exclude too much. I will send a referral; the waiting time is about six weeks.",
+   "end": 450.1
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 451.6,
+   "orig_lang": "en",
+   "orig_text": "What should I watch out for in the meantime?",
+   "answer_start": 457.96,
+   "answer_lang": "sv",
+   "answer_text": "Vad ska jag vara uppmärksam på under tiden?",
+   "end": 461.8
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 463.3,
+   "orig_lang": "sv",
+   "orig_text": "Sök akut om du får blod i avföringen, feber över trettioåtta och en halv, kraftig smärta eller om du går ner mer än fem kilo. Annars ses vi för uppföljning om sex veckor.",
+   "answer_start": 488.03,
+   "answer_lang": "en",
+   "answer_text": "Seek emergency care if you get blood in your stool, fever over thirty-eight point five, severe pain, or if you lose more than five kilos. Otherwise we will meet for follow-up in six weeks.",
+   "end": 501.01
+  }
+ ],
+ "duration": 503.27
+}

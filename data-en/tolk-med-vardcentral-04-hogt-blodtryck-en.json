@@ -1,0 +1,316 @@
+{
+ "title": "社区门诊：高血压复诊 (Vårdcentral – uppföljning av högt blodtryck)",
+ "lang": "en",
+ "priority": 4,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, välkommen på blodtryckskontroll. Hur har det gått sedan vi sågs för tre månader sedan?",
+   "en": "Hello, welcome to your blood pressure check. How has it been since we met three months ago?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har mätt hemma som du sa. På morgonen ligger det oftast runt 152 över 94, och ibland känner jag mig yr när jag reser mig snabbt.",
+   "en": "I have measured at home as you said. In the morning it is usually around one hundred fifty-two over ninety-four, and sometimes I feel dizzy when I get up quickly."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tar du medicinerna varje dag? Du har enalapril 10 milligram och amlodipin 5 milligram på morgonen.",
+   "en": "Do you take your medicines every day? You have enalapril, ten milligrams, and amlodipine, five milligrams, in the morning."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ärligt talat glömmer jag ibland på helgerna. Och jag har fått en torr hosta som stör på natten, kan det bero på medicinen?",
+   "en": "Honestly, I sometimes forget at weekends. And I have developed a dry cough that disturbs me at night. Could that be due to the medicine?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, torrhosta är en känd biverkning av enalapril. Jag mäter blodtrycket här också, och så tittar vi på blodproverna från förra veckan.",
+   "en": "Yes, a dry cough is a known side effect of enalapril. I will measure your blood pressure here as well, and then we will look at the blood tests from last week."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad visade proverna? Jag är lite orolig för njurarna eftersom min pappa hade njurproblem.",
+   "en": "What did the tests show? I am a little worried about my kidneys, because my father had kidney problems."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kreatinin och kalium är normala, och det finns inget äggviteämne i urinen, så njurarna mår bra. Blodtrycket här är 148 över 92, alltså fortfarande för högt. Målet är under 130 över 80.",
+   "en": "Your creatinine and potassium are normal, and there is no protein in your urine, so your kidneys are fine. Your blood pressure here is one hundred forty-eight over ninety-two, so still too high. The target is below one hundred thirty over eighty."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad gör vi åt det? Jag vill helst inte ha fler tabletter.",
+   "en": "What shall we do about it? I would rather not have more tablets."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi byter enalapril mot losartan 50 milligram, som brukar ge mindre hosta, och höjer amlodipin till 10 milligram. Fortfarande bara två tabletter på morgonen.",
+   "en": "We will switch enalapril to losartan, fifty milligrams, which usually causes less cough, and increase amlodipine to ten milligrams. Still only two tablets in the morning."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det något jag kan göra själv? Jag äter ganska salt mat och dricker vin på helgen.",
+   "en": "Is there anything I can do myself? I eat quite salty food and drink wine at the weekend."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Minska på saltet, promenera raskt minst 30 minuter fem dagar i veckan och håll igen med alkoholen. Det kan sänka trycket med flera millimeter.",
+   "en": "Cut down on salt, walk briskly for at least thirty minutes five days a week, and go easy on alcohol. That can lower the pressure by several millimetres."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag fortsätta mäta hemma?",
+   "en": "Should I keep measuring at home?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, mät morgon och kväll i sju dagar före nästa besök, sitt ner och vila fem minuter först. Skriv upp värdena i blodtrycksdagboken.",
+   "en": "Yes, measure morning and evening for seven days before the next visit. Sit down and rest for five minutes first. Write the values in the blood pressure diary."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag ta nya prover och komma tillbaka?",
+   "en": "When should I have new tests and come back?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nya njurprover om två veckor, eftersom vi ändrat medicinen, och återbesök hos mig om fyra veckor. Sköterskan bokar tiderna åt dig.",
+   "en": "New kidney tests in two weeks, since we have changed the medicine, and a follow-up visit with me in four weeks. The nurse will book the appointments for you."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad ska jag vara uppmärksam på under tiden?",
+   "en": "What should I watch out for in the meantime?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om du får bröstsmärta, andnöd, plötslig svaghet eller talsvårigheter ska du ringa 112 direkt. Annars hör av dig om yrseln blir värre.",
+   "en": "If you get chest pain, shortness of breath, sudden weakness or difficulty speaking, call one one two straight away. Otherwise, get in touch if the dizziness gets worse."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, det känns bra att ha en plan. Jag ska försöka komma ihåg tabletterna även på helgen.",
+   "en": "Thank you, it feels good to have a plan. I will try to remember the tablets at the weekend too."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, välkommen på blodtryckskontroll. Hur har det gått sedan vi sågs för tre månader sedan?",
+   "answer_start": 15.07,
+   "answer_lang": "en",
+   "answer_text": "Hello, welcome to your blood pressure check. How has it been since we met three months ago?",
+   "end": 21.79
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 23.29,
+   "orig_lang": "en",
+   "orig_text": "I have measured at home as you said. In the morning it is usually around one hundred fifty-two over ninety-four, and sometimes I feel dizzy when I get up quickly.",
+   "answer_start": 42.84,
+   "answer_lang": "sv",
+   "answer_text": "Jag har mätt hemma som du sa. På morgonen ligger det oftast runt 152 över 94, och ibland känner jag mig yr när jag reser mig snabbt.",
+   "end": 53.48
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 54.98,
+   "orig_lang": "sv",
+   "orig_text": "Tar du medicinerna varje dag? Du har enalapril 10 milligram och amlodipin 5 milligram på morgonen.",
+   "answer_start": 72.53,
+   "answer_lang": "en",
+   "answer_text": "Do you take your medicines every day? You have enalapril, ten milligrams, and amlodipine, five milligrams, in the morning.",
+   "end": 81.82
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 83.32,
+   "orig_lang": "en",
+   "orig_text": "Honestly, I sometimes forget at weekends. And I have developed a dry cough that disturbs me at night. Could that be due to the medicine?",
+   "answer_start": 102.21,
+   "answer_lang": "sv",
+   "answer_text": "Ärligt talat glömmer jag ibland på helgerna. Och jag har fått en torr hosta som stör på natten, kan det bero på medicinen?",
+   "end": 111.7
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 113.2,
+   "orig_lang": "sv",
+   "orig_text": "Ja, torrhosta är en känd biverkning av enalapril. Jag mäter blodtrycket här också, och så tittar vi på blodproverna från förra veckan.",
+   "answer_start": 133.93,
+   "answer_lang": "en",
+   "answer_text": "Yes, a dry cough is a known side effect of enalapril. I will measure your blood pressure here as well, and then we will look at the blood tests from last week.",
+   "end": 144.44
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 145.94,
+   "orig_lang": "en",
+   "orig_text": "What did the tests show? I am a little worried about my kidneys, because my father had kidney problems.",
+   "answer_start": 160.48,
+   "answer_lang": "sv",
+   "answer_text": "Vad visade proverna? Jag är lite orolig för njurarna eftersom min pappa hade njurproblem.",
+   "end": 168.24
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 169.74,
+   "orig_lang": "sv",
+   "orig_text": "Kreatinin och kalium är normala, och det finns inget äggviteämne i urinen, så njurarna mår bra. Blodtrycket här är 148 över 92, alltså fortfarande för högt. Målet är under 130 över 80.",
+   "answer_start": 202.41,
+   "answer_lang": "en",
+   "answer_text": "Your creatinine and potassium are normal, and there is no protein in your urine, so your kidneys are fine. Your blood pressure here is one hundred forty-eight over ninety-two, so still too high. The target is below one hundred thirty over eighty.",
+   "end": 219.35
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 220.85,
+   "orig_lang": "en",
+   "orig_text": "What shall we do about it? I would rather not have more tablets.",
+   "answer_start": 231.32,
+   "answer_lang": "sv",
+   "answer_text": "Vad gör vi åt det? Jag vill helst inte ha fler tabletter.",
+   "end": 237.08
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 238.58,
+   "orig_lang": "sv",
+   "orig_text": "Vi byter enalapril mot losartan 50 milligram, som brukar ge mindre hosta, och höjer amlodipin till 10 milligram. Fortfarande bara två tabletter på morgonen.",
+   "answer_start": 262.61,
+   "answer_lang": "en",
+   "answer_text": "We will switch enalapril to losartan, fifty milligrams, which usually causes less cough, and increase amlodipine to ten milligrams. Still only two tablets in the morning.",
+   "end": 274.94
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 276.44,
+   "orig_lang": "en",
+   "orig_text": "Is there anything I can do myself? I eat quite salty food and drink wine at the weekend.",
+   "answer_start": 289.62,
+   "answer_lang": "sv",
+   "answer_text": "Finns det något jag kan göra själv? Jag äter ganska salt mat och dricker vin på helgen.",
+   "end": 296.95
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 298.45,
+   "orig_lang": "sv",
+   "orig_text": "Minska på saltet, promenera raskt minst 30 minuter fem dagar i veckan och håll igen med alkoholen. Det kan sänka trycket med flera millimeter.",
+   "answer_start": 319.51,
+   "answer_lang": "en",
+   "answer_text": "Cut down on salt, walk briskly for at least thirty minutes five days a week, and go easy on alcohol. That can lower the pressure by several millimetres.",
+   "end": 330.43
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 331.93,
+   "orig_lang": "en",
+   "orig_text": "Should I keep measuring at home?",
+   "answer_start": 337.9,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag fortsätta mäta hemma?",
+   "end": 340.98
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 342.48,
+   "orig_lang": "sv",
+   "orig_text": "Ja, mät morgon och kväll i sju dagar före nästa besök, sitt ner och vila fem minuter först. Skriv upp värdena i blodtrycksdagboken.",
+   "answer_start": 363.36,
+   "answer_lang": "en",
+   "answer_text": "Yes, measure morning and evening for seven days before the next visit. Sit down and rest for five minutes first. Write the values in the blood pressure diary.",
+   "end": 375.02
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 376.52,
+   "orig_lang": "en",
+   "orig_text": "When should I have new tests and come back?",
+   "answer_start": 383.29,
+   "answer_lang": "sv",
+   "answer_text": "När ska jag ta nya prover och komma tillbaka?",
+   "end": 387.3
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 388.8,
+   "orig_lang": "sv",
+   "orig_text": "Nya njurprover om två veckor, eftersom vi ändrat medicinen, och återbesök hos mig om fyra veckor. Sköterskan bokar tiderna åt dig.",
+   "answer_start": 409.45,
+   "answer_lang": "en",
+   "answer_text": "New kidney tests in two weeks, since we have changed the medicine, and a follow-up visit with me in four weeks. The nurse will book the appointments for you.",
+   "end": 419.99
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 421.49,
+   "orig_lang": "en",
+   "orig_text": "What should I watch out for in the meantime?",
+   "answer_start": 427.85,
+   "answer_lang": "sv",
+   "answer_text": "Vad ska jag vara uppmärksam på under tiden?",
+   "end": 431.7
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 433.2,
+   "orig_lang": "sv",
+   "orig_text": "Om du får bröstsmärta, andnöd, plötslig svaghet eller talsvårigheter ska du ringa 112 direkt. Annars hör av dig om yrseln blir värre.",
+   "answer_start": 455.2,
+   "answer_lang": "en",
+   "answer_text": "If you get chest pain, shortness of breath, sudden weakness or difficulty speaking, call one one two straight away. Otherwise, get in touch if the dizziness gets worse.",
+   "end": 467.53
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 469.03,
+   "orig_lang": "en",
+   "orig_text": "Thank you, it feels good to have a plan. I will try to remember the tablets at the weekend too.",
+   "answer_start": 482.77,
+   "answer_lang": "sv",
+   "answer_text": "Tack, det känns bra att ha en plan. Jag ska försöka komma ihåg tabletterna även på helgen.",
+   "end": 490.53
+  }
+ ],
+ "duration": 492.87
+}

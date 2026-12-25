@@ -1,0 +1,299 @@
+{
+ "title": "急诊：骨折与脱臼 (Akuten – fraktur och luxation)",
+ "lang": "en",
+ "priority": 34,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du ramlade från en stege, förstår jag. Var har du ont och kan du röra fingrarna?",
+   "en": "Hello, you fell from a ladder, I understand. Where do you have pain and can you move your fingers?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vänster handled gör fruktansvärt ont och ser sned ut. Fingrarna kan jag röra lite, men de domnar.",
+   "en": "My left wrist hurts terribly and looks crooked. I can move my fingers a little, but they are numb."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hur högt föll du och slog du i huvudet eller andra kroppsdelar?",
+   "en": "How high did you fall, and did you hit your head or other parts of your body?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ungefär två meter. Jag tog emot med handen. Huvudet slog jag inte i, men axeln värker också.",
+   "en": "About two metres. I landed on my hand. I did not hit my head, but my shoulder aches too."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Handleden är svullen och felställd. Pulsen i handleden känns och fingrarna är varma och rosa, det är bra. Vi ger smärtstillande och lägger armen i högläge.",
+   "en": "Your wrist is swollen and deformed. The pulse in the wrist can be felt and your fingers are warm and pink — that is good. We will give pain relief and raise your arm."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är det brutet? Måste det opereras?",
+   "en": "Is it broken? Does it need an operation?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Röntgen visar en distal radiusfraktur med felställning, alltså strålbenet brutet nära handleden. Axeln är inte ur led, det är en stukning.",
+   "en": "The X-ray shows a distal radius fracture with displacement, that is, the radius broken near the wrist. Your shoulder is not dislocated; it is a sprain."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer nu? Jag arbetar som snickare och behöver händerna.",
+   "en": "What happens now? I work as a carpenter and need my hands."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi reponerar, det vill säga drar benet rätt, efter bedövning i armen och lugnande. Sedan lägger vi gips från handen upp till armbågen.",
+   "en": "We will reduce it, that is, pull the bone back into place, after anaesthetic in the arm and a sedative. Then we will put a cast from your hand up to your elbow."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Gör reponeringen ont? Hur länge ska gipset sitta?",
+   "en": "Does the reduction hurt? How long will the cast stay on?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Bedövningen gör att det mest känns som tryck. Gipset sitter vanligtvis fyra till fem veckor, med röntgenkontroll efter en vecka.",
+   "en": "The anaesthetic means it mostly feels like pressure. The cast usually stays on for four to five weeks, with an X-ray check after one week."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Fingrarna känns mer domnade nu. Är det farligt?",
+   "en": "My fingers feel more numb now. Is that dangerous?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det måste vi ta på allvar. Om smärtan ökar kraftigt, fingrarna blir bleka eller domnar mer kan det vara tryck i vävnaden. Vi kontrollerar cirkulationen var femtonde minut och lossar förbandet.",
+   "en": "We must take that seriously. If the pain increases sharply, your fingers become pale or more numb, it may be pressure in the tissue. We will check the circulation every fifteen minutes and loosen the bandage."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När kan jag arbeta igen?",
+   "en": "When can I work again?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Lätt arbete kanske efter gipstiden, tungt snickeri ofta först efter sex till åtta veckor och arbetsterapeutens bedömning. Jag skriver sjukintyg i två veckor till att börja med.",
+   "en": "Light work perhaps after the cast period; heavy carpentry often only after six to eight weeks and an occupational therapist's assessment. I will write a sick note for two weeks to begin with."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Ska jag hålla handen högt hemma också?",
+   "en": "Thank you. Should I keep my hand raised at home too?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, över hjärthöjd första dygnen, rör fingrarna ofta och sök direkt om gipset känns för trångt eller smärtan inte går över med paracetamol och ibuprofen.",
+   "en": "Yes, above heart height for the first days, move your fingers often, and seek care straight away if the cast feels too tight or the pain does not go away with paracetamol and ibuprofen."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du ramlade från en stege, förstår jag. Var har du ont och kan du röra fingrarna?",
+   "answer_start": 14.41,
+   "answer_lang": "en",
+   "answer_text": "Hello, you fell from a ladder, I understand. Where do you have pain and can you move your fingers?",
+   "end": 21.69
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 23.19,
+   "orig_lang": "en",
+   "orig_text": "My left wrist hurts terribly and looks crooked. I can move my fingers a little, but they are numb.",
+   "answer_start": 37.03,
+   "answer_lang": "sv",
+   "answer_text": "Vänster handled gör fruktansvärt ont och ser sned ut. Fingrarna kan jag röra lite, men de domnar.",
+   "end": 46.63
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 48.13,
+   "orig_lang": "sv",
+   "orig_text": "Hur högt föll du och slog du i huvudet eller andra kroppsdelar?",
+   "answer_start": 57.79,
+   "answer_lang": "en",
+   "answer_text": "How high did you fall, and did you hit your head or other parts of your body?",
+   "end": 62.64
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 64.14,
+   "orig_lang": "en",
+   "orig_text": "About two metres. I landed on my hand. I did not hit my head, but my shoulder aches too.",
+   "answer_start": 80.03,
+   "answer_lang": "sv",
+   "answer_text": "Ungefär två meter. Jag tog emot med handen. Huvudet slog jag inte i, men axeln värker också.",
+   "end": 90.19
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 91.69,
+   "orig_lang": "sv",
+   "orig_text": "Handleden är svullen och felställd. Pulsen i handleden känns och fingrarna är varma och rosa, det är bra. Vi ger smärtstillande och lägger armen i högläge.",
+   "answer_start": 116.42,
+   "answer_lang": "en",
+   "answer_text": "Your wrist is swollen and deformed. The pulse in the wrist can be felt and your fingers are warm and pink — that is good. We will give pain relief and raise your arm.",
+   "end": 127.56
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 129.06,
+   "orig_lang": "en",
+   "orig_text": "Is it broken? Does it need an operation?",
+   "answer_start": 136.91,
+   "answer_lang": "sv",
+   "answer_text": "Är det brutet? Måste det opereras?",
+   "end": 142.02
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 143.52,
+   "orig_lang": "sv",
+   "orig_text": "Röntgen visar en distal radiusfraktur med felställning, alltså strålbenet brutet nära handleden. Axeln är inte ur led, det är en stukning.",
+   "answer_start": 165.03,
+   "answer_lang": "en",
+   "answer_text": "The X-ray shows a distal radius fracture with displacement, that is, the radius broken near the wrist. Your shoulder is not dislocated; it is a sprain.",
+   "end": 175.95
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 177.45,
+   "orig_lang": "en",
+   "orig_text": "What happens now? I work as a carpenter and need my hands.",
+   "answer_start": 188.06,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer nu? Jag arbetar som snickare och behöver händerna.",
+   "end": 194.35
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 195.85,
+   "orig_lang": "sv",
+   "orig_text": "Vi reponerar, det vill säga drar benet rätt, efter bedövning i armen och lugnande. Sedan lägger vi gips från handen upp till armbågen.",
+   "answer_start": 215.9,
+   "answer_lang": "en",
+   "answer_text": "We will reduce it, that is, pull the bone back into place, after anaesthetic in the arm and a sedative. Then we will put a cast from your hand up to your elbow.",
+   "end": 226.6
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 228.1,
+   "orig_lang": "en",
+   "orig_text": "Does the reduction hurt? How long will the cast stay on?",
+   "answer_start": 237.91,
+   "answer_lang": "sv",
+   "answer_text": "Gör reponeringen ont? Hur länge ska gipset sitta?",
+   "end": 244.06
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 245.56,
+   "orig_lang": "sv",
+   "orig_text": "Bedövningen gör att det mest känns som tryck. Gipset sitter vanligtvis fyra till fem veckor, med röntgenkontroll efter en vecka.",
+   "answer_start": 264.8,
+   "answer_lang": "en",
+   "answer_text": "The anaesthetic means it mostly feels like pressure. The cast usually stays on for four to five weeks, with an X-ray check after one week.",
+   "end": 274.81
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 276.31,
+   "orig_lang": "en",
+   "orig_text": "My fingers feel more numb now. Is that dangerous?",
+   "answer_start": 285.93,
+   "answer_lang": "sv",
+   "answer_text": "Fingrarna känns mer domnade nu. Är det farligt?",
+   "end": 291.44
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 292.94,
+   "orig_lang": "sv",
+   "orig_text": "Det måste vi ta på allvar. Om smärtan ökar kraftigt, fingrarna blir bleka eller domnar mer kan det vara tryck i vävnaden. Vi kontrollerar cirkulationen var femtonde minut och lossar förbandet.",
+   "answer_start": 321.22,
+   "answer_lang": "en",
+   "answer_text": "We must take that seriously. If the pain increases sharply, your fingers become pale or more numb, it may be pressure in the tissue. We will check the circulation every fifteen minutes and loosen the bandage.",
+   "end": 335.6
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 337.1,
+   "orig_lang": "en",
+   "orig_text": "When can I work again?",
+   "answer_start": 342.74,
+   "answer_lang": "sv",
+   "answer_text": "När kan jag arbeta igen?",
+   "end": 345.77
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 347.27,
+   "orig_lang": "sv",
+   "orig_text": "Lätt arbete kanske efter gipstiden, tungt snickeri ofta först efter sex till åtta veckor och arbetsterapeutens bedömning. Jag skriver sjukintyg i två veckor till att börja med.",
+   "answer_start": 371.43,
+   "answer_lang": "en",
+   "answer_text": "Light work perhaps after the cast period; heavy carpentry often only after six to eight weeks and an occupational therapist's assessment. I will write a sick note for two weeks to begin with.",
+   "end": 383.91
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 385.41,
+   "orig_lang": "en",
+   "orig_text": "Thank you. Should I keep my hand raised at home too?",
+   "answer_start": 394.75,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Ska jag hålla handen högt hemma också?",
+   "end": 399.6
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 401.1,
+   "orig_lang": "sv",
+   "orig_text": "Ja, över hjärthöjd första dygnen, rör fingrarna ofta och sök direkt om gipset känns för trångt eller smärtan inte går över med paracetamol och ibuprofen.",
+   "answer_start": 421.61,
+   "answer_lang": "en",
+   "answer_text": "Yes, above heart height for the first days, move your fingers often, and seek care straight away if the cast feels too tight or the pain does not go away with paracetamol and ibuprofen.",
+   "end": 433.59
+  }
+ ],
+ "duration": 435.84
+}

@@ -1,0 +1,299 @@
+{
+ "title": "急诊：呼吸困难与哮喘发作 (Akuten – andnöd, astmaanfall)",
+ "lang": "en",
+ "priority": 32,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, jag ser att du har svårt att andas. Orkar du prata i hela meningar, eller bara några ord åt gången?",
+   "en": "Hello, I can see you have difficulty breathing. Can you manage to speak in whole sentences, or only a few words at a time?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Bara... några ord. Det piper... i bröstet. Astman... har blivit värre sedan i går.",
+   "en": "Only... a few words. It wheezes... in my chest. The asthma... has got worse since yesterday."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Syremättnaden är nittioen procent på luft och andningsfrekvensen tjugoåtta per minut. Vi ger syrgas via grimma och inhalation med salbutamol direkt.",
+   "en": "Your oxygen saturation is ninety-one percent on air and your respiratory rate is twenty-eight per minute. We will give oxygen through a nasal cannula and inhalation with salbutamol straight away."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har tagit Ventoline åtta gånger hemma, men det hjälper bara en liten stund.",
+   "en": "I have taken Ventoline eight times at home, but it only helps for a little while."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du feber, hosta med slem eller ont i bröstet? Vad brukar utlösa dina anfall?",
+   "en": "Do you have fever, cough with mucus or chest pain? What usually triggers your attacks?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har trettioåtta och två i feber och hostar gult slem. Förkylning brukar utlösa det, och kall luft.",
+   "en": "I have a fever of thirty-eight point two and cough up yellow mucus. Colds usually trigger it, and cold air."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag lyssnar på lungorna. Det hörs pipande ljud överallt och utandningen är förlängd. Vilka mediciner tar du dagligen?",
+   "en": "I will listen to your lungs. There are wheezing sounds everywhere and exhalation is prolonged. Which medicines do you take daily?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Pulmicort morgon och kväll, och Oxis. Men jag glömmer ibland den förebyggande inhalatorn.",
+   "en": "Pulmicort morning and evening, and Oxis. But I sometimes forget the preventive inhaler."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du får också kortison, betametason åtta tabletter, och ipratropium i inhalationen. Vi tar blodgas och röntgen av lungorna för att utesluta lunginflammation.",
+   "en": "You will also get cortisone, betamethasone eight tablets, and ipratropium in the inhalation. We will take a blood gas and a chest X-ray to rule out pneumonia."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Blir jag inlagd? Jag bor ensam med min sexåriga son.",
+   "en": "Will I be admitted? I live alone with my six-year-old son."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Troligen minst över natten för observation, eftersom du inte svarade på behandling hemma. Vi hjälper dig att ordna barnvakt via kuratorn om det behövs.",
+   "en": "Probably at least overnight for observation, since you did not respond to treatment at home. We will help you arrange childcare through the social worker if needed."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det känns redan lite lättare. Hur länge sitter jag med masken?",
+   "en": "It already feels a little easier. How long do I sit with the mask?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tio till femton minuter per inhalation, sedan mäter vi igen. Målet är syremättnad minst nittiofyra procent och att du kan prata obehindrat.",
+   "en": "Ten to fifteen minutes per inhalation, then we measure again. The goal is oxygen saturation of at least ninety-four percent and that you can speak without difficulty."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Förra året låg jag på intensivvårdsavdelningen för astma. Jag är rädd att det ska bli så igen.",
+   "en": "Last year I was in the intensive care unit for asthma. I am afraid it will become like that again."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är viktig information. Vi sätter en lägre tröskel för att kalla narkosläkaren och förbereder intensivvård om du försämras. Säg till direkt om det blir tyngre att andas.",
+   "en": "That is important information. We will set a lower threshold for calling the anaesthetist and prepare intensive care if you deteriorate. Tell us straight away if breathing becomes harder."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Kan jag få en handlingsplan skriftligt den här gången?",
+   "en": "Thank you. Can I get an action plan in writing this time?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, innan utskrivning går vi igenom inhalationsteknik och en astmaplan med zoner för när du ska öka dosen och när du ska söka akut.",
+   "en": "Yes, before discharge we will go through inhalation technique and an asthma plan with zones for when you should increase the dose and when you should seek emergency care."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, jag ser att du har svårt att andas. Orkar du prata i hela meningar, eller bara några ord åt gången?",
+   "answer_start": 16.57,
+   "answer_lang": "en",
+   "answer_text": "Hello, I can see you have difficulty breathing. Can you manage to speak in whole sentences, or only a few words at a time?",
+   "end": 25.42
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 26.92,
+   "orig_lang": "en",
+   "orig_text": "Only... a few words. It wheezes... in my chest. The asthma... has got worse since yesterday.",
+   "answer_start": 43.33,
+   "answer_lang": "sv",
+   "answer_text": "Bara... några ord. Det piper... i bröstet. Astman... har blivit värre sedan i går.",
+   "end": 53.1
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 54.6,
+   "orig_lang": "sv",
+   "orig_text": "Syremättnaden är nittioen procent på luft och andningsfrekvensen tjugoåtta per minut. Vi ger syrgas via grimma och inhalation med salbutamol direkt.",
+   "answer_start": 77.41,
+   "answer_lang": "en",
+   "answer_text": "Your oxygen saturation is ninety-one percent on air and your respiratory rate is twenty-eight per minute. We will give oxygen through a nasal cannula and inhalation with salbutamol straight away.",
+   "end": 89.98
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 91.48,
+   "orig_lang": "en",
+   "orig_text": "I have taken Ventoline eight times at home, but it only helps for a little while.",
+   "answer_start": 101.99,
+   "answer_lang": "sv",
+   "answer_text": "Jag har tagit Ventoline åtta gånger hemma, men det hjälper bara en liten stund.",
+   "end": 107.95
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 109.45,
+   "orig_lang": "sv",
+   "orig_text": "Har du feber, hosta med slem eller ont i bröstet? Vad brukar utlösa dina anfall?",
+   "answer_start": 124.66,
+   "answer_lang": "en",
+   "answer_text": "Do you have fever, cough with mucus or chest pain? What usually triggers your attacks?",
+   "end": 131.55
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 133.05,
+   "orig_lang": "en",
+   "orig_text": "I have a fever of thirty-eight point two and cough up yellow mucus. Colds usually trigger it, and cold air.",
+   "answer_start": 148.24,
+   "answer_lang": "sv",
+   "answer_text": "Jag har trettioåtta och två i feber och hostar gult slem. Förkylning brukar utlösa det, och kall luft.",
+   "end": 157.99
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 159.49,
+   "orig_lang": "sv",
+   "orig_text": "Jag lyssnar på lungorna. Det hörs pipande ljud överallt och utandningen är förlängd. Vilka mediciner tar du dagligen?",
+   "answer_start": 179.62,
+   "answer_lang": "en",
+   "answer_text": "I will listen to your lungs. There are wheezing sounds everywhere and exhalation is prolonged. Which medicines do you take daily?",
+   "end": 188.86
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 190.36,
+   "orig_lang": "en",
+   "orig_text": "Pulmicort morning and evening, and Oxis. But I sometimes forget the preventive inhaler.",
+   "answer_start": 203.21,
+   "answer_lang": "sv",
+   "answer_text": "Pulmicort morgon och kväll, och Oxis. Men jag glömmer ibland den förebyggande inhalatorn.",
+   "end": 211.88
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 213.38,
+   "orig_lang": "sv",
+   "orig_text": "Du får också kortison, betametason åtta tabletter, och ipratropium i inhalationen. Vi tar blodgas och röntgen av lungorna för att utesluta lunginflammation.",
+   "answer_start": 237.07,
+   "answer_lang": "en",
+   "answer_text": "You will also get cortisone, betamethasone eight tablets, and ipratropium in the inhalation. We will take a blood gas and a chest X-ray to rule out pneumonia.",
+   "end": 248.16
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 249.66,
+   "orig_lang": "en",
+   "orig_text": "Will I be admitted? I live alone with my six-year-old son.",
+   "answer_start": 259.61,
+   "answer_lang": "sv",
+   "answer_text": "Blir jag inlagd? Jag bor ensam med min sexåriga son.",
+   "end": 265.83
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 267.33,
+   "orig_lang": "sv",
+   "orig_text": "Troligen minst över natten för observation, eftersom du inte svarade på behandling hemma. Vi hjälper dig att ordna barnvakt via kuratorn om det behövs.",
+   "answer_start": 288.5,
+   "answer_lang": "en",
+   "answer_text": "Probably at least overnight for observation, since you did not respond to treatment at home. We will help you arrange childcare through the social worker if needed.",
+   "end": 299.03
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 300.53,
+   "orig_lang": "en",
+   "orig_text": "It already feels a little easier. How long do I sit with the mask?",
+   "answer_start": 311.51,
+   "answer_lang": "sv",
+   "answer_text": "Det känns redan lite lättare. Hur länge sitter jag med masken?",
+   "end": 317.61
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 319.11,
+   "orig_lang": "sv",
+   "orig_text": "Tio till femton minuter per inhalation, sedan mäter vi igen. Målet är syremättnad minst nittiofyra procent och att du kan prata obehindrat.",
+   "answer_start": 340.14,
+   "answer_lang": "en",
+   "answer_text": "Ten to fifteen minutes per inhalation, then we measure again. The goal is oxygen saturation of at least ninety-four percent and that you can speak without difficulty.",
+   "end": 350.96
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 352.46,
+   "orig_lang": "en",
+   "orig_text": "Last year I was in the intensive care unit for asthma. I am afraid it will become like that again.",
+   "answer_start": 366.2,
+   "answer_lang": "sv",
+   "answer_text": "Förra året låg jag på intensivvårdsavdelningen för astma. Jag är rädd att det ska bli så igen.",
+   "end": 374.15
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 375.65,
+   "orig_lang": "sv",
+   "orig_text": "Det är viktig information. Vi sätter en lägre tröskel för att kalla narkosläkaren och förbereder intensivvård om du försämras. Säg till direkt om det blir tyngre att andas.",
+   "answer_start": 401.68,
+   "answer_lang": "en",
+   "answer_text": "That is important information. We will set a lower threshold for calling the anaesthetist and prepare intensive care if you deteriorate. Tell us straight away if breathing becomes harder.",
+   "end": 414.45
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 415.95,
+   "orig_lang": "en",
+   "orig_text": "Thank you. Can I get an action plan in writing this time?",
+   "answer_start": 425.76,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Kan jag få en handlingsplan skriftligt den här gången?",
+   "end": 431.41
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 432.91,
+   "orig_lang": "sv",
+   "orig_text": "Ja, innan utskrivning går vi igenom inhalationsteknik och en astmaplan med zoner för när du ska öka dosen och när du ska söka akut.",
+   "answer_start": 450.37,
+   "answer_lang": "en",
+   "answer_text": "Yes, before discharge we will go through inhalation technique and an asthma plan with zones for when you should increase the dose and when you should seek emergency care.",
+   "end": 459.7
+  }
+ ],
+ "duration": 462.01
+}

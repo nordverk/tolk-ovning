@@ -1,0 +1,316 @@
+{
+ "title": "社区门诊：前列腺增生与排尿问题 (Vårdcentral – prostatabesvär och urinering)",
+ "lang": "en",
+ "priority": 24,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du sökte för besvär med urineringen. Berätta vad som besvärar dig mest.",
+   "en": "Hello, you have come in with trouble urinating. Tell me what troubles you most."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är sextioåtta år och måste upp tre gånger per natt för att kissa. Strålen är svag och det tar lång tid att komma igång.",
+   "en": "I am sixty-eight years old and have to get up three times a night to urinate. The stream is weak and it takes a long time to get started."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du efterdropp, känsla av att blåsan inte töms, eller har du haft urinvägsinfektion eller blod i urinen?",
+   "en": "Do you have dribbling afterwards, a feeling that the bladder does not empty, or have you had a urinary tract infection or blood in your urine?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, det droppar efteråt och jag måste snart gå igen. Inget blod, men förra året hade jag en urinvägsinfektion.",
+   "en": "Yes, it dribbles afterwards and I soon have to go again. No blood, but last year I had a urinary tract infection."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hur mycket dricker du på kvällen, särskilt kaffe och alkohol? Tar du vätskedrivande medicin?",
+   "en": "How much do you drink in the evening, especially coffee and alcohol? Do you take diuretic medicine?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag dricker te på kvällen och ibland en öl. Ingen vätskedrivande medicin, bara blodtrycksmedicin på morgonen.",
+   "en": "I drink tea in the evening and sometimes a beer. No diuretic medicine, only blood pressure medicine in the morning."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag undersöker prostatan via ändtarmen och känner på magen. Vi tar urinprov, kreatinin och PSA. PSA kan stiga vid godartad förstoring, men också vid cancer.",
+   "en": "I will examine your prostate via the rectum and feel your abdomen. We will take a urine sample, creatinine and PSA. PSA can rise with benign enlargement, but also with cancer."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är undersökningen obehaglig? Och vad betyder PSA-värdet för mig?",
+   "en": "Is the examination unpleasant? And what does the PSA value mean for me?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det går fort och brukar bara kännas lite obehagligt. PSA är ett stöd, inte ett säkert svar; vi tolkar det tillsammans med undersökningen och din ålder.",
+   "en": "It is quick and usually only feels a little uncomfortable. PSA is a support, not a certain answer; we interpret it together with the examination and your age."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om det är godartad förstoring, finns det medicin så att jag slipper operation?",
+   "en": "If it is benign enlargement, is there medicine so I can avoid surgery?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, alfablockerare som alfuzosin slappnar av musklerna runt prostatan och förbättrar strålen inom några dagar. Den kan ge yrsel när du reser dig, så ta den på kvällen.",
+   "en": "Yes, alpha blockers such as alfuzosin relax the muscles around the prostate and improve the stream within a few days. It can cause dizziness when you get up, so take it in the evening."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det medicin som krymper prostatan också? Min bror tar finasterid.",
+   "en": "Is there medicine that shrinks the prostate too? My brother takes finasteride."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Finasterid minskar prostatans storlek på sikt, men effekten tar sex till tolv månader och kan påverka sexlusten. Vi avgör efter provsvaren om den passar dig.",
+   "en": "Finasteride reduces the size of the prostate in the long term, but the effect takes six to twelve months and can affect sex drive. We will decide after the test results whether it suits you."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad kan jag göra själv? Jag är trött på att vakna så ofta.",
+   "en": "What can I do myself? I am tired of waking up so often."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Minska vätska två timmar före sänggåendet, undvik kaffe och alkohol på kvällen och töm blåsan ordentligt utan att stressa. Dubbelkissa gärna: vänta en minut och försök igen.",
+   "en": "Reduce fluids two hours before bedtime, avoid coffee and alcohol in the evening and empty your bladder properly without rushing. Double-voiding is good: wait a minute and try again."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag söka akut? Jag har hört att man kan få urinstopp.",
+   "en": "When should I seek emergency care? I have heard you can get urinary retention."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Sök akut om du inte kan kissa alls, får feber över trettioåtta och en halv, blod i urinen eller kraftig smärta. Annars ringer jag med provsvaren den tjugofemte januari.",
+   "en": "Seek emergency care if you cannot urinate at all, get a fever over thirty-eight point five, blood in your urine or severe pain. Otherwise I will call with the test results on the twenty-fifth of January."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Då börjar jag med kvällstabletten och ändrar dryckesvanorna.",
+   "en": "Thank you. Then I will start the evening tablet and change my drinking habits."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du sökte för besvär med urineringen. Berätta vad som besvärar dig mest.",
+   "answer_start": 14.09,
+   "answer_lang": "en",
+   "answer_text": "Hello, you have come in with trouble urinating. Tell me what troubles you most.",
+   "end": 20.47
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 21.97,
+   "orig_lang": "en",
+   "orig_text": "I am sixty-eight years old and have to get up three times a night to urinate. The stream is weak and it takes a long time to get started.",
+   "answer_start": 39.22,
+   "answer_lang": "sv",
+   "answer_text": "Jag är sextioåtta år och måste upp tre gånger per natt för att kissa. Strålen är svag och det tar lång tid att komma igång.",
+   "end": 48.7
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 50.2,
+   "orig_lang": "sv",
+   "orig_text": "Har du efterdropp, känsla av att blåsan inte töms, eller har du haft urinvägsinfektion eller blod i urinen?",
+   "answer_start": 65.29,
+   "answer_lang": "en",
+   "answer_text": "Do you have dribbling afterwards, a feeling that the bladder does not empty, or have you had a urinary tract infection or blood in your urine?",
+   "end": 73.98
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 75.48,
+   "orig_lang": "en",
+   "orig_text": "Yes, it dribbles afterwards and I soon have to go again. No blood, but last year I had a urinary tract infection.",
+   "answer_start": 92.03,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det droppar efteråt och jag måste snart gå igen. Inget blod, men förra året hade jag en urinvägsinfektion.",
+   "end": 101.54
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 103.04,
+   "orig_lang": "sv",
+   "orig_text": "Hur mycket dricker du på kvällen, särskilt kaffe och alkohol? Tar du vätskedrivande medicin?",
+   "answer_start": 118.77,
+   "answer_lang": "en",
+   "answer_text": "How much do you drink in the evening, especially coffee and alcohol? Do you take diuretic medicine?",
+   "end": 126.41
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 127.91,
+   "orig_lang": "en",
+   "orig_text": "I drink tea in the evening and sometimes a beer. No diuretic medicine, only blood pressure medicine in the morning.",
+   "answer_start": 143.57,
+   "answer_lang": "sv",
+   "answer_text": "Jag dricker te på kvällen och ibland en öl. Ingen vätskedrivande medicin, bara blodtrycksmedicin på morgonen.",
+   "end": 153.39
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 154.89,
+   "orig_lang": "sv",
+   "orig_text": "Jag undersöker prostatan via ändtarmen och känner på magen. Vi tar urinprov, kreatinin och PSA. PSA kan stiga vid godartad förstoring, men också vid cancer.",
+   "answer_start": 182.19,
+   "answer_lang": "en",
+   "answer_text": "I will examine your prostate via the rectum and feel your abdomen. We will take a urine sample, creatinine and PSA. PSA can rise with benign enlargement, but also with cancer.",
+   "end": 196.03
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 197.53,
+   "orig_lang": "en",
+   "orig_text": "Is the examination unpleasant? And what does the PSA value mean for me?",
+   "answer_start": 209.26,
+   "answer_lang": "sv",
+   "answer_text": "Är undersökningen obehaglig? Och vad betyder PSA-värdet för mig?",
+   "end": 216.75
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 218.25,
+   "orig_lang": "sv",
+   "orig_text": "Det går fort och brukar bara kännas lite obehagligt. PSA är ett stöd, inte ett säkert svar; vi tolkar det tillsammans med undersökningen och din ålder.",
+   "answer_start": 239.93,
+   "answer_lang": "en",
+   "answer_text": "It is quick and usually only feels a little uncomfortable. PSA is a support, not a certain answer; we interpret it together with the examination and your age.",
+   "end": 251.24
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 252.74,
+   "orig_lang": "en",
+   "orig_text": "If it is benign enlargement, is there medicine so I can avoid surgery?",
+   "answer_start": 262.27,
+   "answer_lang": "sv",
+   "answer_text": "Om det är godartad förstoring, finns det medicin så att jag slipper operation?",
+   "end": 268.01
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 269.51,
+   "orig_lang": "sv",
+   "orig_text": "Ja, alfablockerare som alfuzosin slappnar av musklerna runt prostatan och förbättrar strålen inom några dagar. Den kan ge yrsel när du reser dig, så ta den på kvällen.",
+   "answer_start": 293.39,
+   "answer_lang": "en",
+   "answer_text": "Yes, alpha blockers such as alfuzosin relax the muscles around the prostate and improve the stream within a few days. It can cause dizziness when you get up, so take it in the evening.",
+   "end": 305.77
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 307.27,
+   "orig_lang": "en",
+   "orig_text": "Is there medicine that shrinks the prostate too? My brother takes finasteride.",
+   "answer_start": 319.19,
+   "answer_lang": "sv",
+   "answer_text": "Finns det medicin som krymper prostatan också? Min bror tar finasterid.",
+   "end": 326.64
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 328.14,
+   "orig_lang": "sv",
+   "orig_text": "Finasterid minskar prostatans storlek på sikt, men effekten tar sex till tolv månader och kan påverka sexlusten. Vi avgör efter provsvaren om den passar dig.",
+   "answer_start": 351.54,
+   "answer_lang": "en",
+   "answer_text": "Finasteride reduces the size of the prostate in the long term, but the effect takes six to twelve months and can affect sex drive. We will decide after the test results whether it suits you.",
+   "end": 364.28
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 365.78,
+   "orig_lang": "en",
+   "orig_text": "What can I do myself? I am tired of waking up so often.",
+   "answer_start": 376.06,
+   "answer_lang": "sv",
+   "answer_text": "Vad kan jag göra själv? Jag är trött på att vakna så ofta.",
+   "end": 381.68
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 383.18,
+   "orig_lang": "sv",
+   "orig_text": "Minska vätska två timmar före sänggåendet, undvik kaffe och alkohol på kvällen och töm blåsan ordentligt utan att stressa. Dubbelkissa gärna: vänta en minut och försök igen.",
+   "answer_start": 407.62,
+   "answer_lang": "en",
+   "answer_text": "Reduce fluids two hours before bedtime, avoid coffee and alcohol in the evening and empty your bladder properly without rushing. Double-voiding is good: wait a minute and try again.",
+   "end": 419.74
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 421.24,
+   "orig_lang": "en",
+   "orig_text": "When should I seek emergency care? I have heard you can get urinary retention.",
+   "answer_start": 433.06,
+   "answer_lang": "sv",
+   "answer_text": "När ska jag söka akut? Jag har hört att man kan få urinstopp.",
+   "end": 439.34
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 440.84,
+   "orig_lang": "sv",
+   "orig_text": "Sök akut om du inte kan kissa alls, får feber över trettioåtta och en halv, blod i urinen eller kraftig smärta. Annars ringer jag med provsvaren den tjugofemte januari.",
+   "answer_start": 464.44,
+   "answer_lang": "en",
+   "answer_text": "Seek emergency care if you cannot urinate at all, get a fever over thirty-eight point five, blood in your urine or severe pain. Otherwise I will call with the test results on the twenty-fifth of January.",
+   "end": 477.85
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 479.35,
+   "orig_lang": "en",
+   "orig_text": "Thank you. Then I will start the evening tablet and change my drinking habits.",
+   "answer_start": 490.89,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Då börjar jag med kvällstabletten och ändrar dryckesvanorna.",
+   "end": 497.2
+  }
+ ],
+ "duration": 499.54
+}

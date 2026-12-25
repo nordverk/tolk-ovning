@@ -1,0 +1,316 @@
+{
+ "title": "急诊：急性腹痛排查阑尾炎 (Akuten – akut buksmärta, misstänkt blindtarmsinflammation)",
+ "lang": "en",
+ "priority": 33,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du sökte för magsmärta. Var började smärtan och var sitter den nu?",
+   "en": "Hello, you have come in with stomach pain. Where did the pain start and where is it now?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "I morse gjorde det ont runt naveln. Nu sitter det nere till höger och det gör ont när jag hostar eller rör mig.",
+   "en": "This morning it hurt around my navel. Now it is low on the right side and it hurts when I cough or move."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du feber, illamående eller kräkningar? När åt du senast?",
+   "en": "Do you have fever, nausea or vomiting? When did you last eat?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har trettioåtta och sex, mår illa och kräktes en gång. Jag åt frukost klockan sju, sedan ingenting.",
+   "en": "I have thirty-eight point six, feel sick and vomited once. I ate breakfast at seven o'clock, then nothing."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hur är avföringen och urinen? Har du diarré, förstoppning eller sveda när du kissar?",
+   "en": "How are your stools and urine? Do you have diarrhoea, constipation or stinging when you urinate?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Avföringen är normal, ingen diarré. Det svider inte, men jag kissar mindre än vanligt.",
+   "en": "My stools are normal, no diarrhoea. It does not sting, but I urinate less than usual."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag ska undersöka magen. Säg till var det gör mest ont. Här, över McBurneys punkt, känns det spänt och du spänner emot.",
+   "en": "I will examine your abdomen. Tell me where it hurts most. Here, over McBurney's point, it feels tense and you are guarding."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Aj! Det gör ondare när du släpper handen än när du trycker.",
+   "en": "Ow! It hurts more when you let go of your hand than when you press."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det kallas släppömhet och talar för irritation i bukhinnan. Det kan vara blindtarmsinflammation, appendicit. Vi tar blodprover och urinprov.",
+   "en": "That is called rebound tenderness and suggests irritation of the peritoneum. It may be appendicitis. We will take blood tests and a urine sample."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag opereras? Jag har aldrig varit sövd förut.",
+   "en": "Do I need an operation? I have never been anaesthetised before."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "CRP är åttiofem och vita blodkroppar fjorton, vilket stöder inflammation. Kirurgen undersöker dig också, och vi beställer datortomografi av buken.",
+   "en": "CRP is eighty-five and white blood cells fourteen, which supports inflammation. The surgeon will examine you too, and we will order a CT scan of the abdomen."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag få något mot smärtan och lite vatten?",
+   "en": "Can I have something for the pain and a little water?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Smärtstillande ja, morfin i liten dos. Men du ska vara fastande ifall det blir operation, så ingen mat eller dryck tills vidare. Vi sätter dropp.",
+   "en": "Pain relief, yes, morphine in a small dose. But you must fast in case of an operation, so no food or drink for now. We will set up a drip."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När får jag svar på röntgen?",
+   "en": "When will I get the imaging result?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Inom en till två timmar. Om det är appendicit opererar vi oftast med titthålsteknik samma dygn och du får antibiotika före operationen.",
+   "en": "Within one to two hours. If it is appendicitis we usually operate with keyhole technique the same day and you get antibiotics before the operation."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer om blindtarmen redan har spruckit?",
+   "en": "What happens if the appendix has already burst?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då kan det finnas var i buken och du kan behöva längre antibiotikabehandling och vård på avdelning i flera dagar. Därför vill vi inte vänta.",
+   "en": "Then there may be pus in the abdomen and you may need longer antibiotic treatment and care on a ward for several days. That is why we do not want to wait."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Okej. Jag ringer min sambo så hon kan komma hit.",
+   "en": "Okay. I will call my partner so she can come here."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du sökte för magsmärta. Var började smärtan och var sitter den nu?",
+   "answer_start": 13.01,
+   "answer_lang": "en",
+   "answer_text": "Hello, you have come in with stomach pain. Where did the pain start and where is it now?",
+   "end": 19.59
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 21.09,
+   "orig_lang": "en",
+   "orig_text": "This morning it hurt around my navel. Now it is low on the right side and it hurts when I cough or move.",
+   "answer_start": 35.86,
+   "answer_lang": "sv",
+   "answer_text": "I morse gjorde det ont runt naveln. Nu sitter det nere till höger och det gör ont när jag hostar eller rör mig.",
+   "end": 44.48
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 45.98,
+   "orig_lang": "sv",
+   "orig_text": "Har du feber, illamående eller kräkningar? När åt du senast?",
+   "answer_start": 59.28,
+   "answer_lang": "en",
+   "answer_text": "Do you have fever, nausea or vomiting? When did you last eat?",
+   "end": 64.85
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 66.35,
+   "orig_lang": "en",
+   "orig_text": "I have thirty-eight point six, feel sick and vomited once. I ate breakfast at seven o'clock, then nothing.",
+   "answer_start": 81.78,
+   "answer_lang": "sv",
+   "answer_text": "Jag har trettioåtta och sex, mår illa och kräktes en gång. Jag åt frukost klockan sju, sedan ingenting.",
+   "end": 91.12
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 92.62,
+   "orig_lang": "sv",
+   "orig_text": "Hur är avföringen och urinen? Har du diarré, förstoppning eller sveda när du kissar?",
+   "answer_start": 98.51,
+   "answer_lang": "en",
+   "answer_text": "How are your stools and urine? Do you have diarrhoea, constipation or stinging when you urinate?",
+   "end": 105.71
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 107.21,
+   "orig_lang": "en",
+   "orig_text": "My stools are normal, no diarrhoea. It does not sting, but I urinate less than usual.",
+   "answer_start": 120.86,
+   "answer_lang": "sv",
+   "answer_text": "Avföringen är normal, ingen diarré. Det svider inte, men jag kissar mindre än vanligt.",
+   "end": 129.46
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 130.96,
+   "orig_lang": "sv",
+   "orig_text": "Jag ska undersöka magen. Säg till var det gör mest ont. Här, över McBurneys punkt, känns det spänt och du spänner emot.",
+   "answer_start": 152.68,
+   "answer_lang": "en",
+   "answer_text": "I will examine your abdomen. Tell me where it hurts most. Here, over McBurney's point, it feels tense and you are guarding.",
+   "end": 162.47
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 163.97,
+   "orig_lang": "en",
+   "orig_text": "Ow! It hurts more when you let go of your hand than when you press.",
+   "answer_start": 174.06,
+   "answer_lang": "sv",
+   "answer_text": "Aj! Det gör ondare när du släpper handen än när du trycker.",
+   "end": 179.89
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 181.39,
+   "orig_lang": "sv",
+   "orig_text": "Det kallas släppömhet och talar för irritation i bukhinnan. Det kan vara blindtarmsinflammation, appendicit. Vi tar blodprover och urinprov.",
+   "answer_start": 190.17,
+   "answer_lang": "en",
+   "answer_text": "That is called rebound tenderness and suggests irritation of the peritoneum. It may be appendicitis. We will take blood tests and a urine sample.",
+   "end": 201.45
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 202.95,
+   "orig_lang": "en",
+   "orig_text": "Do I need an operation? I have never been anaesthetised before.",
+   "answer_start": 213.42,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag opereras? Jag har aldrig varit sövd förut.",
+   "end": 219.74
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 221.24,
+   "orig_lang": "sv",
+   "orig_text": "CRP är åttiofem och vita blodkroppar fjorton, vilket stöder inflammation. Kirurgen undersöker dig också, och vi beställer datortomografi av buken.",
+   "answer_start": 244.32,
+   "answer_lang": "en",
+   "answer_text": "CRP is eighty-five and white blood cells fourteen, which supports inflammation. The surgeon will examine you too, and we will order a CT scan of the abdomen.",
+   "end": 255.67
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 257.17,
+   "orig_lang": "en",
+   "orig_text": "Can I have something for the pain and a little water?",
+   "answer_start": 264.22,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag få något mot smärtan och lite vatten?",
+   "end": 268.12
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 269.62,
+   "orig_lang": "sv",
+   "orig_text": "Smärtstillande ja, morfin i liten dos. Men du ska vara fastande ifall det blir operation, så ingen mat eller dryck tills vidare. Vi sätter dropp.",
+   "answer_start": 293.3,
+   "answer_lang": "en",
+   "answer_text": "Pain relief, yes, morphine in a small dose. But you must fast in case of an operation, so no food or drink for now. We will set up a drip.",
+   "end": 304.96
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 306.46,
+   "orig_lang": "en",
+   "orig_text": "When will I get the imaging result?",
+   "answer_start": 312.53,
+   "answer_lang": "sv",
+   "answer_text": "När får jag svar på röntgen?",
+   "end": 315.56
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 317.06,
+   "orig_lang": "sv",
+   "orig_text": "Inom en till två timmar. Om det är appendicit opererar vi oftast med titthålsteknik samma dygn och du får antibiotika före operationen.",
+   "answer_start": 337.05,
+   "answer_lang": "en",
+   "answer_text": "Within one to two hours. If it is appendicitis we usually operate with keyhole technique the same day and you get antibiotics before the operation.",
+   "end": 347.4
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 348.9,
+   "orig_lang": "en",
+   "orig_text": "What happens if the appendix has already burst?",
+   "answer_start": 356.0,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om blindtarmen redan har spruckit?",
+   "end": 360.33
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 361.83,
+   "orig_lang": "sv",
+   "orig_text": "Då kan det finnas var i buken och du kan behöva längre antibiotikabehandling och vård på avdelning i flera dagar. Därför vill vi inte vänta.",
+   "answer_start": 381.58,
+   "answer_lang": "en",
+   "answer_text": "Then there may be pus in the abdomen and you may need longer antibiotic treatment and care on a ward for several days. That is why we do not want to wait.",
+   "end": 391.78
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 393.28,
+   "orig_lang": "en",
+   "orig_text": "Okay. I will call my partner so she can come here.",
+   "answer_start": 402.67,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Jag ringer min sambo så hon kan komma hit.",
+   "end": 408.03
+  }
+ ],
+ "duration": 410.35
+}

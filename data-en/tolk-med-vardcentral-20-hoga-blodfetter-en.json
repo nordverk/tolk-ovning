@@ -1,0 +1,316 @@
+{
+ "title": "社区门诊：高血脂 (Vårdcentral – höga blodfetter)",
+ "lang": "en",
+ "priority": 20,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, vi ska gå igenom dina blodfetter. LDL-kolesterolet är fyra komma åtta, vilket är för högt. Hur ser din livsstil ut?",
+   "en": "Hello, we will go through your blood lipids. Your LDL cholesterol is four point eight, which is too high. What does your lifestyle look like?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag jobbar sittande, promenerar kanske tjugo minuter om dagen och äter mycket ost och korv. Jag röker inte, men pappa fick hjärtinfarkt vid femtiofem.",
+   "en": "I work sitting down, walk maybe twenty minutes a day and eat a lot of cheese and sausage. I do not smoke, but my father had a heart attack at fifty-five."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Med din familjehistoria och blodtryck på hundrafyrtiofem över nittio är risken för hjärt-kärlsjukdom förhöjd. Har du diabetes eller njursjukdom?",
+   "en": "With your family history and blood pressure of one hundred forty-five over ninety, the risk of cardiovascular disease is raised. Do you have diabetes or kidney disease?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Blodsockret var normalt i fjol. Jag har inga besvär, så jag undrar om jag verkligen behöver medicin.",
+   "en": "My blood sugar was normal last year. I have no symptoms, so I wonder if I really need medicine."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Högt kolesterol ger sällan symtom förrän en propp bildas. Målet för LDL är under två komma sex, och med kost ensam når vi sällan dit från fyra komma åtta.",
+   "en": "High cholesterol rarely gives symptoms until a clot forms. The target for LDL is below two point six, and with diet alone we rarely get there from four point eight."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilken medicin föreslår du, och vilka biverkningar kan den ge?",
+   "en": "Which medicine do you suggest, and what side effects can it give?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Atorvastatin tjugo milligram på kvällen. En del får muskelvärk; allvarlig muskelskada är mycket ovanlig. Vi kontrollerar levervärden vid start.",
+   "en": "Atorvastatin, twenty milligrams in the evening. Some people get muscle ache; serious muscle damage is very uncommon. We check liver values at the start."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tränar styrka två gånger i veckan. Hur skiljer jag träningsvärk från biverkan?",
+   "en": "I do strength training twice a week. How do I tell training soreness from a side effect?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Träningsvärk sitter i musklerna du tränat och går över på några dagar. Kontakta oss om värken är utbredd, ihållande eller om urinen blir mörk.",
+   "en": "Training soreness is in the muscles you have trained and goes away in a few days. Contact us if the ache is widespread, persistent, or if your urine becomes dark."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag sluta helt med ägg och smör? Jag tycker om att laga mat.",
+   "en": "Do I have to stop eggs and butter completely? I enjoy cooking."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du behöver inte förbjuda allt. Byt smör mot rapsolja, välj magrare mejeriprodukter, ät fisk två gånger i veckan och mer fibrer, till exempel havre och baljväxter.",
+   "en": "You do not need to forbid everything. Replace butter with rapeseed oil, choose lower-fat dairy products, eat fish twice a week and more fibre, for example oats and legumes."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur mycket motion rekommenderar du, och hjälper det att gå ner i vikt? Jag väger nittiotvå kilo till hundrasjuttioåtta centimeter.",
+   "en": "How much exercise do you recommend, and does losing weight help? I weigh ninety-two kilos at one hundred seventy-eight centimetres."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Minst etthundrafemtio minuter rask promenad i veckan, gärna fördelat på fem dagar. Fem kilos viktnedgång förbättrar både blodtryck och triglycerider.",
+   "en": "At least one hundred fifty minutes of brisk walking a week, preferably spread over five days. Losing five kilos improves both blood pressure and triglycerides."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När tar vi nya prover, och hur länge ska jag ta statinet?",
+   "en": "When do we take new tests, and how long should I take the statin?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nytt lipidstatus och leverprov om åtta veckor, den tionde mars. Behandlingen är långsiktig, men vi utvärderar varje år och justerar vid behov.",
+   "en": "New lipid status and liver test in eight weeks, on the tenth of March. The treatment is long-term, but we evaluate every year and adjust if needed."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min bror har också högt kolesterol. Bör han testa sig, och kan det vara ärftligt?",
+   "en": "My brother also has high cholesterol. Should he be tested, and can it be hereditary?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, med er familjehistoria bör han kontrollera blodfetterna. Om LDL är över fem trots behandling utreder vi familjär hyperkolesterolemi och kan remittera till lipidmottagning.",
+   "en": "Yes, with your family history he should check his blood lipids. If LDL is over five despite treatment, we investigate familial hypercholesterolaemia and can refer to a lipid clinic."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då börjar jag med tabletten i kväll och bokar provtagning. Tack för förklaringen.",
+   "en": "Then I will start the tablet this evening and book the blood test. Thank you for the explanation."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, vi ska gå igenom dina blodfetter. LDL-kolesterolet är fyra komma åtta, vilket är för högt. Hur ser din livsstil ut?",
+   "answer_start": 22.37,
+   "answer_lang": "en",
+   "answer_text": "Hello, we will go through your blood lipids. Your LDL cholesterol is four point eight, which is too high. What does your lifestyle look like?",
+   "end": 33.17
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 34.67,
+   "orig_lang": "en",
+   "orig_text": "I work sitting down, walk maybe twenty minutes a day and eat a lot of cheese and sausage. I do not smoke, but my father had a heart attack at fifty-five.",
+   "answer_start": 54.64,
+   "answer_lang": "sv",
+   "answer_text": "Jag jobbar sittande, promenerar kanske tjugo minuter om dagen och äter mycket ost och korv. Jag röker inte, men pappa fick hjärtinfarkt vid femtiofem.",
+   "end": 66.4
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 67.9,
+   "orig_lang": "sv",
+   "orig_text": "Med din familjehistoria och blodtryck på hundrafyrtiofem över nittio är risken för hjärt-kärlsjukdom förhöjd. Har du diabetes eller njursjukdom?",
+   "answer_start": 88.61,
+   "answer_lang": "en",
+   "answer_text": "With your family history and blood pressure of one hundred forty-five over ninety, the risk of cardiovascular disease is raised. Do you have diabetes or kidney disease?",
+   "end": 100.1
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 101.6,
+   "orig_lang": "en",
+   "orig_text": "My blood sugar was normal last year. I have no symptoms, so I wonder if I really need medicine.",
+   "answer_start": 116.37,
+   "answer_lang": "sv",
+   "answer_text": "Blodsockret var normalt i fjol. Jag har inga besvär, så jag undrar om jag verkligen behöver medicin.",
+   "end": 125.27
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 126.77,
+   "orig_lang": "sv",
+   "orig_text": "Högt kolesterol ger sällan symtom förrän en propp bildas. Målet för LDL är under två komma sex, och med kost ensam når vi sällan dit från fyra komma åtta.",
+   "answer_start": 150.15,
+   "answer_lang": "en",
+   "answer_text": "High cholesterol rarely gives symptoms until a clot forms. The target for LDL is below two point six, and with diet alone we rarely get there from four point eight.",
+   "end": 161.58
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 163.08,
+   "orig_lang": "en",
+   "orig_text": "Which medicine do you suggest, and what side effects can it give?",
+   "answer_start": 171.63,
+   "answer_lang": "sv",
+   "answer_text": "Vilken medicin föreslår du, och vilka biverkningar kan den ge?",
+   "end": 177.32
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 178.82,
+   "orig_lang": "sv",
+   "orig_text": "Atorvastatin tjugo milligram på kvällen. En del får muskelvärk; allvarlig muskelskada är mycket ovanlig. Vi kontrollerar levervärden vid start.",
+   "answer_start": 203.92,
+   "answer_lang": "en",
+   "answer_text": "Atorvastatin, twenty milligrams in the evening. Some people get muscle ache; serious muscle damage is very uncommon. We check liver values at the start.",
+   "end": 215.85
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 217.35,
+   "orig_lang": "en",
+   "orig_text": "I do strength training twice a week. How do I tell training soreness from a side effect?",
+   "answer_start": 230.48,
+   "answer_lang": "sv",
+   "answer_text": "Jag tränar styrka två gånger i veckan. Hur skiljer jag träningsvärk från biverkan?",
+   "end": 238.24
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 239.74,
+   "orig_lang": "sv",
+   "orig_text": "Träningsvärk sitter i musklerna du tränat och går över på några dagar. Kontakta oss om värken är utbredd, ihållande eller om urinen blir mörk.",
+   "answer_start": 260.5,
+   "answer_lang": "en",
+   "answer_text": "Training soreness is in the muscles you have trained and goes away in a few days. Contact us if the ache is widespread, persistent, or if your urine becomes dark.",
+   "end": 271.82
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 273.32,
+   "orig_lang": "en",
+   "orig_text": "Do I have to stop eggs and butter completely? I enjoy cooking.",
+   "answer_start": 283.41,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag sluta helt med ägg och smör? Jag tycker om att laga mat.",
+   "end": 290.08
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 291.58,
+   "orig_lang": "sv",
+   "orig_text": "Du behöver inte förbjuda allt. Byt smör mot rapsolja, välj magrare mejeriprodukter, ät fisk två gånger i veckan och mer fibrer, till exempel havre och baljväxter.",
+   "answer_start": 315.89,
+   "answer_lang": "en",
+   "answer_text": "You do not need to forbid everything. Replace butter with rapeseed oil, choose lower-fat dairy products, eat fish twice a week and more fibre, for example oats and legumes.",
+   "end": 328.04
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 329.54,
+   "orig_lang": "en",
+   "orig_text": "How much exercise do you recommend, and does losing weight help? I weigh ninety-two kilos at one hundred seventy-eight centimetres.",
+   "answer_start": 347.49,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket motion rekommenderar du, och hjälper det att gå ner i vikt? Jag väger nittiotvå kilo till hundrasjuttioåtta centimeter.",
+   "end": 357.4
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 358.9,
+   "orig_lang": "sv",
+   "orig_text": "Minst etthundrafemtio minuter rask promenad i veckan, gärna fördelat på fem dagar. Fem kilos viktnedgång förbättrar både blodtryck och triglycerider.",
+   "answer_start": 381.13,
+   "answer_lang": "en",
+   "answer_text": "At least one hundred fifty minutes of brisk walking a week, preferably spread over five days. Losing five kilos improves both blood pressure and triglycerides.",
+   "end": 392.72
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 394.22,
+   "orig_lang": "en",
+   "orig_text": "When do we take new tests, and how long should I take the statin?",
+   "answer_start": 403.09,
+   "answer_lang": "sv",
+   "answer_text": "När tar vi nya prover, och hur länge ska jag ta statinet?",
+   "end": 407.88
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 409.38,
+   "orig_lang": "sv",
+   "orig_text": "Nytt lipidstatus och leverprov om åtta veckor, den tionde mars. Behandlingen är långsiktig, men vi utvärderar varje år och justerar vid behov.",
+   "answer_start": 432.14,
+   "answer_lang": "en",
+   "answer_text": "New lipid status and liver test in eight weeks, on the tenth of March. The treatment is long-term, but we evaluate every year and adjust if needed.",
+   "end": 442.55
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 444.05,
+   "orig_lang": "en",
+   "orig_text": "My brother also has high cholesterol. Should he be tested, and can it be hereditary?",
+   "answer_start": 456.34,
+   "answer_lang": "sv",
+   "answer_text": "Min bror har också högt kolesterol. Bör han testa sig, och kan det vara ärftligt?",
+   "end": 464.09
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 465.59,
+   "orig_lang": "sv",
+   "orig_text": "Ja, med er familjehistoria bör han kontrollera blodfetterna. Om LDL är över fem trots behandling utreder vi familjär hyperkolesterolemi och kan remittera till lipidmottagning.",
+   "answer_start": 490.89,
+   "answer_lang": "en",
+   "answer_text": "Yes, with your family history he should check his blood lipids. If LDL is over five despite treatment, we investigate familial hypercholesterolaemia and can refer to a lipid clinic.",
+   "end": 503.99
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 505.49,
+   "orig_lang": "en",
+   "orig_text": "Then I will start the tablet this evening and book the blood test. Thank you for the explanation.",
+   "answer_start": 518.34,
+   "answer_lang": "sv",
+   "answer_text": "Då börjar jag med tabletten i kväll och bokar provtagning. Tack för förklaringen.",
+   "end": 525.76
+  }
+ ],
+ "duration": 528.08
+}

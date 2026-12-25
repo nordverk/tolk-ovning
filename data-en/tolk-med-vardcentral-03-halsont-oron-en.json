@@ -1,0 +1,316 @@
+{
+ "title": "社区门诊：咽喉炎、扁桃体炎与中耳炎 (Vårdcentral – halsont, tonsillit och öroninflammation)",
+ "lang": "en",
+ "priority": 3,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej och välkommen. Vad kan jag hjälpa dig med i dag?",
+   "en": "Hello, and welcome. What can I help you with today?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har haft väldigt ont i halsen i fyra dagar och feber upp till 39,1 grader. Sedan i går gör det också ont i höger öra och jag hör sämre på den sidan.",
+   "en": "I have had a very sore throat for four days and a fever up to thirty-nine point one degrees. Since yesterday my right ear also hurts, and I hear worse on that side."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Gör det ont när du sväljer? Har du snuva, hosta eller svullna körtlar på halsen?",
+   "en": "Does it hurt when you swallow? Do you have a runny nose, a cough, or swollen glands in your neck?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det gör jätteont att svälja, så jag har mest druckit vatten. Någon snuva har jag knappt, men körtlarna under käken är ömma.",
+   "en": "It hurts terribly to swallow, so I have mostly drunk water. I hardly have any runny nose, but the glands under my jaw are tender."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag ska titta i halsen och öronen och känna på lymfkörtlarna. Gapa stort och säg aaa.",
+   "en": "I will look at your throat and ears and feel the lymph nodes. Open your mouth wide and say ah."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Aaa. Det känns som om örat är fullt, ungefär som när man flyger.",
+   "en": "Ah. My ear feels full, a bit like when you fly."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Halsmandlarna är kraftigt röda och svullna med vita beläggningar, och höger trumhinna buktar utåt och är röd. Jag tar ett snabbtest för streptokocker i halsen.",
+   "en": "Your tonsils are very red and swollen with white patches, and your right eardrum is bulging outwards and is red. I will take a rapid test for streptococci in your throat."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Betyder det att det är halsfluss? Mina barn hade det i vintras.",
+   "en": "Does that mean it is strep throat? My children had that last winter."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Testet är positivt, så det är en bakteriell tonsillit, och du har dessutom en akut öroninflammation på höger sida. Är du allergisk mot penicillin?",
+   "en": "The test is positive, so it is bacterial tonsillitis, and you also have an acute middle ear infection on the right side. Are you allergic to penicillin?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Nej, det tror jag inte. Behöver jag antibiotika för båda sakerna?",
+   "en": "No, I do not think so. Do I need antibiotics for both things?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, samma kur täcker båda. Du får fenoximetylpenicillin, 1 gram tre gånger dagligen i tio dagar. Det är viktigt att du tar alla tabletter.",
+   "en": "Yes, the same course covers both. You will get phenoxymethylpenicillin, one gram three times a day for ten days. It is important that you take all the tablets."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad kan jag ta mot smärtan? Jag vaknar flera gånger på natten.",
+   "en": "What can I take for the pain? I wake up several times during the night."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Paracetamol 1 gram upp till fyra gånger om dagen, och om magen tål det kan du komplettera med ibuprofen 400 milligram tre gånger dagligen i samband med mat.",
+   "en": "Paracetamol, one gram up to four times a day, and if your stomach tolerates it you can add ibuprofen, four hundred milligrams three times a day with food."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag gå till jobbet? Jag jobbar på förskola med små barn.",
+   "en": "Can I go to work? I work at a preschool with small children."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Stanna hemma tills du varit feberfri ett dygn och tagit antibiotika i minst två dygn. Jag skriver sjukintyg för fem dagar.",
+   "en": "Stay home until you have been free of fever for a full day and have taken antibiotics for at least two days. I will write a sick note for five days."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag söka vård igen?",
+   "en": "When should I seek care again?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om febern håller i sig efter tre dagar med antibiotika, om det rinner var ur örat, eller om du får svårt att gapa eller dreglar, ska du höra av dig direkt. Hörseln brukar bli normal inom några veckor.",
+   "en": "If the fever persists after three days on antibiotics, if pus runs from your ear, or if you have difficulty opening your mouth or start drooling, contact us straight away. Your hearing usually returns to normal within a few weeks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack så mycket. Då börjar jag med medicinen redan i dag.",
+   "en": "Thank you very much. Then I will start the medicine today."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej och välkommen. Vad kan jag hjälpa dig med i dag?",
+   "answer_start": 10.39,
+   "answer_lang": "en",
+   "answer_text": "Hello, and welcome. What can I help you with today?",
+   "end": 15.33
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 16.83,
+   "orig_lang": "en",
+   "orig_text": "I have had a very sore throat for four days and a fever up to thirty-nine point one degrees. Since yesterday my right ear also hurts, and I hear worse on that side.",
+   "answer_start": 37.92,
+   "answer_lang": "sv",
+   "answer_text": "Jag har haft väldigt ont i halsen i fyra dagar och feber upp till 39,1 grader. Sedan i går gör det också ont i höger öra och jag hör sämre på den sidan.",
+   "end": 49.47
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 50.97,
+   "orig_lang": "sv",
+   "orig_text": "Gör det ont när du sväljer? Har du snuva, hosta eller svullna körtlar på halsen?",
+   "answer_start": 66.05,
+   "answer_lang": "en",
+   "answer_text": "Does it hurt when you swallow? Do you have a runny nose, a cough, or swollen glands in your neck?",
+   "end": 73.44
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 74.94,
+   "orig_lang": "en",
+   "orig_text": "It hurts terribly to swallow, so I have mostly drunk water. I hardly have any runny nose, but the glands under my jaw are tender.",
+   "answer_start": 92.66,
+   "answer_lang": "sv",
+   "answer_text": "Det gör jätteont att svälja, så jag har mest druckit vatten. Någon snuva har jag knappt, men körtlarna under käken är ömma.",
+   "end": 102.93
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 104.43,
+   "orig_lang": "sv",
+   "orig_text": "Jag ska titta i halsen och öronen och känna på lymfkörtlarna. Gapa stort och säg aaa.",
+   "answer_start": 119.15,
+   "answer_lang": "en",
+   "answer_text": "I will look at your throat and ears and feel the lymph nodes. Open your mouth wide and say ah.",
+   "end": 125.89
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 127.39,
+   "orig_lang": "en",
+   "orig_text": "Ah. My ear feels full, a bit like when you fly.",
+   "answer_start": 137.15,
+   "answer_lang": "sv",
+   "answer_text": "Aaa. Det känns som om örat är fullt, ungefär som när man flyger.",
+   "end": 143.9
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 145.4,
+   "orig_lang": "sv",
+   "orig_text": "Halsmandlarna är kraftigt röda och svullna med vita beläggningar, och höger trumhinna buktar utåt och är röd. Jag tar ett snabbtest för streptokocker i halsen.",
+   "answer_start": 167.85,
+   "answer_lang": "en",
+   "answer_text": "Your tonsils are very red and swollen with white patches, and your right eardrum is bulging outwards and is red. I will take a rapid test for streptococci in your throat.",
+   "end": 179.1
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 180.6,
+   "orig_lang": "en",
+   "orig_text": "Does that mean it is strep throat? My children had that last winter.",
+   "answer_start": 190.93,
+   "answer_lang": "sv",
+   "answer_text": "Betyder det att det är halsfluss? Mina barn hade det i vintras.",
+   "end": 197.37
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 198.87,
+   "orig_lang": "sv",
+   "orig_text": "Testet är positivt, så det är en bakteriell tonsillit, och du har dessutom en akut öroninflammation på höger sida. Är du allergisk mot penicillin?",
+   "answer_start": 221.62,
+   "answer_lang": "en",
+   "answer_text": "The test is positive, so it is bacterial tonsillitis, and you also have an acute middle ear infection on the right side. Are you allergic to penicillin?",
+   "end": 232.4
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 233.9,
+   "orig_lang": "en",
+   "orig_text": "No, I do not think so. Do I need antibiotics for both things?",
+   "answer_start": 245.4,
+   "answer_lang": "sv",
+   "answer_text": "Nej, det tror jag inte. Behöver jag antibiotika för båda sakerna?",
+   "end": 252.06
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 253.56,
+   "orig_lang": "sv",
+   "orig_text": "Ja, samma kur täcker båda. Du får fenoximetylpenicillin, 1 gram tre gånger dagligen i tio dagar. Det är viktigt att du tar alla tabletter.",
+   "answer_start": 277.99,
+   "answer_lang": "en",
+   "answer_text": "Yes, the same course covers both. You will get phenoxymethylpenicillin, one gram three times a day for ten days. It is important that you take all the tablets.",
+   "end": 289.82
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 291.32,
+   "orig_lang": "en",
+   "orig_text": "What can I take for the pain? I wake up several times during the night.",
+   "answer_start": 302.25,
+   "answer_lang": "sv",
+   "answer_text": "Vad kan jag ta mot smärtan? Jag vaknar flera gånger på natten.",
+   "end": 308.55
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 310.05,
+   "orig_lang": "sv",
+   "orig_text": "Paracetamol 1 gram upp till fyra gånger om dagen, och om magen tål det kan du komplettera med ibuprofen 400 milligram tre gånger dagligen i samband med mat.",
+   "answer_start": 330.28,
+   "answer_lang": "en",
+   "answer_text": "Paracetamol, one gram up to four times a day, and if your stomach tolerates it you can add ibuprofen, four hundred milligrams three times a day with food.",
+   "end": 340.48
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 341.98,
+   "orig_lang": "en",
+   "orig_text": "Can I go to work? I work at a preschool with small children.",
+   "answer_start": 352.31,
+   "answer_lang": "sv",
+   "answer_text": "Får jag gå till jobbet? Jag jobbar på förskola med små barn.",
+   "end": 358.37
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 359.87,
+   "orig_lang": "sv",
+   "orig_text": "Stanna hemma tills du varit feberfri ett dygn och tagit antibiotika i minst två dygn. Jag skriver sjukintyg för fem dagar.",
+   "answer_start": 379.01,
+   "answer_lang": "en",
+   "answer_text": "Stay home until you have been free of fever for a full day and have taken antibiotics for at least two days. I will write a sick note for five days.",
+   "end": 389.11
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 390.61,
+   "orig_lang": "en",
+   "orig_text": "When should I seek care again?",
+   "answer_start": 396.49,
+   "answer_lang": "sv",
+   "answer_text": "När ska jag söka vård igen?",
+   "end": 399.4
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 400.9,
+   "orig_lang": "sv",
+   "orig_text": "Om febern håller i sig efter tre dagar med antibiotika, om det rinner var ur örat, eller om du får svårt att gapa eller dreglar, ska du höra av dig direkt. Hörseln brukar bli normal inom några veckor.",
+   "answer_start": 427.12,
+   "answer_lang": "en",
+   "answer_text": "If the fever persists after three days on antibiotics, if pus runs from your ear, or if you have difficulty opening your mouth or start drooling, contact us straight away. Your hearing usually returns to normal within a few weeks.",
+   "end": 442.4
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 443.9,
+   "orig_lang": "en",
+   "orig_text": "Thank you very much. Then I will start the medicine today.",
+   "answer_start": 453.66,
+   "answer_lang": "sv",
+   "answer_text": "Tack så mycket. Då börjar jag med medicinen redan i dag.",
+   "end": 459.34
+  }
+ ],
+ "duration": 461.65
+}

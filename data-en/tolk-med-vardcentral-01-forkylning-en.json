@@ -1,0 +1,282 @@
+{
+ "title": "社区门诊：感冒发烧 (Vårdcentral – förkylning och feber)",
+ "lang": "en",
+ "priority": 1,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej och välkommen till vårdcentralen. Vad är det som besvärar dig i dag?",
+   "en": "Hello, and welcome to the health centre. What is troubling you today?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har haft feber i tre dagar, runt trettioåtta och en halv, och jag hostar mycket på nätterna.",
+   "en": "I have had a fever for three days, around thirty-eight point five, and I cough a lot at night."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du ont i halsen, snuva eller värk i kroppen? Har någon i familjen varit sjuk?",
+   "en": "Do you have a sore throat, a runny nose or aches in your body? Has anyone in the family been ill?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, halsen gör ont när jag sväljer och näsan är täppt. Min dotter var förkyld förra veckan.",
+   "en": "Yes, my throat hurts when I swallow and my nose is blocked. My daughter had a cold last week."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag ska lyssna på lungorna och titta i halsen. Andas djupt in och ut genom munnen.",
+   "en": "I will listen to your lungs and look at your throat. Breathe deeply in and out through your mouth."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det gör lite ont i bröstet när jag hostar, men jag blir inte andfådd när jag går.",
+   "en": "It hurts a little in my chest when I cough, but I do not get short of breath when I walk."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Lungorna låter rena och halsen är röd men utan beläggningar. Det verkar vara en virusinfektion, troligen influensa.",
+   "en": "Your lungs sound clear and your throat is red but with no coating. It looks like a viral infection, probably influenza."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag antibiotika? Förra gången fick jag penicillin och blev frisk snabbt.",
+   "en": "Do I need antibiotics? Last time I got penicillin and got better quickly."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Antibiotika hjälper inte mot virus. Vila, drick mycket vätska och ta paracetamol mot febern, högst fyra gram per dygn.",
+   "en": "Antibiotics do not help against viruses. Rest, drink plenty of fluids and take paracetamol for the fever, at most four grams per day."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur länge ska jag stanna hemma från jobbet? Jag arbetar på ett äldreboende.",
+   "en": "How long should I stay home from work? I work at a care home for older people."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Stanna hemma tills du varit feberfri ett dygn. Jag skriver ett sjukintyg för fem dagar.",
+   "en": "Stay home until you have been free of fever for a full day. I will write a sick note for five days."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag söka vård igen om det inte blir bättre?",
+   "en": "When should I seek care again if it does not get better?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om febern håller i sig mer än fem dagar, om du får andnöd eller ont i örat, ring oss eller 1177.",
+   "en": "If the fever lasts more than five days, or if you get shortness of breath or earache, call us or call one one seven seven."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack så mycket. Ska jag ta hostmedicin också?",
+   "en": "Thank you very much. Should I take cough medicine as well?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hostmedicin har begränsad effekt. Honung i varmt te kan lindra, men undvik det till barn under ett år.",
+   "en": "Cough medicine has a limited effect. Honey in hot tea can soothe, but avoid it for children under one year old."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då provar jag det. Tack för hjälpen, doktorn.",
+   "en": "Then I will try that. Thank you for your help, doctor."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej och välkommen till vårdcentralen. Vad är det som besvärar dig i dag?",
+   "answer_start": 12.59,
+   "answer_lang": "en",
+   "answer_text": "Hello, and welcome to the health centre. What is troubling you today?",
+   "end": 18.49
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 19.99,
+   "orig_lang": "en",
+   "orig_text": "I have had a fever for three days, around thirty-eight point five, and I cough a lot at night.",
+   "answer_start": 32.05,
+   "answer_lang": "sv",
+   "answer_text": "Jag har haft feber i tre dagar, runt trettioåtta och en halv, och jag hostar mycket på nätterna.",
+   "end": 38.94
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 40.44,
+   "orig_lang": "sv",
+   "orig_text": "Har du ont i halsen, snuva eller värk i kroppen? Har någon i familjen varit sjuk?",
+   "answer_start": 55.29,
+   "answer_lang": "en",
+   "answer_text": "Do you have a sore throat, a runny nose or aches in your body? Has anyone in the family been ill?",
+   "end": 62.49
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 63.99,
+   "orig_lang": "en",
+   "orig_text": "Yes, my throat hurts when I swallow and my nose is blocked. My daughter had a cold last week.",
+   "answer_start": 78.06,
+   "answer_lang": "sv",
+   "answer_text": "Ja, halsen gör ont när jag sväljer och näsan är täppt. Min dotter var förkyld förra veckan.",
+   "end": 86.53
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 88.03,
+   "orig_lang": "sv",
+   "orig_text": "Jag ska lyssna på lungorna och titta i halsen. Andas djupt in och ut genom munnen.",
+   "answer_start": 102.33,
+   "answer_lang": "en",
+   "answer_text": "I will listen to your lungs and look at your throat. Breathe deeply in and out through your mouth.",
+   "end": 108.74
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 110.24,
+   "orig_lang": "en",
+   "orig_text": "It hurts a little in my chest when I cough, but I do not get short of breath when I walk.",
+   "answer_start": 121.45,
+   "answer_lang": "sv",
+   "answer_text": "Det gör lite ont i bröstet när jag hostar, men jag blir inte andfådd när jag går.",
+   "end": 127.2
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 128.7,
+   "orig_lang": "sv",
+   "orig_text": "Lungorna låter rena och halsen är röd men utan beläggningar. Det verkar vara en virusinfektion, troligen influensa.",
+   "answer_start": 147.71,
+   "answer_lang": "en",
+   "answer_text": "Your lungs sound clear and your throat is red but with no coating. It looks like a viral infection, probably influenza.",
+   "end": 156.28
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 157.78,
+   "orig_lang": "en",
+   "orig_text": "Do I need antibiotics? Last time I got penicillin and got better quickly.",
+   "answer_start": 169.56,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag antibiotika? Förra gången fick jag penicillin och blev frisk snabbt.",
+   "end": 177.17
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 178.67,
+   "orig_lang": "sv",
+   "orig_text": "Antibiotika hjälper inte mot virus. Vila, drick mycket vätska och ta paracetamol mot febern, högst fyra gram per dygn.",
+   "answer_start": 198.3,
+   "answer_lang": "en",
+   "answer_text": "Antibiotics do not help against viruses. Rest, drink plenty of fluids and take paracetamol for the fever, at most four grams per day.",
+   "end": 208.83
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 210.33,
+   "orig_lang": "en",
+   "orig_text": "How long should I stay home from work? I work at a care home for older people.",
+   "answer_start": 222.2,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge ska jag stanna hemma från jobbet? Jag arbetar på ett äldreboende.",
+   "end": 229.19
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 230.69,
+   "orig_lang": "sv",
+   "orig_text": "Stanna hemma tills du varit feberfri ett dygn. Jag skriver ett sjukintyg för fem dagar.",
+   "answer_start": 245.81,
+   "answer_lang": "en",
+   "answer_text": "Stay home until you have been free of fever for a full day. I will write a sick note for five days.",
+   "end": 253.13
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 254.63,
+   "orig_lang": "en",
+   "orig_text": "When should I seek care again if it does not get better?",
+   "answer_start": 261.96,
+   "answer_lang": "sv",
+   "answer_text": "När ska jag söka vård igen om det inte blir bättre?",
+   "end": 265.92
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 267.42,
+   "orig_lang": "sv",
+   "orig_text": "Om febern håller i sig mer än fem dagar, om du får andnöd eller ont i örat, ring oss eller 1177.",
+   "answer_start": 282.84,
+   "answer_lang": "en",
+   "answer_text": "If the fever lasts more than five days, or if you get shortness of breath or earache, call us or call one one seven seven.",
+   "end": 291.09
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 292.59,
+   "orig_lang": "en",
+   "orig_text": "Thank you very much. Should I take cough medicine as well?",
+   "answer_start": 302.07,
+   "answer_lang": "sv",
+   "answer_text": "Tack så mycket. Ska jag ta hostmedicin också?",
+   "end": 307.46
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 308.96,
+   "orig_lang": "sv",
+   "orig_text": "Hostmedicin har begränsad effekt. Honung i varmt te kan lindra, men undvik det till barn under ett år.",
+   "answer_start": 327.13,
+   "answer_lang": "en",
+   "answer_text": "Cough medicine has a limited effect. Honey in hot tea can soothe, but avoid it for children under one year old.",
+   "end": 335.48
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 336.98,
+   "orig_lang": "en",
+   "orig_text": "Then I will try that. Thank you for your help, doctor.",
+   "answer_start": 346.6,
+   "answer_lang": "sv",
+   "answer_text": "Då provar jag det. Tack för hjälpen, doktorn.",
+   "end": 352.35
+  }
+ ],
+ "duration": 354.58
+}

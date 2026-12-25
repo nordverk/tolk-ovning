@@ -1,0 +1,316 @@
+{
+ "title": "社区门诊：失眠 (Vårdcentral – sömnlöshet)",
+ "lang": "en",
+ "priority": 11,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, välkommen. Du söker för sömnproblem. Beskriv hur en vanlig natt ser ut.",
+   "en": "Hello, welcome. You have come in with sleep problems. Describe what a typical night looks like."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det tar över en timme att somna, och sedan vaknar jag vid tre på natten och ligger vaken länge. Så har det varit i fyra månader.",
+   "en": "It takes over an hour to fall asleep, and then I wake up at three at night and lie awake for a long time. It has been like that for four months."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hur påverkar det dagarna? Och snarkar du, eller har någon märkt andningsuppehåll när du sover?",
+   "en": "How does it affect your days? And do you snore, or has anyone noticed pauses in your breathing when you sleep?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är trött och okoncentrerad på jobbet. Min fru säger att jag snarkar högt, men några uppehåll har hon inte märkt.",
+   "en": "I am tired and cannot concentrate at work. My wife says I snore loudly, but she has not noticed any pauses."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hur ser dina vanor ut: kaffe, alkohol, tupplurar och skärmar på kvällen?",
+   "en": "What are your habits like: coffee, alcohol, naps and screens in the evening?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag dricker kaffe fram till klockan fyra på eftermiddagen, tar en tupplur efter jobbet och tittar på mobilen i sängen. Ibland tar jag ett glas vin för att somna.",
+   "en": "I drink coffee until four in the afternoon, take a nap after work and look at my phone in bed. Sometimes I have a glass of wine to fall asleep."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Alkohol kan hjälpa dig att somna men försämrar sömnkvaliteten och gör att du vaknar tidigt. Har du mycket stress eller nedstämdhet också?",
+   "en": "Alcohol can help you fall asleep but worsens sleep quality and makes you wake up early. Do you also have a lot of stress or low mood?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jobbet är stressigt, men jag känner mig inte deprimerad. Tankarna bara snurrar när jag lägger mig. Kan jag få sömntabletter? Min kollega har zopiklon och säger att de fungerar bra.",
+   "en": "Work is stressful, but I do not feel depressed. My thoughts just keep spinning when I go to bed. Can I get sleeping tablets? My colleague has zopiclone and says they work well."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Sömntabletter kan hjälpa kortvarigt men ger beroende och sämre sömn på sikt. Förstahandsbehandlingen vid långvarig sömnlöshet är KBT mot insomnia, som har bättre långtidseffekt.",
+   "en": "Sleeping tablets can help in the short term but cause dependence and poorer sleep in the long run. The first-line treatment for long-term insomnia is CBT for insomnia, which has a better long-term effect."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad innebär den behandlingen konkret?",
+   "en": "What does that treatment involve in practice?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Bland annat fasta tider, att bara använda sängen för sömn, och att gå upp om du legat vaken mer än tjugo minuter. Jag remitterar dig till vår KBT-behandling för sömn.",
+   "en": "Among other things, fixed times, using the bed only for sleep, and getting up if you have lain awake for more than twenty minutes. I will refer you to our CBT treatment for sleep."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad kan jag börja med redan nu?",
+   "en": "What can I start with right away?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Stig upp samma tid varje dag, till exempel halv sju, undvik kaffe efter klockan tolv, slopa tuppluren och lägg mobilen utanför sovrummet. Få dagsljus på morgonen.",
+   "en": "Get up at the same time every day, for example half past six, avoid coffee after twelve, skip the nap and leave your phone outside the bedroom. Get daylight in the morning."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag skriva upp hur jag sover?",
+   "en": "Should I write down how I sleep?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, för sömndagbok i två veckor: när du lägger dig, somnar, vaknar och stiger upp. Ta med den vid uppföljningen om fyra veckor.",
+   "en": "Yes, keep a sleep diary for two weeks: when you go to bed, fall asleep, wake up and get up. Bring it to the follow-up in four weeks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om snarkningen är ett problem, då?",
+   "en": "What if the snoring is a problem?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om din fru märker andningsuppehåll, eller om du vaknar med huvudvärk och är mycket trött trots tillräcklig sömn, gör vi en sömnapnéutredning. Annars ses vi om fyra veckor.",
+   "en": "If your wife notices pauses in breathing, or if you wake up with a headache and are very tired despite enough sleep, we will do a sleep apnoea assessment. Otherwise we will meet in four weeks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, jag provar det här i stället för tabletter.",
+   "en": "Thank you, I will try this instead of tablets."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, välkommen. Du söker för sömnproblem. Beskriv hur en vanlig natt ser ut.",
+   "answer_start": 16.94,
+   "answer_lang": "en",
+   "answer_text": "Hello, welcome. You have come in with sleep problems. Describe what a typical night looks like.",
+   "end": 25.03
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 26.53,
+   "orig_lang": "en",
+   "orig_text": "It takes over an hour to fall asleep, and then I wake up at three at night and lie awake for a long time. It has been like that for four months.",
+   "answer_start": 44.44,
+   "answer_lang": "sv",
+   "answer_text": "Det tar över en timme att somna, och sedan vaknar jag vid tre på natten och ligger vaken länge. Så har det varit i fyra månader.",
+   "end": 53.97
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 55.47,
+   "orig_lang": "sv",
+   "orig_text": "Hur påverkar det dagarna? Och snarkar du, eller har någon märkt andningsuppehåll när du sover?",
+   "answer_start": 70.7,
+   "answer_lang": "en",
+   "answer_text": "How does it affect your days? And do you snore, or has anyone noticed pauses in your breathing when you sleep?",
+   "end": 78.21
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 79.71,
+   "orig_lang": "en",
+   "orig_text": "I am tired and cannot concentrate at work. My wife says I snore loudly, but she has not noticed any pauses.",
+   "answer_start": 96.12,
+   "answer_lang": "sv",
+   "answer_text": "Jag är trött och okoncentrerad på jobbet. Min fru säger att jag snarkar högt, men några uppehåll har hon inte märkt.",
+   "end": 105.94
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 107.44,
+   "orig_lang": "sv",
+   "orig_text": "Hur ser dina vanor ut: kaffe, alkohol, tupplurar och skärmar på kvällen?",
+   "answer_start": 120.32,
+   "answer_lang": "en",
+   "answer_text": "What are your habits like: coffee, alcohol, naps and screens in the evening?",
+   "end": 125.89
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 127.39,
+   "orig_lang": "en",
+   "orig_text": "I drink coffee until four in the afternoon, take a nap after work and look at my phone in bed. Sometimes I have a glass of wine to fall asleep.",
+   "answer_start": 145.81,
+   "answer_lang": "sv",
+   "answer_text": "Jag dricker kaffe fram till klockan fyra på eftermiddagen, tar en tupplur efter jobbet och tittar på mobilen i sängen. Ibland tar jag ett glas vin för att somna.",
+   "end": 156.83
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 158.33,
+   "orig_lang": "sv",
+   "orig_text": "Alkohol kan hjälpa dig att somna men försämrar sömnkvaliteten och gör att du vaknar tidigt. Har du mycket stress eller nedstämdhet också?",
+   "answer_start": 178.09,
+   "answer_lang": "en",
+   "answer_text": "Alcohol can help you fall asleep but worsens sleep quality and makes you wake up early. Do you also have a lot of stress or low mood?",
+   "end": 187.24
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 188.74,
+   "orig_lang": "en",
+   "orig_text": "Work is stressful, but I do not feel depressed. My thoughts just keep spinning when I go to bed. Can I get sleeping tablets? My colleague has zopiclone and says they work well.",
+   "answer_start": 214.04,
+   "answer_lang": "sv",
+   "answer_text": "Jobbet är stressigt, men jag känner mig inte deprimerad. Tankarna bara snurrar när jag lägger mig. Kan jag få sömntabletter? Min kollega har zopiklon och säger att de fungerar bra.",
+   "end": 229.53
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 231.03,
+   "orig_lang": "sv",
+   "orig_text": "Sömntabletter kan hjälpa kortvarigt men ger beroende och sämre sömn på sikt. Förstahandsbehandlingen vid långvarig sömnlöshet är KBT mot insomnia, som har bättre långtidseffekt.",
+   "answer_start": 256.54,
+   "answer_lang": "en",
+   "answer_text": "Sleeping tablets can help in the short term but cause dependence and poorer sleep in the long run. The first-line treatment for long-term insomnia is CBT for insomnia, which has a better long-term effect.",
+   "end": 270.29
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 271.79,
+   "orig_lang": "en",
+   "orig_text": "What does that treatment involve in practice?",
+   "answer_start": 278.31,
+   "answer_lang": "sv",
+   "answer_text": "Vad innebär den behandlingen konkret?",
+   "end": 282.12
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 283.62,
+   "orig_lang": "sv",
+   "orig_text": "Bland annat fasta tider, att bara använda sängen för sömn, och att gå upp om du legat vaken mer än tjugo minuter. Jag remitterar dig till vår KBT-behandling för sömn.",
+   "answer_start": 306.93,
+   "answer_lang": "en",
+   "answer_text": "Among other things, fixed times, using the bed only for sleep, and getting up if you have lain awake for more than twenty minutes. I will refer you to our CBT treatment for sleep.",
+   "end": 319.12
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 320.62,
+   "orig_lang": "en",
+   "orig_text": "What can I start with right away?",
+   "answer_start": 326.78,
+   "answer_lang": "sv",
+   "answer_text": "Vad kan jag börja med redan nu?",
+   "end": 329.86
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 331.36,
+   "orig_lang": "sv",
+   "orig_text": "Stig upp samma tid varje dag, till exempel halv sju, undvik kaffe efter klockan tolv, slopa tuppluren och lägg mobilen utanför sovrummet. Få dagsljus på morgonen.",
+   "answer_start": 355.77,
+   "answer_lang": "en",
+   "answer_text": "Get up at the same time every day, for example half past six, avoid coffee after twelve, skip the nap and leave your phone outside the bedroom. Get daylight in the morning.",
+   "end": 367.57
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 369.07,
+   "orig_lang": "en",
+   "orig_text": "Should I write down how I sleep?",
+   "answer_start": 375.07,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag skriva upp hur jag sover?",
+   "end": 378.53
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 380.03,
+   "orig_lang": "sv",
+   "orig_text": "Ja, för sömndagbok i två veckor: när du lägger dig, somnar, vaknar och stiger upp. Ta med den vid uppföljningen om fyra veckor.",
+   "answer_start": 401.29,
+   "answer_lang": "en",
+   "answer_text": "Yes, keep a sleep diary for two weeks: when you go to bed, fall asleep, wake up and get up. Bring it to the follow-up in four weeks.",
+   "end": 411.37
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 412.87,
+   "orig_lang": "en",
+   "orig_text": "What if the snoring is a problem?",
+   "answer_start": 418.89,
+   "answer_lang": "sv",
+   "answer_text": "Om snarkningen är ett problem, då?",
+   "end": 422.79
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 424.29,
+   "orig_lang": "sv",
+   "orig_text": "Om din fru märker andningsuppehåll, eller om du vaknar med huvudvärk och är mycket trött trots tillräcklig sömn, gör vi en sömnapnéutredning. Annars ses vi om fyra veckor.",
+   "answer_start": 447.64,
+   "answer_lang": "en",
+   "answer_text": "If your wife notices pauses in breathing, or if you wake up with a headache and are very tired despite enough sleep, we will do a sleep apnoea assessment. Otherwise we will meet in four weeks.",
+   "end": 459.9
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 461.4,
+   "orig_lang": "en",
+   "orig_text": "Thank you, I will try this instead of tablets.",
+   "answer_start": 468.78,
+   "answer_lang": "sv",
+   "answer_text": "Tack, jag provar det här i stället för tabletter.",
+   "end": 473.0
+  }
+ ],
+ "duration": 475.32
+}

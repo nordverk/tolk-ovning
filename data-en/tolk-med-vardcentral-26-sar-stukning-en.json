@@ -1,0 +1,316 @@
+{
+ "title": "社区门诊：伤口与扭伤 (Vårdcentral – sårskada och stukning)",
+ "lang": "en",
+ "priority": 26,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du kom in efter en olycka på jobbet. Berätta vad som hände.",
+   "en": "Hello, you came in after an accident at work. Tell me what happened."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag skar mig på en plåtkant på vänster hand för två timmar sedan och stukade höger fotled när jag hoppade ner från lastbilen. Foten svullnade direkt.",
+   "en": "I cut myself on a sheet-metal edge on my left hand two hours ago and sprained my right ankle when I jumped down from the lorry. My foot swelled straight away."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blöder såret fortfarande? Kan du röra fingrarna och känna beröring? När fick du stelkrampsvaccin senast?",
+   "en": "Is the wound still bleeding? Can you move your fingers and feel touch? When did you last have a tetanus vaccination?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Blödningen har stannat med tryckförband. Fingrarna rör sig, men det svider. Stelkramp tog jag för ungefär femton år sedan i hemlandet.",
+   "en": "The bleeding has stopped with a pressure bandage. My fingers move, but it stings. I had tetanus about fifteen years ago in my home country."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Såret är tre centimeter långt och ganska djupt, så det behöver sys. Eftersom det gått mer än tio år ger vi en påfyllnadsdos mot stelkramp i dag.",
+   "en": "The wound is three centimetres long and quite deep, so it needs stitches. Since more than ten years have passed, we will give a booster dose against tetanus today."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Gör det ont att sy? Jag måste kunna arbeta med händerna nästa vecka.",
+   "en": "Does it hurt to have stitches? I need to be able to work with my hands next week."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du får lokalbedövning först, det sticker till kort. Sedan sätter jag fyra stygn som tas bort om tio dagar, den fjärde februari. Håll såret rent och torrt.",
+   "en": "You will get local anaesthetic first — it stings briefly. Then I will put in four stitches, which are removed in ten days, on the fourth of February. Keep the wound clean and dry."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Och foten, tror du att den är bruten? Jag kan stödja lite men haltar.",
+   "en": "And my foot — do you think it is broken? I can put a little weight on it but I limp."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag undersöker fotleden enligt Ottawa-reglerna. Du har ont över yttre fotknölen och kan inte gå fyra steg, så vi röntgar för att utesluta fraktur.",
+   "en": "I will examine the ankle according to the Ottawa rules. You have pain over the outer ankle bone and cannot walk four steps, so we will X-ray it to rule out a fracture."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om det bara är en stukning, hur behandlar jag den hemma?",
+   "en": "If it is only a sprain, how do I treat it at home?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Höj foten, kyl med is tjugo minuter åt gången första dygnet och använd elastisk binda. Belasta så mycket smärtan tillåter och börja röra foten försiktigt efter två dagar.",
+   "en": "Raise your foot, cool it with ice for twenty minutes at a time during the first day, and use an elastic bandage. Bear as much weight as the pain allows and start moving the foot gently after two days."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilken smärtmedicin kan jag ta? Jag har haft magsår tidigare.",
+   "en": "Which pain medicine can I take? I have had a stomach ulcer before."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Paracetamol, en gram högst fyra gånger per dygn. Undvik ibuprofen med tanke på magsåret, om inte läkaren säger annat.",
+   "en": "Paracetamol, one gram at most four times a day. Avoid ibuprofen because of the stomach ulcer, unless a doctor says otherwise."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag sjukskrivning? Jag jobbar på lager och lyfter tungt.",
+   "en": "Do I need a sick note? I work in a warehouse and lift heavy things."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, jag sjukskriver dig en vecka, till och med den trettioförsta januari. Sedan kan du pröva lättare uppgifter om foten och handen tillåter.",
+   "en": "Yes, I will sign you off for a week, until the thirty-first of January. Then you can try lighter duties if your foot and hand allow."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka tecken på infektion ska jag vara uppmärksam på i såret?",
+   "en": "What signs of infection in the wound should I watch out for?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ökad rodnad, värme, svullnad, var, feber eller röda strimmor uppåt armen. Då ringer du oss samma dag eller 1177 på kvällen.",
+   "en": "Increasing redness, warmth, swelling, pus, fever, or red streaks up the arm. Then call us the same day, or one one seven seven in the evening."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Då går jag till röntgen först och kommer tillbaka för stygnen.",
+   "en": "Thank you. Then I will go to X-ray first and come back for the stitches."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du kom in efter en olycka på jobbet. Berätta vad som hände.",
+   "answer_start": 12.92,
+   "answer_lang": "en",
+   "answer_text": "Hello, you came in after an accident at work. Tell me what happened.",
+   "end": 18.87
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 20.37,
+   "orig_lang": "en",
+   "orig_text": "I cut myself on a sheet-metal edge on my left hand two hours ago and sprained my right ankle when I jumped down from the lorry. My foot swelled straight away.",
+   "answer_start": 39.77,
+   "answer_lang": "sv",
+   "answer_text": "Jag skar mig på en plåtkant på vänster hand för två timmar sedan och stukade höger fotled när jag hoppade ner från lastbilen. Foten svullnade direkt.",
+   "end": 50.88
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 52.38,
+   "orig_lang": "sv",
+   "orig_text": "Blöder såret fortfarande? Kan du röra fingrarna och känna beröring? När fick du stelkrampsvaccin senast?",
+   "answer_start": 72.13,
+   "answer_lang": "en",
+   "answer_text": "Is the wound still bleeding? Can you move your fingers and feel touch? When did you last have a tetanus vaccination?",
+   "end": 80.96
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 82.46,
+   "orig_lang": "en",
+   "orig_text": "The bleeding has stopped with a pressure bandage. My fingers move, but it stings. I had tetanus about fifteen years ago in my home country.",
+   "answer_start": 102.52,
+   "answer_lang": "sv",
+   "answer_text": "Blödningen har stannat med tryckförband. Fingrarna rör sig, men det svider. Stelkramp tog jag för ungefär femton år sedan i hemlandet.",
+   "end": 115.05
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 116.55,
+   "orig_lang": "sv",
+   "orig_text": "Såret är tre centimeter långt och ganska djupt, så det behöver sys. Eftersom det gått mer än tio år ger vi en påfyllnadsdos mot stelkramp i dag.",
+   "answer_start": 138.14,
+   "answer_lang": "en",
+   "answer_text": "The wound is three centimetres long and quite deep, so it needs stitches. Since more than ten years have passed, we will give a booster dose against tetanus today.",
+   "end": 149.4
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 150.9,
+   "orig_lang": "en",
+   "orig_text": "Does it hurt to have stitches? I need to be able to work with my hands next week.",
+   "answer_start": 162.72,
+   "answer_lang": "sv",
+   "answer_text": "Gör det ont att sy? Jag måste kunna arbeta med händerna nästa vecka.",
+   "end": 169.22
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 170.72,
+   "orig_lang": "sv",
+   "orig_text": "Du får lokalbedövning först, det sticker till kort. Sedan sätter jag fyra stygn som tas bort om tio dagar, den fjärde februari. Håll såret rent och torrt.",
+   "answer_start": 195.95,
+   "answer_lang": "en",
+   "answer_text": "You will get local anaesthetic first — it stings briefly. Then I will put in four stitches, which are removed in ten days, on the fourth of February. Keep the wound clean and dry.",
+   "end": 209.0
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 210.5,
+   "orig_lang": "en",
+   "orig_text": "And my foot — do you think it is broken? I can put a little weight on it but I limp.",
+   "answer_start": 222.6,
+   "answer_lang": "sv",
+   "answer_text": "Och foten, tror du att den är bruten? Jag kan stödja lite men haltar.",
+   "end": 229.81
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 231.31,
+   "orig_lang": "sv",
+   "orig_text": "Jag undersöker fotleden enligt Ottawa-reglerna. Du har ont över yttre fotknölen och kan inte gå fyra steg, så vi röntgar för att utesluta fraktur.",
+   "answer_start": 253.14,
+   "answer_lang": "en",
+   "answer_text": "I will examine the ankle according to the Ottawa rules. You have pain over the outer ankle bone and cannot walk four steps, so we will X-ray it to rule out a fracture.",
+   "end": 264.11
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 265.61,
+   "orig_lang": "en",
+   "orig_text": "If it is only a sprain, how do I treat it at home?",
+   "answer_start": 273.55,
+   "answer_lang": "sv",
+   "answer_text": "Om det bara är en stukning, hur behandlar jag den hemma?",
+   "end": 277.99
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 279.49,
+   "orig_lang": "sv",
+   "orig_text": "Höj foten, kyl med is tjugo minuter åt gången första dygnet och använd elastisk binda. Belasta så mycket smärtan tillåter och börja röra foten försiktigt efter två dagar.",
+   "answer_start": 303.52,
+   "answer_lang": "en",
+   "answer_text": "Raise your foot, cool it with ice for twenty minutes at a time during the first day, and use an elastic bandage. Bear as much weight as the pain allows and start moving the foot gently after two days.",
+   "end": 316.6
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 318.1,
+   "orig_lang": "en",
+   "orig_text": "Which pain medicine can I take? I have had a stomach ulcer before.",
+   "answer_start": 328.89,
+   "answer_lang": "sv",
+   "answer_text": "Vilken smärtmedicin kan jag ta? Jag har haft magsår tidigare.",
+   "end": 335.48
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 336.98,
+   "orig_lang": "sv",
+   "orig_text": "Paracetamol, en gram högst fyra gånger per dygn. Undvik ibuprofen med tanke på magsåret, om inte läkaren säger annat.",
+   "answer_start": 356.79,
+   "answer_lang": "en",
+   "answer_text": "Paracetamol, one gram at most four times a day. Avoid ibuprofen because of the stomach ulcer, unless a doctor says otherwise.",
+   "end": 366.96
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 368.46,
+   "orig_lang": "en",
+   "orig_text": "Do I need a sick note? I work in a warehouse and lift heavy things.",
+   "answer_start": 379.35,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag sjukskrivning? Jag jobbar på lager och lyfter tungt.",
+   "end": 385.85
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 387.35,
+   "orig_lang": "sv",
+   "orig_text": "Ja, jag sjukskriver dig en vecka, till och med den trettioförsta januari. Sedan kan du pröva lättare uppgifter om foten och handen tillåter.",
+   "answer_start": 408.11,
+   "answer_lang": "en",
+   "answer_text": "Yes, I will sign you off for a week, until the thirty-first of January. Then you can try lighter duties if your foot and hand allow.",
+   "end": 417.28
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 418.78,
+   "orig_lang": "en",
+   "orig_text": "What signs of infection in the wound should I watch out for?",
+   "answer_start": 426.67,
+   "answer_lang": "sv",
+   "answer_text": "Vilka tecken på infektion ska jag vara uppmärksam på i såret?",
+   "end": 431.4
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 432.9,
+   "orig_lang": "sv",
+   "orig_text": "Ökad rodnad, värme, svullnad, var, feber eller röda strimmor uppåt armen. Då ringer du oss samma dag eller 1177 på kvällen.",
+   "answer_start": 456.92,
+   "answer_lang": "en",
+   "answer_text": "Increasing redness, warmth, swelling, pus, fever, or red streaks up the arm. Then call us the same day, or one one seven seven in the evening.",
+   "end": 468.59
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 470.09,
+   "orig_lang": "en",
+   "orig_text": "Thank you. Then I will go to X-ray first and come back for the stitches.",
+   "answer_start": 480.93,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Då går jag till röntgen först och kommer tillbaka för stygnen.",
+   "end": 487.12
+  }
+ ],
+ "duration": 489.42
+}

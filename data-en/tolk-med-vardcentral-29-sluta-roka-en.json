@@ -1,0 +1,316 @@
+{
+ "title": "社区门诊：戒烟与戒酒咨询 (Vårdcentral – sluta röka och minska alkohol)",
+ "lang": "en",
+ "priority": 29,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du bokade tid för att sluta röka. Berätta om dina vanor och vad som motiverar dig.",
+   "en": "Hello, you booked an appointment to stop smoking. Tell me about your habits and what motivates you."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag röker femton cigaretter om dagen sedan tjugo år. Min dotter fick astma och jag vill inte lukta rök när jag hämtar henne. Dessutom kostar det över tvåtusen kronor i månaden.",
+   "en": "I have smoked fifteen cigarettes a day for twenty years. My daughter developed asthma and I do not want to smell of smoke when I pick her up. It also costs over two thousand kronor a month."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du försökt sluta tidigare? Vad var svårast då, abstinens eller vanan vid kaffe och pauser?",
+   "en": "Have you tried to stop before? What was hardest then — withdrawal, or the habit with coffee and breaks?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag slutade i tre månader för fem år sedan. Morgoncigaretten till kaffet var svårast, och jag blev irriterad och gick upp tre kilo.",
+   "en": "I stopped for three months five years ago. The morning cigarette with coffee was hardest, and I became irritable and gained three kilos."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi sätter ett stoppdatum, förslagsvis om två veckor den femte februari, och förbereder strategier. Vill du prova nikotinläkemedel eller vareniklin?",
+   "en": "We will set a quit date, suggested in two weeks on the fifth of February, and prepare strategies. Would you like to try nicotine replacement or varenicline?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad är skillnaden? Jag är lite rädd för biverkningar.",
+   "en": "What is the difference? I am a little afraid of side effects."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nikotinplåster ger jämn nivå och tuggummi hjälper vid sug. Vareniklin minskar både suget och belöningen, men kan ge illamående och livliga drömmar. Båda fördubblar chansen jämfört med att sluta utan hjälp.",
+   "en": "Nicotine patches give an even level and gum helps with cravings. Varenicline reduces both the craving and the reward, but can cause nausea and vivid dreams. Both double the chance compared with stopping without help."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag provar plåster och tuggummi först. Hur länge ska jag använda dem?",
+   "en": "I will try patches and gum first. How long should I use them?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vanligtvis åtta till tolv veckor med nedtrappning. Sluta röka-linjen på telefon 020-84 00 00 ger gratis stöd, även på kvällar.",
+   "en": "Usually eight to twelve weeks with tapering. The Quit Smoking Line, on telephone zero two zero, eight four, zero zero, zero zero, gives free support, also in the evenings."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag dricker också öl på helgerna, kanske åtta burkar fredag och lördag. Det gör att jag röker mer.",
+   "en": "I also drink beer at weekends, maybe eight cans on Friday and Saturday. That makes me smoke more."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Alkohol är en vanlig trigger. Ditt AUDIT-formulär gav fjorton poäng, vilket tyder på riskbruk. Kan du tänka dig alkoholfria helger de första månaderna?",
+   "en": "Alcohol is a common trigger. Your AUDIT form gave fourteen points, which suggests risky drinking. Could you consider alcohol-free weekends for the first months?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det blir svårt med kompisarna, men jag kan prova alkoholfri öl. Blir jag sjuk om jag slutar dricka tvärt?",
+   "en": "That will be hard with my friends, but I can try alcohol-free beer. Will I become ill if I stop drinking abruptly?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du dricker inte dagligen och har inga abstinenssymtom, så det är säkert att minska direkt. Men om du får skakningar, svettningar eller ångest ska du söka vård.",
+   "en": "You do not drink daily and have no withdrawal symptoms, so it is safe to cut down straight away. But if you get trembling, sweating or anxiety you should seek care."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag ta några prover? Och hur följer vi upp rökstoppet?",
+   "en": "Do I need any tests? And how do we follow up the quit attempt?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi tar blodprover för levervärden och mäter blodtrycket i dag. Jag ringer dig en vecka efter stoppdatumet och vi ses efter en månad. Om du får ett återfall är det inte ett misslyckande; vi justerar planen och försöker igen.",
+   "en": "We will take blood tests for liver values and measure your blood pressure today. I will call you a week after the quit date and we will meet after a month. If you have a relapse it is not a failure; we adjust the plan and try again."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad kan jag göra när suget kommer på jobbet? Pauserna är svåra.",
+   "en": "What can I do when the craving comes at work? Breaks are hard."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Suget toppar efter tre till fem minuter. Gå en kort promenad, drick vatten, använd tuggummi och berätta för kollegorna att du slutat, så slipper du bli bjuden.",
+   "en": "The craving peaks after three to five minutes. Take a short walk, drink water, use gum and tell your colleagues you have stopped, so you are not offered cigarettes."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, då sätter vi stoppdatum den femte februari. Jag köper plåster i dag.",
+   "en": "Thank you, then we will set the quit date for the fifth of February. I will buy patches today."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du bokade tid för att sluta röka. Berätta om dina vanor och vad som motiverar dig.",
+   "answer_start": 14.98,
+   "answer_lang": "en",
+   "answer_text": "Hello, you booked an appointment to stop smoking. Tell me about your habits and what motivates you.",
+   "end": 22.32
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 23.82,
+   "orig_lang": "en",
+   "orig_text": "I have smoked fifteen cigarettes a day for twenty years. My daughter developed asthma and I do not want to smell of smoke when I pick her up. It also costs over two thousand kronor a month.",
+   "answer_start": 48.51,
+   "answer_lang": "sv",
+   "answer_text": "Jag röker femton cigaretter om dagen sedan tjugo år. Min dotter fick astma och jag vill inte lukta rök när jag hämtar henne. Dessutom kostar det över tvåtusen kronor i månaden.",
+   "end": 62.06
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 63.56,
+   "orig_lang": "sv",
+   "orig_text": "Har du försökt sluta tidigare? Vad var svårast då, abstinens eller vanan vid kaffe och pauser?",
+   "answer_start": 80.14,
+   "answer_lang": "en",
+   "answer_text": "Have you tried to stop before? What was hardest then — withdrawal, or the habit with coffee and breaks?",
+   "end": 87.8
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 89.3,
+   "orig_lang": "en",
+   "orig_text": "I stopped for three months five years ago. The morning cigarette with coffee was hardest, and I became irritable and gained three kilos.",
+   "answer_start": 106.55,
+   "answer_lang": "sv",
+   "answer_text": "Jag slutade i tre månader för fem år sedan. Morgoncigaretten till kaffet var svårast, och jag blev irriterad och gick upp tre kilo.",
+   "end": 117.69
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 119.19,
+   "orig_lang": "sv",
+   "orig_text": "Vi sätter ett stoppdatum, förslagsvis om två veckor den femte februari, och förbereder strategier. Vill du prova nikotinläkemedel eller vareniklin?",
+   "answer_start": 141.71,
+   "answer_lang": "en",
+   "answer_text": "We will set a quit date, suggested in two weeks on the fifth of February, and prepare strategies. Would you like to try nicotine replacement or varenicline?",
+   "end": 152.25
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 153.75,
+   "orig_lang": "en",
+   "orig_text": "What is the difference? I am a little afraid of side effects.",
+   "answer_start": 163.98,
+   "answer_lang": "sv",
+   "answer_text": "Vad är skillnaden? Jag är lite rädd för biverkningar.",
+   "end": 169.63
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 171.13,
+   "orig_lang": "sv",
+   "orig_text": "Nikotinplåster ger jämn nivå och tuggummi hjälper vid sug. Vareniklin minskar både suget och belöningen, men kan ge illamående och livliga drömmar. Båda fördubblar chansen jämfört med att sluta utan hjälp.",
+   "answer_start": 202.11,
+   "answer_lang": "en",
+   "answer_text": "Nicotine patches give an even level and gum helps with cravings. Varenicline reduces both the craving and the reward, but can cause nausea and vivid dreams. Both double the chance compared with stopping without help.",
+   "end": 217.16
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 218.66,
+   "orig_lang": "en",
+   "orig_text": "I will try patches and gum first. How long should I use them?",
+   "answer_start": 228.89,
+   "answer_lang": "sv",
+   "answer_text": "Jag provar plåster och tuggummi först. Hur länge ska jag använda dem?",
+   "end": 235.74
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 237.24,
+   "orig_lang": "sv",
+   "orig_text": "Vanligtvis åtta till tolv veckor med nedtrappning. Sluta röka-linjen på telefon 020-84 00 00 ger gratis stöd, även på kvällar.",
+   "answer_start": 261.16,
+   "answer_lang": "en",
+   "answer_text": "Usually eight to twelve weeks with tapering. The Quit Smoking Line, on telephone zero two zero, eight four, zero zero, zero zero, gives free support, also in the evenings.",
+   "end": 274.48
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 275.98,
+   "orig_lang": "en",
+   "orig_text": "I also drink beer at weekends, maybe eight cans on Friday and Saturday. That makes me smoke more.",
+   "answer_start": 290.42,
+   "answer_lang": "sv",
+   "answer_text": "Jag dricker också öl på helgerna, kanske åtta burkar fredag och lördag. Det gör att jag röker mer.",
+   "end": 298.97
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 300.47,
+   "orig_lang": "sv",
+   "orig_text": "Alkohol är en vanlig trigger. Ditt AUDIT-formulär gav fjorton poäng, vilket tyder på riskbruk. Kan du tänka dig alkoholfria helger de första månaderna?",
+   "answer_start": 325.07,
+   "answer_lang": "en",
+   "answer_text": "Alcohol is a common trigger. Your AUDIT form gave fourteen points, which suggests risky drinking. Could you consider alcohol-free weekends for the first months?",
+   "end": 337.16
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 338.66,
+   "orig_lang": "en",
+   "orig_text": "That will be hard with my friends, but I can try alcohol-free beer. Will I become ill if I stop drinking abruptly?",
+   "answer_start": 353.76,
+   "answer_lang": "sv",
+   "answer_text": "Det blir svårt med kompisarna, men jag kan prova alkoholfri öl. Blir jag sjuk om jag slutar dricka tvärt?",
+   "end": 362.88
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 364.38,
+   "orig_lang": "sv",
+   "orig_text": "Du dricker inte dagligen och har inga abstinenssymtom, så det är säkert att minska direkt. Men om du får skakningar, svettningar eller ångest ska du söka vård.",
+   "answer_start": 387.05,
+   "answer_lang": "en",
+   "answer_text": "You do not drink daily and have no withdrawal symptoms, so it is safe to cut down straight away. But if you get trembling, sweating or anxiety you should seek care.",
+   "end": 398.4
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 399.9,
+   "orig_lang": "en",
+   "orig_text": "Do I need any tests? And how do we follow up the quit attempt?",
+   "answer_start": 410.13,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag ta några prover? Och hur följer vi upp rökstoppet?",
+   "end": 416.55
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 418.05,
+   "orig_lang": "sv",
+   "orig_text": "Vi tar blodprover för levervärden och mäter blodtrycket i dag. Jag ringer dig en vecka efter stoppdatumet och vi ses efter en månad. Om du får ett återfall är det inte ett misslyckande; vi justerar planen och försöker igen.",
+   "answer_start": 449.22,
+   "answer_lang": "en",
+   "answer_text": "We will take blood tests for liver values and measure your blood pressure today. I will call you a week after the quit date and we will meet after a month. If you have a relapse it is not a failure; we adjust the plan and try again.",
+   "end": 464.02
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 465.52,
+   "orig_lang": "en",
+   "orig_text": "What can I do when the craving comes at work? Breaks are hard.",
+   "answer_start": 476.22,
+   "answer_lang": "sv",
+   "answer_text": "Vad kan jag göra när suget kommer på jobbet? Pauserna är svåra.",
+   "end": 482.61
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 484.11,
+   "orig_lang": "sv",
+   "orig_text": "Suget toppar efter tre till fem minuter. Gå en kort promenad, drick vatten, använd tuggummi och berätta för kollegorna att du slutat, så slipper du bli bjuden.",
+   "answer_start": 506.96,
+   "answer_lang": "en",
+   "answer_text": "The craving peaks after three to five minutes. Take a short walk, drink water, use gum and tell your colleagues you have stopped, so you are not offered cigarettes.",
+   "end": 518.04
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 519.54,
+   "orig_lang": "en",
+   "orig_text": "Thank you, then we will set the quit date for the fifth of February. I will buy patches today.",
+   "answer_start": 532.44,
+   "answer_lang": "sv",
+   "answer_text": "Tack, då sätter vi stoppdatum den femte februari. Jag köper plåster i dag.",
+   "end": 540.15
+  }
+ ],
+ "duration": 542.48
+}

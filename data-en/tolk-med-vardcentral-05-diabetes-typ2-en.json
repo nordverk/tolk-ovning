@@ -1,0 +1,316 @@
+{
+ "title": "社区门诊：2型糖尿病复诊 (Vårdcentral – uppföljning av diabetes typ 2)",
+ "lang": "en",
+ "priority": 5,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, välkommen. I dag ska vi gå igenom dina diabetesprover. Hur mår du, och hur går det med blodsockret hemma?",
+   "en": "Hello, welcome. Today we will go through your diabetes tests. How are you, and how is your blood sugar at home?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Fastesockret på morgonen ligger runt 8,2. Jag är ofta törstig på kvällen och går upp en gång på natten för att kissa.",
+   "en": "My fasting sugar in the morning is around eight point two. I am often thirsty in the evening and get up once during the night to urinate."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du tar metformin 500 milligram morgon och kväll. Har du besvär av magen, eller domningar i fötterna?",
+   "en": "You take metformin, five hundred milligrams in the morning and evening. Do you have stomach trouble, or numbness in your feet?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Magen blir lite lös ibland, men det går att leva med. Fötterna pirrar lite när jag ligger i sängen.",
+   "en": "My stomach is a little loose sometimes, but I can live with it. My feet tingle a little when I lie in bed."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Långtidssockret, HbA1c, är 58 millimol per mol. Målet för dig är under 52, så vi behöver intensifiera behandlingen. Vikten är 84 kilo, BMI 29.",
+   "en": "Your long-term sugar, HbA1c, is fifty-eight millimoles per mole. The target for you is below fifty-two, so we need to intensify the treatment. Your weight is eighty-four kilos, BMI twenty-nine."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Betyder det att jag måste börja med insulin? Det är jag rädd för.",
+   "en": "Does that mean I have to start insulin? I am afraid of that."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, inte nu. Vi höjer metformin till 1 000 milligram på morgonen och 500 på kvällen, och du tar det i samband med mat för magens skull.",
+   "en": "No, not now. We will increase metformin to one thousand milligrams in the morning and five hundred in the evening, and you take it with food for the sake of your stomach."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Okej, det låter hanterbart. Hur är det med kolesterolet?",
+   "en": "Okay, that sounds manageable. How is my cholesterol?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "LDL-kolesterolet är 3,4 och bör ligga under 2,5 vid diabetes. Jag lägger till atorvastatin 20 milligram till natten för att skydda hjärta och kärl.",
+   "en": "Your LDL cholesterol is three point four, and it should be below two point five with diabetes. I will add atorvastatin, twenty milligrams at night, to protect your heart and blood vessels."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har försökt äta mindre ris och promenerar efter middagen, men det är svårt när familjen äter tillsammans.",
+   "en": "I have tried to eat less rice and I walk after dinner, but it is difficult when the family eats together."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är en bra början. Sikta på halva tallriken grönsaker, mindre snabba kolhydrater och 30 minuters promenad dagligen. Dietisten kan hjälpa dig med konkreta råd.",
+   "en": "That is a good start. Aim for half the plate vegetables, fewer fast carbohydrates and a thirty-minute walk every day. The dietitian can help you with concrete advice."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag kontrollera ögon och fötter också?",
+   "en": "Do I need to have my eyes and feet checked as well?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, ögonbottenfotografering vartannat år och fotkontroll hos diabetessköterskan varje år. Urinprovet visade ingen äggvita, vilket är ett gott tecken för njurarna.",
+   "en": "Yes, retinal photography every two years and a foot check with the diabetes nurse every year. The urine test showed no protein, which is a good sign for your kidneys."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Pirret i fötterna oroar mig. Ska jag göra något särskilt?",
+   "en": "The tingling in my feet worries me. Is there anything particular I should do?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Undersök fötterna varje dag, använd mjuka skor och sök vård snabbt om du får sår som inte läker. Jag testar känseln med en monofilamenttråd nu.",
+   "en": "Examine your feet every day, use soft shoes and seek care quickly if you get a sore that does not heal. I will test the sensation with a monofilament thread now."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det kändes på båda fötterna. När ska vi ses igen?",
+   "en": "I felt it on both feet. When shall we meet again?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Bra, känseln är bevarad. Nytt HbA1c och återbesök om tre månader. Ring oss om du blir sjuk med feber och inte kan äta, för då kan medicinerna behöva justeras tillfälligt.",
+   "en": "Good, the sensation is preserved. New HbA1c and a follow-up visit in three months. Call us if you become ill with fever and cannot eat, because then the medicines may need to be adjusted temporarily."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Jag ska försöka hålla promenaderna varje dag.",
+   "en": "Thank you. I will try to keep up the walks every day."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, välkommen. I dag ska vi gå igenom dina diabetesprover. Hur mår du, och hur går det med blodsockret hemma?",
+   "answer_start": 20.03,
+   "answer_lang": "en",
+   "answer_text": "Hello, welcome. Today we will go through your diabetes tests. How are you, and how is your blood sugar at home?",
+   "end": 29.41
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 30.91,
+   "orig_lang": "en",
+   "orig_text": "My fasting sugar in the morning is around eight point two. I am often thirsty in the evening and get up once during the night to urinate.",
+   "answer_start": 48.07,
+   "answer_lang": "sv",
+   "answer_text": "Fastesockret på morgonen ligger runt 8,2. Jag är ofta törstig på kvällen och går upp en gång på natten för att kissa.",
+   "end": 57.22
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 58.72,
+   "orig_lang": "sv",
+   "orig_text": "Du tar metformin 500 milligram morgon och kväll. Har du besvär av magen, eller domningar i fötterna?",
+   "answer_start": 76.14,
+   "answer_lang": "en",
+   "answer_text": "You take metformin, five hundred milligrams in the morning and evening. Do you have stomach trouble, or numbness in your feet?",
+   "end": 84.66
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 86.16,
+   "orig_lang": "en",
+   "orig_text": "My stomach is a little loose sometimes, but I can live with it. My feet tingle a little when I lie in bed.",
+   "answer_start": 101.26,
+   "answer_lang": "sv",
+   "answer_text": "Magen blir lite lös ibland, men det går att leva med. Fötterna pirrar lite när jag ligger i sängen.",
+   "end": 109.61
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 111.11,
+   "orig_lang": "sv",
+   "orig_text": "Långtidssockret, HbA1c, är 58 millimol per mol. Målet för dig är under 52, så vi behöver intensifiera behandlingen. Vikten är 84 kilo, BMI 29.",
+   "answer_start": 141.09,
+   "answer_lang": "en",
+   "answer_text": "Your long-term sugar, HbA1c, is fifty-eight millimoles per mole. The target for you is below fifty-two, so we need to intensify the treatment. Your weight is eighty-four kilos, BMI twenty-nine.",
+   "end": 156.25
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 157.75,
+   "orig_lang": "en",
+   "orig_text": "Does that mean I have to start insulin? I am afraid of that.",
+   "answer_start": 167.75,
+   "answer_lang": "sv",
+   "answer_text": "Betyder det att jag måste börja med insulin? Det är jag rädd för.",
+   "end": 173.75
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 175.25,
+   "orig_lang": "sv",
+   "orig_text": "Nej, inte nu. Vi höjer metformin till 1 000 milligram på morgonen och 500 på kvällen, och du tar det i samband med mat för magens skull.",
+   "answer_start": 195.77,
+   "answer_lang": "en",
+   "answer_text": "No, not now. We will increase metformin to one thousand milligrams in the morning and five hundred in the evening, and you take it with food for the sake of your stomach.",
+   "end": 206.62
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 208.12,
+   "orig_lang": "en",
+   "orig_text": "Okay, that sounds manageable. How is my cholesterol?",
+   "answer_start": 218.26,
+   "answer_lang": "sv",
+   "answer_text": "Okej, det låter hanterbart. Hur är det med kolesterolet?",
+   "end": 224.65
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 226.15,
+   "orig_lang": "sv",
+   "orig_text": "LDL-kolesterolet är 3,4 och bör ligga under 2,5 vid diabetes. Jag lägger till atorvastatin 20 milligram till natten för att skydda hjärta och kärl.",
+   "answer_start": 249.32,
+   "answer_lang": "en",
+   "answer_text": "Your LDL cholesterol is three point four, and it should be below two point five with diabetes. I will add atorvastatin, twenty milligrams at night, to protect your heart and blood vessels.",
+   "end": 262.69
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 264.19,
+   "orig_lang": "en",
+   "orig_text": "I have tried to eat less rice and I walk after dinner, but it is difficult when the family eats together.",
+   "answer_start": 276.48,
+   "answer_lang": "sv",
+   "answer_text": "Jag har försökt äta mindre ris och promenerar efter middagen, men det är svårt när familjen äter tillsammans.",
+   "end": 284.33
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 285.83,
+   "orig_lang": "sv",
+   "orig_text": "Det är en bra början. Sikta på halva tallriken grönsaker, mindre snabba kolhydrater och 30 minuters promenad dagligen. Dietisten kan hjälpa dig med konkreta råd.",
+   "answer_start": 311.35,
+   "answer_lang": "en",
+   "answer_text": "That is a good start. Aim for half the plate vegetables, fewer fast carbohydrates and a thirty-minute walk every day. The dietitian can help you with concrete advice.",
+   "end": 323.47
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 324.97,
+   "orig_lang": "en",
+   "orig_text": "Do I need to have my eyes and feet checked as well?",
+   "answer_start": 332.16,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag kontrollera ögon och fötter också?",
+   "end": 336.49
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 337.99,
+   "orig_lang": "sv",
+   "orig_text": "Ja, ögonbottenfotografering vartannat år och fotkontroll hos diabetessköterskan varje år. Urinprovet visade ingen äggvita, vilket är ett gott tecken för njurarna.",
+   "answer_start": 362.51,
+   "answer_lang": "en",
+   "answer_text": "Yes, retinal photography every two years and a foot check with the diabetes nurse every year. The urine test showed no protein, which is a good sign for your kidneys.",
+   "end": 374.3
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 375.8,
+   "orig_lang": "en",
+   "orig_text": "The tingling in my feet worries me. Is there anything particular I should do?",
+   "answer_start": 387.34,
+   "answer_lang": "sv",
+   "answer_text": "Pirret i fötterna oroar mig. Ska jag göra något särskilt?",
+   "end": 393.61
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 395.11,
+   "orig_lang": "sv",
+   "orig_text": "Undersök fötterna varje dag, använd mjuka skor och sök vård snabbt om du får sår som inte läker. Jag testar känseln med en monofilamenttråd nu.",
+   "answer_start": 416.51,
+   "answer_lang": "en",
+   "answer_text": "Examine your feet every day, use soft shoes and seek care quickly if you get a sore that does not heal. I will test the sensation with a monofilament thread now.",
+   "end": 427.55
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 429.05,
+   "orig_lang": "en",
+   "orig_text": "I felt it on both feet. When shall we meet again?",
+   "answer_start": 438.02,
+   "answer_lang": "sv",
+   "answer_text": "Det kändes på båda fötterna. När ska vi ses igen?",
+   "end": 443.9
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 445.4,
+   "orig_lang": "sv",
+   "orig_text": "Bra, känseln är bevarad. Nytt HbA1c och återbesök om tre månader. Ring oss om du blir sjuk med feber och inte kan äta, för då kan medicinerna behöva justeras tillfälligt.",
+   "answer_start": 474.39,
+   "answer_lang": "en",
+   "answer_text": "Good, the sensation is preserved. New HbA1c and a follow-up visit in three months. Call us if you become ill with fever and cannot eat, because then the medicines may need to be adjusted temporarily.",
+   "end": 488.81
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 490.31,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I will try to keep up the walks every day.",
+   "answer_start": 499.61,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag ska försöka hålla promenaderna varje dag.",
+   "end": 504.82
+  }
+ ],
+ "duration": 507.15
+}

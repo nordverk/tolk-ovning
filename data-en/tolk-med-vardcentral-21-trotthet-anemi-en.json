@@ -1,0 +1,316 @@
+{
+ "title": "社区门诊：疲劳、贫血与维生素D (Vårdcentral – trötthet, anemi och vitamin D)",
+ "lang": "en",
+ "priority": 21,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du sökte för trötthet sedan flera månader. Berätta hur tröttheten påverkar din vardag.",
+   "en": "Hello, you have come in with tiredness for several months. Tell me how the tiredness affects your everyday life."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag sover åtta timmar men vaknar ändå trött. Jag blir andfådd i trappor och har svårt att koncentrera mig på jobbet sedan oktober.",
+   "en": "I sleep eight hours but still wake up tired. I get short of breath on stairs and have had difficulty concentrating at work since October."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du blekhet, håravfall, hjärtklappning eller restless legs? Hur är menstruationen, och äter du kött?",
+   "en": "Do you have paleness, hair loss, palpitations or restless legs? How are your periods, and do you eat meat?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är vegetarian sedan två år. Mensen är riklig, sju dagar, och jag byter skydd varannan timme de första dagarna. Naglarna går lätt sönder.",
+   "en": "I have been vegetarian for two years. My periods are heavy, seven days, and I change protection every two hours for the first days. My nails break easily."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Dina prover visar hemoglobin etthundrafyra, lågt ferritin på sex och vitamin D på trettioåtta. Det är järnbristanemi, troligen från mensblödningar och lågt intag.",
+   "en": "Your tests show haemoglobin one hundred four, low ferritin at six and vitamin D at thirty-eight. This is iron-deficiency anaemia, probably from menstrual bleeding and low intake."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag blodtransfusion? Och kan det vara något allvarligt, som cancer?",
+   "en": "Do I need a blood transfusion? And could it be something serious, like cancer?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, transfusion behövs inte vid den här nivån om du är stabil. Men vi ska utreda orsaken: gynekologisk bedömning och kontroll av sköldkörtel och celiaki.",
+   "en": "No, a transfusion is not needed at this level if you are stable. But we will investigate the cause: a gynaecological assessment and checks of thyroid and coeliac disease."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilken järnmedicin ska jag ta, och hur undviker jag förstoppning?",
+   "en": "Which iron medicine should I take, and how do I avoid constipation?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Järnsulfat en tablett varannan dag på fastande mage med C-vitamin, till exempel apelsinjuice. Varannandagsdos ger mindre magbesvär och tas upp nästan lika bra.",
+   "en": "Iron sulfate, one tablet every other day on an empty stomach with vitamin C, for example orange juice. Every-other-day dosing gives fewer stomach problems and is absorbed almost as well."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag dricker te till frukost. Spelar det någon roll?",
+   "en": "I drink tea with breakfast. Does that matter?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Te, kaffe och kalcium hämmar järnupptaget, så vänta två timmar. Avföringen kan bli svart av järnet, det är ofarligt.",
+   "en": "Tea, coffee and calcium inhibit iron absorption, so wait two hours. Your stool can turn black from the iron — that is harmless."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Och vitamin D, räcker det med sol och mat? Det är ju mörkt här på vintern.",
+   "en": "And vitamin D — is sun and food enough? It is dark here in winter."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "På vintern räcker solen inte i Sverige. Ta vitamin D, tjugo mikrogram dagligen fram till april, och ät fet fisk eller berikade mejeriprodukter.",
+   "en": "In winter the sun is not enough in Sweden. Take vitamin D, twenty micrograms daily until April, and eat oily fish or fortified dairy products."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur lång tid tar det innan jag känner mig piggare, och när kontrolleras blodvärdet?",
+   "en": "How long will it take before I feel more energetic, and when will my blood count be checked?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ofta märks förbättring efter tre till fyra veckor. Nytt hemoglobin och ferritin om sex veckor, den tjugosjunde januari. Fortsätt järnet tre månader efter att värdet normaliserats för att fylla depåerna.",
+   "en": "Improvement is often noticed after three to four weeks. New haemoglobin and ferritin in six weeks, on the twenty-seventh of January. Continue the iron for three months after the value has normalised to refill your stores."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om mensen fortsätter vara så riklig, finns det behandling för det också?",
+   "en": "If my periods continue to be this heavy, is there treatment for that too?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, tranexamsyra under mensen eller hormonspiral kan minska blödningen. Vi bokar tid hos barnmorska nästa vecka för att diskutera alternativen.",
+   "en": "Yes, tranexamic acid during your period or a hormonal coil can reduce the bleeding. We will book an appointment with a midwife next week to discuss the alternatives."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det låter bra. Jag börjar med järn i morgon bitti.",
+   "en": "That sounds good. I will start the iron tomorrow morning."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du sökte för trötthet sedan flera månader. Berätta hur tröttheten påverkar din vardag.",
+   "answer_start": 16.15,
+   "answer_lang": "en",
+   "answer_text": "Hello, you have come in with tiredness for several months. Tell me how the tiredness affects your everyday life.",
+   "end": 24.21
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 25.71,
+   "orig_lang": "en",
+   "orig_text": "I sleep eight hours but still wake up tired. I get short of breath on stairs and have had difficulty concentrating at work since October.",
+   "answer_start": 43.52,
+   "answer_lang": "sv",
+   "answer_text": "Jag sover åtta timmar men vaknar ändå trött. Jag blir andfådd i trappor och har svårt att koncentrera mig på jobbet sedan oktober.",
+   "end": 53.9
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 55.4,
+   "orig_lang": "sv",
+   "orig_text": "Har du blekhet, håravfall, hjärtklappning eller restless legs? Hur är menstruationen, och äter du kött?",
+   "answer_start": 73.81,
+   "answer_lang": "en",
+   "answer_text": "Do you have paleness, hair loss, palpitations or restless legs? How are your periods, and do you eat meat?",
+   "end": 82.35
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 83.85,
+   "orig_lang": "en",
+   "orig_text": "I have been vegetarian for two years. My periods are heavy, seven days, and I change protection every two hours for the first days. My nails break easily.",
+   "answer_start": 106.86,
+   "answer_lang": "sv",
+   "answer_text": "Jag är vegetarian sedan två år. Mensen är riklig, sju dagar, och jag byter skydd varannan timme de första dagarna. Naglarna går lätt sönder.",
+   "end": 120.0
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 121.5,
+   "orig_lang": "sv",
+   "orig_text": "Dina prover visar hemoglobin etthundrafyra, lågt ferritin på sex och vitamin D på trettioåtta. Det är järnbristanemi, troligen från mensblödningar och lågt intag.",
+   "answer_start": 147.66,
+   "answer_lang": "en",
+   "answer_text": "Your tests show haemoglobin one hundred four, low ferritin at six and vitamin D at thirty-eight. This is iron-deficiency anaemia, probably from menstrual bleeding and low intake.",
+   "end": 160.47
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 161.97,
+   "orig_lang": "en",
+   "orig_text": "Do I need a blood transfusion? And could it be something serious, like cancer?",
+   "answer_start": 173.75,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag blodtransfusion? Och kan det vara något allvarligt, som cancer?",
+   "end": 180.88
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 182.38,
+   "orig_lang": "sv",
+   "orig_text": "Nej, transfusion behövs inte vid den här nivån om du är stabil. Men vi ska utreda orsaken: gynekologisk bedömning och kontroll av sköldkörtel och celiaki.",
+   "answer_start": 205.94,
+   "answer_lang": "en",
+   "answer_text": "No, a transfusion is not needed at this level if you are stable. But we will investigate the cause: a gynaecological assessment and checks of thyroid and coeliac disease.",
+   "end": 217.82
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 219.32,
+   "orig_lang": "en",
+   "orig_text": "Which iron medicine should I take, and how do I avoid constipation?",
+   "answer_start": 228.48,
+   "answer_lang": "sv",
+   "answer_text": "Vilken järnmedicin ska jag ta, och hur undviker jag förstoppning?",
+   "end": 233.83
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 235.33,
+   "orig_lang": "sv",
+   "orig_text": "Järnsulfat en tablett varannan dag på fastande mage med C-vitamin, till exempel apelsinjuice. Varannandagsdos ger mindre magbesvär och tas upp nästan lika bra.",
+   "answer_start": 259.22,
+   "answer_lang": "en",
+   "answer_text": "Iron sulfate, one tablet every other day on an empty stomach with vitamin C, for example orange juice. Every-other-day dosing gives fewer stomach problems and is absorbed almost as well.",
+   "end": 272.45
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 273.95,
+   "orig_lang": "en",
+   "orig_text": "I drink tea with breakfast. Does that matter?",
+   "answer_start": 282.4,
+   "answer_lang": "sv",
+   "answer_text": "Jag dricker te till frukost. Spelar det någon roll?",
+   "end": 288.32
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 289.82,
+   "orig_lang": "sv",
+   "orig_text": "Te, kaffe och kalcium hämmar järnupptaget, så vänta två timmar. Avföringen kan bli svart av järnet, det är ofarligt.",
+   "answer_start": 309.58,
+   "answer_lang": "en",
+   "answer_text": "Tea, coffee and calcium inhibit iron absorption, so wait two hours. Your stool can turn black from the iron — that is harmless.",
+   "end": 319.68
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 321.18,
+   "orig_lang": "en",
+   "orig_text": "And vitamin D — is sun and food enough? It is dark here in winter.",
+   "answer_start": 333.05,
+   "answer_lang": "sv",
+   "answer_text": "Och vitamin D, räcker det med sol och mat? Det är ju mörkt här på vintern.",
+   "end": 340.95
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 342.45,
+   "orig_lang": "sv",
+   "orig_text": "På vintern räcker solen inte i Sverige. Ta vitamin D, tjugo mikrogram dagligen fram till april, och ät fet fisk eller berikade mejeriprodukter.",
+   "answer_start": 364.46,
+   "answer_lang": "en",
+   "answer_text": "In winter the sun is not enough in Sweden. Take vitamin D, twenty micrograms daily until April, and eat oily fish or fortified dairy products.",
+   "end": 375.35
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 376.85,
+   "orig_lang": "en",
+   "orig_text": "How long will it take before I feel more energetic, and when will my blood count be checked?",
+   "answer_start": 388.06,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid tar det innan jag känner mig piggare, och när kontrolleras blodvärdet?",
+   "end": 393.89
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 395.39,
+   "orig_lang": "sv",
+   "orig_text": "Ofta märks förbättring efter tre till fyra veckor. Nytt hemoglobin och ferritin om sex veckor, den tjugosjunde januari. Fortsätt järnet tre månader efter att värdet normaliserats för att fylla depåerna.",
+   "answer_start": 425.53,
+   "answer_lang": "en",
+   "answer_text": "Improvement is often noticed after three to four weeks. New haemoglobin and ferritin in six weeks, on the twenty-seventh of January. Continue the iron for three months after the value has normalised to refill your stores.",
+   "end": 441.25
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 442.75,
+   "orig_lang": "en",
+   "orig_text": "If my periods continue to be this heavy, is there treatment for that too?",
+   "answer_start": 452.51,
+   "answer_lang": "sv",
+   "answer_text": "Om mensen fortsätter vara så riklig, finns det behandling för det också?",
+   "end": 457.95
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 459.45,
+   "orig_lang": "sv",
+   "orig_text": "Ja, tranexamsyra under mensen eller hormonspiral kan minska blödningen. Vi bokar tid hos barnmorska nästa vecka för att diskutera alternativen.",
+   "answer_start": 481.45,
+   "answer_lang": "en",
+   "answer_text": "Yes, tranexamic acid during your period or a hormonal coil can reduce the bleeding. We will book an appointment with a midwife next week to discuss the alternatives.",
+   "end": 492.83
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 494.33,
+   "orig_lang": "en",
+   "orig_text": "That sounds good. I will start the iron tomorrow morning.",
+   "answer_start": 504.0,
+   "answer_lang": "sv",
+   "answer_text": "Det låter bra. Jag börjar med järn i morgon bitti.",
+   "end": 509.5
+  }
+ ],
+ "duration": 511.8
+}

@@ -1,0 +1,316 @@
+{
+ "title": "社区门诊：鼻窦炎与过敏性鼻炎 (Vårdcentral – bihåleinflammation och allergisk snuva)",
+ "lang": "en",
+ "priority": 16,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, välkommen. Berätta om dina besvär från näsa och bihålor.",
+   "en": "Hello, welcome. Tell me about your symptoms from your nose and sinuses."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har varit täppt i näsan i tolv dagar med tjockt, gröngult snor. Det trycker över kinderna och pannan, och jag känner knappt någon lukt.",
+   "en": "My nose has been blocked for twelve days with thick, greenish-yellow mucus. There is pressure over my cheeks and forehead, and I can hardly smell anything."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hur har förloppet varit, blev du först bättre och sedan sämre igen? Har du feber?",
+   "en": "How has it developed — did you first get better and then worse again? Do you have a fever?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, förkylningen blev bättre efter fem dagar, men sedan kom febern tillbaka, 38,2 grader, och värken i ansiktet ökade. Det gör ont när jag böjer mig framåt.",
+   "en": "Yes, the cold got better after five days, but then the fever came back, thirty-eight point two degrees, and the pain in my face increased. It hurts when I bend forwards."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du allergi sedan tidigare, till exempel hösnuva med nysningar och kliande ögon på våren?",
+   "en": "Do you have allergies from before, for example hay fever with sneezing and itchy eyes in spring?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, varje vår nyser jag mycket och ögonen kliar. Då hjälper allergitabletter, men nu hjälper de inte mot trycket i ansiktet.",
+   "en": "Yes, every spring I sneeze a lot and my eyes itch. Then allergy tablets help, but now they do not help against the pressure in my face."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag tittar i näsan och känner över bihålorna. Slemhinnan är svullen och röd med varigt sekret, och det ömmar över kindbihålorna.",
+   "en": "I will look in your nose and feel over the sinuses. The mucous membrane is swollen and red with purulent discharge, and it is tender over the cheek sinuses."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är det bihåleinflammation? Behöver jag antibiotika?",
+   "en": "Is it sinusitis? Do I need antibiotics?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Förloppet med försämring efter initial förbättring, feber och ansiktssmärta talar för bakteriell bihåleinflammation. Är du allergisk mot penicillin?",
+   "en": "The course with worsening after initial improvement, fever and facial pain points to bacterial sinusitis. Are you allergic to penicillin?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Nej. Hur ska jag ta medicinen i så fall?",
+   "en": "No. How should I take the medicine, then?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Fenoximetylpenicillin 1,6 gram tre gånger om dagen i sju dagar. Skölj näsan med koksaltlösning flera gånger dagligen, det hjälper slemmet att rinna ut.",
+   "en": "Phenoxymethylpenicillin, one point six grams three times a day for seven days. Rinse your nose with saline solution several times a day — it helps the mucus drain out."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag använda nässpray också? Jag har en avsvällande hemma.",
+   "en": "Can I use nasal spray as well? I have a decongestant one at home."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Avsvällande spray högst tio dagar i följd, annars kan slemhinnan svullna mer. För allergin lägger vi till kortisonspray, mometason två sprayer i varje näsborre dagligen, riktad utåt från nässkiljeväggen.",
+   "en": "Decongestant spray for at most ten days in a row, otherwise the mucous membrane can swell more. For the allergy we will add a steroid spray, mometasone, two sprays in each nostril daily, aimed outwards away from the nasal septum."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag fortsätta med allergitabletterna?",
+   "en": "Should I continue with the allergy tablets?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, loratadin 10 milligram dagligen under pollensäsongen. Kortisonsprayen tar några dagar innan den ger full effekt, så använd den regelbundet.",
+   "en": "Yes, loratadine, ten milligrams daily during the pollen season. The steroid spray takes a few days before it gives full effect, so use it regularly."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag söka vård igen?",
+   "en": "When should I seek care again?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om du får svullnad runt ögat, dubbelseende, kraftig huvudvärk eller nackstelhet ska du söka akut direkt, eftersom infektionen i sällsynta fall kan sprida sig. Annars hör av dig om du inte är bättre inom en vecka.",
+   "en": "If you get swelling around the eye, double vision, severe headache or a stiff neck, seek emergency care straight away, because in rare cases the infection can spread. Otherwise, get in touch if you are not better within a week."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack så mycket. Jag börjar med penicillin och nässköljning i dag.",
+   "en": "Thank you very much. I will start penicillin and nasal rinsing today."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, välkommen. Berätta om dina besvär från näsa och bihålor.",
+   "answer_start": 13.43,
+   "answer_lang": "en",
+   "answer_text": "Hello, welcome. Tell me about your symptoms from your nose and sinuses.",
+   "end": 19.48
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 20.98,
+   "orig_lang": "en",
+   "orig_text": "My nose has been blocked for twelve days with thick, greenish-yellow mucus. There is pressure over my cheeks and forehead, and I can hardly smell anything.",
+   "answer_start": 40.53,
+   "answer_lang": "sv",
+   "answer_text": "Jag har varit täppt i näsan i tolv dagar med tjockt, gröngult snor. Det trycker över kinderna och pannan, och jag känner knappt någon lukt.",
+   "end": 51.55
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 53.05,
+   "orig_lang": "sv",
+   "orig_text": "Hur har förloppet varit, blev du först bättre och sedan sämre igen? Har du feber?",
+   "answer_start": 67.52,
+   "answer_lang": "en",
+   "answer_text": "How has it developed — did you first get better and then worse again? Do you have a fever?",
+   "end": 74.27
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 75.77,
+   "orig_lang": "en",
+   "orig_text": "Yes, the cold got better after five days, but then the fever came back, thirty-eight point two degrees, and the pain in my face increased. It hurts when I bend forwards.",
+   "answer_start": 98.12,
+   "answer_lang": "sv",
+   "answer_text": "Ja, förkylningen blev bättre efter fem dagar, men sedan kom febern tillbaka, 38,2 grader, och värken i ansiktet ökade. Det gör ont när jag böjer mig framåt.",
+   "end": 111.77
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 113.27,
+   "orig_lang": "sv",
+   "orig_text": "Har du allergi sedan tidigare, till exempel hösnuva med nysningar och kliande ögon på våren?",
+   "answer_start": 127.13,
+   "answer_lang": "en",
+   "answer_text": "Do you have allergies from before, for example hay fever with sneezing and itchy eyes in spring?",
+   "end": 133.25
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 134.75,
+   "orig_lang": "en",
+   "orig_text": "Yes, every spring I sneeze a lot and my eyes itch. Then allergy tablets help, but now they do not help against the pressure in my face.",
+   "answer_start": 152.89,
+   "answer_lang": "sv",
+   "answer_text": "Ja, varje vår nyser jag mycket och ögonen kliar. Då hjälper allergitabletter, men nu hjälper de inte mot trycket i ansiktet.",
+   "end": 163.91
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 165.41,
+   "orig_lang": "sv",
+   "orig_text": "Jag tittar i näsan och känner över bihålorna. Slemhinnan är svullen och röd med varigt sekret, och det ömmar över kindbihålorna.",
+   "answer_start": 184.98,
+   "answer_lang": "en",
+   "answer_text": "I will look in your nose and feel over the sinuses. The mucous membrane is swollen and red with purulent discharge, and it is tender over the cheek sinuses.",
+   "end": 195.74
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 197.24,
+   "orig_lang": "en",
+   "orig_text": "Is it sinusitis? Do I need antibiotics?",
+   "answer_start": 206.58,
+   "answer_lang": "sv",
+   "answer_text": "Är det bihåleinflammation? Behöver jag antibiotika?",
+   "end": 212.64
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 214.14,
+   "orig_lang": "sv",
+   "orig_text": "Förloppet med försämring efter initial förbättring, feber och ansiktssmärta talar för bakteriell bihåleinflammation. Är du allergisk mot penicillin?",
+   "answer_start": 236.65,
+   "answer_lang": "en",
+   "answer_text": "The course with worsening after initial improvement, fever and facial pain points to bacterial sinusitis. Are you allergic to penicillin?",
+   "end": 246.9
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 248.4,
+   "orig_lang": "en",
+   "orig_text": "No. How should I take the medicine, then?",
+   "answer_start": 256.81,
+   "answer_lang": "sv",
+   "answer_text": "Nej. Hur ska jag ta medicinen i så fall?",
+   "end": 261.73
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 263.23,
+   "orig_lang": "sv",
+   "orig_text": "Fenoximetylpenicillin 1,6 gram tre gånger om dagen i sju dagar. Skölj näsan med koksaltlösning flera gånger dagligen, det hjälper slemmet att rinna ut.",
+   "answer_start": 286.79,
+   "answer_lang": "en",
+   "answer_text": "Phenoxymethylpenicillin, one point six grams three times a day for seven days. Rinse your nose with saline solution several times a day — it helps the mucus drain out.",
+   "end": 298.55
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 300.05,
+   "orig_lang": "en",
+   "orig_text": "Can I use nasal spray as well? I have a decongestant one at home.",
+   "answer_start": 311.08,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag använda nässpray också? Jag har en avsvällande hemma.",
+   "end": 317.59
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 319.09,
+   "orig_lang": "sv",
+   "orig_text": "Avsvällande spray högst tio dagar i följd, annars kan slemhinnan svullna mer. För allergin lägger vi till kortisonspray, mometason två sprayer i varje näsborre dagligen, riktad utåt från nässkiljeväggen.",
+   "answer_start": 347.46,
+   "answer_lang": "en",
+   "answer_text": "Decongestant spray for at most ten days in a row, otherwise the mucous membrane can swell more. For the allergy we will add a steroid spray, mometasone, two sprays in each nostril daily, aimed outwards away from the nasal septum.",
+   "end": 363.11
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 364.61,
+   "orig_lang": "en",
+   "orig_text": "Should I continue with the allergy tablets?",
+   "answer_start": 371.11,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag fortsätta med allergitabletterna?",
+   "end": 375.05
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 376.55,
+   "orig_lang": "sv",
+   "orig_text": "Ja, loratadin 10 milligram dagligen under pollensäsongen. Kortisonsprayen tar några dagar innan den ger full effekt, så använd den regelbundet.",
+   "answer_start": 398.65,
+   "answer_lang": "en",
+   "answer_text": "Yes, loratadine, ten milligrams daily during the pollen season. The steroid spray takes a few days before it gives full effect, so use it regularly.",
+   "end": 409.62
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 411.12,
+   "orig_lang": "en",
+   "orig_text": "When should I seek care again?",
+   "answer_start": 417.0,
+   "answer_lang": "sv",
+   "answer_text": "När ska jag söka vård igen?",
+   "end": 419.91
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 421.41,
+   "orig_lang": "sv",
+   "orig_text": "Om du får svullnad runt ögat, dubbelseende, kraftig huvudvärk eller nackstelhet ska du söka akut direkt, eftersom infektionen i sällsynta fall kan sprida sig. Annars hör av dig om du inte är bättre inom en vecka.",
+   "answer_start": 449.78,
+   "answer_lang": "en",
+   "answer_text": "If you get swelling around the eye, double vision, severe headache or a stiff neck, seek emergency care straight away, because in rare cases the infection can spread. Otherwise, get in touch if you are not better within a week.",
+   "end": 464.78
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 466.28,
+   "orig_lang": "en",
+   "orig_text": "Thank you very much. I will start penicillin and nasal rinsing today.",
+   "answer_start": 477.4,
+   "answer_lang": "sv",
+   "answer_text": "Tack så mycket. Jag börjar med penicillin och nässköljning i dag.",
+   "end": 483.84
+  }
+ ],
+ "duration": 486.14
+}

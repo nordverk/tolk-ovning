@@ -1,0 +1,316 @@
+{
+ "title": "社区门诊：病假条与康复计划 (Vårdcentral – sjukskrivning och rehabiliteringsplan)",
+ "lang": "en",
+ "priority": 27,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, vi ska följa upp din sjukskrivning för utmattning. Hur har du mått de senaste två veckorna?",
+   "en": "Hello, we will follow up your sick leave for exhaustion. How have you felt over the last two weeks?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Lite bättre. Jag sover sex timmar i stället för fyra, men jag blir fortfarande väldigt trött efter en timmes koncentration och gråter lätt.",
+   "en": "A little better. I sleep six hours instead of four, but I still get very tired after an hour of concentrating and cry easily."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du har varit sjukskriven på heltid i sex veckor. Vad arbetar du med, och vilka arbetsuppgifter känns svårast?",
+   "en": "You have been signed off full time for six weeks. What do you work with, and which tasks feel hardest?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är förskollärare med ansvar för arton barn. Ljudnivån och alla snabba beslut gör mig helt slut. Hemma orkar jag knappt laga mat.",
+   "en": "I am a preschool teacher responsible for eighteen children. The noise level and all the quick decisions exhaust me completely. At home I can hardly manage to cook."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du haft kontakt med företagshälsovården eller din chef om anpassningar? Och hur ser stödet hemma ut?",
+   "en": "Have you been in contact with occupational health or your manager about adjustments? And what is the support at home like?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Chefen är förstående men personalbristen är stor. Min partner tar mycket hemma, men jag känner skuld för det.",
+   "en": "My manager is understanding but the staff shortage is severe. My partner does a lot at home, but I feel guilty about it."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi gör en rehabiliteringsplan tillsammans. Jag förlänger sjukskrivningen på heltid i två veckor till, sedan prövar vi tjugofem procents arbete med anpassade uppgifter.",
+   "en": "We will make a rehabilitation plan together. I will extend the full-time sick leave for two more weeks, then we will try twenty-five percent work with adapted tasks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad innebär tjugofem procent i praktiken? Jag är rädd att falla tillbaka.",
+   "en": "What does twenty-five percent mean in practice? I am afraid of falling back."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Två timmar om dagen, fyra dagar i veckan, utan ensamansvar för barngruppen och med pauser. Vi utvärderar efter två veckor och kan backa om det blir för mycket.",
+   "en": "Two hours a day, four days a week, without sole responsibility for the children's group and with breaks. We will evaluate after two weeks and can step back if it becomes too much."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver Försäkringskassan något intyg från er? De ringde mig i går.",
+   "en": "Does the Swedish Social Insurance Agency need a certificate from you? They called me yesterday."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, jag skickar läkarintyget digitalt i dag med diagnos, funktionsnedsättning och plan för återgång. Du behöver också ansöka om sjukpenning hos Försäkringskassan om du inte gjort det.",
+   "en": "Yes, I will send the medical certificate digitally today with diagnosis, functional impairment and a plan for returning. You also need to apply for sickness benefit from the Social Insurance Agency if you have not done so."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag gå i terapi också? Väntetiden till psykolog var lång, sa de.",
+   "en": "Should I have therapy as well? They said the waiting time for a psychologist was long."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi har en samtalsbehandlare här på vårdcentralen med tid om tre veckor, den fjortonde februari. Fokus blir sömn, gränssättning och gradvis aktivering, till exempel dagliga promenader på tjugo minuter.",
+   "en": "We have a talking therapist here at the health centre with an appointment in three weeks, on the fourteenth of February. The focus will be sleep, setting boundaries and gradual activation, for example daily walks of twenty minutes."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad gör jag om jag får panik eller inte kan sova flera nätter i rad?",
+   "en": "What do I do if I panic or cannot sleep several nights in a row?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ring oss eller 1177 för råd. Vid tankar på att skada dig själv ska du söka akut eller ringa 112. Har du sådana tankar nu?",
+   "en": "Call us or one one seven seven for advice. With thoughts of harming yourself you should seek emergency care or call one one two. Do you have such thoughts now?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Nej, inga sådana tankar. Jag vill bara bli frisk och kunna jobba igen.",
+   "en": "No, no such thoughts. I just want to get well and be able to work again."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är en bra utgångspunkt. Vi ses igen om två veckor för att skriva nästa intyg och stämma av med arbetsgivaren, med ditt samtycke.",
+   "en": "That is a good starting point. We will meet again in two weeks to write the next certificate and check in with your employer, with your consent."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Det känns skönt att det finns en plan med små steg.",
+   "en": "Thank you. It feels good that there is a plan with small steps."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, vi ska följa upp din sjukskrivning för utmattning. Hur har du mått de senaste två veckorna?",
+   "answer_start": 15.26,
+   "answer_lang": "en",
+   "answer_text": "Hello, we will follow up your sick leave for exhaustion. How have you felt over the last two weeks?",
+   "end": 22.55
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 24.05,
+   "orig_lang": "en",
+   "orig_text": "A little better. I sleep six hours instead of four, but I still get very tired after an hour of concentrating and cry easily.",
+   "answer_start": 41.21,
+   "answer_lang": "sv",
+   "answer_text": "Lite bättre. Jag sover sex timmar i stället för fyra, men jag blir fortfarande väldigt trött efter en timmes koncentration och gråter lätt.",
+   "end": 51.77
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 53.27,
+   "orig_lang": "sv",
+   "orig_text": "Du har varit sjukskriven på heltid i sex veckor. Vad arbetar du med, och vilka arbetsuppgifter känns svårast?",
+   "answer_start": 71.07,
+   "answer_lang": "en",
+   "answer_text": "You have been signed off full time for six weeks. What do you work with, and which tasks feel hardest?",
+   "end": 78.61
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 80.11,
+   "orig_lang": "en",
+   "orig_text": "I am a preschool teacher responsible for eighteen children. The noise level and all the quick decisions exhaust me completely. At home I can hardly manage to cook.",
+   "answer_start": 101.62,
+   "answer_lang": "sv",
+   "answer_text": "Jag är förskollärare med ansvar för arton barn. Ljudnivån och alla snabba beslut gör mig helt slut. Hemma orkar jag knappt laga mat.",
+   "end": 114.37
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 115.87,
+   "orig_lang": "sv",
+   "orig_text": "Har du haft kontakt med företagshälsovården eller din chef om anpassningar? Och hur ser stödet hemma ut?",
+   "answer_start": 131.88,
+   "answer_lang": "en",
+   "answer_text": "Have you been in contact with occupational health or your manager about adjustments? And what is the support at home like?",
+   "end": 139.88
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 141.38,
+   "orig_lang": "en",
+   "orig_text": "My manager is understanding but the staff shortage is severe. My partner does a lot at home, but I feel guilty about it.",
+   "answer_start": 158.16,
+   "answer_lang": "sv",
+   "answer_text": "Chefen är förstående men personalbristen är stor. Min partner tar mycket hemma, men jag känner skuld för det.",
+   "end": 167.72
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 169.22,
+   "orig_lang": "sv",
+   "orig_text": "Vi gör en rehabiliteringsplan tillsammans. Jag förlänger sjukskrivningen på heltid i två veckor till, sedan prövar vi tjugofem procents arbete med anpassade uppgifter.",
+   "answer_start": 192.78,
+   "answer_lang": "en",
+   "answer_text": "We will make a rehabilitation plan together. I will extend the full-time sick leave for two more weeks, then we will try twenty-five percent work with adapted tasks.",
+   "end": 203.82
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 205.32,
+   "orig_lang": "en",
+   "orig_text": "What does twenty-five percent mean in practice? I am afraid of falling back.",
+   "answer_start": 217.33,
+   "answer_lang": "sv",
+   "answer_text": "Vad innebär tjugofem procent i praktiken? Jag är rädd att falla tillbaka.",
+   "end": 224.32
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 225.82,
+   "orig_lang": "sv",
+   "orig_text": "Två timmar om dagen, fyra dagar i veckan, utan ensamansvar för barngruppen och med pauser. Vi utvärderar efter två veckor och kan backa om det blir för mycket.",
+   "answer_start": 248.48,
+   "answer_lang": "en",
+   "answer_text": "Two hours a day, four days a week, without sole responsibility for the children's group and with breaks. We will evaluate after two weeks and can step back if it becomes too much.",
+   "end": 260.41
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 261.91,
+   "orig_lang": "en",
+   "orig_text": "Does the Swedish Social Insurance Agency need a certificate from you? They called me yesterday.",
+   "answer_start": 274.76,
+   "answer_lang": "sv",
+   "answer_text": "Behöver Försäkringskassan något intyg från er? De ringde mig i går.",
+   "end": 281.99
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 283.49,
+   "orig_lang": "sv",
+   "orig_text": "Ja, jag skickar läkarintyget digitalt i dag med diagnos, funktionsnedsättning och plan för återgång. Du behöver också ansöka om sjukpenning hos Försäkringskassan om du inte gjort det.",
+   "answer_start": 309.0,
+   "answer_lang": "en",
+   "answer_text": "Yes, I will send the medical certificate digitally today with diagnosis, functional impairment and a plan for returning. You also need to apply for sickness benefit from the Social Insurance Agency if you have not done so.",
+   "end": 323.72
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 325.22,
+   "orig_lang": "en",
+   "orig_text": "Should I have therapy as well? They said the waiting time for a psychologist was long.",
+   "answer_start": 337.18,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag gå i terapi också? Väntetiden till psykolog var lång, sa de.",
+   "end": 344.56
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 346.06,
+   "orig_lang": "sv",
+   "orig_text": "Vi har en samtalsbehandlare här på vårdcentralen med tid om tre veckor, den fjortonde februari. Fokus blir sömn, gränssättning och gradvis aktivering, till exempel dagliga promenader på tjugo minuter.",
+   "answer_start": 374.02,
+   "answer_lang": "en",
+   "answer_text": "We have a talking therapist here at the health centre with an appointment in three weeks, on the fourteenth of February. The focus will be sleep, setting boundaries and gradual activation, for example daily walks of twenty minutes.",
+   "end": 388.94
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 390.44,
+   "orig_lang": "en",
+   "orig_text": "What do I do if I panic or cannot sleep several nights in a row?",
+   "answer_start": 399.6,
+   "answer_lang": "sv",
+   "answer_text": "Vad gör jag om jag får panik eller inte kan sova flera nätter i rad?",
+   "end": 404.66
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 406.16,
+   "orig_lang": "sv",
+   "orig_text": "Ring oss eller 1177 för råd. Vid tankar på att skada dig själv ska du söka akut eller ringa 112. Har du sådana tankar nu?",
+   "answer_start": 429.4,
+   "answer_lang": "en",
+   "answer_text": "Call us or one one seven seven for advice. With thoughts of harming yourself you should seek emergency care or call one one two. Do you have such thoughts now?",
+   "end": 440.92
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 442.42,
+   "orig_lang": "en",
+   "orig_text": "No, no such thoughts. I just want to get well and be able to work again.",
+   "answer_start": 453.82,
+   "answer_lang": "sv",
+   "answer_text": "Nej, inga sådana tankar. Jag vill bara bli frisk och kunna jobba igen.",
+   "end": 460.57
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 462.07,
+   "orig_lang": "sv",
+   "orig_text": "Det är en bra utgångspunkt. Vi ses igen om två veckor för att skriva nästa intyg och stämma av med arbetsgivaren, med ditt samtycke.",
+   "answer_start": 481.27,
+   "answer_lang": "en",
+   "answer_text": "That is a good starting point. We will meet again in two weeks to write the next certificate and check in with your employer, with your consent.",
+   "end": 490.46
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 491.96,
+   "orig_lang": "en",
+   "orig_text": "Thank you. It feels good that there is a plan with small steps.",
+   "answer_start": 502.15,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Det känns skönt att det finns en plan med små steg.",
+   "end": 507.8
+  }
+ ],
+ "duration": 510.12
+}

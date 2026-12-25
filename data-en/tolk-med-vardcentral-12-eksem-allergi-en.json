@@ -1,0 +1,316 @@
+{
+ "title": "社区门诊：湿疹与过敏 (Vårdcentral – eksem och allergi)",
+ "lang": "en",
+ "priority": 12,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, välkommen. Berätta om dina hudbesvär, var sitter de och hur känns det?",
+   "en": "Hello, welcome. Tell me about your skin trouble — where is it and how does it feel?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har kliande, torra och röda utslag i armvecken och bakom knäna. På vintern blir det värre och jag kliar mig så att jag vaknar på natten.",
+   "en": "I have itchy, dry and red rashes in the bends of my elbows and behind my knees. In winter it gets worse and I scratch so much that I wake up at night."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du haft eksem som barn, astma eller hösnuva? Och har du bytt tvättmedel eller hudprodukter nyligen?",
+   "en": "Did you have eczema as a child, asthma or hay fever? And have you changed laundry detergent or skin products recently?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag hade böjveckseksem som barn och får hösnuva på våren. Tvättmedlet bytte jag för en månad sedan, men besvären fanns innan dess.",
+   "en": "I had flexural eczema as a child and I get hay fever in spring. I changed laundry detergent a month ago, but the symptoms were there before that."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag tittar på huden nu. Den är torr, förtjockad av kliande och lite fjällande, men jag ser inga gula skorpor eller var som vid infektion.",
+   "en": "I will look at your skin now. It is dry, thickened from scratching and a little scaly, but I see no yellow crusts or pus as with infection."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är det allergi? Ska jag göra allergitest och sluta med mjölk och ägg?",
+   "en": "Is it an allergy? Should I have allergy tests and stop milk and eggs?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det här är atopiskt eksem, där huden är extra känslig och torr. Allergitest görs bara vid tydlig misstanke, och att utesluta mat utan anledning rekommenderas inte.",
+   "en": "This is atopic eczema, where the skin is extra sensitive and dry. Allergy tests are only done when there is a clear suspicion, and excluding foods without reason is not recommended."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad ska jag smörja med? Vanlig hudkräm hjälper knappt.",
+   "en": "What should I apply? Ordinary skin cream hardly helps."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Grunden är mjukgörande kräm utan parfym, minst två gånger om dagen och direkt efter dusch. Smörj rikligt, det går åt mer än man tror.",
+   "en": "The foundation is a fragrance-free emollient cream, at least twice a day and straight after showering. Apply generously — it takes more than you think."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag kortisonkräm också? Jag har hört att den tunnar ut huden.",
+   "en": "Do I need steroid cream as well? I have heard it thins the skin."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid uppblossning använder du mometason 0,1 procent, en gång dagligen i två veckor på de röda områdena. Rätt använt under begränsad tid är risken för hudförtunning liten.",
+   "en": "During a flare-up you use mometasone, zero point one percent, once daily for two weeks on the red areas. Used correctly for a limited time, the risk of skin thinning is small."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur mycket kräm är lagom?",
+   "en": "How much cream is right?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "En fingertoppsenhet, alltså kräm längs pekfingrets yttersta led, räcker till en yta stor som två handflator. När huden lugnat sig kan du smörja kortison två kvällar i veckan som underhåll.",
+   "en": "One fingertip unit, that is, cream along the outermost joint of your index finger, is enough for an area the size of two palms. When the skin has calmed down, you can apply the steroid two evenings a week as maintenance."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det tabletter mot klådan?",
+   "en": "Are there tablets for the itching?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Cetirizin 10 milligram dagligen kan hjälpa mot hösnuvan och lite mot klådan, men det ersätter inte smörjningen. Undvik ull direkt mot huden och starkt parfymerade produkter.",
+   "en": "Cetirizine, ten milligrams daily, can help with hay fever and a little with the itching, but it does not replace applying cream. Avoid wool directly against the skin and strongly perfumed products."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag höra av mig igen?",
+   "en": "When should I get in touch again?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om huden blir kraftigt röd, varm och öm med gula skorpor eller feber kan det vara bakterieinfektion, då ska du söka vård samma dag. Annars uppföljning om sex veckor.",
+   "en": "If the skin becomes very red, warm and tender with yellow crusts or fever, it may be a bacterial infection, and then you should seek care the same day. Otherwise, follow-up in six weeks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Jag börjar med mjukgörande kräm morgon och kväll direkt.",
+   "en": "Thank you. I will start with emollient cream morning and evening straight away."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, välkommen. Berätta om dina hudbesvär, var sitter de och hur känns det?",
+   "answer_start": 13.9,
+   "answer_lang": "en",
+   "answer_text": "Hello, welcome. Tell me about your skin trouble — where is it and how does it feel?",
+   "end": 20.38
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 21.88,
+   "orig_lang": "en",
+   "orig_text": "I have itchy, dry and red rashes in the bends of my elbows and behind my knees. In winter it gets worse and I scratch so much that I wake up at night.",
+   "answer_start": 41.75,
+   "answer_lang": "sv",
+   "answer_text": "Jag har kliande, torra och röda utslag i armvecken och bakom knäna. På vintern blir det värre och jag kliar mig så att jag vaknar på natten.",
+   "end": 52.6
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 54.1,
+   "orig_lang": "sv",
+   "orig_text": "Har du haft eksem som barn, astma eller hösnuva? Och har du bytt tvättmedel eller hudprodukter nyligen?",
+   "answer_start": 71.15,
+   "answer_lang": "en",
+   "answer_text": "Did you have eczema as a child, asthma or hay fever? And have you changed laundry detergent or skin products recently?",
+   "end": 79.94
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 81.44,
+   "orig_lang": "en",
+   "orig_text": "I had flexural eczema as a child and I get hay fever in spring. I changed laundry detergent a month ago, but the symptoms were there before that.",
+   "answer_start": 100.19,
+   "answer_lang": "sv",
+   "answer_text": "Jag hade böjveckseksem som barn och får hösnuva på våren. Tvättmedlet bytte jag för en månad sedan, men besvären fanns innan dess.",
+   "end": 110.92
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 112.42,
+   "orig_lang": "sv",
+   "orig_text": "Jag tittar på huden nu. Den är torr, förtjockad av kliande och lite fjällande, men jag ser inga gula skorpor eller var som vid infektion.",
+   "answer_start": 132.65,
+   "answer_lang": "en",
+   "answer_text": "I will look at your skin now. It is dry, thickened from scratching and a little scaly, but I see no yellow crusts or pus as with infection.",
+   "end": 142.64
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 144.14,
+   "orig_lang": "en",
+   "orig_text": "Is it an allergy? Should I have allergy tests and stop milk and eggs?",
+   "answer_start": 154.84,
+   "answer_lang": "sv",
+   "answer_text": "Är det allergi? Ska jag göra allergitest och sluta med mjölk och ägg?",
+   "end": 161.73
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 163.23,
+   "orig_lang": "sv",
+   "orig_text": "Det här är atopiskt eksem, där huden är extra känslig och torr. Allergitest görs bara vid tydlig misstanke, och att utesluta mat utan anledning rekommenderas inte.",
+   "answer_start": 186.97,
+   "answer_lang": "en",
+   "answer_text": "This is atopic eczema, where the skin is extra sensitive and dry. Allergy tests are only done when there is a clear suspicion, and excluding foods without reason is not recommended.",
+   "end": 199.55
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 201.05,
+   "orig_lang": "en",
+   "orig_text": "What should I apply? Ordinary skin cream hardly helps.",
+   "answer_start": 211.0,
+   "answer_lang": "sv",
+   "answer_text": "Vad ska jag smörja med? Vanlig hudkräm hjälper knappt.",
+   "end": 217.12
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 218.62,
+   "orig_lang": "sv",
+   "orig_text": "Grunden är mjukgörande kräm utan parfym, minst två gånger om dagen och direkt efter dusch. Smörj rikligt, det går åt mer än man tror.",
+   "answer_start": 239.51,
+   "answer_lang": "en",
+   "answer_text": "The foundation is a fragrance-free emollient cream, at least twice a day and straight after showering. Apply generously — it takes more than you think.",
+   "end": 250.0
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 251.5,
+   "orig_lang": "en",
+   "orig_text": "Do I need steroid cream as well? I have heard it thins the skin.",
+   "answer_start": 262.15,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag kortisonkräm också? Jag har hört att den tunnar ut huden.",
+   "end": 268.81
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 270.31,
+   "orig_lang": "sv",
+   "orig_text": "Vid uppblossning använder du mometason 0,1 procent, en gång dagligen i två veckor på de röda områdena. Rätt använt under begränsad tid är risken för hudförtunning liten.",
+   "answer_start": 295.46,
+   "answer_lang": "en",
+   "answer_text": "During a flare-up you use mometasone, zero point one percent, once daily for two weeks on the red areas. Used correctly for a limited time, the risk of skin thinning is small.",
+   "end": 307.94
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 309.44,
+   "orig_lang": "en",
+   "orig_text": "How much cream is right?",
+   "answer_start": 315.27,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket kräm är lagom?",
+   "end": 318.57
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 320.07,
+   "orig_lang": "sv",
+   "orig_text": "En fingertoppsenhet, alltså kräm längs pekfingrets yttersta led, räcker till en yta stor som två handflator. När huden lugnat sig kan du smörja kortison två kvällar i veckan som underhåll.",
+   "answer_start": 345.95,
+   "answer_lang": "en",
+   "answer_text": "One fingertip unit, that is, cream along the outermost joint of your index finger, is enough for an area the size of two palms. When the skin has calmed down, you can apply the steroid two evenings a week as maintenance.",
+   "end": 360.88
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 362.38,
+   "orig_lang": "en",
+   "orig_text": "Are there tablets for the itching?",
+   "answer_start": 368.14,
+   "answer_lang": "sv",
+   "answer_text": "Finns det tabletter mot klådan?",
+   "end": 371.56
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 373.06,
+   "orig_lang": "sv",
+   "orig_text": "Cetirizin 10 milligram dagligen kan hjälpa mot hösnuvan och lite mot klådan, men det ersätter inte smörjningen. Undvik ull direkt mot huden och starkt parfymerade produkter.",
+   "answer_start": 397.49,
+   "answer_lang": "en",
+   "answer_text": "Cetirizine, ten milligrams daily, can help with hay fever and a little with the itching, but it does not replace applying cream. Avoid wool directly against the skin and strongly perfumed products.",
+   "end": 410.78
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 412.28,
+   "orig_lang": "en",
+   "orig_text": "When should I get in touch again?",
+   "answer_start": 418.18,
+   "answer_lang": "sv",
+   "answer_text": "När ska jag höra av mig igen?",
+   "end": 421.47
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 422.97,
+   "orig_lang": "sv",
+   "orig_text": "Om huden blir kraftigt röd, varm och öm med gula skorpor eller feber kan det vara bakterieinfektion, då ska du söka vård samma dag. Annars uppföljning om sex veckor.",
+   "answer_start": 446.43,
+   "answer_lang": "en",
+   "answer_text": "If the skin becomes very red, warm and tender with yellow crusts or fever, it may be a bacterial infection, and then you should seek care the same day. Otherwise, follow-up in six weeks.",
+   "end": 459.61
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 461.11,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I will start with emollient cream morning and evening straight away.",
+   "answer_start": 472.42,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag börjar med mjukgörande kräm morgon och kväll direkt.",
+   "end": 478.64
+  }
+ ],
+ "duration": 480.95
+}

@@ -1,0 +1,316 @@
+{
+ "title": "社区门诊：颈肩痛 (Vårdcentral – nack- och axelsmärta)",
+ "lang": "en",
+ "priority": 15,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, välkommen. Berätta om smärtan i nacken och axeln, hur länge har du haft den?",
+   "en": "Hello, welcome. Tell me about the pain in your neck and shoulder — how long have you had it?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "I ungefär sex veckor har det värkt i nacken och höger axel. Jag jobbar vid dator hela dagarna och får huvudvärk på eftermiddagarna.",
+   "en": "For about six weeks my neck and right shoulder have ached. I work at a computer all day and get headaches in the afternoons."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Strålar smärtan ut i armen eller handen? Har du domningar, svaghet eller tappat saker?",
+   "en": "Does the pain radiate out into your arm or hand? Do you have numbness, weakness, or have you dropped things?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det strålar ner till överarmen ibland, men händerna känns normala och jag tappar ingenting.",
+   "en": "It radiates down to my upper arm sometimes, but my hands feel normal and I do not drop anything."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du varit med om någon olycka eller pisksnärtskada? Feber, viktnedgång eller svårigheter att gå?",
+   "en": "Have you been in an accident or had a whiplash injury? Fever, weight loss or difficulty walking?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Nej, ingenting sådant. Det började smygande under en period med mycket övertid.",
+   "en": "No, nothing like that. It started gradually during a period with a lot of overtime."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag undersöker rörligheten i nacken och axeln, känner på musklerna och testar kraft, reflexer och känsel i armarna. Kappmuskeln är spänd och öm, men nervundersökningen är normal.",
+   "en": "I will examine the mobility in your neck and shoulder, feel the muscles and test strength, reflexes and sensation in your arms. The trapezius muscle is tense and tender, but the nerve examination is normal."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är det något fel på kotorna eller en disk? Behöver jag röntgas?",
+   "en": "Is there something wrong with the vertebrae or a disc? Do I need an X-ray?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det här är muskulär nack- och axelsmärta, ofta kallad spänningsnacke. Röntgen behövs inte utan varningstecken, eftersom fynd på bilder ofta finns även hos besvärsfria.",
+   "en": "This is muscular neck and shoulder pain, often called tension neck. X-rays are not needed without warning signs, because findings on images are often present in people without symptoms too."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad kan jag göra? Jag kan inte sluta jobba vid datorn.",
+   "en": "What can I do? I cannot stop working at a computer."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Se över arbetsplatsen: skärmen i ögonhöjd, stöd för underarmarna och fötterna i golvet. Ta mikropauser varje halvtimme och rör på nacken försiktigt åt alla håll.",
+   "en": "Review your workstation: the screen at eye height, support for your forearms and your feet on the floor. Take micro-breaks every half hour and move your neck gently in all directions."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hjälper värme eller massage?",
+   "en": "Does heat or massage help?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Värme kan lindra tillfälligt. Viktigast är regelbunden träning för nacke och skuldror, så jag remitterar dig till fysioterapeut för ett program.",
+   "en": "Heat can relieve temporarily. Most important is regular exercise for the neck and shoulder blades, so I will refer you to a physiotherapist for a programme."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka mediciner rekommenderar du mot värken?",
+   "en": "Which medicines do you recommend for the pain?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Paracetamol vid behov, och naproxen 250 milligram två gånger om dagen i högst en vecka med mat om värken är svår. Undvik nackkrage, den gör musklerna svagare.",
+   "en": "Paracetamol when needed, and naproxen, two hundred fifty milligrams twice a day for at most a week with food if the pain is severe. Avoid a neck collar — it makes the muscles weaker."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag vara sjukskriven?",
+   "en": "Should I be signed off sick?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Oftast är det bättre att jobba med anpassade uppgifter och pauser. Prata med din chef om ergonomisk genomgång via företagshälsovården. Om du får tilltagande svaghet eller domning i armen, problem med gången eller blåsan, eller om smärtan inte förbättrats på fyra till sex veckor, hör du av dig.",
+   "en": "Usually it is better to work with adapted tasks and breaks. Talk to your manager about an ergonomic review through occupational health. If you develop increasing weakness or numbness in the arm, problems with walking or your bladder, or if the pain has not improved in four to six weeks, get in touch."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Jag bokar fysioterapeut och justerar skrivbordet redan i morgon.",
+   "en": "Thank you. I will book a physiotherapist and adjust my desk tomorrow."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, välkommen. Berätta om smärtan i nacken och axeln, hur länge har du haft den?",
+   "answer_start": 14.79,
+   "answer_lang": "en",
+   "answer_text": "Hello, welcome. Tell me about the pain in your neck and shoulder — how long have you had it?",
+   "end": 21.53
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 23.03,
+   "orig_lang": "en",
+   "orig_text": "For about six weeks my neck and right shoulder have ached. I work at a computer all day and get headaches in the afternoons.",
+   "answer_start": 38.92,
+   "answer_lang": "sv",
+   "answer_text": "I ungefär sex veckor har det värkt i nacken och höger axel. Jag jobbar vid dator hela dagarna och får huvudvärk på eftermiddagarna.",
+   "end": 49.04
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 50.54,
+   "orig_lang": "sv",
+   "orig_text": "Strålar smärtan ut i armen eller handen? Har du domningar, svaghet eller tappat saker?",
+   "answer_start": 66.37,
+   "answer_lang": "en",
+   "answer_text": "Does the pain radiate out into your arm or hand? Do you have numbness, weakness, or have you dropped things?",
+   "end": 74.14
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 75.64,
+   "orig_lang": "en",
+   "orig_text": "It radiates down to my upper arm sometimes, but my hands feel normal and I do not drop anything.",
+   "answer_start": 88.31,
+   "answer_lang": "sv",
+   "answer_text": "Det strålar ner till överarmen ibland, men händerna känns normala och jag tappar ingenting.",
+   "end": 95.25
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 96.75,
+   "orig_lang": "sv",
+   "orig_text": "Har du varit med om någon olycka eller pisksnärtskada? Feber, viktnedgång eller svårigheter att gå?",
+   "answer_start": 113.42,
+   "answer_lang": "en",
+   "answer_text": "Have you been in an accident or had a whiplash injury? Fever, weight loss or difficulty walking?",
+   "end": 120.65
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 122.15,
+   "orig_lang": "en",
+   "orig_text": "No, nothing like that. It started gradually during a period with a lot of overtime.",
+   "answer_start": 134.96,
+   "answer_lang": "sv",
+   "answer_text": "Nej, ingenting sådant. Det började smygande under en period med mycket övertid.",
+   "end": 143.08
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 144.58,
+   "orig_lang": "sv",
+   "orig_text": "Jag undersöker rörligheten i nacken och axeln, känner på musklerna och testar kraft, reflexer och känsel i armarna. Kappmuskeln är spänd och öm, men nervundersökningen är normal.",
+   "answer_start": 170.93,
+   "answer_lang": "en",
+   "answer_text": "I will examine the mobility in your neck and shoulder, feel the muscles and test strength, reflexes and sensation in your arms. The trapezius muscle is tense and tender, but the nerve examination is normal.",
+   "end": 185.31
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 186.81,
+   "orig_lang": "en",
+   "orig_text": "Is there something wrong with the vertebrae or a disc? Do I need an X-ray?",
+   "answer_start": 198.17,
+   "answer_lang": "sv",
+   "answer_text": "Är det något fel på kotorna eller en disk? Behöver jag röntgas?",
+   "end": 204.61
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 206.11,
+   "orig_lang": "sv",
+   "orig_text": "Det här är muskulär nack- och axelsmärta, ofta kallad spänningsnacke. Röntgen behövs inte utan varningstecken, eftersom fynd på bilder ofta finns även hos besvärsfria.",
+   "answer_start": 229.94,
+   "answer_lang": "en",
+   "answer_text": "This is muscular neck and shoulder pain, often called tension neck. X-rays are not needed without warning signs, because findings on images are often present in people without symptoms too.",
+   "end": 242.56
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 244.06,
+   "orig_lang": "en",
+   "orig_text": "What can I do? I cannot stop working at a computer.",
+   "answer_start": 253.64,
+   "answer_lang": "sv",
+   "answer_text": "Vad kan jag göra? Jag kan inte sluta jobba vid datorn.",
+   "end": 259.21
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 260.71,
+   "orig_lang": "sv",
+   "orig_text": "Se över arbetsplatsen: skärmen i ögonhöjd, stöd för underarmarna och fötterna i golvet. Ta mikropauser varje halvtimme och rör på nacken försiktigt åt alla håll.",
+   "answer_start": 284.92,
+   "answer_lang": "en",
+   "answer_text": "Review your workstation: the screen at eye height, support for your forearms and your feet on the floor. Take micro-breaks every half hour and move your neck gently in all directions.",
+   "end": 296.92
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 298.42,
+   "orig_lang": "en",
+   "orig_text": "Does heat or massage help?",
+   "answer_start": 304.18,
+   "answer_lang": "sv",
+   "answer_text": "Hjälper värme eller massage?",
+   "end": 307.56
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 309.06,
+   "orig_lang": "sv",
+   "orig_text": "Värme kan lindra tillfälligt. Viktigast är regelbunden träning för nacke och skuldror, så jag remitterar dig till fysioterapeut för ett program.",
+   "answer_start": 329.54,
+   "answer_lang": "en",
+   "answer_text": "Heat can relieve temporarily. Most important is regular exercise for the neck and shoulder blades, so I will refer you to a physiotherapist for a programme.",
+   "end": 340.03
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 341.53,
+   "orig_lang": "en",
+   "orig_text": "Which medicines do you recommend for the pain?",
+   "answer_start": 348.3,
+   "answer_lang": "sv",
+   "answer_text": "Vilka mediciner rekommenderar du mot värken?",
+   "end": 352.63
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 354.13,
+   "orig_lang": "sv",
+   "orig_text": "Paracetamol vid behov, och naproxen 250 milligram två gånger om dagen i högst en vecka med mat om värken är svår. Undvik nackkrage, den gör musklerna svagare.",
+   "answer_start": 378.51,
+   "answer_lang": "en",
+   "answer_text": "Paracetamol when needed, and naproxen, two hundred fifty milligrams twice a day for at most a week with food if the pain is severe. Avoid a neck collar — it makes the muscles weaker.",
+   "end": 391.23
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 392.73,
+   "orig_lang": "en",
+   "orig_text": "Should I be signed off sick?",
+   "answer_start": 398.49,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag vara sjukskriven?",
+   "end": 401.4
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 402.9,
+   "orig_lang": "sv",
+   "orig_text": "Oftast är det bättre att jobba med anpassade uppgifter och pauser. Prata med din chef om ergonomisk genomgång via företagshälsovården. Om du får tilltagande svaghet eller domning i armen, problem med gången eller blåsan, eller om smärtan inte förbättrats på fyra till sex veckor, hör du av dig.",
+   "answer_start": 439.41,
+   "answer_lang": "en",
+   "answer_text": "Usually it is better to work with adapted tasks and breaks. Talk to your manager about an ergonomic review through occupational health. If you develop increasing weakness or numbness in the arm, problems with walking or your bladder, or if the pain has not improved in four to six weeks, get in touch.",
+   "end": 459.25
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 460.75,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I will book a physiotherapist and adjust my desk tomorrow.",
+   "answer_start": 471.5,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag bokar fysioterapeut och justerar skrivbordet redan i morgon.",
+   "end": 478.29
+  }
+ ],
+ "duration": 480.6
+}

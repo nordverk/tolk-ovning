@@ -1,0 +1,299 @@
+{
+ "title": "社区门诊：头晕与耳石症 (Vårdcentral – yrsel och kristallsjuka)",
+ "lang": "en",
+ "priority": 18,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du ringde i morse om yrsel. Beskriv hur det känns när det kommer.",
+   "en": "Hello, you called this morning about dizziness. Describe how it feels when it comes."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När jag vänder mig i sängen eller tittar uppåt snurrar hela rummet i ungefär trettio sekunder. Jag blir illamående men har inte kräkts.",
+   "en": "When I turn over in bed or look upwards, the whole room spins for about thirty seconds. I feel sick but have not vomited."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "När började det, och har du haft öronsus, hörselnedsättning, dubbelseende eller svaghet i armar och ben?",
+   "en": "When did it start, and have you had ringing in your ears, hearing loss, double vision or weakness in your arms and legs?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det började för fem dagar sedan efter att jag hade legat förkyld. Hörseln är normal, och jag kan gå, men jag är rädd för att ramla.",
+   "en": "It started five days ago after I had been in bed with a cold. My hearing is normal, and I can walk, but I am afraid of falling."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du slagit i huvudet nyligen? Vilka mediciner tar du, och hur är blodtrycket vanligtvis?",
+   "en": "Have you hit your head recently? Which medicines do you take, and what is your blood pressure usually?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Nej, ingen skada. Jag tar blodtrycksmedicin på morgonen. Hemma brukar det ligga runt hundratrettio över åttio.",
+   "en": "No, no injury. I take blood pressure medicine in the morning. At home it is usually around one hundred thirty over eighty."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag mäter blodtrycket liggande och stående och undersöker öronen. Sedan gör vi ett lägestest, Dix-Hallpike, för att se om ögonen rör sig på ett typiskt sätt.",
+   "en": "I will measure your blood pressure lying down and standing up and examine your ears. Then we will do a positional test, Dix-Hallpike, to see if your eyes move in a typical way."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kommer testet att göra mig yr igen? Jag är lite nervös.",
+   "en": "Will the test make me dizzy again? I am a little nervous."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det kan utlösa yrseln kort, men det hjälper oss att ställa diagnos. Jag håller i dig hela tiden och vi stannar om det blir för obehagligt.",
+   "en": "It may trigger the dizziness briefly, but it helps us make a diagnosis. I will hold you the whole time and we will stop if it becomes too unpleasant."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Okej. Nu snurrar det verkligen, precis som hemma i sängen.",
+   "en": "Okay. Now it is really spinning, just like at home in bed."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Testet är positivt för kristallsjuka, godartad lägesyrsel från höger öra. Små kristaller har hamnat fel i båggångarna.",
+   "en": "The test is positive for benign positional vertigo from the right ear. Small crystals have ended up in the wrong place in the semicircular canals."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är det farligt? Behöver jag röntga hjärnan eller ta medicin?",
+   "en": "Is it dangerous? Do I need a brain scan or medicine?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är ofarligt och brukar gå över. Vi gör en Epley-manöver nu för att flytta tillbaka kristallerna. Medicin mot yrsel hjälper sällan och kan göra dig trött.",
+   "en": "It is harmless and usually goes away. We will do an Epley manoeuvre now to move the crystals back. Medicine for dizziness rarely helps and can make you tired."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur ska jag sova i natt, och får jag köra bil till jobbet i morgon?",
+   "en": "How should I sleep tonight, and can I drive to work tomorrow?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Sov med huvudet lite högt den första natten och undvik snabba huvudrörelser i ett par dagar. Kör inte bil så länge du får yrselanfall; sjukskrivning i tre dagar kan behövas.",
+   "en": "Sleep with your head a little raised the first night and avoid quick head movements for a couple of days. Do not drive as long as you get dizzy spells; a sick note for three days may be needed."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om det kommer tillbaka, kan jag göra manövern själv hemma?",
+   "en": "If it comes back, can I do the manoeuvre myself at home?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, jag visar dig övningen och ger en skriftlig instruktion. Men sök akut vid plötslig kraftig yrsel med tal- eller synstörning, svaghet eller om du inte kan gå rakt.",
+   "en": "Yes, I will show you the exercise and give written instructions. But seek emergency care for sudden severe dizziness with speech or vision disturbance, weakness, or if you cannot walk straight."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du ringde i morse om yrsel. Beskriv hur det känns när det kommer.",
+   "answer_start": 12.64,
+   "answer_lang": "en",
+   "answer_text": "Hello, you called this morning about dizziness. Describe how it feels when it comes.",
+   "end": 19.26
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 20.76,
+   "orig_lang": "en",
+   "orig_text": "When I turn over in bed or look upwards, the whole room spins for about thirty seconds. I feel sick but have not vomited.",
+   "answer_start": 38.11,
+   "answer_lang": "sv",
+   "answer_text": "När jag vänder mig i sängen eller tittar uppåt snurrar hela rummet i ungefär trettio sekunder. Jag blir illamående men har inte kräkts.",
+   "end": 48.41
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 49.91,
+   "orig_lang": "sv",
+   "orig_text": "När började det, och har du haft öronsus, hörselnedsättning, dubbelseende eller svaghet i armar och ben?",
+   "answer_start": 65.74,
+   "answer_lang": "en",
+   "answer_text": "When did it start, and have you had ringing in your ears, hearing loss, double vision or weakness in your arms and legs?",
+   "end": 73.47
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 74.97,
+   "orig_lang": "en",
+   "orig_text": "It started five days ago after I had been in bed with a cold. My hearing is normal, and I can walk, but I am afraid of falling.",
+   "answer_start": 93.02,
+   "answer_lang": "sv",
+   "answer_text": "Det började för fem dagar sedan efter att jag hade legat förkyld. Hörseln är normal, och jag kan gå, men jag är rädd för att ramla.",
+   "end": 103.2
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 104.7,
+   "orig_lang": "sv",
+   "orig_text": "Har du slagit i huvudet nyligen? Vilka mediciner tar du, och hur är blodtrycket vanligtvis?",
+   "answer_start": 121.05,
+   "answer_lang": "en",
+   "answer_text": "Have you hit your head recently? Which medicines do you take, and what is your blood pressure usually?",
+   "end": 128.03
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 129.53,
+   "orig_lang": "en",
+   "orig_text": "No, no injury. I take blood pressure medicine in the morning. At home it is usually around one hundred thirty over eighty.",
+   "answer_start": 147.44,
+   "answer_lang": "sv",
+   "answer_text": "Nej, ingen skada. Jag tar blodtrycksmedicin på morgonen. Hemma brukar det ligga runt hundratrettio över åttio.",
+   "end": 158.31
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 159.81,
+   "orig_lang": "sv",
+   "orig_text": "Jag mäter blodtrycket liggande och stående och undersöker öronen. Sedan gör vi ett lägestest, Dix-Hallpike, för att se om ögonen rör sig på ett typiskt sätt.",
+   "answer_start": 182.72,
+   "answer_lang": "en",
+   "answer_text": "I will measure your blood pressure lying down and standing up and examine your ears. Then we will do a positional test, Dix-Hallpike, to see if your eyes move in a typical way.",
+   "end": 194.05
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 195.55,
+   "orig_lang": "en",
+   "orig_text": "Will the test make me dizzy again? I am a little nervous.",
+   "answer_start": 205.22,
+   "answer_lang": "sv",
+   "answer_text": "Kommer testet att göra mig yr igen? Jag är lite nervös.",
+   "end": 211.03
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 212.53,
+   "orig_lang": "sv",
+   "orig_text": "Det kan utlösa yrseln kort, men det hjälper oss att ställa diagnos. Jag håller i dig hela tiden och vi stannar om det blir för obehagligt.",
+   "answer_start": 232.48,
+   "answer_lang": "en",
+   "answer_text": "It may trigger the dizziness briefly, but it helps us make a diagnosis. I will hold you the whole time and we will stop if it becomes too unpleasant.",
+   "end": 242.39
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 243.89,
+   "orig_lang": "en",
+   "orig_text": "Okay. Now it is really spinning, just like at home in bed.",
+   "answer_start": 254.12,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Nu snurrar det verkligen, precis som hemma i sängen.",
+   "end": 260.53
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 262.03,
+   "orig_lang": "sv",
+   "orig_text": "Testet är positivt för kristallsjuka, godartad lägesyrsel från höger öra. Små kristaller har hamnat fel i båggångarna.",
+   "answer_start": 281.37,
+   "answer_lang": "en",
+   "answer_text": "The test is positive for benign positional vertigo from the right ear. Small crystals have ended up in the wrong place in the semicircular canals.",
+   "end": 291.31
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 292.81,
+   "orig_lang": "en",
+   "orig_text": "Is it dangerous? Do I need a brain scan or medicine?",
+   "answer_start": 302.62,
+   "answer_lang": "sv",
+   "answer_text": "Är det farligt? Behöver jag röntga hjärnan eller ta medicin?",
+   "end": 308.6
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 310.1,
+   "orig_lang": "sv",
+   "orig_text": "Det är ofarligt och brukar gå över. Vi gör en Epley-manöver nu för att flytta tillbaka kristallerna. Medicin mot yrsel hjälper sällan och kan göra dig trött.",
+   "answer_start": 334.4,
+   "answer_lang": "en",
+   "answer_text": "It is harmless and usually goes away. We will do an Epley manoeuvre now to move the crystals back. Medicine for dizziness rarely helps and can make you tired.",
+   "end": 345.73
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 347.23,
+   "orig_lang": "en",
+   "orig_text": "How should I sleep tonight, and can I drive to work tomorrow?",
+   "answer_start": 355.73,
+   "answer_lang": "sv",
+   "answer_text": "Hur ska jag sova i natt, och får jag köra bil till jobbet i morgon?",
+   "end": 360.73
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 362.23,
+   "orig_lang": "sv",
+   "orig_text": "Sov med huvudet lite högt den första natten och undvik snabba huvudrörelser i ett par dagar. Kör inte bil så länge du får yrselanfall; sjukskrivning i tre dagar kan behövas.",
+   "answer_start": 386.06,
+   "answer_lang": "en",
+   "answer_text": "Sleep with your head a little raised the first night and avoid quick head movements for a couple of days. Do not drive as long as you get dizzy spells; a sick note for three days may be needed.",
+   "end": 398.32
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 399.82,
+   "orig_lang": "en",
+   "orig_text": "If it comes back, can I do the manoeuvre myself at home?",
+   "answer_start": 408.09,
+   "answer_lang": "sv",
+   "answer_text": "Om det kommer tillbaka, kan jag göra manövern själv hemma?",
+   "end": 412.8
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 414.3,
+   "orig_lang": "sv",
+   "orig_text": "Ja, jag visar dig övningen och ger en skriftlig instruktion. Men sök akut vid plötslig kraftig yrsel med tal- eller synstörning, svaghet eller om du inte kan gå rakt.",
+   "answer_start": 438.18,
+   "answer_lang": "en",
+   "answer_text": "Yes, I will show you the exercise and give written instructions. But seek emergency care for sudden severe dizziness with speech or vision disturbance, weakness, or if you cannot walk straight.",
+   "end": 451.09
+  }
+ ],
+ "duration": 453.37
+}

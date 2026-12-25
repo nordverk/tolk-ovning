@@ -1,0 +1,299 @@
+{
+ "title": "社区门诊：甲状腺功能异常 (Vårdcentral – sköldkörtelrubbning)",
+ "lang": "en",
+ "priority": 19,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, dina provsvar har kommit. TSH är högt, åtta komma två, vilket tyder på underfunktion i sköldkörteln. Hur mår du?",
+   "en": "Hello, your test results have come. Your TSH is high, eight point two, which suggests an underactive thyroid. How are you feeling?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är trött hela tiden, fryser lätt och har gått upp fyra kilo på tre månader fast jag äter som vanligt. Håret faller också av mer.",
+   "en": "I am tired all the time, feel the cold easily and have gained four kilos in three months even though I eat as usual. My hair is also falling out more."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du förstoppning, torr hud, nedstämdhet eller långsam puls? Finns det sköldkörtelsjukdom i familjen?",
+   "en": "Do you have constipation, dry skin, low mood or a slow pulse? Is there thyroid disease in the family?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, magen är trög och huden torr. Min mamma har Hashimotos sjukdom och tar levotyroxin sedan många år.",
+   "en": "Yes, my bowels are sluggish and my skin is dry. My mother has Hashimoto's disease and has taken levothyroxine for many years."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Fritt T4 ligger lågt i normalområdet och antikropparna mot TPO är förhöjda. Det passar med Hashimoto. Har du hjärtbesvär eller tar du järntabletter?",
+   "en": "Free T4 is low in the normal range and the antibodies against TPO are raised. That fits with Hashimoto's. Do you have heart problems, or do you take iron tablets?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Nej, hjärtat är friskt vad jag vet. Jag tar järn ibland när jag har mens, och kalcium på kvällen.",
+   "en": "No, my heart is healthy as far as I know. I take iron sometimes when I have my period, and calcium in the evening."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då börjar vi med levotyroxin, femtio mikrogram varje morgon på fastande mage, minst trettio minuter före frukost. Järn och kalcium ska tas minst fyra timmar senare.",
+   "en": "Then we will start levothyroxine, fifty micrograms every morning on an empty stomach, at least thirty minutes before breakfast. Iron and calcium should be taken at least four hours later."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur snabbt märker jag effekt, och måste jag ta medicinen hela livet?",
+   "en": "How quickly will I notice an effect, and do I have to take the medicine for the rest of my life?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Effekten kommer gradvis under fyra till sex veckor. Vid Hashimoto blir behandlingen oftast livslång, men dosen kan behöva justeras.",
+   "en": "The effect comes gradually over four to six weeks. With Hashimoto's the treatment is usually lifelong, but the dose may need adjusting."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag ta nya prover? Jag planerar att bli gravid nästa år, spelar det någon roll?",
+   "en": "When should I have new tests? I am planning to become pregnant next year — does that matter?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi kontrollerar TSH om sex veckor, den tjugonde februari. Vid graviditet ökar behovet, så kontakta oss direkt vid positivt test, helst redan när ni planerar.",
+   "en": "We will check TSH in six weeks, on the twentieth of February. In pregnancy the need increases, so contact us straight away with a positive test, preferably already when you are planning."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag ta medicinen tillsammans med kaffe på morgonen? Jag har svårt att vänta.",
+   "en": "Can I take the medicine together with coffee in the morning? I find it hard to wait."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kaffe kan minska upptaget, så vänta gärna en timme. Det viktigaste är att du gör likadant varje dag, så kan vi tolka proverna rätt.",
+   "en": "Coffee can reduce absorption, so preferably wait an hour. The most important thing is that you do the same every day, so we can interpret the tests correctly."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer om jag glömmer en tablett en dag?",
+   "en": "What happens if I forget a tablet one day?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ta den när du kommer på det samma dag, men ta inte dubbel dos nästa dag. Skriv gärna upp om det händer ofta.",
+   "en": "Take it when you remember the same day, but do not take a double dose the next day. Write it down if it happens often."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det biverkningar jag ska vara uppmärksam på?",
+   "en": "Are there side effects I should watch out for?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid för hög dos kan du få hjärtklappning, darrningar, svettningar och sömnsvårigheter. Hör av dig då, så tar vi prover tidigare än planerat.",
+   "en": "If the dose is too high you can get palpitations, trembling, sweating and difficulty sleeping. Get in touch then, and we will take tests earlier than planned."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, dina provsvar har kommit. TSH är högt, åtta komma två, vilket tyder på underfunktion i sköldkörteln. Hur mår du?",
+   "answer_start": 22.18,
+   "answer_lang": "en",
+   "answer_text": "Hello, your test results have come. Your TSH is high, eight point two, which suggests an underactive thyroid. How are you feeling?",
+   "end": 33.18
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 34.68,
+   "orig_lang": "en",
+   "orig_text": "I am tired all the time, feel the cold easily and have gained four kilos in three months even though I eat as usual. My hair is also falling out more.",
+   "answer_start": 54.13,
+   "answer_lang": "sv",
+   "answer_text": "Jag är trött hela tiden, fryser lätt och har gått upp fyra kilo på tre månader fast jag äter som vanligt. Håret faller också av mer.",
+   "end": 64.39
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 65.89,
+   "orig_lang": "sv",
+   "orig_text": "Har du förstoppning, torr hud, nedstämdhet eller långsam puls? Finns det sköldkörtelsjukdom i familjen?",
+   "answer_start": 83.86,
+   "answer_lang": "en",
+   "answer_text": "Do you have constipation, dry skin, low mood or a slow pulse? Is there thyroid disease in the family?",
+   "end": 92.09
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 93.59,
+   "orig_lang": "en",
+   "orig_text": "Yes, my bowels are sluggish and my skin is dry. My mother has Hashimoto's disease and has taken levothyroxine for many years.",
+   "answer_start": 112.01,
+   "answer_lang": "sv",
+   "answer_text": "Ja, magen är trög och huden torr. Min mamma har Hashimotos sjukdom och tar levotyroxin sedan många år.",
+   "end": 121.95
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 123.45,
+   "orig_lang": "sv",
+   "orig_text": "Fritt T4 ligger lågt i normalområdet och antikropparna mot TPO är förhöjda. Det passar med Hashimoto. Har du hjärtbesvär eller tar du järntabletter?",
+   "answer_start": 148.27,
+   "answer_lang": "en",
+   "answer_text": "Free T4 is low in the normal range and the antibodies against TPO are raised. That fits with Hashimoto's. Do you have heart problems, or do you take iron tablets?",
+   "end": 160.84
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 162.34,
+   "orig_lang": "en",
+   "orig_text": "No, my heart is healthy as far as I know. I take iron sometimes when I have my period, and calcium in the evening.",
+   "answer_start": 178.66,
+   "answer_lang": "sv",
+   "answer_text": "Nej, hjärtat är friskt vad jag vet. Jag tar järn ibland när jag har mens, och kalcium på kvällen.",
+   "end": 187.59
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 189.09,
+   "orig_lang": "sv",
+   "orig_text": "Då börjar vi med levotyroxin, femtio mikrogram varje morgon på fastande mage, minst trettio minuter före frukost. Järn och kalcium ska tas minst fyra timmar senare.",
+   "answer_start": 213.44,
+   "answer_lang": "en",
+   "answer_text": "Then we will start levothyroxine, fifty micrograms every morning on an empty stomach, at least thirty minutes before breakfast. Iron and calcium should be taken at least four hours later.",
+   "end": 226.09
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 227.59,
+   "orig_lang": "en",
+   "orig_text": "How quickly will I notice an effect, and do I have to take the medicine for the rest of my life?",
+   "answer_start": 238.95,
+   "answer_lang": "sv",
+   "answer_text": "Hur snabbt märker jag effekt, och måste jag ta medicinen hela livet?",
+   "end": 244.45
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 245.95,
+   "orig_lang": "sv",
+   "orig_text": "Effekten kommer gradvis under fyra till sex veckor. Vid Hashimoto blir behandlingen oftast livslång, men dosen kan behöva justeras.",
+   "answer_start": 266.74,
+   "answer_lang": "en",
+   "answer_text": "The effect comes gradually over four to six weeks. With Hashimoto's the treatment is usually lifelong, but the dose may need adjusting.",
+   "end": 276.63
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 278.13,
+   "orig_lang": "en",
+   "orig_text": "When should I have new tests? I am planning to become pregnant next year — does that matter?",
+   "answer_start": 290.84,
+   "answer_lang": "sv",
+   "answer_text": "När ska jag ta nya prover? Jag planerar att bli gravid nästa år, spelar det någon roll?",
+   "end": 298.84
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 300.34,
+   "orig_lang": "sv",
+   "orig_text": "Vi kontrollerar TSH om sex veckor, den tjugonde februari. Vid graviditet ökar behovet, så kontakta oss direkt vid positivt test, helst redan när ni planerar.",
+   "answer_start": 325.24,
+   "answer_lang": "en",
+   "answer_text": "We will check TSH in six weeks, on the twentieth of February. In pregnancy the need increases, so contact us straight away with a positive test, preferably already when you are planning.",
+   "end": 337.91
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 339.41,
+   "orig_lang": "en",
+   "orig_text": "Can I take the medicine together with coffee in the morning? I find it hard to wait.",
+   "answer_start": 350.91,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag ta medicinen tillsammans med kaffe på morgonen? Jag har svårt att vänta.",
+   "end": 357.99
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 359.49,
+   "orig_lang": "sv",
+   "orig_text": "Kaffe kan minska upptaget, så vänta gärna en timme. Det viktigaste är att du gör likadant varje dag, så kan vi tolka proverna rätt.",
+   "answer_start": 378.65,
+   "answer_lang": "en",
+   "answer_text": "Coffee can reduce absorption, so preferably wait an hour. The most important thing is that you do the same every day, so we can interpret the tests correctly.",
+   "end": 389.43
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 390.93,
+   "orig_lang": "en",
+   "orig_text": "What happens if I forget a tablet one day?",
+   "answer_start": 397.93,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag glömmer en tablett en dag?",
+   "end": 401.92
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 403.42,
+   "orig_lang": "sv",
+   "orig_text": "Ta den när du kommer på det samma dag, men ta inte dubbel dos nästa dag. Skriv gärna upp om det händer ofta.",
+   "answer_start": 419.9,
+   "answer_lang": "en",
+   "answer_text": "Take it when you remember the same day, but do not take a double dose the next day. Write it down if it happens often.",
+   "end": 428.13
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 429.63,
+   "orig_lang": "en",
+   "orig_text": "Are there side effects I should watch out for?",
+   "answer_start": 436.26,
+   "answer_lang": "sv",
+   "answer_text": "Finns det biverkningar jag ska vara uppmärksam på?",
+   "end": 440.75
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 442.25,
+   "orig_lang": "sv",
+   "orig_text": "Vid för hög dos kan du få hjärtklappning, darrningar, svettningar och sömnsvårigheter. Hör av dig då, så tar vi prover tidigare än planerat.",
+   "answer_start": 463.84,
+   "answer_lang": "en",
+   "answer_text": "If the dose is too high you can get palpitations, trembling, sweating and difficulty sleeping. Get in touch then, and we will take tests earlier than planned.",
+   "end": 474.9
+  }
+ ],
+ "duration": 477.19
+}

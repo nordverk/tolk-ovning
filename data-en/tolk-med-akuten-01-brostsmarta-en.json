@@ -1,0 +1,298 @@
+{
+ "title": "急诊：胸痛排查心梗 (Akuten – bröstsmärta, misstänkt hjärtinfarkt)",
+ "lang": "en",
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, jag är läkare här på akutmottagningen. Du kom in med ambulans för bröstsmärta. Kan du berätta exakt var det gör ont?",
+   "en": "Hello, I'm a doctor here in the emergency department. You came in by ambulance with chest pain. Can you tell me exactly where it hurts?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det trycker mitt i bröstet, som ett band. Smärtan strålar ut i vänster arm och upp mot käken.",
+   "en": "It's pressing in the middle of my chest, like a band. The pain radiates into my left arm and up towards my jaw."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "När började det, och hur stark är smärtan på en skala från noll till tio?",
+   "en": "When did it start, and how strong is the pain on a scale from zero to ten?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det började för ungefär fyrtiofem minuter sedan när jag gick uppför trappan. Nu är det åtta av tio.",
+   "en": "It started about forty-five minutes ago when I was walking up the stairs. Now it's eight out of ten."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Är du kallsvettig, illamående eller andfådd? Har du haft liknande smärta tidigare?",
+   "en": "Are you cold and sweaty, nauseous or short of breath? Have you had similar pain before?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, jag svettas och mår illa. Jag har haft kärlkramp förut, men aldrig så här länge. Nitroglycerinsprayen hjälpte inte.",
+   "en": "Yes, I'm sweating and feel sick. I've had angina before, but never for this long. The nitroglycerin spray didn't help."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi har redan tagit ett EKG som visar förändringar som kan tyda på hjärtinfarkt. Vi tar blodprover, bland annat troponin, och kopplar dig till hjärtövervakning.",
+   "en": "We have already done an ECG that shows changes that may indicate a heart attack. We are taking blood tests, including troponin, and connecting you to heart monitoring."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är det allvarligt, doktorn? Kommer jag att överleva?",
+   "en": "Is it serious, doctor? Will I survive?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är allvarligt, men du är på rätt plats och vi agerar snabbt. Du får acetylsalicylsyra trehundra milligram att tugga och blodförtunnande behandling.",
+   "en": "It is serious, but you are in the right place and we are acting quickly. You will get three hundred milligrams of acetylsalicylic acid to chew, and blood-thinning treatment."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tar redan metoprolol och simvastatin. Jag är allergisk mot penicillin, jag får utslag.",
+   "en": "I already take metoprolol and simvastatin. I'm allergic to penicillin, I get a rash."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tack, det noterar jag. Blodtrycket är hundrafemtiofem över nittio och pulsen nittiotvå. Har du diabetes eller högt blodtryck sedan tidigare?",
+   "en": "Thank you, I'll note that. Your blood pressure is one hundred fifty-five over ninety and your pulse is ninety-two. Do you have diabetes or high blood pressure from before?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, båda. Jag rökte i tjugo år men slutade för fem år sedan.",
+   "en": "Yes, both. I smoked for twenty years but quit five years ago."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi ger morfin mot smärtan och syrgas om syremättnaden sjunker. Kardiologen är på väg, och troligen behöver du en kranskärlsröntgen, en angiografi, direkt.",
+   "en": "We will give you morphine for the pain and oxygen if your oxygen saturation drops. The cardiologist is on the way, and you will probably need a coronary angiogram right away."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer vid den undersökningen? Gör det ont?",
+   "en": "What happens during that examination? Does it hurt?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Via handleden för vi in en tunn kateter till hjärtat och sprutar kontrast. Om ett kärl är tilltäppt öppnar vi det med ballong och sätter in ett stent. Du är vaken men får lugnande.",
+   "en": "Through the wrist we insert a thin catheter to the heart and inject contrast dye. If a vessel is blocked, we open it with a balloon and put in a stent. You are awake but get a sedative."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Okej, gör vad som behövs. Ska jag ringa min fru först?",
+   "en": "Okay, do what is needed. Should I call my wife first?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, gör det kort. Sedan kör vi dig direkt till labbet. Varje minut räknas för hjärtmuskeln, så vi väntar inte på provsvaren.",
+   "en": "Yes, keep it short. Then we will take you straight to the lab. Every minute counts for the heart muscle, so we won't wait for the test results."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, jag är läkare här på akutmottagningen. Du kom in med ambulans för bröstsmärta. Kan du berätta exakt var det gör ont?",
+   "answer_start": 21.06,
+   "answer_lang": "en",
+   "answer_text": "Hello, I'm a doctor here in the emergency department. You came in by ambulance with chest pain. Can you tell me exactly where it hurts?",
+   "end": 31.5
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 33.0,
+   "orig_lang": "en",
+   "orig_text": "It's pressing in the middle of my chest, like a band. The pain radiates into my left arm and up towards my jaw.",
+   "answer_start": 48.61,
+   "answer_lang": "sv",
+   "answer_text": "Det trycker mitt i bröstet, som ett band. Smärtan strålar ut i vänster arm och upp mot käken.",
+   "end": 57.55
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 59.05,
+   "orig_lang": "sv",
+   "orig_text": "När började det, och hur stark är smärtan på en skala från noll till tio?",
+   "answer_start": 70.2,
+   "answer_lang": "en",
+   "answer_text": "When did it start, and how strong is the pain on a scale from zero to ten?",
+   "end": 75.46
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 76.96,
+   "orig_lang": "en",
+   "orig_text": "It started about forty-five minutes ago when I was walking up the stairs. Now it's eight out of ten.",
+   "answer_start": 90.7,
+   "answer_lang": "sv",
+   "answer_text": "Det började för ungefär fyrtiofem minuter sedan när jag gick uppför trappan. Nu är det åtta av tio.",
+   "end": 98.98
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 100.48,
+   "orig_lang": "sv",
+   "orig_text": "Är du kallsvettig, illamående eller andfådd? Har du haft liknande smärta tidigare?",
+   "answer_start": 115.48,
+   "answer_lang": "en",
+   "answer_text": "Are you cold and sweaty, nauseous or short of breath? Have you had similar pain before?",
+   "end": 122.36
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 123.86,
+   "orig_lang": "en",
+   "orig_text": "Yes, I'm sweating and feel sick. I've had angina before, but never for this long. The nitroglycerin spray didn't help.",
+   "answer_start": 142.75,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag svettas och mår illa. Jag har haft kärlkramp förut, men aldrig så här länge. Nitroglycerinsprayen hjälpte inte.",
+   "end": 154.44
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 155.94,
+   "orig_lang": "sv",
+   "orig_text": "Vi har redan tagit ett EKG som visar förändringar som kan tyda på hjärtinfarkt. Vi tar blodprover, bland annat troponin, och kopplar dig till hjärtövervakning.",
+   "answer_start": 178.56,
+   "answer_lang": "en",
+   "answer_text": "We have already done an ECG that shows changes that may indicate a heart attack. We are taking blood tests, including troponin, and connecting you to heart monitoring.",
+   "end": 190.18
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 191.68,
+   "orig_lang": "en",
+   "orig_text": "Is it serious, doctor? Will I survive?",
+   "answer_start": 200.27,
+   "answer_lang": "sv",
+   "answer_text": "Är det allvarligt, doktorn? Kommer jag att överleva?",
+   "end": 206.31
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 207.81,
+   "orig_lang": "sv",
+   "orig_text": "Det är allvarligt, men du är på rätt plats och vi agerar snabbt. Du får acetylsalicylsyra trehundra milligram att tugga och blodförtunnande behandling.",
+   "answer_start": 229.86,
+   "answer_lang": "en",
+   "answer_text": "It is serious, but you are in the right place and we are acting quickly. You will get three hundred milligrams of acetylsalicylic acid to chew, and blood-thinning treatment.",
+   "end": 241.12
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 242.62,
+   "orig_lang": "en",
+   "orig_text": "I already take metoprolol and simvastatin. I'm allergic to penicillin, I get a rash.",
+   "answer_start": 256.22,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar redan metoprolol och simvastatin. Jag är allergisk mot penicillin, jag får utslag.",
+   "end": 265.22
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 266.72,
+   "orig_lang": "sv",
+   "orig_text": "Tack, det noterar jag. Blodtrycket är hundrafemtiofem över nittio och pulsen nittiotvå. Har du diabetes eller högt blodtryck sedan tidigare?",
+   "answer_start": 290.19,
+   "answer_lang": "en",
+   "answer_text": "Thank you, I'll note that. Your blood pressure is one hundred fifty-five over ninety and your pulse is ninety-two. Do you have diabetes or high blood pressure from before?",
+   "end": 302.45
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 303.95,
+   "orig_lang": "en",
+   "orig_text": "Yes, both. I smoked for twenty years but quit five years ago.",
+   "answer_start": 315.26,
+   "answer_lang": "sv",
+   "answer_text": "Ja, båda. Jag rökte i tjugo år men slutade för fem år sedan.",
+   "end": 322.46
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 323.96,
+   "orig_lang": "sv",
+   "orig_text": "Vi ger morfin mot smärtan och syrgas om syremättnaden sjunker. Kardiologen är på väg, och troligen behöver du en kranskärlsröntgen, en angiografi, direkt.",
+   "answer_start": 347.57,
+   "answer_lang": "en",
+   "answer_text": "We will give you morphine for the pain and oxygen if your oxygen saturation drops. The cardiologist is on the way, and you will probably need a coronary angiogram right away.",
+   "end": 358.97
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 360.47,
+   "orig_lang": "en",
+   "orig_text": "What happens during that examination? Does it hurt?",
+   "answer_start": 369.67,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer vid den undersökningen? Gör det ont?",
+   "end": 375.24
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 376.74,
+   "orig_lang": "sv",
+   "orig_text": "Via handleden för vi in en tunn kateter till hjärtat och sprutar kontrast. Om ett kärl är tilltäppt öppnar vi det med ballong och sätter in ett stent. Du är vaken men får lugnande.",
+   "answer_start": 403.39,
+   "answer_lang": "en",
+   "answer_text": "Through the wrist we insert a thin catheter to the heart and inject contrast dye. If a vessel is blocked, we open it with a balloon and put in a stent. You are awake but get a sedative.",
+   "end": 416.13
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 417.63,
+   "orig_lang": "en",
+   "orig_text": "Okay, do what is needed. Should I call my wife first?",
+   "answer_start": 427.91,
+   "answer_lang": "sv",
+   "answer_text": "Okej, gör vad som behövs. Ska jag ringa min fru först?",
+   "end": 434.25
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 435.75,
+   "orig_lang": "sv",
+   "orig_text": "Ja, gör det kort. Sedan kör vi dig direkt till labbet. Varje minut räknas för hjärtmuskeln, så vi väntar inte på provsvaren.",
+   "answer_start": 457.99,
+   "answer_lang": "en",
+   "answer_text": "Yes, keep it short. Then we will take you straight to the lab. Every minute counts for the heart muscle, so we won't wait for the test results.",
+   "end": 468.7
+  }
+ ],
+ "duration": 470.97
+}

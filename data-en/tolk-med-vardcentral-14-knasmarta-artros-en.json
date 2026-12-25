@@ -1,0 +1,316 @@
+{
+ "title": "社区门诊：膝关节痛与骨关节炎 (Vårdcentral – knäsmärta och artros)",
+ "lang": "en",
+ "priority": 14,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, välkommen. Berätta om dina knäbesvär, vilket knä gäller det och sedan när?",
+   "en": "Hello, welcome. Tell me about your knee trouble — which knee is it and since when?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Höger knä har gjort ont i ungefär ett år. Det är värst när jag går i trappor och reser mig från stolen, och på morgonen känns det stelt.",
+   "en": "My right knee has hurt for about a year. It is worst when I go up and down stairs and get up from a chair, and in the morning it feels stiff."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hur länge sitter stelheten i på morgonen? Svullnar knät, låser det sig eller viker det sig under dig?",
+   "en": "How long does the stiffness last in the morning? Does the knee swell, lock, or give way under you?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Stelheten släpper efter tjugo minuter. Knät svullnar lite efter långa promenader, men det låser sig aldrig och jag har inte skadat det.",
+   "en": "The stiffness eases after twenty minutes. The knee swells a little after long walks, but it never locks and I have not injured it."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag undersöker knät nu: rörlighet, svullnad och stabilitet. Det knastrar lite vid rörelse och benet är lätt hjulbent. Röntgen från förra månaden visar förträngd ledspringa och benpålagringar.",
+   "en": "I will examine the knee now: mobility, swelling and stability. It creaks a little with movement and the leg is slightly bow-legged. The X-ray from last month shows a narrowed joint space and bony spurs."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är det artros, alltså förslitning? Behöver jag en ny knäled?",
+   "en": "Is it osteoarthritis, that is, wear and tear? Do I need a new knee joint?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, det är artros. Operation är sista steget. Grunden i behandlingen är träning, viktkontroll och smärtlindring, och många klarar sig bra länge med det.",
+   "en": "Yes, it is osteoarthritis. Surgery is the last step. The foundation of treatment is exercise, weight control and pain relief, and many people manage well for a long time with that."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Träning låter motsägelsefullt när det gör ont. Ska jag inte vila knät?",
+   "en": "Exercise sounds contradictory when it hurts. Should I not rest the knee?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tvärtom, starka lårmuskler avlastar leden. Jag remitterar dig till artrosskola hos fysioterapeut med anpassade övningar. Lite värk under träningen är okej om den släpper till nästa dag.",
+   "en": "On the contrary, strong thigh muscles take the load off the joint. I will refer you to osteoarthritis school with a physiotherapist, with adapted exercises. A little pain during exercise is okay if it settles by the next day."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag väger 88 kilo. Spelar vikten stor roll?",
+   "en": "I weigh eighty-eight kilos. Does weight play a big role?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Varje kilo du går ner minskar belastningen på knät med ungefär fyra kilo vid gång. Fem till tio procents viktnedgång brukar märkas tydligt på smärtan.",
+   "en": "Every kilo you lose reduces the load on the knee by about four kilos when walking. A five to ten percent weight loss usually makes a clear difference to the pain."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka mediciner kan jag ta? Jag har högt blodtryck också.",
+   "en": "Which medicines can I take? I have high blood pressure as well."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Diklofenakgel på knät tre till fyra gånger om dagen är ett bra förstahandsval. Tabletter med antiinflammatoriskt ska användas försiktigt och kortvarigt vid högt blodtryck och njurpåverkan.",
+   "en": "Diclofenac gel on the knee three to four times a day is a good first choice. Anti-inflammatory tablets should be used cautiously and for a short time with high blood pressure and kidney problems."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hjälper det med knäskydd eller käpp?",
+   "en": "Does a knee support or a cane help?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "En käpp i motsatt hand avlastar knät vid längre promenader, och stadiga skor med mjuk sula är bra. Undvik djupa knäböj och att sitta på huk.",
+   "en": "A cane in the opposite hand takes the load off the knee on longer walks, and sturdy shoes with soft soles are good. Avoid deep knee bends and squatting."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När blir operation aktuellt, och vad ska jag vara uppmärksam på?",
+   "en": "When does surgery become relevant, and what should I watch out for?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om smärtan trots träning och mediciner hindrar dig i vardagen och sömnen remitterar jag till ortoped. Sök akut om knät plötsligt blir varmt, kraftigt svullet med feber, för då måste infektion uteslutas.",
+   "en": "If the pain, despite exercise and medicines, hinders you in everyday life and sleep, I will refer you to an orthopaedic surgeon. Seek emergency care if the knee suddenly becomes warm and very swollen with fever, because then infection must be ruled out."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Jag börjar med artrosskolan och gelen, så ses vi om tre månader.",
+   "en": "Thank you. I will start with osteoarthritis school and the gel, and we will meet in three months."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, välkommen. Berätta om dina knäbesvär, vilket knä gäller det och sedan när?",
+   "answer_start": 14.98,
+   "answer_lang": "en",
+   "answer_text": "Hello, welcome. Tell me about your knee trouble — which knee is it and since when?",
+   "end": 21.43
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 22.93,
+   "orig_lang": "en",
+   "orig_text": "My right knee has hurt for about a year. It is worst when I go up and down stairs and get up from a chair, and in the morning it feels stiff.",
+   "answer_start": 40.88,
+   "answer_lang": "sv",
+   "answer_text": "Höger knä har gjort ont i ungefär ett år. Det är värst när jag går i trappor och reser mig från stolen, och på morgonen känns det stelt.",
+   "end": 51.05
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 52.55,
+   "orig_lang": "sv",
+   "orig_text": "Hur länge sitter stelheten i på morgonen? Svullnar knät, låser det sig eller viker det sig under dig?",
+   "answer_start": 68.79,
+   "answer_lang": "en",
+   "answer_text": "How long does the stiffness last in the morning? Does the knee swell, lock, or give way under you?",
+   "end": 75.97
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 77.47,
+   "orig_lang": "en",
+   "orig_text": "The stiffness eases after twenty minutes. The knee swells a little after long walks, but it never locks and I have not injured it.",
+   "answer_start": 93.83,
+   "answer_lang": "sv",
+   "answer_text": "Stelheten släpper efter tjugo minuter. Knät svullnar lite efter långa promenader, men det låser sig aldrig och jag har inte skadat det.",
+   "end": 104.34
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 105.84,
+   "orig_lang": "sv",
+   "orig_text": "Jag undersöker knät nu: rörlighet, svullnad och stabilitet. Det knastrar lite vid rörelse och benet är lätt hjulbent. Röntgen från förra månaden visar förträngd ledspringa och benpålagringar.",
+   "answer_start": 136.1,
+   "answer_lang": "en",
+   "answer_text": "I will examine the knee now: mobility, swelling and stability. It creaks a little with movement and the leg is slightly bow-legged. The X-ray from last month shows a narrowed joint space and bony spurs.",
+   "end": 150.74
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 152.24,
+   "orig_lang": "en",
+   "orig_text": "Is it osteoarthritis, that is, wear and tear? Do I need a new knee joint?",
+   "answer_start": 164.58,
+   "answer_lang": "sv",
+   "answer_text": "Är det artros, alltså förslitning? Behöver jag en ny knäled?",
+   "end": 171.68
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 173.18,
+   "orig_lang": "sv",
+   "orig_text": "Ja, det är artros. Operation är sista steget. Grunden i behandlingen är träning, viktkontroll och smärtlindring, och många klarar sig bra länge med det.",
+   "answer_start": 197.59,
+   "answer_lang": "en",
+   "answer_text": "Yes, it is osteoarthritis. Surgery is the last step. The foundation of treatment is exercise, weight control and pain relief, and many people manage well for a long time with that.",
+   "end": 211.51
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 213.01,
+   "orig_lang": "en",
+   "orig_text": "Exercise sounds contradictory when it hurts. Should I not rest the knee?",
+   "answer_start": 224.37,
+   "answer_lang": "sv",
+   "answer_text": "Träning låter motsägelsefullt när det gör ont. Ska jag inte vila knät?",
+   "end": 231.55
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 233.05,
+   "orig_lang": "sv",
+   "orig_text": "Tvärtom, starka lårmuskler avlastar leden. Jag remitterar dig till artrosskola hos fysioterapeut med anpassade övningar. Lite värk under träningen är okej om den släpper till nästa dag.",
+   "answer_start": 261.8,
+   "answer_lang": "en",
+   "answer_text": "On the contrary, strong thigh muscles take the load off the joint. I will refer you to osteoarthritis school with a physiotherapist, with adapted exercises. A little pain during exercise is okay if it settles by the next day.",
+   "end": 277.97
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 279.47,
+   "orig_lang": "en",
+   "orig_text": "I weigh eighty-eight kilos. Does weight play a big role?",
+   "answer_start": 289.0,
+   "answer_lang": "sv",
+   "answer_text": "Jag väger 88 kilo. Spelar vikten stor roll?",
+   "end": 295.19
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 296.69,
+   "orig_lang": "sv",
+   "orig_text": "Varje kilo du går ner minskar belastningen på knät med ungefär fyra kilo vid gång. Fem till tio procents viktnedgång brukar märkas tydligt på smärtan.",
+   "answer_start": 318.2,
+   "answer_lang": "en",
+   "answer_text": "Every kilo you lose reduces the load on the knee by about four kilos when walking. A five to ten percent weight loss usually makes a clear difference to the pain.",
+   "end": 328.92
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 330.42,
+   "orig_lang": "en",
+   "orig_text": "Which medicines can I take? I have high blood pressure as well.",
+   "answer_start": 340.75,
+   "answer_lang": "sv",
+   "answer_text": "Vilka mediciner kan jag ta? Jag har högt blodtryck också.",
+   "end": 346.85
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 348.35,
+   "orig_lang": "sv",
+   "orig_text": "Diklofenakgel på knät tre till fyra gånger om dagen är ett bra förstahandsval. Tabletter med antiinflammatoriskt ska användas försiktigt och kortvarigt vid högt blodtryck och njurpåverkan.",
+   "answer_start": 373.68,
+   "answer_lang": "en",
+   "answer_text": "Diclofenac gel on the knee three to four times a day is a good first choice. Anti-inflammatory tablets should be used cautiously and for a short time with high blood pressure and kidney problems.",
+   "end": 386.26
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 387.76,
+   "orig_lang": "en",
+   "orig_text": "Does a knee support or a cane help?",
+   "answer_start": 394.07,
+   "answer_lang": "sv",
+   "answer_text": "Hjälper det med knäskydd eller käpp?",
+   "end": 397.53
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 399.03,
+   "orig_lang": "sv",
+   "orig_text": "En käpp i motsatt hand avlastar knät vid längre promenader, och stadiga skor med mjuk sula är bra. Undvik djupa knäböj och att sitta på huk.",
+   "answer_start": 419.92,
+   "answer_lang": "en",
+   "answer_text": "A cane in the opposite hand takes the load off the knee on longer walks, and sturdy shoes with soft soles are good. Avoid deep knee bends and squatting.",
+   "end": 430.07
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 431.57,
+   "orig_lang": "en",
+   "orig_text": "When does surgery become relevant, and what should I watch out for?",
+   "answer_start": 440.26,
+   "answer_lang": "sv",
+   "answer_text": "När blir operation aktuellt, och vad ska jag vara uppmärksam på?",
+   "end": 445.35
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 446.85,
+   "orig_lang": "sv",
+   "orig_text": "Om smärtan trots träning och mediciner hindrar dig i vardagen och sömnen remitterar jag till ortoped. Sök akut om knät plötsligt blir varmt, kraftigt svullet med feber, för då måste infektion uteslutas.",
+   "answer_start": 475.18,
+   "answer_lang": "en",
+   "answer_text": "If the pain, despite exercise and medicines, hinders you in everyday life and sleep, I will refer you to an orthopaedic surgeon. Seek emergency care if the knee suddenly becomes warm and very swollen with fever, because then infection must be ruled out.",
+   "end": 491.91
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 493.41,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I will start with osteoarthritis school and the gel, and we will meet in three months.",
+   "answer_start": 506.54,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag börjar med artrosskolan och gelen, så ses vi om tre månader.",
+   "end": 513.78
+  }
+ ],
+ "duration": 516.09
+}

@@ -1,0 +1,316 @@
+{
+ "title": "社区门诊：焦虑抑郁初筛 (Vårdcentral – ångest och depression, första bedömning)",
+ "lang": "en",
+ "priority": 10,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, välkommen. Jag förstår att du inte mått bra den senaste tiden. Berätta med egna ord hur det har varit.",
+   "en": "Hello, welcome. I understand you have not been feeling well lately. Tell me in your own words how it has been."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Sedan ungefär två månader känner jag mig nedstämd nästan varje dag. Ingenting känns roligt längre, inte ens att träffa vänner.",
+   "en": "For about two months I have felt low almost every day. Nothing feels enjoyable any more, not even meeting friends."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hur är det med sömn, aptit och orken på jobbet?",
+   "en": "How are your sleep, appetite and energy at work?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vaknar klockan fyra på morgonen och kan inte somna om. Jag har gått ner fyra kilo och har svårt att koncentrera mig på jobbet.",
+   "en": "I wake up at four in the morning and cannot get back to sleep. I have lost four kilos and have difficulty concentrating at work."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Känner du också oro eller ångest, till exempel hjärtklappning eller ständig oro för framtiden?",
+   "en": "Do you also feel worry or anxiety, for example palpitations or constant worry about the future?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, jag oroar mig hela tiden och får hjärtklappning på kvällarna. Det känns som om jag aldrig kan slappna av.",
+   "en": "Yes, I worry all the time and get palpitations in the evenings. It feels as if I can never relax."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag behöver ställa en viktig fråga: har du haft tankar på att du inte vill leva, eller på att skada dig själv?",
+   "en": "I need to ask an important question: have you had thoughts that you do not want to live, or of harming yourself?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ibland tänker jag att allt vore lättare om jag försvann, men jag har inga planer på att göra något. Mina barn betyder allt för mig.",
+   "en": "Sometimes I think everything would be easier if I disappeared, but I have no plans to do anything. My children mean everything to me."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tack för att du berättar det. Dina svar på skattningsskalan MADRS-S ger 24 poäng, vilket talar för en medelsvår depression med ångest. Vi tar också blodprover för sköldkörteln och vitamin B12.",
+   "en": "Thank you for telling me that. Your answers on the MADRS-S rating scale give twenty-four points, which points to moderate depression with anxiety. We will also take blood tests for your thyroid and vitamin B twelve."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad finns det för hjälp? Jag vill helst inte bli beroende av mediciner.",
+   "en": "What help is there? I would rather not become dependent on medicines."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Grunden är samtalsbehandling, kognitiv beteendeterapi, KBT. Jag remitterar dig till vår psykolog, och det finns även internetbaserad KBT med stöd.",
+   "en": "The foundation is talking therapy, cognitive behavioural therapy, CBT. I will refer you to our psychologist, and there is also internet-based CBT with support."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag medicin också, tror du?",
+   "en": "Do you think I need medicine as well?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid medelsvår depression hjälper ofta kombinationen bäst. Jag föreslår sertralin, 25 milligram första veckan och sedan 50 milligram dagligen. Det är inte beroendeframkallande, men ska inte slutas tvärt.",
+   "en": "With moderate depression, the combination often helps best. I suggest sertraline, twenty-five milligrams for the first week and then fifty milligrams daily. It is not addictive, but it should not be stopped abruptly."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka biverkningar kan jag få?",
+   "en": "What side effects might I get?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Illamående och ökad oro de första veckorna är vanligast, ibland påverkas sexlusten. Effekten kommer gradvis efter två till fyra veckor.",
+   "en": "Nausea and increased anxiety in the first weeks are most common; sometimes sex drive is affected. The effect comes gradually after two to four weeks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag orkar inte jobba heltid just nu. Kan jag få sjukintyg?",
+   "en": "I cannot manage to work full time right now. Can I get a sick note?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, jag sjukskriver dig på halvtid i fyra veckor till att börja med. Motion, dagsljus och regelbundna tider hjälper också, även om det känns tungt. Jag ringer dig om en vecka och vi ses om två till fyra veckor. Om tankarna på att skada dig blir starkare ska du ringa psykiatriska akutmottagningen eller 112 direkt, dygnet runt.",
+   "en": "Yes, I will sign you off at half time for four weeks to begin with. Exercise, daylight and regular routines also help, even if it feels hard. I will call you in a week and we will meet in two to four weeks. If the thoughts of harming yourself become stronger, call the psychiatric emergency department or one one two straight away, at any time of day or night."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack för att du lyssnade. Det känns lite lättare att ha berättat.",
+   "en": "Thank you for listening. It feels a little easier to have told someone."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, välkommen. Jag förstår att du inte mått bra den senaste tiden. Berätta med egna ord hur det har varit.",
+   "answer_start": 19.38,
+   "answer_lang": "en",
+   "answer_text": "Hello, welcome. I understand you have not been feeling well lately. Tell me in your own words how it has been.",
+   "end": 28.21
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 29.71,
+   "orig_lang": "en",
+   "orig_text": "For about two months I have felt low almost every day. Nothing feels enjoyable any more, not even meeting friends.",
+   "answer_start": 45.7,
+   "answer_lang": "sv",
+   "answer_text": "Sedan ungefär två månader känner jag mig nedstämd nästan varje dag. Ingenting känns roligt längre, inte ens att träffa vänner.",
+   "end": 55.98
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 57.48,
+   "orig_lang": "sv",
+   "orig_text": "Hur är det med sömn, aptit och orken på jobbet?",
+   "answer_start": 66.0,
+   "answer_lang": "en",
+   "answer_text": "How are your sleep, appetite and energy at work?",
+   "end": 69.75
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 71.25,
+   "orig_lang": "en",
+   "orig_text": "I wake up at four in the morning and cannot get back to sleep. I have lost four kilos and have difficulty concentrating at work.",
+   "answer_start": 88.08,
+   "answer_lang": "sv",
+   "answer_text": "Jag vaknar klockan fyra på morgonen och kan inte somna om. Jag har gått ner fyra kilo och har svårt att koncentrera mig på jobbet.",
+   "end": 97.66
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 99.16,
+   "orig_lang": "sv",
+   "orig_text": "Känner du också oro eller ångest, till exempel hjärtklappning eller ständig oro för framtiden?",
+   "answer_start": 112.32,
+   "answer_lang": "en",
+   "answer_text": "Do you also feel worry or anxiety, for example palpitations or constant worry about the future?",
+   "end": 119.12
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 120.62,
+   "orig_lang": "en",
+   "orig_text": "Yes, I worry all the time and get palpitations in the evenings. It feels as if I can never relax.",
+   "answer_start": 135.25,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag oroar mig hela tiden och får hjärtklappning på kvällarna. Det känns som om jag aldrig kan slappna av.",
+   "end": 143.96
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 145.46,
+   "orig_lang": "sv",
+   "orig_text": "Jag behöver ställa en viktig fråga: har du haft tankar på att du inte vill leva, eller på att skada dig själv?",
+   "answer_start": 158.92,
+   "answer_lang": "en",
+   "answer_text": "I need to ask an important question: have you had thoughts that you do not want to live, or of harming yourself?",
+   "end": 165.8
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 167.3,
+   "orig_lang": "en",
+   "orig_text": "Sometimes I think everything would be easier if I disappeared, but I have no plans to do anything. My children mean everything to me.",
+   "answer_start": 184.22,
+   "answer_lang": "sv",
+   "answer_text": "Ibland tänker jag att allt vore lättare om jag försvann, men jag har inga planer på att göra något. Mina barn betyder allt för mig.",
+   "end": 193.81
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 195.31,
+   "orig_lang": "sv",
+   "orig_text": "Tack för att du berättar det. Dina svar på skattningsskalan MADRS-S ger 24 poäng, vilket talar för en medelsvår depression med ångest. Vi tar också blodprover för sköldkörteln och vitamin B12.",
+   "answer_start": 224.76,
+   "answer_lang": "en",
+   "answer_text": "Thank you for telling me that. Your answers on the MADRS-S rating scale give twenty-four points, which points to moderate depression with anxiety. We will also take blood tests for your thyroid and vitamin B twelve.",
+   "end": 240.0
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 241.5,
+   "orig_lang": "en",
+   "orig_text": "What help is there? I would rather not become dependent on medicines.",
+   "answer_start": 252.06,
+   "answer_lang": "sv",
+   "answer_text": "Vad finns det för hjälp? Jag vill helst inte bli beroende av mediciner.",
+   "end": 258.57
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 260.07,
+   "orig_lang": "sv",
+   "orig_text": "Grunden är samtalsbehandling, kognitiv beteendeterapi, KBT. Jag remitterar dig till vår psykolog, och det finns även internetbaserad KBT med stöd.",
+   "answer_start": 283.81,
+   "answer_lang": "en",
+   "answer_text": "The foundation is talking therapy, cognitive behavioural therapy, CBT. I will refer you to our psychologist, and there is also internet-based CBT with support.",
+   "end": 296.21
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 297.71,
+   "orig_lang": "en",
+   "orig_text": "Do you think I need medicine as well?",
+   "answer_start": 303.9,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag medicin också, tror du?",
+   "end": 307.77
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 309.27,
+   "orig_lang": "sv",
+   "orig_text": "Vid medelsvår depression hjälper ofta kombinationen bäst. Jag föreslår sertralin, 25 milligram första veckan och sedan 50 milligram dagligen. Det är inte beroendeframkallande, men ska inte slutas tvärt.",
+   "answer_start": 340.31,
+   "answer_lang": "en",
+   "answer_text": "With moderate depression, the combination often helps best. I suggest sertraline, twenty-five milligrams for the first week and then fifty milligrams daily. It is not addictive, but it should not be stopped abruptly.",
+   "end": 355.35
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 356.85,
+   "orig_lang": "en",
+   "orig_text": "What side effects might I get?",
+   "answer_start": 362.89,
+   "answer_lang": "sv",
+   "answer_text": "Vilka biverkningar kan jag få?",
+   "end": 366.27
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 367.77,
+   "orig_lang": "sv",
+   "orig_text": "Illamående och ökad oro de första veckorna är vanligast, ibland påverkas sexlusten. Effekten kommer gradvis efter två till fyra veckor.",
+   "answer_start": 389.35,
+   "answer_lang": "en",
+   "answer_text": "Nausea and increased anxiety in the first weeks are most common; sometimes sex drive is affected. The effect comes gradually after two to four weeks.",
+   "end": 400.07
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 401.57,
+   "orig_lang": "en",
+   "orig_text": "I cannot manage to work full time right now. Can I get a sick note?",
+   "answer_start": 412.5,
+   "answer_lang": "sv",
+   "answer_text": "Jag orkar inte jobba heltid just nu. Kan jag få sjukintyg?",
+   "end": 418.42
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 419.92,
+   "orig_lang": "sv",
+   "orig_text": "Ja, jag sjukskriver dig på halvtid i fyra veckor till att börja med. Motion, dagsljus och regelbundna tider hjälper också, även om det känns tungt. Jag ringer dig om en vecka och vi ses om två till fyra veckor. Om tankarna på att skada dig blir starkare ska du ringa psykiatriska akutmottagningen eller 112 direkt, dygnet runt.",
+   "answer_start": 459.52,
+   "answer_lang": "en",
+   "answer_text": "Yes, I will sign you off at half time for four weeks to begin with. Exercise, daylight and regular routines also help, even if it feels hard. I will call you in a week and we will meet in two to four weeks. If the thoughts of harming yourself become stronger, call the psychiatric emergency department or one one two straight away, at any time of day or night.",
+   "end": 483.95
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 485.45,
+   "orig_lang": "en",
+   "orig_text": "Thank you for listening. It feels a little easier to have told someone.",
+   "answer_start": 496.15,
+   "answer_lang": "sv",
+   "answer_text": "Tack för att du lyssnade. Det känns lite lättare att ha berättat.",
+   "end": 502.22
+  }
+ ],
+ "duration": 504.54
+}

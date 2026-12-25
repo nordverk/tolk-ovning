@@ -1,0 +1,316 @@
+{
+ "title": "社区门诊：胃反流与胃炎 (Vårdcentral – reflux och gastrit)",
+ "lang": "en",
+ "priority": 8,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, välkommen. Berätta om dina magbesvär, när började de?",
+   "en": "Hello, welcome. Tell me about your stomach trouble — when did it start?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Sedan ungefär två månader bränner det bakom bröstbenet, särskilt efter maten och när jag lägger mig ner. Ibland kommer det upp sur vätska i munnen.",
+   "en": "For about two months it has burned behind my breastbone, especially after food and when I lie down. Sometimes sour fluid comes up into my mouth."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du ont högt upp i magen också? Och har du svårt att svälja, kräkts blod eller haft svart avföring?",
+   "en": "Do you also have pain high up in your stomach? And do you have difficulty swallowing, have you vomited blood or had black stools?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det värker lite under revbenen efter stark mat. Inget blod och ingen svart avföring, och jag har inte gått ner i vikt.",
+   "en": "It aches a little under my ribs after spicy food. No blood and no black stools, and I have not lost weight."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tar du värktabletter ofta? Hur är det med kaffe, alkohol och sena måltider?",
+   "en": "Do you take painkillers often? How about coffee, alcohol and late meals?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tar ibuprofen flera gånger i veckan för knäna. Kaffe dricker jag fyra koppar om dagen, och middagen blir ofta vid nio på kvällen.",
+   "en": "I take ibuprofen several times a week for my knees. I drink four cups of coffee a day, and dinner is often at nine in the evening."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag känner på magen nu. Det är ömt högt upp men mjukt i övrigt. Det här låter som reflux, alltså sura uppstötningar, eventuellt med magkatarr som förvärras av ibuprofen.",
+   "en": "I will feel your abdomen now. It is tender high up but otherwise soft. This sounds like reflux, that is, acid regurgitation, possibly with gastritis made worse by ibuprofen."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag göra en gastroskopi, en kameraundersökning av magen?",
+   "en": "Do I need a gastroscopy, a camera examination of the stomach?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Inte just nu, eftersom du saknar varningssymtom. Vi provar behandling först och tar ett avföringsprov för att utesluta magsårsbakterien Helicobacter pylori.",
+   "en": "Not right now, since you have no warning symptoms. We will try treatment first and take a stool sample to rule out the stomach ulcer bacterium Helicobacter pylori."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilken medicin ska jag ta?",
+   "en": "Which medicine should I take?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Omeprazol 20 milligram en gång om dagen i fyra veckor. Ta kapseln på morgonen, en halvtimme före frukost, för bästa effekt.",
+   "en": "Omeprazole, twenty milligrams once a day for four weeks. Take the capsule in the morning, half an hour before breakfast, for the best effect."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag sluta med ibuprofen helt? Vad tar jag mot knäsmärtan i stället?",
+   "en": "Should I stop ibuprofen completely? What can I take for the knee pain instead?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, undvik ibuprofen och liknande mediciner tills vidare. Paracetamol och en gel med diklofenak på knät är skonsammare mot magen.",
+   "en": "Yes, avoid ibuprofen and similar medicines for the time being. Paracetamol and a diclofenac gel on the knee are gentler on the stomach."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det annat jag kan ändra i vardagen?",
+   "en": "Is there anything else I can change in everyday life?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ät mindre portioner, undvik mat tre timmar före sänggåendet, höj huvudändan på sängen och minska kaffe och alkohol. Går du ner några kilo minskar ofta besvären också.",
+   "en": "Eat smaller portions, avoid food for three hours before bedtime, raise the head end of the bed, and cut down on coffee and alcohol. If you lose a few kilos, the symptoms often ease as well."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska vi följa upp det här?",
+   "en": "When shall we follow this up?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om fyra till sex veckor. Om besvären finns kvar då, eller om du får svårt att svälja, kräks eller går ner i vikt, remitterar jag dig till gastroskopi.",
+   "en": "In four to six weeks. If the symptoms are still there then, or if you develop difficulty swallowing, vomiting or weight loss, I will refer you for a gastroscopy."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, då börjar jag med omeprazol i morgon bitti.",
+   "en": "Thank you, then I will start omeprazole tomorrow morning."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, välkommen. Berätta om dina magbesvär, när började de?",
+   "answer_start": 13.29,
+   "answer_lang": "en",
+   "answer_text": "Hello, welcome. Tell me about your stomach trouble — when did it start?",
+   "end": 19.41
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 20.91,
+   "orig_lang": "en",
+   "orig_text": "For about two months it has burned behind my breastbone, especially after food and when I lie down. Sometimes sour fluid comes up into my mouth.",
+   "answer_start": 39.85,
+   "answer_lang": "sv",
+   "answer_text": "Sedan ungefär två månader bränner det bakom bröstbenet, särskilt efter maten och när jag lägger mig ner. Ibland kommer det upp sur vätska i munnen.",
+   "end": 50.96
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 52.46,
+   "orig_lang": "sv",
+   "orig_text": "Har du ont högt upp i magen också? Och har du svårt att svälja, kräkts blod eller haft svart avföring?",
+   "answer_start": 68.68,
+   "answer_lang": "en",
+   "answer_text": "Do you also have pain high up in your stomach? And do you have difficulty swallowing, have you vomited blood or had black stools?",
+   "end": 77.22
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 78.72,
+   "orig_lang": "en",
+   "orig_text": "It aches a little under my ribs after spicy food. No blood and no black stools, and I have not lost weight.",
+   "answer_start": 94.19,
+   "answer_lang": "sv",
+   "answer_text": "Det värker lite under revbenen efter stark mat. Inget blod och ingen svart avföring, och jag har inte gått ner i vikt.",
+   "end": 103.86
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 105.36,
+   "orig_lang": "sv",
+   "orig_text": "Tar du värktabletter ofta? Hur är det med kaffe, alkohol och sena måltider?",
+   "answer_start": 120.01,
+   "answer_lang": "en",
+   "answer_text": "Do you take painkillers often? How about coffee, alcohol and late meals?",
+   "end": 126.29
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 127.79,
+   "orig_lang": "en",
+   "orig_text": "I take ibuprofen several times a week for my knees. I drink four cups of coffee a day, and dinner is often at nine in the evening.",
+   "answer_start": 145.7,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar ibuprofen flera gånger i veckan för knäna. Kaffe dricker jag fyra koppar om dagen, och middagen blir ofta vid nio på kvällen.",
+   "end": 156.05
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 157.55,
+   "orig_lang": "sv",
+   "orig_text": "Jag känner på magen nu. Det är ömt högt upp men mjukt i övrigt. Det här låter som reflux, alltså sura uppstötningar, eventuellt med magkatarr som förvärras av ibuprofen.",
+   "answer_start": 184.75,
+   "answer_lang": "en",
+   "answer_text": "I will feel your abdomen now. It is tender high up but otherwise soft. This sounds like reflux, that is, acid regurgitation, possibly with gastritis made worse by ibuprofen.",
+   "end": 198.69
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 200.19,
+   "orig_lang": "en",
+   "orig_text": "Do I need a gastroscopy, a camera examination of the stomach?",
+   "answer_start": 209.11,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag göra en gastroskopi, en kameraundersökning av magen?",
+   "end": 214.85
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 216.35,
+   "orig_lang": "sv",
+   "orig_text": "Inte just nu, eftersom du saknar varningssymtom. Vi provar behandling först och tar ett avföringsprov för att utesluta magsårsbakterien Helicobacter pylori.",
+   "answer_start": 239.06,
+   "answer_lang": "en",
+   "answer_text": "Not right now, since you have no warning symptoms. We will try treatment first and take a stool sample to rule out the stomach ulcer bacterium Helicobacter pylori.",
+   "end": 250.24
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 251.74,
+   "orig_lang": "en",
+   "orig_text": "Which medicine should I take?",
+   "answer_start": 257.57,
+   "answer_lang": "sv",
+   "answer_text": "Vilken medicin ska jag ta?",
+   "end": 260.88
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 262.38,
+   "orig_lang": "sv",
+   "orig_text": "Omeprazol 20 milligram en gång om dagen i fyra veckor. Ta kapseln på morgonen, en halvtimme före frukost, för bästa effekt.",
+   "answer_start": 282.67,
+   "answer_lang": "en",
+   "answer_text": "Omeprazole, twenty milligrams once a day for four weeks. Take the capsule in the morning, half an hour before breakfast, for the best effect.",
+   "end": 292.77
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 294.27,
+   "orig_lang": "en",
+   "orig_text": "Should I stop ibuprofen completely? What can I take for the knee pain instead?",
+   "answer_start": 306.09,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag sluta med ibuprofen helt? Vad tar jag mot knäsmärtan i stället?",
+   "end": 313.43
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 314.93,
+   "orig_lang": "sv",
+   "orig_text": "Ja, undvik ibuprofen och liknande mediciner tills vidare. Paracetamol och en gel med diklofenak på knät är skonsammare mot magen.",
+   "answer_start": 336.18,
+   "answer_lang": "en",
+   "answer_text": "Yes, avoid ibuprofen and similar medicines for the time being. Paracetamol and a diclofenac gel on the knee are gentler on the stomach.",
+   "end": 346.19
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 347.69,
+   "orig_lang": "en",
+   "orig_text": "Is there anything else I can change in everyday life?",
+   "answer_start": 354.88,
+   "answer_lang": "sv",
+   "answer_text": "Finns det annat jag kan ändra i vardagen?",
+   "end": 358.66
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 360.16,
+   "orig_lang": "sv",
+   "orig_text": "Ät mindre portioner, undvik mat tre timmar före sänggåendet, höj huvudändan på sängen och minska kaffe och alkohol. Går du ner några kilo minskar ofta besvären också.",
+   "answer_start": 385.15,
+   "answer_lang": "en",
+   "answer_text": "Eat smaller portions, avoid food for three hours before bedtime, raise the head end of the bed, and cut down on coffee and alcohol. If you lose a few kilos, the symptoms often ease as well.",
+   "end": 398.28
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 399.78,
+   "orig_lang": "en",
+   "orig_text": "When shall we follow this up?",
+   "answer_start": 405.44,
+   "answer_lang": "sv",
+   "answer_text": "När ska vi följa upp det här?",
+   "end": 408.49
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 409.99,
+   "orig_lang": "sv",
+   "orig_text": "Om fyra till sex veckor. Om besvären finns kvar då, eller om du får svårt att svälja, kräks eller går ner i vikt, remitterar jag dig till gastroskopi.",
+   "answer_start": 432.0,
+   "answer_lang": "en",
+   "answer_text": "In four to six weeks. If the symptoms are still there then, or if you develop difficulty swallowing, vomiting or weight loss, I will refer you for a gastroscopy.",
+   "end": 443.57
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 445.07,
+   "orig_lang": "en",
+   "orig_text": "Thank you, then I will start omeprazole tomorrow morning.",
+   "answer_start": 453.06,
+   "answer_lang": "sv",
+   "answer_text": "Tack, då börjar jag med omeprazol i morgon bitti.",
+   "end": 457.67
+  }
+ ],
+ "duration": 459.99
+}

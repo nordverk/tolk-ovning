@@ -1,0 +1,316 @@
+{
+ "title": "社区门诊：腰背痛与坐骨神经痛 (Vårdcentral – ryggont och ischias)",
+ "lang": "en",
+ "priority": 6,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, välkommen. Jag förstår att du har ont i ryggen. Berätta hur det började.",
+   "en": "Hello, welcome. I understand you have back pain. Tell me how it started."
+  },
+  {
+   "speaker": "patient",
+   "sv": "För tre veckor sedan lyfte jag en tung låda på jobbet. Sedan dess värker det i ländryggen och smärtan strålar ner i vänster ben, ända till foten.",
+   "en": "Three weeks ago I lifted a heavy box at work. Since then my lower back aches and the pain radiates down my left leg, all the way to my foot."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du domningar eller svaghet i benet? Och en viktig fråga: fungerar blåsa och tarm som vanligt?",
+   "en": "Do you have numbness or weakness in the leg? And an important question: are your bladder and bowel working as usual?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Stortån känns lite domnad ibland, men jag kan gå normalt. Blåsa och tarm fungerar som vanligt, ingen feber heller.",
+   "en": "My big toe feels a little numb sometimes, but I can walk normally. Bladder and bowel work as usual, and no fever either."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du gått ner i vikt utan anledning, eller haft cancer eller någon allvarlig sjukdom tidigare?",
+   "en": "Have you lost weight for no reason, or have you had cancer or any serious illness before?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Nej, ingenting sådant. Smärtan är värst när jag sitter länge eller böjer mig framåt.",
+   "en": "No, nothing like that. The pain is worst when I sit for a long time or bend forwards."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag undersöker ryggen och benen nu. Lägg dig på britsen, så lyfter jag benet rakt upp. Säg till när det strålar.",
+   "en": "I will examine your back and legs now. Lie down on the examination couch, and I will lift your leg straight up. Tell me when it radiates."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Aj, där strålar det ner i benet, ungefär när benet är halvvägs upp.",
+   "en": "Ow, there it radiates down the leg, about when the leg is halfway up."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Benlyftstestet är positivt vid 40 grader, reflexerna är normala och kraften i stortån är god. Det här talar för ischias, troligen ett diskbråck som trycker på nervroten.",
+   "en": "The straight leg raise test is positive at forty degrees, your reflexes are normal and the strength in your big toe is good. This points to sciatica, probably a slipped disc pressing on the nerve root."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag röntgas med magnetkamera? Jag vill veta exakt vad det är.",
+   "en": "Do I need an MRI scan? I want to know exactly what it is."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Inte i nuläget. Magnetkamera görs om det finns varningstecken eller om besvären inte förbättras på sex till åtta veckor, eftersom resultatet sällan ändrar behandlingen i början.",
+   "en": "Not at the moment. An MRI is done if there are warning signs or if the symptoms do not improve in six to eight weeks, because the result rarely changes the treatment at the beginning."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad kan jag göra åt smärtan? Jag jobbar på lager och lyfter mycket.",
+   "en": "What can I do about the pain? I work in a warehouse and lift a lot."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Håll dig i rörelse med korta promenader, undvik sängläge och tunga lyft. Jag remitterar dig till fysioterapeut för övningar och råd om lyftteknik.",
+   "en": "Keep moving with short walks, and avoid bed rest and heavy lifting. I will refer you to a physiotherapist for exercises and advice on lifting technique."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka mediciner rekommenderar du?",
+   "en": "Which medicines do you recommend?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Paracetamol regelbundet, och naproxen 250 milligram två gånger om dagen i högst tio dagar, alltid med mat för magens skull. Jag sjukskriver dig på halvtid i två veckor med lättare arbetsuppgifter.",
+   "en": "Paracetamol regularly, and naproxen, two hundred fifty milligrams twice a day for at most ten days, always with food for the sake of your stomach. I will sign you off at half time for two weeks with lighter duties."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När måste jag söka akut?",
+   "en": "When do I need to seek emergency care?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om du inte kan kissa, får domning i underlivet, eller om benet blir tydligt svagare, ska du söka akut samma dag. Det kan vara tecken på att nerverna kläms allvarligt.",
+   "en": "If you cannot urinate, get numbness in the genital area, or if your leg becomes clearly weaker, seek emergency care the same day. That can be a sign that the nerves are being squeezed seriously."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, det känns tryggt att veta. Jag bokar tid hos fysioterapeuten direkt.",
+   "en": "Thank you, it feels reassuring to know that. I will book an appointment with the physiotherapist straight away."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, välkommen. Jag förstår att du har ont i ryggen. Berätta hur det började.",
+   "answer_start": 16.29,
+   "answer_lang": "en",
+   "answer_text": "Hello, welcome. I understand you have back pain. Tell me how it started.",
+   "end": 23.32
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 24.82,
+   "orig_lang": "en",
+   "orig_text": "Three weeks ago I lifted a heavy box at work. Since then my lower back aches and the pain radiates down my left leg, all the way to my foot.",
+   "answer_start": 43.52,
+   "answer_lang": "sv",
+   "answer_text": "För tre veckor sedan lyfte jag en tung låda på jobbet. Sedan dess värker det i ländryggen och smärtan strålar ner i vänster ben, ända till foten.",
+   "end": 54.83
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 56.33,
+   "orig_lang": "sv",
+   "orig_text": "Har du domningar eller svaghet i benet? Och en viktig fråga: fungerar blåsa och tarm som vanligt?",
+   "answer_start": 72.77,
+   "answer_lang": "en",
+   "answer_text": "Do you have numbness or weakness in the leg? And an important question: are your bladder and bowel working as usual?",
+   "end": 80.83
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 82.33,
+   "orig_lang": "en",
+   "orig_text": "My big toe feels a little numb sometimes, but I can walk normally. Bladder and bowel work as usual, and no fever either.",
+   "answer_start": 99.3,
+   "answer_lang": "sv",
+   "answer_text": "Stortån känns lite domnad ibland, men jag kan gå normalt. Blåsa och tarm fungerar som vanligt, ingen feber heller.",
+   "end": 109.46
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 110.96,
+   "orig_lang": "sv",
+   "orig_text": "Har du gått ner i vikt utan anledning, eller haft cancer eller någon allvarlig sjukdom tidigare?",
+   "answer_start": 123.83,
+   "answer_lang": "en",
+   "answer_text": "Have you lost weight for no reason, or have you had cancer or any serious illness before?",
+   "end": 129.76
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 131.26,
+   "orig_lang": "en",
+   "orig_text": "No, nothing like that. The pain is worst when I sit for a long time or bend forwards.",
+   "answer_start": 144.63,
+   "answer_lang": "sv",
+   "answer_text": "Nej, ingenting sådant. Smärtan är värst när jag sitter länge eller böjer mig framåt.",
+   "end": 152.98
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 154.48,
+   "orig_lang": "sv",
+   "orig_text": "Jag undersöker ryggen och benen nu. Lägg dig på britsen, så lyfter jag benet rakt upp. Säg till när det strålar.",
+   "answer_start": 174.21,
+   "answer_lang": "en",
+   "answer_text": "I will examine your back and legs now. Lie down on the examination couch, and I will lift your leg straight up. Tell me when it radiates.",
+   "end": 184.6
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 186.1,
+   "orig_lang": "en",
+   "orig_text": "Ow, there it radiates down the leg, about when the leg is halfway up.",
+   "answer_start": 195.72,
+   "answer_lang": "sv",
+   "answer_text": "Aj, där strålar det ner i benet, ungefär när benet är halvvägs upp.",
+   "end": 201.73
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 203.23,
+   "orig_lang": "sv",
+   "orig_text": "Benlyftstestet är positivt vid 40 grader, reflexerna är normala och kraften i stortån är god. Det här talar för ischias, troligen ett diskbråck som trycker på nervroten.",
+   "answer_start": 228.62,
+   "answer_lang": "en",
+   "answer_text": "The straight leg raise test is positive at forty degrees, your reflexes are normal and the strength in your big toe is good. This points to sciatica, probably a slipped disc pressing on the nerve root.",
+   "end": 241.82
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 243.32,
+   "orig_lang": "en",
+   "orig_text": "Do I need an MRI scan? I want to know exactly what it is.",
+   "answer_start": 253.88,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag röntgas med magnetkamera? Jag vill veta exakt vad det är.",
+   "end": 260.56
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 262.06,
+   "orig_lang": "sv",
+   "orig_text": "Inte i nuläget. Magnetkamera görs om det finns varningstecken eller om besvären inte förbättras på sex till åtta veckor, eftersom resultatet sällan ändrar behandlingen i början.",
+   "answer_start": 286.59,
+   "answer_lang": "en",
+   "answer_text": "Not at the moment. An MRI is done if there are warning signs or if the symptoms do not improve in six to eight weeks, because the result rarely changes the treatment at the beginning.",
+   "end": 298.49
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 299.99,
+   "orig_lang": "en",
+   "orig_text": "What can I do about the pain? I work in a warehouse and lift a lot.",
+   "answer_start": 311.02,
+   "answer_lang": "sv",
+   "answer_text": "Vad kan jag göra åt smärtan? Jag jobbar på lager och lyfter mycket.",
+   "end": 317.5
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 319.0,
+   "orig_lang": "sv",
+   "orig_text": "Håll dig i rörelse med korta promenader, undvik sängläge och tunga lyft. Jag remitterar dig till fysioterapeut för övningar och råd om lyftteknik.",
+   "answer_start": 341.11,
+   "answer_lang": "en",
+   "answer_text": "Keep moving with short walks, and avoid bed rest and heavy lifting. I will refer you to a physiotherapist for exercises and advice on lifting technique.",
+   "end": 351.81
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 353.31,
+   "orig_lang": "en",
+   "orig_text": "Which medicines do you recommend?",
+   "answer_start": 359.4,
+   "answer_lang": "sv",
+   "answer_text": "Vilka mediciner rekommenderar du?",
+   "end": 363.12
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 364.62,
+   "orig_lang": "sv",
+   "orig_text": "Paracetamol regelbundet, och naproxen 250 milligram två gånger om dagen i högst tio dagar, alltid med mat för magens skull. Jag sjukskriver dig på halvtid i två veckor med lättare arbetsuppgifter.",
+   "answer_start": 392.49,
+   "answer_lang": "en",
+   "answer_text": "Paracetamol regularly, and naproxen, two hundred fifty milligrams twice a day for at most ten days, always with food for the sake of your stomach. I will sign you off at half time for two weeks with lighter duties.",
+   "end": 407.1
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 408.6,
+   "orig_lang": "en",
+   "orig_text": "When do I need to seek emergency care?",
+   "answer_start": 415.15,
+   "answer_lang": "sv",
+   "answer_text": "När måste jag söka akut?",
+   "end": 418.13
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 419.63,
+   "orig_lang": "sv",
+   "orig_text": "Om du inte kan kissa, får domning i underlivet, eller om benet blir tydligt svagare, ska du söka akut samma dag. Det kan vara tecken på att nerverna kläms allvarligt.",
+   "answer_start": 442.71,
+   "answer_lang": "en",
+   "answer_text": "If you cannot urinate, get numbness in the genital area, or if your leg becomes clearly weaker, seek emergency care the same day. That can be a sign that the nerves are being squeezed seriously.",
+   "end": 455.77
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 457.27,
+   "orig_lang": "en",
+   "orig_text": "Thank you, it feels reassuring to know that. I will book an appointment with the physiotherapist straight away.",
+   "answer_start": 471.85,
+   "answer_lang": "sv",
+   "answer_text": "Tack, det känns tryggt att veta. Jag bokar tid hos fysioterapeuten direkt.",
+   "end": 479.37
+  }
+ ],
+ "duration": 481.69
+}

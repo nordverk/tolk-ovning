@@ -1,0 +1,316 @@
+{
+ "title": "社区门诊：皮肤痣检查与转诊 (Vårdcentral – hudförändring och remiss)",
+ "lang": "en",
+ "priority": 25,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du ville få en hudförändring undersökt. Visa mig var den sitter och berätta hur den har förändrats.",
+   "en": "Hello, you wanted a skin change examined. Show me where it is and tell me how it has changed."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Den sitter på ryggen, mellan skulderbladen. Min fru märkte för två månader sedan att den blivit mörkare och större, kanske åtta millimeter.",
+   "en": "It is on my back, between my shoulder blades. My wife noticed two months ago that it had become darker and bigger, maybe eight millimetres."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kliar den, blöder den eller har den sår som inte läker? Har du haft många solbrännor eller hudcancer i familjen?",
+   "en": "Does it itch, bleed, or have a sore that does not heal? Have you had many sunburns, or skin cancer in the family?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Den kliar ibland och blödde en gång när jag torkade mig med handduken. Pappa tog bort ett malignt melanom vid sextio års ålder.",
+   "en": "It itches sometimes and bled once when I dried myself with a towel. My father had a malignant melanoma removed at the age of sixty."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag tittar med dermatoskop, ett förstoringsglas med ljus. Fläcken är asymmetrisk med ojämn kant och flera färger, så den behöver tas bort och undersökas.",
+   "en": "I will look with a dermatoscope, a magnifying glass with light. The spot is asymmetrical with an uneven edge and several colours, so it needs to be removed and examined."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Betyder det att det är cancer? Jag blir väldigt orolig.",
+   "en": "Does that mean it is cancer? I am very worried."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det går inte att säga säkert utan vävnadsprov. Många sådana fläckar är godartade, men med din familjehistoria ska vi inte vänta och se.",
+   "en": "It cannot be said for certain without a tissue sample. Many such spots are benign, but with your family history we should not wait and see."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur går borttagningen till, och hur lång tid tar det att få svar?",
+   "en": "How is the removal done, and how long does it take to get an answer?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi bedövar med lokalbedövning och skär bort fläcken med en liten marginal, sedan sys såret med tre, fyra stygn. Provet skickas till patologen och svaret kommer inom två till fyra veckor.",
+   "en": "We numb it with local anaesthetic and cut out the spot with a small margin, then the wound is sewn with three or four stitches. The sample is sent to pathology and the answer comes within two to four weeks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan ni göra det här på vårdcentralen, eller skickar ni remiss till hudkliniken?",
+   "en": "Can you do it here at the health centre, or do you refer to the skin clinic?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid misstanke om melanom skickar vi en skyndsam remiss enligt standardiserat vårdförlopp. Du ska få tid på hudmottagningen inom en vecka, senast den trettionde januari.",
+   "en": "When melanoma is suspected we send an urgent referral under the standardised care pathway. You should get an appointment at the dermatology clinic within a week, by the thirtieth of January at the latest."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag undvika sol och solarium under tiden? Jag har många andra födelsemärken också.",
+   "en": "Should I avoid sun and sunbeds in the meantime? I have many other moles too."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, skydda huden med kläder och solkräm med faktor femtio, och använd aldrig solarium. Hudläkaren kan gå igenom övriga märken vid besöket.",
+   "en": "Yes, protect your skin with clothes and sunscreen with factor fifty, and never use a sunbed. The dermatologist can go through your other moles at the visit."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad ska jag själv hålla koll på framöver? ABCDE-regeln har jag läst om.",
+   "en": "What should I keep an eye on myself in future? I have read about the ABCDE rule."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Precis: asymmetri, ojämn kant, flera färger, diameter över sex millimeter och förändring. Fotografera gärna märken med en linjal bredvid var tredje månad.",
+   "en": "Exactly: asymmetry, uneven border, several colours, diameter over six millimetres, and change. Photograph moles with a ruler beside them every three months."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om det visar sig vara melanom, vad händer då?",
+   "en": "If it turns out to be melanoma, what happens then?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då görs oftast en utvidgad operation och ibland undersökning av portvaktskörteln. Hudkliniken informerar dig direkt och vi följer upp här. Ring oss om du inte hört något inom tio dagar.",
+   "en": "Then usually a wider operation is done and sometimes examination of the sentinel lymph node. The skin clinic will inform you directly and we will follow up here. Call us if you have not heard anything within ten days."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack för att ni tar det på allvar. Jag väntar på kallelsen.",
+   "en": "Thank you for taking it seriously. I will wait for the appointment letter."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du ville få en hudförändring undersökt. Visa mig var den sitter och berätta hur den har förändrats.",
+   "answer_start": 16.52,
+   "answer_lang": "en",
+   "answer_text": "Hello, you wanted a skin change examined. Show me where it is and tell me how it has changed.",
+   "end": 23.62
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 25.12,
+   "orig_lang": "en",
+   "orig_text": "It is on my back, between my shoulder blades. My wife noticed two months ago that it had become darker and bigger, maybe eight millimetres.",
+   "answer_start": 43.4,
+   "answer_lang": "sv",
+   "answer_text": "Den sitter på ryggen, mellan skulderbladen. Min fru märkte för två månader sedan att den blivit mörkare och större, kanske åtta millimeter.",
+   "end": 54.61
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 56.11,
+   "orig_lang": "sv",
+   "orig_text": "Kliar den, blöder den eller har den sår som inte läker? Har du haft många solbrännor eller hudcancer i familjen?",
+   "answer_start": 74.1,
+   "answer_lang": "en",
+   "answer_text": "Does it itch, bleed, or have a sore that does not heal? Have you had many sunburns, or skin cancer in the family?",
+   "end": 82.86
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 84.36,
+   "orig_lang": "en",
+   "orig_text": "It itches sometimes and bled once when I dried myself with a towel. My father had a malignant melanoma removed at the age of sixty.",
+   "answer_start": 101.42,
+   "answer_lang": "sv",
+   "answer_text": "Den kliar ibland och blödde en gång när jag torkade mig med handduken. Pappa tog bort ett malignt melanom vid sextio års ålder.",
+   "end": 111.34
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 112.84,
+   "orig_lang": "sv",
+   "orig_text": "Jag tittar med dermatoskop, ett förstoringsglas med ljus. Fläcken är asymmetrisk med ojämn kant och flera färger, så den behöver tas bort och undersökas.",
+   "answer_start": 135.98,
+   "answer_lang": "en",
+   "answer_text": "I will look with a dermatoscope, a magnifying glass with light. The spot is asymmetrical with an uneven edge and several colours, so it needs to be removed and examined.",
+   "end": 147.43
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 148.93,
+   "orig_lang": "en",
+   "orig_text": "Does that mean it is cancer? I am very worried.",
+   "answer_start": 157.57,
+   "answer_lang": "sv",
+   "answer_text": "Betyder det att det är cancer? Jag blir väldigt orolig.",
+   "end": 163.69
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 165.19,
+   "orig_lang": "sv",
+   "orig_text": "Det går inte att säga säkert utan vävnadsprov. Många sådana fläckar är godartade, men med din familjehistoria ska vi inte vänta och se.",
+   "answer_start": 185.52,
+   "answer_lang": "en",
+   "answer_text": "It cannot be said for certain without a tissue sample. Many such spots are benign, but with your family history we should not wait and see.",
+   "end": 195.27
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 196.77,
+   "orig_lang": "en",
+   "orig_text": "How is the removal done, and how long does it take to get an answer?",
+   "answer_start": 205.88,
+   "answer_lang": "sv",
+   "answer_text": "Hur går borttagningen till, och hur lång tid tar det att få svar?",
+   "end": 210.93
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 212.43,
+   "orig_lang": "sv",
+   "orig_text": "Vi bedövar med lokalbedövning och skär bort fläcken med en liten marginal, sedan sys såret med tre, fyra stygn. Provet skickas till patologen och svaret kommer inom två till fyra veckor.",
+   "answer_start": 237.84,
+   "answer_lang": "en",
+   "answer_text": "We numb it with local anaesthetic and cut out the spot with a small margin, then the wound is sewn with three or four stitches. The sample is sent to pathology and the answer comes within two to four weeks.",
+   "end": 251.19
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 252.69,
+   "orig_lang": "en",
+   "orig_text": "Can you do it here at the health centre, or do you refer to the skin clinic?",
+   "answer_start": 262.08,
+   "answer_lang": "sv",
+   "answer_text": "Kan ni göra det här på vårdcentralen, eller skickar ni remiss till hudkliniken?",
+   "end": 268.09
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 269.59,
+   "orig_lang": "sv",
+   "orig_text": "Vid misstanke om melanom skickar vi en skyndsam remiss enligt standardiserat vårdförlopp. Du ska få tid på hudmottagningen inom en vecka, senast den trettionde januari.",
+   "answer_start": 293.27,
+   "answer_lang": "en",
+   "answer_text": "When melanoma is suspected we send an urgent referral under the standardised care pathway. You should get an appointment at the dermatology clinic within a week, by the thirtieth of January at the latest.",
+   "end": 306.57
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 308.07,
+   "orig_lang": "en",
+   "orig_text": "Should I avoid sun and sunbeds in the meantime? I have many other moles too.",
+   "answer_start": 319.8,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag undvika sol och solarium under tiden? Jag har många andra födelsemärken också.",
+   "end": 327.89
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 329.39,
+   "orig_lang": "sv",
+   "orig_text": "Ja, skydda huden med kläder och solkräm med faktor femtio, och använd aldrig solarium. Hudläkaren kan gå igenom övriga märken vid besöket.",
+   "answer_start": 351.03,
+   "answer_lang": "en",
+   "answer_text": "Yes, protect your skin with clothes and sunscreen with factor fifty, and never use a sunbed. The dermatologist can go through your other moles at the visit.",
+   "end": 362.0
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 363.5,
+   "orig_lang": "en",
+   "orig_text": "What should I keep an eye on myself in future? I have read about the ABCDE rule.",
+   "answer_start": 376.59,
+   "answer_lang": "sv",
+   "answer_text": "Vad ska jag själv hålla koll på framöver? ABCDE-regeln har jag läst om.",
+   "end": 383.24
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 384.74,
+   "orig_lang": "sv",
+   "orig_text": "Precis: asymmetri, ojämn kant, flera färger, diameter över sex millimeter och förändring. Fotografera gärna märken med en linjal bredvid var tredje månad.",
+   "answer_start": 410.31,
+   "answer_lang": "en",
+   "answer_text": "Exactly: asymmetry, uneven border, several colours, diameter over six millimetres, and change. Photograph moles with a ruler beside them every three months.",
+   "end": 422.93
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 424.43,
+   "orig_lang": "en",
+   "orig_text": "If it turns out to be melanoma, what happens then?",
+   "answer_start": 432.09,
+   "answer_lang": "sv",
+   "answer_text": "Om det visar sig vara melanom, vad händer då?",
+   "end": 436.15
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 437.65,
+   "orig_lang": "sv",
+   "orig_text": "Då görs oftast en utvidgad operation och ibland undersökning av portvaktskörteln. Hudkliniken informerar dig direkt och vi följer upp här. Ring oss om du inte hört något inom tio dagar.",
+   "answer_start": 465.65,
+   "answer_lang": "en",
+   "answer_text": "Then usually a wider operation is done and sometimes examination of the sentinel lymph node. The skin clinic will inform you directly and we will follow up here. Call us if you have not heard anything within ten days.",
+   "end": 480.55
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 482.05,
+   "orig_lang": "en",
+   "orig_text": "Thank you for taking it seriously. I will wait for the appointment letter.",
+   "answer_start": 492.66,
+   "answer_lang": "sv",
+   "answer_text": "Tack för att ni tar det på allvar. Jag väntar på kallelsen.",
+   "end": 498.45
+  }
+ ],
+ "duration": 500.77
+}

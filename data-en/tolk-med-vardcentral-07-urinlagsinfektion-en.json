@@ -1,0 +1,316 @@
+{
+ "title": "社区门诊：尿路感染 (Vårdcentral – urinvägsinfektion)",
+ "lang": "en",
+ "priority": 7,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, välkommen. Du söker för besvär när du kissar, stämmer det?",
+   "en": "Hello, welcome. You have come in with trouble when you urinate, is that right?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, sedan två dagar svider det jättemycket när jag kissar, och jag måste gå på toaletten hela tiden, fast det bara kommer lite.",
+   "en": "Yes, for two days it has stung a lot when I urinate, and I have to go to the toilet all the time, even though only a little comes out."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du sett blod i urinen, haft feber eller ont i ryggen eller sidan?",
+   "en": "Have you seen blood in your urine, had a fever, or pain in your back or side?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Urinen var lite rosa i morse. Temperaturen var 37,8, men jag har ingen ryggsmärta och mår inte illa.",
+   "en": "My urine was a little pink this morning. My temperature was thirty-seven point eight, but I have no back pain and I do not feel sick."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du haft urinvägsinfektion förut? Och när hade du senaste mens, kan du vara gravid?",
+   "en": "Have you had a urinary tract infection before? And when was your last period — could you be pregnant?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag hade en infektion förra året som gick över med antibiotika. Mensen kom för två veckor sedan, så gravid är jag inte.",
+   "en": "I had an infection last year that went away with antibiotics. My period came two weeks ago, so I am not pregnant."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag undersöker magen och tar ett urinprov med teststicka. Det visar vita blodkroppar och nitrit, vilket talar starkt för bakterier i urinen.",
+   "en": "I will examine your abdomen and take a urine test with a dipstick. It shows white blood cells and nitrite, which strongly suggests bacteria in the urine."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver provet skickas till laboratoriet?",
+   "en": "Does the sample need to be sent to the laboratory?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, vi skickar en urinodling för att se vilken bakterie det är och att antibiotikan biter. Men vi börjar behandlingen redan i dag eftersom besvären är tydliga.",
+   "en": "Yes, we will send a urine culture to see which bacterium it is and that the antibiotic works. But we will start treatment today, since your symptoms are clear."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilken medicin får jag, och hur länge?",
+   "en": "Which medicine will I get, and for how long?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Pivmecillinam 200 milligram tre gånger om dagen i fem dagar. Drick ordentligt med vatten och kissa när du behöver, håll dig inte.",
+   "en": "Pivmecillinam, two hundred milligrams three times a day for five days. Drink plenty of water and urinate when you need to — do not hold it in."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag ta något mot svedan och värken nere i magen?",
+   "en": "Can I take anything for the stinging and the ache low in my abdomen?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Paracetamol hjälper mot värken. Svedan brukar minska redan efter ett dygn med antibiotika, men fullfölj kuren ändå.",
+   "en": "Paracetamol helps with the ache. The stinging usually eases after just one day on antibiotics, but finish the course anyway."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det något jag kan göra för att slippa få det igen?",
+   "en": "Is there anything I can do to avoid getting it again?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kissa efter samlag, torka framifrån och bakåt och drick tillräckligt. Tranbärsjuice har osäker effekt, men det skadar inte.",
+   "en": "Urinate after intercourse, wipe from front to back, and drink enough. Cranberry juice has an uncertain effect, but it does no harm."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag höra av mig igen?",
+   "en": "When should I get in touch again?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om du får feber över 38,5, frossa, ont i sidan eller kräks kan infektionen ha gått upp i njurarna, då ska du söka vård samma dag. Samma sak om besvären inte minskat efter tre dagar.",
+   "en": "If you get a fever over thirty-eight point five, shivering, pain in your side or vomiting, the infection may have spread up to your kidneys, and then you should seek care the same day. The same applies if the symptoms have not eased after three days."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack så mycket. Jag hämtar medicinen direkt efter besöket.",
+   "en": "Thank you very much. I will pick up the medicine straight after the visit."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, välkommen. Du söker för besvär när du kissar, stämmer det?",
+   "answer_start": 13.24,
+   "answer_lang": "en",
+   "answer_text": "Hello, welcome. You have come in with trouble when you urinate, is that right?",
+   "end": 19.58
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 21.08,
+   "orig_lang": "en",
+   "orig_text": "Yes, for two days it has stung a lot when I urinate, and I have to go to the toilet all the time, even though only a little comes out.",
+   "answer_start": 36.88,
+   "answer_lang": "sv",
+   "answer_text": "Ja, sedan två dagar svider det jättemycket när jag kissar, och jag måste gå på toaletten hela tiden, fast det bara kommer lite.",
+   "end": 45.12
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 46.62,
+   "orig_lang": "sv",
+   "orig_text": "Har du sett blod i urinen, haft feber eller ont i ryggen eller sidan?",
+   "answer_start": 57.95,
+   "answer_lang": "en",
+   "answer_text": "Have you seen blood in your urine, had a fever, or pain in your back or side?",
+   "end": 63.3
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 64.8,
+   "orig_lang": "en",
+   "orig_text": "My urine was a little pink this morning. My temperature was thirty-seven point eight, but I have no back pain and I do not feel sick.",
+   "answer_start": 82.1,
+   "answer_lang": "sv",
+   "answer_text": "Urinen var lite rosa i morse. Temperaturen var 37,8, men jag har ingen ryggsmärta och mår inte illa.",
+   "end": 91.78
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 93.28,
+   "orig_lang": "sv",
+   "orig_text": "Har du haft urinvägsinfektion förut? Och när hade du senaste mens, kan du vara gravid?",
+   "answer_start": 108.54,
+   "answer_lang": "en",
+   "answer_text": "Have you had a urinary tract infection before? And when was your last period — could you be pregnant?",
+   "end": 115.89
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 117.39,
+   "orig_lang": "en",
+   "orig_text": "I had an infection last year that went away with antibiotics. My period came two weeks ago, so I am not pregnant.",
+   "answer_start": 133.85,
+   "answer_lang": "sv",
+   "answer_text": "Jag hade en infektion förra året som gick över med antibiotika. Mensen kom för två veckor sedan, så gravid är jag inte.",
+   "end": 143.7
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 145.2,
+   "orig_lang": "sv",
+   "orig_text": "Jag undersöker magen och tar ett urinprov med teststicka. Det visar vita blodkroppar och nitrit, vilket talar starkt för bakterier i urinen.",
+   "answer_start": 166.35,
+   "answer_lang": "en",
+   "answer_text": "I will examine your abdomen and take a urine test with a dipstick. It shows white blood cells and nitrite, which strongly suggests bacteria in the urine.",
+   "end": 176.99
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 178.49,
+   "orig_lang": "en",
+   "orig_text": "Does the sample need to be sent to the laboratory?",
+   "answer_start": 185.26,
+   "answer_lang": "sv",
+   "answer_text": "Behöver provet skickas till laboratoriet?",
+   "end": 189.51
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 191.01,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vi skickar en urinodling för att se vilken bakterie det är och att antibiotikan biter. Men vi börjar behandlingen redan i dag eftersom besvären är tydliga.",
+   "answer_start": 214.15,
+   "answer_lang": "en",
+   "answer_text": "Yes, we will send a urine culture to see which bacterium it is and that the antibiotic works. But we will start treatment today, since your symptoms are clear.",
+   "end": 225.02
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 226.52,
+   "orig_lang": "en",
+   "orig_text": "Which medicine will I get, and for how long?",
+   "answer_start": 233.71,
+   "answer_lang": "sv",
+   "answer_text": "Vilken medicin får jag, och hur länge?",
+   "end": 237.65
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 239.15,
+   "orig_lang": "sv",
+   "orig_text": "Pivmecillinam 200 milligram tre gånger om dagen i fem dagar. Drick ordentligt med vatten och kissa när du behöver, håll dig inte.",
+   "answer_start": 259.01,
+   "answer_lang": "en",
+   "answer_text": "Pivmecillinam, two hundred milligrams three times a day for five days. Drink plenty of water and urinate when you need to — do not hold it in.",
+   "end": 269.35
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 270.85,
+   "orig_lang": "en",
+   "orig_text": "Can I take anything for the stinging and the ache low in my abdomen?",
+   "answer_start": 279.02,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag ta något mot svedan och värken nere i magen?",
+   "end": 283.49
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 284.99,
+   "orig_lang": "sv",
+   "orig_text": "Paracetamol hjälper mot värken. Svedan brukar minska redan efter ett dygn med antibiotika, men fullfölj kuren ändå.",
+   "answer_start": 303.95,
+   "answer_lang": "en",
+   "answer_text": "Paracetamol helps with the ache. The stinging usually eases after just one day on antibiotics, but finish the course anyway.",
+   "end": 313.36
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 314.86,
+   "orig_lang": "en",
+   "orig_text": "Is there anything I can do to avoid getting it again?",
+   "answer_start": 322.1,
+   "answer_lang": "sv",
+   "answer_text": "Finns det något jag kan göra för att slippa få det igen?",
+   "end": 326.14
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 327.64,
+   "orig_lang": "sv",
+   "orig_text": "Kissa efter samlag, torka framifrån och bakåt och drick tillräckligt. Tranbärsjuice har osäker effekt, men det skadar inte.",
+   "answer_start": 347.67,
+   "answer_lang": "en",
+   "answer_text": "Urinate after intercourse, wipe from front to back, and drink enough. Cranberry juice has an uncertain effect, but it does no harm.",
+   "end": 357.44
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 358.94,
+   "orig_lang": "en",
+   "orig_text": "When should I get in touch again?",
+   "answer_start": 364.84,
+   "answer_lang": "sv",
+   "answer_text": "När ska jag höra av mig igen?",
+   "end": 368.13
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 369.63,
+   "orig_lang": "sv",
+   "orig_text": "Om du får feber över 38,5, frossa, ont i sidan eller kräks kan infektionen ha gått upp i njurarna, då ska du söka vård samma dag. Samma sak om besvären inte minskat efter tre dagar.",
+   "answer_start": 397.12,
+   "answer_lang": "en",
+   "answer_text": "If you get a fever over thirty-eight point five, shivering, pain in your side or vomiting, the infection may have spread up to your kidneys, and then you should seek care the same day. The same applies if the symptoms have not eased after three days.",
+   "end": 412.55
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 414.05,
+   "orig_lang": "en",
+   "orig_text": "Thank you very much. I will pick up the medicine straight after the visit.",
+   "answer_start": 424.66,
+   "answer_lang": "sv",
+   "answer_text": "Tack så mycket. Jag hämtar medicinen direkt efter besöket.",
+   "end": 430.97
+  }
+ ],
+ "duration": 433.29
+}

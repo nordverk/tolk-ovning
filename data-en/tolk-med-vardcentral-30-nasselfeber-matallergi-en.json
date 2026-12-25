@@ -1,0 +1,316 @@
+{
+ "title": "社区门诊：荨麻疹与食物过敏 (Vårdcentral – nässelfeber och matallergi)",
+ "lang": "en",
+ "priority": 30,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du sökte akut för nässelfeber i går kväll. Berätta vad som hände.",
+   "en": "Hello, you sought emergency care for hives last night. Tell me what happened."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Efter middagen med räkor och nötter fick jag kliande röda upphöjningar över hela kroppen inom en halvtimme. Läpparna svullnade lite.",
+   "en": "After dinner with prawns and nuts I got itchy red raised welts all over my body within half an hour. My lips swelled a little."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Fick du svårt att andas, heshet, yrsel eller magsmärtor? Tog du någon medicin, och vad hjälpte?",
+   "en": "Did you have difficulty breathing, hoarseness, dizziness or stomach pain? Did you take any medicine, and what helped?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ingen andnöd, men det kliade fruktansvärt. Jag tog cetirizin tio milligram och det la sig efter några timmar. I dag är huden nästan normal.",
+   "en": "No shortness of breath, but it itched terribly. I took cetirizine, ten milligrams, and it settled after a few hours. Today my skin is almost normal."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har det hänt förut? Har du astma, eksem eller pollenallergi, och tål du jordnötter annars?",
+   "en": "Has it happened before? Do you have asthma, eczema or pollen allergy, and do you normally tolerate peanuts?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Förra sommaren fick jag klåda i munnen av hasselnötter. Jag har lindrig pollenallergi på våren men ingen astma.",
+   "en": "Last summer I got itching in my mouth from hazelnuts. I have mild pollen allergy in spring but no asthma."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det kan vara matallergi, men nässelfeber kan också utlösas av infektion, stress eller värktabletter som ibuprofen. Tog du något sådant?",
+   "en": "It can be food allergy, but hives can also be triggered by infection, stress or painkillers such as ibuprofen. Did you take anything like that?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tog ibuprofen mot huvudvärk samma eftermiddag. Spelar det roll?",
+   "en": "I took ibuprofen for headache the same afternoon. Does that matter?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, NSAID-preparat kan förvärra nässelfeber. Vi tar blodprov för specifikt IgE mot räkor, hasselnöt och jordnöt, men provet måste tolkas tillsammans med historien.",
+   "en": "Yes, NSAID preparations can worsen hives. We will take a blood test for specific IgE against prawns, hazelnut and peanut, but the test must be interpreted together with the history."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag undvika alla nötter och skaldjur tills svaret kommer? Det blir svårt på restaurang.",
+   "en": "Should I avoid all nuts and shellfish until the result comes? That will be difficult in restaurants."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Undvik räkor och hasselnötter tills vi vet mer, läs innehållsförteckningar och fråga på restaurang. Du behöver inte undvika allt annat utan anledning.",
+   "en": "Avoid prawns and hazelnuts until we know more, read ingredient lists and ask in restaurants. You do not need to avoid everything else without reason."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag en adrenalinspruta, en EpiPen? Jag har läst om anafylaxi.",
+   "en": "Do I need an adrenaline injector, an EpiPen? I have read about anaphylaxis."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Eftersom läpparna svullnade skriver jag ut adrenalinpenna för säkerhets skull och visar hur den används i låret. Ring alltid 112 efter att du använt den.",
+   "en": "Since your lips swelled, I will prescribe an adrenaline pen to be safe and show how it is used in the thigh. Always call one one two after you have used it."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur länge håller pennan, och ska jag ha den med mig överallt?",
+   "en": "How long does the pen keep, and should I carry it everywhere?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Den håller ungefär ett år; kontrollera utgångsdatumet och förvara den i rumstemperatur. Ha den med dig, särskilt vid måltider ute, och informera familjen.",
+   "en": "It keeps for about a year; check the expiry date and store it at room temperature. Carry it with you, especially when eating out, and inform your family."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När får jag provsvaren, och behöver jag remiss till allergimottagningen?",
+   "en": "When will I get the test results, and do I need a referral to the allergy clinic?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Svaren kommer inom två veckor och jag ringer dig den sjätte februari. Vid positivt prov eller osäkerhet remitterar jag till allergimottagningen för pricktest och rådgivning.",
+   "en": "The results come within two weeks and I will call you on the sixth of February. With a positive test or uncertainty I will refer you to the allergy clinic for skin prick testing and advice."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Jag hämtar pennan på apoteket och övar med träningsversionen hemma.",
+   "en": "Thank you. I will pick up the pen at the pharmacy and practise with the trainer version at home."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du sökte akut för nässelfeber i går kväll. Berätta vad som hände.",
+   "answer_start": 13.85,
+   "answer_lang": "en",
+   "answer_text": "Hello, you sought emergency care for hives last night. Tell me what happened.",
+   "end": 20.41
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 21.91,
+   "orig_lang": "en",
+   "orig_text": "After dinner with prawns and nuts I got itchy red raised welts all over my body within half an hour. My lips swelled a little.",
+   "answer_start": 38.27,
+   "answer_lang": "sv",
+   "answer_text": "Efter middagen med räkor och nötter fick jag kliande röda upphöjningar över hela kroppen inom en halvtimme. Läpparna svullnade lite.",
+   "end": 48.45
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 49.95,
+   "orig_lang": "sv",
+   "orig_text": "Fick du svårt att andas, heshet, yrsel eller magsmärtor? Tog du någon medicin, och vad hjälpte?",
+   "answer_start": 67.33,
+   "answer_lang": "en",
+   "answer_text": "Did you have difficulty breathing, hoarseness, dizziness or stomach pain? Did you take any medicine, and what helped?",
+   "end": 76.18
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 77.68,
+   "orig_lang": "en",
+   "orig_text": "No shortness of breath, but it itched terribly. I took cetirizine, ten milligrams, and it settled after a few hours. Today my skin is almost normal.",
+   "answer_start": 99.66,
+   "answer_lang": "sv",
+   "answer_text": "Ingen andnöd, men det kliade fruktansvärt. Jag tog cetirizin tio milligram och det la sig efter några timmar. I dag är huden nästan normal.",
+   "end": 112.74
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 114.24,
+   "orig_lang": "sv",
+   "orig_text": "Har det hänt förut? Har du astma, eksem eller pollenallergi, och tål du jordnötter annars?",
+   "answer_start": 129.89,
+   "answer_lang": "en",
+   "answer_text": "Has it happened before? Do you have asthma, eczema or pollen allergy, and do you normally tolerate peanuts?",
+   "end": 138.2
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 139.7,
+   "orig_lang": "en",
+   "orig_text": "Last summer I got itching in my mouth from hazelnuts. I have mild pollen allergy in spring but no asthma.",
+   "answer_start": 154.66,
+   "answer_lang": "sv",
+   "answer_text": "Förra sommaren fick jag klåda i munnen av hasselnötter. Jag har lindrig pollenallergi på våren men ingen astma.",
+   "end": 163.93
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 165.43,
+   "orig_lang": "sv",
+   "orig_text": "Det kan vara matallergi, men nässelfeber kan också utlösas av infektion, stress eller värktabletter som ibuprofen. Tog du något sådant?",
+   "answer_start": 186.87,
+   "answer_lang": "en",
+   "answer_text": "It can be food allergy, but hives can also be triggered by infection, stress or painkillers such as ibuprofen. Did you take anything like that?",
+   "end": 197.38
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 198.88,
+   "orig_lang": "en",
+   "orig_text": "I took ibuprofen for headache the same afternoon. Does that matter?",
+   "answer_start": 209.67,
+   "answer_lang": "sv",
+   "answer_text": "Jag tog ibuprofen mot huvudvärk samma eftermiddag. Spelar det roll?",
+   "end": 216.64
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 218.14,
+   "orig_lang": "sv",
+   "orig_text": "Ja, NSAID-preparat kan förvärra nässelfeber. Vi tar blodprov för specifikt IgE mot räkor, hasselnöt och jordnöt, men provet måste tolkas tillsammans med historien.",
+   "answer_start": 244.37,
+   "answer_lang": "en",
+   "answer_text": "Yes, NSAID preparations can worsen hives. We will take a blood test for specific IgE against prawns, hazelnut and peanut, but the test must be interpreted together with the history.",
+   "end": 257.52
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 259.02,
+   "orig_lang": "en",
+   "orig_text": "Should I avoid all nuts and shellfish until the result comes? That will be difficult in restaurants.",
+   "answer_start": 272.29,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag undvika alla nötter och skaldjur tills svaret kommer? Det blir svårt på restaurang.",
+   "end": 280.03
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 281.53,
+   "orig_lang": "sv",
+   "orig_text": "Undvik räkor och hasselnötter tills vi vet mer, läs innehållsförteckningar och fråga på restaurang. Du behöver inte undvika allt annat utan anledning.",
+   "answer_start": 302.98,
+   "answer_lang": "en",
+   "answer_text": "Avoid prawns and hazelnuts until we know more, read ingredient lists and ask in restaurants. You do not need to avoid everything else without reason.",
+   "end": 313.59
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 315.09,
+   "orig_lang": "en",
+   "orig_text": "Do I need an adrenaline injector, an EpiPen? I have read about anaphylaxis.",
+   "answer_start": 327.29,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag en adrenalinspruta, en EpiPen? Jag har läst om anafylaxi.",
+   "end": 335.65
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 337.15,
+   "orig_lang": "sv",
+   "orig_text": "Eftersom läpparna svullnade skriver jag ut adrenalinpenna för säkerhets skull och visar hur den används i låret. Ring alltid 112 efter att du använt den.",
+   "answer_start": 358.35,
+   "answer_lang": "en",
+   "answer_text": "Since your lips swelled, I will prescribe an adrenaline pen to be safe and show how it is used in the thigh. Always call one one two after you have used it.",
+   "end": 368.75
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 370.25,
+   "orig_lang": "en",
+   "orig_text": "How long does the pen keep, and should I carry it everywhere?",
+   "answer_start": 378.14,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge håller pennan, och ska jag ha den med mig överallt?",
+   "end": 382.87
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 384.37,
+   "orig_lang": "sv",
+   "orig_text": "Den håller ungefär ett år; kontrollera utgångsdatumet och förvara den i rumstemperatur. Ha den med dig, särskilt vid måltider ute, och informera familjen.",
+   "answer_start": 407.93,
+   "answer_lang": "en",
+   "answer_text": "It keeps for about a year; check the expiry date and store it at room temperature. Carry it with you, especially when eating out, and inform your family.",
+   "end": 418.46
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 419.96,
+   "orig_lang": "en",
+   "orig_text": "When will I get the test results, and do I need a referral to the allergy clinic?",
+   "answer_start": 430.1,
+   "answer_lang": "sv",
+   "answer_text": "När får jag provsvaren, och behöver jag remiss till allergimottagningen?",
+   "end": 435.57
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 437.07,
+   "orig_lang": "sv",
+   "orig_text": "Svaren kommer inom två veckor och jag ringer dig den sjätte februari. Vid positivt prov eller osäkerhet remitterar jag till allergimottagningen för pricktest och rådgivning.",
+   "answer_start": 460.54,
+   "answer_lang": "en",
+   "answer_text": "The results come within two weeks and I will call you on the sixth of February. With a positive test or uncertainty I will refer you to the allergy clinic for skin prick testing and advice.",
+   "end": 472.25
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 473.75,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I will pick up the pen at the pharmacy and practise with the trainer version at home.",
+   "answer_start": 486.23,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag hämtar pennan på apoteket och övar med träningsversionen hemma.",
+   "end": 493.03
+  }
+ ],
+ "duration": 495.35
+}

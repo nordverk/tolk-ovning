@@ -1,0 +1,316 @@
+{
+ "title": "社区门诊：更年期 (Vårdcentral – klimakteriet)",
+ "lang": "en",
+ "priority": 23,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du sökte för värmevallningar och sömnproblem. Hur länge har det pågått?",
+   "en": "Hello, you have come in with hot flushes and sleep problems. How long has it been going on?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "I ungefär ett år. Jag vaknar tre, fyra gånger per natt genomsvettig och måste byta pyjamas. På dagen kommer vallningarna kanske tio gånger.",
+   "en": "About a year. I wake up three or four times a night drenched in sweat and have to change my pyjamas. During the day the flushes come maybe ten times."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hur är menstruationen nu? Du är femtiotvå år, har mensen upphört helt?",
+   "en": "How are your periods now? You are fifty-two — have your periods stopped completely?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Sista mensen var för åtta månader sedan. Innan dess var den oregelbunden i två år. Jag känner mig också nedstämd och har svårt att koncentrera mig.",
+   "en": "My last period was eight months ago. Before that it was irregular for two years. I also feel low and have difficulty concentrating."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det passar med klimakteriet. Har du torra slemhinnor, ledvärk eller urinläckage? Finns det bröstcancer eller blodpropp i familjen?",
+   "en": "That fits with the menopause. Do you have dry mucous membranes, joint pain or urine leakage? Is there breast cancer or blood clots in the family?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Slemhinnorna är torra och det svider ibland. Mamma fick bröstcancer vid sjuttio, men ingen blodpropp vad jag vet.",
+   "en": "My mucous membranes are dry and it stings sometimes. My mother got breast cancer at seventy, but no blood clots as far as I know."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi mäter blodtrycket och tar prover för sköldkörtel och blodvärde för att utesluta annat. Har du provat något själv mot vallningarna?",
+   "en": "We will measure your blood pressure and take tests for thyroid and blood count to rule out other causes. Have you tried anything yourself for the flushes?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har provat naturmedel med silverax i två månader utan effekt. Jag undrar över hormonbehandling, men är rädd för cancer.",
+   "en": "I tried a natural product with black cohosh for two months without effect. I am wondering about hormone treatment, but I am afraid of cancer."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hormonbehandling med östrogen är effektivast mot vallningar. Eftersom du har livmodern kvar behövs också gestagen för att skydda livmoderslemhinnan.",
+   "en": "Hormone treatment with oestrogen is most effective against flushes. Since you still have your uterus, a progestogen is also needed to protect the lining of the uterus."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur stor är risken egentligen, och hur länge kan man behandla?",
+   "en": "How big is the risk really, and how long can one be treated?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "För friska kvinnor under sextio är nyttan oftast större än risken. Bröstcancerrisken ökar något vid lång behandling, särskilt efter fem år, så vi utvärderar varje år.",
+   "en": "For healthy women under sixty, the benefit is usually greater than the risk. The breast cancer risk increases somewhat with long treatment, especially after five years, so we evaluate every year."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det plåster i stället för tabletter? Jag har haft gallsten tidigare.",
+   "en": "Are there patches instead of tablets? I have had gallstones before."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, östrogenplåster eller gel ger lägre risk för blodpropp än tabletter och passar bra vid gallbesvär. Gestagen kan ges som hormonspiral.",
+   "en": "Yes, oestrogen patches or gel give a lower risk of blood clots than tablets and suit gallbladder problems well. The progestogen can be given as a hormonal coil."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad gör jag mot torrheten i underlivet? Det påverkar samlivet.",
+   "en": "What can I do about the dryness in the genital area? It affects my sex life."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Lokal östrogenkräm eller vagitorier två gånger i veckan hjälper och tas upp minimalt i kroppen. Den kan användas länge och även tillsammans med systemisk behandling.",
+   "en": "Local oestrogen cream or vaginal tablets twice a week help and are absorbed minimally into the body. They can be used for a long time and also together with systemic treatment."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När märker jag om behandlingen fungerar, och när ska jag komma tillbaka?",
+   "en": "When will I notice if the treatment works, and when should I come back?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vallningarna brukar minska inom två till fyra veckor. Vi ses om tre månader, den artonde april, och du ska söka vid oväntad blödning efter menopaus.",
+   "en": "The flushes usually decrease within two to four weeks. We will meet in three months, on the eighteenth of April, and you should seek care for unexpected bleeding after menopause."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, det känns tryggt att få det förklarat. Jag vill prova plåster.",
+   "en": "Thank you, it feels reassuring to have it explained. I would like to try patches."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du sökte för värmevallningar och sömnproblem. Hur länge har det pågått?",
+   "answer_start": 14.04,
+   "answer_lang": "en",
+   "answer_text": "Hello, you have come in with hot flushes and sleep problems. How long has it been going on?",
+   "end": 20.83
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 22.33,
+   "orig_lang": "en",
+   "orig_text": "About a year. I wake up three or four times a night drenched in sweat and have to change my pyjamas. During the day the flushes come maybe ten times.",
+   "answer_start": 43.75,
+   "answer_lang": "sv",
+   "answer_text": "I ungefär ett år. Jag vaknar tre, fyra gånger per natt genomsvettig och måste byta pyjamas. På dagen kommer vallningarna kanske tio gånger.",
+   "end": 56.43
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 57.93,
+   "orig_lang": "sv",
+   "orig_text": "Hur är menstruationen nu? Du är femtiotvå år, har mensen upphört helt?",
+   "answer_start": 72.54,
+   "answer_lang": "en",
+   "answer_text": "How are your periods now? You are fifty-two — have your periods stopped completely?",
+   "end": 78.87
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 80.37,
+   "orig_lang": "en",
+   "orig_text": "My last period was eight months ago. Before that it was irregular for two years. I also feel low and have difficulty concentrating.",
+   "answer_start": 99.96,
+   "answer_lang": "sv",
+   "answer_text": "Sista mensen var för åtta månader sedan. Innan dess var den oregelbunden i två år. Jag känner mig också nedstämd och har svårt att koncentrera mig.",
+   "end": 113.11
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 114.61,
+   "orig_lang": "sv",
+   "orig_text": "Det passar med klimakteriet. Har du torra slemhinnor, ledvärk eller urinläckage? Finns det bröstcancer eller blodpropp i familjen?",
+   "answer_start": 137.43,
+   "answer_lang": "en",
+   "answer_text": "That fits with the menopause. Do you have dry mucous membranes, joint pain or urine leakage? Is there breast cancer or blood clots in the family?",
+   "end": 148.42
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 149.92,
+   "orig_lang": "en",
+   "orig_text": "My mucous membranes are dry and it stings sometimes. My mother got breast cancer at seventy, but no blood clots as far as I know.",
+   "answer_start": 167.97,
+   "answer_lang": "sv",
+   "answer_text": "Slemhinnorna är torra och det svider ibland. Mamma fick bröstcancer vid sjuttio, men ingen blodpropp vad jag vet.",
+   "end": 177.6
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 179.1,
+   "orig_lang": "sv",
+   "orig_text": "Vi mäter blodtrycket och tar prover för sköldkörtel och blodvärde för att utesluta annat. Har du provat något själv mot vallningarna?",
+   "answer_start": 198.62,
+   "answer_lang": "en",
+   "answer_text": "We will measure your blood pressure and take tests for thyroid and blood count to rule out other causes. Have you tried anything yourself for the flushes?",
+   "end": 208.42
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 209.92,
+   "orig_lang": "en",
+   "orig_text": "I tried a natural product with black cohosh for two months without effect. I am wondering about hormone treatment, but I am afraid of cancer.",
+   "answer_start": 228.15,
+   "answer_lang": "sv",
+   "answer_text": "Jag har provat naturmedel med silverax i två månader utan effekt. Jag undrar över hormonbehandling, men är rädd för cancer.",
+   "end": 239.11
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 240.61,
+   "orig_lang": "sv",
+   "orig_text": "Hormonbehandling med östrogen är effektivast mot vallningar. Eftersom du har livmodern kvar behövs också gestagen för att skydda livmoderslemhinnan.",
+   "answer_start": 261.63,
+   "answer_lang": "en",
+   "answer_text": "Hormone treatment with oestrogen is most effective against flushes. Since you still have your uterus, a progestogen is also needed to protect the lining of the uterus.",
+   "end": 272.89
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 274.39,
+   "orig_lang": "en",
+   "orig_text": "How big is the risk really, and how long can one be treated?",
+   "answer_start": 282.84,
+   "answer_lang": "sv",
+   "answer_text": "Hur stor är risken egentligen, och hur länge kan man behandla?",
+   "end": 287.96
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 289.46,
+   "orig_lang": "sv",
+   "orig_text": "För friska kvinnor under sextio är nyttan oftast större än risken. Bröstcancerrisken ökar något vid lång behandling, särskilt efter fem år, så vi utvärderar varje år.",
+   "answer_start": 313.82,
+   "answer_lang": "en",
+   "answer_text": "For healthy women under sixty, the benefit is usually greater than the risk. The breast cancer risk increases somewhat with long treatment, especially after five years, so we evaluate every year.",
+   "end": 327.19
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 328.69,
+   "orig_lang": "en",
+   "orig_text": "Are there patches instead of tablets? I have had gallstones before.",
+   "answer_start": 339.34,
+   "answer_lang": "sv",
+   "answer_text": "Finns det plåster i stället för tabletter? Jag har haft gallsten tidigare.",
+   "end": 346.44
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 347.94,
+   "orig_lang": "sv",
+   "orig_text": "Ja, östrogenplåster eller gel ger lägre risk för blodpropp än tabletter och passar bra vid gallbesvär. Gestagen kan ges som hormonspiral.",
+   "answer_start": 369.66,
+   "answer_lang": "en",
+   "answer_text": "Yes, oestrogen patches or gel give a lower risk of blood clots than tablets and suit gallbladder problems well. The progestogen can be given as a hormonal coil.",
+   "end": 381.15
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 382.65,
+   "orig_lang": "en",
+   "orig_text": "What can I do about the dryness in the genital area? It affects my sex life.",
+   "answer_start": 394.66,
+   "answer_lang": "sv",
+   "answer_text": "Vad gör jag mot torrheten i underlivet? Det påverkar samlivet.",
+   "end": 401.62
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 403.12,
+   "orig_lang": "sv",
+   "orig_text": "Lokal östrogenkräm eller vagitorier två gånger i veckan hjälper och tas upp minimalt i kroppen. Den kan användas länge och även tillsammans med systemisk behandling.",
+   "answer_start": 426.21,
+   "answer_lang": "en",
+   "answer_text": "Local oestrogen cream or vaginal tablets twice a week help and are absorbed minimally into the body. They can be used for a long time and also together with systemic treatment.",
+   "end": 437.83
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 439.33,
+   "orig_lang": "en",
+   "orig_text": "When will I notice if the treatment works, and when should I come back?",
+   "answer_start": 448.25,
+   "answer_lang": "sv",
+   "answer_text": "När märker jag om behandlingen fungerar, och när ska jag komma tillbaka?",
+   "end": 453.44
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 454.94,
+   "orig_lang": "sv",
+   "orig_text": "Vallningarna brukar minska inom två till fyra veckor. Vi ses om tre månader, den artonde april, och du ska söka vid oväntad blödning efter menopaus.",
+   "answer_start": 477.69,
+   "answer_lang": "en",
+   "answer_text": "The flushes usually decrease within two to four weeks. We will meet in three months, on the eighteenth of April, and you should seek care for unexpected bleeding after menopause.",
+   "end": 489.48
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 490.98,
+   "orig_lang": "en",
+   "orig_text": "Thank you, it feels reassuring to have it explained. I would like to try patches.",
+   "answer_start": 503.08,
+   "answer_lang": "sv",
+   "answer_text": "Tack, det känns tryggt att få det förklarat. Jag vill prova plåster.",
+   "end": 509.74
+  }
+ ],
+ "duration": 512.04
+}
