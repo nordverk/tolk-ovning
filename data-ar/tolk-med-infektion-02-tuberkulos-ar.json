@@ -1,0 +1,321 @@
+{
+ "title": "感染科：结核病 (Infektion – tuberkulos)",
+ "lang": "ar",
+ "stem": "tolk-med-infektion-02-tuberkulos",
+ "priority": 69,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du har hostat i sex veckor, gått ned fem kilo och svettas på nätterna. Lungröntgen visar en kavern i höger ovanlob.",
+   "ar": "تسعل منذ ستة أسابيع ونقص وزنك خمسة كيلوغرامات وتتعرق ليلًا. تظهر أشعة الصدر تجويفًا في الفص العلوي الأيمن."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är 35 år och hade tuberkulos i familjen som barn. Är jag smittsam?",
+   "ar": "عمري خمسة وثلاثون وفي طفولتي أصيب أحد في المنزل بالسل. هل أنا معدٍ؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Upphostningsprov är PCR-positivt för Mycobacterium tuberculosis. Ja, du är smittsam via luftburen droppsmitta och ska isoleras initialt.",
+   "ar": "تفاعل البوليميراز في البلغم إيجابي للمتفطرة السلية. نعم، أنت معدٍ عبر رذاذ الهواء ويلزم عزل في البداية."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur länge måste jag vara isolerad?",
+   "ar": "كم مدة العزل؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tills du fått effektiv behandling i minst två veckor, hostan minskat och proverna förbättrats. Smittskyddsläkaren beslutar och kontaktspårning startas.",
+   "ar": "حتى علاج فعال أسبوعين على الأقل ويقل السعال وتتحسن الفحوصات. يقرر طبيب العدوى ويبدأ تتبع المخالطين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka mediciner ingår i behandlingen?",
+   "ar": "ما أدوية العلاج؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Fyra läkemedel i två månader: isoniazid, rifampicin, pyrazinamid och etambutol. Därefter isoniazid och rifampicin i fyra månader, totalt sex månader.",
+   "ar": "شهران بأربعة أدوية: إيزونيازيد وريفامبيسين وبيرازيناميد وإيثامبوتول. ثم إيزونيازيد وريفامبيسين أربعة أشهر، ستة أشهر في المجموع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka biverkningar ska jag känna till?",
+   "ar": "ما الآثار الجانبية التي أعرفها؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Leverpåverkan, illamående, orange urin av rifampicin och synpåverkan av etambutol. Vi kontrollerar leverprover, syn och färgseende samt ger pyridoxin mot nervskada.",
+   "ar": "تأثير في الكبد وغثيان وبول برتقالي بسبب الريفامبيسين وتأثير الإيثامبوتول في البصر. نراقب وظائف الكبد والبصر ورؤية الألوان ونعطي البيريدوكسين للوقاية من ضرر الأعصاب."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Måste någon se att jag tar tabletterna?",
+   "ar": "هل يجب أن يراقب أحد تناولي الدواء؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid risk för avbrott används direkt observerad behandling, DOT, via sjuksköterska eller video. Fullföljd behandling förhindrar resistens.",
+   "ar": "عند خطر الانقطاع يستخدم العلاج تحت الإشراف المباشر من ممرضة أو بالفيديو. إكمال العلاج يقي من المقاومة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer med mina barn och kollegor?",
+   "ar": "ماذا عن أطفالي وزملائي؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nära kontakter erbjuds IGRA-blodprov och lungröntgen. Barn under fem år bedöms akut och kan få förebyggande behandling.",
+   "ar": "المخالطون المقربون يجرون فحص دم للسل وأشعة صدر. الأطفال دون الخامسة يقيمون عاجلًا وقد يعطون علاجًا وقائيًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan tuberkulos finnas utanför lungorna?",
+   "ar": "هل يمكن أن يكون السل خارج الرئتين؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, i lymfkörtlar, skelett, njurar eller hjärnhinnor. Du har inga sådana symtom, men vi testar HIV eftersom samsjuklighet påverkar behandlingen.",
+   "ar": "نعم، في العقد اللمفاوية أو العظام أو الكلى أو السحايا. ليس لديك هذه الأعراض، لكن سنفحص فيروس نقص المناعة لأن العدوى المشتركة تؤثر في العلاج."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur vet vi att behandlingen fungerar?",
+   "ar": "كيف نعرف أن العلاج يعمل؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Symtom, vikt, lungröntgen och upprepade sputumodlingar. Odlingssvar tar veckor och visar också läkemedelskänslighet.",
+   "ar": "الأعراض والوزن وأشعة الصدر ومزارع بلغم متكررة. المزرعة تستغرق أسابيع وتظهر أيضًا حساسية الأدوية."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag ska ta alla doser. Jag vill inte smitta mina barn.",
+   "ar": "سأتناول كل الجرعات. لا أريد عدوى أطفالي."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har hostat i sex veckor, gått ned fem kilo och svettas på nätterna. Lungröntgen visar en kavern i höger ovanlob.",
+   "answer_start": 18.11,
+   "answer_lang": "ar",
+   "answer_text": "تسعل منذ ستة أسابيع ونقص وزنك خمسة كيلوغرامات وتتعرق ليلًا. تظهر أشعة الصدر تجويفًا في الفص العلوي الأيمن.",
+   "end": 29.78
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 31.28,
+   "orig_lang": "ar",
+   "orig_text": "عمري خمسة وثلاثون وفي طفولتي أصيب أحد في المنزل بالسل. هل أنا معدٍ؟",
+   "answer_start": 44.46,
+   "answer_lang": "sv",
+   "answer_text": "Jag är 35 år och hade tuberkulos i familjen som barn. Är jag smittsam?",
+   "end": 51.78
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 53.28,
+   "orig_lang": "sv",
+   "orig_text": "Upphostningsprov är PCR-positivt för Mycobacterium tuberculosis. Ja, du är smittsam via luftburen droppsmitta och ska isoleras initialt.",
+   "answer_start": 75.72,
+   "answer_lang": "ar",
+   "answer_text": "تفاعل البوليميراز في البلغم إيجابي للمتفطرة السلية. نعم، أنت معدٍ عبر رذاذ الهواء ويلزم عزل في البداية.",
+   "end": 86.35
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 87.85,
+   "orig_lang": "ar",
+   "orig_text": "كم مدة العزل؟",
+   "answer_start": 93.37,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge måste jag vara isolerad?",
+   "end": 96.93
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 98.43,
+   "orig_lang": "sv",
+   "orig_text": "Tills du fått effektiv behandling i minst två veckor, hostan minskat och proverna förbättrats. Smittskyddsläkaren beslutar och kontaktspårning startas.",
+   "answer_start": 120.15,
+   "answer_lang": "ar",
+   "answer_text": "حتى علاج فعال أسبوعين على الأقل ويقل السعال وتتحسن الفحوصات. يقرر طبيب العدوى ويبدأ تتبع المخالطين.",
+   "end": 131.26
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 132.76,
+   "orig_lang": "ar",
+   "orig_text": "ما أدوية العلاج؟",
+   "answer_start": 138.49,
+   "answer_lang": "sv",
+   "answer_text": "Vilka mediciner ingår i behandlingen?",
+   "end": 142.67
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 144.17,
+   "orig_lang": "sv",
+   "orig_text": "Fyra läkemedel i två månader: isoniazid, rifampicin, pyrazinamid och etambutol. Därefter isoniazid och rifampicin i fyra månader, totalt sex månader.",
+   "answer_start": 171.23,
+   "answer_lang": "ar",
+   "answer_text": "شهران بأربعة أدوية: إيزونيازيد وريفامبيسين وبيرازيناميد وإيثامبوتول. ثم إيزونيازيد وريفامبيسين أربعة أشهر، ستة أشهر في المجموع.",
+   "end": 184.0
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 185.5,
+   "orig_lang": "ar",
+   "orig_text": "ما الآثار الجانبية التي أعرفها؟",
+   "answer_start": 191.98,
+   "answer_lang": "sv",
+   "answer_text": "Vilka biverkningar ska jag känna till?",
+   "end": 195.61
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 197.11,
+   "orig_lang": "sv",
+   "orig_text": "Leverpåverkan, illamående, orange urin av rifampicin och synpåverkan av etambutol. Vi kontrollerar leverprover, syn och färgseende samt ger pyridoxin mot nervskada.",
+   "answer_start": 224.4,
+   "answer_lang": "ar",
+   "answer_text": "تأثير في الكبد وغثيان وبول برتقالي بسبب الريفامبيسين وتأثير الإيثامبوتول في البصر. نراقب وظائف الكبد والبصر ورؤية الألوان ونعطي البيريدوكسين للوقاية من ضرر الأعصاب.",
+   "end": 239.76
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 241.26,
+   "orig_lang": "ar",
+   "orig_text": "هل يجب أن يراقب أحد تناولي الدواء؟",
+   "answer_start": 247.78,
+   "answer_lang": "sv",
+   "answer_text": "Måste någon se att jag tar tabletterna?",
+   "end": 251.52
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 253.02,
+   "orig_lang": "sv",
+   "orig_text": "Vid risk för avbrott används direkt observerad behandling, DOT, via sjuksköterska eller video. Fullföljd behandling förhindrar resistens.",
+   "answer_start": 274.41,
+   "answer_lang": "ar",
+   "answer_text": "عند خطر الانقطاع يستخدم العلاج تحت الإشراف المباشر من ممرضة أو بالفيديو. إكمال العلاج يقي من المقاومة.",
+   "end": 284.58
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 286.08,
+   "orig_lang": "ar",
+   "orig_text": "ماذا عن أطفالي وزملائي؟",
+   "answer_start": 292.1,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer med mina barn och kollegor?",
+   "end": 295.83
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 297.33,
+   "orig_lang": "sv",
+   "orig_text": "Nära kontakter erbjuds IGRA-blodprov och lungröntgen. Barn under fem år bedöms akut och kan få förebyggande behandling.",
+   "answer_start": 315.96,
+   "answer_lang": "ar",
+   "answer_text": "المخالطون المقربون يجرون فحص دم للسل وأشعة صدر. الأطفال دون الخامسة يقيمون عاجلًا وقد يعطون علاجًا وقائيًا.",
+   "end": 327.33
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 328.83,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكن أن يكون السل خارج الرئتين؟",
+   "answer_start": 335.35,
+   "answer_lang": "sv",
+   "answer_text": "Kan tuberkulos finnas utanför lungorna?",
+   "end": 339.61
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 341.11,
+   "orig_lang": "sv",
+   "orig_text": "Ja, i lymfkörtlar, skelett, njurar eller hjärnhinnor. Du har inga sådana symtom, men vi testar HIV eftersom samsjuklighet påverkar behandlingen.",
+   "answer_start": 365.84,
+   "answer_lang": "ar",
+   "answer_text": "نعم، في العقد اللمفاوية أو العظام أو الكلى أو السحايا. ليس لديك هذه الأعراض، لكن سنفحص فيروس نقص المناعة لأن العدوى المشتركة تؤثر في العلاج.",
+   "end": 379.92
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 381.42,
+   "orig_lang": "ar",
+   "orig_text": "كيف نعرف أن العلاج يعمل؟",
+   "answer_start": 387.34,
+   "answer_lang": "sv",
+   "answer_text": "Hur vet vi att behandlingen fungerar?",
+   "end": 390.86
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 392.36,
+   "orig_lang": "sv",
+   "orig_text": "Symtom, vikt, lungröntgen och upprepade sputumodlingar. Odlingssvar tar veckor och visar också läkemedelskänslighet.",
+   "answer_start": 412.68,
+   "answer_lang": "ar",
+   "answer_text": "الأعراض والوزن وأشعة الصدر ومزارع بلغم متكررة. المزرعة تستغرق أسابيع وتظهر أيضًا حساسية الأدوية.",
+   "end": 423.53
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 425.03,
+   "orig_lang": "ar",
+   "orig_text": "سأتناول كل الجرعات. لا أريد عدوى أطفالي.",
+   "answer_start": 434.79,
+   "answer_lang": "sv",
+   "answer_text": "Jag ska ta alla doser. Jag vill inte smitta mina barn.",
+   "end": 440.47
+  }
+ ],
+ "duration": 442.78
+}

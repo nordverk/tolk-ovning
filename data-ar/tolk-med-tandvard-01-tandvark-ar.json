@@ -1,0 +1,321 @@
+{
+ "title": "牙科：牙痛与根管治疗 (Tandvård – tandvärk och rotbehandling)",
+ "lang": "ar",
+ "stem": "tolk-med-tandvard-01-tandvark",
+ "priority": 98,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Välkommen till tandläkarmottagningen. Vilken tand gör ont och sedan när?",
+   "ar": "أهلًا بك في عيادة الأسنان. أي سن يؤلم؟ منذ متى؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Nedre högra kindtanden har värkt i fyra dagar. Det dunkar på natten och jag vaknar av smärtan.",
+   "ar": "الضرس الخلفي السفلي الأيمن يؤلم منذ أربعة أيام. ليلًا ينبض وأستيقظ من الألم."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Gör det ont av kallt, varmt eller när du biter ihop?",
+   "ar": "هل يؤلم مع بارد أو ساخن أو عض؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Varmt kaffe gör det värre och det ömmar när jag tuggar på den sidan. Kallt lindrar lite.",
+   "ar": "القهوة الساخنة تزيده سوءًا وعند المضغ على ذلك الجانب يؤلم. البارد يخفف قليلًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag knackar försiktigt på tanden och tar en röntgenbild. Rotspetsen ser inflammerad ut och pulpan, tandnerven, är troligen död.",
+   "ar": "سأقرع السن بلطف وأصور أشعة. قمة الجذر تبدو ملتهبة ولب السن أي عصب السن قد مات."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Betyder det att tanden måste dras ut? Jag vill helst behålla den.",
+   "ar": "هل يعني يجب خلع السن؟ أفضل الحفاظ عليه."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi kan göra en rotbehandling: under bedövning rensar vi rotkanalerna, desinficerar och fyller dem. Tanden har tre rötter, så det tar två besök.",
+   "ar": "يمكننا علاج قناة جذر: تحت تخدير تنظيف قنوات الجذر وتطهير وحشو. هذا السن له ثلاثة جذور فيحتاج زيارتين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är rädd för bedövningssprutan. Förra gången gjorde det mycket ont.",
+   "ar": "أخاف إبرة التخدير. المرة الماضية آلمت جدًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi lägger först bedövningssalva på tandköttet och sprutar långsamt. Säg till med handen om du vill pausa.",
+   "ar": "سنضع أولًا جل تخدير على اللثة ثم نحقن ببطء. إذا أردت إيقافًا مؤقتًا ارفع يدك إشارة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag antibiotika mot infektionen? Kinden känns lite svullen.",
+   "ar": "هل أحتاج مضادًا حيويًا للعدوى؟ خدي يبدو متورمًا قليلًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Svullnaden är liten och du har ingen feber. Grundbehandlingen är att ta bort infektionskällan i tanden; antibiotika ges vid spridning, feber eller nedsatt immunförsvar.",
+   "ar": "التورم صغير ولا حمى لديك. العلاج الأساسي إزالة مصدر عدوى داخل السن؛ مضاد حيوي فقط عند انتشار أو حمى أو ضعف مناعة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad kostar rotbehandlingen? Jag har hört att tandvård är dyrt i Sverige.",
+   "ar": "كم تكلفة علاج قناة الجذر؟ سمعت طب الأسنان في السويد غالٍ."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Referenspriset är ungefär sex tusen femhundra kronor. Högkostnadsskyddet för tandvård ersätter en del över tre tusen kronor, och du får en kostnadsberäkning innan vi börjar.",
+   "ar": "السعر المرجعي حوالي ستة آلاف وخمسمائة كرونة. حماية تكلفة أسنان عالية تعوض جزءًا فوق ثلاثة آلاف كرونة وستحصل على تقدير تكلفة قبل البدء."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kommer det att göra ont efteråt? Jag arbetar i morgon.",
+   "ar": "هل يؤلم بعدها؟ يجب أن أعمل غدًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ömhet i två till tre dagar är normalt. Ta paracetamol och ibuprofen enligt anvisning, och tugga på andra sidan tills den slutgiltiga fyllningen är gjord.",
+   "ar": "ألم يومين إلى ثلاثة أيام طبيعي. تناول باراسيتامول وإيبوبروفين وفق تعليمات وامضغ على الجانب الآخر حتى اكتمال الحشو النهائي."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver tanden en krona sedan?",
+   "ar": "هل يحتاج هذا السن تاجًا بعدها؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, rotbehandlade kindtänder blir sköra. En krona skyddar mot sprickor och vi planerar den efter tre månader när infektionen läkt.",
+   "ar": "نعم ضرس خلفي بعد علاج قناة جذر يصبح هشًا. التاج يقي من الكسر وسنخطط بعد ثلاثة أشهر عندما تشفى العدوى."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Okej, vi kör. Men långsamt med sprutan, tack.",
+   "ar": "حسنًا لنبدأ. لكن الحقن ببطء من فضلك شكرًا."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till tandläkarmottagningen. Vilken tand gör ont och sedan när?",
+   "answer_start": 13.34,
+   "answer_lang": "ar",
+   "answer_text": "أهلًا بك في عيادة الأسنان. أي سن يؤلم؟ منذ متى؟",
+   "end": 20.23
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 21.73,
+   "orig_lang": "ar",
+   "orig_text": "الضرس الخلفي السفلي الأيمن يؤلم منذ أربعة أيام. ليلًا ينبض وأستيقظ من الألم.",
+   "answer_start": 35.33,
+   "answer_lang": "sv",
+   "answer_text": "Nedre högra kindtanden har värkt i fyra dagar. Det dunkar på natten och jag vaknar av smärtan.",
+   "end": 44.03
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 45.53,
+   "orig_lang": "sv",
+   "orig_text": "Gör det ont av kallt, varmt eller när du biter ihop?",
+   "answer_start": 54.89,
+   "answer_lang": "ar",
+   "answer_text": "هل يؤلم مع بارد أو ساخن أو عض؟",
+   "end": 58.63
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 60.13,
+   "orig_lang": "ar",
+   "orig_text": "القهوة الساخنة تزيده سوءًا وعند المضغ على ذلك الجانب يؤلم. البارد يخفف قليلًا.",
+   "answer_start": 74.25,
+   "answer_lang": "sv",
+   "answer_text": "Varmt kaffe gör det värre och det ömmar när jag tuggar på den sidan. Kallt lindrar lite.",
+   "end": 81.94
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 83.44,
+   "orig_lang": "sv",
+   "orig_text": "Jag knackar försiktigt på tanden och tar en röntgenbild. Rotspetsen ser inflammerad ut och pulpan, tandnerven, är troligen död.",
+   "answer_start": 103.33,
+   "answer_lang": "ar",
+   "answer_text": "سأقرع السن بلطف وأصور أشعة. قمة الجذر تبدو ملتهبة ولب السن أي عصب السن قد مات.",
+   "end": 112.76
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 114.26,
+   "orig_lang": "ar",
+   "orig_text": "هل يعني يجب خلع السن؟ أفضل الحفاظ عليه.",
+   "answer_start": 123.74,
+   "answer_lang": "sv",
+   "answer_text": "Betyder det att tanden måste dras ut? Jag vill helst behålla den.",
+   "end": 130.31
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 131.81,
+   "orig_lang": "sv",
+   "orig_text": "Vi kan göra en rotbehandling: under bedövning rensar vi rotkanalerna, desinficerar och fyller dem. Tanden har tre rötter, så det tar två besök.",
+   "answer_start": 153.34,
+   "answer_lang": "ar",
+   "answer_text": "يمكننا علاج قناة جذر: تحت تخدير تنظيف قنوات الجذر وتطهير وحشو. هذا السن له ثلاثة جذور فيحتاج زيارتين.",
+   "end": 164.84
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 166.34,
+   "orig_lang": "ar",
+   "orig_text": "أخاف إبرة التخدير. المرة الماضية آلمت جدًا.",
+   "answer_start": 176.85,
+   "answer_lang": "sv",
+   "answer_text": "Jag är rädd för bedövningssprutan. Förra gången gjorde det mycket ont.",
+   "end": 183.71
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 185.21,
+   "orig_lang": "sv",
+   "orig_text": "Vi lägger först bedövningssalva på tandköttet och sprutar långsamt. Säg till med handen om du vill pausa.",
+   "answer_start": 202.13,
+   "answer_lang": "ar",
+   "answer_text": "سنضع أولًا جل تخدير على اللثة ثم نحقن ببطء. إذا أردت إيقافًا مؤقتًا ارفع يدك إشارة.",
+   "end": 211.3
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 212.8,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج مضادًا حيويًا للعدوى؟ خدي يبدو متورمًا قليلًا.",
+   "answer_start": 223.83,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag antibiotika mot infektionen? Kinden känns lite svullen.",
+   "end": 230.84
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 232.34,
+   "orig_lang": "sv",
+   "orig_text": "Svullnaden är liten och du har ingen feber. Grundbehandlingen är att ta bort infektionskällan i tanden; antibiotika ges vid spridning, feber eller nedsatt immunförsvar.",
+   "answer_start": 256.27,
+   "answer_lang": "ar",
+   "answer_text": "التورم صغير ولا حمى لديك. العلاج الأساسي إزالة مصدر عدوى داخل السن؛ مضاد حيوي فقط عند انتشار أو حمى أو ضعف مناعة.",
+   "end": 268.7
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 270.2,
+   "orig_lang": "ar",
+   "orig_text": "كم تكلفة علاج قناة الجذر؟ سمعت طب الأسنان في السويد غالٍ.",
+   "answer_start": 282.16,
+   "answer_lang": "sv",
+   "answer_text": "Vad kostar rotbehandlingen? Jag har hört att tandvård är dyrt i Sverige.",
+   "end": 289.2
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 290.7,
+   "orig_lang": "sv",
+   "orig_text": "Referenspriset är ungefär sex tusen femhundra kronor. Högkostnadsskyddet för tandvård ersätter en del över tre tusen kronor, och du får en kostnadsberäkning innan vi börjar.",
+   "answer_start": 315.2,
+   "answer_lang": "ar",
+   "answer_text": "السعر المرجعي حوالي ستة آلاف وخمسمائة كرونة. حماية تكلفة أسنان عالية تعوض جزءًا فوق ثلاثة آلاف كرونة وستحصل على تقدير تكلفة قبل البدء.",
+   "end": 329.65
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 331.15,
+   "orig_lang": "ar",
+   "orig_text": "هل يؤلم بعدها؟ يجب أن أعمل غدًا.",
+   "answer_start": 339.65,
+   "answer_lang": "sv",
+   "answer_text": "Kommer det att göra ont efteråt? Jag arbetar i morgon.",
+   "end": 345.84
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 347.34,
+   "orig_lang": "sv",
+   "orig_text": "Ömhet i två till tre dagar är normalt. Ta paracetamol och ibuprofen enligt anvisning, och tugga på andra sidan tills den slutgiltiga fyllningen är gjord.",
+   "answer_start": 370.06,
+   "answer_lang": "ar",
+   "answer_text": "ألم يومين إلى ثلاثة أيام طبيعي. تناول باراسيتامول وإيبوبروفين وفق تعليمات وامضغ على الجانب الآخر حتى اكتمال الحشو النهائي.",
+   "end": 381.7
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 383.2,
+   "orig_lang": "ar",
+   "orig_text": "هل يحتاج هذا السن تاجًا بعدها؟",
+   "answer_start": 389.48,
+   "answer_lang": "sv",
+   "answer_text": "Behöver tanden en krona sedan?",
+   "end": 393.03
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 394.53,
+   "orig_lang": "sv",
+   "orig_text": "Ja, rotbehandlade kindtänder blir sköra. En krona skyddar mot sprickor och vi planerar den efter tre månader när infektionen läkt.",
+   "answer_start": 414.32,
+   "answer_lang": "ar",
+   "answer_text": "نعم ضرس خلفي بعد علاج قناة جذر يصبح هشًا. التاج يقي من الكسر وسنخطط بعد ثلاثة أشهر عندما تشفى العدوى.",
+   "end": 425.6
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 427.1,
+   "orig_lang": "ar",
+   "orig_text": "حسنًا لنبدأ. لكن الحقن ببطء من فضلك شكرًا.",
+   "answer_start": 437.43,
+   "answer_lang": "sv",
+   "answer_text": "Okej, vi kör. Men långsamt med sprutan, tack.",
+   "end": 443.99
+  }
+ ],
+ "duration": 446.3
+}

@@ -1,0 +1,321 @@
+{
+ "title": "风湿科：类风湿关节炎 (Reumatologi – reumatoid artrit)",
+ "lang": "ar",
+ "stem": "tolk-med-reumatologi-01-reumatoid-artrit",
+ "priority": 64,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du är 45 år och har haft ledsmärta i fyra månader. Hur länge är du stel på morgonen?",
+   "ar": "عمرك خمسة وأربعون ولديك ألم مفاصل منذ أربعة أشهر. كم يستمر التيبس صباحًا؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Över en timme. Fingrarnas grund- och mellanleder svullnar på båda händerna och jag tappar saker.",
+   "ar": "أكثر من ساعة. مفاصل اليدين المشطية السلامية والسلامية القريبة متورمة وأسقط الأشياء."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är typiskt för reumatoid artrit. Anti-CCP är starkt positiv, CRP 48 och sänkan 55. Röntgen visar ännu inga erosioner.",
+   "ar": "هذا يشير نموذجيًا إلى التهاب المفاصل الروماتويدي. مضاد الببتيد السيتروليني إيجابي بقوة، والبروتين التفاعلي ثمانية وأربعون، وسرعة الترسيب خمسة وخمسون. لا تآكل عظمي في الأشعة بعد."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad betyder DAS28 som sjuksköterskan nämnde?",
+   "ar": "ماذا يعني مؤشر نشاط المرض الذي ذكرته الممرضة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är ett aktivitetsmått utifrån 28 leder, CRP och din skattning. Ditt värde 5,2 betyder hög sjukdomsaktivitet; målet är under 2,6, remission.",
+   "ar": "هو مؤشر نشاط من ثمانية وعشرين مفصلًا والبروتين التفاعلي وتقييمك. قيمتك خمسة واثنان من عشرة تعني نشاطًا عاليًا؛ الهدف أقل من اثنين وستة أعشار، أي هدأة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilken behandling börjar vi med? Jag är rädd för starka mediciner.",
+   "ar": "بأي علاج نبدأ؟ أخاف الأدوية القوية."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Metotrexat 15 milligram en gång i veckan, med folsyra dagen efter, plus prednisolon 10 milligram som brygga som trappas ned på åtta veckor.",
+   "ar": "ميثوتريكسات خمسة عشر مليغرامًا مرة أسبوعيًا، وفي اليوم التالي حمض الفوليك؛ مع بريدنيزولون عشرة مليغرامات كجسر يخفض ويوقف خلال ثمانية أسابيع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka biverkningar och kontroller krävs?",
+   "ar": "ما الآثار الجانبية وما المراقبة اللازمة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Illamående, leverpåverkan och sänkta blodvärden kan förekomma. Vi tar blodprover varannan vecka i början, sedan var tredje månad. Undvik alkohol och graviditet under behandlingen.",
+   "ar": "قد يحدث غثيان وتأثير في الكبد وانخفاض خلايا الدم. في البداية تحاليل دم كل أسبوعين ثم كل ثلاثة أشهر. تجنب الكحول والحمل أثناء العلاج."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När märker jag effekt?",
+   "ar": "متى يظهر التأثير؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Metotrexat verkar efter sex till tolv veckor. Om DAS28 inte sjunkit tillräckligt efter tre till sex månader lägger vi till ett biologiskt läkemedel, till exempel en TNF-hämmare.",
+   "ar": "الميثوتريكسات يعمل خلال ستة إلى اثني عشر أسبوعًا. إذا لم ينخفض مؤشر النشاط كفاية بعد ثلاثة إلى ستة أشهر نضيف دواءً بيولوجيًا مثل مثبط عامل نخر الورم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag vaccineras?",
+   "ar": "هل أحتاج إلى لقاحات؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, influensa årligen samt pneumokock- och covidvaccin. Levande vacciner undviks vid immunsuppression. Vi kontrollerar också blodtryck, lipider och bentäthet.",
+   "ar": "نعم، لقاح إنفلونزا سنويًا ولقاحا المكورات الرئوية وكورونا. تجنب اللقاحات الحية مع تثبيط المناعة. نراقب أيضًا ضغط الدم ودهون الدم وكثافة العظم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan sjukdomen skada lungor eller ögon också?",
+   "ar": "هل يضر هذا المرض الرئتين أو العينين أيضًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, interstitiell lungsjukdom, torra ögon och ökad hjärt-kärlrisk förekommer. Sök vid ny andfåddhet, hosta eller ögonsmärta.",
+   "ar": "نعم، قد يحدث مرض رئوي خلالي وجفاف عين وازدياد خطر القلب والأوعية. راجع الطبيب عند ضيق نفس جديد أو سعال أو ألم عين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag förstår. Målet är alltså att stoppa ledskadorna tidigt.",
+   "ar": "فهمت. الهدف إيقاف ضرر المفاصل مبكرًا قدر الإمكان."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Precis. Tidig och tät uppföljning, treat-to-target, ger bäst chans till remission och bevarad funktion.",
+   "ar": "بالضبط. المتابعة المكثفة المبكرة والعلاج نحو الهدف يعطيان أفضل فرصة للهدأة والحفاظ على الوظيفة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då börjar jag på måndag och skriver upp symtomen varje vecka.",
+   "ar": "سأبدأ الاثنين وأسجل الأعراض أسبوعيًا إذن."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du är 45 år och har haft ledsmärta i fyra månader. Hur länge är du stel på morgonen?",
+   "answer_start": 15.49,
+   "answer_lang": "ar",
+   "answer_text": "عمرك خمسة وأربعون ولديك ألم مفاصل منذ أربعة أشهر. كم يستمر التيبس صباحًا؟",
+   "end": 24.32
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 25.82,
+   "orig_lang": "ar",
+   "orig_text": "أكثر من ساعة. مفاصل اليدين المشطية السلامية والسلامية القريبة متورمة وأسقط الأشياء.",
+   "answer_start": 40.92,
+   "answer_lang": "sv",
+   "answer_text": "Över en timme. Fingrarnas grund- och mellanleder svullnar på båda händerna och jag tappar saker.",
+   "end": 49.44
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 50.94,
+   "orig_lang": "sv",
+   "orig_text": "Det är typiskt för reumatoid artrit. Anti-CCP är starkt positiv, CRP 48 och sänkan 55. Röntgen visar ännu inga erosioner.",
+   "answer_start": 76.98,
+   "answer_lang": "ar",
+   "answer_text": "هذا يشير نموذجيًا إلى التهاب المفاصل الروماتويدي. مضاد الببتيد السيتروليني إيجابي بقوة، والبروتين التفاعلي ثمانية وأربعون، وسرعة الترسيب خمسة وخمسون. لا تآكل عظمي في الأشعة بعد.",
+   "end": 94.74
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 96.24,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يعني مؤشر نشاط المرض الذي ذكرته الممرضة؟",
+   "answer_start": 104.69,
+   "answer_lang": "sv",
+   "answer_text": "Vad betyder DAS28 som sjuksköterskan nämnde?",
+   "end": 109.79
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 111.29,
+   "orig_lang": "sv",
+   "orig_text": "Det är ett aktivitetsmått utifrån 28 leder, CRP och din skattning. Ditt värde 5,2 betyder hög sjukdomsaktivitet; målet är under 2,6, remission.",
+   "answer_start": 137.56,
+   "answer_lang": "ar",
+   "answer_text": "هو مؤشر نشاط من ثمانية وعشرين مفصلًا والبروتين التفاعلي وتقييمك. قيمتك خمسة واثنان من عشرة تعني نشاطًا عاليًا؛ الهدف أقل من اثنين وستة أعشار، أي هدأة.",
+   "end": 153.26
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 154.76,
+   "orig_lang": "ar",
+   "orig_text": "بأي علاج نبدأ؟ أخاف الأدوية القوية.",
+   "answer_start": 164.1,
+   "answer_lang": "sv",
+   "answer_text": "Vilken behandling börjar vi med? Jag är rädd för starka mediciner.",
+   "end": 170.7
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 172.2,
+   "orig_lang": "sv",
+   "orig_text": "Metotrexat 15 milligram en gång i veckan, med folsyra dagen efter, plus prednisolon 10 milligram som brygga som trappas ned på åtta veckor.",
+   "answer_start": 191.83,
+   "answer_lang": "ar",
+   "answer_text": "ميثوتريكسات خمسة عشر مليغرامًا مرة أسبوعيًا، وفي اليوم التالي حمض الفوليك؛ مع بريدنيزولون عشرة مليغرامات كجسر يخفض ويوقف خلال ثمانية أسابيع.",
+   "end": 205.53
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 207.03,
+   "orig_lang": "ar",
+   "orig_text": "ما الآثار الجانبية وما المراقبة اللازمة؟",
+   "answer_start": 214.69,
+   "answer_lang": "sv",
+   "answer_text": "Vilka biverkningar och kontroller krävs?",
+   "end": 218.85
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 220.35,
+   "orig_lang": "sv",
+   "orig_text": "Illamående, leverpåverkan och sänkta blodvärden kan förekomma. Vi tar blodprover varannan vecka i början, sedan var tredje månad. Undvik alkohol och graviditet under behandlingen.",
+   "answer_start": 248.9,
+   "answer_lang": "ar",
+   "answer_text": "قد يحدث غثيان وتأثير في الكبد وانخفاض خلايا الدم. في البداية تحاليل دم كل أسبوعين ثم كل ثلاثة أشهر. تجنب الكحول والحمل أثناء العلاج.",
+   "end": 262.87
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 264.37,
+   "orig_lang": "ar",
+   "orig_text": "متى يظهر التأثير؟",
+   "answer_start": 270.1,
+   "answer_lang": "sv",
+   "answer_text": "När märker jag effekt?",
+   "end": 273.06
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 274.56,
+   "orig_lang": "sv",
+   "orig_text": "Metotrexat verkar efter sex till tolv veckor. Om DAS28 inte sjunkit tillräckligt efter tre till sex månader lägger vi till ett biologiskt läkemedel, till exempel en TNF-hämmare.",
+   "answer_start": 301.29,
+   "answer_lang": "ar",
+   "answer_text": "الميثوتريكسات يعمل خلال ستة إلى اثني عشر أسبوعًا. إذا لم ينخفض مؤشر النشاط كفاية بعد ثلاثة إلى ستة أشهر نضيف دواءً بيولوجيًا مثل مثبط عامل نخر الورم.",
+   "end": 316.19
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 317.69,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج إلى لقاحات؟",
+   "answer_start": 323.61,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag vaccineras?",
+   "end": 326.58
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 328.08,
+   "orig_lang": "sv",
+   "orig_text": "Ja, influensa årligen samt pneumokock- och covidvaccin. Levande vacciner undviks vid immunsuppression. Vi kontrollerar också blodtryck, lipider och bentäthet.",
+   "answer_start": 355.13,
+   "answer_lang": "ar",
+   "answer_text": "نعم، لقاح إنفلونزا سنويًا ولقاحا المكورات الرئوية وكورونا. تجنب اللقاحات الحية مع تثبيط المناعة. نراقب أيضًا ضغط الدم ودهون الدم وكثافة العظم.",
+   "end": 370.66
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 372.16,
+   "orig_lang": "ar",
+   "orig_text": "هل يضر هذا المرض الرئتين أو العينين أيضًا؟",
+   "answer_start": 379.49,
+   "answer_lang": "sv",
+   "answer_text": "Kan sjukdomen skada lungor eller ögon också?",
+   "end": 383.74
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 385.24,
+   "orig_lang": "sv",
+   "orig_text": "Ja, interstitiell lungsjukdom, torra ögon och ökad hjärt-kärlrisk förekommer. Sök vid ny andfåddhet, hosta eller ögonsmärta.",
+   "answer_start": 406.74,
+   "answer_lang": "ar",
+   "answer_text": "نعم، قد يحدث مرض رئوي خلالي وجفاف عين وازدياد خطر القلب والأوعية. راجع الطبيب عند ضيق نفس جديد أو سعال أو ألم عين.",
+   "end": 419.34
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 420.84,
+   "orig_lang": "ar",
+   "orig_text": "فهمت. الهدف إيقاف ضرر المفاصل مبكرًا قدر الإمكان.",
+   "answer_start": 432.34,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår. Målet är alltså att stoppa ledskadorna tidigt.",
+   "end": 438.68
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 440.18,
+   "orig_lang": "sv",
+   "orig_text": "Precis. Tidig och tät uppföljning, treat-to-target, ger bäst chans till remission och bevarad funktion.",
+   "answer_start": 457.65,
+   "answer_lang": "ar",
+   "answer_text": "بالضبط. المتابعة المكثفة المبكرة والعلاج نحو الهدف يعطيان أفضل فرصة للهدأة والحفاظ على الوظيفة.",
+   "end": 467.8
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 469.3,
+   "orig_lang": "ar",
+   "orig_text": "سأبدأ الاثنين وأسجل الأعراض أسبوعيًا إذن.",
+   "answer_start": 477.1,
+   "answer_lang": "sv",
+   "answer_text": "Då börjar jag på måndag och skriver upp symtomen varje vecka.",
+   "end": 481.88
+  }
+ ],
+ "duration": 484.21
+}

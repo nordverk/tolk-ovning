@@ -1,0 +1,321 @@
+{
+ "title": "跨科：远程视频看诊 (Videobesök)",
+ "lang": "ar",
+ "stem": "tolk-med-tvar-09-videobesok",
+ "priority": 112,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej och välkommen till videobesöket. Hör du mig bra och ser du mig i bild? Du loggade in med BankID, ser jag.",
+   "ar": "مرحبًا أهلًا بك في زيارة فيديو. هل تسمعني وتراني بوضوح؟ أرى أنك سجلت دخول بهوية بنكية."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, ljudet fungerar men bilden fryser ibland. Min son hjälpte mig med tekniken.",
+   "ar": "نعم الصوت جيد لكن الصورة تتجمد أحيانًا. ابني يساعدني في التقنية."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi provar ändå; om uppkopplingen bryts ringer jag upp dig på telefon. Är du ensam i rummet, eller vill du att sonen stannar?",
+   "ar": "سنجرب؛ إذا انقطع اتصال أتصل بك هاتفيًا. هل أنت وحدك في غرفة أم تريد بقاء ابنك؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Han får stanna, jag har gett mitt samtycke. Utslaget på armarna har kliat i två veckor.",
+   "ar": "يستطيع البقاء وافقت. طفح ذراع يحك منذ أسبوعين."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Håll armen nära kameran i dagsljus så att jag ser utslaget. Det ser ut som eksem med torr, röd och fjällande hud i armvecken.",
+   "ar": "قرّب ذراعك من كاميرا في ضوء نهار لأرى طفحًا. يبدو إكزيما جلد جاف أحمر متقشر في ثنية مرفق."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har smörjt med mjukgörande kräm men det hjälper inte. På natten kliar det så jag vaknar.",
+   "ar": "دهنت مرطبًا لكن دون فائدة. ليلًا حكة توقظني."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag skriver e-recept på kortisonkräm, grupp två, att smörja tunt en gång om dagen i två veckor, plus fortsatt mjukgörande morgon och kväll.",
+   "ar": "سأصف وصفة إلكترونية مرهم كورتيزون فئة ثانية طبقة رقيقة مرة يوميًا أسبوعين إضافة استمرار ترطيب صباحًا ومساءً."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan du känna om huden är infekterad genom videon? Det vätskar lite på ena armen.",
+   "ar": "هل تستطيع بالفيديو الحكم هل جلد ملتهب؟ ذراع واحدة فيها إفراز قليل."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Video har begränsningar; jag kan inte känna värme eller ta prov. Vätska och gula skorpor kan tyda på bakterieinfektion, så jag bokar dig för fysiskt besök i morgon för odling.",
+   "ar": "فيديو له حدود؛ لا أستطيع لمس حرارة أو أخذ عينة. إفراز وقشور صفراء قد يشيران عدوى بكتيرية فأحجز لك زيارة حضورية غدًا لمزرعة بكتيريا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag sjukintyg? Jag arbetar med livsmedel och kliar mycket.",
+   "ar": "هل أحتاج شهادة إجازة مرضية؟ أعمل في طعام وحكة شديدة جدًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Med vätskande eksem på händer och armar ska du inte hantera livsmedel. Jag skriver sjukintyg för fem dagar och arbetsgivaren får det digitalt.",
+   "ar": "مع إكزيما يد وذراع مفرزة لا يجب معالجة طعام. سأكتب شهادة إجازة مرضية خمسة أيام وصاحب عمل يستلم رقميًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Blodproverna från förra veckan, kan vi gå igenom dem nu?",
+   "ar": "تحاليل دم أسبوع ماضٍ هل نمر عليها الآن؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, alla värden är normala utom D-vitamin som är lågt, trettioåtta. Jag rekommenderar tillskott på tjugo mikrogram om dagen under vintern.",
+   "ar": "نعم كل قيم طبيعية فقط فيتامين دال منخفض ثمانية وثلاثون. أنصح مكمل عشرين ميكروغرامًا يوميًا في شتاء."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur betalar jag för videobesöket och receptet?",
+   "ar": "كيف أدفع زيارة فيديو ووصفة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Patientavgiften, tvåhundra kronor, faktureras eller dras via appen. Receptet hämtar du på valfritt apotek med legitimation; högkostnadsskyddet gäller.",
+   "ar": "رسم زيارة مائتا كرونة بفاتورة أو خصم تطبيق. وصفة تستلم بوثيقة هوية في أي صيدلية؛ حماية تكلفة عالية تنطبق."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer om eksemet inte blir bättre på två veckor?",
+   "ar": "ماذا إذا لم تتحسن إكزيما أسبوعين؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då remitterar jag dig till hudmottagningen för allergiutredning, epikutantest, och starkare behandling. Ring oss tidigare vid feber eller spridande rodnad.",
+   "ar": "عندها أحوّلك جلدية لفحص حساسية واختبار رقعة وعلاج أقوى. عند حمى أو انتشار احمرار وتورم اتصل أبكر."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, det var smidigt att slippa resa. Jag bokar fysiskt besök i morgon som du sa.",
+   "ar": "شكرًا مريح دون سفر. سأحجز زيارة حضورية غدًا كما قلت."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej och välkommen till videobesöket. Hör du mig bra och ser du mig i bild? Du loggade in med BankID, ser jag.",
+   "answer_start": 19.94,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا أهلًا بك في زيارة فيديو. هل تسمعني وتراني بوضوح؟ أرى أنك سجلت دخول بهوية بنكية.",
+   "end": 30.33
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 31.83,
+   "orig_lang": "ar",
+   "orig_text": "نعم الصوت جيد لكن الصورة تتجمد أحيانًا. ابني يساعدني في التقنية.",
+   "answer_start": 43.84,
+   "answer_lang": "sv",
+   "answer_text": "Ja, ljudet fungerar men bilden fryser ibland. Min son hjälpte mig med tekniken.",
+   "end": 51.64
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 53.14,
+   "orig_lang": "sv",
+   "orig_text": "Vi provar ändå; om uppkopplingen bryts ringer jag upp dig på telefon. Är du ensam i rummet, eller vill du att sonen stannar?",
+   "answer_start": 72.02,
+   "answer_lang": "ar",
+   "answer_text": "سنجرب؛ إذا انقطع اتصال أتصل بك هاتفيًا. هل أنت وحدك في غرفة أم تريد بقاء ابنك؟",
+   "end": 81.4
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 82.9,
+   "orig_lang": "ar",
+   "orig_text": "يستطيع البقاء وافقت. طفح ذراع يحك منذ أسبوعين.",
+   "answer_start": 93.93,
+   "answer_lang": "sv",
+   "answer_text": "Han får stanna, jag har gett mitt samtycke. Utslaget på armarna har kliat i två veckor.",
+   "end": 101.85
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 103.35,
+   "orig_lang": "sv",
+   "orig_text": "Håll armen nära kameran i dagsljus så att jag ser utslaget. Det ser ut som eksem med torr, röd och fjällande hud i armvecken.",
+   "answer_start": 122.75,
+   "answer_lang": "ar",
+   "answer_text": "قرّب ذراعك من كاميرا في ضوء نهار لأرى طفحًا. يبدو إكزيما جلد جاف أحمر متقشر في ثنية مرفق.",
+   "end": 132.75
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 134.25,
+   "orig_lang": "ar",
+   "orig_text": "دهنت مرطبًا لكن دون فائدة. ليلًا حكة توقظني.",
+   "answer_start": 144.76,
+   "answer_lang": "sv",
+   "answer_text": "Jag har smörjt med mjukgörande kräm men det hjälper inte. På natten kliar det så jag vaknar.",
+   "end": 152.51
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 154.01,
+   "orig_lang": "sv",
+   "orig_text": "Jag skriver e-recept på kortisonkräm, grupp två, att smörja tunt en gång om dagen i två veckor, plus fortsatt mjukgörande morgon och kväll.",
+   "answer_start": 173.13,
+   "answer_lang": "ar",
+   "answer_text": "سأصف وصفة إلكترونية مرهم كورتيزون فئة ثانية طبقة رقيقة مرة يوميًا أسبوعين إضافة استمرار ترطيب صباحًا ومساءً.",
+   "end": 184.7
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 186.2,
+   "orig_lang": "ar",
+   "orig_text": "هل تستطيع بالفيديو الحكم هل جلد ملتهب؟ ذراع واحدة فيها إفراز قليل.",
+   "answer_start": 199.05,
+   "answer_lang": "sv",
+   "answer_text": "Kan du känna om huden är infekterad genom videon? Det vätskar lite på ena armen.",
+   "end": 206.85
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 208.35,
+   "orig_lang": "sv",
+   "orig_text": "Video har begränsningar; jag kan inte känna värme eller ta prov. Vätska och gula skorpor kan tyda på bakterieinfektion, så jag bokar dig för fysiskt besök i morgon för odling.",
+   "answer_start": 232.66,
+   "answer_lang": "ar",
+   "answer_text": "فيديو له حدود؛ لا أستطيع لمس حرارة أو أخذ عينة. إفراز وقشور صفراء قد يشيران عدوى بكتيرية فأحجز لك زيارة حضورية غدًا لمزرعة بكتيريا.",
+   "end": 246.65
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 248.15,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج شهادة إجازة مرضية؟ أعمل في طعام وحكة شديدة جدًا.",
+   "answer_start": 259.88,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag sjukintyg? Jag arbetar med livsmedel och kliar mycket.",
+   "end": 266.82
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 268.32,
+   "orig_lang": "sv",
+   "orig_text": "Med vätskande eksem på händer och armar ska du inte hantera livsmedel. Jag skriver sjukintyg för fem dagar och arbetsgivaren får det digitalt.",
+   "answer_start": 288.78,
+   "answer_lang": "ar",
+   "answer_text": "مع إكزيما يد وذراع مفرزة لا يجب معالجة طعام. سأكتب شهادة إجازة مرضية خمسة أيام وصاحب عمل يستلم رقميًا.",
+   "end": 300.95
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 302.45,
+   "orig_lang": "ar",
+   "orig_text": "تحاليل دم أسبوع ماضٍ هل نمر عليها الآن؟",
+   "answer_start": 309.27,
+   "answer_lang": "sv",
+   "answer_text": "Blodproverna från förra veckan, kan vi gå igenom dem nu?",
+   "end": 314.19
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 315.69,
+   "orig_lang": "sv",
+   "orig_text": "Ja, alla värden är normala utom D-vitamin som är lågt, trettioåtta. Jag rekommenderar tillskott på tjugo mikrogram om dagen under vintern.",
+   "answer_start": 339.58,
+   "answer_lang": "ar",
+   "answer_text": "نعم كل قيم طبيعية فقط فيتامين دال منخفض ثمانية وثلاثون. أنصح مكمل عشرين ميكروغرامًا يوميًا في شتاء.",
+   "end": 350.5
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 352.0,
+   "orig_lang": "ar",
+   "orig_text": "كيف أدفع زيارة فيديو ووصفة؟",
+   "answer_start": 358.26,
+   "answer_lang": "sv",
+   "answer_text": "Hur betalar jag för videobesöket och receptet?",
+   "end": 362.78
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 364.28,
+   "orig_lang": "sv",
+   "orig_text": "Patientavgiften, tvåhundra kronor, faktureras eller dras via appen. Receptet hämtar du på valfritt apotek med legitimation; högkostnadsskyddet gäller.",
+   "answer_start": 387.97,
+   "answer_lang": "ar",
+   "answer_text": "رسم زيارة مائتا كرونة بفاتورة أو خصم تطبيق. وصفة تستلم بوثيقة هوية في أي صيدلية؛ حماية تكلفة عالية تنطبق.",
+   "end": 400.35
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 401.85,
+   "orig_lang": "ar",
+   "orig_text": "ماذا إذا لم تتحسن إكزيما أسبوعين؟",
+   "answer_start": 408.43,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om eksemet inte blir bättre på två veckor?",
+   "end": 413.14
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 414.64,
+   "orig_lang": "sv",
+   "orig_text": "Då remitterar jag dig till hudmottagningen för allergiutredning, epikutantest, och starkare behandling. Ring oss tidigare vid feber eller spridande rodnad.",
+   "answer_start": 436.74,
+   "answer_lang": "ar",
+   "answer_text": "عندها أحوّلك جلدية لفحص حساسية واختبار رقعة وعلاج أقوى. عند حمى أو انتشار احمرار وتورم اتصل أبكر.",
+   "end": 447.51
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 449.01,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا مريح دون سفر. سأحجز زيارة حضورية غدًا كما قلت.",
+   "answer_start": 461.11,
+   "answer_lang": "sv",
+   "answer_text": "Tack, det var smidigt att slippa resa. Jag bokar fysiskt besök i morgon som du sa.",
+   "end": 469.07
+  }
+ ],
+ "duration": 471.41
+}

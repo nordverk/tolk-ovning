@@ -1,0 +1,321 @@
+{
+ "title": "社区门诊：咳嗽、支气管炎与肺炎初诊 (Vårdcentral – hosta, bronkit och lunginflammation)",
+ "lang": "ar",
+ "stem": "tolk-med-vardcentral-02-hostan-luftvagar",
+ "priority": 2,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, välkommen. Jag ser att du söker för hosta. Berätta, hur länge har det pågått och hur mår du i övrigt?",
+   "ar": "مرحبًا وأهلًا بك. أرى أنك جئت بسبب السعال. أخبرني منذ متى تسعل وكيف تشعر عمومًا؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hostan började för tio dagar sedan efter en förkylning. De senaste tre dagarna har jag haft feber upp mot 38,7 grader och hostar upp gult, tjockt slem.",
+   "ar": "بدأ السعال قبل عشرة أيام بعد نزلة برد. في الأيام الثلاثة الأخيرة ارتفعت حرارتي إلى ثمانٍ وثلاثين درجة وسبعة أعشار، وأسعل بلغمًا أصفر كثيفًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blir du andfådd? Har du ont i bröstet när du andas djupt eller hostar, och har du sett blod i slemmet?",
+   "ar": "هل يضيق نفسك؟ هل يؤلمك صدرك عند التنفس العميق أو السعال؟ هل رأيت دمًا في البلغم؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag blir andfådd när jag går uppför trappan till tredje våningen, och det sticker till på höger sida när jag andas in. Något blod har jag inte sett.",
+   "ar": "يضيق نفسي عندما أصعد إلى الطابق الثالث، وأشعر بوخز في الجانب الأيمن عند الشهيق. لم أرَ دمًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Röker du, eller har du astma eller KOL? Tar du några mediciner regelbundet?",
+   "ar": "هل تدخن؟ هل لديك ربو أو انسداد رئوي مزمن؟ هل تتناول أدوية بانتظام؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag slutade röka för fem år sedan efter tjugo år som rökare. Astma har jag inte, och jag tar bara blodtrycksmedicin på morgonen.",
+   "ar": "دخنت عشرين عامًا وأقلعت قبل خمس سنوات. ليس لدي ربو، وأتناول دواء ضغط الدم في الصباح فقط."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nu ska jag lyssna på lungorna, mäta syresättningen i blodet och ta ett CRP-prov, alltså ett snabbsänkeprov för inflammation. Andas djupt in och ut.",
+   "ar": "الآن سأستمع إلى رئتيك وأقيس تشبع الأكسجين وأجري فحص البروتين التفاعلي، وهو مؤشر سريع للالتهاب. تنفس بعمق من فضلك."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Okej. Är det något allvarligt, tror du? Jag har sovit dåligt i flera nätter på grund av hostan.",
+   "ar": "حسنًا. هل تعتقد أن الأمر خطير؟ لم أنم جيدًا منذ عدة ليالٍ بسبب السعال."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Syresättningen är 94 procent, vilket är lite lågt, och jag hör rassel längst ner i höger lunga. CRP är 86, så det talar för en bakteriell lunginflammation snarare än vanlig bronkit.",
+   "ar": "تشبع الأكسجين أربعة وتسعون بالمائة، وهو منخفض قليلًا، وأسمع خرخرة في قاعدة الرئة اليمنى. قيمة البروتين التفاعلي ستة وثمانون، ما يشير إلى التهاب رئوي بكتيري أكثر من التهاب قصبات عادي."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag åka till sjukhuset då? Jag bor ensam och har ingen som kan hjälpa mig hemma.",
+   "ar": "هل أحتاج إلى الذهاب إلى المستشفى إذن؟ أعيش وحدي ولا يوجد من يعتني بي في المنزل."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "I nuläget kan du behandlas hemma eftersom du är pigg i övrigt och kan dricka ordentligt. Är du allergisk mot penicillin eller någon annan antibiotika?",
+   "ar": "حاليًا يمكنك العلاج في المنزل، لأن حالتك العامة جيدة وتستطيع الشرب بشكل طبيعي. هل لديك حساسية من البنسلين أو مضادات حيوية أخرى؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Nej, jag har fått penicillin förut utan problem. Hur ska jag ta medicinen?",
+   "ar": "لا، تناولت البنسلين من قبل دون مشكلة. كيف أتناول الدواء؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag skriver ut fenoximetylpenicillin, 1 gram tre gånger om dagen i sju dagar. Ta tabletterna med jämna mellanrum och fullfölj hela kuren även om du känner dig bättre.",
+   "ar": "سأصف لك فينوكسي ميثيل بنسلين، غرامًا واحدًا ثلاث مرات يوميًا لمدة سبعة أيام. تناوله على فترات منتظمة وأكمل العلاج كاملًا حتى لو شعرت بالتحسن."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag ta något mot febern och hostan också? Jag har paracetamol hemma.",
+   "ar": "هل أحتاج إلى دواء آخر للحمى والسعال؟ لدي باراسيتامول في المنزل."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Paracetamol kan du ta, högst 4 gram per dygn. Vila, drick mycket vätska och undvik att anstränga dig. Jag sjukskriver dig till och med fredag nästa vecka.",
+   "ar": "يمكنك تناول الباراسيتامول بحد أقصى أربعة غرامات في اليوم. استرح واشرب الكثير ولا تُجهد نفسك. سأكتب لك إجازة مرضية حتى يوم الجمعة القادم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag höra av mig igen om det inte vänder?",
+   "ar": "إذا لم تتحسن حالتي، متى يجب أن أتواصل معكم مرة أخرى؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om febern inte sjunkit inom 48 till 72 timmar, eller om du får mer andnöd, bröstsmärta eller hostar blod, ska du söka akut eller ringa 112. Annars ringer jag dig på torsdag för uppföljning.",
+   "ar": "إذا لم تنخفض الحمى خلال ثمانٍ وأربعين إلى اثنتين وسبعين ساعة، أو ازداد ضيق التنفس أو ألم الصدر أو سعلت دمًا، اذهب فورًا إلى الطوارئ أو اتصل برقم واحد واحد اثنين. وإلا سأتصل بك يوم الخميس للمتابعة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, då vet jag. Jag hämtar ut medicinen på apoteket på vägen hem.",
+   "ar": "شكرًا، فهمت. سأمر بالصيدلية لاستلام الدواء في طريقي إلى المنزل."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, välkommen. Jag ser att du söker för hosta. Berätta, hur länge har det pågått och hur mår du i övrigt?",
+   "answer_start": 19.61,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا وأهلًا بك. أرى أنك جئت بسبب السعال. أخبرني منذ متى تسعل وكيف تشعر عمومًا؟",
+   "end": 29.4
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 30.9,
+   "orig_lang": "ar",
+   "orig_text": "بدأ السعال قبل عشرة أيام بعد نزلة برد. في الأيام الثلاثة الأخيرة ارتفعت حرارتي إلى ثمانٍ وثلاثين درجة وسبعة أعشار، وأسعل بلغمًا أصفر كثيفًا.",
+   "answer_start": 54.14,
+   "answer_lang": "sv",
+   "answer_text": "Hostan började för tio dagar sedan efter en förkylning. De senaste tre dagarna har jag haft feber upp mot 38,7 grader och hostar upp gult, tjockt slem.",
+   "end": 66.56
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 68.06,
+   "orig_lang": "sv",
+   "orig_text": "Blir du andfådd? Har du ont i bröstet när du andas djupt eller hostar, och har du sett blod i slemmet?",
+   "answer_start": 83.51,
+   "answer_lang": "ar",
+   "answer_text": "هل يضيق نفسك؟ هل يؤلمك صدرك عند التنفس العميق أو السعال؟ هل رأيت دمًا في البلغم؟",
+   "end": 92.72
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 94.22,
+   "orig_lang": "ar",
+   "orig_text": "يضيق نفسي عندما أصعد إلى الطابق الثالث، وأشعر بوخز في الجانب الأيمن عند الشهيق. لم أرَ دمًا.",
+   "answer_start": 110.11,
+   "answer_lang": "sv",
+   "answer_text": "Jag blir andfådd när jag går uppför trappan till tredje våningen, och det sticker till på höger sida när jag andas in. Något blod har jag inte sett.",
+   "end": 120.16
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 121.66,
+   "orig_lang": "sv",
+   "orig_text": "Röker du, eller har du astma eller KOL? Tar du några mediciner regelbundet?",
+   "answer_start": 135.15,
+   "answer_lang": "ar",
+   "answer_text": "هل تدخن؟ هل لديك ربو أو انسداد رئوي مزمن؟ هل تتناول أدوية بانتظام؟",
+   "end": 144.29
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 145.79,
+   "orig_lang": "ar",
+   "orig_text": "دخنت عشرين عامًا وأقلعت قبل خمس سنوات. ليس لدي ربو، وأتناول دواء ضغط الدم في الصباح فقط.",
+   "answer_start": 161.97,
+   "answer_lang": "sv",
+   "answer_text": "Jag slutade röka för fem år sedan efter tjugo år som rökare. Astma har jag inte, och jag tar bara blodtrycksmedicin på morgonen.",
+   "end": 172.58
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 174.08,
+   "orig_lang": "sv",
+   "orig_text": "Nu ska jag lyssna på lungorna, mäta syresättningen i blodet och ta ett CRP-prov, alltså ett snabbsänkeprov för inflammation. Andas djupt in och ut.",
+   "answer_start": 194.93,
+   "answer_lang": "ar",
+   "answer_text": "الآن سأستمع إلى رئتيك وأقيس تشبع الأكسجين وأجري فحص البروتين التفاعلي، وهو مؤشر سريع للالتهاب. تنفس بعمق من فضلك.",
+   "end": 207.77
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 209.27,
+   "orig_lang": "ar",
+   "orig_text": "حسنًا. هل تعتقد أن الأمر خطير؟ لم أنم جيدًا منذ عدة ليالٍ بسبب السعال.",
+   "answer_start": 224.46,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Är det något allvarligt, tror du? Jag har sovit dåligt i flera nätter på grund av hostan.",
+   "end": 233.68
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 235.18,
+   "orig_lang": "sv",
+   "orig_text": "Syresättningen är 94 procent, vilket är lite lågt, och jag hör rassel längst ner i höger lunga. CRP är 86, så det talar för en bakteriell lunginflammation snarare än vanlig bronkit.",
+   "answer_start": 261.97,
+   "answer_lang": "ar",
+   "answer_text": "تشبع الأكسجين أربعة وتسعون بالمائة، وهو منخفض قليلًا، وأسمع خرخرة في قاعدة الرئة اليمنى. قيمة البروتين التفاعلي ستة وثمانون، ما يشير إلى التهاب رئوي بكتيري أكثر من التهاب قصبات عادي.",
+   "end": 280.26
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 281.76,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج إلى الذهاب إلى المستشفى إذن؟ أعيش وحدي ولا يوجد من يعتني بي في المنزل.",
+   "answer_start": 295.5,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag åka till sjukhuset då? Jag bor ensam och har ingen som kan hjälpa mig hemma.",
+   "end": 303.0
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 304.5,
+   "orig_lang": "sv",
+   "orig_text": "I nuläget kan du behandlas hemma eftersom du är pigg i övrigt och kan dricka ordentligt. Är du allergisk mot penicillin eller någon annan antibiotika?",
+   "answer_start": 324.77,
+   "answer_lang": "ar",
+   "answer_text": "حاليًا يمكنك العلاج في المنزل، لأن حالتك العامة جيدة وتستطيع الشرب بشكل طبيعي. هل لديك حساسية من البنسلين أو مضادات حيوية أخرى؟",
+   "end": 338.06
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 339.56,
+   "orig_lang": "ar",
+   "orig_text": "لا، تناولت البنسلين من قبل دون مشكلة. كيف أتناول الدواء؟",
+   "answer_start": 351.06,
+   "answer_lang": "sv",
+   "answer_text": "Nej, jag har fått penicillin förut utan problem. Hur ska jag ta medicinen?",
+   "end": 358.39
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 359.89,
+   "orig_lang": "sv",
+   "orig_text": "Jag skriver ut fenoximetylpenicillin, 1 gram tre gånger om dagen i sju dagar. Ta tabletterna med jämna mellanrum och fullfölj hela kuren även om du känner dig bättre.",
+   "answer_start": 382.69,
+   "answer_lang": "ar",
+   "answer_text": "سأصف لك فينوكسي ميثيل بنسلين، غرامًا واحدًا ثلاث مرات يوميًا لمدة سبعة أيام. تناوله على فترات منتظمة وأكمل العلاج كاملًا حتى لو شعرت بالتحسن.",
+   "end": 397.79
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 399.29,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج إلى دواء آخر للحمى والسعال؟ لدي باراسيتامول في المنزل.",
+   "answer_start": 411.44,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag ta något mot febern och hostan också? Jag har paracetamol hemma.",
+   "end": 418.36
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 419.86,
+   "orig_lang": "sv",
+   "orig_text": "Paracetamol kan du ta, högst 4 gram per dygn. Vila, drick mycket vätska och undvik att anstränga dig. Jag sjukskriver dig till och med fredag nästa vecka.",
+   "answer_start": 443.41,
+   "answer_lang": "ar",
+   "answer_text": "يمكنك تناول الباراسيتامول بحد أقصى أربعة غرامات في اليوم. استرح واشرب الكثير ولا تُجهد نفسك. سأكتب لك إجازة مرضية حتى يوم الجمعة القادم.",
+   "end": 457.81
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 459.31,
+   "orig_lang": "ar",
+   "orig_text": "إذا لم تتحسن حالتي، متى يجب أن أتواصل معكم مرة أخرى؟",
+   "answer_start": 469.07,
+   "answer_lang": "sv",
+   "answer_text": "När ska jag höra av mig igen om det inte vänder?",
+   "end": 473.42
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 474.92,
+   "orig_lang": "sv",
+   "orig_text": "Om febern inte sjunkit inom 48 till 72 timmar, eller om du får mer andnöd, bröstsmärta eller hostar blod, ska du söka akut eller ringa 112. Annars ringer jag dig på torsdag för uppföljning.",
+   "answer_start": 501.73,
+   "answer_lang": "ar",
+   "answer_text": "إذا لم تنخفض الحمى خلال ثمانٍ وأربعين إلى اثنتين وسبعين ساعة، أو ازداد ضيق التنفس أو ألم الصدر أو سعلت دمًا، اذهب فورًا إلى الطوارئ أو اتصل برقم واحد واحد اثنين. وإلا سأتصل بك يوم الخميس للمتابعة.",
+   "end": 520.18
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 521.68,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا، فهمت. سأمر بالصيدلية لاستلام الدواء في طريقي إلى المنزل.",
+   "answer_start": 534.81,
+   "answer_lang": "sv",
+   "answer_text": "Tack, då vet jag. Jag hämtar ut medicinen på apoteket på vägen hem.",
+   "end": 541.78
+  }
+ ],
+ "duration": 544.11
+}

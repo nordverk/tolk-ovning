@@ -1,0 +1,321 @@
+{
+ "title": "跨科：手术知情同意与风险 (Samtycke – operation och risker)",
+ "lang": "ar",
+ "stem": "tolk-med-tvar-01-samtycke",
+ "priority": 104,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Innan vi bokar galloperationen ska vi gå igenom nytta, risker och alternativ, så att du kan ge ett informerat samtycke.",
+   "ar": "قبل حجز عملية مرارة سنناقش فوائد ومخاطر وبدائل لتوافق عن علم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har haft tre gallstensanfall med smärta under höger revben och illamående. Jag vill slippa dem.",
+   "ar": "حدثت ثلاث نوبات حصى مرارة ألم تحت الأضلاع اليمنى وغثيان. أريد التخلص منها."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Operationen, laparoskopisk kolecystektomi, tar bort gallblåsan genom fyra små hål. De flesta åker hem samma dag eller dagen efter.",
+   "ar": "العملية استئصال مرارة بالمنظار عبر أربعة ثقوب صغيرة تزال المرارة. معظم الناس يعودون إلى المنزل في اليوم نفسه أو التالي."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka risker finns det? Jag vill veta även de ovanliga.",
+   "ar": "ما المخاطر؟ أريد معرفة النادرة أيضًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vanliga risker är blödning, infektion i såren och galläckage. En allvarlig men ovanlig risk, ungefär tre på tusen, är skada på gallgången som kan kräva större operation.",
+   "ar": "مخاطر شائعة نزف وعدوى جرح وتسرب صفراء. خطر خطير لكن نادر حوالي ثلاثة في الألف ضرر قناة صفراء قد يحتاج عملية أكبر."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan operationen behöva göras öppen i stället för titthål?",
+   "ar": "هل قد تتحول العملية إلى فتح بطن بدل منظار؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, hos ungefär fem procent konverterar vi till öppen operation om inflammationen är svår eller anatomin oklar. Det ger längre återhämtning, fyra till sex veckor.",
+   "ar": "نعم حوالي خمسة بالمائة من الحالات إذا التهاب شديد أو تشريح غير واضح نتحول إلى فتح. التعافي أطول أربعة إلى ستة أسابيع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det alternativ till operation? Kan stenarna lösas upp med medicin?",
+   "ar": "هل يوجد بديل عملية؟ هل تذيب أدوية الحصى؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Läkemedel fungerar dåligt för de flesta gallstenar. Alternativet är att avvakta med fettsnål kost, men risken för nya anfall, inflammation och gulsot kvarstår.",
+   "ar": "الأدوية تنفع سيئًا لمعظم حصى المرارة. البديل حمية قليلة دهن وانتظار لكن خطر نوبة جديدة والتهاب ويرقان يبقى."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tar blodförtunnande och har diabetes. Ökar det riskerna för mig?",
+   "ar": "أتناول مضاد تخثر ولدي سكري. هل يزيد خطري؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, något. Vi pausar blodförtunnande enligt plan, ger antibiotikaprofylax och kontrollerar blodsockret noggrant under vårdtiden.",
+   "ar": "نعم قليلًا. سنوقف مضاد التخثر وفق خطة ونعطي مضادًا حيويًا وقائيًا ونراقب سكر الدم عن قرب في المستشفى."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Måste jag bestämma mig i dag? Jag vill prata med min familj först.",
+   "ar": "هل يجب أن أقرر اليوم؟ أريد مناقشة العائلة أولًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, du har rätt till betänketid. Du får skriftlig information på ditt språk och kan ringa oss med frågor innan du skriver under.",
+   "ar": "لا لك حق التفكير. ستحصل على معلومات مكتوبة بلغتك ويمكنك الاتصال للأسئلة قبل التوقيع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om jag ångrar mig på operationsdagen, kan jag säga nej då?",
+   "ar": "إذا ندمت يوم العملية هل أستطيع الرفض؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, samtycket kan återkallas när som helst före narkosen. Ingen operation görs mot din vilja.",
+   "ar": "نعم تستطيع سحب الموافقة أي وقت قبل التخدير. لن تجرى عملية ضد إرادتك."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vem opererar och hur erfaren är kirurgen?",
+   "ar": "من يجري العملية؟ ما خبرة الجراح؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "En specialist i kirurgi med över femhundra sådana operationer. En läkare under utbildning kan assistera under handledning, vilket vi dokumenterar i journalen.",
+   "ar": "أخصائي جراحة أجرى أكثر من خمسمائة عملية كهذه. طبيب في التدريب قد يساعد بإشراف وسندوّن في السجل."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då skriver jag under efter att ha läst hemma. Tack för att ni inte pressade mig.",
+   "ar": "سأعود إلى المنزل وأقرأ ثم أوقع إذن. شكرًا لعدم استعجالي."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Innan vi bokar galloperationen ska vi gå igenom nytta, risker och alternativ, så att du kan ge ett informerat samtycke.",
+   "answer_start": 15.3,
+   "answer_lang": "ar",
+   "answer_text": "قبل حجز عملية مرارة سنناقش فوائد ومخاطر وبدائل لتوافق عن علم.",
+   "end": 22.31
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 23.81,
+   "orig_lang": "ar",
+   "orig_text": "حدثت ثلاث نوبات حصى مرارة ألم تحت الأضلاع اليمنى وغثيان. أريد التخلص منها.",
+   "answer_start": 37.65,
+   "answer_lang": "sv",
+   "answer_text": "Jag har haft tre gallstensanfall med smärta under höger revben och illamående. Jag vill slippa dem.",
+   "end": 46.27
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 47.77,
+   "orig_lang": "sv",
+   "orig_text": "Operationen, laparoskopisk kolecystektomi, tar bort gallblåsan genom fyra små hål. De flesta åker hem samma dag eller dagen efter.",
+   "answer_start": 69.83,
+   "answer_lang": "ar",
+   "answer_text": "العملية استئصال مرارة بالمنظار عبر أربعة ثقوب صغيرة تزال المرارة. معظم الناس يعودون إلى المنزل في اليوم نفسه أو التالي.",
+   "end": 81.61
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 83.11,
+   "orig_lang": "ar",
+   "orig_text": "ما المخاطر؟ أريد معرفة النادرة أيضًا.",
+   "answer_start": 92.55,
+   "answer_lang": "sv",
+   "answer_text": "Vilka risker finns det? Jag vill veta även de ovanliga.",
+   "end": 98.79
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 100.29,
+   "orig_lang": "sv",
+   "orig_text": "Vanliga risker är blödning, infektion i såren och galläckage. En allvarlig men ovanlig risk, ungefär tre på tusen, är skada på gallgången som kan kräva större operation.",
+   "answer_start": 124.79,
+   "answer_lang": "ar",
+   "answer_text": "مخاطر شائعة نزف وعدوى جرح وتسرب صفراء. خطر خطير لكن نادر حوالي ثلاثة في الألف ضرر قناة صفراء قد يحتاج عملية أكبر.",
+   "end": 137.27
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 138.77,
+   "orig_lang": "ar",
+   "orig_text": "هل قد تتحول العملية إلى فتح بطن بدل منظار؟",
+   "answer_start": 146.47,
+   "answer_lang": "sv",
+   "answer_text": "Kan operationen behöva göras öppen i stället för titthål?",
+   "end": 151.5
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 153.0,
+   "orig_lang": "sv",
+   "orig_text": "Ja, hos ungefär fem procent konverterar vi till öppen operation om inflammationen är svår eller anatomin oklar. Det ger längre återhämtning, fyra till sex veckor.",
+   "answer_start": 177.25,
+   "answer_lang": "ar",
+   "answer_text": "نعم حوالي خمسة بالمائة من الحالات إذا التهاب شديد أو تشريح غير واضح نتحول إلى فتح. التعافي أطول أربعة إلى ستة أسابيع.",
+   "end": 189.37
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 190.87,
+   "orig_lang": "ar",
+   "orig_text": "هل يوجد بديل عملية؟ هل تذيب أدوية الحصى؟",
+   "answer_start": 200.63,
+   "answer_lang": "sv",
+   "answer_text": "Finns det alternativ till operation? Kan stenarna lösas upp med medicin?",
+   "end": 208.06
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 209.56,
+   "orig_lang": "sv",
+   "orig_text": "Läkemedel fungerar dåligt för de flesta gallstenar. Alternativet är att avvakta med fettsnål kost, men risken för nya anfall, inflammation och gulsot kvarstår.",
+   "answer_start": 233.35,
+   "answer_lang": "ar",
+   "answer_text": "الأدوية تنفع سيئًا لمعظم حصى المرارة. البديل حمية قليلة دهن وانتظار لكن خطر نوبة جديدة والتهاب ويرقان يبقى.",
+   "end": 245.15
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 246.65,
+   "orig_lang": "ar",
+   "orig_text": "أتناول مضاد تخثر ولدي سكري. هل يزيد خطري؟",
+   "answer_start": 256.84,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar blodförtunnande och har diabetes. Ökar det riskerna för mig?",
+   "end": 263.73
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 265.23,
+   "orig_lang": "sv",
+   "orig_text": "Ja, något. Vi pausar blodförtunnande enligt plan, ger antibiotikaprofylax och kontrollerar blodsockret noggrant under vårdtiden.",
+   "answer_start": 286.31,
+   "answer_lang": "ar",
+   "answer_text": "نعم قليلًا. سنوقف مضاد التخثر وفق خطة ونعطي مضادًا حيويًا وقائيًا ونراقب سكر الدم عن قرب في المستشفى.",
+   "end": 297.83
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 299.33,
+   "orig_lang": "ar",
+   "orig_text": "هل يجب أن أقرر اليوم؟ أريد مناقشة العائلة أولًا.",
+   "answer_start": 310.12,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag bestämma mig i dag? Jag vill prata med min familj först.",
+   "end": 316.49
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 317.99,
+   "orig_lang": "sv",
+   "orig_text": "Nej, du har rätt till betänketid. Du får skriftlig information på ditt språk och kan ringa oss med frågor innan du skriver under.",
+   "answer_start": 337.39,
+   "answer_lang": "ar",
+   "answer_text": "لا لك حق التفكير. ستحصل على معلومات مكتوبة بلغتك ويمكنك الاتصال للأسئلة قبل التوقيع.",
+   "end": 346.84
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 348.34,
+   "orig_lang": "ar",
+   "orig_text": "إذا ندمت يوم العملية هل أستطيع الرفض؟",
+   "answer_start": 355.39,
+   "answer_lang": "sv",
+   "answer_text": "Om jag ångrar mig på operationsdagen, kan jag säga nej då?",
+   "end": 360.24
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 361.74,
+   "orig_lang": "sv",
+   "orig_text": "Ja, samtycket kan återkallas när som helst före narkosen. Ingen operation görs mot din vilja.",
+   "answer_start": 378.42,
+   "answer_lang": "ar",
+   "answer_text": "نعم تستطيع سحب الموافقة أي وقت قبل التخدير. لن تجرى عملية ضد إرادتك.",
+   "end": 386.55
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 388.05,
+   "orig_lang": "ar",
+   "orig_text": "من يجري العملية؟ ما خبرة الجراح؟",
+   "answer_start": 397.11,
+   "answer_lang": "sv",
+   "answer_text": "Vem opererar och hur erfaren är kirurgen?",
+   "end": 401.58
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 403.08,
+   "orig_lang": "sv",
+   "orig_text": "En specialist i kirurgi med över femhundra sådana operationer. En läkare under utbildning kan assistera under handledning, vilket vi dokumenterar i journalen.",
+   "answer_start": 426.07,
+   "answer_lang": "ar",
+   "answer_text": "أخصائي جراحة أجرى أكثر من خمسمائة عملية كهذه. طبيب في التدريب قد يساعد بإشراف وسندوّن في السجل.",
+   "end": 436.32
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 437.82,
+   "orig_lang": "ar",
+   "orig_text": "سأعود إلى المنزل وأقرأ ثم أوقع إذن. شكرًا لعدم استعجالي.",
+   "answer_start": 449.55,
+   "answer_lang": "sv",
+   "answer_text": "Då skriver jag under efter att ha läst hemma. Tack för att ni inte pressade mig.",
+   "end": 456.25
+  }
+ ],
+ "duration": 458.56
+}

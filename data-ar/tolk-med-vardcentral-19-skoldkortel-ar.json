@@ -1,0 +1,304 @@
+{
+ "title": "社区门诊：甲状腺功能异常 (Vårdcentral – sköldkörtelrubbning)",
+ "lang": "ar",
+ "stem": "tolk-med-vardcentral-19-skoldkortel",
+ "priority": 19,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, dina provsvar har kommit. TSH är högt, åtta komma två, vilket tyder på underfunktion i sköldkörteln. Hur mår du?",
+   "ar": "مرحبًا، ظهرت نتائج فحوصاتك. الهرمون المنبه للدرقية مرتفع، ثمانية واثنان من عشرة، ما يشير إلى قصور الغدة الدرقية. كيف تشعرين؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är trött hela tiden, fryser lätt och har gått upp fyra kilo på tre månader fast jag äter som vanligt. Håret faller också av mer.",
+   "ar": "أنا متعبة دائمًا وأشعر بالبرد بسهولة، وازداد وزني أربعة كيلوغرامات في ثلاثة أشهر رغم أن أكلي كما كان. وشعري يتساقط أكثر أيضًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du förstoppning, torr hud, nedstämdhet eller långsam puls? Finns det sköldkörtelsjukdom i familjen?",
+   "ar": "هل لديك إمساك أو جفاف جلد أو مزاج منخفض أو بطء نبض؟ هل لدى أحد في العائلة مرض درقي؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, magen är trög och huden torr. Min mamma har Hashimotos sjukdom och tar levotyroxin sedan många år.",
+   "ar": "نعم، إمساك وجفاف جلد. والدتي لديها التهاب هاشيموتو وتتناول الليفوثيروكسين منذ سنوات كثيرة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Fritt T4 ligger lågt i normalområdet och antikropparna mot TPO är förhöjda. Det passar med Hashimoto. Har du hjärtbesvär eller tar du järntabletter?",
+   "ar": "الثيروكسين الحر في الحد الأدنى من الطبيعي والأجسام المضادة لإنزيم البيروكسيداز مرتفعة. يتوافق مع مرض هاشيموتو. هل لديك مشاكل قلب؟ هل تتناولين الحديد؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Nej, hjärtat är friskt vad jag vet. Jag tar järn ibland när jag har mens, och kalcium på kvällen.",
+   "ar": "لا، قلبي سليم على حد علمي. أتناول الحديد أحيانًا أثناء الدورة الشهرية وأقراص الكالسيوم مساءً."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då börjar vi med levotyroxin, femtio mikrogram varje morgon på fastande mage, minst trettio minuter före frukost. Järn och kalcium ska tas minst fyra timmar senare.",
+   "ar": "سنبدأ إذن بالليفوثيروكسين، خمسين ميكروغرامًا كل صباح على معدة فارغة، قبل الإفطار بثلاثين دقيقة على الأقل. تناولي الحديد والكالسيوم بعد أربع ساعات على الأقل."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur snabbt märker jag effekt, och måste jag ta medicinen hela livet?",
+   "ar": "متى أشعر بالتأثير؟ هل أتناول هذا الدواء مدى الحياة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Effekten kommer gradvis under fyra till sex veckor. Vid Hashimoto blir behandlingen oftast livslång, men dosen kan behöva justeras.",
+   "ar": "يظهر التأثير تدريجيًا خلال أربعة إلى ستة أسابيع. مرض هاشيموتو يحتاج عادة إلى دواء مدى الحياة، لكن الجرعة قد تحتاج إلى تعديل."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag ta nya prover? Jag planerar att bli gravid nästa år, spelar det någon roll?",
+   "ar": "متى نعيد الفحص؟ نخطط للحمل العام القادم، هل يؤثر ذلك؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi kontrollerar TSH om sex veckor, den tjugonde februari. Vid graviditet ökar behovet, så kontakta oss direkt vid positivt test, helst redan när ni planerar.",
+   "ar": "نعيد الهرمون المنبه للدرقية بعد ستة أسابيع، أي في العشرين من شباط. أثناء الحمل تزداد الحاجة، فتواصلي معنا فورًا عند إيجابية اختبار الحمل، ويفضل عند التخطيط للحمل."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag ta medicinen tillsammans med kaffe på morgonen? Jag har svårt att vänta.",
+   "ar": "هل يمكنني تناوله مع القهوة صباحًا؟ يصعب عليّ الانتظار."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kaffe kan minska upptaget, så vänta gärna en timme. Det viktigaste är att du gör likadant varje dag, så kan vi tolka proverna rätt.",
+   "ar": "القهوة تؤثر في الامتصاص، والأفضل الانتظار ساعة. الأهم أن تكون الطريقة نفسها كل يوم لنفسر نتائج التحاليل بشكل صحيح."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer om jag glömmer en tablett en dag?",
+   "ar": "ماذا إذا نسيت قرصًا في يوم ما؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ta den när du kommer på det samma dag, men ta inte dubbel dos nästa dag. Skriv gärna upp om det händer ofta.",
+   "ar": "تناوليه عندما تتذكرين في اليوم نفسه، لكن لا تأخذي جرعة مضاعفة في اليوم التالي. إذا تكرر النسيان، من الأفضل تدوينه."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det biverkningar jag ska vara uppmärksam på?",
+   "ar": "هل توجد آثار جانبية أنتبه إليها؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid för hög dos kan du få hjärtklappning, darrningar, svettningar och sömnsvårigheter. Hör av dig då, så tar vi prover tidigare än planerat.",
+   "ar": "الجرعة العالية جدًا تسبب خفقانًا ورعشة يدين وتعرقًا وأرقًا. عند حدوث ذلك تواصلي معنا وسنبكر بالتحاليل."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, dina provsvar har kommit. TSH är högt, åtta komma två, vilket tyder på underfunktion i sköldkörteln. Hur mår du?",
+   "answer_start": 22.18,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا، ظهرت نتائج فحوصاتك. الهرمون المنبه للدرقية مرتفع، ثمانية واثنان من عشرة، ما يشير إلى قصور الغدة الدرقية. كيف تشعرين؟",
+   "end": 36.73
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 38.23,
+   "orig_lang": "ar",
+   "orig_text": "أنا متعبة دائمًا وأشعر بالبرد بسهولة، وازداد وزني أربعة كيلوغرامات في ثلاثة أشهر رغم أن أكلي كما كان. وشعري يتساقط أكثر أيضًا.",
+   "answer_start": 58.62,
+   "answer_lang": "sv",
+   "answer_text": "Jag är trött hela tiden, fryser lätt och har gått upp fyra kilo på tre månader fast jag äter som vanligt. Håret faller också av mer.",
+   "end": 68.88
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 70.38,
+   "orig_lang": "sv",
+   "orig_text": "Har du förstoppning, torr hud, nedstämdhet eller långsam puls? Finns det sköldkörtelsjukdom i familjen?",
+   "answer_start": 88.35,
+   "answer_lang": "ar",
+   "answer_text": "هل لديك إمساك أو جفاف جلد أو مزاج منخفض أو بطء نبض؟ هل لدى أحد في العائلة مرض درقي؟",
+   "end": 97.64
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 99.14,
+   "orig_lang": "ar",
+   "orig_text": "نعم، إمساك وجفاف جلد. والدتي لديها التهاب هاشيموتو وتتناول الليفوثيروكسين منذ سنوات كثيرة.",
+   "answer_start": 115.55,
+   "answer_lang": "sv",
+   "answer_text": "Ja, magen är trög och huden torr. Min mamma har Hashimotos sjukdom och tar levotyroxin sedan många år.",
+   "end": 125.49
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 126.99,
+   "orig_lang": "sv",
+   "orig_text": "Fritt T4 ligger lågt i normalområdet och antikropparna mot TPO är förhöjda. Det passar med Hashimoto. Har du hjärtbesvär eller tar du järntabletter?",
+   "answer_start": 151.81,
+   "answer_lang": "ar",
+   "answer_text": "الثيروكسين الحر في الحد الأدنى من الطبيعي والأجسام المضادة لإنزيم البيروكسيداز مرتفعة. يتوافق مع مرض هاشيموتو. هل لديك مشاكل قلب؟ هل تتناولين الحديد؟",
+   "end": 167.55
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 169.05,
+   "orig_lang": "ar",
+   "orig_text": "لا، قلبي سليم على حد علمي. أتناول الحديد أحيانًا أثناء الدورة الشهرية وأقراص الكالسيوم مساءً.",
+   "answer_start": 185.32,
+   "answer_lang": "sv",
+   "answer_text": "Nej, hjärtat är friskt vad jag vet. Jag tar järn ibland när jag har mens, och kalcium på kvällen.",
+   "end": 194.25
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 195.75,
+   "orig_lang": "sv",
+   "orig_text": "Då börjar vi med levotyroxin, femtio mikrogram varje morgon på fastande mage, minst trettio minuter före frukost. Järn och kalcium ska tas minst fyra timmar senare.",
+   "answer_start": 220.1,
+   "answer_lang": "ar",
+   "answer_text": "سنبدأ إذن بالليفوثيروكسين، خمسين ميكروغرامًا كل صباح على معدة فارغة، قبل الإفطار بثلاثين دقيقة على الأقل. تناولي الحديد والكالسيوم بعد أربع ساعات على الأقل.",
+   "end": 235.49
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 236.99,
+   "orig_lang": "ar",
+   "orig_text": "متى أشعر بالتأثير؟ هل أتناول هذا الدواء مدى الحياة؟",
+   "answer_start": 247.41,
+   "answer_lang": "sv",
+   "answer_text": "Hur snabbt märker jag effekt, och måste jag ta medicinen hela livet?",
+   "end": 252.91
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 254.41,
+   "orig_lang": "sv",
+   "orig_text": "Effekten kommer gradvis under fyra till sex veckor. Vid Hashimoto blir behandlingen oftast livslång, men dosen kan behöva justeras.",
+   "answer_start": 275.2,
+   "answer_lang": "ar",
+   "answer_text": "يظهر التأثير تدريجيًا خلال أربعة إلى ستة أسابيع. مرض هاشيموتو يحتاج عادة إلى دواء مدى الحياة، لكن الجرعة قد تحتاج إلى تعديل.",
+   "end": 287.66
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 289.16,
+   "orig_lang": "ar",
+   "orig_text": "متى نعيد الفحص؟ نخطط للحمل العام القادم، هل يؤثر ذلك؟",
+   "answer_start": 301.64,
+   "answer_lang": "sv",
+   "answer_text": "När ska jag ta nya prover? Jag planerar att bli gravid nästa år, spelar det någon roll?",
+   "end": 309.64
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 311.14,
+   "orig_lang": "sv",
+   "orig_text": "Vi kontrollerar TSH om sex veckor, den tjugonde februari. Vid graviditet ökar behovet, så kontakta oss direkt vid positivt test, helst redan när ni planerar.",
+   "answer_start": 336.04,
+   "answer_lang": "ar",
+   "answer_text": "نعيد الهرمون المنبه للدرقية بعد ستة أسابيع، أي في العشرين من شباط. أثناء الحمل تزداد الحاجة، فتواصلي معنا فورًا عند إيجابية اختبار الحمل، ويفضل عند التخطيط للحمل.",
+   "end": 351.93
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 353.43,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني تناوله مع القهوة صباحًا؟ يصعب عليّ الانتظار.",
+   "answer_start": 364.55,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag ta medicinen tillsammans med kaffe på morgonen? Jag har svårt att vänta.",
+   "end": 371.63
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 373.13,
+   "orig_lang": "sv",
+   "orig_text": "Kaffe kan minska upptaget, så vänta gärna en timme. Det viktigaste är att du gör likadant varje dag, så kan vi tolka proverna rätt.",
+   "answer_start": 392.29,
+   "answer_lang": "ar",
+   "answer_text": "القهوة تؤثر في الامتصاص، والأفضل الانتظار ساعة. الأهم أن تكون الطريقة نفسها كل يوم لنفسر نتائج التحاليل بشكل صحيح.",
+   "end": 404.15
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 405.65,
+   "orig_lang": "ar",
+   "orig_text": "ماذا إذا نسيت قرصًا في يوم ما؟",
+   "answer_start": 412.01,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag glömmer en tablett en dag?",
+   "end": 416.0
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 417.5,
+   "orig_lang": "sv",
+   "orig_text": "Ta den när du kommer på det samma dag, men ta inte dubbel dos nästa dag. Skriv gärna upp om det händer ofta.",
+   "answer_start": 433.98,
+   "answer_lang": "ar",
+   "answer_text": "تناوليه عندما تتذكرين في اليوم نفسه، لكن لا تأخذي جرعة مضاعفة في اليوم التالي. إذا تكرر النسيان، من الأفضل تدوينه.",
+   "end": 445.91
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 447.41,
+   "orig_lang": "ar",
+   "orig_text": "هل توجد آثار جانبية أنتبه إليها؟",
+   "answer_start": 454.23,
+   "answer_lang": "sv",
+   "answer_text": "Finns det biverkningar jag ska vara uppmärksam på?",
+   "end": 458.72
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 460.22,
+   "orig_lang": "sv",
+   "orig_text": "Vid för hög dos kan du få hjärtklappning, darrningar, svettningar och sömnsvårigheter. Hör av dig då, så tar vi prover tidigare än planerat.",
+   "answer_start": 481.81,
+   "answer_lang": "ar",
+   "answer_text": "الجرعة العالية جدًا تسبب خفقانًا ورعشة يدين وتعرقًا وأرقًا. عند حدوث ذلك تواصلي معنا وسنبكر بالتحاليل.",
+   "end": 493.09
+  }
+ ],
+ "duration": 495.35
+}

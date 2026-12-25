@@ -1,0 +1,321 @@
+{
+ "title": "产科：产检 (Obstetrik – graviditetskontroll)",
+ "lang": "ar",
+ "stem": "tolk-med-obstetrik-01-graviditetskontroll",
+ "priority": 82,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Välkommen till barnmorskemottagningen. Du är i vecka tjugoåtta plus tre dagar. Hur mår du och hur rör sig barnet?",
+   "ar": "أهلًا بك في عيادة القابلة. أنت حامل في الأسبوع الثامن والعشرين وثلاثة أيام. كيف تشعرين وكيف حركة الطفل؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag mår bra, men blir trött i ryggen. Barnet sparkar mest på kvällen, kanske tjugo gånger på en timme.",
+   "ar": "أشعر بخير لكن ظهري يتعب بسهولة. الطفل يركل أكثر في المساء، حوالي عشرين مرة في الساعة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blodtrycket är etthundratjugoåtta över åttiotvå och urinen visar ingen äggvita. Symfys-fundusmåttet är tjugosju centimeter, vilket följer kurvan.",
+   "ar": "ضغط الدم مائة وثمانية وعشرون على اثنين وثمانين ولا بروتين في البول. ارتفاع قاع الرحم سبعة وعشرون سنتيمترًا ويوافق المنحنى."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vid ultraljudet i vecka tjugo sa de att moderkakan låg lågt. Har den flyttat sig?",
+   "ar": "موجات الأسبوع العشرين قالت المشيمة منخفضة. هل ارتفعت؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kontrollultraljudet förra veckan visade att moderkakan nu ligger tre centimeter från modermunnen, så vaginal förlossning bör gå bra.",
+   "ar": "موجات المراجعة الأسبوع الماضي تظهر المشيمة الآن على بعد ثلاثة سنتيمترات من عنق الرحم، فالولادة المهبلية يجب أن تكون دون مشكلة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Mitt hemoglobin var etthundratio. Ska jag fortsätta med järntabletter varannan dag?",
+   "ar": "هيموغلوبيني مائة وعشرة. هل أستمر بالحديد يومًا بعد يوم؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, fortsätt. Du är Rh-negativ, så i dag ger vi anti-D-spruta för att skydda framtida graviditeter om barnet är Rh-positivt.",
+   "ar": "نعم استمري. عامل ريسوس لديك سلبي وسنحقن اليوم مضاد دي لحماية حالات حمل قادمة إذا كان الطفل إيجابي ريسوس."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag vaccin mot kikhosta och influensa under graviditeten?",
+   "ar": "هل أحتاج لقاح السعال الديكي والإنفلونزا في الحمل؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, kikhostevaccin rekommenderas efter vecka sexton och influensavaccin under säsong. Det skyddar det nyfödda barnet de första månaderna.",
+   "ar": "نعم، يوصى بلقاح السعال الديكي بعد الأسبوع السادس عشر ولقاح الإنفلونزا في موسمها. هذا يحمي حديث الولادة في الأشهر الأولى."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag arbetar som undersköterska och lyfter patienter. När bör jag söka graviditetspenning?",
+   "ar": "أنا مساعدة تمريض وأرفع مرضى. متى أطلب بدل الحمل؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om arbetet är tungt och inte kan anpassas kan du ansöka från vecka trettiofem, tidigare vid risker. Vi skriver ett intyg om belastningen.",
+   "ar": "إذا كان العمل ثقيلًا ولا يمكن تعديله، يمكن الطلب من الأسبوع الخامس والثلاثين، وأبكر عند خطر. سنكتب شهادة عبء."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka symtom ska få mig att ringa förlossningen direkt, även på natten?",
+   "ar": "ما الأعراض التي أتصل بسببها بقسم الولادة فورًا حتى ليلًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ring vid blödning, vattenavgång, regelbundna värkar före vecka trettiosju, svår huvudvärk eller om barnet rör sig mycket mindre än vanligt.",
+   "ar": "اتصلي عند نزف أو نزول ماء أو انقباضات منتظمة قبل الأسبوع السابع والثلاثين أو صداع شديد أو انخفاض واضح في حركة الطفل."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min partner vill vara med vid förlossningen men talar lite svenska. Kan vi få tolk då?",
+   "ar": "شريكي يريد حضور الولادة لكن سويديته ليست جيدة. هل يمكن مترجم أثناء الولادة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi skriver in tolkbehovet i journalen och förlossningsplanen. Vid akuta situationer använder vi telefontolk dygnet runt.",
+   "ar": "سنكتب حاجة الترجمة في السجل وخطة الولادة. في الطوارئ نستخدم ترجمة هاتفية طوال اليوم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När är nästa kontroll, och gör ni fler ultraljud om allt är normalt?",
+   "ar": "متى فحص الحمل التالي وهل موجات أخرى إذا كان كل شيء طبيعيًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nästa besök är om tre veckor, i vecka trettioett. Extra ultraljud görs bara vid tillväxtavvikelse eller andra medicinska skäl.",
+   "ar": "التالي بعد ثلاثة أسابيع في الأسبوع الحادي والثلاثين. موجات إضافية فقط عند نمو غير طبيعي أو سبب طبي آخر."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, då bokar jag vaccination och tar med förlossningsbrevet nästa gång.",
+   "ar": "شكرًا، سأحجز اللقاحات وأحضر رغبات الولادة المرة القادمة إذن."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till barnmorskemottagningen. Du är i vecka tjugoåtta plus tre dagar. Hur mår du och hur rör sig barnet?",
+   "answer_start": 20.45,
+   "answer_lang": "ar",
+   "answer_text": "أهلًا بك في عيادة القابلة. أنت حامل في الأسبوع الثامن والعشرين وثلاثة أيام. كيف تشعرين وكيف حركة الطفل؟",
+   "end": 31.54
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 33.04,
+   "orig_lang": "ar",
+   "orig_text": "أشعر بخير لكن ظهري يتعب بسهولة. الطفل يركل أكثر في المساء، حوالي عشرين مرة في الساعة.",
+   "answer_start": 48.23,
+   "answer_lang": "sv",
+   "answer_text": "Jag mår bra, men blir trött i ryggen. Barnet sparkar mest på kvällen, kanske tjugo gånger på en timme.",
+   "end": 57.23
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 58.73,
+   "orig_lang": "sv",
+   "orig_text": "Blodtrycket är etthundratjugoåtta över åttiotvå och urinen visar ingen äggvita. Symfys-fundusmåttet är tjugosju centimeter, vilket följer kurvan.",
+   "answer_start": 81.54,
+   "answer_lang": "ar",
+   "answer_text": "ضغط الدم مائة وثمانية وعشرون على اثنين وثمانين ولا بروتين في البول. ارتفاع قاع الرحم سبعة وعشرون سنتيمترًا ويوافق المنحنى.",
+   "end": 93.54
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 95.04,
+   "orig_lang": "ar",
+   "orig_text": "موجات الأسبوع العشرين قالت المشيمة منخفضة. هل ارتفعت؟",
+   "answer_start": 106.4,
+   "answer_lang": "sv",
+   "answer_text": "Vid ultraljudet i vecka tjugo sa de att moderkakan låg lågt. Har den flyttat sig?",
+   "end": 114.32
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 115.82,
+   "orig_lang": "sv",
+   "orig_text": "Kontrollultraljudet förra veckan visade att moderkakan nu ligger tre centimeter från modermunnen, så vaginal förlossning bör gå bra.",
+   "answer_start": 132.17,
+   "answer_lang": "ar",
+   "answer_text": "موجات المراجعة الأسبوع الماضي تظهر المشيمة الآن على بعد ثلاثة سنتيمترات من عنق الرحم، فالولادة المهبلية يجب أن تكون دون مشكلة.",
+   "end": 143.55
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 145.05,
+   "orig_lang": "ar",
+   "orig_text": "هيموغلوبيني مائة وعشرة. هل أستمر بالحديد يومًا بعد يوم؟",
+   "answer_start": 156.08,
+   "answer_lang": "sv",
+   "answer_text": "Mitt hemoglobin var etthundratio. Ska jag fortsätta med järntabletter varannan dag?",
+   "end": 164.05
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 165.55,
+   "orig_lang": "sv",
+   "orig_text": "Ja, fortsätt. Du är Rh-negativ, så i dag ger vi anti-D-spruta för att skydda framtida graviditeter om barnet är Rh-positivt.",
+   "answer_start": 188.64,
+   "answer_lang": "ar",
+   "answer_text": "نعم استمري. عامل ريسوس لديك سلبي وسنحقن اليوم مضاد دي لحماية حالات حمل قادمة إذا كان الطفل إيجابي ريسوس.",
+   "end": 200.35
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 201.85,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج لقاح السعال الديكي والإنفلونزا في الحمل؟",
+   "answer_start": 210.21,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag vaccin mot kikhosta och influensa under graviditeten?",
+   "end": 215.98
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 217.48,
+   "orig_lang": "sv",
+   "orig_text": "Ja, kikhostevaccin rekommenderas efter vecka sexton och influensavaccin under säsong. Det skyddar det nyfödda barnet de första månaderna.",
+   "answer_start": 238.4,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يوصى بلقاح السعال الديكي بعد الأسبوع السادس عشر ولقاح الإنفلونزا في موسمها. هذا يحمي حديث الولادة في الأشهر الأولى.",
+   "end": 249.75
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 251.25,
+   "orig_lang": "ar",
+   "orig_text": "أنا مساعدة تمريض وأرفع مرضى. متى أطلب بدل الحمل؟",
+   "answer_start": 261.72,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetar som undersköterska och lyfter patienter. När bör jag söka graviditetspenning?",
+   "end": 270.1
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 271.6,
+   "orig_lang": "sv",
+   "orig_text": "Om arbetet är tungt och inte kan anpassas kan du ansöka från vecka trettiofem, tidigare vid risker. Vi skriver ett intyg om belastningen.",
+   "answer_start": 292.49,
+   "answer_lang": "ar",
+   "answer_text": "إذا كان العمل ثقيلًا ولا يمكن تعديله، يمكن الطلب من الأسبوع الخامس والثلاثين، وأبكر عند خطر. سنكتب شهادة عبء.",
+   "end": 304.2
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 305.7,
+   "orig_lang": "ar",
+   "orig_text": "ما الأعراض التي أتصل بسببها بقسم الولادة فورًا حتى ليلًا؟",
+   "answer_start": 314.76,
+   "answer_lang": "sv",
+   "answer_text": "Vilka symtom ska få mig att ringa förlossningen direkt, även på natten?",
+   "end": 320.3
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 321.8,
+   "orig_lang": "sv",
+   "orig_text": "Ring vid blödning, vattenavgång, regelbundna värkar före vecka trettiosju, svår huvudvärk eller om barnet rör sig mycket mindre än vanligt.",
+   "answer_start": 340.78,
+   "answer_lang": "ar",
+   "answer_text": "اتصلي عند نزف أو نزول ماء أو انقباضات منتظمة قبل الأسبوع السابع والثلاثين أو صداع شديد أو انخفاض واضح في حركة الطفل.",
+   "end": 351.68
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 353.18,
+   "orig_lang": "ar",
+   "orig_text": "شريكي يريد حضور الولادة لكن سويديته ليست جيدة. هل يمكن مترجم أثناء الولادة؟",
+   "answer_start": 367.11,
+   "answer_lang": "sv",
+   "answer_text": "Min partner vill vara med vid förlossningen men talar lite svenska. Kan vi få tolk då?",
+   "end": 374.67
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 376.17,
+   "orig_lang": "sv",
+   "orig_text": "Vi skriver in tolkbehovet i journalen och förlossningsplanen. Vid akuta situationer använder vi telefontolk dygnet runt.",
+   "answer_start": 395.71,
+   "answer_lang": "ar",
+   "answer_text": "سنكتب حاجة الترجمة في السجل وخطة الولادة. في الطوارئ نستخدم ترجمة هاتفية طوال اليوم.",
+   "end": 404.9
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 406.4,
+   "orig_lang": "ar",
+   "orig_text": "متى فحص الحمل التالي وهل موجات أخرى إذا كان كل شيء طبيعيًا؟",
+   "answer_start": 415.65,
+   "answer_lang": "sv",
+   "answer_text": "När är nästa kontroll, och gör ni fler ultraljud om allt är normalt?",
+   "end": 421.18
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 422.68,
+   "orig_lang": "sv",
+   "orig_text": "Nästa besök är om tre veckor, i vecka trettioett. Extra ultraljud görs bara vid tillväxtavvikelse eller andra medicinska skäl.",
+   "answer_start": 442.29,
+   "answer_lang": "ar",
+   "answer_text": "التالي بعد ثلاثة أسابيع في الأسبوع الحادي والثلاثين. موجات إضافية فقط عند نمو غير طبيعي أو سبب طبي آخر.",
+   "end": 453.23
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 454.73,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا، سأحجز اللقاحات وأحضر رغبات الولادة المرة القادمة إذن.",
+   "answer_start": 465.94,
+   "answer_lang": "sv",
+   "answer_text": "Tack, då bokar jag vaccination och tar med förlossningsbrevet nästa gång.",
+   "end": 471.69
+  }
+ ],
+ "duration": 474.01
+}

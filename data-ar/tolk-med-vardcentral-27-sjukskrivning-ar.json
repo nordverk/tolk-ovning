@@ -1,0 +1,321 @@
+{
+ "title": "社区门诊：病假条与康复计划 (Vårdcentral – sjukskrivning och rehabiliteringsplan)",
+ "lang": "ar",
+ "stem": "tolk-med-vardcentral-27-sjukskrivning",
+ "priority": 27,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, vi ska följa upp din sjukskrivning för utmattning. Hur har du mått de senaste två veckorna?",
+   "ar": "مرحبًا، سنتابع إجازتك المرضية بسبب الإنهاك. كيف شعرت في الأسبوعين الأخيرين؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Lite bättre. Jag sover sex timmar i stället för fyra, men jag blir fortfarande väldigt trött efter en timmes koncentration och gråter lätt.",
+   "ar": "أفضل قليلًا. أستطيع النوم ست ساعات بدل أربع، لكن بعد ساعة تركيز أتعب جدًا وأبكي بسهولة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du har varit sjukskriven på heltid i sex veckor. Vad arbetar du med, och vilka arbetsuppgifter känns svårast?",
+   "ar": "أنت في إجازة مرضية كاملة منذ ستة أسابيع. ما عملك؟ ما المهام الأصعب؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är förskollärare med ansvar för arton barn. Ljudnivån och alla snabba beslut gör mig helt slut. Hemma orkar jag knappt laga mat.",
+   "ar": "أنا معلمة روضة مسؤولة عن ثمانية عشر طفلًا. الضجيج والقرارات السريعة الكثيرة ترهقني. في المنزل لا طاقة لدي تقريبًا للطبخ."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du haft kontakt med företagshälsovården eller din chef om anpassningar? Och hur ser stödet hemma ut?",
+   "ar": "هل تحدثت مع خدمة الصحة المهنية أو مديرك عن تعديل العمل؟ كيف الدعم في المنزل؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Chefen är förstående men personalbristen är stor. Min partner tar mycket hemma, men jag känner skuld för det.",
+   "ar": "المدير متفهم، لكن نقص الموظفين شديد. شريكي يتحمل كثيرًا من أعمال المنزل، لكن أشعر بالذنب لذلك."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi gör en rehabiliteringsplan tillsammans. Jag förlänger sjukskrivningen på heltid i två veckor till, sedan prövar vi tjugofem procents arbete med anpassade uppgifter.",
+   "ar": "سنضع معًا خطة تأهيل. سأمدد الإجازة الكاملة أسبوعين آخرين، ثم تجربين خمسة وعشرين بالمائة من العمل بمهام معدلة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad innebär tjugofem procent i praktiken? Jag är rädd att falla tillbaka.",
+   "ar": "ماذا يعني خمسة وعشرون بالمائة عمليًا؟ أخاف الانتكاس."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Två timmar om dagen, fyra dagar i veckan, utan ensamansvar för barngruppen och med pauser. Vi utvärderar efter två veckor och kan backa om det blir för mycket.",
+   "ar": "ساعتين يوميًا أربعة أيام أسبوعيًا، دون مسؤولية منفردة عن الصف ومع استراحات. نقيم بعد أسبوعين ويمكن التراجع إذا كان مرهقًا جدًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver Försäkringskassan något intyg från er? De ringde mig i går.",
+   "ar": "هل تحتاج وكالة التأمين الاجتماعي السويدية شهادتكم؟ اتصلوا بي أمس."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, jag skickar läkarintyget digitalt i dag med diagnos, funktionsnedsättning och plan för återgång. Du behöver också ansöka om sjukpenning hos Försäkringskassan om du inte gjort det.",
+   "ar": "نعم، سأرسل اليوم إلكترونيًا الشهادة الطبية مع التشخيص والقيود الوظيفية وخطة العودة إلى العمل. وعليك أيضًا طلب بدل المرض من الوكالة إذا لم تطلبيه بعد."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag gå i terapi också? Väntetiden till psykolog var lång, sa de.",
+   "ar": "هل ما زلت أحتاج إلى علاج نفسي؟ يقولون إن انتظار الأخصائي النفسي طويل."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi har en samtalsbehandlare här på vårdcentralen med tid om tre veckor, den fjortonde februari. Fokus blir sömn, gränssättning och gradvis aktivering, till exempel dagliga promenader på tjugo minuter.",
+   "ar": "لدينا معالج بالحوار في العيادة وموعد بعد ثلاثة أسابيع، أي في الرابع عشر من شباط. التركيز على النوم ووضع الحدود والنشاط التدريجي، مثل المشي عشرين دقيقة يوميًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad gör jag om jag får panik eller inte kan sova flera nätter i rad?",
+   "ar": "ماذا إذا أصبت بنوبة هلع أو لم أنم عدة ليالٍ متتالية؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ring oss eller 1177 för råd. Vid tankar på att skada dig själv ska du söka akut eller ringa 112. Har du sådana tankar nu?",
+   "ar": "اتصلي بنا أو برقم واحد واحد سبعة سبعة للمشورة. إذا راودتك أفكار إيذاء نفسك، اذهبي إلى الطوارئ أو اتصلي برقم واحد واحد اثنين. هل لديك هذه الأفكار الآن؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Nej, inga sådana tankar. Jag vill bara bli frisk och kunna jobba igen.",
+   "ar": "لا. أريد فقط أن أتعافى وأستطيع العمل مجددًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är en bra utgångspunkt. Vi ses igen om två veckor för att skriva nästa intyg och stämma av med arbetsgivaren, med ditt samtycke.",
+   "ar": "هذه نقطة انطلاق جيدة. مراجعة بعد أسبوعين لشهادة تالية، وبموافقتك نتواصل مع صاحب العمل."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Det känns skönt att det finns en plan med små steg.",
+   "ar": "شكرًا. خطة الخطوات الصغيرة تطمئنني."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, vi ska följa upp din sjukskrivning för utmattning. Hur har du mått de senaste två veckorna?",
+   "answer_start": 15.26,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا، سنتابع إجازتك المرضية بسبب الإنهاك. كيف شعرت في الأسبوعين الأخيرين؟",
+   "end": 23.92
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 25.42,
+   "orig_lang": "ar",
+   "orig_text": "أفضل قليلًا. أستطيع النوم ست ساعات بدل أربع، لكن بعد ساعة تركيز أتعب جدًا وأبكي بسهولة.",
+   "answer_start": 41.36,
+   "answer_lang": "sv",
+   "answer_text": "Lite bättre. Jag sover sex timmar i stället för fyra, men jag blir fortfarande väldigt trött efter en timmes koncentration och gråter lätt.",
+   "end": 51.92
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 53.42,
+   "orig_lang": "sv",
+   "orig_text": "Du har varit sjukskriven på heltid i sex veckor. Vad arbetar du med, och vilka arbetsuppgifter känns svårast?",
+   "answer_start": 71.22,
+   "answer_lang": "ar",
+   "answer_text": "أنت في إجازة مرضية كاملة منذ ستة أسابيع. ما عملك؟ ما المهام الأصعب؟",
+   "end": 79.91
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 81.41,
+   "orig_lang": "ar",
+   "orig_text": "أنا معلمة روضة مسؤولة عن ثمانية عشر طفلًا. الضجيج والقرارات السريعة الكثيرة ترهقني. في المنزل لا طاقة لدي تقريبًا للطبخ.",
+   "answer_start": 102.78,
+   "answer_lang": "sv",
+   "answer_text": "Jag är förskollärare med ansvar för arton barn. Ljudnivån och alla snabba beslut gör mig helt slut. Hemma orkar jag knappt laga mat.",
+   "end": 115.53
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 117.03,
+   "orig_lang": "sv",
+   "orig_text": "Har du haft kontakt med företagshälsovården eller din chef om anpassningar? Och hur ser stödet hemma ut?",
+   "answer_start": 133.04,
+   "answer_lang": "ar",
+   "answer_text": "هل تحدثت مع خدمة الصحة المهنية أو مديرك عن تعديل العمل؟ كيف الدعم في المنزل؟",
+   "end": 140.87
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 142.37,
+   "orig_lang": "ar",
+   "orig_text": "المدير متفهم، لكن نقص الموظفين شديد. شريكي يتحمل كثيرًا من أعمال المنزل، لكن أشعر بالذنب لذلك.",
+   "answer_start": 160.04,
+   "answer_lang": "sv",
+   "answer_text": "Chefen är förstående men personalbristen är stor. Min partner tar mycket hemma, men jag känner skuld för det.",
+   "end": 169.6
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 171.1,
+   "orig_lang": "sv",
+   "orig_text": "Vi gör en rehabiliteringsplan tillsammans. Jag förlänger sjukskrivningen på heltid i två veckor till, sedan prövar vi tjugofem procents arbete med anpassade uppgifter.",
+   "answer_start": 194.66,
+   "answer_lang": "ar",
+   "answer_text": "سنضع معًا خطة تأهيل. سأمدد الإجازة الكاملة أسبوعين آخرين، ثم تجربين خمسة وعشرين بالمائة من العمل بمهام معدلة.",
+   "end": 206.81
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 208.31,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يعني خمسة وعشرون بالمائة عمليًا؟ أخاف الانتكاس.",
+   "answer_start": 219.48,
+   "answer_lang": "sv",
+   "answer_text": "Vad innebär tjugofem procent i praktiken? Jag är rädd att falla tillbaka.",
+   "end": 226.47
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 227.97,
+   "orig_lang": "sv",
+   "orig_text": "Två timmar om dagen, fyra dagar i veckan, utan ensamansvar för barngruppen och med pauser. Vi utvärderar efter två veckor och kan backa om det blir för mycket.",
+   "answer_start": 250.63,
+   "answer_lang": "ar",
+   "answer_text": "ساعتين يوميًا أربعة أيام أسبوعيًا، دون مسؤولية منفردة عن الصف ومع استراحات. نقيم بعد أسبوعين ويمكن التراجع إذا كان مرهقًا جدًا.",
+   "end": 264.29
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 265.79,
+   "orig_lang": "ar",
+   "orig_text": "هل تحتاج وكالة التأمين الاجتماعي السويدية شهادتكم؟ اتصلوا بي أمس.",
+   "answer_start": 278.74,
+   "answer_lang": "sv",
+   "answer_text": "Behöver Försäkringskassan något intyg från er? De ringde mig i går.",
+   "end": 285.97
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 287.47,
+   "orig_lang": "sv",
+   "orig_text": "Ja, jag skickar läkarintyget digitalt i dag med diagnos, funktionsnedsättning och plan för återgång. Du behöver också ansöka om sjukpenning hos Försäkringskassan om du inte gjort det.",
+   "answer_start": 312.98,
+   "answer_lang": "ar",
+   "answer_text": "نعم، سأرسل اليوم إلكترونيًا الشهادة الطبية مع التشخيص والقيود الوظيفية وخطة العودة إلى العمل. وعليك أيضًا طلب بدل المرض من الوكالة إذا لم تطلبيه بعد.",
+   "end": 327.53
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 329.03,
+   "orig_lang": "ar",
+   "orig_text": "هل ما زلت أحتاج إلى علاج نفسي؟ يقولون إن انتظار الأخصائي النفسي طويل.",
+   "answer_start": 341.74,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag gå i terapi också? Väntetiden till psykolog var lång, sa de.",
+   "end": 349.11
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 350.61,
+   "orig_lang": "sv",
+   "orig_text": "Vi har en samtalsbehandlare här på vårdcentralen med tid om tre veckor, den fjortonde februari. Fokus blir sömn, gränssättning och gradvis aktivering, till exempel dagliga promenader på tjugo minuter.",
+   "answer_start": 378.57,
+   "answer_lang": "ar",
+   "answer_text": "لدينا معالج بالحوار في العيادة وموعد بعد ثلاثة أسابيع، أي في الرابع عشر من شباط. التركيز على النوم ووضع الحدود والنشاط التدريجي، مثل المشي عشرين دقيقة يوميًا.",
+   "end": 393.69
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 395.19,
+   "orig_lang": "ar",
+   "orig_text": "ماذا إذا أصبت بنوبة هلع أو لم أنم عدة ليالٍ متتالية؟",
+   "answer_start": 404.63,
+   "answer_lang": "sv",
+   "answer_text": "Vad gör jag om jag får panik eller inte kan sova flera nätter i rad?",
+   "end": 409.69
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 411.19,
+   "orig_lang": "sv",
+   "orig_text": "Ring oss eller 1177 för råd. Vid tankar på att skada dig själv ska du söka akut eller ringa 112. Har du sådana tankar nu?",
+   "answer_start": 434.43,
+   "answer_lang": "ar",
+   "answer_text": "اتصلي بنا أو برقم واحد واحد سبعة سبعة للمشورة. إذا راودتك أفكار إيذاء نفسك، اذهبي إلى الطوارئ أو اتصلي برقم واحد واحد اثنين. هل لديك هذه الأفكار الآن؟",
+   "end": 449.67
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 451.17,
+   "orig_lang": "ar",
+   "orig_text": "لا. أريد فقط أن أتعافى وأستطيع العمل مجددًا.",
+   "answer_start": 461.31,
+   "answer_lang": "sv",
+   "answer_text": "Nej, inga sådana tankar. Jag vill bara bli frisk och kunna jobba igen.",
+   "end": 468.06
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 469.56,
+   "orig_lang": "sv",
+   "orig_text": "Det är en bra utgångspunkt. Vi ses igen om två veckor för att skriva nästa intyg och stämma av med arbetsgivaren, med ditt samtycke.",
+   "answer_start": 488.76,
+   "answer_lang": "ar",
+   "answer_text": "هذه نقطة انطلاق جيدة. مراجعة بعد أسبوعين لشهادة تالية، وبموافقتك نتواصل مع صاحب العمل.",
+   "end": 499.34
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 500.84,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. خطة الخطوات الصغيرة تطمئنني.",
+   "answer_start": 509.95,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Det känns skönt att det finns en plan med små steg.",
+   "end": 515.6
+  }
+ ],
+ "duration": 517.91
+}

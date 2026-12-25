@@ -1,0 +1,321 @@
+{
+ "title": "检验科：异常化验结果解释 (Laboratorium – avvikande provsvar)",
+ "lang": "ar",
+ "stem": "tolk-med-labb-01-avvikande-prover",
+ "priority": 103,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Dina blodprover från förra veckan visar flera avvikelser som vi behöver gå igenom tillsammans.",
+   "ar": "تحاليل دم الأسبوع الماضي تظهر قيمًا غير طبيعية كثيرة ويجب أن نمر عليها معًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag såg röda markeringar på 1177 och blev rädd. Är det något allvarligt?",
+   "ar": "رأيت علامات حمراء على موقع الرعاية الصحية وخفت جدًا. هل الأمر خطير؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hemoglobinet är nittioåtta, alltså blodbrist, anemi. Ferritinet är åtta, vilket visar järnbrist som orsak.",
+   "ar": "الهيموغلوبين ثمانية وتسعون أي فقر دم. الفيريتين ثمانية يظهر نقص الحديد سببًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har varit trött och blek i månader och tappar hår. Kan det hänga ihop?",
+   "ar": "منذ أشهر أنا متعب وشاحب وشعري يتساقط. هل له علاقة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, järnbrist ger trötthet, håravfall och andfåddhet. Hos en man i din ålder måste vi leta efter blödning i mag-tarmkanalen.",
+   "ar": "نعم نقص الحديد يسبب تعبًا وتساقط شعر وضيق نفس. في رجل بعمرك يجب بحث نزف معدة وأمعاء."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har svart avföring ibland, men jag trodde det var järntabletterna min fru gav mig.",
+   "ar": "أحيانًا برازي أسود لكن ظننت بسبب أقراص حديد تعطيني إياها زوجتي."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Svart avföring kan vara blod, melena, och ska alltid utredas. Jag remitterar dig till gastroskopi och koloskopi inom två veckor.",
+   "ar": "براز أسود قد يكون دمًا أي تغوطًا أسود ويجب فحصه. سأحوّلك إلى منظار معدة وقولون خلال أسبوعين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Sköldkörtelprovet var också avvikande, TSH tolv. Vad betyder det?",
+   "ar": "فحص الغدة الدرقية غير طبيعي أيضًا الهرمون المنبه اثنا عشر. ماذا يعني؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Högt TSH med lågt fritt T4 betyder underfunktion, hypotyreos. Det kan förstärka tröttheten och behandlas med levotyroxin.",
+   "ar": "هرمون منبه عالٍ وثيروكسين حر منخفض يعنيان قصور غدة درقية. يزيد التعب ويعالج بالليفوثيروكسين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kalium var fem komma sex med en varning. Är hjärtat i fara?",
+   "ar": "البوتاسيوم خمسة وستة أعشار مع تحذير. هل خطر على القلب؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Provet var hemolyserat, blodkroppar hade gått sönder, vilket falskt höjer kalium. Vi tar om det i dag med EKG för säkerhets skull.",
+   "ar": "العينة منحلة تحطمت خلايا دم ورفعت البوتاسيوم كذبًا. للأمان سنعيد اليوم ونجري تخطيط قلب."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Levervärdet ALAT var sextioåtta. Jag dricker två glas vin på fredagar.",
+   "ar": "وظيفة الكبد إنزيم ناقلة أمين الألانين ثمانية وستون. أشرب كأسي نبيذ الجمعة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Lätt förhöjt ALAT kan bero på fettlever, alkohol eller läkemedel. Vi kontrollerar om sex veckor och du avstår alkohol tills dess.",
+   "ar": "ارتفاع خفيف قد يأتي من كبد دهني أو كحول أو دواء. سنعيد بعد ستة أسابيع وتمتنع عن الكحول في الأثناء."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag börja med järntabletter direkt?",
+   "ar": "هل أبدأ أقراص حديد فورًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, järnsulfat en tablett om dagen på fastande mage med C-vitamin. Svart avföring och förstoppning är vanliga biverkningar, men utredningen ska ändå göras.",
+   "ar": "نعم قرص كبريتات حديد يوميًا على معدة فارغة مع فيتامين جيم. براز أسود وإمساك آثار جانبية شائعة لكن الفحوصات ما زالت تلزم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När tar vi nya prover för att se om det hjälper?",
+   "ar": "متى يعاد الدم لمعرفة هل يعمل؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hemoglobinet ska stiga med ungefär tio enheter på fyra veckor. Nya prover om en månad, och ring om du får bröstsmärta, svimning eller synligt blod.",
+   "ar": "يجب أن يرتفع الهيموغلوبين حوالي عشر وحدات في أربعة أسابيع. إعادة بعد شهر واتصل عند ألم صدر أو إغماء أو دم مرئي في البراز."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, nu förstår jag siffrorna bättre och vad som händer härnäst.",
+   "ar": "شكرًا أفهم الأرقام والخطوات التالية أكثر الآن."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Dina blodprover från förra veckan visar flera avvikelser som vi behöver gå igenom tillsammans.",
+   "answer_start": 12.64,
+   "answer_lang": "ar",
+   "answer_text": "تحاليل دم الأسبوع الماضي تظهر قيمًا غير طبيعية كثيرة ويجب أن نمر عليها معًا.",
+   "end": 20.29
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 21.79,
+   "orig_lang": "ar",
+   "orig_text": "رأيت علامات حمراء على موقع الرعاية الصحية وخفت جدًا. هل الأمر خطير؟",
+   "answer_start": 35.11,
+   "answer_lang": "sv",
+   "answer_text": "Jag såg röda markeringar på 1177 och blev rädd. Är det något allvarligt?",
+   "end": 43.25
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 44.75,
+   "orig_lang": "sv",
+   "orig_text": "Hemoglobinet är nittioåtta, alltså blodbrist, anemi. Ferritinet är åtta, vilket visar järnbrist som orsak.",
+   "answer_start": 64.23,
+   "answer_lang": "ar",
+   "answer_text": "الهيموغلوبين ثمانية وتسعون أي فقر دم. الفيريتين ثمانية يظهر نقص الحديد سببًا.",
+   "end": 73.26
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 74.76,
+   "orig_lang": "ar",
+   "orig_text": "منذ أشهر أنا متعب وشاحب وشعري يتساقط. هل له علاقة؟",
+   "answer_start": 85.55,
+   "answer_lang": "sv",
+   "answer_text": "Jag har varit trött och blek i månader och tappar hår. Kan det hänga ihop?",
+   "end": 92.62
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 94.12,
+   "orig_lang": "sv",
+   "orig_text": "Ja, järnbrist ger trötthet, håravfall och andfåddhet. Hos en man i din ålder måste vi leta efter blödning i mag-tarmkanalen.",
+   "answer_start": 115.19,
+   "answer_lang": "ar",
+   "answer_text": "نعم نقص الحديد يسبب تعبًا وتساقط شعر وضيق نفس. في رجل بعمرك يجب بحث نزف معدة وأمعاء.",
+   "end": 125.25
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 126.75,
+   "orig_lang": "ar",
+   "orig_text": "أحيانًا برازي أسود لكن ظننت بسبب أقراص حديد تعطيني إياها زوجتي.",
+   "answer_start": 137.26,
+   "answer_lang": "sv",
+   "answer_text": "Jag har svart avföring ibland, men jag trodde det var järntabletterna min fru gav mig.",
+   "end": 143.48
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 144.98,
+   "orig_lang": "sv",
+   "orig_text": "Svart avföring kan vara blod, melena, och ska alltid utredas. Jag remitterar dig till gastroskopi och koloskopi inom två veckor.",
+   "answer_start": 165.54,
+   "answer_lang": "ar",
+   "answer_text": "براز أسود قد يكون دمًا أي تغوطًا أسود ويجب فحصه. سأحوّلك إلى منظار معدة وقولون خلال أسبوعين.",
+   "end": 176.03
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 177.53,
+   "orig_lang": "ar",
+   "orig_text": "فحص الغدة الدرقية غير طبيعي أيضًا الهرمون المنبه اثنا عشر. ماذا يعني؟",
+   "answer_start": 190.38,
+   "answer_lang": "sv",
+   "answer_text": "Sköldkörtelprovet var också avvikande, TSH tolv. Vad betyder det?",
+   "end": 198.14
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 199.64,
+   "orig_lang": "sv",
+   "orig_text": "Högt TSH med lågt fritt T4 betyder underfunktion, hypotyreos. Det kan förstärka tröttheten och behandlas med levotyroxin.",
+   "answer_start": 220.99,
+   "answer_lang": "ar",
+   "answer_text": "هرمون منبه عالٍ وثيروكسين حر منخفض يعنيان قصور غدة درقية. يزيد التعب ويعالج بالليفوثيروكسين.",
+   "end": 231.52
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 233.02,
+   "orig_lang": "ar",
+   "orig_text": "البوتاسيوم خمسة وستة أعشار مع تحذير. هل خطر على القلب؟",
+   "answer_start": 244.47,
+   "answer_lang": "sv",
+   "answer_text": "Kalium var fem komma sex med en varning. Är hjärtat i fara?",
+   "end": 251.12
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 252.62,
+   "orig_lang": "sv",
+   "orig_text": "Provet var hemolyserat, blodkroppar hade gått sönder, vilket falskt höjer kalium. Vi tar om det i dag med EKG för säkerhets skull.",
+   "answer_start": 273.18,
+   "answer_lang": "ar",
+   "answer_text": "العينة منحلة تحطمت خلايا دم ورفعت البوتاسيوم كذبًا. للأمان سنعيد اليوم ونجري تخطيط قلب.",
+   "end": 283.19
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 284.69,
+   "orig_lang": "ar",
+   "orig_text": "وظيفة الكبد إنزيم ناقلة أمين الألانين ثمانية وستون. أشرب كأسي نبيذ الجمعة.",
+   "answer_start": 298.71,
+   "answer_lang": "sv",
+   "answer_text": "Levervärdet ALAT var sextioåtta. Jag dricker två glas vin på fredagar.",
+   "end": 306.3
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 307.8,
+   "orig_lang": "sv",
+   "orig_text": "Lätt förhöjt ALAT kan bero på fettlever, alkohol eller läkemedel. Vi kontrollerar om sex veckor och du avstår alkohol tills dess.",
+   "answer_start": 328.59,
+   "answer_lang": "ar",
+   "answer_text": "ارتفاع خفيف قد يأتي من كبد دهني أو كحول أو دواء. سنعيد بعد ستة أسابيع وتمتنع عن الكحول في الأثناء.",
+   "end": 339.24
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 340.74,
+   "orig_lang": "ar",
+   "orig_text": "هل أبدأ أقراص حديد فورًا؟",
+   "answer_start": 346.78,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag börja med järntabletter direkt?",
+   "end": 350.34
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 351.84,
+   "orig_lang": "sv",
+   "orig_text": "Ja, järnsulfat en tablett om dagen på fastande mage med C-vitamin. Svart avföring och förstoppning är vanliga biverkningar, men utredningen ska ändå göras.",
+   "answer_start": 376.15,
+   "answer_lang": "ar",
+   "answer_text": "نعم قرص كبريتات حديد يوميًا على معدة فارغة مع فيتامين جيم. براز أسود وإمساك آثار جانبية شائعة لكن الفحوصات ما زالت تلزم.",
+   "end": 388.95
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 390.45,
+   "orig_lang": "ar",
+   "orig_text": "متى يعاد الدم لمعرفة هل يعمل؟",
+   "answer_start": 396.81,
+   "answer_lang": "sv",
+   "answer_text": "När tar vi nya prover för att se om det hjälper?",
+   "end": 400.9
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 402.4,
+   "orig_lang": "sv",
+   "orig_text": "Hemoglobinet ska stiga med ungefär tio enheter på fyra veckor. Nya prover om en månad, och ring om du får bröstsmärta, svimning eller synligt blod.",
+   "answer_start": 424.91,
+   "answer_lang": "ar",
+   "answer_text": "يجب أن يرتفع الهيموغلوبين حوالي عشر وحدات في أربعة أسابيع. إعادة بعد شهر واتصل عند ألم صدر أو إغماء أو دم مرئي في البراز.",
+   "end": 437.22
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 438.72,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا أفهم الأرقام والخطوات التالية أكثر الآن.",
+   "answer_start": 446.71,
+   "answer_lang": "sv",
+   "answer_text": "Tack, nu förstår jag siffrorna bättre och vad som händer härnäst.",
+   "end": 452.06
+  }
+ ],
+ "duration": 454.38
+}

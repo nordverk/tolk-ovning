@@ -1,0 +1,321 @@
+{
+ "title": "社区门诊：皮肤痣检查与转诊 (Vårdcentral – hudförändring och remiss)",
+ "lang": "ar",
+ "stem": "tolk-med-vardcentral-25-hudforandring",
+ "priority": 25,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du ville få en hudförändring undersökt. Visa mig var den sitter och berätta hur den har förändrats.",
+   "ar": "مرحبًا، تريد فحص تغير في الجلد. أرني مكانه وأخبرني كيف تغير."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Den sitter på ryggen, mellan skulderbladen. Min fru märkte för två månader sedan att den blivit mörkare och större, kanske åtta millimeter.",
+   "ar": "على الظهر بين لوحي الكتف. لاحظت زوجتي قبل شهرين أنه أصبح أغمق وأكبر، حوالي ثمانية مليمترات."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kliar den, blöder den eller har den sår som inte läker? Har du haft många solbrännor eller hudcancer i familjen?",
+   "ar": "هل يحك؟ هل ينزف؟ هل توجد قرحة لا تلتئم؟ هل احترقت بالشمس مرات كثيرة؟ هل أصيب أحد في العائلة بسرطان جلد؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Den kliar ibland och blödde en gång när jag torkade mig med handduken. Pappa tog bort ett malignt melanom vid sextio års ålder.",
+   "ar": "يحك أحيانًا ونزف مرة عند مسحه بالمنشفة. والدي استأصل ورمًا ميلانينيًا خبيثًا في الستين."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag tittar med dermatoskop, ett förstoringsglas med ljus. Fläcken är asymmetrisk med ojämn kant och flera färger, så den behöver tas bort och undersökas.",
+   "ar": "سأنظر بمنظار الجلد، وهو عدسة مكبرة مضيئة. هذه البقعة غير متناظرة وحدودها غير منتظمة وألوانها متعددة، لذلك يجب استئصالها وفحصها."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Betyder det att det är cancer? Jag blir väldigt orolig.",
+   "ar": "هل يعني هذا سرطانًا؟ أنا قلق جدًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det går inte att säga säkert utan vävnadsprov. Många sådana fläckar är godartade, men med din familjehistoria ska vi inte vänta och se.",
+   "ar": "لا يمكن التأكد دون فحص نسيج. كثير من هذه البقع حميد، لكن مع تاريخ عائلتك لا يمكننا الانتظار والمراقبة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur går borttagningen till, och hur lång tid tar det att få svar?",
+   "ar": "كيف يتم الاستئصال؟ متى تظهر النتيجة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi bedövar med lokalbedövning och skär bort fläcken med en liten marginal, sedan sys såret med tre, fyra stygn. Provet skickas till patologen och svaret kommer inom två till fyra veckor.",
+   "ar": "نخدر موضعيًا ونستأصل مع هامش صغير حولها ثم نخيط ثلاث أو أربع غرز. ترسل العينة إلى علم الأمراض وتظهر النتيجة خلال أسبوعين إلى أربعة أسابيع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan ni göra det här på vårdcentralen, eller skickar ni remiss till hudkliniken?",
+   "ar": "هل يمكن إجراؤه في المركز الصحي أم إحالة إلى الجلدية؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid misstanke om melanom skickar vi en skyndsam remiss enligt standardiserat vårdförlopp. Du ska få tid på hudmottagningen inom en vecka, senast den trettionde januari.",
+   "ar": "عند الاشتباه بالورم الميلانيني نحيل بشكل عاجل وفق المسار الموحد. يجب أن تحصل على موعد جلدية خلال أسبوع، في الثلاثين من كانون الثاني على أبعد تقدير."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag undvika sol och solarium under tiden? Jag har många andra födelsemärken också.",
+   "ar": "هل أتجنب الشمس وأسرّة التسمير في هذه الفترة؟ لدي شامات كثيرة أخرى أيضًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, skydda huden med kläder och solkräm med faktor femtio, och använd aldrig solarium. Hudläkaren kan gå igenom övriga märken vid besöket.",
+   "ar": "نعم، احمِ الجلد بالملابس وواقي شمس بعامل خمسين، ولا تستخدم أسرّة التسمير أبدًا. يمكن لطبيب الجلدية فحص الشامات الأخرى عند الزيارة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad ska jag själv hålla koll på framöver? ABCDE-regeln har jag läst om.",
+   "ar": "ما الذي أنتبه إليه بنفسي مستقبلًا؟ قرأت قاعدة الأحرف الخمسة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Precis: asymmetri, ojämn kant, flera färger, diameter över sex millimeter och förändring. Fotografera gärna märken med en linjal bredvid var tredje månad.",
+   "ar": "صحيح: عدم التناظر، والحدود غير المنتظمة، وتعدد الألوان، والقطر أكثر من ستة مليمترات، والتغير. يمكنك التصوير كل ثلاثة أشهر مع مسطرة بجانب الشامة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om det visar sig vara melanom, vad händer då?",
+   "ar": "إذا كانت النتيجة ورمًا ميلانينيًا، ما التالي؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då görs oftast en utvidgad operation och ibland undersökning av portvaktskörteln. Hudkliniken informerar dig direkt och vi följer upp här. Ring oss om du inte hört något inom tio dagar.",
+   "ar": "عادة استئصال أوسع وأحيانًا فحص العقدة اللمفاوية الحارسة. سيبلغك قسم الجلدية مباشرة وسنتابع هنا أيضًا. إذا لم يصلك خبر خلال عشرة أيام اتصل بنا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack för att ni tar det på allvar. Jag väntar på kallelsen.",
+   "ar": "شكرًا لاهتمامكم بالأمر. سأنتظر إشعار الموعد."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du ville få en hudförändring undersökt. Visa mig var den sitter och berätta hur den har förändrats.",
+   "answer_start": 16.52,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا، تريد فحص تغير في الجلد. أرني مكانه وأخبرني كيف تغير.",
+   "end": 24.1
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 25.6,
+   "orig_lang": "ar",
+   "orig_text": "على الظهر بين لوحي الكتف. لاحظت زوجتي قبل شهرين أنه أصبح أغمق وأكبر، حوالي ثمانية مليمترات.",
+   "answer_start": 42.34,
+   "answer_lang": "sv",
+   "answer_text": "Den sitter på ryggen, mellan skulderbladen. Min fru märkte för två månader sedan att den blivit mörkare och större, kanske åtta millimeter.",
+   "end": 53.55
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 55.05,
+   "orig_lang": "sv",
+   "orig_text": "Kliar den, blöder den eller har den sår som inte läker? Har du haft många solbrännor eller hudcancer i familjen?",
+   "answer_start": 73.04,
+   "answer_lang": "ar",
+   "answer_text": "هل يحك؟ هل ينزف؟ هل توجد قرحة لا تلتئم؟ هل احترقت بالشمس مرات كثيرة؟ هل أصيب أحد في العائلة بسرطان جلد؟",
+   "end": 86.62
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 88.12,
+   "orig_lang": "ar",
+   "orig_text": "يحك أحيانًا ونزف مرة عند مسحه بالمنشفة. والدي استأصل ورمًا ميلانينيًا خبيثًا في الستين.",
+   "answer_start": 103.13,
+   "answer_lang": "sv",
+   "answer_text": "Den kliar ibland och blödde en gång när jag torkade mig med handduken. Pappa tog bort ett malignt melanom vid sextio års ålder.",
+   "end": 113.04
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 114.54,
+   "orig_lang": "sv",
+   "orig_text": "Jag tittar med dermatoskop, ett förstoringsglas med ljus. Fläcken är asymmetrisk med ojämn kant och flera färger, så den behöver tas bort och undersökas.",
+   "answer_start": 137.68,
+   "answer_lang": "ar",
+   "answer_text": "سأنظر بمنظار الجلد، وهو عدسة مكبرة مضيئة. هذه البقعة غير متناظرة وحدودها غير منتظمة وألوانها متعددة، لذلك يجب استئصالها وفحصها.",
+   "end": 152.3
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 153.8,
+   "orig_lang": "ar",
+   "orig_text": "هل يعني هذا سرطانًا؟ أنا قلق جدًا.",
+   "answer_start": 162.72,
+   "answer_lang": "sv",
+   "answer_text": "Betyder det att det är cancer? Jag blir väldigt orolig.",
+   "end": 168.84
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 170.34,
+   "orig_lang": "sv",
+   "orig_text": "Det går inte att säga säkert utan vävnadsprov. Många sådana fläckar är godartade, men med din familjehistoria ska vi inte vänta och se.",
+   "answer_start": 190.67,
+   "answer_lang": "ar",
+   "answer_text": "لا يمكن التأكد دون فحص نسيج. كثير من هذه البقع حميد، لكن مع تاريخ عائلتك لا يمكننا الانتظار والمراقبة.",
+   "end": 201.59
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 203.09,
+   "orig_lang": "ar",
+   "orig_text": "كيف يتم الاستئصال؟ متى تظهر النتيجة؟",
+   "answer_start": 212.15,
+   "answer_lang": "sv",
+   "answer_text": "Hur går borttagningen till, och hur lång tid tar det att få svar?",
+   "end": 217.2
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 218.7,
+   "orig_lang": "sv",
+   "orig_text": "Vi bedövar med lokalbedövning och skär bort fläcken med en liten marginal, sedan sys såret med tre, fyra stygn. Provet skickas till patologen och svaret kommer inom två till fyra veckor.",
+   "answer_start": 244.11,
+   "answer_lang": "ar",
+   "answer_text": "نخدر موضعيًا ونستأصل مع هامش صغير حولها ثم نخيط ثلاث أو أربع غرز. ترسل العينة إلى علم الأمراض وتظهر النتيجة خلال أسبوعين إلى أربعة أسابيع.",
+   "end": 258.08
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 259.58,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكن إجراؤه في المركز الصحي أم إحالة إلى الجلدية؟",
+   "answer_start": 268.5,
+   "answer_lang": "sv",
+   "answer_text": "Kan ni göra det här på vårdcentralen, eller skickar ni remiss till hudkliniken?",
+   "end": 274.51
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 276.01,
+   "orig_lang": "sv",
+   "orig_text": "Vid misstanke om melanom skickar vi en skyndsam remiss enligt standardiserat vårdförlopp. Du ska få tid på hudmottagningen inom en vecka, senast den trettionde januari.",
+   "answer_start": 299.69,
+   "answer_lang": "ar",
+   "answer_text": "عند الاشتباه بالورم الميلانيني نحيل بشكل عاجل وفق المسار الموحد. يجب أن تحصل على موعد جلدية خلال أسبوع، في الثلاثين من كانون الثاني على أبعد تقدير.",
+   "end": 313.83
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 315.33,
+   "orig_lang": "ar",
+   "orig_text": "هل أتجنب الشمس وأسرّة التسمير في هذه الفترة؟ لدي شامات كثيرة أخرى أيضًا.",
+   "answer_start": 328.88,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag undvika sol och solarium under tiden? Jag har många andra födelsemärken också.",
+   "end": 336.98
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 338.48,
+   "orig_lang": "sv",
+   "orig_text": "Ja, skydda huden med kläder och solkräm med faktor femtio, och använd aldrig solarium. Hudläkaren kan gå igenom övriga märken vid besöket.",
+   "answer_start": 360.12,
+   "answer_lang": "ar",
+   "answer_text": "نعم، احمِ الجلد بالملابس وواقي شمس بعامل خمسين، ولا تستخدم أسرّة التسمير أبدًا. يمكن لطبيب الجلدية فحص الشامات الأخرى عند الزيارة.",
+   "end": 373.01
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 374.51,
+   "orig_lang": "ar",
+   "orig_text": "ما الذي أنتبه إليه بنفسي مستقبلًا؟ قرأت قاعدة الأحرف الخمسة.",
+   "answer_start": 386.05,
+   "answer_lang": "sv",
+   "answer_text": "Vad ska jag själv hålla koll på framöver? ABCDE-regeln har jag läst om.",
+   "end": 392.7
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 394.2,
+   "orig_lang": "sv",
+   "orig_text": "Precis: asymmetri, ojämn kant, flera färger, diameter över sex millimeter och förändring. Fotografera gärna märken med en linjal bredvid var tredje månad.",
+   "answer_start": 419.77,
+   "answer_lang": "ar",
+   "answer_text": "صحيح: عدم التناظر، والحدود غير المنتظمة، وتعدد الألوان، والقطر أكثر من ستة مليمترات، والتغير. يمكنك التصوير كل ثلاثة أشهر مع مسطرة بجانب الشامة.",
+   "end": 435.63
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 437.13,
+   "orig_lang": "ar",
+   "orig_text": "إذا كانت النتيجة ورمًا ميلانينيًا، ما التالي؟",
+   "answer_start": 444.74,
+   "answer_lang": "sv",
+   "answer_text": "Om det visar sig vara melanom, vad händer då?",
+   "end": 448.8
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 450.3,
+   "orig_lang": "sv",
+   "orig_text": "Då görs oftast en utvidgad operation och ibland undersökning av portvaktskörteln. Hudkliniken informerar dig direkt och vi följer upp här. Ring oss om du inte hört något inom tio dagar.",
+   "answer_start": 478.3,
+   "answer_lang": "ar",
+   "answer_text": "عادة استئصال أوسع وأحيانًا فحص العقدة اللمفاوية الحارسة. سيبلغك قسم الجلدية مباشرة وسنتابع هنا أيضًا. إذا لم يصلك خبر خلال عشرة أيام اتصل بنا.",
+   "end": 493.85
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 495.35,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا لاهتمامكم بالأمر. سأنتظر إشعار الموعد.",
+   "answer_start": 506.24,
+   "answer_lang": "sv",
+   "answer_text": "Tack för att ni tar det på allvar. Jag väntar på kallelsen.",
+   "end": 512.03
+  }
+ ],
+ "duration": 514.36
+}

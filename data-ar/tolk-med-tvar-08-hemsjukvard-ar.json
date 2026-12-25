@@ -1,0 +1,321 @@
+{
+ "title": "跨科：居家护理评估 (Hemsjukvård – bedömning)",
+ "lang": "ar",
+ "stem": "tolk-med-tvar-08-hemsjukvard",
+ "priority": 111,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Jag är distriktssköterska från hemsjukvården och gör en första bedömning hemma hos dig. Hur har såret på benet varit?",
+   "ar": "أنا ممرضة منطقة في رعاية منزلية وجئت إلى منزلك لتقييم أول. كيف جرح الساق؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Bensåret har funnits i tre månader och vätskar mycket. Förbandet blir genomblött varje dag.",
+   "ar": "قرحة ساق منذ ثلاثة أشهر وإفراز كثير. الضماد يبتل كل يوم."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är ett venöst bensår på grund av dålig blodcirkulation i venerna. Vi mäter såret, fyra gånger sex centimeter, och fotpulsen är kännbar.",
+   "ar": "هذه قرحة ساق وريدية بسبب دورة وريدية سيئة. سنقيس الجرح أربعة في ستة سنتيمترات ونبض القدم يجس."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kompressionsstrumporna gör ont och jag får inte på dem själv.",
+   "ar": "جوارب مرنة تؤلمني ولا أستطيع لبسها بنفسي."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kompression är huvudbehandlingen för att minska svullnad och läka såret. Vi provar kompressionslinda som hemtjänsten byter, och du får en påtagare som hjälpmedel.",
+   "ar": "ضغط هو علاج رئيسي لتقليل تورم وشفاء جرح. سنجرب أربطة ضغط تغيرها خدمة منزلية وستحصل على مساعد لبس جوارب."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har diabetes och tar insulin. Blodsockret var fjorton i morse.",
+   "ar": "لدي سكري وأحقن إنسولين. سكر هذا الصباح أربعة عشر."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Högt blodsocker fördröjer sårläkning. Hemsjukvården kan ge insulinet morgon och kväll tills dosen är stabil, och vi kontrollerar fötterna för trycksår.",
+   "ar": "سكر عالٍ يؤخر شفاء جرح. رعاية منزلية تستطيع حقن إنسولين صباحًا ومساءً حتى تستقر جرعة ونفحص قرح ضغط قدم أيضًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag äter lite eftersom maten smakar illa sedan jag började med nya medicinen.",
+   "ar": "بعد دواء جديد الطعام بلا طعم وآكل قليلًا جدًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi gör en nutritionsbedömning, MNA. Proteinrik mat och näringsdryck två gånger om dagen hjälper sårläkningen; dietisten kopplas in.",
+   "ar": "سنجري تقييم تغذية. طعام عالي بروتين ومكملات تغذية مرتين يوميًا تساعد شفاء جرح؛ أخصائية تغذية ستشارك."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur ofta kommer ni hem till mig? Jag vill inte ha folk här hela tiden.",
+   "ar": "كم مرة تأتون إلى منزلي؟ لا أريد أحدًا هنا دائمًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Till en början tre besök i veckan för såromläggning, måndag, onsdag och fredag förmiddag. När såret minskar trappar vi ner besöken.",
+   "ar": "في البداية تغيير ضماد ثلاث مرات أسبوعيًا اثنين وأربعاء وجمعة صباحًا. عندما يصغر جرح تقل زيارات."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad gör jag om såret börjar lukta illa eller jag får feber?",
+   "ar": "ماذا إذا بدأ جرح يشم أو أصبت بحمى؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då ringer du hemsjukvårdens nummer dygnet runt. Feber, ökad smärta och rodnad kan vara infektion som behöver antibiotika och läkarbedömning.",
+   "ar": "عندها اتصل برقم رعاية منزلية طوال اليوم. حمى وازدياد ألم واحمرار قد عدوى تحتاج مضادًا حيويًا وتقييم طبيب."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har ramlat två gånger i köket. Mattan glider.",
+   "ar": "سقطت مرتين في مطبخ. سجادة تنزلق."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi gör en fallriskbedömning: ta bort lösa mattor, nattlampa i hallen och rollatorn inom räckhåll. Fysioterapeuten tränar balans med dig hemma.",
+   "ar": "سنجري تقييم خطر سقوط إزالة سجاد رخو وضوء ليلي ممر ومشاية في متناول يد. أخصائية علاج طبيعي تتدرب توازنًا معك في منزل."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Skrivs allt i journalen så att vårdcentralen ser det?",
+   "ar": "هل كل شيء يوثق في سجل ويستطيع مركز صحي رؤيته؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, besöken dokumenteras och läkemedelslistan delas med din fasta vårdkontakt. Du kan läsa anteckningarna på 1177.",
+   "ar": "نعم زيارات توثق وقائمة أدوية تشارك مع جهة اتصال رعاية ثابتة. تستطيع قراءة ملاحظات على موقع رعاية صحية."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Okej, tre besök i veckan passar. Jag vill att såret läker så jag kan gå till affären igen.",
+   "ar": "حسنًا ثلاث مرات أسبوعيًا مناسبة. آمل شفاء جرح وأستطيع الذهاب إلى متجر مجددًا."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag är distriktssköterska från hemsjukvården och gör en första bedömning hemma hos dig. Hur har såret på benet varit?",
+   "answer_start": 17.27,
+   "answer_lang": "ar",
+   "answer_text": "أنا ممرضة منطقة في رعاية منزلية وجئت إلى منزلك لتقييم أول. كيف جرح الساق؟",
+   "end": 26.2
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 27.7,
+   "orig_lang": "ar",
+   "orig_text": "قرحة ساق منذ ثلاثة أشهر وإفراز كثير. الضماد يبتل كل يوم.",
+   "answer_start": 39.71,
+   "answer_lang": "sv",
+   "answer_text": "Bensåret har funnits i tre månader och vätskar mycket. Förbandet blir genomblött varje dag.",
+   "end": 48.47
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 49.97,
+   "orig_lang": "sv",
+   "orig_text": "Det är ett venöst bensår på grund av dålig blodcirkulation i venerna. Vi mäter såret, fyra gånger sex centimeter, och fotpulsen är kännbar.",
+   "answer_start": 71.66,
+   "answer_lang": "ar",
+   "answer_text": "هذه قرحة ساق وريدية بسبب دورة وريدية سيئة. سنقيس الجرح أربعة في ستة سنتيمترات ونبض القدم يجس.",
+   "end": 82.7
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 84.2,
+   "orig_lang": "ar",
+   "orig_text": "جوارب مرنة تؤلمني ولا أستطيع لبسها بنفسي.",
+   "answer_start": 91.62,
+   "answer_lang": "sv",
+   "answer_text": "Kompressionsstrumporna gör ont och jag får inte på dem själv.",
+   "end": 96.43
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 97.93,
+   "orig_lang": "sv",
+   "orig_text": "Kompression är huvudbehandlingen för att minska svullnad och läka såret. Vi provar kompressionslinda som hemtjänsten byter, och du får en påtagare som hjälpmedel.",
+   "answer_start": 120.79,
+   "answer_lang": "ar",
+   "answer_text": "ضغط هو علاج رئيسي لتقليل تورم وشفاء جرح. سنجرب أربطة ضغط تغيرها خدمة منزلية وستحصل على مساعد لبس جوارب.",
+   "end": 133.17
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 134.67,
+   "orig_lang": "ar",
+   "orig_text": "لدي سكري وأحقن إنسولين. سكر هذا الصباح أربعة عشر.",
+   "answer_start": 146.21,
+   "answer_lang": "sv",
+   "answer_text": "Jag har diabetes och tar insulin. Blodsockret var fjorton i morse.",
+   "end": 153.48
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 154.98,
+   "orig_lang": "sv",
+   "orig_text": "Högt blodsocker fördröjer sårläkning. Hemsjukvården kan ge insulinet morgon och kväll tills dosen är stabil, och vi kontrollerar fötterna för trycksår.",
+   "answer_start": 176.86,
+   "answer_lang": "ar",
+   "answer_text": "سكر عالٍ يؤخر شفاء جرح. رعاية منزلية تستطيع حقن إنسولين صباحًا ومساءً حتى تستقر جرعة ونفحص قرح ضغط قدم أيضًا.",
+   "end": 189.39
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 190.89,
+   "orig_lang": "ar",
+   "orig_text": "بعد دواء جديد الطعام بلا طعم وآكل قليلًا جدًا.",
+   "answer_start": 199.06,
+   "answer_lang": "sv",
+   "answer_text": "Jag äter lite eftersom maten smakar illa sedan jag började med nya medicinen.",
+   "end": 204.85
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 206.35,
+   "orig_lang": "sv",
+   "orig_text": "Vi gör en nutritionsbedömning, MNA. Proteinrik mat och näringsdryck två gånger om dagen hjälper sårläkningen; dietisten kopplas in.",
+   "answer_start": 227.42,
+   "answer_lang": "ar",
+   "answer_text": "سنجري تقييم تغذية. طعام عالي بروتين ومكملات تغذية مرتين يوميًا تساعد شفاء جرح؛ أخصائية تغذية ستشارك.",
+   "end": 239.08
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 240.58,
+   "orig_lang": "ar",
+   "orig_text": "كم مرة تأتون إلى منزلي؟ لا أريد أحدًا هنا دائمًا.",
+   "answer_start": 250.62,
+   "answer_lang": "sv",
+   "answer_text": "Hur ofta kommer ni hem till mig? Jag vill inte ha folk här hela tiden.",
+   "end": 256.99
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 258.49,
+   "orig_lang": "sv",
+   "orig_text": "Till en början tre besök i veckan för såromläggning, måndag, onsdag och fredag förmiddag. När såret minskar trappar vi ner besöken.",
+   "answer_start": 279.01,
+   "answer_lang": "ar",
+   "answer_text": "في البداية تغيير ضماد ثلاث مرات أسبوعيًا اثنين وأربعاء وجمعة صباحًا. عندما يصغر جرح تقل زيارات.",
+   "end": 289.52
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 291.02,
+   "orig_lang": "ar",
+   "orig_text": "ماذا إذا بدأ جرح يشم أو أصبت بحمى؟",
+   "answer_start": 297.93,
+   "answer_lang": "sv",
+   "answer_text": "Vad gör jag om såret börjar lukta illa eller jag får feber?",
+   "end": 302.66
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 304.16,
+   "orig_lang": "sv",
+   "orig_text": "Då ringer du hemsjukvårdens nummer dygnet runt. Feber, ökad smärta och rodnad kan vara infektion som behöver antibiotika och läkarbedömning.",
+   "answer_start": 325.75,
+   "answer_lang": "ar",
+   "answer_text": "عندها اتصل برقم رعاية منزلية طوال اليوم. حمى وازدياد ألم واحمرار قد عدوى تحتاج مضادًا حيويًا وتقييم طبيب.",
+   "end": 336.93
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 338.43,
+   "orig_lang": "ar",
+   "orig_text": "سقطت مرتين في مطبخ. سجادة تنزلق.",
+   "answer_start": 348.38,
+   "answer_lang": "sv",
+   "answer_text": "Jag har ramlat två gånger i köket. Mattan glider.",
+   "end": 354.16
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 355.66,
+   "orig_lang": "sv",
+   "orig_text": "Vi gör en fallriskbedömning: ta bort lösa mattor, nattlampa i hallen och rollatorn inom räckhåll. Fysioterapeuten tränar balans med dig hemma.",
+   "answer_start": 377.31,
+   "answer_lang": "ar",
+   "answer_text": "سنجري تقييم خطر سقوط إزالة سجاد رخو وضوء ليلي ممر ومشاية في متناول يد. أخصائية علاج طبيعي تتدرب توازنًا معك في منزل.",
+   "end": 390.49
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 391.99,
+   "orig_lang": "ar",
+   "orig_text": "هل كل شيء يوثق في سجل ويستطيع مركز صحي رؤيته؟",
+   "answer_start": 400.63,
+   "answer_lang": "sv",
+   "answer_text": "Skrivs allt i journalen så att vårdcentralen ser det?",
+   "end": 405.19
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 406.69,
+   "orig_lang": "sv",
+   "orig_text": "Ja, besöken dokumenteras och läkemedelslistan delas med din fasta vårdkontakt. Du kan läsa anteckningarna på 1177.",
+   "answer_start": 427.63,
+   "answer_lang": "ar",
+   "answer_text": "نعم زيارات توثق وقائمة أدوية تشارك مع جهة اتصال رعاية ثابتة. تستطيع قراءة ملاحظات على موقع رعاية صحية.",
+   "end": 439.46
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 440.96,
+   "orig_lang": "ar",
+   "orig_text": "حسنًا ثلاث مرات أسبوعيًا مناسبة. آمل شفاء جرح وأستطيع الذهاب إلى متجر مجددًا.",
+   "answer_start": 455.68,
+   "answer_lang": "sv",
+   "answer_text": "Okej, tre besök i veckan passar. Jag vill att såret läker så jag kan gå till affären igen.",
+   "end": 463.83
+  }
+ ],
+ "duration": 466.16
+}

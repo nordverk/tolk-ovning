@@ -1,0 +1,321 @@
+{
+ "title": "肾内专科：透析治疗 (Njurnmottagning – dialysbehandling)",
+ "lang": "ar",
+ "stem": "tolk-med-njure-02-dialys",
+ "priority": 57,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Din eGFR är nu 9 och du har illamående, klåda och vätska i lungorna. Det är dags att planera dialysstart.",
+   "ar": "معدل ترشيحك الآن تسعة ولديك غثيان وحكة ووذمة رئوية. حان وقت التخطيط لبدء غسيل الكلى."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag trodde jag kunde vänta. Kalium var 6,1 i går och jag är andfådd när jag ligger ner.",
+   "ar": "ظننت أنني أستطيع الانتظار. أمس كان البوتاسيوم ستة وواحدًا من عشرة وألهث عند الاستلقاء."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Högt kalium och vätskeöverskott är farliga. Vi lägger in dig, ger vätskedrivande och förbereder akut hemodialys om värdena inte sjunker.",
+   "ar": "البوتاسيوم العالي والسوائل الزائدة خطيران. سندخلك المستشفى ونعطي مدرات بول، وإذا لم تنخفض القيم نجهز غسيل دم عاجلًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka dialysformer finns? Jag bor nittio kilometer från sjukhuset.",
+   "ar": "ما طرق الغسيل؟ أعيش على بعد تسعين كيلومترًا من المستشفى."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hemodialys på sjukhus tre gånger i veckan, fyra timmar per gång, eller peritonealdialys hemma varje natt med maskin. Hemhemodialys är också möjligt efter utbildning.",
+   "ar": "غسيل دم في المستشفى ثلاث مرات أسبوعيًا أربع ساعات كل مرة، أو غسيل بريتوني بجهاز في المنزل كل ليلة. بعد التدريب يمكن أيضًا غسيل دم منزلي."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag arbetar deltid och vill helst sköta det hemma. Hur fungerar bukdialys?",
+   "ar": "أعمل بدوام جزئي وأريد المعالجة في المنزل. كيف يجري الغسيل البريتوني؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "En kateter opereras in i bukhålan. Dialysvätska, två liter per byte, drar ut slaggprodukter och vätska via bukhinnan under åtta till tio timmar på natten.",
+   "ar": "تزرع قسطرة في تجويف البطن. كل كيس لتران من سائل الغسيل ليلًا ثماني إلى عشر ساعات يسحب عبر الصفاق الفضلات والسوائل."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad är största risken med katetern i magen?",
+   "ar": "ما أكبر خطر قسطرة البطن؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Peritonit, bukhinneinflammation, med grumlig vätska och buksmärta. Noggrann handhygien och steril teknik är avgörande; vid misstanke ringer du direkt.",
+   "ar": "التهاب الصفاق، ويظهر بسائل عكر وألم بطن. نظافة يدين صارمة وتقنية معقمة حاسمة؛ اتصل فورًا عند الاشتباه."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om jag väljer bloddialys, vad är en fistel?",
+   "ar": "إذا اخترت غسيل الدم، ما الناسور الشرياني الوريدي؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "En kirurg kopplar en artär till en ven i armen. Fisteln mognar på sex till åtta veckor och sticks med två nålar vid varje behandling.",
+   "ar": "يوصل الجراح شريانًا بوريد في الذراع. ينضج الناسور خلال ستة إلى ثمانية أسابيع ويوخز بإبرتين في كل علاج."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur mycket får jag dricka och äta mellan dialyserna?",
+   "ar": "كم أشرب وآكل بين جلسات الغسيل؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vätska cirka en liter per dygn plus urinmängden. Begränsa salt, kalium och fosfat; dietisten räknar proteinbehovet, cirka 1,2 gram per kilo vid dialys.",
+   "ar": "سوائل حوالي لتر يوميًا زائد كمية البول. حدد الملح والبوتاسيوم والفوسفات؛ أخصائية التغذية تحسب حاجة البروتين، أثناء الغسيل حوالي واحد واثنين من عشرة غرام لكل كيلوغرام."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min torrvikt sägs vara 72 kilo. Vad betyder det?",
+   "ar": "يقولون وزني الجاف اثنان وسبعون كيلوغرامًا. ماذا يعني؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är vikten utan överskottsvätska. Går du upp mer än två kilo mellan behandlingar blir ultrafiltrationen tyngre och blodtrycket kan falla.",
+   "ar": "هو الوزن دون سوائل زائدة. زيادة أكثر من كيلوغرامين بين علاجين تجعل الترشيح الفائق أثقل وقد ينخفض ضغط الدم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag fortfarande bli transplanterad? Jag är femtiosex år.",
+   "ar": "هل ما زال الزرع ممكنًا؟ عمري ستة وخمسون عامًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, utredning pågår: hjärta, kärl, infektioner och vävnadstypning. Levande donator, till exempel din syster, kan förkorta väntan betydligt.",
+   "ar": "نعم، يجري تقييم القلب والأوعية والعدوى وتطابق الأنسجة. متبرع حي مثل أختك قد يقصر الانتظار بشكل واضح."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då väljer jag att träffa dialyssjuksköterskan för att se båda alternativen i praktiken.",
+   "ar": "سأقابل ممرضة الغسيل أولًا وأرى الخيارين عمليًا إذن."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Din eGFR är nu 9 och du har illamående, klåda och vätska i lungorna. Det är dags att planera dialysstart.",
+   "answer_start": 18.77,
+   "answer_lang": "ar",
+   "answer_text": "معدل ترشيحك الآن تسعة ولديك غثيان وحكة ووذمة رئوية. حان وقت التخطيط لبدء غسيل الكلى.",
+   "end": 28.73
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 30.23,
+   "orig_lang": "ar",
+   "orig_text": "ظننت أنني أستطيع الانتظار. أمس كان البوتاسيوم ستة وواحدًا من عشرة وألهث عند الاستلقاء.",
+   "answer_start": 45.28,
+   "answer_lang": "sv",
+   "answer_text": "Jag trodde jag kunde vänta. Kalium var 6,1 i går och jag är andfådd när jag ligger ner.",
+   "end": 53.08
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 54.58,
+   "orig_lang": "sv",
+   "orig_text": "Högt kalium och vätskeöverskott är farliga. Vi lägger in dig, ger vätskedrivande och förbereder akut hemodialys om värdena inte sjunker.",
+   "answer_start": 75.43,
+   "answer_lang": "ar",
+   "answer_text": "البوتاسيوم العالي والسوائل الزائدة خطيران. سندخلك المستشفى ونعطي مدرات بول، وإذا لم تنخفض القيم نجهز غسيل دم عاجلًا.",
+   "end": 87.57
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 89.07,
+   "orig_lang": "ar",
+   "orig_text": "ما طرق الغسيل؟ أعيش على بعد تسعين كيلومترًا من المستشفى.",
+   "answer_start": 100.43,
+   "answer_lang": "sv",
+   "answer_text": "Vilka dialysformer finns? Jag bor nittio kilometer från sjukhuset.",
+   "end": 107.9
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 109.4,
+   "orig_lang": "sv",
+   "orig_text": "Hemodialys på sjukhus tre gånger i veckan, fyra timmar per gång, eller peritonealdialys hemma varje natt med maskin. Hemhemodialys är också möjligt efter utbildning.",
+   "answer_start": 133.6,
+   "answer_lang": "ar",
+   "answer_text": "غسيل دم في المستشفى ثلاث مرات أسبوعيًا أربع ساعات كل مرة، أو غسيل بريتوني بجهاز في المنزل كل ليلة. بعد التدريب يمكن أيضًا غسيل دم منزلي.",
+   "end": 147.4
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 148.9,
+   "orig_lang": "ar",
+   "orig_text": "أعمل بدوام جزئي وأريد المعالجة في المنزل. كيف يجري الغسيل البريتوني؟",
+   "answer_start": 162.36,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetar deltid och vill helst sköta det hemma. Hur fungerar bukdialys?",
+   "end": 169.68
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 171.18,
+   "orig_lang": "sv",
+   "orig_text": "En kateter opereras in i bukhålan. Dialysvätska, två liter per byte, drar ut slaggprodukter och vätska via bukhinnan under åtta till tio timmar på natten.",
+   "answer_start": 194.97,
+   "answer_lang": "ar",
+   "answer_text": "تزرع قسطرة في تجويف البطن. كل كيس لتران من سائل الغسيل ليلًا ثماني إلى عشر ساعات يسحب عبر الصفاق الفضلات والسوائل.",
+   "end": 206.16
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 207.66,
+   "orig_lang": "ar",
+   "orig_text": "ما أكبر خطر قسطرة البطن؟",
+   "answer_start": 213.92,
+   "answer_lang": "sv",
+   "answer_text": "Vad är största risken med katetern i magen?",
+   "end": 217.86
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 219.36,
+   "orig_lang": "sv",
+   "orig_text": "Peritonit, bukhinneinflammation, med grumlig vätska och buksmärta. Noggrann handhygien och steril teknik är avgörande; vid misstanke ringer du direkt.",
+   "answer_start": 242.68,
+   "answer_lang": "ar",
+   "answer_text": "التهاب الصفاق، ويظهر بسائل عكر وألم بطن. نظافة يدين صارمة وتقنية معقمة حاسمة؛ اتصل فورًا عند الاشتباه.",
+   "end": 254.87
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 256.37,
+   "orig_lang": "ar",
+   "orig_text": "إذا اخترت غسيل الدم، ما الناسور الشرياني الوريدي؟",
+   "answer_start": 264.96,
+   "answer_lang": "sv",
+   "answer_text": "Om jag väljer bloddialys, vad är en fistel?",
+   "end": 269.11
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 270.61,
+   "orig_lang": "sv",
+   "orig_text": "En kirurg kopplar en artär till en ven i armen. Fisteln mognar på sex till åtta veckor och sticks med två nålar vid varje behandling.",
+   "answer_start": 290.08,
+   "answer_lang": "ar",
+   "answer_text": "يوصل الجراح شريانًا بوريد في الذراع. ينضج الناسور خلال ستة إلى ثمانية أسابيع ويوخز بإبرتين في كل علاج.",
+   "end": 300.76
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 302.26,
+   "orig_lang": "ar",
+   "orig_text": "كم أشرب وآكل بين جلسات الغسيل؟",
+   "answer_start": 309.12,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket får jag dricka och äta mellan dialyserna?",
+   "end": 313.54
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 315.04,
+   "orig_lang": "sv",
+   "orig_text": "Vätska cirka en liter per dygn plus urinmängden. Begränsa salt, kalium och fosfat; dietisten räknar proteinbehovet, cirka 1,2 gram per kilo vid dialys.",
+   "answer_start": 340.28,
+   "answer_lang": "ar",
+   "answer_text": "سوائل حوالي لتر يوميًا زائد كمية البول. حدد الملح والبوتاسيوم والفوسفات؛ أخصائية التغذية تحسب حاجة البروتين، أثناء الغسيل حوالي واحد واثنين من عشرة غرام لكل كيلوغرام.",
+   "end": 356.81
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 358.31,
+   "orig_lang": "ar",
+   "orig_text": "يقولون وزني الجاف اثنان وسبعون كيلوغرامًا. ماذا يعني؟",
+   "answer_start": 369.15,
+   "answer_lang": "sv",
+   "answer_text": "Min torrvikt sägs vara 72 kilo. Vad betyder det?",
+   "end": 375.23
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 376.73,
+   "orig_lang": "sv",
+   "orig_text": "Det är vikten utan överskottsvätska. Går du upp mer än två kilo mellan behandlingar blir ultrafiltrationen tyngre och blodtrycket kan falla.",
+   "answer_start": 396.58,
+   "answer_lang": "ar",
+   "answer_text": "هو الوزن دون سوائل زائدة. زيادة أكثر من كيلوغرامين بين علاجين تجعل الترشيح الفائق أثقل وقد ينخفض ضغط الدم.",
+   "end": 407.47
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 408.97,
+   "orig_lang": "ar",
+   "orig_text": "هل ما زال الزرع ممكنًا؟ عمري ستة وخمسون عامًا.",
+   "answer_start": 419.01,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag fortfarande bli transplanterad? Jag är femtiosex år.",
+   "end": 425.82
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 427.32,
+   "orig_lang": "sv",
+   "orig_text": "Ja, utredning pågår: hjärta, kärl, infektioner och vävnadstypning. Levande donator, till exempel din syster, kan förkorta väntan betydligt.",
+   "answer_start": 452.22,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يجري تقييم القلب والأوعية والعدوى وتطابق الأنسجة. متبرع حي مثل أختك قد يقصر الانتظار بشكل واضح.",
+   "end": 463.62
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 465.12,
+   "orig_lang": "ar",
+   "orig_text": "سأقابل ممرضة الغسيل أولًا وأرى الخيارين عمليًا إذن.",
+   "answer_start": 473.99,
+   "answer_lang": "sv",
+   "answer_text": "Då väljer jag att träffa dialyssjuksköterskan för att se båda alternativen i praktiken.",
+   "end": 480.26
+  }
+ ],
+ "duration": 482.58
+}

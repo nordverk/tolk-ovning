@@ -1,0 +1,321 @@
+{
+ "title": "肿瘤科：化疗 (Onkologi – cytostatikabehandling)",
+ "lang": "ar",
+ "stem": "tolk-med-onkologi-02-cytostatika",
+ "priority": 92,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "I dag går vi igenom cytostatikabehandlingen efter operationen. Planen är sex cykler var tredje vecka, först EC och sedan docetaxel.",
+   "ar": "اليوم نمر على العلاج الكيميائي بعد العملية. الخطة ست دورات كل ثلاثة أسابيع أولًا علاج مركب ثم دوسيتاكسيل."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Varför behövs cellgifter när tumören redan är bortopererad och marginalerna var fria?",
+   "ar": "الورم أزيل والحواف نظيفة لماذا ما زال العلاج الكيميائي لازمًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Behandlingen är adjuvant, den minskar risken för återfall från mikroskopiska celler som inte syns på röntgen. Din återfallsrisk utan cytostatika uppskattas till tjugofem procent på tio år.",
+   "ar": "هذا علاج مساعد يقلل خطر انتكاس خلايا مجهرية لا يراها التصوير. دون علاج كيميائي خطر انتكاسك خلال عشر سنوات يقدر بخمسة وعشرين بالمائة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka biverkningar är vanligast, och kommer jag att kräkas i flera dagar?",
+   "ar": "ما الآثار الجانبية الأكثر شيوعًا وهل أتقيأ أيامًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Illamående, trötthet, håravfall efter två till tre veckor och sänkta vita blodkroppar. Vi ger förebyggande medel mot illamående: ondansetron, kortison och aprepitant.",
+   "ar": "غثيان وتعب وتساقط شعر بعد أسبوعين إلى ثلاثة أسابيع وانخفاض كريات بيضاء. نعطي أدوية وقاية غثيان: أوندانسيترون وكورتيزون وأبريبيتانت."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag ringa akuten under behandlingen? Jag bor ensam med min tonåring.",
+   "ar": "متى أتصل بالطوارئ أثناء العلاج؟ أعيش وحدي مع أطفال مراهقين."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ring direkt vid feber över trettioåtta grader, frossa, hosta eller sår som inte läker. Neutropen feber kan vara livshotande och kräver antibiotika inom en timme.",
+   "ar": "اتصلي فورًا عند حمى فوق ثمانٍ وثلاثين درجة أو قشعريرة أو سعال أو جرح لا يلتئم. حمى نقص العدلات قد تهدد الحياة وتحتاج مضادًا حيويًا خلال ساعة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kontrollerar ni blodprov före varje behandling? Mina vita blodkroppar var låga förra gången.",
+   "ar": "هل تحاليل دم قبل كل علاج؟ المرة الماضية كرياتي البيضاء منخفضة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, blodstatus, lever- och njurvärden dagen före. Om neutrofila är under ett komma fem skjuter vi upp eller sänker dosen med tjugo procent.",
+   "ar": "نعم في اليوم السابق تعداد دم ووظائف كبد وكلى. إذا كانت العدلات أقل من واحد ونصف نؤجل أو نخفض الجرعة عشرين بالمائة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Docetaxel gav min vän domningar i fingrarna. Är nervskador permanenta?",
+   "ar": "الدوسيتاكسيل جعل أصابع صديقتي متنملة. هل ضرر الأعصاب دائم؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Perifer neuropati kan kvarstå månader, ibland längre. Berätta tidigt om stickningar så kan vi justera dosen innan skadan blir bestående.",
+   "ar": "اعتلال أعصاب محيطي قد يستمر أشهرًا وأحيانًا أطول. أخبرينا مبكرًا عن الوخز لنعدل الجرعة قبل ضرر دائم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag arbeta deltid mellan cyklerna, och får jag träna?",
+   "ar": "هل أستطيع العمل بدوام جزئي بين الدورات وممارسة رياضة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Många arbetar femtio procent vecka två och tre i cykeln. Daglig promenad trettio minuter minskar trötthet, undvik bara folksamlingar när immunförsvaret är som lägst dag sju till fjorton.",
+   "ar": "كثيرون يعملون خمسين بالمائة في الأسبوعين الثاني والثالث من الدورة. مشي ثلاثين دقيقة يوميًا يخفف التعب وتجنبي الحشود فقط في أيام المناعة الأدنى سبعة إلى أربعة عشر."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag peruk, och betalar regionen den? Håret betyder mycket för mig.",
+   "ar": "هل أحتاج شعرًا مستعارًا وهل تدفع المنطقة؟ الشعر مهم لي."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du får rekvisition för peruk upp till ett visst belopp och kan prova före håravfallet. Kylmössa kan minska håravfall vid vissa regimer, vi diskuterar om det passar dig.",
+   "ar": "ستحصلين على قسيمة شعر مستعار بمبلغ معين ويمكن تجربته قبل تساقط الشعر. قبعة تبريد في بعض الخطط قد تقلل التساقط وسنناقش ملاءمتها لك."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag ta kosttillskott och kinesiska örtmediciner samtidigt?",
+   "ar": "هل أستطيع تناول مكملات وأدوية صينية في الوقت نفسه؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Berätta alltid vad du tar, vissa örter påverkar leverns nedbrytning av cytostatika. Undvik grapefrukt och högdos antioxidanter under behandlingen.",
+   "ar": "أخبرينا دائمًا ماذا تتناولين بعض الأعشاب تؤثر في تفكيك الكبد للعلاج الكيميائي. أثناء العلاج تجنبي الغريب فروت ومضادات أكسدة بجرعات عالية."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då kommer jag på torsdag klockan nio för första cykeln och tar med febertermometer hem.",
+   "ar": "سآتي الخميس في التاسعة للدورة الأولى وأحضر ميزان حرارة إلى المنزل إذن."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I dag går vi igenom cytostatikabehandlingen efter operationen. Planen är sex cykler var tredje vecka, först EC och sedan docetaxel.",
+   "answer_start": 20.83,
+   "answer_lang": "ar",
+   "answer_text": "اليوم نمر على العلاج الكيميائي بعد العملية. الخطة ست دورات كل ثلاثة أسابيع أولًا علاج مركب ثم دوسيتاكسيل.",
+   "end": 32.13
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 33.63,
+   "orig_lang": "ar",
+   "orig_text": "الورم أزيل والحواف نظيفة لماذا ما زال العلاج الكيميائي لازمًا؟",
+   "answer_start": 43.25,
+   "answer_lang": "sv",
+   "answer_text": "Varför behövs cellgifter när tumören redan är bortopererad och marginalerna var fria?",
+   "end": 50.08
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 51.58,
+   "orig_lang": "sv",
+   "orig_text": "Behandlingen är adjuvant, den minskar risken för återfall från mikroskopiska celler som inte syns på röntgen. Din återfallsrisk utan cytostatika uppskattas till tjugofem procent på tio år.",
+   "answer_start": 79.06,
+   "answer_lang": "ar",
+   "answer_text": "هذا علاج مساعد يقلل خطر انتكاس خلايا مجهرية لا يراها التصوير. دون علاج كيميائي خطر انتكاسك خلال عشر سنوات يقدر بخمسة وعشرين بالمائة.",
+   "end": 93.01
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 94.51,
+   "orig_lang": "ar",
+   "orig_text": "ما الآثار الجانبية الأكثر شيوعًا وهل أتقيأ أيامًا؟",
+   "answer_start": 103.06,
+   "answer_lang": "sv",
+   "answer_text": "Vilka biverkningar är vanligast, och kommer jag att kräkas i flera dagar?",
+   "end": 109.18
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 110.68,
+   "orig_lang": "sv",
+   "orig_text": "Illamående, trötthet, håravfall efter två till tre veckor och sänkta vita blodkroppar. Vi ger förebyggande medel mot illamående: ondansetron, kortison och aprepitant.",
+   "answer_start": 136.86,
+   "answer_lang": "ar",
+   "answer_text": "غثيان وتعب وتساقط شعر بعد أسبوعين إلى ثلاثة أسابيع وانخفاض كريات بيضاء. نعطي أدوية وقاية غثيان: أوندانسيترون وكورتيزون وأبريبيتانت.",
+   "end": 151.12
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 152.62,
+   "orig_lang": "ar",
+   "orig_text": "متى أتصل بالطوارئ أثناء العلاج؟ أعيش وحدي مع أطفال مراهقين.",
+   "answer_start": 164.4,
+   "answer_lang": "sv",
+   "answer_text": "När ska jag ringa akuten under behandlingen? Jag bor ensam med min tonåring.",
+   "end": 171.56
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 173.06,
+   "orig_lang": "sv",
+   "orig_text": "Ring direkt vid feber över trettioåtta grader, frossa, hosta eller sår som inte läker. Neutropen feber kan vara livshotande och kräver antibiotika inom en timme.",
+   "answer_start": 197.49,
+   "answer_lang": "ar",
+   "answer_text": "اتصلي فورًا عند حمى فوق ثمانٍ وثلاثين درجة أو قشعريرة أو سعال أو جرح لا يلتئم. حمى نقص العدلات قد تهدد الحياة وتحتاج مضادًا حيويًا خلال ساعة.",
+   "end": 211.61
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 213.11,
+   "orig_lang": "ar",
+   "orig_text": "هل تحاليل دم قبل كل علاج؟ المرة الماضية كرياتي البيضاء منخفضة.",
+   "answer_start": 225.82,
+   "answer_lang": "sv",
+   "answer_text": "Kontrollerar ni blodprov före varje behandling? Mina vita blodkroppar var låga förra gången.",
+   "end": 234.1
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 235.6,
+   "orig_lang": "sv",
+   "orig_text": "Ja, blodstatus, lever- och njurvärden dagen före. Om neutrofila är under ett komma fem skjuter vi upp eller sänker dosen med tjugo procent.",
+   "answer_start": 257.8,
+   "answer_lang": "ar",
+   "answer_text": "نعم في اليوم السابق تعداد دم ووظائف كبد وكلى. إذا كانت العدلات أقل من واحد ونصف نؤجل أو نخفض الجرعة عشرين بالمائة.",
+   "end": 269.44
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 270.94,
+   "orig_lang": "ar",
+   "orig_text": "الدوسيتاكسيل جعل أصابع صديقتي متنملة. هل ضرر الأعصاب دائم؟",
+   "answer_start": 282.81,
+   "answer_lang": "sv",
+   "answer_text": "Docetaxel gav min vän domningar i fingrarna. Är nervskador permanenta?",
+   "end": 290.26
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 291.76,
+   "orig_lang": "sv",
+   "orig_text": "Perifer neuropati kan kvarstå månader, ibland längre. Berätta tidigt om stickningar så kan vi justera dosen innan skadan blir bestående.",
+   "answer_start": 312.87,
+   "answer_lang": "ar",
+   "answer_text": "اعتلال أعصاب محيطي قد يستمر أشهرًا وأحيانًا أطول. أخبرينا مبكرًا عن الوخز لنعدل الجرعة قبل ضرر دائم.",
+   "end": 323.6
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 325.1,
+   "orig_lang": "ar",
+   "orig_text": "هل أستطيع العمل بدوام جزئي بين الدورات وممارسة رياضة؟",
+   "answer_start": 334.07,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag arbeta deltid mellan cyklerna, och får jag träna?",
+   "end": 339.07
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 340.57,
+   "orig_lang": "sv",
+   "orig_text": "Många arbetar femtio procent vecka två och tre i cykeln. Daglig promenad trettio minuter minskar trötthet, undvik bara folksamlingar när immunförsvaret är som lägst dag sju till fjorton.",
+   "answer_start": 366.88,
+   "answer_lang": "ar",
+   "answer_text": "كثيرون يعملون خمسين بالمائة في الأسبوعين الثاني والثالث من الدورة. مشي ثلاثين دقيقة يوميًا يخفف التعب وتجنبي الحشود فقط في أيام المناعة الأدنى سبعة إلى أربعة عشر.",
+   "end": 381.66
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 383.16,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج شعرًا مستعارًا وهل تدفع المنطقة؟ الشعر مهم لي.",
+   "answer_start": 394.19,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag peruk, och betalar regionen den? Håret betyder mycket för mig.",
+   "end": 401.66
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 403.16,
+   "orig_lang": "sv",
+   "orig_text": "Du får rekvisition för peruk upp till ett visst belopp och kan prova före håravfallet. Kylmössa kan minska håravfall vid vissa regimer, vi diskuterar om det passar dig.",
+   "answer_start": 426.9,
+   "answer_lang": "ar",
+   "answer_text": "ستحصلين على قسيمة شعر مستعار بمبلغ معين ويمكن تجربته قبل تساقط الشعر. قبعة تبريد في بعض الخطط قد تقلل التساقط وسنناقش ملاءمتها لك.",
+   "end": 441.22
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 442.72,
+   "orig_lang": "ar",
+   "orig_text": "هل أستطيع تناول مكملات وأدوية صينية في الوقت نفسه؟",
+   "answer_start": 451.36,
+   "answer_lang": "sv",
+   "answer_text": "Får jag ta kosttillskott och kinesiska örtmediciner samtidigt?",
+   "end": 456.74
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 458.24,
+   "orig_lang": "sv",
+   "orig_text": "Berätta alltid vad du tar, vissa örter påverkar leverns nedbrytning av cytostatika. Undvik grapefrukt och högdos antioxidanter under behandlingen.",
+   "answer_start": 480.62,
+   "answer_lang": "ar",
+   "answer_text": "أخبرينا دائمًا ماذا تتناولين بعض الأعشاب تؤثر في تفكيك الكبد للعلاج الكيميائي. أثناء العلاج تجنبي الغريب فروت ومضادات أكسدة بجرعات عالية.",
+   "end": 493.8
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 495.3,
+   "orig_lang": "ar",
+   "orig_text": "سآتي الخميس في التاسعة للدورة الأولى وأحضر ميزان حرارة إلى المنزل إذن.",
+   "answer_start": 506.56,
+   "answer_lang": "sv",
+   "answer_text": "Då kommer jag på torsdag klockan nio för första cykeln och tar med febertermometer hem.",
+   "end": 512.71
+  }
+ ],
+ "duration": 515.03
+}

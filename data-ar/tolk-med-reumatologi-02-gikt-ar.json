@@ -1,0 +1,321 @@
+{
+ "title": "风湿科：痛风 (Reumatologi – gikt)",
+ "lang": "ar",
+ "stem": "tolk-med-reumatologi-02-gikt",
+ "priority": 65,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du vaknade med kraftig smärta i stortåns grundled. Har du haft liknande anfall tidigare?",
+   "ar": "استيقظت بألم شديد في مفصل قاعدة إصبع القدم الكبير. هل حدثت نوبات مشابهة من قبل؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, tre gånger på två år. Leden blir röd, varm och så öm att lakanet gör ont. Jag är 58 år och dricker öl på helgerna.",
+   "ar": "نعم، ثلاث مرات في سنتين. المفصل أحمر وساخن ومؤلم حتى لمس الشرشف يؤلم. عمري ثمانية وخمسون وأشرب البيرة في عطلة نهاية الأسبوع."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Detta är klassisk podagra vid gikt. Urat är 540 mikromol per liter; målet vid behandling är under 360. Njurvärdet eGFR är 62.",
+   "ar": "هذا نقرس إصبع القدم الكلاسيكي. حمض اليوريك خمسمائة وأربعون ميكرومولًا لكل لتر؛ هدف العلاج أقل من ثلاثمائة وستين. معدل ترشيح الكلى اثنان وستون."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad utlöser anfallen? Är det bara maten?",
+   "ar": "ما الذي يثير النوبة؟ الطعام فقط؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Uratkristaller bildas vid hög uratnivå. Alkohol, särskilt öl, rött kött, skaldjur, övervikt och tiaziddiuretika ökar risken. Din blodtrycksmedicin kan bidra.",
+   "ar": "عند ارتفاع حمض اليوريك تتكون بلورات يورات. الكحول خاصة البيرة واللحم الأحمر والمأكولات البحرية وزيادة الوزن ومدرات الثيازيد تزيد الخطر. دواء ضغط دمك قد يكون مرتبطًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad tar jag mot den akuta smärtan nu?",
+   "ar": "ماذا آكل الآن للألم الحاد؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Naproxen 500 milligram två gånger dagligen i fem dagar med magskydd, om magen och njurarna tillåter. Alternativ är kolkicin eller kortison.",
+   "ar": "إذا سمحت المعدة والكليتان، نابروكسين خمسمائة مليغرام مرتين يوميًا خمسة أيام مع دواء حماية معدة. البديل الكولشيسين أو الكورتيزون."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag börja med allopurinol direkt?",
+   "ar": "هل أبدأ الألوبيورينول فورًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi kan börja under anfallet med antiinflammatoriskt skydd. Allopurinol 100 milligram dagligen, ökas var fjärde vecka tills urat är under 360.",
+   "ar": "يمكن البدء أثناء النوبة مع حماية بمضاد التهاب. ألوبيورينول مائة مليغرام مرة يوميًا ويزاد كل أربعة أسابيع حتى يصبح حمض اليوريك أقل من ثلاثمائة وستين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan anfallen bli värre i början av allopurinol?",
+   "ar": "هل تسوء النوبات عند بدء الألوبيورينول؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, därför ger vi kolkicin 0,5 milligram dagligen i tre till sex månader som profylax. Sluta aldrig abrupt med allopurinol vid ett anfall.",
+   "ar": "قد يحدث، لذلك نعطي كولشيسين صفر فاصلة خمسة مليغرام مرة يوميًا ثلاثة إلى ستة أشهر للوقاية. ولا توقف الألوبيورينول فجأة أثناء نوبة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det finns knölar på armbågen också. Är det tofi?",
+   "ar": "لدي عقد في المرفق أيضًا. هل هي توفوسات نقرسية؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Troligen. Tofi visar långvarig uratbelastning och kan skada leder och njurar. Vi kontrollerar blodtryck, blodsocker och lipider eftersom metabol risk är vanlig.",
+   "ar": "على الأرجح. التوفوسات تدل على عبء حمض يوريك طويل وقد تضر المفاصل والكلى. سنفحص ضغط الدم وسكر الدم ودهون الدم لأن خطر الأيض شائع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Måste jag sluta helt med öl och kött?",
+   "ar": "هل يجب الامتناع تمامًا عن البيرة واللحم؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Minska kraftigt, gå ned i vikt långsamt och drick vatten. Crashdieter och fasta kan utlösa anfall. Kost ensam sänker sällan urat tillräckligt.",
+   "ar": "قللهما كثيرًا، وأنقص الوزن ببطء، واشرب الكثير من الماء. الحمية القصوى والصيام قد يثيران نوبة. الحمية وحدها نادرًا ما تخفض حمض اليوريك كفاية."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur ofta följer ni upp uratvärdet?",
+   "ar": "كم مرة يعاد حمض اليوريك؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Var fjärde vecka under upptitrering, sedan var sjätte månad. Målet är inga anfall och att tofi krymper.",
+   "ar": "أثناء زيادة الجرعة كل أربعة أسابيع، ثم كل ستة أشهر. الهدف لا نوبات وتوفوسات أصغر."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Bra, jag vill slippa de här nätterna med smärta.",
+   "ar": "حسنًا، لا أريد ليالي ألم كهذه مجددًا."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du vaknade med kraftig smärta i stortåns grundled. Har du haft liknande anfall tidigare?",
+   "answer_start": 14.98,
+   "answer_lang": "ar",
+   "answer_text": "استيقظت بألم شديد في مفصل قاعدة إصبع القدم الكبير. هل حدثت نوبات مشابهة من قبل؟",
+   "end": 23.93
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 25.43,
+   "orig_lang": "ar",
+   "orig_text": "نعم، ثلاث مرات في سنتين. المفصل أحمر وساخن ومؤلم حتى لمس الشرشف يؤلم. عمري ثمانية وخمسون وأشرب البيرة في عطلة نهاية الأسبوع.",
+   "answer_start": 48.25,
+   "answer_lang": "sv",
+   "answer_text": "Ja, tre gånger på två år. Leden blir röd, varm och så öm att lakanet gör ont. Jag är 58 år och dricker öl på helgerna.",
+   "end": 61.38
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 62.88,
+   "orig_lang": "sv",
+   "orig_text": "Detta är klassisk podagra vid gikt. Urat är 540 mikromol per liter; målet vid behandling är under 360. Njurvärdet eGFR är 62.",
+   "answer_start": 90.32,
+   "answer_lang": "ar",
+   "answer_text": "هذا نقرس إصبع القدم الكلاسيكي. حمض اليوريك خمسمائة وأربعون ميكرومولًا لكل لتر؛ هدف العلاج أقل من ثلاثمائة وستين. معدل ترشيح الكلى اثنان وستون.",
+   "end": 105.44
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 106.94,
+   "orig_lang": "ar",
+   "orig_text": "ما الذي يثير النوبة؟ الطعام فقط؟",
+   "answer_start": 115.35,
+   "answer_lang": "sv",
+   "answer_text": "Vad utlöser anfallen? Är det bara maten?",
+   "end": 120.97
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 122.47,
+   "orig_lang": "sv",
+   "orig_text": "Uratkristaller bildas vid hög uratnivå. Alkohol, särskilt öl, rött kött, skaldjur, övervikt och tiaziddiuretika ökar risken. Din blodtrycksmedicin kan bidra.",
+   "answer_start": 151.78,
+   "answer_lang": "ar",
+   "answer_text": "عند ارتفاع حمض اليوريك تتكون بلورات يورات. الكحول خاصة البيرة واللحم الأحمر والمأكولات البحرية وزيادة الوزن ومدرات الثيازيد تزيد الخطر. دواء ضغط دمك قد يكون مرتبطًا.",
+   "end": 168.82
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 170.32,
+   "orig_lang": "ar",
+   "orig_text": "ماذا آكل الآن للألم الحاد؟",
+   "answer_start": 176.58,
+   "answer_lang": "sv",
+   "answer_text": "Vad tar jag mot den akuta smärtan nu?",
+   "end": 180.28
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 181.78,
+   "orig_lang": "sv",
+   "orig_text": "Naproxen 500 milligram två gånger dagligen i fem dagar med magskydd, om magen och njurarna tillåter. Alternativ är kolkicin eller kortison.",
+   "answer_start": 203.69,
+   "answer_lang": "ar",
+   "answer_text": "إذا سمحت المعدة والكليتان، نابروكسين خمسمائة مليغرام مرتين يوميًا خمسة أيام مع دواء حماية معدة. البديل الكولشيسين أو الكورتيزون.",
+   "end": 216.99
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 218.49,
+   "orig_lang": "ar",
+   "orig_text": "هل أبدأ الألوبيورينول فورًا؟",
+   "answer_start": 224.68,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag börja med allopurinol direkt?",
+   "end": 228.43
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 229.93,
+   "orig_lang": "sv",
+   "orig_text": "Vi kan börja under anfallet med antiinflammatoriskt skydd. Allopurinol 100 milligram dagligen, ökas var fjärde vecka tills urat är under 360.",
+   "answer_start": 253.15,
+   "answer_lang": "ar",
+   "answer_text": "يمكن البدء أثناء النوبة مع حماية بمضاد التهاب. ألوبيورينول مائة مليغرام مرة يوميًا ويزاد كل أربعة أسابيع حتى يصبح حمض اليوريك أقل من ثلاثمائة وستين.",
+   "end": 267.77
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 269.27,
+   "orig_lang": "ar",
+   "orig_text": "هل تسوء النوبات عند بدء الألوبيورينول؟",
+   "answer_start": 276.18,
+   "answer_lang": "sv",
+   "answer_text": "Kan anfallen bli värre i början av allopurinol?",
+   "end": 280.98
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 282.48,
+   "orig_lang": "sv",
+   "orig_text": "Ja, därför ger vi kolkicin 0,5 milligram dagligen i tre till sex månader som profylax. Sluta aldrig abrupt med allopurinol vid ett anfall.",
+   "answer_start": 305.43,
+   "answer_lang": "ar",
+   "answer_text": "قد يحدث، لذلك نعطي كولشيسين صفر فاصلة خمسة مليغرام مرة يوميًا ثلاثة إلى ستة أشهر للوقاية. ولا توقف الألوبيورينول فجأة أثناء نوبة.",
+   "end": 319.21
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 320.71,
+   "orig_lang": "ar",
+   "orig_text": "لدي عقد في المرفق أيضًا. هل هي توفوسات نقرسية؟",
+   "answer_start": 331.27,
+   "answer_lang": "sv",
+   "answer_text": "Det finns knölar på armbågen också. Är det tofi?",
+   "end": 336.89
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 338.39,
+   "orig_lang": "sv",
+   "orig_text": "Troligen. Tofi visar långvarig uratbelastning och kan skada leder och njurar. Vi kontrollerar blodtryck, blodsocker och lipider eftersom metabol risk är vanlig.",
+   "answer_start": 364.94,
+   "answer_lang": "ar",
+   "answer_text": "على الأرجح. التوفوسات تدل على عبء حمض يوريك طويل وقد تضر المفاصل والكلى. سنفحص ضغط الدم وسكر الدم ودهون الدم لأن خطر الأيض شائع.",
+   "end": 378.76
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 380.26,
+   "orig_lang": "ar",
+   "orig_text": "هل يجب الامتناع تمامًا عن البيرة واللحم؟",
+   "answer_start": 387.5,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag sluta helt med öl och kött?",
+   "end": 391.63
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 393.13,
+   "orig_lang": "sv",
+   "orig_text": "Minska kraftigt, gå ned i vikt långsamt och drick vatten. Crashdieter och fasta kan utlösa anfall. Kost ensam sänker sällan urat tillräckligt.",
+   "answer_start": 417.76,
+   "answer_lang": "ar",
+   "answer_text": "قللهما كثيرًا، وأنقص الوزن ببطء، واشرب الكثير من الماء. الحمية القصوى والصيام قد يثيران نوبة. الحمية وحدها نادرًا ما تخفض حمض اليوريك كفاية.",
+   "end": 432.5
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 434.0,
+   "orig_lang": "ar",
+   "orig_text": "كم مرة يعاد حمض اليوريك؟",
+   "answer_start": 440.04,
+   "answer_lang": "sv",
+   "answer_text": "Hur ofta följer ni upp uratvärdet?",
+   "end": 444.06
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 445.56,
+   "orig_lang": "sv",
+   "orig_text": "Var fjärde vecka under upptitrering, sedan var sjätte månad. Målet är inga anfall och att tofi krymper.",
+   "answer_start": 462.7,
+   "answer_lang": "ar",
+   "answer_text": "أثناء زيادة الجرعة كل أربعة أسابيع، ثم كل ستة أشهر. الهدف لا نوبات وتوفوسات أصغر.",
+   "end": 472.09
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 473.59,
+   "orig_lang": "ar",
+   "orig_text": "حسنًا، لا أريد ليالي ألم كهذه مجددًا.",
+   "answer_start": 481.81,
+   "answer_lang": "sv",
+   "answer_text": "Bra, jag vill slippa de här nätterna med smärta.",
+   "end": 486.01
+  }
+ ],
+ "duration": 488.32
+}

@@ -1,0 +1,287 @@
+{
+ "title": "骨科：运动损伤与半月板撕裂 (Ortopedi – idrottsskada och meniskskada)",
+ "lang": "ar",
+ "stem": "tolk-med-ortopedi-03-idrottsskada",
+ "priority": 63,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du är 28 år och skadade knäet under fotboll. Berätta exakt vad som hände.",
+   "ar": "عمرك ثمانية وعشرون وأصبت ركبتك في كرة القدم. أخبرني بدقة ماذا حدث."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vred knäet med foten fast i gräset. Det svullnade inom två timmar och nu låser det sig ibland.",
+   "ar": "ثبتت قدمي على العشب والتوت ركبتي. تورمت خلال ساعتين والآن تعلق أحيانًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "McMurrays test är positivt medialt och du saknar tio grader extension. Det talar för en meniskskada med mekanisk låsning.",
+   "ar": "اختبار ماكموري الداخلي إيجابي ونقص مد عشر درجات. يشير إلى إصابة غضروف هلالي مع انغلاق ميكانيكي."
+  },
+  {
+   "speaker": "patient",
+   "sv": "MR-undersökningen visade något om bucket-handle. Vad betyder det?",
+   "ar": "يقول الرنين يوجد تمزق على شكل مقبض دلو. ماذا يعني؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Den mediala menisken har en längsgående ruptur där en del slagit om in i leden. Främre korsbandet är helt, vilket är positivt.",
+   "ar": "تمزق طولي في الغضروف الهلالي الداخلي انقلب جزء منه إلى تجويف المفصل. الرباط الصليبي الأمامي سليم، وهذا خبر جيد."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Måste menisken tas bort helt? Jag vill fortsätta spela på elitnivå.",
+   "ar": "هل يجب إزالة الغضروف الهلالي كله؟ أريد الاستمرار في اللعب بمستوى عالٍ."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi försöker alltid suturera, alltså sy fast menisken, särskilt hos unga. Partiell resektion ökar risken för artros på sikt.",
+   "ar": "نحاول دائمًا خياطة الغضروف الهلالي، خاصة لدى الشباب. الإزالة الجزئية تزيد خطر فصال العظم على المدى الطويل."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur går artroskopin till?",
+   "ar": "كيف تجري عملية منظار المفصل؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Genom två små snitt på fem millimeter går vi in med kamera. Ingreppet tar 45 till 60 minuter i narkos eller spinalanestesi.",
+   "ar": "عبر شقين صغيرين خمسة مليمترات ندخل كاميرا. العملية بتخدير عام أو شوكي تستغرق خمسًا وأربعين إلى ستين دقيقة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur länge blir jag borta från fotbollen om ni syr menisken?",
+   "ar": "إذا خُيط الغضروف الهلالي، كم لا ألعب كرة قدم؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kryckor och begränsad flexion till 90 grader i sex veckor. Återgång till kontaktidrott tidigast efter fyra till sex månader, efter styrke- och hopptester.",
+   "ar": "عكازان وتحديد الثني إلى تسعين درجة ستة أسابيع. العودة إلى رياضة احتكاكية بعد أربعة إلى ستة أشهر على أقرب تقدير وبعد اجتياز اختبارات قوة وقفز."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer om suturen inte läker?",
+   "ar": "ماذا إذا لم تلتئم الخياطة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Cirka 80 till 90 procent läker. Vid kvarstående låsning kan en ny artroskopi med begränsad resektion behövas.",
+   "ar": "حوالي ثمانين إلى تسعين بالمائة تلتئم. إذا بقي الانغلاق قد يلزم منظار مفصل آخر لإزالة محدودة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag träna innan operationen?",
+   "ar": "هل أتدرب قبل العملية؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, quadricepsträning och rörlighet utan smärta förbättrar rehabiliteringen. Undvik vridningar och djupa knäböj tills vi opererar om tre veckor.",
+   "ar": "نعم، تدريب عضلة الفخذ الرباعية دون ألم وتدريب حركة يساعدان التعافي. قبل العملية بثلاثة أسابيع تجنب الالتواء والقرفصاء العميقة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Bra, då följer jag sjukgymnastens program varje dag.",
+   "ar": "حسنًا، سأتدرب كل يوم وفق خطة أخصائي العلاج الطبيعي إذن."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du är 28 år och skadade knäet under fotboll. Berätta exakt vad som hände.",
+   "answer_start": 14.32,
+   "answer_lang": "ar",
+   "answer_text": "عمرك ثمانية وعشرون وأصبت ركبتك في كرة القدم. أخبرني بدقة ماذا حدث.",
+   "end": 22.7
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 24.2,
+   "orig_lang": "ar",
+   "orig_text": "ثبتت قدمي على العشب والتوت ركبتي. تورمت خلال ساعتين والآن تعلق أحيانًا.",
+   "answer_start": 37.19,
+   "answer_lang": "sv",
+   "answer_text": "Jag vred knäet med foten fast i gräset. Det svullnade inom två timmar och nu låser det sig ibland.",
+   "end": 46.21
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 47.71,
+   "orig_lang": "sv",
+   "orig_text": "McMurrays test är positivt medialt och du saknar tio grader extension. Det talar för en meniskskada med mekanisk låsning.",
+   "answer_start": 67.51,
+   "answer_lang": "ar",
+   "answer_text": "اختبار ماكموري الداخلي إيجابي ونقص مد عشر درجات. يشير إلى إصابة غضروف هلالي مع انغلاق ميكانيكي.",
+   "end": 77.99
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 79.49,
+   "orig_lang": "ar",
+   "orig_text": "يقول الرنين يوجد تمزق على شكل مقبض دلو. ماذا يعني؟",
+   "answer_start": 90.47,
+   "answer_lang": "sv",
+   "answer_text": "MR-undersökningen visade något om bucket-handle. Vad betyder det?",
+   "end": 97.26
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 98.76,
+   "orig_lang": "sv",
+   "orig_text": "Den mediala menisken har en längsgående ruptur där en del slagit om in i leden. Främre korsbandet är helt, vilket är positivt.",
+   "answer_start": 119.05,
+   "answer_lang": "ar",
+   "answer_text": "تمزق طولي في الغضروف الهلالي الداخلي انقلب جزء منه إلى تجويف المفصل. الرباط الصليبي الأمامي سليم، وهذا خبر جيد.",
+   "end": 130.66
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 132.16,
+   "orig_lang": "ar",
+   "orig_text": "هل يجب إزالة الغضروف الهلالي كله؟ أريد الاستمرار في اللعب بمستوى عالٍ.",
+   "answer_start": 144.92,
+   "answer_lang": "sv",
+   "answer_text": "Måste menisken tas bort helt? Jag vill fortsätta spela på elitnivå.",
+   "end": 151.89
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 153.39,
+   "orig_lang": "sv",
+   "orig_text": "Vi försöker alltid suturera, alltså sy fast menisken, särskilt hos unga. Partiell resektion ökar risken för artros på sikt.",
+   "answer_start": 173.7,
+   "answer_lang": "ar",
+   "answer_text": "نحاول دائمًا خياطة الغضروف الهلالي، خاصة لدى الشباب. الإزالة الجزئية تزيد خطر فصال العظم على المدى الطويل.",
+   "end": 184.41
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 185.91,
+   "orig_lang": "ar",
+   "orig_text": "كيف تجري عملية منظار المفصل؟",
+   "answer_start": 192.24,
+   "answer_lang": "sv",
+   "answer_text": "Hur går artroskopin till?",
+   "end": 195.53
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 197.03,
+   "orig_lang": "sv",
+   "orig_text": "Genom två små snitt på fem millimeter går vi in med kamera. Ingreppet tar 45 till 60 minuter i narkos eller spinalanestesi.",
+   "answer_start": 217.31,
+   "answer_lang": "ar",
+   "answer_text": "عبر شقين صغيرين خمسة مليمترات ندخل كاميرا. العملية بتخدير عام أو شوكي تستغرق خمسًا وأربعين إلى ستين دقيقة.",
+   "end": 229.0
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 230.5,
+   "orig_lang": "ar",
+   "orig_text": "إذا خُيط الغضروف الهلالي، كم لا ألعب كرة قدم؟",
+   "answer_start": 238.77,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge blir jag borta från fotbollen om ni syr menisken?",
+   "end": 243.46
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 244.96,
+   "orig_lang": "sv",
+   "orig_text": "Kryckor och begränsad flexion till 90 grader i sex veckor. Återgång till kontaktidrott tidigast efter fyra till sex månader, efter styrke- och hopptester.",
+   "answer_start": 267.89,
+   "answer_lang": "ar",
+   "answer_text": "عكازان وتحديد الثني إلى تسعين درجة ستة أسابيع. العودة إلى رياضة احتكاكية بعد أربعة إلى ستة أشهر على أقرب تقدير وبعد اجتياز اختبارات قوة وقفز.",
+   "end": 282.48
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 283.98,
+   "orig_lang": "ar",
+   "orig_text": "ماذا إذا لم تلتئم الخياطة؟",
+   "answer_start": 290.24,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om suturen inte läker?",
+   "end": 294.09
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 295.59,
+   "orig_lang": "sv",
+   "orig_text": "Cirka 80 till 90 procent läker. Vid kvarstående låsning kan en ny artroskopi med begränsad resektion behövas.",
+   "answer_start": 314.36,
+   "answer_lang": "ar",
+   "answer_text": "حوالي ثمانين إلى تسعين بالمائة تلتئم. إذا بقي الانغلاق قد يلزم منظار مفصل آخر لإزالة محدودة.",
+   "end": 324.46
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 325.96,
+   "orig_lang": "ar",
+   "orig_text": "هل أتدرب قبل العملية؟",
+   "answer_start": 331.91,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag träna innan operationen?",
+   "end": 335.44
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 336.94,
+   "orig_lang": "sv",
+   "orig_text": "Ja, quadricepsträning och rörlighet utan smärta förbättrar rehabiliteringen. Undvik vridningar och djupa knäböj tills vi opererar om tre veckor.",
+   "answer_start": 359.47,
+   "answer_lang": "ar",
+   "answer_text": "نعم، تدريب عضلة الفخذ الرباعية دون ألم وتدريب حركة يساعدان التعافي. قبل العملية بثلاثة أسابيع تجنب الالتواء والقرفصاء العميقة.",
+   "end": 372.57
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 374.07,
+   "orig_lang": "ar",
+   "orig_text": "حسنًا، سأتدرب كل يوم وفق خطة أخصائي العلاج الطبيعي إذن.",
+   "answer_start": 384.26,
+   "answer_lang": "sv",
+   "answer_text": "Bra, då följer jag sjukgymnastens program varje dag.",
+   "end": 389.28
+  }
+ ],
+ "duration": 391.52
+}

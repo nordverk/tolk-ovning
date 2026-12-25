@@ -1,0 +1,321 @@
+{
+ "title": "感染科：乙型与丙型肝炎 (Infektion – hepatit B och C)",
+ "lang": "ar",
+ "stem": "tolk-med-infektion-01-hepatit",
+ "priority": 68,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Proverna visar HBsAg positivt, alltså kronisk hepatit B, och antikroppar mot hepatit C. Vi behöver komplettera med virusmängder.",
+   "ar": "تظهر الفحوصات مستضد سطح التهاب الكبد باء إيجابيًا، أي التهاب كبد باء مزمنًا، وأجسامًا مضادة لالتهاب الكبد جيم. يلزم إكمال الحمل الفيروسي."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är 40 år och föddes i ett land där hepatit B är vanligt. Betyder det att levern är skadad?",
+   "ar": "عمري أربعون وولدت في بلد شائع فيه التهاب الكبد باء. هل يعني أن الكبد متضرر بالفعل؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "ALAT är 78, HBV-DNA 25 000 enheter per milliliter och HBeAg negativt. Fibroskanning visar 8,5 kilopascal, måttlig fibros, inte cirros.",
+   "ar": "إنزيم ناقلة أمين الألانين ثمانية وسبعون، وحمض التهاب الكبد باء النووي خمسة وعشرون ألف وحدة في المليلتر، ومستضد هاء سلبي. مرونة الكبد ثمانية ونصف كيلوباسكال، تليف متوسط لا تشمع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag medicin mot hepatit B?",
+   "ar": "هل يحتاج التهاب الكبد باء إلى دواء؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, med förhöjt ALAT, hög virusmängd och fibros rekommenderas entekavir 0,5 milligram dagligen eller tenofovir. Behandlingen undertrycker viruset men botar sällan helt.",
+   "ar": "نعم، مع ارتفاع الإنزيم وحمل فيروسي عالٍ وتليف يُنصح بإنتيكافير صفر فاصلة خمسة مليغرام مرة يوميًا أو تينوفوفير. العلاج يثبط الفيروس لكن نادرًا ما يشفي تمامًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Och hepatit C, kan den botas?",
+   "ar": "هل يمكن شفاء التهاب الكبد جيم؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "HCV-RNA är positivt. Direkta antivirala medel, till exempel sofosbuvir och velpatasvir i tolv veckor, botar över 95 procent. Vi kontrollerar interaktioner och genotyp vid behov.",
+   "ar": "الحمض النووي الريبي لالتهاب الكبد جيم إيجابي. مضادات فيروسات مباشرة مثل سوفوسبوفير مع فيلباتاسفير اثني عشر أسبوعًا تشفي أكثر من خمسة وتسعين بالمائة. سنفحص التفاعلات وعند الحاجة النمط الجيني."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur smittar det till min familj?",
+   "ar": "كيف ينتقل إلى العائلة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Via blod och oskyddat sex, inte via mat, kramar eller gemensam toalett. Partner och barn ska testas och vaccineras mot hepatit B med tre doser.",
+   "ar": "عبر الدم والجماع دون حماية، لا عبر الطعام أو العناق أو حمام مشترك. يجب فحص الشريكة والأطفال وتطعيمهم بثلاث جرعات التهاب كبد باء."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag dricka alkohol eller ta paracetamol?",
+   "ar": "هل أستطيع شرب الكحول أو تناول الباراسيتامول؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Undvik alkohol helt vid fibros. Paracetamol upp till två gram per dygn är oftast säkert, men undvik överdos och vissa naturläkemedel.",
+   "ar": "مع التليف امتنع عن الكحول تمامًا. الباراسيتامول بحد أقصى غرامين يوميًا آمن عادة، لكن تجنب الجرعة الزائدة وبعض الأعشاب."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur följer ni levern framöver?",
+   "ar": "كيف تراقب الكبد لاحقًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blodprover var tredje till sjätte månad, ultraljud var sjätte månad för att upptäcka levercancer tidigt, samt AFP. Alfafetoprotein ensamt räcker inte.",
+   "ar": "تحاليل دم كل ثلاثة إلى ستة أشهر وموجات فوق صوتية كل ستة أشهر لاكتشاف سرطان الكبد مبكرًا وفحص ألفا فيتوبروتين. ألفا فيتوبروتين وحده لا يكفي."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag bli smittsam igen efter hepatit C-behandling?",
+   "ar": "بعد علاج التهاب الكبد جيم هل أبقى معديًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid utläkning är viruset borta, men du kan smittas på nytt vid ny blodexponering. Antikroppar förblir positiva livet ut.",
+   "ar": "بعد الشفاء يختفي الفيروس، لكن التعرض للدم مجددًا قد يسبب عدوى جديدة. تبقى الأجسام المضادة إيجابية مدى الحياة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När börjar vi behandlingen?",
+   "ar": "متى يبدأ العلاج؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Efter prov för HIV, njurfunktion och graviditetstest nästa vecka. Sjuksköterskan bokar uppföljning om fyra veckor.",
+   "ar": "الأسبوع القادم بعد فحص فيروس نقص المناعة ووظائف الكلى واختبار الحمل. الممرضة تحجز مراجعة بعد أربعة أسابيع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, jag tar med min partner för testning.",
+   "ar": "شكرًا، سأحضر شريكتي للفحص."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Proverna visar HBsAg positivt, alltså kronisk hepatit B, och antikroppar mot hepatit C. Vi behöver komplettera med virusmängder.",
+   "answer_start": 20.69,
+   "answer_lang": "ar",
+   "answer_text": "تظهر الفحوصات مستضد سطح التهاب الكبد باء إيجابيًا، أي التهاب كبد باء مزمنًا، وأجسامًا مضادة لالتهاب الكبد جيم. يلزم إكمال الحمل الفيروسي.",
+   "end": 34.51
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 36.01,
+   "orig_lang": "ar",
+   "orig_text": "عمري أربعون وولدت في بلد شائع فيه التهاب الكبد باء. هل يعني أن الكبد متضرر بالفعل؟",
+   "answer_start": 50.5,
+   "answer_lang": "sv",
+   "answer_text": "Jag är 40 år och föddes i ett land där hepatit B är vanligt. Betyder det att levern är skadad?",
+   "end": 59.63
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 61.13,
+   "orig_lang": "sv",
+   "orig_text": "ALAT är 78, HBV-DNA 25 000 enheter per milliliter och HBeAg negativt. Fibroskanning visar 8,5 kilopascal, måttlig fibros, inte cirros.",
+   "answer_start": 88.04,
+   "answer_lang": "ar",
+   "answer_text": "إنزيم ناقلة أمين الألانين ثمانية وسبعون، وحمض التهاب الكبد باء النووي خمسة وعشرون ألف وحدة في المليلتر، ومستضد هاء سلبي. مرونة الكبد ثمانية ونصف كيلوباسكال، تليف متوسط لا تشمع.",
+   "end": 106.38
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 107.88,
+   "orig_lang": "ar",
+   "orig_text": "هل يحتاج التهاب الكبد باء إلى دواء؟",
+   "answer_start": 114.43,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag medicin mot hepatit B?",
+   "end": 118.42
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 119.92,
+   "orig_lang": "sv",
+   "orig_text": "Ja, med förhöjt ALAT, hög virusmängd och fibros rekommenderas entekavir 0,5 milligram dagligen eller tenofovir. Behandlingen undertrycker viruset men botar sällan helt.",
+   "answer_start": 147.45,
+   "answer_lang": "ar",
+   "answer_text": "نعم، مع ارتفاع الإنزيم وحمل فيروسي عالٍ وتليف يُنصح بإنتيكافير صفر فاصلة خمسة مليغرام مرة يوميًا أو تينوفوفير. العلاج يثبط الفيروس لكن نادرًا ما يشفي تمامًا.",
+   "end": 163.41
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 164.91,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكن شفاء التهاب الكبد جيم؟",
+   "answer_start": 171.41,
+   "answer_lang": "sv",
+   "answer_text": "Och hepatit C, kan den botas?",
+   "end": 175.32
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 176.82,
+   "orig_lang": "sv",
+   "orig_text": "HCV-RNA är positivt. Direkta antivirala medel, till exempel sofosbuvir och velpatasvir i tolv veckor, botar över 95 procent. Vi kontrollerar interaktioner och genotyp vid behov.",
+   "answer_start": 208.39,
+   "answer_lang": "ar",
+   "answer_text": "الحمض النووي الريبي لالتهاب الكبد جيم إيجابي. مضادات فيروسات مباشرة مثل سوفوسبوفير مع فيلباتاسفير اثني عشر أسبوعًا تشفي أكثر من خمسة وتسعين بالمائة. سنفحص التفاعلات وعند الحاجة النمط الجيني.",
+   "end": 226.84
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 228.34,
+   "orig_lang": "ar",
+   "orig_text": "كيف ينتقل إلى العائلة؟",
+   "answer_start": 234.0,
+   "answer_lang": "sv",
+   "answer_text": "Hur smittar det till min familj?",
+   "end": 237.1
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 238.6,
+   "orig_lang": "sv",
+   "orig_text": "Via blod och oskyddat sex, inte via mat, kramar eller gemensam toalett. Partner och barn ska testas och vaccineras mot hepatit B med tre doser.",
+   "answer_start": 262.11,
+   "answer_lang": "ar",
+   "answer_text": "عبر الدم والجماع دون حماية، لا عبر الطعام أو العناق أو حمام مشترك. يجب فحص الشريكة والأطفال وتطعيمهم بثلاث جرعات التهاب كبد باء.",
+   "end": 275.11
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 276.61,
+   "orig_lang": "ar",
+   "orig_text": "هل أستطيع شرب الكحول أو تناول الباراسيتامول؟",
+   "answer_start": 284.17,
+   "answer_lang": "sv",
+   "answer_text": "Får jag dricka alkohol eller ta paracetamol?",
+   "end": 288.53
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 290.03,
+   "orig_lang": "sv",
+   "orig_text": "Undvik alkohol helt vid fibros. Paracetamol upp till två gram per dygn är oftast säkert, men undvik överdos och vissa naturläkemedel.",
+   "answer_start": 311.47,
+   "answer_lang": "ar",
+   "answer_text": "مع التليف امتنع عن الكحول تمامًا. الباراسيتامول بحد أقصى غرامين يوميًا آمن عادة، لكن تجنب الجرعة الزائدة وبعض الأعشاب.",
+   "end": 323.5
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 325.0,
+   "orig_lang": "ar",
+   "orig_text": "كيف تراقب الكبد لاحقًا؟",
+   "answer_start": 330.95,
+   "answer_lang": "sv",
+   "answer_text": "Hur följer ni levern framöver?",
+   "end": 334.6
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 336.1,
+   "orig_lang": "sv",
+   "orig_text": "Blodprover var tredje till sjätte månad, ultraljud var sjätte månad för att upptäcka levercancer tidigt, samt AFP. Alfafetoprotein ensamt räcker inte.",
+   "answer_start": 359.0,
+   "answer_lang": "ar",
+   "answer_text": "تحاليل دم كل ثلاثة إلى ستة أشهر وموجات فوق صوتية كل ستة أشهر لاكتشاف سرطان الكبد مبكرًا وفحص ألفا فيتوبروتين. ألفا فيتوبروتين وحده لا يكفي.",
+   "end": 373.43
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 374.93,
+   "orig_lang": "ar",
+   "orig_text": "بعد علاج التهاب الكبد جيم هل أبقى معديًا؟",
+   "answer_start": 382.35,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag bli smittsam igen efter hepatit C-behandling?",
+   "end": 386.94
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 388.44,
+   "orig_lang": "sv",
+   "orig_text": "Vid utläkning är viruset borta, men du kan smittas på nytt vid ny blodexponering. Antikroppar förblir positiva livet ut.",
+   "answer_start": 408.12,
+   "answer_lang": "ar",
+   "answer_text": "بعد الشفاء يختفي الفيروس، لكن التعرض للدم مجددًا قد يسبب عدوى جديدة. تبقى الأجسام المضادة إيجابية مدى الحياة.",
+   "end": 419.43
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 420.93,
+   "orig_lang": "ar",
+   "orig_text": "متى يبدأ العلاج؟",
+   "answer_start": 426.54,
+   "answer_lang": "sv",
+   "answer_text": "När börjar vi behandlingen?",
+   "end": 429.76
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 431.26,
+   "orig_lang": "sv",
+   "orig_text": "Efter prov för HIV, njurfunktion och graviditetstest nästa vecka. Sjuksköterskan bokar uppföljning om fyra veckor.",
+   "answer_start": 450.69,
+   "answer_lang": "ar",
+   "answer_text": "الأسبوع القادم بعد فحص فيروس نقص المناعة ووظائف الكلى واختبار الحمل. الممرضة تحجز مراجعة بعد أربعة أسابيع.",
+   "end": 461.81
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 463.31,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا، سأحضر شريكتي للفحص.",
+   "answer_start": 470.45,
+   "answer_lang": "sv",
+   "answer_text": "Tack, jag tar med min partner för testning.",
+   "end": 474.4
+  }
+ ],
+ "duration": 476.7
+}

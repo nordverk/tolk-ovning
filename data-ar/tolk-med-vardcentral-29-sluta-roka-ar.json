@@ -1,0 +1,321 @@
+{
+ "title": "社区门诊：戒烟与戒酒咨询 (Vårdcentral – sluta röka och minska alkohol)",
+ "lang": "ar",
+ "stem": "tolk-med-vardcentral-29-sluta-roka",
+ "priority": 29,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du bokade tid för att sluta röka. Berätta om dina vanor och vad som motiverar dig.",
+   "ar": "مرحبًا، حجزت استشارة للإقلاع عن التدخين. أخبرني عن عادتك ودافعك للإقلاع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag röker femton cigaretter om dagen sedan tjugo år. Min dotter fick astma och jag vill inte lukta rök när jag hämtar henne. Dessutom kostar det över tvåtusen kronor i månaden.",
+   "ar": "أدخن منذ عشرين عامًا، خمس عشرة سيجارة يوميًا. ابنتي لديها ربو ولا أريد رائحة الدخان عندما آخذها. ويكلف أكثر من ألفي كرونة شهريًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du försökt sluta tidigare? Vad var svårast då, abstinens eller vanan vid kaffe och pauser?",
+   "ar": "هل أقلعت من قبل؟ ما الأصعب حينها، أعراض الانسحاب أم عادة القهوة والاستراحة؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag slutade i tre månader för fem år sedan. Morgoncigaretten till kaffet var svårast, och jag blev irriterad och gick upp tre kilo.",
+   "ar": "أقلعت ثلاثة أشهر قبل خمس سنوات. سيجارة الصباح مع القهوة كانت الأصعب، وأصبحت سريع الانفعال وازداد وزني ثلاثة كيلوغرامات."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi sätter ett stoppdatum, förslagsvis om två veckor den femte februari, och förbereder strategier. Vill du prova nikotinläkemedel eller vareniklin?",
+   "ar": "سنحدد يوم إقلاع، أقترح بعد أسبوعين في الخامس من شباط، ونجهز استراتيجيات مواجهة. هل تريد تجربة بدائل النيكوتين أم الفارينيكلين؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad är skillnaden? Jag är lite rädd för biverkningar.",
+   "ar": "ما الفرق؟ أخاف الآثار الجانبية قليلًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nikotinplåster ger jämn nivå och tuggummi hjälper vid sug. Vareniklin minskar både suget och belöningen, men kan ge illamående och livliga drömmar. Båda fördubblar chansen jämfört med att sluta utan hjälp.",
+   "ar": "لصقة النيكوتين تعطي مستوى ثابتًا والعلكة تخفف الرغبة. الفارينيكلين يقلل الرغبة ومتعة التدخين معًا، لكن قد يسبب غثيانًا وأحلامًا حية. كلاهما يضاعف فرص النجاح مقارنة بالإقلاع دون مساعدة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag provar plåster och tuggummi först. Hur länge ska jag använda dem?",
+   "ar": "سأجرب اللصقة والعلكة أولًا. كم مدة الاستخدام؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vanligtvis åtta till tolv veckor med nedtrappning. Sluta röka-linjen på telefon 020-84 00 00 ger gratis stöd, även på kvällar.",
+   "ar": "عادة ثمانية إلى اثني عشر أسبوعًا مع تخفيض تدريجي. خط الإقلاع عن التدخين صفر عشرين، أربعة وثمانون، صفر صفر، صفر صفر يقدم دعمًا مجانيًا مساءً أيضًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag dricker också öl på helgerna, kanske åtta burkar fredag och lördag. Det gör att jag röker mer.",
+   "ar": "أشرب البيرة في عطلة نهاية الأسبوع أيضًا، حوالي ثماني علب يومي الجمعة والسبت. ذلك يجعلني أدخن أكثر."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Alkohol är en vanlig trigger. Ditt AUDIT-formulär gav fjorton poäng, vilket tyder på riskbruk. Kan du tänka dig alkoholfria helger de första månaderna?",
+   "ar": "الكحول محفز شائع. نتيجتك في استبيان الكحول أربعة عشر، ما يشير إلى شرب محفوف بالمخاطر. هل يمكنك تجربة عطلات نهاية أسبوع دون كحول في الأشهر الأولى؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det blir svårt med kompisarna, men jag kan prova alkoholfri öl. Blir jag sjuk om jag slutar dricka tvärt?",
+   "ar": "صعب مع الأصدقاء، لكن يمكنني تجربة بيرة دون كحول. هل سأمرض إذا توقفت عن الشرب فجأة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du dricker inte dagligen och har inga abstinenssymtom, så det är säkert att minska direkt. Men om du får skakningar, svettningar eller ångest ska du söka vård.",
+   "ar": "أنت لا تشرب يوميًا وليس لديك أعراض انسحاب، فالتقليل المباشر آمن. لكن إذا حدثت رعشة أو تعرق أو قلق، راجع الطبيب."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag ta några prover? Och hur följer vi upp rökstoppet?",
+   "ar": "هل أحتاج إلى تحاليل؟ كيف متابعة الإقلاع؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi tar blodprover för levervärden och mäter blodtrycket i dag. Jag ringer dig en vecka efter stoppdatumet och vi ses efter en månad. Om du får ett återfall är det inte ett misslyckande; vi justerar planen och försöker igen.",
+   "ar": "سأتصل بك بعد أسبوع من يوم الإقلاع ونراجع بعد شهر. إذا انتكست فليس فشلًا؛ نعدل الخطة ونحاول مجددًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad kan jag göra när suget kommer på jobbet? Pauserna är svåra.",
+   "ar": "ماذا أفعل عندما تأتي رغبة التدخين في العمل؟ وقت الاستراحة الأصعب."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Suget toppar efter tre till fem minuter. Gå en kort promenad, drick vatten, använd tuggummi och berätta för kollegorna att du slutat, så slipper du bli bjuden.",
+   "ar": "تصل الرغبة ذروتها بعد ثلاث إلى خمس دقائق. امشِ قليلًا واشرب ماء وامضغ علكة، وأخبر زملاءك أنك أقلعت حتى لا يقدموا لك سجائر."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, då sätter vi stoppdatum den femte februari. Jag köper plåster i dag.",
+   "ar": "شكرًا، لنحدد الإقلاع في الخامس من شباط إذن. سأشتري اللصقات اليوم."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du bokade tid för att sluta röka. Berätta om dina vanor och vad som motiverar dig.",
+   "answer_start": 14.98,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا، حجزت استشارة للإقلاع عن التدخين. أخبرني عن عادتك ودافعك للإقلاع.",
+   "end": 23.52
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 25.02,
+   "orig_lang": "ar",
+   "orig_text": "أدخن منذ عشرين عامًا، خمس عشرة سيجارة يوميًا. ابنتي لديها ربو ولا أريد رائحة الدخان عندما آخذها. ويكلف أكثر من ألفي كرونة شهريًا.",
+   "answer_start": 47.7,
+   "answer_lang": "sv",
+   "answer_text": "Jag röker femton cigaretter om dagen sedan tjugo år. Min dotter fick astma och jag vill inte lukta rök när jag hämtar henne. Dessutom kostar det över tvåtusen kronor i månaden.",
+   "end": 61.24
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 62.74,
+   "orig_lang": "sv",
+   "orig_text": "Har du försökt sluta tidigare? Vad var svårast då, abstinens eller vanan vid kaffe och pauser?",
+   "answer_start": 79.32,
+   "answer_lang": "ar",
+   "answer_text": "هل أقلعت من قبل؟ ما الأصعب حينها، أعراض الانسحاب أم عادة القهوة والاستراحة؟",
+   "end": 87.43
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 88.93,
+   "orig_lang": "ar",
+   "orig_text": "أقلعت ثلاثة أشهر قبل خمس سنوات. سيجارة الصباح مع القهوة كانت الأصعب، وأصبحت سريع الانفعال وازداد وزني ثلاثة كيلوغرامات.",
+   "answer_start": 108.66,
+   "answer_lang": "sv",
+   "answer_text": "Jag slutade i tre månader för fem år sedan. Morgoncigaretten till kaffet var svårast, och jag blev irriterad och gick upp tre kilo.",
+   "end": 119.8
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 121.3,
+   "orig_lang": "sv",
+   "orig_text": "Vi sätter ett stoppdatum, förslagsvis om två veckor den femte februari, och förbereder strategier. Vill du prova nikotinläkemedel eller vareniklin?",
+   "answer_start": 143.82,
+   "answer_lang": "ar",
+   "answer_text": "سنحدد يوم إقلاع، أقترح بعد أسبوعين في الخامس من شباط، ونجهز استراتيجيات مواجهة. هل تريد تجربة بدائل النيكوتين أم الفارينيكلين؟",
+   "end": 156.83
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 158.33,
+   "orig_lang": "ar",
+   "orig_text": "ما الفرق؟ أخاف الآثار الجانبية قليلًا.",
+   "answer_start": 167.72,
+   "answer_lang": "sv",
+   "answer_text": "Vad är skillnaden? Jag är lite rädd för biverkningar.",
+   "end": 173.37
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 174.87,
+   "orig_lang": "sv",
+   "orig_text": "Nikotinplåster ger jämn nivå och tuggummi hjälper vid sug. Vareniklin minskar både suget och belöningen, men kan ge illamående och livliga drömmar. Båda fördubblar chansen jämfört med att sluta utan hjälp.",
+   "answer_start": 205.85,
+   "answer_lang": "ar",
+   "answer_text": "لصقة النيكوتين تعطي مستوى ثابتًا والعلكة تخفف الرغبة. الفارينيكلين يقلل الرغبة ومتعة التدخين معًا، لكن قد يسبب غثيانًا وأحلامًا حية. كلاهما يضاعف فرص النجاح مقارنة بالإقلاع دون مساعدة.",
+   "end": 224.74
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 226.24,
+   "orig_lang": "ar",
+   "orig_text": "سأجرب اللصقة والعلكة أولًا. كم مدة الاستخدام؟",
+   "answer_start": 236.99,
+   "answer_lang": "sv",
+   "answer_text": "Jag provar plåster och tuggummi först. Hur länge ska jag använda dem?",
+   "end": 243.84
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 245.34,
+   "orig_lang": "sv",
+   "orig_text": "Vanligtvis åtta till tolv veckor med nedtrappning. Sluta röka-linjen på telefon 020-84 00 00 ger gratis stöd, även på kvällar.",
+   "answer_start": 269.26,
+   "answer_lang": "ar",
+   "answer_text": "عادة ثمانية إلى اثني عشر أسبوعًا مع تخفيض تدريجي. خط الإقلاع عن التدخين صفر عشرين، أربعة وثمانون، صفر صفر، صفر صفر يقدم دعمًا مجانيًا مساءً أيضًا.",
+   "end": 284.26
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 285.76,
+   "orig_lang": "ar",
+   "orig_text": "أشرب البيرة في عطلة نهاية الأسبوع أيضًا، حوالي ثماني علب يومي الجمعة والسبت. ذلك يجعلني أدخن أكثر.",
+   "answer_start": 303.43,
+   "answer_lang": "sv",
+   "answer_text": "Jag dricker också öl på helgerna, kanske åtta burkar fredag och lördag. Det gör att jag röker mer.",
+   "end": 311.98
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 313.48,
+   "orig_lang": "sv",
+   "orig_text": "Alkohol är en vanlig trigger. Ditt AUDIT-formulär gav fjorton poäng, vilket tyder på riskbruk. Kan du tänka dig alkoholfria helger de första månaderna?",
+   "answer_start": 338.08,
+   "answer_lang": "ar",
+   "answer_text": "الكحول محفز شائع. نتيجتك في استبيان الكحول أربعة عشر، ما يشير إلى شرب محفوف بالمخاطر. هل يمكنك تجربة عطلات نهاية أسبوع دون كحول في الأشهر الأولى؟",
+   "end": 353.61
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 355.11,
+   "orig_lang": "ar",
+   "orig_text": "صعب مع الأصدقاء، لكن يمكنني تجربة بيرة دون كحول. هل سأمرض إذا توقفت عن الشرب فجأة؟",
+   "answer_start": 369.88,
+   "answer_lang": "sv",
+   "answer_text": "Det blir svårt med kompisarna, men jag kan prova alkoholfri öl. Blir jag sjuk om jag slutar dricka tvärt?",
+   "end": 379.0
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 380.5,
+   "orig_lang": "sv",
+   "orig_text": "Du dricker inte dagligen och har inga abstinenssymtom, så det är säkert att minska direkt. Men om du får skakningar, svettningar eller ångest ska du söka vård.",
+   "answer_start": 403.17,
+   "answer_lang": "ar",
+   "answer_text": "أنت لا تشرب يوميًا وليس لديك أعراض انسحاب، فالتقليل المباشر آمن. لكن إذا حدثت رعشة أو تعرق أو قلق، راجع الطبيب.",
+   "end": 415.41
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 416.91,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج إلى تحاليل؟ كيف متابعة الإقلاع؟",
+   "answer_start": 426.02,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag ta några prover? Och hur följer vi upp rökstoppet?",
+   "end": 432.44
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 433.94,
+   "orig_lang": "sv",
+   "orig_text": "Vi tar blodprover för levervärden och mäter blodtrycket i dag. Jag ringer dig en vecka efter stoppdatumet och vi ses efter en månad. Om du får ett återfall är det inte ett misslyckande; vi justerar planen och försöker igen.",
+   "answer_start": 465.11,
+   "answer_lang": "ar",
+   "answer_text": "سأتصل بك بعد أسبوع من يوم الإقلاع ونراجع بعد شهر. إذا انتكست فليس فشلًا؛ نعدل الخطة ونحاول مجددًا.",
+   "end": 475.93
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 477.43,
+   "orig_lang": "ar",
+   "orig_text": "ماذا أفعل عندما تأتي رغبة التدخين في العمل؟ وقت الاستراحة الأصعب.",
+   "answer_start": 489.91,
+   "answer_lang": "sv",
+   "answer_text": "Vad kan jag göra när suget kommer på jobbet? Pauserna är svåra.",
+   "end": 496.3
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 497.8,
+   "orig_lang": "sv",
+   "orig_text": "Suget toppar efter tre till fem minuter. Gå en kort promenad, drick vatten, använd tuggummi och berätta för kollegorna att du slutat, så slipper du bli bjuden.",
+   "answer_start": 520.65,
+   "answer_lang": "ar",
+   "answer_text": "تصل الرغبة ذروتها بعد ثلاث إلى خمس دقائق. امشِ قليلًا واشرب ماء وامضغ علكة، وأخبر زملاءك أنك أقلعت حتى لا يقدموا لك سجائر.",
+   "end": 533.32
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 534.82,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا، لنحدد الإقلاع في الخامس من شباط إذن. سأشتري اللصقات اليوم.",
+   "answer_start": 548.28,
+   "answer_lang": "sv",
+   "answer_text": "Tack, då sätter vi stoppdatum den femte februari. Jag köper plåster i dag.",
+   "end": 555.99
+  }
+ ],
+ "duration": 558.31
+}

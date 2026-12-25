@@ -1,0 +1,321 @@
+{
+ "title": "社区门诊：焦虑抑郁初筛 (Vårdcentral – ångest och depression, första bedömning)",
+ "lang": "ar",
+ "stem": "tolk-med-vardcentral-10-angest-depression",
+ "priority": 10,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, välkommen. Jag förstår att du inte mått bra den senaste tiden. Berätta med egna ord hur det har varit.",
+   "ar": "مرحبًا وأهلًا بك. فهمت أنك لست بخير مؤخرًا. أخبرني بكلماتك عن وضعك."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Sedan ungefär två månader känner jag mig nedstämd nästan varje dag. Ingenting känns roligt längre, inte ens att träffa vänner.",
+   "ar": "منذ حوالي شهرين مزاجي منخفض كل يوم تقريبًا. لا شيء يثير اهتمامي، ولا حتى لقاء الأصدقاء."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hur är det med sömn, aptit och orken på jobbet?",
+   "ar": "كيف النوم والشهية وطاقة العمل؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vaknar klockan fyra på morgonen och kan inte somna om. Jag har gått ner fyra kilo och har svårt att koncentrera mig på jobbet.",
+   "ar": "أستيقظ في الرابعة فجرًا ولا أستطيع النوم بعدها. فقدت أربعة كيلوغرامات وأجد صعوبة في التركيز في العمل."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Känner du också oro eller ångest, till exempel hjärtklappning eller ständig oro för framtiden?",
+   "ar": "هل لديك قلق أيضًا؟ مثل خفقان القلب أو القلق المستمر على المستقبل؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, jag oroar mig hela tiden och får hjärtklappning på kvällarna. Det känns som om jag aldrig kan slappna av.",
+   "ar": "نعم، أقلق طوال الوقت وقلبي ينبض بسرعة في المساء. أشعر أنني لا أستطيع الاسترخاء أبدًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag behöver ställa en viktig fråga: har du haft tankar på att du inte vill leva, eller på att skada dig själv?",
+   "ar": "أحتاج إلى سؤال مهم: هل راودتك أفكار بأنك لا تريد العيش أو إيذاء نفسك؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ibland tänker jag att allt vore lättare om jag försvann, men jag har inga planer på att göra något. Mina barn betyder allt för mig.",
+   "ar": "أحيانًا أفكر أن كل شيء قد يكون أسهل لو اختفيت، لكن ليس لدي أي خطة. أطفالي يعنيان لي كل شيء."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tack för att du berättar det. Dina svar på skattningsskalan MADRS-S ger 24 poäng, vilket talar för en medelsvår depression med ångest. Vi tar också blodprover för sköldkörteln och vitamin B12.",
+   "ar": "شكرًا لأنك أخبرتني. نتيجتك في مقياس الاكتئاب أربعة وعشرون، ما يشير إلى اكتئاب متوسط مع قلق. سنفحص أيضًا الغدة الدرقية وفيتامين باء اثني عشر في الدم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad finns det för hjälp? Jag vill helst inte bli beroende av mediciner.",
+   "ar": "ما العلاجات المتاحة؟ لا أرغب كثيرًا في الاعتماد على الدواء."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Grunden är samtalsbehandling, kognitiv beteendeterapi, KBT. Jag remitterar dig till vår psykolog, och det finns även internetbaserad KBT med stöd.",
+   "ar": "الأساس هو العلاج النفسي، أي العلاج المعرفي السلوكي. سأحوّلك إلى أخصائيتنا النفسية، ويوجد أيضًا علاج معرفي سلوكي عبر الإنترنت مع دعم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag medicin också, tror du?",
+   "ar": "هل تعتقد أنني أحتاج إلى دواء أيضًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid medelsvår depression hjälper ofta kombinationen bäst. Jag föreslår sertralin, 25 milligram första veckan och sedan 50 milligram dagligen. Det är inte beroendeframkallande, men ska inte slutas tvärt.",
+   "ar": "في الاكتئاب المتوسط يكون العلاج المشترك عادة الأفضل. أقترح السيرترالين، خمسة وعشرين مليغرامًا في الأسبوع الأول ثم خمسين مليغرامًا يوميًا. لا يسبب الإدمان، لكن لا يجوز إيقافه فجأة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka biverkningar kan jag få?",
+   "ar": "ما الآثار الجانبية المحتملة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Illamående och ökad oro de första veckorna är vanligast, ibland påverkas sexlusten. Effekten kommer gradvis efter två till fyra veckor.",
+   "ar": "في الأسابيع الأولى الأكثر شيوعًا الغثيان وازدياد القلق، وأحيانًا التأثير في الرغبة الجنسية. يظهر التأثير تدريجيًا بعد أسبوعين إلى أربعة أسابيع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag orkar inte jobba heltid just nu. Kan jag få sjukintyg?",
+   "ar": "لا أستطيع العمل بدوام كامل الآن. هل يمكن كتابة إجازة مرضية؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, jag sjukskriver dig på halvtid i fyra veckor till att börja med. Motion, dagsljus och regelbundna tider hjälper också, även om det känns tungt. Jag ringer dig om en vecka och vi ses om två till fyra veckor. Om tankarna på att skada dig blir starkare ska du ringa psykiatriska akutmottagningen eller 112 direkt, dygnet runt.",
+   "ar": "نعم، نبدأ بإجازة مرضية بنصف الدوام لأربعة أسابيع. الرياضة وضوء النهار وروتين منتظم تساعد أيضًا حتى لو بدا الأمر صعبًا. سأتصل بك بعد أسبوع ونراجع بعد أسبوعين إلى أربعة. إذا اشتدت أفكار إيذاء النفس، اتصل فورًا بطوارئ الطب النفسي أو برقم واحد واحد اثنين، في أي وقت."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack för att du lyssnade. Det känns lite lättare att ha berättat.",
+   "ar": "شكرًا لاستماعك. أشعر براحة قليلة بعد الكلام."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, välkommen. Jag förstår att du inte mått bra den senaste tiden. Berätta med egna ord hur det har varit.",
+   "answer_start": 19.38,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا وأهلًا بك. فهمت أنك لست بخير مؤخرًا. أخبرني بكلماتك عن وضعك.",
+   "end": 28.42
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 29.92,
+   "orig_lang": "ar",
+   "orig_text": "منذ حوالي شهرين مزاجي منخفض كل يوم تقريبًا. لا شيء يثير اهتمامي، ولا حتى لقاء الأصدقاء.",
+   "answer_start": 45.44,
+   "answer_lang": "sv",
+   "answer_text": "Sedan ungefär två månader känner jag mig nedstämd nästan varje dag. Ingenting känns roligt längre, inte ens att träffa vänner.",
+   "end": 55.72
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 57.22,
+   "orig_lang": "sv",
+   "orig_text": "Hur är det med sömn, aptit och orken på jobbet?",
+   "answer_start": 65.74,
+   "answer_lang": "ar",
+   "answer_text": "كيف النوم والشهية وطاقة العمل؟",
+   "end": 69.25
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 70.75,
+   "orig_lang": "ar",
+   "orig_text": "أستيقظ في الرابعة فجرًا ولا أستطيع النوم بعدها. فقدت أربعة كيلوغرامات وأجد صعوبة في التركيز في العمل.",
+   "answer_start": 86.93,
+   "answer_lang": "sv",
+   "answer_text": "Jag vaknar klockan fyra på morgonen och kan inte somna om. Jag har gått ner fyra kilo och har svårt att koncentrera mig på jobbet.",
+   "end": 96.51
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 98.01,
+   "orig_lang": "sv",
+   "orig_text": "Känner du också oro eller ångest, till exempel hjärtklappning eller ständig oro för framtiden?",
+   "answer_start": 111.17,
+   "answer_lang": "ar",
+   "answer_text": "هل لديك قلق أيضًا؟ مثل خفقان القلب أو القلق المستمر على المستقبل؟",
+   "end": 118.49
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 119.99,
+   "orig_lang": "ar",
+   "orig_text": "نعم، أقلق طوال الوقت وقلبي ينبض بسرعة في المساء. أشعر أنني لا أستطيع الاسترخاء أبدًا.",
+   "answer_start": 134.76,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag oroar mig hela tiden och får hjärtklappning på kvällarna. Det känns som om jag aldrig kan slappna av.",
+   "end": 143.47
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 144.97,
+   "orig_lang": "sv",
+   "orig_text": "Jag behöver ställa en viktig fråga: har du haft tankar på att du inte vill leva, eller på att skada dig själv?",
+   "answer_start": 158.43,
+   "answer_lang": "ar",
+   "answer_text": "أحتاج إلى سؤال مهم: هل راودتك أفكار بأنك لا تريد العيش أو إيذاء نفسك؟",
+   "end": 165.55
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 167.05,
+   "orig_lang": "ar",
+   "orig_text": "أحيانًا أفكر أن كل شيء قد يكون أسهل لو اختفيت، لكن ليس لدي أي خطة. أطفالي يعنيان لي كل شيء.",
+   "answer_start": 183.04,
+   "answer_lang": "sv",
+   "answer_text": "Ibland tänker jag att allt vore lättare om jag försvann, men jag har inga planer på att göra något. Mina barn betyder allt för mig.",
+   "end": 192.62
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 194.12,
+   "orig_lang": "sv",
+   "orig_text": "Tack för att du berättar det. Dina svar på skattningsskalan MADRS-S ger 24 poäng, vilket talar för en medelsvår depression med ångest. Vi tar också blodprover för sköldkörteln och vitamin B12.",
+   "answer_start": 223.57,
+   "answer_lang": "ar",
+   "answer_text": "شكرًا لأنك أخبرتني. نتيجتك في مقياس الاكتئاب أربعة وعشرون، ما يشير إلى اكتئاب متوسط مع قلق. سنفحص أيضًا الغدة الدرقية وفيتامين باء اثني عشر في الدم.",
+   "end": 239.58
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 241.08,
+   "orig_lang": "ar",
+   "orig_text": "ما العلاجات المتاحة؟ لا أرغب كثيرًا في الاعتماد على الدواء.",
+   "answer_start": 252.29,
+   "answer_lang": "sv",
+   "answer_text": "Vad finns det för hjälp? Jag vill helst inte bli beroende av mediciner.",
+   "end": 258.81
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 260.31,
+   "orig_lang": "sv",
+   "orig_text": "Grunden är samtalsbehandling, kognitiv beteendeterapi, KBT. Jag remitterar dig till vår psykolog, och det finns även internetbaserad KBT med stöd.",
+   "answer_start": 284.05,
+   "answer_lang": "ar",
+   "answer_text": "الأساس هو العلاج النفسي، أي العلاج المعرفي السلوكي. سأحوّلك إلى أخصائيتنا النفسية، ويوجد أيضًا علاج معرفي سلوكي عبر الإنترنت مع دعم.",
+   "end": 297.82
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 299.32,
+   "orig_lang": "ar",
+   "orig_text": "هل تعتقد أنني أحتاج إلى دواء أيضًا؟",
+   "answer_start": 305.75,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag medicin också, tror du?",
+   "end": 309.62
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 311.12,
+   "orig_lang": "sv",
+   "orig_text": "Vid medelsvår depression hjälper ofta kombinationen bäst. Jag föreslår sertralin, 25 milligram första veckan och sedan 50 milligram dagligen. Det är inte beroendeframkallande, men ska inte slutas tvärt.",
+   "answer_start": 342.16,
+   "answer_lang": "ar",
+   "answer_text": "في الاكتئاب المتوسط يكون العلاج المشترك عادة الأفضل. أقترح السيرترالين، خمسة وعشرين مليغرامًا في الأسبوع الأول ثم خمسين مليغرامًا يوميًا. لا يسبب الإدمان، لكن لا يجوز إيقافه فجأة.",
+   "end": 359.84
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 361.34,
+   "orig_lang": "ar",
+   "orig_text": "ما الآثار الجانبية المحتملة؟",
+   "answer_start": 367.67,
+   "answer_lang": "sv",
+   "answer_text": "Vilka biverkningar kan jag få?",
+   "end": 371.04
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 372.54,
+   "orig_lang": "sv",
+   "orig_text": "Illamående och ökad oro de första veckorna är vanligast, ibland påverkas sexlusten. Effekten kommer gradvis efter två till fyra veckor.",
+   "answer_start": 394.12,
+   "answer_lang": "ar",
+   "answer_text": "في الأسابيع الأولى الأكثر شيوعًا الغثيان وازدياد القلق، وأحيانًا التأثير في الرغبة الجنسية. يظهر التأثير تدريجيًا بعد أسبوعين إلى أربعة أسابيع.",
+   "end": 407.0
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 408.5,
+   "orig_lang": "ar",
+   "orig_text": "لا أستطيع العمل بدوام كامل الآن. هل يمكن كتابة إجازة مرضية؟",
+   "answer_start": 420.65,
+   "answer_lang": "sv",
+   "answer_text": "Jag orkar inte jobba heltid just nu. Kan jag få sjukintyg?",
+   "end": 426.56
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 428.06,
+   "orig_lang": "sv",
+   "orig_text": "Ja, jag sjukskriver dig på halvtid i fyra veckor till att börja med. Motion, dagsljus och regelbundna tider hjälper också, även om det känns tungt. Jag ringer dig om en vecka och vi ses om två till fyra veckor. Om tankarna på att skada dig blir starkare ska du ringa psykiatriska akutmottagningen eller 112 direkt, dygnet runt.",
+   "answer_start": 467.66,
+   "answer_lang": "ar",
+   "answer_text": "نعم، نبدأ بإجازة مرضية بنصف الدوام لأربعة أسابيع. الرياضة وضوء النهار وروتين منتظم تساعد أيضًا حتى لو بدا الأمر صعبًا. سأتصل بك بعد أسبوع ونراجع بعد أسبوعين إلى أربعة. إذا اشتدت أفكار إيذاء النفس، اتصل فورًا بطوارئ الطب النفسي أو برقم واحد واحد اثنين، في أي وقت.",
+   "end": 494.37
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 495.87,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا لاستماعك. أشعر براحة قليلة بعد الكلام.",
+   "answer_start": 506.66,
+   "answer_lang": "sv",
+   "answer_text": "Tack för att du lyssnade. Det känns lite lättare att ha berättat.",
+   "end": 512.74
+  }
+ ],
+ "duration": 515.08
+}

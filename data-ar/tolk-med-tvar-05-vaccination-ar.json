@@ -1,0 +1,304 @@
+{
+ "title": "跨科：疫苗接种 (Vaccination)",
+ "lang": "ar",
+ "stem": "tolk-med-tvar-05-vaccination",
+ "priority": 108,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du är sjuttiofem år och tillhör riskgruppen, så influensa-, covid- och pneumokockvaccin rekommenderas och är gratis för dig.",
+   "ar": "عمرك خمسة وسبعون وتنتمي لمجموعة خطر فيوصى بلقاحات إنفلونزا وكورونا ومكورات رئوية مجانًا لك."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag ta alla tre samma dag? Blir jag sjuk av vaccinerna?",
+   "ar": "هل أستطيع أخذ ثلاثة في اليوم نفسه؟ هل يجعلني اللقاح مريضًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Influensa och covid kan ges samtidigt i olika armar. Pneumokockvaccinet ges vid samma besök eller senare. Du kan få öm arm och lätt feber i ett till två dagar, men inte själva sjukdomen.",
+   "ar": "إنفلونزا وكورونا يمكن معًا في ذراعين مختلفتين. لقاح مكورات رئوية في المرة نفسها أو لاحقًا. قد ألم ذراع وحمى خفيفة يومًا إلى يومين لكن لن تصاب بالمرض نفسه."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är allergisk mot ägg. Är influensavaccinet farligt för mig?",
+   "ar": "لدي حساسية بيض. هل لقاح إنفلونزا خطير عليّ؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid svår äggallergi med andningspåverkan vaccinerar vi på sjukhus med observation i trettio minuter. Din reaktion var bara nässelutslag, så det går bra här med femton minuters väntan efteråt.",
+   "ar": "مع حساسية بيض شديدة تؤثر في التنفس نطعم في مستشفى ونراقب ثلاثين دقيقة. تفاعلك شرى فقط فيمكن هنا وانتظار خمس عشرة دقيقة بعدها."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag hade influensa förra året trots vaccin. Varför ska jag ta det igen?",
+   "ar": "العام الماضي تلقيت لقاحًا وأصبت بالإنفلونزا مع ذلك. لماذا أتلقاه مجددًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vaccinet skyddar inte hundra procent, men minskar risken för svår sjukdom, sjukhusvård och död, särskilt hos äldre med hjärt- och lungsjukdom. Viruset ändras varje år, därför ny dos årligen.",
+   "ar": "اللقاح ليس حماية مائة بالمائة لكن يقلل خطر مرض شديد ومستشفى ووفاة خاصة كبار سن بأمراض قلب ورئة. الفيروس يتغير كل سنة فجرعة جديدة سنويًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur är det med RS-virus och bältros? Min granne tog sådana vaccin.",
+   "ar": "ماذا عن فيروس مخلوي وحزام ناري؟ جاري تلقى تلك اللقاحات."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "RS-vaccin rekommenderas från sjuttiofem år och kan diskuteras. Bältrosvaccin, Shingrix, ges i två doser men bekostas själv, ungefär två tusen kronor per dos.",
+   "ar": "لقاح فيروس مخلوي يوصى من الخامسة والسبعين ويمكن مناقشته. لقاح حزام ناري جرعتان لكن على نفقتك حوالي ألفي كرونة كل جرعة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tar blodförtunnande apixaban. Blöder det mycket av sprutan?",
+   "ar": "أتناول مضاد تخثر أبيكسابان. هل تنزف الحقنة كثيرًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vaccinet ges i överarmsmuskeln med tunn nål. Tryck med kompress i två minuter; ett litet blåmärke kan komma men är ofarligt.",
+   "ar": "اللقاح بإبرة رفيعة في عضلة أعلى الذراع. اضغط بشاش دقيقتين؛ قد كدمة صغيرة غير ضارة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Registreras vaccinationen någonstans? Jag reser ofta till Kina.",
+   "ar": "أين يسجل التطعيم؟ أسافر إلى الصين كثيرًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, i det nationella vaccinationsregistret, NVR, och i din journal på 1177. Du kan skriva ut ett intyg därifrån vid behov.",
+   "ar": "نعم يسجل في سجل لقاحات وطني وفي سجلك على موقع الرعاية الصحية. عند الحاجة تستطيع طباعة شهادة من هناك."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När börjar skyddet verka? Barnbarnen kommer på besök om en vecka.",
+   "ar": "متى تبدأ الحماية؟ الأحفاد يزورون بعد أسبوع."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Skyddet byggs upp på ungefär två veckor. Tvätta händerna och undvik nära kontakt med förkylda personer tills dess.",
+   "ar": "الحماية تبنى حوالي أسبوعين. قبلها اغسل يديك وتجنب اتصالًا قريبًا بمصابين بالبرد."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då tar jag influensa och covid i dag och bokar pneumokock nästa vecka.",
+   "ar": "سآخذ إنفلونزا وكورونا اليوم وأحجز مكورات رئوية الأسبوع القادم إذن."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Bra plan. Sitt kvar femton minuter efteråt och säg till om du känner yrsel, klåda eller andningssvårigheter.",
+   "ar": "خطة جيدة. اجلس خمس عشرة دقيقة بعدها وأخبرنا إذا شعرت بدوخة أو حكة أو صعوبة تنفس."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du är sjuttiofem år och tillhör riskgruppen, så influensa-, covid- och pneumokockvaccin rekommenderas och är gratis för dig.",
+   "answer_start": 16.38,
+   "answer_lang": "ar",
+   "answer_text": "عمرك خمسة وسبعون وتنتمي لمجموعة خطر فيوصى بلقاحات إنفلونزا وكورونا ومكورات رئوية مجانًا لك.",
+   "end": 26.27
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 27.77,
+   "orig_lang": "ar",
+   "orig_text": "هل أستطيع أخذ ثلاثة في اليوم نفسه؟ هل يجعلني اللقاح مريضًا؟",
+   "answer_start": 39.45,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag ta alla tre samma dag? Blir jag sjuk av vaccinerna?",
+   "end": 45.75
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 47.25,
+   "orig_lang": "sv",
+   "orig_text": "Influensa och covid kan ges samtidigt i olika armar. Pneumokockvaccinet ges vid samma besök eller senare. Du kan få öm arm och lätt feber i ett till två dagar, men inte själva sjukdomen.",
+   "answer_start": 77.01,
+   "answer_lang": "ar",
+   "answer_text": "إنفلونزا وكورونا يمكن معًا في ذراعين مختلفتين. لقاح مكورات رئوية في المرة نفسها أو لاحقًا. قد ألم ذراع وحمى خفيفة يومًا إلى يومين لكن لن تصاب بالمرض نفسه.",
+   "end": 93.16
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 94.66,
+   "orig_lang": "ar",
+   "orig_text": "لدي حساسية بيض. هل لقاح إنفلونزا خطير عليّ؟",
+   "answer_start": 105.27,
+   "answer_lang": "sv",
+   "answer_text": "Jag är allergisk mot ägg. Är influensavaccinet farligt för mig?",
+   "end": 112.29
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 113.79,
+   "orig_lang": "sv",
+   "orig_text": "Vid svår äggallergi med andningspåverkan vaccinerar vi på sjukhus med observation i trettio minuter. Din reaktion var bara nässelutslag, så det går bra här med femton minuters väntan efteråt.",
+   "answer_start": 140.04,
+   "answer_lang": "ar",
+   "answer_text": "مع حساسية بيض شديدة تؤثر في التنفس نطعم في مستشفى ونراقب ثلاثين دقيقة. تفاعلك شرى فقط فيمكن هنا وانتظار خمس عشرة دقيقة بعدها.",
+   "end": 153.75
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 155.25,
+   "orig_lang": "ar",
+   "orig_text": "العام الماضي تلقيت لقاحًا وأصبت بالإنفلونزا مع ذلك. لماذا أتلقاه مجددًا؟",
+   "answer_start": 168.99,
+   "answer_lang": "sv",
+   "answer_text": "Jag hade influensa förra året trots vaccin. Varför ska jag ta det igen?",
+   "end": 175.86
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 177.36,
+   "orig_lang": "sv",
+   "orig_text": "Vaccinet skyddar inte hundra procent, men minskar risken för svår sjukdom, sjukhusvård och död, särskilt hos äldre med hjärt- och lungsjukdom. Viruset ändras varje år, därför ny dos årligen.",
+   "answer_start": 204.89,
+   "answer_lang": "ar",
+   "answer_text": "اللقاح ليس حماية مائة بالمائة لكن يقلل خطر مرض شديد ومستشفى ووفاة خاصة كبار سن بأمراض قلب ورئة. الفيروس يتغير كل سنة فجرعة جديدة سنويًا.",
+   "end": 220.15
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 221.65,
+   "orig_lang": "ar",
+   "orig_text": "ماذا عن فيروس مخلوي وحزام ناري؟ جاري تلقى تلك اللقاحات.",
+   "answer_start": 233.1,
+   "answer_lang": "sv",
+   "answer_text": "Hur är det med RS-virus och bältros? Min granne tog sådana vaccin.",
+   "end": 240.21
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 241.71,
+   "orig_lang": "sv",
+   "orig_text": "RS-vaccin rekommenderas från sjuttiofem år och kan diskuteras. Bältrosvaccin, Shingrix, ges i två doser men bekostas själv, ungefär två tusen kronor per dos.",
+   "answer_start": 267.27,
+   "answer_lang": "ar",
+   "answer_text": "لقاح فيروس مخلوي يوصى من الخامسة والسبعين ويمكن مناقشته. لقاح حزام ناري جرعتان لكن على نفقتك حوالي ألفي كرونة كل جرعة.",
+   "end": 280.47
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 281.97,
+   "orig_lang": "ar",
+   "orig_text": "أتناول مضاد تخثر أبيكسابان. هل تنزف الحقنة كثيرًا؟",
+   "answer_start": 292.86,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar blodförtunnande apixaban. Blöder det mycket av sprutan?",
+   "end": 299.87
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 301.37,
+   "orig_lang": "sv",
+   "orig_text": "Vaccinet ges i överarmsmuskeln med tunn nål. Tryck med kompress i två minuter; ett litet blåmärke kan komma men är ofarligt.",
+   "answer_start": 321.51,
+   "answer_lang": "ar",
+   "answer_text": "اللقاح بإبرة رفيعة في عضلة أعلى الذراع. اضغط بشاش دقيقتين؛ قد كدمة صغيرة غير ضارة.",
+   "end": 331.09
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 332.59,
+   "orig_lang": "ar",
+   "orig_text": "أين يسجل التطعيم؟ أسافر إلى الصين كثيرًا.",
+   "answer_start": 342.4,
+   "answer_lang": "sv",
+   "answer_text": "Registreras vaccinationen någonstans? Jag reser ofta till Kina.",
+   "end": 349.56
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 351.06,
+   "orig_lang": "sv",
+   "orig_text": "Ja, i det nationella vaccinationsregistret, NVR, och i din journal på 1177. Du kan skriva ut ett intyg därifrån vid behov.",
+   "answer_start": 373.34,
+   "answer_lang": "ar",
+   "answer_text": "نعم يسجل في سجل لقاحات وطني وفي سجلك على موقع الرعاية الصحية. عند الحاجة تستطيع طباعة شهادة من هناك.",
+   "end": 384.36
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 385.86,
+   "orig_lang": "ar",
+   "orig_text": "متى تبدأ الحماية؟ الأحفاد يزورون بعد أسبوع.",
+   "answer_start": 395.81,
+   "answer_lang": "sv",
+   "answer_text": "När börjar skyddet verka? Barnbarnen kommer på besök om en vecka.",
+   "end": 402.49
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 403.99,
+   "orig_lang": "sv",
+   "orig_text": "Skyddet byggs upp på ungefär två veckor. Tvätta händerna och undvik nära kontakt med förkylda personer tills dess.",
+   "answer_start": 421.4,
+   "answer_lang": "ar",
+   "answer_text": "الحماية تبنى حوالي أسبوعين. قبلها اغسل يديك وتجنب اتصالًا قريبًا بمصابين بالبرد.",
+   "end": 430.26
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 431.76,
+   "orig_lang": "ar",
+   "orig_text": "سآخذ إنفلونزا وكورونا اليوم وأحجز مكورات رئوية الأسبوع القادم إذن.",
+   "answer_start": 443.16,
+   "answer_lang": "sv",
+   "answer_text": "Då tar jag influensa och covid i dag och bokar pneumokock nästa vecka.",
+   "end": 448.95
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 450.45,
+   "orig_lang": "sv",
+   "orig_text": "Bra plan. Sitt kvar femton minuter efteråt och säg till om du känner yrsel, klåda eller andningssvårigheter.",
+   "answer_start": 467.54,
+   "answer_lang": "ar",
+   "answer_text": "خطة جيدة. اجلس خمس عشرة دقيقة بعدها وأخبرنا إذا شعرت بدوخة أو حكة أو صعوبة تنفس.",
+   "end": 477.48
+  }
+ ],
+ "duration": 479.76
+}

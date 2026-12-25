@@ -1,0 +1,321 @@
+{
+ "title": "放射科：MRI检查结果告知 (Röntgen – MR-resultat)",
+ "lang": "ar",
+ "stem": "tolk-med-rontgen-01-mr-resultat",
+ "priority": 102,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Magnetröntgen av hjärnan som gjordes för din yrsel är klar. Vill du att din man stannar kvar under samtalet?",
+   "ar": "ظهرت نتيجة رنين الدماغ المغناطيسي الذي أجريته للدوخة. هل تريد بقاء زوجك في الحديث؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, han får gärna vara med. Hittade ni en tumör? Jag har varit så orolig.",
+   "ar": "نعم يمكنه البقاء. هل وجدتم ورمًا؟ كنت قلقة طوال الوقت."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Undersökningen visar en förändring på hjärnhinnan, arton millimeter stor, som mest sannolikt är ett meningiom. Det är oftast en godartad tumör.",
+   "ar": "يظهر الفحص آفة ثمانية عشر مليمترًا على سحايا الدماغ على الأرجح ورم سحائي. هذا عادة ورم حميد."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Godartad betyder att det inte är cancer? Kan den ändå vara farlig?",
+   "ar": "حميد يعني ليس سرطانًا؟ هل ما زال خطيرًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Meningiom växer långsamt och sprider sig inte som cancer. Men om den trycker på hjärnan kan den ge huvudvärk, kramper eller synpåverkan.",
+   "ar": "الورم السحائي ينمو ببطء ولا ينتشر كالسرطان. لكن إذا ضغط الدماغ قد يسبب صداعًا أو نوبات صرع أو تأثير بصر."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min yrsel då, beror den på tumören?",
+   "ar": "هل دوختي بسبب الورم إذن؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Placeringen talar emot det. Yrseln beror troligen på kristallsjuka i innerörat, vilket öronläkaren kan behandla med lägesmanövrar.",
+   "ar": "المكان لا يدعم ذلك. الدوخة على الأرجح من دوار وضعة الأذن الداخلية وطبيب الأذن يستطيع علاجها بمناورة إعادة وضع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag opereras direkt?",
+   "ar": "هل أحتاج عملية فورًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej. Vi skickar remiss till neurokirurgen för bedömning. Vanligast vid små meningiom utan symtom är aktiv uppföljning med ny magnetröntgen om sex månader.",
+   "ar": "لا. سنحوّلك إلى جراحة أعصاب للتقييم. في ورم سحائي صغير دون أعراض الأكثر شيوعًا متابعة نشطة وإعادة رنين بعد ستة أشهر."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag fick kontrastmedel i armen. Var det farligt för njurarna?",
+   "ar": "حقنت مادة تباين في ذراعي. هل هي خطيرة على الكلى؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Gadoliniumkontrast är säkert för de flesta; vi kontrollerade njurfunktionen före, eGFR var sjuttioåtta. Drick extra vatten i dag.",
+   "ar": "مادة تباين الغادولينيوم آمنة لمعظم الناس؛ فحصنا وظائف الكلى قبلها ومعدل الترشيح ثمانية وسبعون. اشرب ماء كثيرًا اليوم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har en pacemaker sedan 2019. Var det okej att göra magnetröntgen?",
+   "ar": "ركبت منظم ضربات قلب في ألفين وتسعة عشر. هل الرنين جائز؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Din pacemaker är MR-villkorlig och undersökningen gjordes med kardiologens godkännande och övervakning. Det gick bra.",
+   "ar": "منظمك متوافق بشروط مع الرنين وأجري الفحص بموافقة طبيب قلب وتحت مراقبة. سار كل شيء جيدًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag köra bil och arbeta som vanligt?",
+   "ar": "هل أستطيع القيادة والعمل كالمعتاد؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du har inte haft kramper, så inget körförbud just nu. Sök akut vid plötslig svaghet, talsvårigheter eller krampanfall.",
+   "ar": "لم تحدث نوبات صرع فلا منع قيادة حاليًا. عند ضعف مفاجئ أو صعوبة كلام أو تشنج راجع الطوارئ."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur vet vi om den växer?",
+   "ar": "كيف نعرف هل ينمو؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi jämför storleken millimeter för millimeter vid nästa undersökning. Växer den snabbt eller ger symtom diskuterar vi operation eller strålbehandling.",
+   "ar": "في الفحص التالي نقارن الحجم مليمترًا بمليمتر. إذا نما بسرعة أو ظهرت أعراض نناقش عملية أو علاجًا إشعاعيًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack för att ni förklarade lugnt. Sex månader känns långt, men jag förstår planen.",
+   "ar": "شكرًا لشرحكم بهدوء. ستة أشهر تبدو طويلة لكن أفهم الخطة."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Magnetröntgen av hjärnan som gjordes för din yrsel är klar. Vill du att din man stannar kvar under samtalet?",
+   "answer_start": 16.71,
+   "answer_lang": "ar",
+   "answer_text": "ظهرت نتيجة رنين الدماغ المغناطيسي الذي أجريته للدوخة. هل تريد بقاء زوجك في الحديث؟",
+   "end": 25.76
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 27.26,
+   "orig_lang": "ar",
+   "orig_text": "نعم يمكنه البقاء. هل وجدتم ورمًا؟ كنت قلقة طوال الوقت.",
+   "answer_start": 40.53,
+   "answer_lang": "sv",
+   "answer_text": "Ja, han får gärna vara med. Hittade ni en tumör? Jag har varit så orolig.",
+   "end": 49.35
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 50.85,
+   "orig_lang": "sv",
+   "orig_text": "Undersökningen visar en förändring på hjärnhinnan, arton millimeter stor, som mest sannolikt är ett meningiom. Det är oftast en godartad tumör.",
+   "answer_start": 71.93,
+   "answer_lang": "ar",
+   "answer_text": "يظهر الفحص آفة ثمانية عشر مليمترًا على سحايا الدماغ على الأرجح ورم سحائي. هذا عادة ورم حميد.",
+   "end": 82.03
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 83.53,
+   "orig_lang": "ar",
+   "orig_text": "حميد يعني ليس سرطانًا؟ هل ما زال خطيرًا؟",
+   "answer_start": 93.06,
+   "answer_lang": "sv",
+   "answer_text": "Godartad betyder att det inte är cancer? Kan den ändå vara farlig?",
+   "end": 99.88
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 101.38,
+   "orig_lang": "sv",
+   "orig_text": "Meningiom växer långsamt och sprider sig inte som cancer. Men om den trycker på hjärnan kan den ge huvudvärk, kramper eller synpåverkan.",
+   "answer_start": 122.36,
+   "answer_lang": "ar",
+   "answer_text": "الورم السحائي ينمو ببطء ولا ينتشر كالسرطان. لكن إذا ضغط الدماغ قد يسبب صداعًا أو نوبات صرع أو تأثير بصر.",
+   "end": 133.33
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 134.83,
+   "orig_lang": "ar",
+   "orig_text": "هل دوختي بسبب الورم إذن؟",
+   "answer_start": 140.99,
+   "answer_lang": "sv",
+   "answer_text": "Min yrsel då, beror den på tumören?",
+   "end": 145.23
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 146.73,
+   "orig_lang": "sv",
+   "orig_text": "Placeringen talar emot det. Yrseln beror troligen på kristallsjuka i innerörat, vilket öronläkaren kan behandla med lägesmanövrar.",
+   "answer_start": 167.24,
+   "answer_lang": "ar",
+   "answer_text": "المكان لا يدعم ذلك. الدوخة على الأرجح من دوار وضعة الأذن الداخلية وطبيب الأذن يستطيع علاجها بمناورة إعادة وضع.",
+   "end": 178.83
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 180.33,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج عملية فورًا؟",
+   "answer_start": 186.11,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag opereras direkt?",
+   "end": 189.57
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 191.07,
+   "orig_lang": "sv",
+   "orig_text": "Nej. Vi skickar remiss till neurokirurgen för bedömning. Vanligast vid små meningiom utan symtom är aktiv uppföljning med ny magnetröntgen om sex månader.",
+   "answer_start": 216.35,
+   "answer_lang": "ar",
+   "answer_text": "لا. سنحوّلك إلى جراحة أعصاب للتقييم. في ورم سحائي صغير دون أعراض الأكثر شيوعًا متابعة نشطة وإعادة رنين بعد ستة أشهر.",
+   "end": 230.06
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 231.56,
+   "orig_lang": "ar",
+   "orig_text": "حقنت مادة تباين في ذراعي. هل هي خطيرة على الكلى؟",
+   "answer_start": 242.26,
+   "answer_lang": "sv",
+   "answer_text": "Jag fick kontrastmedel i armen. Var det farligt för njurarna?",
+   "end": 248.6
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 250.1,
+   "orig_lang": "sv",
+   "orig_text": "Gadoliniumkontrast är säkert för de flesta; vi kontrollerade njurfunktionen före, eGFR var sjuttioåtta. Drick extra vatten i dag.",
+   "answer_start": 270.66,
+   "answer_lang": "ar",
+   "answer_text": "مادة تباين الغادولينيوم آمنة لمعظم الناس؛ فحصنا وظائف الكلى قبلها ومعدل الترشيح ثمانية وسبعون. اشرب ماء كثيرًا اليوم.",
+   "end": 282.63
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 284.13,
+   "orig_lang": "ar",
+   "orig_text": "ركبت منظم ضربات قلب في ألفين وتسعة عشر. هل الرنين جائز؟",
+   "answer_start": 296.66,
+   "answer_lang": "sv",
+   "answer_text": "Jag har en pacemaker sedan 2019. Var det okej att göra magnetröntgen?",
+   "end": 304.2
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 305.7,
+   "orig_lang": "sv",
+   "orig_text": "Din pacemaker är MR-villkorlig och undersökningen gjordes med kardiologens godkännande och övervakning. Det gick bra.",
+   "answer_start": 324.1,
+   "answer_lang": "ar",
+   "answer_text": "منظمك متوافق بشروط مع الرنين وأجري الفحص بموافقة طبيب قلب وتحت مراقبة. سار كل شيء جيدًا.",
+   "end": 334.78
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 336.28,
+   "orig_lang": "ar",
+   "orig_text": "هل أستطيع القيادة والعمل كالمعتاد؟",
+   "answer_start": 342.8,
+   "answer_lang": "sv",
+   "answer_text": "Får jag köra bil och arbeta som vanligt?",
+   "end": 346.89
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 348.39,
+   "orig_lang": "sv",
+   "orig_text": "Du har inte haft kramper, så inget körförbud just nu. Sök akut vid plötslig svaghet, talsvårigheter eller krampanfall.",
+   "answer_start": 367.97,
+   "answer_lang": "ar",
+   "answer_text": "لم تحدث نوبات صرع فلا منع قيادة حاليًا. عند ضعف مفاجئ أو صعوبة كلام أو تشنج راجع الطوارئ.",
+   "end": 378.12
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 379.62,
+   "orig_lang": "ar",
+   "orig_text": "كيف نعرف هل ينمو؟",
+   "answer_start": 385.21,
+   "answer_lang": "sv",
+   "answer_text": "Hur vet vi om den växer?",
+   "end": 388.31
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 389.81,
+   "orig_lang": "sv",
+   "orig_text": "Vi jämför storleken millimeter för millimeter vid nästa undersökning. Växer den snabbt eller ger symtom diskuterar vi operation eller strålbehandling.",
+   "answer_start": 411.82,
+   "answer_lang": "ar",
+   "answer_text": "في الفحص التالي نقارن الحجم مليمترًا بمليمتر. إذا نما بسرعة أو ظهرت أعراض نناقش عملية أو علاجًا إشعاعيًا.",
+   "end": 422.5
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 424.0,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا لشرحكم بهدوء. ستة أشهر تبدو طويلة لكن أفهم الخطة.",
+   "answer_start": 436.06,
+   "answer_lang": "sv",
+   "answer_text": "Tack för att ni förklarade lugnt. Sex månader känns långt, men jag förstår planen.",
+   "end": 443.93
+  }
+ ],
+ "duration": 446.24
+}

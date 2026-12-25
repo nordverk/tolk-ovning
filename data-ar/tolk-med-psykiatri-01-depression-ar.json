@@ -1,0 +1,321 @@
+{
+ "title": "精神科：重度抑郁 (Psykiatri – svår depression)",
+ "lang": "ar",
+ "stem": "tolk-med-psykiatri-01-depression",
+ "priority": 88,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du sökte för nedstämdhet sedan tre månader. Beskriv sömn, aptit och ork i vardagen.",
+   "ar": "جئت بسبب مزاج منخفض منذ ثلاثة أشهر. صف النوم والشهية وطاقة اليوم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vaknar klockan fyra varje morgon, har gått ner sex kilo och orkar inte duscha eller svara på meddelanden.",
+   "ar": "أستيقظ كل يوم في الرابعة فجرًا وفقدت ستة كيلوغرامات ولا طاقة للاستحمام أو الرد على الرسائل."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "På skattningsskalan PHQ-9 fick du tjugotvå poäng, vilket motsvarar svår depression. Har du tappat intresset för saker du brukade tycka om?",
+   "ar": "مقياس صحة المريض تسع أسئلة نتيجتك اثنتان وعشرون نقطة تعادل اكتئابًا شديدًا. هل فقدت الاهتمام بأشياء كنت تحبها؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, jag spelade fotboll och träffade vänner varje vecka. Nu känns allt meningslöst och jag gråter nästan dagligen.",
+   "ar": "نعم كنت ألعب كرة قدم وأقابل أصدقاء أسبوعيًا. الآن كل شيء بلا معنى وأبكي كل يوم تقريبًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag måste fråga direkt: har du tankar på att skada dig själv eller att inte vilja leva?",
+   "ar": "يجب أن أسأل مباشرة: هل لديك أفكار إيذاء نفسك أو عدم الرغبة في العيش؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ibland tänker jag att familjen skulle ha det bättre utan mig, men jag har ingen plan och skulle aldrig göra det mot mina barn.",
+   "ar": "أحيانًا أظن أن عائلتي أفضل دوني لكن ليس لدي خطة ولن أفعل ذلك بأطفالي أبدًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tack för att du berättar. Vi gör en krisplan tillsammans: varningstecken, personer att ringa och att söka akut vid impulsiva tankar, via 112 eller psykiatriska akutmottagningen.",
+   "ar": "شكرًا لإخباري. سنضع معًا خطة أزمة: علامات تحذير وأشخاص تواصل وطلب مساعدة عند أفكار اندفاعية عبر رقم واحد واحد اثنين أو طوارئ الطب النفسي."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag läggas in på sjukhus, eller kan jag behandlas hemma?",
+   "ar": "هل أحتاج مستشفى أم يمكن العلاج في المنزل؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Eftersom du inte har plan eller avsikt och har stöd hemma kan vi börja öppenvård med tät uppföljning om en vecka, först per telefon om tre dagar.",
+   "ar": "لأنه لا خطة ولا نية لديك ودعم في المنزل يمكننا علاج عيادة خارجية مع متابعة قريبة بعد أسبوع واتصال هاتفي بعد ثلاثة أيام أولًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilken medicin rekommenderar du, och hur snabbt verkar den?",
+   "ar": "ما الدواء الذي تنصح به وكم بسرعة يعمل؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Sertralin femtio milligram på morgonen är ett förstahandsval. Effekt ses efter två till fyra veckor, full effekt efter sex till åtta veckor.",
+   "ar": "سيرترالين خمسون مليغرامًا صباحًا الخيار الأول. تأثير بعد أسبوعين إلى أربعة أسابيع وكامل بعد ستة إلى ثمانية أسابيع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har hört att antidepressiva kan öka ångest och självmordstankar i början. Stämmer det?",
+   "ar": "سمعت أن مضادات الاكتئاب في البداية تزيد القلق وأفكار الانتحار. هل هذا صحيح؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Första veckan kan oro och illamående öka tillfälligt. Därför följer vi upp tätt och du ska höra av dig direkt om tankarna blir starkare eller du får en plan.",
+   "ar": "في الأسبوع الأول قد يزداد القلق والغثيان مؤقتًا. لذلك نتابع عن قرب وإذا اشتدت الأفكار أو ظهرت خطة تواصل معنا فورًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Räcker medicin, eller behöver jag samtalsterapi också?",
+   "ar": "هل الدواء وحده يكفي أم أحتاج علاجًا نفسيًا أيضًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kombinationen är bäst vid svår depression. Jag remitterar till KBT med fokus på beteendeaktivering, och vi diskuterar sjukskrivning på femtio procent i fyra veckor.",
+   "ar": "في الاكتئاب الشديد العلاج المشترك أفضل. سأحوّلك إلى علاج معرفي سلوكي يركز على التنشيط السلوكي ونناقش إجازة مرضية خمسين بالمائة أربعة أسابيع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag dricker tre öl varje kväll för att kunna somna. Är det ett problem?",
+   "ar": "أشرب ثلاث زجاجات بيرة كل مساء للنوم. هل هذه مشكلة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Alkohol försämrar sömn och depression och samverkar med medicinen. Vi sätter mål att trappa ner till noll under de första fyra veckorna och erbjuder stöd om det är svårt.",
+   "ar": "الكحول يزيد النوم والاكتئاب سوءًا ويتفاعل مع الدواء. هدفنا تقليله إلى صفر في الأسابيع الأربعة الأولى ودعم عند الصعوبة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då börjar jag med sertralin i morgon, ringer min syster i kväll och kommer tillbaka om en vecka.",
+   "ar": "سأبدأ السيرترالين غدًا وأتصل بأختي الليلة وأعود بعد أسبوع إذن."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du sökte för nedstämdhet sedan tre månader. Beskriv sömn, aptit och ork i vardagen.",
+   "answer_start": 16.05,
+   "answer_lang": "ar",
+   "answer_text": "جئت بسبب مزاج منخفض منذ ثلاثة أشهر. صف النوم والشهية وطاقة اليوم.",
+   "end": 23.85
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 25.35,
+   "orig_lang": "ar",
+   "orig_text": "أستيقظ كل يوم في الرابعة فجرًا وفقدت ستة كيلوغرامات ولا طاقة للاستحمام أو الرد على الرسائل.",
+   "answer_start": 38.58,
+   "answer_lang": "sv",
+   "answer_text": "Jag vaknar klockan fyra varje morgon, har gått ner sex kilo och orkar inte duscha eller svara på meddelanden.",
+   "end": 46.17
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 47.67,
+   "orig_lang": "sv",
+   "orig_text": "På skattningsskalan PHQ-9 fick du tjugotvå poäng, vilket motsvarar svår depression. Har du tappat intresset för saker du brukade tycka om?",
+   "answer_start": 69.07,
+   "answer_lang": "ar",
+   "answer_text": "مقياس صحة المريض تسع أسئلة نتيجتك اثنتان وعشرون نقطة تعادل اكتئابًا شديدًا. هل فقدت الاهتمام بأشياء كنت تحبها؟",
+   "end": 80.47
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 81.97,
+   "orig_lang": "ar",
+   "orig_text": "نعم كنت ألعب كرة قدم وأقابل أصدقاء أسبوعيًا. الآن كل شيء بلا معنى وأبكي كل يوم تقريبًا.",
+   "answer_start": 96.84,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag spelade fotboll och träffade vänner varje vecka. Nu känns allt meningslöst och jag gråter nästan dagligen.",
+   "end": 106.32
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 107.82,
+   "orig_lang": "sv",
+   "orig_text": "Jag måste fråga direkt: har du tankar på att skada dig själv eller att inte vilja leva?",
+   "answer_start": 119.35,
+   "answer_lang": "ar",
+   "answer_text": "يجب أن أسأل مباشرة: هل لديك أفكار إيذاء نفسك أو عدم الرغبة في العيش؟",
+   "end": 126.07
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 127.57,
+   "orig_lang": "ar",
+   "orig_text": "أحيانًا أظن أن عائلتي أفضل دوني لكن ليس لدي خطة ولن أفعل ذلك بأطفالي أبدًا.",
+   "answer_start": 139.81,
+   "answer_lang": "sv",
+   "answer_text": "Ibland tänker jag att familjen skulle ha det bättre utan mig, men jag har ingen plan och skulle aldrig göra det mot mina barn.",
+   "end": 147.38
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 148.88,
+   "orig_lang": "sv",
+   "orig_text": "Tack för att du berättar. Vi gör en krisplan tillsammans: varningstecken, personer att ringa och att söka akut vid impulsiva tankar, via 112 eller psykiatriska akutmottagningen.",
+   "answer_start": 174.92,
+   "answer_lang": "ar",
+   "answer_text": "شكرًا لإخباري. سنضع معًا خطة أزمة: علامات تحذير وأشخاص تواصل وطلب مساعدة عند أفكار اندفاعية عبر رقم واحد واحد اثنين أو طوارئ الطب النفسي.",
+   "end": 189.18
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 190.68,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج مستشفى أم يمكن العلاج في المنزل؟",
+   "answer_start": 198.06,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag läggas in på sjukhus, eller kan jag behandlas hemma?",
+   "end": 203.25
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 204.75,
+   "orig_lang": "sv",
+   "orig_text": "Eftersom du inte har plan eller avsikt och har stöd hemma kan vi börja öppenvård med tät uppföljning om en vecka, först per telefon om tre dagar.",
+   "answer_start": 222.73,
+   "answer_lang": "ar",
+   "answer_text": "لأنه لا خطة ولا نية لديك ودعم في المنزل يمكننا علاج عيادة خارجية مع متابعة قريبة بعد أسبوع واتصال هاتفي بعد ثلاثة أيام أولًا.",
+   "end": 235.38
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 236.88,
+   "orig_lang": "ar",
+   "orig_text": "ما الدواء الذي تنصح به وكم بسرعة يعمل؟",
+   "answer_start": 243.93,
+   "answer_lang": "sv",
+   "answer_text": "Vilken medicin rekommenderar du, och hur snabbt verkar den?",
+   "end": 249.24
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 250.74,
+   "orig_lang": "sv",
+   "orig_text": "Sertralin femtio milligram på morgonen är ett förstahandsval. Effekt ses efter två till fyra veckor, full effekt efter sex till åtta veckor.",
+   "answer_start": 271.48,
+   "answer_lang": "ar",
+   "answer_text": "سيرترالين خمسون مليغرامًا صباحًا الخيار الأول. تأثير بعد أسبوعين إلى أربعة أسابيع وكامل بعد ستة إلى ثمانية أسابيع.",
+   "end": 283.0
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 284.5,
+   "orig_lang": "ar",
+   "orig_text": "سمعت أن مضادات الاكتئاب في البداية تزيد القلق وأفكار الانتحار. هل هذا صحيح؟",
+   "answer_start": 298.15,
+   "answer_lang": "sv",
+   "answer_text": "Jag har hört att antidepressiva kan öka ångest och självmordstankar i början. Stämmer det?",
+   "end": 306.12
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 307.62,
+   "orig_lang": "sv",
+   "orig_text": "Första veckan kan oro och illamående öka tillfälligt. Därför följer vi upp tätt och du ska höra av dig direkt om tankarna blir starkare eller du får en plan.",
+   "answer_start": 329.3,
+   "answer_lang": "ar",
+   "answer_text": "في الأسبوع الأول قد يزداد القلق والغثيان مؤقتًا. لذلك نتابع عن قرب وإذا اشتدت الأفكار أو ظهرت خطة تواصل معنا فورًا.",
+   "end": 340.73
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 342.23,
+   "orig_lang": "ar",
+   "orig_text": "هل الدواء وحده يكفي أم أحتاج علاجًا نفسيًا أيضًا؟",
+   "answer_start": 350.26,
+   "answer_lang": "sv",
+   "answer_text": "Räcker medicin, eller behöver jag samtalsterapi också?",
+   "end": 355.44
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 356.94,
+   "orig_lang": "sv",
+   "orig_text": "Kombinationen är bäst vid svår depression. Jag remitterar till KBT med fokus på beteendeaktivering, och vi diskuterar sjukskrivning på femtio procent i fyra veckor.",
+   "answer_start": 381.02,
+   "answer_lang": "ar",
+   "answer_text": "في الاكتئاب الشديد العلاج المشترك أفضل. سأحوّلك إلى علاج معرفي سلوكي يركز على التنشيط السلوكي ونناقش إجازة مرضية خمسين بالمائة أربعة أسابيع.",
+   "end": 394.99
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 396.49,
+   "orig_lang": "ar",
+   "orig_text": "أشرب ثلاث زجاجات بيرة كل مساء للنوم. هل هذه مشكلة؟",
+   "answer_start": 407.89,
+   "answer_lang": "sv",
+   "answer_text": "Jag dricker tre öl varje kväll för att kunna somna. Är det ett problem?",
+   "end": 414.33
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 415.83,
+   "orig_lang": "sv",
+   "orig_text": "Alkohol försämrar sömn och depression och samverkar med medicinen. Vi sätter mål att trappa ner till noll under de första fyra veckorna och erbjuder stöd om det är svårt.",
+   "answer_start": 438.44,
+   "answer_lang": "ar",
+   "answer_text": "الكحول يزيد النوم والاكتئاب سوءًا ويتفاعل مع الدواء. هدفنا تقليله إلى صفر في الأسابيع الأربعة الأولى ودعم عند الصعوبة.",
+   "end": 449.72
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 451.22,
+   "orig_lang": "ar",
+   "orig_text": "سأبدأ السيرترالين غدًا وأتصل بأختي الليلة وأعود بعد أسبوع إذن.",
+   "answer_start": 461.36,
+   "answer_lang": "sv",
+   "answer_text": "Då börjar jag med sertralin i morgon, ringer min syster i kväll och kommer tillbaka om en vecka.",
+   "end": 468.02
+  }
+ ],
+ "duration": 470.33
+}

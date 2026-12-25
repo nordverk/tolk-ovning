@@ -1,0 +1,223 @@
+{
+ "title": "医疗通用04 疼痛评估 (Smärtbedömning)",
+ "lang": "ar",
+ "stem": "tolk-med-uni-04-smartbedomning",
+ "domain": "universal",
+ "group": "universal",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Var sitter smärtan exakt? Peka gärna med ett finger på det ställe där det gör mest ont.",
+   "ar": "أين الألم بالضبط؟ استخدم إصبعًا واحدًا للإشارة إلى المكان الذي يؤلمك أكثر."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Här, mitt i magen ovanför naveln. Ibland strålar det ut mot ryggen.",
+   "ar": "هنا، في منتصف البطن فوق السرة. في بعض الأحيان يشع إلى الخلف."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hur stark är smärtan på en skala från noll till tio, där tio är värsta tänkbara smärta?",
+   "ar": "على مقياس من صفر إلى عشرة، ما مدى شدة الألم؟ العشرة هي الألم الأكثر لا يمكن تصوره."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Just nu är det sex, men i natt var det åtta och jag kunde knappt sova.",
+   "ar": "إنها السادسة الآن، لكن الليلة الماضية كانت الثامنة ولم أستطع النوم إلا بالكاد."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hur känns smärtan: är den skarp, brännande, molande eller kommer den i vågor?",
+   "ar": "كيف يبدو الألم: حاد، حارق، باهت، أو يأتي على شكل موجات؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Den är molande hela tiden, men ibland hugger det till skarpt när jag rör mig.",
+   "ar": "لقد كان دائمًا ألمًا خفيفًا، لكن في بعض الأحيان كنت أشعر بألم مفاجئ وحاد عندما أتحرك."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "När började det, och har smärtan blivit bättre, sämre eller varit likadan sedan dess?",
+   "ar": "متى بدأت؟ هل تحسن الألم أم أصبح أسوأ أم بقي على حاله منذ ذلك الحين؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det började i måndags efter middagen och har blivit långsamt värre varje dag.",
+   "ar": "بدأ بعد العشاء يوم الاثنين وتفاقم تدريجيا كل يوم."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blir det bättre eller sämre av mat, vila, rörelse eller när du går på toaletten?",
+   "ar": "هل الأكل أو الراحة أو الحركة أو الذهاب إلى الحمام يجعل الأمر أفضل أم أسوأ؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det blir värre efter mat, särskilt fet mat. Värme på magen hjälper lite grann.",
+   "ar": "ويزداد الأمر سوءًا بعد تناول الوجبات، وخاصة الأطعمة الدهنية. الضغط الدافئ على البطن يساعد قليلاً."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du tagit något mot smärtan hemma, och hjälpte det i så fall?",
+   "ar": "هل تناولت أي مسكنات للألم في المنزل؟ إذا أكلتها فهل ساعدت؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tog paracetamol i går kväll. Det hjälpte en timme, sedan kom smärtan tillbaka.",
+   "ar": "لقد تناولت عقار الاسيتامينوفين الليلة الماضية. لقد ساعد لمدة ساعة ثم عاد الألم."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Var sitter smärtan exakt? Peka gärna med ett finger på det ställe där det gör mest ont.",
+   "answer_start": 14.23,
+   "answer_lang": "ar",
+   "answer_text": "أين الألم بالضبط؟ استخدم إصبعًا واحدًا للإشارة إلى المكان الذي يؤلمك أكثر.",
+   "end": 21.93
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 23.43,
+   "orig_lang": "ar",
+   "orig_text": "هنا، في منتصف البطن فوق السرة. في بعض الأحيان يشع إلى الخلف.",
+   "answer_start": 36.47,
+   "answer_lang": "sv",
+   "answer_text": "Här, mitt i magen ovanför naveln. Ibland strålar det ut mot ryggen.",
+   "end": 44.06
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 45.56,
+   "orig_lang": "sv",
+   "orig_text": "Hur stark är smärtan på en skala från noll till tio, där tio är värsta tänkbara smärta?",
+   "answer_start": 58.3,
+   "answer_lang": "ar",
+   "answer_text": "على مقياس من صفر إلى عشرة، ما مدى شدة الألم؟ العشرة هي الألم الأكثر لا يمكن تصوره.",
+   "end": 67.39
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 68.89,
+   "orig_lang": "ar",
+   "orig_text": "إنها السادسة الآن، لكن الليلة الماضية كانت الثامنة ولم أستطع النوم إلا بالكاد.",
+   "answer_start": 80.99,
+   "answer_lang": "sv",
+   "answer_text": "Just nu är det sex, men i natt var det åtta och jag kunde knappt sova.",
+   "end": 86.38
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 87.88,
+   "orig_lang": "sv",
+   "orig_text": "Hur känns smärtan: är den skarp, brännande, molande eller kommer den i vågor?",
+   "answer_start": 100.58,
+   "answer_lang": "ar",
+   "answer_text": "كيف يبدو الألم: حاد، حارق، باهت، أو يأتي على شكل موجات؟",
+   "end": 107.44
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 108.94,
+   "orig_lang": "ar",
+   "orig_text": "لقد كان دائمًا ألمًا خفيفًا، لكن في بعض الأحيان كنت أشعر بألم مفاجئ وحاد عندما أتحرك.",
+   "answer_start": 122.82,
+   "answer_lang": "sv",
+   "answer_text": "Den är molande hela tiden, men ibland hugger det till skarpt när jag rör mig.",
+   "end": 128.61
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 130.11,
+   "orig_lang": "sv",
+   "orig_text": "När började det, och har smärtan blivit bättre, sämre eller varit likadan sedan dess?",
+   "answer_start": 142.85,
+   "answer_lang": "ar",
+   "answer_text": "متى بدأت؟ هل تحسن الألم أم أصبح أسوأ أم بقي على حاله منذ ذلك الحين؟",
+   "end": 150.38
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 151.88,
+   "orig_lang": "ar",
+   "orig_text": "بدأ بعد العشاء يوم الاثنين وتفاقم تدريجيا كل يوم.",
+   "answer_start": 160.43,
+   "answer_lang": "sv",
+   "answer_text": "Det började i måndags efter middagen och har blivit långsamt värre varje dag.",
+   "end": 166.21
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 167.71,
+   "orig_lang": "sv",
+   "orig_text": "Blir det bättre eller sämre av mat, vila, rörelse eller när du går på toaletten?",
+   "answer_start": 180.61,
+   "answer_lang": "ar",
+   "answer_text": "هل الأكل أو الراحة أو الحركة أو الذهاب إلى الحمام يجعل الأمر أفضل أم أسوأ؟",
+   "end": 187.4
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 188.9,
+   "orig_lang": "ar",
+   "orig_text": "ويزداد الأمر سوءًا بعد تناول الوجبات، وخاصة الأطعمة الدهنية. الضغط الدافئ على البطن يساعد قليلاً.",
+   "answer_start": 205.87,
+   "answer_lang": "sv",
+   "answer_text": "Det blir värre efter mat, särskilt fet mat. Värme på magen hjälper lite grann.",
+   "end": 213.72
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 215.22,
+   "orig_lang": "sv",
+   "orig_text": "Har du tagit något mot smärtan hemma, och hjälpte det i så fall?",
+   "answer_start": 224.55,
+   "answer_lang": "ar",
+   "answer_text": "هل تناولت أي مسكنات للألم في المنزل؟ إذا أكلتها فهل ساعدت؟",
+   "end": 231.37
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 232.87,
+   "orig_lang": "ar",
+   "orig_text": "لقد تناولت عقار الاسيتامينوفين الليلة الماضية. لقد ساعد لمدة ساعة ثم عاد الألم.",
+   "answer_start": 246.89,
+   "answer_lang": "sv",
+   "answer_text": "Jag tog paracetamol i går kväll. Det hjälpte en timme, sedan kom smärtan tillbaka.",
+   "end": 254.93
+  }
+ ],
+ "duration": 257.0
+}

@@ -1,0 +1,321 @@
+{
+ "title": "神经专科：痴呆评估 (Minnesmottagning – demensutredning)",
+ "lang": "ar",
+ "stem": "tolk-med-neurologi-03-demensutredning",
+ "priority": 60,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Välkommen till minnesmottagningen. Du och din dotter beskriver minnesproblem; kan ni ge konkreta exempel?",
+   "ar": "أهلًا بك في عيادة الذاكرة. تقول أنت وابنتك إن لديك مشاكل ذاكرة؛ هل تعطي أمثلة محددة؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag glömmer namn och var jag lagt nycklarna. Ibland upprepar jag samma fråga tre gånger på en timme.",
+   "ar": "أنسى الأسماء وأين وضعت المفاتيح. أحيانًا أكرر السؤال نفسه ثلاث مرات في ساعة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Dottern berättar att du gått vilse en gång på väg hem och haft svårt att betala räkningar. När började det?",
+   "ar": "تقول ابنتك إنك ضللت طريق العودة إلى المنزل مرة وتجد صعوبة في دفع الفواتير. متى بدأ؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Smygande under två år. Jag klarar matlagning, men nya recept och bankärenden på datorn går inte längre.",
+   "ar": "تقدم بهدوء خلال سنتين. أستطيع الطبخ، لكن وصفات جديدة ومعاملات بنكية بالحاسوب لم تعد تنجح."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kognitiva testet MoCA gav 19 av 30, med svagheter i närminne och visuospatial förmåga. Klocktestet var också avvikande.",
+   "ar": "اختبار الإدراك تسع عشرة نقطة من ثلاثين، والذاكرة القريبة والقدرة البصرية المكانية ضعيفتان. اختبار رسم الساعة غير طبيعي أيضًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Betyder det Alzheimers sjukdom? Min syster fick diagnosen vid sjuttiofem.",
+   "ar": "هل يعني مرض ألزهايمر؟ أختي شُخصت في الخامسة والسبعين."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det kan vara det, men vi måste utesluta depression, B12-brist, sköldkörtelsjukdom och läkemedelsbiverkningar först.",
+   "ar": "قد يكون، لكن أولًا نستبعد الاكتئاب ونقص فيتامين باء اثني عشر ومرض الغدة الدرقية وآثار الأدوية الجانبية."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka undersökningar görs nu? Jag är rädd för ryggvätskeprov.",
+   "ar": "ما الفحوصات الآن؟ أخاف البزل القطني."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blodprover, magnetkamera av hjärnan och neuropsykologisk utredning. Vid osäkerhet kan likvorprov mäta beta-amyloid och tau, eller amyloid-PET göras.",
+   "ar": "تحاليل دم ورنين مغناطيسي للدماغ وتقييم نفسي عصبي. عند عدم اليقين بزل قطني لقياس بيتا أميلويد وتاو، أو تصوير أميلويد مقطعي بالإصدار البوزيتروني."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det medicin som botar eller bromsar?",
+   "ar": "هل يوجد دواء يشفي أو يبطئ؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Donepezil 5 milligram till natten kan förbättra symtom hos vissa, höjs till 10 milligram efter fyra veckor. Det botar inte sjukdomen.",
+   "ar": "الدونيبيزيل خمسة مليغرامات كل مساء قد يحسن أعراض بعض الناس، وبعد أربعة أسابيع يرفع إلى عشرة مليغرامات. لا يشفي المرض."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka biverkningar har den? Min puls är redan låg, 52.",
+   "ar": "ما الآثار الجانبية؟ نبضي منخفض أصلًا، اثنان وخمسون."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Illamående, diarré, mardrömmar och långsam puls förekommer. Vi tar EKG före start och kontrollerar pulsen efter en månad.",
+   "ar": "قد يحدث غثيان وإسهال وكوابيس وبطء نبض. قبل البدء تخطيط قلب وبعد شهر فحص النبض."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag fortsätta köra bil och bo ensam?",
+   "ar": "هل أستطيع الاستمرار في القيادة والعيش وحدي؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Körförmågan måste utredas särskilt; tills vidare avråder vi bilkörning. Hemtjänst, dosett och spisvakt kan öka tryggheten hemma.",
+   "ar": "قدرة القيادة تحتاج تقييمًا خاصًا؛ حاليًا ننصح بعدم القيادة. خدمة منزلية وعلبة أدوية وإنذار موقد تزيد أمان المنزل."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När får vi slutgiltigt besked och vårdplan?",
+   "ar": "متى أحصل على التشخيص النهائي وخطة الرعاية؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid återbesök om sex veckor sammanfattar vi utredningen, sätter diagnos om kriterierna uppfylls och planerar uppföljning var sjätte månad.",
+   "ar": "مراجعة بعد ستة أسابيع لتلخيص التقييم، وإذا انطبقت المعايير نشخص ونخطط متابعة كل ستة أشهر."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Det känns skönt att få en förklaring, även om jag är orolig.",
+   "ar": "شكرًا. الحصول على تفسير مطمئن رغم قلقي الشديد."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till minnesmottagningen. Du och din dotter beskriver minnesproblem; kan ni ge konkreta exempel?",
+   "answer_start": 16.71,
+   "answer_lang": "ar",
+   "answer_text": "أهلًا بك في عيادة الذاكرة. تقول أنت وابنتك إن لديك مشاكل ذاكرة؛ هل تعطي أمثلة محددة؟",
+   "end": 26.16
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 27.66,
+   "orig_lang": "ar",
+   "orig_text": "أنسى الأسماء وأين وضعت المفاتيح. أحيانًا أكرر السؤال نفسه ثلاث مرات في ساعة.",
+   "answer_start": 41.26,
+   "answer_lang": "sv",
+   "answer_text": "Jag glömmer namn och var jag lagt nycklarna. Ibland upprepar jag samma fråga tre gånger på en timme.",
+   "end": 49.35
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 50.85,
+   "orig_lang": "sv",
+   "orig_text": "Dottern berättar att du gått vilse en gång på väg hem och haft svårt att betala räkningar. När började det?",
+   "answer_start": 67.01,
+   "answer_lang": "ar",
+   "answer_text": "تقول ابنتك إنك ضللت طريق العودة إلى المنزل مرة وتجد صعوبة في دفع الفواتير. متى بدأ؟",
+   "end": 76.47
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 77.97,
+   "orig_lang": "ar",
+   "orig_text": "تقدم بهدوء خلال سنتين. أستطيع الطبخ، لكن وصفات جديدة ومعاملات بنكية بالحاسوب لم تعد تنجح.",
+   "answer_start": 94.66,
+   "answer_lang": "sv",
+   "answer_text": "Smygande under två år. Jag klarar matlagning, men nya recept och bankärenden på datorn går inte längre.",
+   "end": 104.31
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 105.81,
+   "orig_lang": "sv",
+   "orig_text": "Kognitiva testet MoCA gav 19 av 30, med svagheter i närminne och visuospatial förmåga. Klocktestet var också avvikande.",
+   "answer_start": 126.37,
+   "answer_lang": "ar",
+   "answer_text": "اختبار الإدراك تسع عشرة نقطة من ثلاثين، والذاكرة القريبة والقدرة البصرية المكانية ضعيفتان. اختبار رسم الساعة غير طبيعي أيضًا.",
+   "end": 139.14
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 140.64,
+   "orig_lang": "ar",
+   "orig_text": "هل يعني مرض ألزهايمر؟ أختي شُخصت في الخامسة والسبعين.",
+   "answer_start": 151.2,
+   "answer_lang": "sv",
+   "answer_text": "Betyder det Alzheimers sjukdom? Min syster fick diagnosen vid sjuttiofem.",
+   "end": 158.76
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 160.26,
+   "orig_lang": "sv",
+   "orig_text": "Det kan vara det, men vi måste utesluta depression, B12-brist, sköldkörtelsjukdom och läkemedelsbiverkningar först.",
+   "answer_start": 177.32,
+   "answer_lang": "ar",
+   "answer_text": "قد يكون، لكن أولًا نستبعد الاكتئاب ونقص فيتامين باء اثني عشر ومرض الغدة الدرقية وآثار الأدوية الجانبية.",
+   "end": 187.37
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 188.87,
+   "orig_lang": "ar",
+   "orig_text": "ما الفحوصات الآن؟ أخاف البزل القطني.",
+   "answer_start": 197.89,
+   "answer_lang": "sv",
+   "answer_text": "Vilka undersökningar görs nu? Jag är rädd för ryggvätskeprov.",
+   "end": 204.54
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 206.04,
+   "orig_lang": "sv",
+   "orig_text": "Blodprover, magnetkamera av hjärnan och neuropsykologisk utredning. Vid osäkerhet kan likvorprov mäta beta-amyloid och tau, eller amyloid-PET göras.",
+   "answer_start": 231.42,
+   "answer_lang": "ar",
+   "answer_text": "تحاليل دم ورنين مغناطيسي للدماغ وتقييم نفسي عصبي. عند عدم اليقين بزل قطني لقياس بيتا أميلويد وتاو، أو تصوير أميلويد مقطعي بالإصدار البوزيتروني.",
+   "end": 246.21
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 247.71,
+   "orig_lang": "ar",
+   "orig_text": "هل يوجد دواء يشفي أو يبطئ؟",
+   "answer_start": 254.04,
+   "answer_lang": "sv",
+   "answer_text": "Finns det medicin som botar eller bromsar?",
+   "end": 258.51
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 260.01,
+   "orig_lang": "sv",
+   "orig_text": "Donepezil 5 milligram till natten kan förbättra symtom hos vissa, höjs till 10 milligram efter fyra veckor. Det botar inte sjukdomen.",
+   "answer_start": 280.24,
+   "answer_lang": "ar",
+   "answer_text": "الدونيبيزيل خمسة مليغرامات كل مساء قد يحسن أعراض بعض الناس، وبعد أربعة أسابيع يرفع إلى عشرة مليغرامات. لا يشفي المرض.",
+   "end": 292.74
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 294.24,
+   "orig_lang": "ar",
+   "orig_text": "ما الآثار الجانبية؟ نبضي منخفض أصلًا، اثنان وخمسون.",
+   "answer_start": 306.06,
+   "answer_lang": "sv",
+   "answer_text": "Vilka biverkningar har den? Min puls är redan låg, 52.",
+   "end": 313.2
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 314.7,
+   "orig_lang": "sv",
+   "orig_text": "Illamående, diarré, mardrömmar och långsam puls förekommer. Vi tar EKG före start och kontrollerar pulsen efter en månad.",
+   "answer_start": 335.87,
+   "answer_lang": "ar",
+   "answer_text": "قد يحدث غثيان وإسهال وكوابيس وبطء نبض. قبل البدء تخطيط قلب وبعد شهر فحص النبض.",
+   "end": 344.68
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 346.18,
+   "orig_lang": "ar",
+   "orig_text": "هل أستطيع الاستمرار في القيادة والعيش وحدي؟",
+   "answer_start": 353.6,
+   "answer_lang": "sv",
+   "answer_text": "Får jag fortsätta köra bil och bo ensam?",
+   "end": 357.57
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 359.07,
+   "orig_lang": "sv",
+   "orig_text": "Körförmågan måste utredas särskilt; tills vidare avråder vi bilkörning. Hemtjänst, dosett och spisvakt kan öka tryggheten hemma.",
+   "answer_start": 380.01,
+   "answer_lang": "ar",
+   "answer_text": "قدرة القيادة تحتاج تقييمًا خاصًا؛ حاليًا ننصح بعدم القيادة. خدمة منزلية وعلبة أدوية وإنذار موقد تزيد أمان المنزل.",
+   "end": 392.23
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 393.73,
+   "orig_lang": "ar",
+   "orig_text": "متى أحصل على التشخيص النهائي وخطة الرعاية؟",
+   "answer_start": 400.83,
+   "answer_lang": "sv",
+   "answer_text": "När får vi slutgiltigt besked och vårdplan?",
+   "end": 405.13
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 406.63,
+   "orig_lang": "sv",
+   "orig_text": "Vid återbesök om sex veckor sammanfattar vi utredningen, sätter diagnos om kriterierna uppfylls och planerar uppföljning var sjätte månad.",
+   "answer_start": 424.66,
+   "answer_lang": "ar",
+   "answer_text": "مراجعة بعد ستة أسابيع لتلخيص التقييم، وإذا انطبقت المعايير نشخص ونخطط متابعة كل ستة أشهر.",
+   "end": 434.38
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 435.88,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. الحصول على تفسير مطمئن رغم قلقي الشديد.",
+   "answer_start": 445.92,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Det känns skönt att få en förklaring, även om jag är orolig.",
+   "end": 452.34
+  }
+ ],
+ "duration": 454.64
+}

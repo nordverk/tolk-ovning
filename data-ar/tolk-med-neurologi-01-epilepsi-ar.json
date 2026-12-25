@@ -1,0 +1,321 @@
+{
+ "title": "神经专科：癫痫 (Neurologmottagning – epilepsi)",
+ "lang": "ar",
+ "stem": "tolk-med-neurologi-01-epilepsi",
+ "priority": 58,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du remitteras efter två krampanfall med medvetslöshet. Beskriv det senaste anfallet så noggrant du kan.",
+   "ar": "أُحلت بعد نوبتي تشنج مع فقدان وعي. صف آخر نوبة بأكبر تفصيل ممكن."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min fru säger att jag föll, blev stel och skakade i armar och ben i ungefär två minuter. Efteråt var jag förvirrad i en halvtimme och hade bitit mig i tungan.",
+   "ar": "تقول زوجتي إنني سقطت وتيبس جسمي كله وارتجفت أطرافي حوالي دقيقتين. بعدها كنت مشوشًا نصف ساعة وعضضت لساني."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hade du förvarning, som konstig lukt, déjà vu eller ryckningar? Sov du dåligt eller drack alkohol kvällen före?",
+   "ar": "هل توجد هالة، مثل طعم غريب أو شعور بتكرار الموقف أو ارتعاش؟ هل نمت سيئًا أو شربت كحولًا الليلة السابقة؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ingen förvarning. Jag hade arbetat nattskift och sovit bara tre timmar. Första anfallet var för fyra månader sedan.",
+   "ar": "لا هالة. عملت مناوبة ليلية ونمت ثلاث ساعات فقط. النوبة الأولى كانت قبل أربعة أشهر."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "EEG visar epileptiform aktivitet över vänster tinninglob och magnetkamera en liten ärrbildning. Det talar för fokal epilepsi med sekundär generalisering.",
+   "ar": "يظهر تخطيط الدماغ نشاطًا صرعيًا في الفص الصدغي الأيسر وفي الرنين ندبة صغيرة. يشير إلى صرع بؤري يتحول إلى نوبات معممة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag medicin varje dag, eller kan jag vänta och se?",
+   "ar": "هل أحتاج دواءً كل يوم أم يمكن المراقبة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Efter två oprovocerade anfall är återfallsrisken över 60 procent. Vi börjar levetiracetam 500 milligram två gånger dagligen och trappar upp vid behov.",
+   "ar": "بعد نوبتين دون محفز خطر التكرار فوق ستين بالمائة. سنبدأ ليفيتيراسيتام خمسمائة مليغرام مرتين يوميًا ونزيد عند الحاجة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka biverkningar ska jag vara uppmärksam på? Jag blir lätt irriterad.",
+   "ar": "ما الآثار الجانبية التي أنتبه إليها؟ أنا سريع الانفعال."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Trötthet, yrsel och irritabilitet förekommer hos cirka tio procent. Kontakta oss vid humörförändring; sluta aldrig tvärt eftersom det kan utlösa anfall.",
+   "ar": "حوالي عشرة بالمائة يصابون بتعب ودوخة وانفعال. تواصل معنا عند تغير المزاج؛ ولا توقف الدواء فجأة أبدًا، فقد يثير نوبة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag köra bil? Jag är taxichaufför och familjen är beroende av min inkomst.",
+   "ar": "هل أستطيع القيادة؟ أنا سائق سيارة أجرة وعائلتي تعتمد على دخلي."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid epilepsi gäller körförbud minst tolv månader efter senaste anfall för vanlig bil, längre för yrkesmässig trafik. Vi måste anmäla till Transportstyrelsen.",
+   "ar": "بعد الصرع تُمنع رخصة القيادة العادية اثني عشر شهرًا على الأقل، والقيادة المهنية أطول. يجب أن نبلغ هيئة النقل."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det är ett hårt besked. Vad ska min fru göra om jag får ett anfall hemma?",
+   "ar": "هذا خبر صعب القبول. ماذا يجب أن تفعل زوجتي إذا حدثت نوبة في المنزل؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Skydda huvudet, lossa åtsittande kläder, lägg inget i munnen och ta tiden. Ring 112 om anfallet varar över fem minuter eller upprepas.",
+   "ar": "حماية الرأس وفك الملابس الضيقة وعدم وضع شيء في الفم وقياس الوقت. إذا استمرت النوبة أكثر من خمس دقائق أو تكررت اتصلي برقم واحد واحد اثنين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag undvika bad, höjder och alkohol helt?",
+   "ar": "هل أتجنب الاستحمام والمرتفعات والكحول تمامًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Duscha hellre än bada ensam, undvik arbete på höjd och begränsa alkohol starkt. Regelbunden sömn sju till åtta timmar minskar risken.",
+   "ar": "عندما تكون وحدك استحم بالدش لا في حوض، وتجنب العمل على ارتفاع، وحدد الكحول بشدة. نوم منتظم سبع إلى ثماني ساعات يقلل الخطر."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur följs behandlingen upp och när kan medicin sättas ut?",
+   "ar": "كيف المتابعة ومتى يمكن إيقاف الدواء؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Anfallsdagbok, blodprov och återbesök om tre månader. Utsättning övervägs tidigast efter två anfallsfria år och sker långsamt.",
+   "ar": "سجل مذكرة نوبات وتحاليل دم ومراجعة بعد ثلاثة أشهر. لا نفكر في إيقاف تدريجي إلا بعد سنتين على الأقل دون نوبات."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag förstår körförbudet, även om det är svårt. Jag börjar medicin i kväll.",
+   "ar": "أفهم منع القيادة رغم صعوبته. سأبدأ الدواء الليلة."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du remitteras efter två krampanfall med medvetslöshet. Beskriv det senaste anfallet så noggrant du kan.",
+   "answer_start": 17.04,
+   "answer_lang": "ar",
+   "answer_text": "أُحلت بعد نوبتي تشنج مع فقدان وعي. صف آخر نوبة بأكبر تفصيل ممكن.",
+   "end": 25.08
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 26.58,
+   "orig_lang": "ar",
+   "orig_text": "تقول زوجتي إنني سقطت وتيبس جسمي كله وارتجفت أطرافي حوالي دقيقتين. بعدها كنت مشوشًا نصف ساعة وعضضت لساني.",
+   "answer_start": 43.97,
+   "answer_lang": "sv",
+   "answer_text": "Min fru säger att jag föll, blev stel och skakade i armar och ben i ungefär två minuter. Efteråt var jag förvirrad i en halvtimme och hade bitit mig i tungan.",
+   "end": 56.05
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 57.55,
+   "orig_lang": "sv",
+   "orig_text": "Hade du förvarning, som konstig lukt, déjà vu eller ryckningar? Sov du dåligt eller drack alkohol kvällen före?",
+   "answer_start": 76.13,
+   "answer_lang": "ar",
+   "answer_text": "هل توجد هالة، مثل طعم غريب أو شعور بتكرار الموقف أو ارتعاش؟ هل نمت سيئًا أو شربت كحولًا الليلة السابقة؟",
+   "end": 87.17
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 88.67,
+   "orig_lang": "ar",
+   "orig_text": "لا هالة. عملت مناوبة ليلية ونمت ثلاث ساعات فقط. النوبة الأولى كانت قبل أربعة أشهر.",
+   "answer_start": 105.55,
+   "answer_lang": "sv",
+   "answer_text": "Ingen förvarning. Jag hade arbetat nattskift och sovit bara tre timmar. Första anfallet var för fyra månader sedan.",
+   "end": 116.5
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 118.0,
+   "orig_lang": "sv",
+   "orig_text": "EEG visar epileptiform aktivitet över vänster tinninglob och magnetkamera en liten ärrbildning. Det talar för fokal epilepsi med sekundär generalisering.",
+   "answer_start": 141.31,
+   "answer_lang": "ar",
+   "answer_text": "يظهر تخطيط الدماغ نشاطًا صرعيًا في الفص الصدغي الأيسر وفي الرنين ندبة صغيرة. يشير إلى صرع بؤري يتحول إلى نوبات معممة.",
+   "end": 153.17
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 154.67,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج دواءً كل يوم أم يمكن المراقبة؟",
+   "answer_start": 162.14,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag medicin varje dag, eller kan jag vänta och se?",
+   "end": 166.99
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 168.49,
+   "orig_lang": "sv",
+   "orig_text": "Efter två oprovocerade anfall är återfallsrisken över 60 procent. Vi börjar levetiracetam 500 milligram två gånger dagligen och trappar upp vid behov.",
+   "answer_start": 192.05,
+   "answer_lang": "ar",
+   "answer_text": "بعد نوبتين دون محفز خطر التكرار فوق ستين بالمائة. سنبدأ ليفيتيراسيتام خمسمائة مليغرام مرتين يوميًا ونزيد عند الحاجة.",
+   "end": 204.14
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 205.64,
+   "orig_lang": "ar",
+   "orig_text": "ما الآثار الجانبية التي أنتبه إليها؟ أنا سريع الانفعال.",
+   "answer_start": 216.9,
+   "answer_lang": "sv",
+   "answer_text": "Vilka biverkningar ska jag vara uppmärksam på? Jag blir lätt irriterad.",
+   "end": 223.89
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 225.39,
+   "orig_lang": "sv",
+   "orig_text": "Trötthet, yrsel och irritabilitet förekommer hos cirka tio procent. Kontakta oss vid humörförändring; sluta aldrig tvärt eftersom det kan utlösa anfall.",
+   "answer_start": 248.89,
+   "answer_lang": "ar",
+   "answer_text": "حوالي عشرة بالمائة يصابون بتعب ودوخة وانفعال. تواصل معنا عند تغير المزاج؛ ولا توقف الدواء فجأة أبدًا، فقد يثير نوبة.",
+   "end": 261.85
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 263.35,
+   "orig_lang": "ar",
+   "orig_text": "هل أستطيع القيادة؟ أنا سائق سيارة أجرة وعائلتي تعتمد على دخلي.",
+   "answer_start": 275.73,
+   "answer_lang": "sv",
+   "answer_text": "Får jag köra bil? Jag är taxichaufför och familjen är beroende av min inkomst.",
+   "end": 283.13
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 284.63,
+   "orig_lang": "sv",
+   "orig_text": "Vid epilepsi gäller körförbud minst tolv månader efter senaste anfall för vanlig bil, längre för yrkesmässig trafik. Vi måste anmäla till Transportstyrelsen.",
+   "answer_start": 307.96,
+   "answer_lang": "ar",
+   "answer_text": "بعد الصرع تُمنع رخصة القيادة العادية اثني عشر شهرًا على الأقل، والقيادة المهنية أطول. يجب أن نبلغ هيئة النقل.",
+   "end": 318.9
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 320.4,
+   "orig_lang": "ar",
+   "orig_text": "هذا خبر صعب القبول. ماذا يجب أن تفعل زوجتي إذا حدثت نوبة في المنزل؟",
+   "answer_start": 333.49,
+   "answer_lang": "sv",
+   "answer_text": "Det är ett hårt besked. Vad ska min fru göra om jag får ett anfall hemma?",
+   "end": 340.12
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 341.62,
+   "orig_lang": "sv",
+   "orig_text": "Skydda huvudet, lossa åtsittande kläder, lägg inget i munnen och ta tiden. Ring 112 om anfallet varar över fem minuter eller upprepas.",
+   "answer_start": 363.76,
+   "answer_lang": "ar",
+   "answer_text": "حماية الرأس وفك الملابس الضيقة وعدم وضع شيء في الفم وقياس الوقت. إذا استمرت النوبة أكثر من خمس دقائق أو تكررت اتصلي برقم واحد واحد اثنين.",
+   "end": 377.42
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 378.92,
+   "orig_lang": "ar",
+   "orig_text": "هل أتجنب الاستحمام والمرتفعات والكحول تمامًا؟",
+   "answer_start": 387.51,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag undvika bad, höjder och alkohol helt?",
+   "end": 392.56
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 394.06,
+   "orig_lang": "sv",
+   "orig_text": "Duscha hellre än bada ensam, undvik arbete på höjd och begränsa alkohol starkt. Regelbunden sömn sju till åtta timmar minskar risken.",
+   "answer_start": 415.37,
+   "answer_lang": "ar",
+   "answer_text": "عندما تكون وحدك استحم بالدش لا في حوض، وتجنب العمل على ارتفاع، وحدد الكحول بشدة. نوم منتظم سبع إلى ثماني ساعات يقلل الخطر.",
+   "end": 428.41
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 429.91,
+   "orig_lang": "ar",
+   "orig_text": "كيف المتابعة ومتى يمكن إيقاف الدواء؟",
+   "answer_start": 436.68,
+   "answer_lang": "sv",
+   "answer_text": "Hur följs behandlingen upp och när kan medicin sättas ut?",
+   "end": 441.73
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 443.23,
+   "orig_lang": "sv",
+   "orig_text": "Anfallsdagbok, blodprov och återbesök om tre månader. Utsättning övervägs tidigast efter två anfallsfria år och sker långsamt.",
+   "answer_start": 464.9,
+   "answer_lang": "ar",
+   "answer_text": "سجل مذكرة نوبات وتحاليل دم ومراجعة بعد ثلاثة أشهر. لا نفكر في إيقاف تدريجي إلا بعد سنتين على الأقل دون نوبات.",
+   "end": 477.02
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 478.52,
+   "orig_lang": "ar",
+   "orig_text": "أفهم منع القيادة رغم صعوبته. سأبدأ الدواء الليلة.",
+   "answer_start": 488.75,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår körförbudet, även om det är svårt. Jag börjar medicin i kväll.",
+   "end": 496.17
+  }
+ ],
+ "duration": 498.5
+}

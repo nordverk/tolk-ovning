@@ -1,0 +1,321 @@
+{
+ "title": "社区门诊：高血压复诊 (Vårdcentral – uppföljning av högt blodtryck)",
+ "lang": "ar",
+ "stem": "tolk-med-vardcentral-04-hogt-blodtryck",
+ "priority": 4,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, välkommen på blodtryckskontroll. Hur har det gått sedan vi sågs för tre månader sedan?",
+   "ar": "مرحبًا، أهلًا بك لمراجعة ضغط الدم. كيف كانت الأمور منذ لقائنا قبل ثلاثة أشهر؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har mätt hemma som du sa. På morgonen ligger det oftast runt 152 över 94, och ibland känner jag mig yr när jag reser mig snabbt.",
+   "ar": "قست الضغط في المنزل كما قلت. في الصباح يكون عادة حوالي مائة واثنين وخمسين على أربعة وتسعين، وأحيانًا أشعر بالدوخة إذا نهضت بسرعة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tar du medicinerna varje dag? Du har enalapril 10 milligram och amlodipin 5 milligram på morgonen.",
+   "ar": "هل تتناول الدواء كل يوم؟ تتناول في الصباح إنالابريل عشرة مليغرامات وأملوديبين خمسة مليغرامات."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ärligt talat glömmer jag ibland på helgerna. Och jag har fått en torr hosta som stör på natten, kan det bero på medicinen?",
+   "ar": "بصراحة، أنسى أحيانًا في عطلة نهاية الأسبوع. وظهر لدي سعال جاف يزعجني في الليل، هل يمكن أن يكون بسبب الدواء؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, torrhosta är en känd biverkning av enalapril. Jag mäter blodtrycket här också, och så tittar vi på blodproverna från förra veckan.",
+   "ar": "نعم، السعال الجاف أثر جانبي معروف للإنالابريل. سأقيس ضغطك هنا أيضًا وأنظر إلى نتائج تحاليل الأسبوع الماضي."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad visade proverna? Jag är lite orolig för njurarna eftersom min pappa hade njurproblem.",
+   "ar": "كيف كانت نتائج التحاليل؟ أنا قلق قليلًا على الكليتين لأن والدي مصاب بمرض في الكلى."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kreatinin och kalium är normala, och det finns inget äggviteämne i urinen, så njurarna mår bra. Blodtrycket här är 148 över 92, alltså fortfarande för högt. Målet är under 130 över 80.",
+   "ar": "الكرياتينين والبوتاسيوم طبيعيان ولا يوجد بروتين في البول، فالكليتان بخير. ضغطك المقاس هنا مائة وثمانية وأربعون على اثنين وتسعين، ما زال مرتفعًا. الهدف أقل من مائة وثلاثين على ثمانين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad gör vi åt det? Jag vill helst inte ha fler tabletter.",
+   "ar": "ما العمل إذن؟ لا أرغب كثيرًا في زيادة عدد الأقراص."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi byter enalapril mot losartan 50 milligram, som brukar ge mindre hosta, och höjer amlodipin till 10 milligram. Fortfarande bara två tabletter på morgonen.",
+   "ar": "سنستبدل الإنالابريل بلوسارتان خمسين مليغرامًا، وهو عادة أقل تسببًا في السعال، ونرفع الأملوديبين إلى عشرة مليغرامات. يبقى قرصان في الصباح."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det något jag kan göra själv? Jag äter ganska salt mat och dricker vin på helgen.",
+   "ar": "هل يمكنني فعل شيء بنفسي؟ آكل طعامًا مالحًا إلى حد ما وأشرب النبيذ في عطلة نهاية الأسبوع."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Minska på saltet, promenera raskt minst 30 minuter fem dagar i veckan och håll igen med alkoholen. Det kan sänka trycket med flera millimeter.",
+   "ar": "قلل الملح، وامشِ مشيًا سريعًا ثلاثين دقيقة خمسة أيام في الأسبوع على الأقل، وخفف الكحول. هذا قد يخفض الضغط عدة مليمترات زئبقية."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag fortsätta mäta hemma?",
+   "ar": "هل أستمر في قياس الضغط في المنزل؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, mät morgon och kväll i sju dagar före nästa besök, sitt ner och vila fem minuter först. Skriv upp värdena i blodtrycksdagboken.",
+   "ar": "نعم. قبل الموعد القادم قِس الضغط صباحًا ومساءً لسبعة أيام متتالية، بعد الجلوس والراحة خمس دقائق. دوّن القيم في دفتر ضغط الدم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag ta nya prover och komma tillbaka?",
+   "ar": "متى نعيد التحاليل ومتى أعود للمراجعة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nya njurprover om två veckor, eftersom vi ändrat medicinen, och återbesök hos mig om fyra veckor. Sköterskan bokar tiderna åt dig.",
+   "ar": "لأننا غيّرنا الدواء، سنعيد فحص وظائف الكلى بعد أسبوعين، وعد للمراجعة بعد أربعة أسابيع. ستساعدك الممرضة في حجز الموعد."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad ska jag vara uppmärksam på under tiden?",
+   "ar": "ما الذي يجب أن أنتبه إليه في هذه الفترة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om du får bröstsmärta, andnöd, plötslig svaghet eller talsvårigheter ska du ringa 112 direkt. Annars hör av dig om yrseln blir värre.",
+   "ar": "إذا ظهر ألم في الصدر أو ضيق تنفس أو ضعف مفاجئ أو صعوبة في الكلام، اتصل فورًا برقم واحد واحد اثنين. وتواصل معنا أيضًا إذا ازدادت الدوخة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, det känns bra att ha en plan. Jag ska försöka komma ihåg tabletterna även på helgen.",
+   "ar": "شكرًا، وجود خطة يجعلني مطمئنًا أكثر. وسأحاول تذكر الدواء في عطلة نهاية الأسبوع أيضًا."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, välkommen på blodtryckskontroll. Hur har det gått sedan vi sågs för tre månader sedan?",
+   "answer_start": 3.4,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا، أهلًا بك لمراجعة ضغط الدم. كيف كانت الأمور منذ لقائنا قبل ثلاثة أشهر؟",
+   "end": 12.21
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 13.71,
+   "orig_lang": "ar",
+   "orig_text": "قست الضغط في المنزل كما قلت. في الصباح يكون عادة حوالي مائة واثنين وخمسين على أربعة وتسعين، وأحيانًا أشعر بالدوخة إذا نهضت بسرعة.",
+   "answer_start": 34.43,
+   "answer_lang": "sv",
+   "answer_text": "Jag har mätt hemma som du sa. På morgonen ligger det oftast runt 152 över 94, och ibland känner jag mig yr när jag reser mig snabbt.",
+   "end": 45.07
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 46.57,
+   "orig_lang": "sv",
+   "orig_text": "Tar du medicinerna varje dag? Du har enalapril 10 milligram och amlodipin 5 milligram på morgonen.",
+   "answer_start": 64.12,
+   "answer_lang": "ar",
+   "answer_text": "هل تتناول الدواء كل يوم؟ تتناول في الصباح إنالابريل عشرة مليغرامات وأملوديبين خمسة مليغرامات.",
+   "end": 73.68
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 75.18,
+   "orig_lang": "ar",
+   "orig_text": "بصراحة، أنسى أحيانًا في عطلة نهاية الأسبوع. وظهر لدي سعال جاف يزعجني في الليل، هل يمكن أن يكون بسبب الدواء؟",
+   "answer_start": 93.41,
+   "answer_lang": "sv",
+   "answer_text": "Ärligt talat glömmer jag ibland på helgerna. Och jag har fått en torr hosta som stör på natten, kan det bero på medicinen?",
+   "end": 102.91
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 104.41,
+   "orig_lang": "sv",
+   "orig_text": "Ja, torrhosta är en känd biverkning av enalapril. Jag mäter blodtrycket här också, och så tittar vi på blodproverna från förra veckan.",
+   "answer_start": 125.14,
+   "answer_lang": "ar",
+   "answer_text": "نعم، السعال الجاف أثر جانبي معروف للإنالابريل. سأقيس ضغطك هنا أيضًا وأنظر إلى نتائج تحاليل الأسبوع الماضي.",
+   "end": 136.54
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 138.04,
+   "orig_lang": "ar",
+   "orig_text": "كيف كانت نتائج التحاليل؟ أنا قلق قليلًا على الكليتين لأن والدي مصاب بمرض في الكلى.",
+   "answer_start": 152.34,
+   "answer_lang": "sv",
+   "answer_text": "Vad visade proverna? Jag är lite orolig för njurarna eftersom min pappa hade njurproblem.",
+   "end": 160.11
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 161.61,
+   "orig_lang": "sv",
+   "orig_text": "Kreatinin och kalium är normala, och det finns inget äggviteämne i urinen, så njurarna mår bra. Blodtrycket här är 148 över 92, alltså fortfarande för högt. Målet är under 130 över 80.",
+   "answer_start": 194.28,
+   "answer_lang": "ar",
+   "answer_text": "الكرياتينين والبوتاسيوم طبيعيان ولا يوجد بروتين في البول، فالكليتان بخير. ضغطك المقاس هنا مائة وثمانية وأربعون على اثنين وتسعين، ما زال مرتفعًا. الهدف أقل من مائة وثلاثين على ثمانين.",
+   "end": 213.22
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 214.72,
+   "orig_lang": "ar",
+   "orig_text": "ما العمل إذن؟ لا أرغب كثيرًا في زيادة عدد الأقراص.",
+   "answer_start": 225.51,
+   "answer_lang": "sv",
+   "answer_text": "Vad gör vi åt det? Jag vill helst inte ha fler tabletter.",
+   "end": 231.28
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 232.78,
+   "orig_lang": "sv",
+   "orig_text": "Vi byter enalapril mot losartan 50 milligram, som brukar ge mindre hosta, och höjer amlodipin till 10 milligram. Fortfarande bara två tabletter på morgonen.",
+   "answer_start": 256.81,
+   "answer_lang": "ar",
+   "answer_text": "سنستبدل الإنالابريل بلوسارتان خمسين مليغرامًا، وهو عادة أقل تسببًا في السعال، ونرفع الأملوديبين إلى عشرة مليغرامات. يبقى قرصان في الصباح.",
+   "end": 270.51
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 272.01,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني فعل شيء بنفسي؟ آكل طعامًا مالحًا إلى حد ما وأشرب النبيذ في عطلة نهاية الأسبوع.",
+   "answer_start": 286.36,
+   "answer_lang": "sv",
+   "answer_text": "Finns det något jag kan göra själv? Jag äter ganska salt mat och dricker vin på helgen.",
+   "end": 293.69
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 295.19,
+   "orig_lang": "sv",
+   "orig_text": "Minska på saltet, promenera raskt minst 30 minuter fem dagar i veckan och håll igen med alkoholen. Det kan sänka trycket med flera millimeter.",
+   "answer_start": 316.25,
+   "answer_lang": "ar",
+   "answer_text": "قلل الملح، وامشِ مشيًا سريعًا ثلاثين دقيقة خمسة أيام في الأسبوع على الأقل، وخفف الكحول. هذا قد يخفض الضغط عدة مليمترات زئبقية.",
+   "end": 329.59
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 331.09,
+   "orig_lang": "ar",
+   "orig_text": "هل أستمر في قياس الضغط في المنزل؟",
+   "answer_start": 337.81,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag fortsätta mäta hemma?",
+   "end": 340.89
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 342.39,
+   "orig_lang": "sv",
+   "orig_text": "Ja, mät morgon och kväll i sju dagar före nästa besök, sitt ner och vila fem minuter först. Skriv upp värdena i blodtrycksdagboken.",
+   "answer_start": 363.27,
+   "answer_lang": "ar",
+   "answer_text": "نعم. قبل الموعد القادم قِس الضغط صباحًا ومساءً لسبعة أيام متتالية، بعد الجلوس والراحة خمس دقائق. دوّن القيم في دفتر ضغط الدم.",
+   "end": 377.02
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 378.52,
+   "orig_lang": "ar",
+   "orig_text": "متى نعيد التحاليل ومتى أعود للمراجعة؟",
+   "answer_start": 385.15,
+   "answer_lang": "sv",
+   "answer_text": "När ska jag ta nya prover och komma tillbaka?",
+   "end": 389.16
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 390.66,
+   "orig_lang": "sv",
+   "orig_text": "Nya njurprover om två veckor, eftersom vi ändrat medicinen, och återbesök hos mig om fyra veckor. Sköterskan bokar tiderna åt dig.",
+   "answer_start": 411.31,
+   "answer_lang": "ar",
+   "answer_text": "لأننا غيّرنا الدواء، سنعيد فحص وظائف الكلى بعد أسبوعين، وعد للمراجعة بعد أربعة أسابيع. ستساعدك الممرضة في حجز الموعد.",
+   "end": 424.13
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 425.63,
+   "orig_lang": "ar",
+   "orig_text": "ما الذي يجب أن أنتبه إليه في هذه الفترة؟",
+   "answer_start": 432.73,
+   "answer_lang": "sv",
+   "answer_text": "Vad ska jag vara uppmärksam på under tiden?",
+   "end": 436.58
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 438.08,
+   "orig_lang": "sv",
+   "orig_text": "Om du får bröstsmärta, andnöd, plötslig svaghet eller talsvårigheter ska du ringa 112 direkt. Annars hör av dig om yrseln blir värre.",
+   "answer_start": 460.08,
+   "answer_lang": "ar",
+   "answer_text": "إذا ظهر ألم في الصدر أو ضيق تنفس أو ضعف مفاجئ أو صعوبة في الكلام، اتصل فورًا برقم واحد واحد اثنين. وتواصل معنا أيضًا إذا ازدادت الدوخة.",
+   "end": 473.73
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 475.23,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا، وجود خطة يجعلني مطمئنًا أكثر. وسأحاول تذكر الدواء في عطلة نهاية الأسبوع أيضًا.",
+   "answer_start": 490.84,
+   "answer_lang": "sv",
+   "answer_text": "Tack, det känns bra att ha en plan. Jag ska försöka komma ihåg tabletterna även på helgen.",
+   "end": 498.61
+  }
+ ],
+ "duration": 508.44
+}

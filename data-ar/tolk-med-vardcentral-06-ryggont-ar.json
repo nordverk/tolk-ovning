@@ -1,0 +1,321 @@
+{
+ "title": "社区门诊：腰背痛与坐骨神经痛 (Vårdcentral – ryggont och ischias)",
+ "lang": "ar",
+ "stem": "tolk-med-vardcentral-06-ryggont",
+ "priority": 6,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, välkommen. Jag förstår att du har ont i ryggen. Berätta hur det började.",
+   "ar": "مرحبًا وأهلًا بك. فهمت أن لديك ألمًا في أسفل الظهر. أخبرني كيف بدأ."
+  },
+  {
+   "speaker": "patient",
+   "sv": "För tre veckor sedan lyfte jag en tung låda på jobbet. Sedan dess värker det i ländryggen och smärtan strålar ner i vänster ben, ända till foten.",
+   "ar": "قبل ثلاثة أسابيع رفعت صندوقًا ثقيلًا في العمل. منذ ذلك الحين يؤلمني أسفل ظهري وينتشر الألم إلى ساقي اليسرى حتى القدم."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du domningar eller svaghet i benet? Och en viktig fråga: fungerar blåsa och tarm som vanligt?",
+   "ar": "هل لديك تنميل أو ضعف في الساق؟ وسؤال مهم: هل التبول والتبرز طبيعيان؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Stortån känns lite domnad ibland, men jag kan gå normalt. Blåsa och tarm fungerar som vanligt, ingen feber heller.",
+   "ar": "إصبع قدمي الكبير يتنمل أحيانًا قليلًا، لكن المشي طبيعي. التبول والتبرز طبيعيان ولا توجد حمى."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du gått ner i vikt utan anledning, eller haft cancer eller någon allvarlig sjukdom tidigare?",
+   "ar": "هل فقدت وزنًا دون سبب واضح؟ هل أصبت بالسرطان أو مرض خطير آخر من قبل؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Nej, ingenting sådant. Smärtan är värst när jag sitter länge eller böjer mig framåt.",
+   "ar": "لا. الألم أسوأ عند الجلوس الطويل أو الانحناء."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag undersöker ryggen och benen nu. Lägg dig på britsen, så lyfter jag benet rakt upp. Säg till när det strålar.",
+   "ar": "سأفحص ظهرك وساقك الآن. استلقِ على سرير الفحص وسأرفع ساقك ممدودة. أخبرني عندما يظهر الألم المنتشر."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Aj, där strålar det ner i benet, ungefär när benet är halvvägs upp.",
+   "ar": "آه، هناك تمامًا، ينتشر إلى الأسفل عندما تُرفع الساق إلى المنتصف."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Benlyftstestet är positivt vid 40 grader, reflexerna är normala och kraften i stortån är god. Det här talar för ischias, troligen ett diskbråck som trycker på nervroten.",
+   "ar": "اختبار رفع الساق المستقيمة إيجابي عند أربعين درجة، والمنعكسات طبيعية وقوة إصبع القدم الكبير جيدة. هذا يشير إلى عرق النسا، ربما بسبب انزلاق غضروفي يضغط على جذر العصب."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag röntgas med magnetkamera? Jag vill veta exakt vad det är.",
+   "ar": "هل أحتاج إلى تصوير بالرنين المغناطيسي؟ أريد أن أعرف بالضبط ما المشكلة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Inte i nuläget. Magnetkamera görs om det finns varningstecken eller om besvären inte förbättras på sex till åtta veckor, eftersom resultatet sällan ändrar behandlingen i början.",
+   "ar": "ليس الآن. نجري الرنين إذا ظهرت علامات تحذيرية أو لم تتحسن خلال ستة إلى ثمانية أسابيع، لأن النتيجة المبكرة نادرًا ما تغيّر العلاج."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad kan jag göra åt smärtan? Jag jobbar på lager och lyfter mycket.",
+   "ar": "ماذا عن الألم؟ أعمل في مستودع وأرفع أشياء كثيرة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Håll dig i rörelse med korta promenader, undvik sängläge och tunga lyft. Jag remitterar dig till fysioterapeut för övningar och råd om lyftteknik.",
+   "ar": "حافظ على النشاط وامشِ مسافات قصيرة وتجنب البقاء في السرير ورفع الأثقال. سأحوّلك إلى أخصائي علاج طبيعي للتمارين وتعلم تقنية الرفع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka mediciner rekommenderar du?",
+   "ar": "ما الدواء الذي تنصح به؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Paracetamol regelbundet, och naproxen 250 milligram två gånger om dagen i högst tio dagar, alltid med mat för magens skull. Jag sjukskriver dig på halvtid i två veckor med lättare arbetsuppgifter.",
+   "ar": "تناول الباراسيتامول بانتظام وأضف النابروكسين مائتين وخمسين مليغرامًا مرتين يوميًا لعشرة أيام كحد أقصى، دائمًا مع الطعام لحماية المعدة. سأكتب إجازة مرضية بنصف الدوام لأسبوعين لعمل أخف."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När måste jag söka akut?",
+   "ar": "متى يجب أن أذهب إلى الطوارئ؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om du inte kan kissa, får domning i underlivet, eller om benet blir tydligt svagare, ska du söka akut samma dag. Det kan vara tecken på att nerverna kläms allvarligt.",
+   "ar": "إذا لم تستطع التبول، أو تنملت منطقة العجان، أو ازداد ضعف الساق بشكل واضح، اذهب إلى الطوارئ في اليوم نفسه. قد يكون ذلك علامة على ضغط شديد على الأعصاب."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, det känns tryggt att veta. Jag bokar tid hos fysioterapeuten direkt.",
+   "ar": "شكرًا، معرفة هذا تطمئنني كثيرًا. سأحجز موعدًا مع أخصائي العلاج الطبيعي فورًا."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, välkommen. Jag förstår att du har ont i ryggen. Berätta hur det började.",
+   "answer_start": 16.29,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا وأهلًا بك. فهمت أن لديك ألمًا في أسفل الظهر. أخبرني كيف بدأ.",
+   "end": 24.66
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 26.16,
+   "orig_lang": "ar",
+   "orig_text": "قبل ثلاثة أسابيع رفعت صندوقًا ثقيلًا في العمل. منذ ذلك الحين يؤلمني أسفل ظهري وينتشر الألم إلى ساقي اليسرى حتى القدم.",
+   "answer_start": 44.68,
+   "answer_lang": "sv",
+   "answer_text": "För tre veckor sedan lyfte jag en tung låda på jobbet. Sedan dess värker det i ländryggen och smärtan strålar ner i vänster ben, ända till foten.",
+   "end": 55.99
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 57.49,
+   "orig_lang": "sv",
+   "orig_text": "Har du domningar eller svaghet i benet? Och en viktig fråga: fungerar blåsa och tarm som vanligt?",
+   "answer_start": 73.93,
+   "answer_lang": "ar",
+   "answer_text": "هل لديك تنميل أو ضعف في الساق؟ وسؤال مهم: هل التبول والتبرز طبيعيان؟",
+   "end": 82.33
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 83.83,
+   "orig_lang": "ar",
+   "orig_text": "إصبع قدمي الكبير يتنمل أحيانًا قليلًا، لكن المشي طبيعي. التبول والتبرز طبيعيان ولا توجد حمى.",
+   "answer_start": 100.33,
+   "answer_lang": "sv",
+   "answer_text": "Stortån känns lite domnad ibland, men jag kan gå normalt. Blåsa och tarm fungerar som vanligt, ingen feber heller.",
+   "end": 110.5
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 112.0,
+   "orig_lang": "sv",
+   "orig_text": "Har du gått ner i vikt utan anledning, eller haft cancer eller någon allvarlig sjukdom tidigare?",
+   "answer_start": 124.87,
+   "answer_lang": "ar",
+   "answer_text": "هل فقدت وزنًا دون سبب واضح؟ هل أصبت بالسرطان أو مرض خطير آخر من قبل؟",
+   "end": 132.65
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 134.15,
+   "orig_lang": "ar",
+   "orig_text": "لا. الألم أسوأ عند الجلوس الطويل أو الانحناء.",
+   "answer_start": 144.19,
+   "answer_lang": "sv",
+   "answer_text": "Nej, ingenting sådant. Smärtan är värst när jag sitter länge eller böjer mig framåt.",
+   "end": 152.55
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 154.05,
+   "orig_lang": "sv",
+   "orig_text": "Jag undersöker ryggen och benen nu. Lägg dig på britsen, så lyfter jag benet rakt upp. Säg till när det strålar.",
+   "answer_start": 173.78,
+   "answer_lang": "ar",
+   "answer_text": "سأفحص ظهرك وساقك الآن. استلقِ على سرير الفحص وسأرفع ساقك ممدودة. أخبرني عندما يظهر الألم المنتشر.",
+   "end": 185.2
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 186.7,
+   "orig_lang": "ar",
+   "orig_text": "آه، هناك تمامًا، ينتشر إلى الأسفل عندما تُرفع الساق إلى المنتصف.",
+   "answer_start": 198.15,
+   "answer_lang": "sv",
+   "answer_text": "Aj, där strålar det ner i benet, ungefär när benet är halvvägs upp.",
+   "end": 204.15
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 205.65,
+   "orig_lang": "sv",
+   "orig_text": "Benlyftstestet är positivt vid 40 grader, reflexerna är normala och kraften i stortån är god. Det här talar för ischias, troligen ett diskbråck som trycker på nervroten.",
+   "answer_start": 231.04,
+   "answer_lang": "ar",
+   "answer_text": "اختبار رفع الساق المستقيمة إيجابي عند أربعين درجة، والمنعكسات طبيعية وقوة إصبع القدم الكبير جيدة. هذا يشير إلى عرق النسا، ربما بسبب انزلاق غضروفي يضغط على جذر العصب.",
+   "end": 248.03
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 249.53,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج إلى تصوير بالرنين المغناطيسي؟ أريد أن أعرف بالضبط ما المشكلة.",
+   "answer_start": 262.24,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag röntgas med magnetkamera? Jag vill veta exakt vad det är.",
+   "end": 268.92
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 270.42,
+   "orig_lang": "sv",
+   "orig_text": "Inte i nuläget. Magnetkamera görs om det finns varningstecken eller om besvären inte förbättras på sex till åtta veckor, eftersom resultatet sällan ändrar behandlingen i början.",
+   "answer_start": 294.95,
+   "answer_lang": "ar",
+   "answer_text": "ليس الآن. نجري الرنين إذا ظهرت علامات تحذيرية أو لم تتحسن خلال ستة إلى ثمانية أسابيع، لأن النتيجة المبكرة نادرًا ما تغيّر العلاج.",
+   "end": 308.24
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 309.74,
+   "orig_lang": "ar",
+   "orig_text": "ماذا عن الألم؟ أعمل في مستودع وأرفع أشياء كثيرة.",
+   "answer_start": 320.02,
+   "answer_lang": "sv",
+   "answer_text": "Vad kan jag göra åt smärtan? Jag jobbar på lager och lyfter mycket.",
+   "end": 326.5
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 328.0,
+   "orig_lang": "sv",
+   "orig_text": "Håll dig i rörelse med korta promenader, undvik sängläge och tunga lyft. Jag remitterar dig till fysioterapeut för övningar och råd om lyftteknik.",
+   "answer_start": 350.11,
+   "answer_lang": "ar",
+   "answer_text": "حافظ على النشاط وامشِ مسافات قصيرة وتجنب البقاء في السرير ورفع الأثقال. سأحوّلك إلى أخصائي علاج طبيعي للتمارين وتعلم تقنية الرفع.",
+   "end": 363.33
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 364.83,
+   "orig_lang": "ar",
+   "orig_text": "ما الدواء الذي تنصح به؟",
+   "answer_start": 370.8,
+   "answer_lang": "sv",
+   "answer_text": "Vilka mediciner rekommenderar du?",
+   "end": 374.52
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 376.02,
+   "orig_lang": "sv",
+   "orig_text": "Paracetamol regelbundet, och naproxen 250 milligram två gånger om dagen i högst tio dagar, alltid med mat för magens skull. Jag sjukskriver dig på halvtid i två veckor med lättare arbetsuppgifter.",
+   "answer_start": 403.89,
+   "answer_lang": "ar",
+   "answer_text": "تناول الباراسيتامول بانتظام وأضف النابروكسين مائتين وخمسين مليغرامًا مرتين يوميًا لعشرة أيام كحد أقصى، دائمًا مع الطعام لحماية المعدة. سأكتب إجازة مرضية بنصف الدوام لأسبوعين لعمل أخف.",
+   "end": 421.79
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 423.29,
+   "orig_lang": "ar",
+   "orig_text": "متى يجب أن أذهب إلى الطوارئ؟",
+   "answer_start": 429.43,
+   "answer_lang": "sv",
+   "answer_text": "När måste jag söka akut?",
+   "end": 432.41
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 433.91,
+   "orig_lang": "sv",
+   "orig_text": "Om du inte kan kissa, får domning i underlivet, eller om benet blir tydligt svagare, ska du söka akut samma dag. Det kan vara tecken på att nerverna kläms allvarligt.",
+   "answer_start": 456.99,
+   "answer_lang": "ar",
+   "answer_text": "إذا لم تستطع التبول، أو تنملت منطقة العجان، أو ازداد ضعف الساق بشكل واضح، اذهب إلى الطوارئ في اليوم نفسه. قد يكون ذلك علامة على ضغط شديد على الأعصاب.",
+   "end": 471.87
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 473.37,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا، معرفة هذا تطمئنني كثيرًا. سأحجز موعدًا مع أخصائي العلاج الطبيعي فورًا.",
+   "answer_start": 487.77,
+   "answer_lang": "sv",
+   "answer_text": "Tack, det känns tryggt att veta. Jag bokar tid hos fysioterapeuten direkt.",
+   "end": 495.28
+  }
+ ],
+ "duration": 497.61
+}

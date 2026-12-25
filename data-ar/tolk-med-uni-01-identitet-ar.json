@@ -1,0 +1,223 @@
+{
+ "title": "医疗通用01 身份核对与就诊原因 (Identitetskontroll och besöksorsak)",
+ "lang": "ar",
+ "stem": "tolk-med-uni-01-identitet",
+ "domain": "universal",
+ "group": "universal",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej och välkommen. Innan vi börjar kontrollerar jag din identitet. Kan du säga ditt namn och personnummer?",
+   "ar": "أهلا ومرحبا بكم. دعني أتحقق من هويتك قبل أن نبدأ. هل يمكنك أن تعطيني اسمك ورقمك الشخصي؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag heter Li Wei, personnummer åttiofem noll tre fjorton, fem sex sju åtta.",
+   "ar": "اسمي لي وي، وأرقامي الشخصية هي ثمانية، خمسة، صفر، ثلاثة، واحد، أربعة، خمسة، ستة، سبعة، ثمانية."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tack. Stämmer adressen och telefonnumret i journalen fortfarande, eller har du flyttat?",
+   "ar": "شكرًا. هل العناوين وأرقام الهواتف الموجودة في السجلات الطبية لا تزال صحيحة؟ هل انتقلت؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag flyttade förra månaden. Den nya adressen står på lappen jag gav till receptionen.",
+   "ar": "انتقلت الشهر الماضي. كان العنوان الجديد مكتوبًا على قطعة الورق التي أعطيتها لمكتب الاستقبال."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Bra, vi uppdaterar det. Vad är den viktigaste anledningen till att du söker vård i dag?",
+   "ar": "حسنا، دعونا التحديث. ما هو السبب الأهم الذي يدفعك لطلب الرعاية الطبية اليوم؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har haft ont i magen i tre dagar och feber på kvällarna. Jag är orolig att det är något allvarligt.",
+   "ar": "كنت أعاني من آلام في المعدة لمدة ثلاثة أيام وأعاني من الحمى في الليل. أنا قلق من أنها مشكلة خطيرة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi ska undersöka det noggrant. Vem är din närmaste anhörig om vi behöver kontakta någon?",
+   "ar": "سوف نتحقق بعناية. إذا كنت بحاجة إلى شخص اتصال، من هم أقرب أفراد عائلتك؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min fru är närmast anhörig. Hennes nummer finns i min telefon, jag kan visa det.",
+   "ar": "زوجتي هي أقرب أفراد الأسرة. رقمها موجود على هاتفي ويمكنني أن أريه لك."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag noterar också i journalen att du behöver tolk på mandarin vid framtida besök.",
+   "ar": "سأذكر أيضًا في السجل الطبي أنك ستحتاج إلى مترجم لغة الماندرين للزيارات المستقبلية."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, det underlättar. Ibland förstår jag vardagssvenska, men medicinska ord är svåra.",
+   "ar": "شكرا لك، سيكون ذلك أكثر ملاءمة. أستطيع أحيانًا أن أفهم اللغة السويدية اليومية، لكن المفردات الطبية صعبة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är helt okej. Säg till om något är oklart under undersökningen, så förklarar jag igen.",
+   "ar": "لا مشكلة على الإطلاق. إذا كان هناك أي شيء غير واضح أثناء التفتيش، فيرجى إبلاغي بذلك وسأشرحه مرة أخرى."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Okej. Jag har också med mig listan på mina mediciner, som ni bad om i kallelsen.",
+   "ar": "نعم. لقد أحضرت أيضًا قائمة الأدوية التي طلبتها في إشعارك."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej och välkommen. Innan vi börjar kontrollerar jag din identitet. Kan du säga ditt namn och personnummer?",
+   "answer_start": 18.67,
+   "answer_lang": "ar",
+   "answer_text": "أهلا ومرحبا بكم. دعني أتحقق من هويتك قبل أن نبدأ. هل يمكنك أن تعطيني اسمك ورقمك الشخصي؟",
+   "end": 29.31
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 30.81,
+   "orig_lang": "ar",
+   "orig_text": "اسمي لي وي، وأرقامي الشخصية هي ثمانية، خمسة، صفر، ثلاثة، واحد، أربعة، خمسة، ستة، سبعة، ثمانية.",
+   "answer_start": 50.92,
+   "answer_lang": "sv",
+   "answer_text": "Jag heter Li Wei, personnummer åttiofem noll tre fjorton, fem sex sju åtta.",
+   "end": 58.54
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 60.04,
+   "orig_lang": "sv",
+   "orig_text": "Tack. Stämmer adressen och telefonnumret i journalen fortfarande, eller har du flyttat?",
+   "answer_start": 74.83,
+   "answer_lang": "ar",
+   "answer_text": "شكرًا. هل العناوين وأرقام الهواتف الموجودة في السجلات الطبية لا تزال صحيحة؟ هل انتقلت؟",
+   "end": 84.76
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 86.26,
+   "orig_lang": "ar",
+   "orig_text": "انتقلت الشهر الماضي. كان العنوان الجديد مكتوبًا على قطعة الورق التي أعطيتها لمكتب الاستقبال.",
+   "answer_start": 101.59,
+   "answer_lang": "sv",
+   "answer_text": "Jag flyttade förra månaden. Den nya adressen står på lappen jag gav till receptionen.",
+   "end": 109.23
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 110.73,
+   "orig_lang": "sv",
+   "orig_text": "Bra, vi uppdaterar det. Vad är den viktigaste anledningen till att du söker vård i dag?",
+   "answer_start": 125.07,
+   "answer_lang": "ar",
+   "answer_text": "حسنا، دعونا التحديث. ما هو السبب الأهم الذي يدفعك لطلب الرعاية الطبية اليوم؟",
+   "end": 133.31
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 134.81,
+   "orig_lang": "ar",
+   "orig_text": "كنت أعاني من آلام في المعدة لمدة ثلاثة أيام وأعاني من الحمى في الليل. أنا قلق من أنها مشكلة خطيرة.",
+   "answer_start": 150.8,
+   "answer_lang": "sv",
+   "answer_text": "Jag har haft ont i magen i tre dagar och feber på kvällarna. Jag är orolig att det är något allvarligt.",
+   "end": 159.4
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 160.9,
+   "orig_lang": "sv",
+   "orig_text": "Vi ska undersöka det noggrant. Vem är din närmaste anhörig om vi behöver kontakta någon?",
+   "answer_start": 175.69,
+   "answer_lang": "ar",
+   "answer_text": "سوف نتحقق بعناية. إذا كنت بحاجة إلى شخص اتصال، من هم أقرب أفراد عائلتك؟",
+   "end": 184.43
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 185.93,
+   "orig_lang": "ar",
+   "orig_text": "زوجتي هي أقرب أفراد الأسرة. رقمها موجود على هاتفي ويمكنني أن أريه لك.",
+   "answer_start": 198.69,
+   "answer_lang": "sv",
+   "answer_text": "Min fru är närmast anhörig. Hennes nummer finns i min telefon, jag kan visa det.",
+   "end": 206.35
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 207.85,
+   "orig_lang": "sv",
+   "orig_text": "Jag noterar också i journalen att du behöver tolk på mandarin vid framtida besök.",
+   "answer_start": 219.7,
+   "answer_lang": "ar",
+   "answer_text": "سأذكر أيضًا في السجل الطبي أنك ستحتاج إلى مترجم لغة الماندرين للزيارات المستقبلية.",
+   "end": 227.33
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 228.83,
+   "orig_lang": "ar",
+   "orig_text": "شكرا لك، سيكون ذلك أكثر ملاءمة. أستطيع أحيانًا أن أفهم اللغة السويدية اليومية، لكن المفردات الطبية صعبة.",
+   "answer_start": 247.81,
+   "answer_lang": "sv",
+   "answer_text": "Tack, det underlättar. Ibland förstår jag vardagssvenska, men medicinska ord är svåra.",
+   "end": 256.85
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 258.35,
+   "orig_lang": "sv",
+   "orig_text": "Det är helt okej. Säg till om något är oklart under undersökningen, så förklarar jag igen.",
+   "answer_start": 273.29,
+   "answer_lang": "ar",
+   "answer_text": "لا مشكلة على الإطلاق. إذا كان هناك أي شيء غير واضح أثناء التفتيش، فيرجى إبلاغي بذلك وسأشرحه مرة أخرى.",
+   "end": 284.26
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 285.76,
+   "orig_lang": "ar",
+   "orig_text": "نعم. لقد أحضرت أيضًا قائمة الأدوية التي طلبتها في إشعارك.",
+   "answer_start": 297.86,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Jag har också med mig listan på mina mediciner, som ni bad om i kallelsen.",
+   "end": 305.0
+  }
+ ],
+ "duration": 307.03
+}

@@ -1,0 +1,321 @@
+{
+ "title": "耳科：耳鸣 (Öron – tinnitus)",
+ "lang": "ar",
+ "stem": "tolk-med-oron-02-tinnitus",
+ "priority": 76,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du beskriver ett pipande ljud i båda öronen sedan ett år. Är det pulserande i takt med hjärtat eller konstant?",
+   "ar": "تصف طنينًا في الأذنين منذ سنة. هل هو نابض مع ضربات القلب أم مستمر؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Konstant, värre i tystnad och på kvällen. Jag är 49 år och arbetade tidigare i bullrig verkstad.",
+   "ar": "مستمر، أسوأ في الهدوء ومساءً. عمري تسعة وأربعون وعملت سابقًا في ورشة صاخبة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Audiogrammet visar diskantnedsättning till 45 decibel vid fyra kilohertz. Tinnitus Handicap Inventory är 42 poäng, måttlig till svår påverkan.",
+   "ar": "يظهر مخطط السمع انخفاض ترددات عالية عند أربعة كيلوهرتز إلى خمسة وأربعين ديسيبلًا. مقياس إعاقة الطنين اثنان وأربعون نقطة، تأثير متوسط إلى شديد."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag magnetkameraundersökning av hjärnan?",
+   "ar": "هل يلزم رنين مغناطيسي للدماغ؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid ensidig, pulserande tinnitus eller asymmetrisk hörsel gör vi MR för att utesluta vestibulärt schwannom. Din är bilateral och symmetrisk, så MR är inte rutin.",
+   "ar": "عند طنين جانب واحد أو نابض أو سمع غير متناظر نجري رنينًا لاستبعاد ورم العصب الدهليزي. لديك جانبان متناظران فلا رنين روتينيًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det medicin som botar tinnitus?",
+   "ar": "هل يوجد دواء يشفي الطنين؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ingen medicin har bevisad botande effekt. Vi behandlar hörselnedsättning, sömn, ångest och undviker ototoxiska läkemedel i höga doser, till exempel acetylsalicylsyra.",
+   "ar": "لا دواء مثبت أنه يشفي. نعالج فقدان السمع والنوم والقلق ونتجنب جرعات كبيرة من أدوية سامة للأذن مثل الأسبرين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad hjälper då i vardagen?",
+   "ar": "ما الذي يساعد يوميًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ljudberikning: undvik total tystnad, använd lågt bakgrundsljud eller ljudgenerator på natten. Hörapparat kan minska tinnitusupplevelsen.",
+   "ar": "إغناء الصوت: تجنب الهدوء الكامل واستخدم صوت خلفية منخفضًا أو مولد صوت ليلًا. السماعات قد تخفف إحساس الطنين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag sover dåligt och oroar mig hela tiden för ljudet.",
+   "ar": "أنام سيئًا وأقلق طوال الوقت من هذا الصوت."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kognitiv beteendeterapi, KBT, har god evidens för att minska besvären, även om ljudet kvarstår. Vi remitterar till tinnitusrehabilitering i grupp eller individuellt.",
+   "ar": "العلاج المعرفي السلوكي له أدلة جيدة على تخفيف الانزعاج حتى لو بقي الصوت. سنحوّلك إلى تأهيل طنين، جماعي أو فردي."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag använda öronproppar hela tiden?",
+   "ar": "هل ألبس سدادات أذن دائمًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, överanvändning i normal ljudmiljö kan öka ljudkänsligheten, hyperakusis. Använd hörselskydd vid buller över 85 decibel, till exempel vid maskiner och konserter.",
+   "ar": "لا، الإفراط في بيئة عادية قد يزيد حساسية الصوت أي فرط السمع. استخدم حماية سمع عند ضجيج فوق خمسة وثمانين ديسيبلًا مثل الآلات والحفلات."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag söka igen akut?",
+   "ar": "متى أراجع الطوارئ مجددًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid plötslig hörselförlust, yrsel med illamående, neurologiska symtom eller pulserande tinnitus med synförändring söker du akut.",
+   "ar": "عند فقدان سمع مفاجئ أو دوار مع غثيان أو أعراض عصبية أو طنين نابض مع تغير بصر راجع الطوارئ."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur följer vi upp behandlingen?",
+   "ar": "كيف تتابع العلاج؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ny THI-skattning efter tre och sex månader, hörselkontroll årligen och justering av hörapparat eller ljudgenerator vid behov.",
+   "ar": "نعيد مقياس الطنين بعد ثلاثة وستة أشهر وفحص سمع سنويًا ونعدل السماعات أو مولد الصوت عند الحاجة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag förstår att målet är att hjärnan ska sluta reagera på ljudet.",
+   "ar": "أفهم أن الهدف أن يتوقف الدماغ عن التفاعل مع الصوت."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du beskriver ett pipande ljud i båda öronen sedan ett år. Är det pulserande i takt med hjärtat eller konstant?",
+   "answer_start": 17.5,
+   "answer_lang": "ar",
+   "answer_text": "تصف طنينًا في الأذنين منذ سنة. هل هو نابض مع ضربات القلب أم مستمر؟",
+   "end": 24.99
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 26.49,
+   "orig_lang": "ar",
+   "orig_text": "مستمر، أسوأ في الهدوء ومساءً. عمري تسعة وأربعون وعملت سابقًا في ورشة صاخبة.",
+   "answer_start": 41.21,
+   "answer_lang": "sv",
+   "answer_text": "Konstant, värre i tystnad och på kvällen. Jag är 49 år och arbetade tidigare i bullrig verkstad.",
+   "end": 51.04
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 52.54,
+   "orig_lang": "sv",
+   "orig_text": "Audiogrammet visar diskantnedsättning till 45 decibel vid fyra kilohertz. Tinnitus Handicap Inventory är 42 poäng, måttlig till svår påverkan.",
+   "answer_start": 75.86,
+   "answer_lang": "ar",
+   "answer_text": "يظهر مخطط السمع انخفاض ترددات عالية عند أربعة كيلوهرتز إلى خمسة وأربعين ديسيبلًا. مقياس إعاقة الطنين اثنان وأربعون نقطة، تأثير متوسط إلى شديد.",
+   "end": 90.14
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 91.64,
+   "orig_lang": "ar",
+   "orig_text": "هل يلزم رنين مغناطيسي للدماغ؟",
+   "answer_start": 98.12,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag magnetkameraundersökning av hjärnan?",
+   "end": 102.51
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 104.01,
+   "orig_lang": "sv",
+   "orig_text": "Vid ensidig, pulserande tinnitus eller asymmetrisk hörsel gör vi MR för att utesluta vestibulärt schwannom. Din är bilateral och symmetrisk, så MR är inte rutin.",
+   "answer_start": 129.4,
+   "answer_lang": "ar",
+   "answer_text": "عند طنين جانب واحد أو نابض أو سمع غير متناظر نجري رنينًا لاستبعاد ورم العصب الدهليزي. لديك جانبان متناظران فلا رنين روتينيًا.",
+   "end": 142.02
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 143.52,
+   "orig_lang": "ar",
+   "orig_text": "هل يوجد دواء يشفي الطنين؟",
+   "answer_start": 149.61,
+   "answer_lang": "sv",
+   "answer_text": "Finns det medicin som botar tinnitus?",
+   "end": 153.74
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 155.24,
+   "orig_lang": "sv",
+   "orig_text": "Ingen medicin har bevisad botande effekt. Vi behandlar hörselnedsättning, sömn, ångest och undviker ototoxiska läkemedel i höga doser, till exempel acetylsalicylsyra.",
+   "answer_start": 182.31,
+   "answer_lang": "ar",
+   "answer_text": "لا دواء مثبت أنه يشفي. نعالج فقدان السمع والنوم والقلق ونتجنب جرعات كبيرة من أدوية سامة للأذن مثل الأسبرين.",
+   "end": 194.19
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 195.69,
+   "orig_lang": "ar",
+   "orig_text": "ما الذي يساعد يوميًا؟",
+   "answer_start": 201.57,
+   "answer_lang": "sv",
+   "answer_text": "Vad hjälper då i vardagen?",
+   "end": 204.74
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 206.24,
+   "orig_lang": "sv",
+   "orig_text": "Ljudberikning: undvik total tystnad, använd lågt bakgrundsljud eller ljudgenerator på natten. Hörapparat kan minska tinnitusupplevelsen.",
+   "answer_start": 228.63,
+   "answer_lang": "ar",
+   "answer_text": "إغناء الصوت: تجنب الهدوء الكامل واستخدم صوت خلفية منخفضًا أو مولد صوت ليلًا. السماعات قد تخفف إحساس الطنين.",
+   "end": 240.15
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 241.65,
+   "orig_lang": "ar",
+   "orig_text": "أنام سيئًا وأقلق طوال الوقت من هذا الصوت.",
+   "answer_start": 248.84,
+   "answer_lang": "sv",
+   "answer_text": "Jag sover dåligt och oroar mig hela tiden för ljudet.",
+   "end": 253.76
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 255.26,
+   "orig_lang": "sv",
+   "orig_text": "Kognitiv beteendeterapi, KBT, har god evidens för att minska besvären, även om ljudet kvarstår. Vi remitterar till tinnitusrehabilitering i grupp eller individuellt.",
+   "answer_start": 281.44,
+   "answer_lang": "ar",
+   "answer_text": "العلاج المعرفي السلوكي له أدلة جيدة على تخفيف الانزعاج حتى لو بقي الصوت. سنحوّلك إلى تأهيل طنين، جماعي أو فردي.",
+   "end": 293.63
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 295.13,
+   "orig_lang": "ar",
+   "orig_text": "هل ألبس سدادات أذن دائمًا؟",
+   "answer_start": 301.27,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag använda öronproppar hela tiden?",
+   "end": 305.35
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 306.85,
+   "orig_lang": "sv",
+   "orig_text": "Nej, överanvändning i normal ljudmiljö kan öka ljudkänsligheten, hyperakusis. Använd hörselskydd vid buller över 85 decibel, till exempel vid maskiner och konserter.",
+   "answer_start": 333.17,
+   "answer_lang": "ar",
+   "answer_text": "لا، الإفراط في بيئة عادية قد يزيد حساسية الصوت أي فرط السمع. استخدم حماية سمع عند ضجيج فوق خمسة وثمانين ديسيبلًا مثل الآلات والحفلات.",
+   "end": 346.88
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 348.38,
+   "orig_lang": "ar",
+   "orig_text": "متى أراجع الطوارئ مجددًا؟",
+   "answer_start": 354.47,
+   "answer_lang": "sv",
+   "answer_text": "När ska jag söka igen akut?",
+   "end": 357.81
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 359.31,
+   "orig_lang": "sv",
+   "orig_text": "Vid plötslig hörselförlust, yrsel med illamående, neurologiska symtom eller pulserande tinnitus med synförändring söker du akut.",
+   "answer_start": 377.25,
+   "answer_lang": "ar",
+   "answer_text": "عند فقدان سمع مفاجئ أو دوار مع غثيان أو أعراض عصبية أو طنين نابض مع تغير بصر راجع الطوارئ.",
+   "end": 386.49
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 387.99,
+   "orig_lang": "ar",
+   "orig_text": "كيف تتابع العلاج؟",
+   "answer_start": 393.65,
+   "answer_lang": "sv",
+   "answer_text": "Hur följer vi upp behandlingen?",
+   "end": 397.08
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 398.58,
+   "orig_lang": "sv",
+   "orig_text": "Ny THI-skattning efter tre och sex månader, hörselkontroll årligen och justering av hörapparat eller ljudgenerator vid behov.",
+   "answer_start": 415.87,
+   "answer_lang": "ar",
+   "answer_text": "نعيد مقياس الطنين بعد ثلاثة وستة أشهر وفحص سمع سنويًا ونعدل السماعات أو مولد الصوت عند الحاجة.",
+   "end": 425.62
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 427.12,
+   "orig_lang": "ar",
+   "orig_text": "أفهم أن الهدف أن يتوقف الدماغ عن التفاعل مع الصوت.",
+   "answer_start": 435.53,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår att målet är att hjärnan ska sluta reagera på ljudet.",
+   "end": 440.62
+  }
+ ],
+ "duration": 442.93
+}

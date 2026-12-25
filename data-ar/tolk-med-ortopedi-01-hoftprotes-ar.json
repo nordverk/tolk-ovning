@@ -1,0 +1,287 @@
+{
+ "title": "骨科：髋关节置换术前评估 (Ortopedi – inför höftprotesoperation)",
+ "lang": "ar",
+ "stem": "tolk-med-ortopedi-01-hoftprotes",
+ "priority": 61,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Välkommen till ortopedmottagningen. Du är 68 år och remitterad för svår höftartros. Hur långt kan du gå innan smärtan stoppar dig?",
+   "ar": "أهلًا بك في عيادة جراحة العظام. عمرك ثمانية وستون وأُحلت بسبب فصال ورك شديد. كم تمشي قبل أن يوقفك الألم؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ungefär 200 meter med käpp. Smärtan i ljumsken är åtta av tio på nätterna och jag vaknar flera gånger.",
+   "ar": "بعكازين حوالي مائتي متر. ألم الأربية ليلًا يصل إلى ثمانية من عشرة وأستيقظ عدة مرات."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Röntgen visar ben-mot-ben-kontakt och stora osteofyter, alltså artros grad fyra. Smärtstillande och sjukgymnastik har inte räckt, så en total höftprotes är rimlig.",
+   "ar": "تظهر الأشعة تلامس عظم بعظم ونتوءات عظمية كبيرة، أي فصال درجة رابعة. المسكنات والعلاج الطبيعي لم تعد تكفي، فاستبدال الورك الكلي مبرر."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur går operationen till och hur länge tar den? Jag är orolig för narkosen.",
+   "ar": "كيف تجري العملية وكم تستغرق؟ أخاف التخدير."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi ersätter ledhuvudet och ledskålen med metall- och plastkomponenter. Operationen tar cirka 90 minuter, oftast i ryggbedövning, spinalanestesi, med lugnande medel.",
+   "ar": "نستبدل رأس عظم الفخذ وتجويف الورك بأجزاء معدنية وبلاستيكية. العملية حوالي تسعين دقيقة، عادة بتخدير شوكي مع مهدئ."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka risker finns det? Min granne fick protesen ur led.",
+   "ar": "ما المخاطر؟ مفصل جاري الصناعي انخلع."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Luxation sker hos en till två procent, djup infektion hos under en procent. Benlängdsskillnad, blodpropp och nervskada är ovanliga men möjliga.",
+   "ar": "الخلع واحد إلى اثنين بالمائة والعدوى العميقة أقل من واحد بالمائة. اختلاف طول الساقين والجلطة وضرر العصب غير شائعة لكن ممكنة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag sluta med mina blodtrycksmediciner eller blodförtunnande?",
+   "ar": "هل أوقف دواء ضغط الدم أو مضاد التخثر؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Fortsätt med de flesta mediciner, men pausa ibuprofen tre dagar före. Vi ger antibiotikaprofylax och tranexamsyra för att minska blödningen.",
+   "ar": "معظم الأدوية تستمر، لكن الإيبوبروفين يوقف قبل العملية بثلاثة أيام. سنعطي مضادًا حيويًا وقائيًا وحمض الترانيكساميك لتقليل النزف."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur länge blir jag kvar på sjukhuset och när kan jag gå?",
+   "ar": "كم أبقى في المستشفى ومتى أمشي؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "De flesta går upp samma dag med gåbord och åker hem efter två till tre dagar. Kryckor behövs oftast i sex veckor.",
+   "ar": "معظم الناس ينهضون بمشاية في اليوم نفسه ويعودون إلى المنزل بعد يومين إلى ثلاثة أيام. عادة عكازان لستة أسابيع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag böja höften hur mycket som helst efteråt?",
+   "ar": "بعد العملية هل أثني الورك كما أشاء؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Undvik att böja höften mer än 90 grader, korsa benen eller vrida benet inåt de första tre månaderna. Sjukgymnasten lär dig säkra rörelser.",
+   "ar": "في الأشهر الثلاثة الأولى تجنب ثني الورك أكثر من تسعين درجة وتقاطع الساقين أو تدوير الساق للداخل. أخصائي العلاج الطبيعي سيعلمك حركات آمنة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag röker tio cigaretter om dagen. Spelar det någon roll?",
+   "ar": "أدخن عشر سجائر يوميًا. هل يؤثر ذلك؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, rökning ökar infektionsrisken betydligt. Sluta minst fyra veckor före och efter operationen. Vi kontrollerar också hemoglobin, EKG och tandstatus.",
+   "ar": "نعم، التدخين يزيد خطر العدوى بشكل واضح. أقلع أربعة أسابيع على الأقل قبل العملية وبعدها. سنفحص أيضًا الهيموغلوبين وتخطيط القلب وحالة الأسنان."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då slutar jag i dag. När får jag operationsdatumet?",
+   "ar": "سأقلع اليوم إذن. متى أعرف تاريخ العملية؟"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till ortopedmottagningen. Du är 68 år och remitterad för svår höftartros. Hur långt kan du gå innan smärtan stoppar dig?",
+   "answer_start": 22.93,
+   "answer_lang": "ar",
+   "answer_text": "أهلًا بك في عيادة جراحة العظام. عمرك ثمانية وستون وأُحلت بسبب فصال ورك شديد. كم تمشي قبل أن يوقفك الألم؟",
+   "end": 35.08
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 36.58,
+   "orig_lang": "ar",
+   "orig_text": "بعكازين حوالي مائتي متر. ألم الأربية ليلًا يصل إلى ثمانية من عشرة وأستيقظ عدة مرات.",
+   "answer_start": 51.59,
+   "answer_lang": "sv",
+   "answer_text": "Ungefär 200 meter med käpp. Smärtan i ljumsken är åtta av tio på nätterna och jag vaknar flera gånger.",
+   "end": 60.88
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 62.38,
+   "orig_lang": "sv",
+   "orig_text": "Röntgen visar ben-mot-ben-kontakt och stora osteofyter, alltså artros grad fyra. Smärtstillande och sjukgymnastik har inte räckt, så en total höftprotes är rimlig.",
+   "answer_start": 87.06,
+   "answer_lang": "ar",
+   "answer_text": "تظهر الأشعة تلامس عظم بعظم ونتوءات عظمية كبيرة، أي فصال درجة رابعة. المسكنات والعلاج الطبيعي لم تعد تكفي، فاستبدال الورك الكلي مبرر.",
+   "end": 101.36
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 102.86,
+   "orig_lang": "ar",
+   "orig_text": "كيف تجري العملية وكم تستغرق؟ أخاف التخدير.",
+   "answer_start": 112.9,
+   "answer_lang": "sv",
+   "answer_text": "Hur går operationen till och hur länge tar den? Jag är orolig för narkosen.",
+   "end": 120.21
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 121.71,
+   "orig_lang": "sv",
+   "orig_text": "Vi ersätter ledhuvudet och ledskålen med metall- och plastkomponenter. Operationen tar cirka 90 minuter, oftast i ryggbedövning, spinalanestesi, med lugnande medel.",
+   "answer_start": 146.43,
+   "answer_lang": "ar",
+   "answer_text": "نستبدل رأس عظم الفخذ وتجويف الورك بأجزاء معدنية وبلاستيكية. العملية حوالي تسعين دقيقة، عادة بتخدير شوكي مع مهدئ.",
+   "end": 158.94
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 160.44,
+   "orig_lang": "ar",
+   "orig_text": "ما المخاطر؟ مفصل جاري الصناعي انخلع.",
+   "answer_start": 169.74,
+   "answer_lang": "sv",
+   "answer_text": "Vilka risker finns det? Min granne fick protesen ur led.",
+   "end": 175.84
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 177.34,
+   "orig_lang": "sv",
+   "orig_text": "Luxation sker hos en till två procent, djup infektion hos under en procent. Benlängdsskillnad, blodpropp och nervskada är ovanliga men möjliga.",
+   "answer_start": 199.49,
+   "answer_lang": "ar",
+   "answer_text": "الخلع واحد إلى اثنين بالمائة والعدوى العميقة أقل من واحد بالمائة. اختلاف طول الساقين والجلطة وضرر العصب غير شائعة لكن ممكنة.",
+   "end": 211.7
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 213.2,
+   "orig_lang": "ar",
+   "orig_text": "هل أوقف دواء ضغط الدم أو مضاد التخثر؟",
+   "answer_start": 220.58,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag sluta med mina blodtrycksmediciner eller blodförtunnande?",
+   "end": 226.01
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 227.51,
+   "orig_lang": "sv",
+   "orig_text": "Fortsätt med de flesta mediciner, men pausa ibuprofen tre dagar före. Vi ger antibiotikaprofylax och tranexamsyra för att minska blödningen.",
+   "answer_start": 249.61,
+   "answer_lang": "ar",
+   "answer_text": "معظم الأدوية تستمر، لكن الإيبوبروفين يوقف قبل العملية بثلاثة أيام. سنعطي مضادًا حيويًا وقائيًا وحمض الترانيكساميك لتقليل النزف.",
+   "end": 263.07
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 264.57,
+   "orig_lang": "ar",
+   "orig_text": "كم أبقى في المستشفى ومتى أمشي؟",
+   "answer_start": 270.9,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge blir jag kvar på sjukhuset och när kan jag gå?",
+   "end": 275.25
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 276.75,
+   "orig_lang": "sv",
+   "orig_text": "De flesta går upp samma dag med gåbord och åker hem efter två till tre dagar. Kryckor behövs oftast i sex veckor.",
+   "answer_start": 294.26,
+   "answer_lang": "ar",
+   "answer_text": "معظم الناس ينهضون بمشاية في اليوم نفسه ويعودون إلى المنزل بعد يومين إلى ثلاثة أيام. عادة عكازان لستة أسابيع.",
+   "end": 305.78
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 307.28,
+   "orig_lang": "ar",
+   "orig_text": "بعد العملية هل أثني الورك كما أشاء؟",
+   "answer_start": 313.96,
+   "answer_lang": "sv",
+   "answer_text": "Får jag böja höften hur mycket som helst efteråt?",
+   "end": 318.21
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 319.71,
+   "orig_lang": "sv",
+   "orig_text": "Undvik att böja höften mer än 90 grader, korsa benen eller vrida benet inåt de första tre månaderna. Sjukgymnasten lär dig säkra rörelser.",
+   "answer_start": 340.97,
+   "answer_lang": "ar",
+   "answer_text": "في الأشهر الثلاثة الأولى تجنب ثني الورك أكثر من تسعين درجة وتقاطع الساقين أو تدوير الساق للداخل. أخصائي العلاج الطبيعي سيعلمك حركات آمنة.",
+   "end": 354.29
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 355.79,
+   "orig_lang": "ar",
+   "orig_text": "أدخن عشر سجائر يوميًا. هل يؤثر ذلك؟",
+   "answer_start": 365.83,
+   "answer_lang": "sv",
+   "answer_text": "Jag röker tio cigaretter om dagen. Spelar det någon roll?",
+   "end": 372.09
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 373.59,
+   "orig_lang": "sv",
+   "orig_text": "Ja, rökning ökar infektionsrisken betydligt. Sluta minst fyra veckor före och efter operationen. Vi kontrollerar också hemoglobin, EKG och tandstatus.",
+   "answer_start": 401.11,
+   "answer_lang": "ar",
+   "answer_text": "نعم، التدخين يزيد خطر العدوى بشكل واضح. أقلع أربعة أسابيع على الأقل قبل العملية وبعدها. سنفحص أيضًا الهيموغلوبين وتخطيط القلب وحالة الأسنان.",
+   "end": 416.3
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 417.8,
+   "orig_lang": "ar",
+   "orig_text": "سأقلع اليوم إذن. متى أعرف تاريخ العملية؟",
+   "answer_start": 427.33,
+   "answer_lang": "sv",
+   "answer_text": "Då slutar jag i dag. När får jag operationsdatumet?",
+   "end": 433.51
+  }
+ ],
+ "duration": 435.74
+}

@@ -1,0 +1,321 @@
+{
+ "title": "精神科：精神病发作 (Psykiatri – psykos)",
+ "lang": "ar",
+ "stem": "tolk-med-psykiatri-02-psykos",
+ "priority": 89,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Din familj är orolig eftersom du inte sovit på fem nätter. Berätta vad som har hänt de senaste veckorna.",
+   "ar": "عائلتك قلقة لأنك لم تنم خمس ليالٍ. أخبرني ماذا حدث في الأسابيع الأخيرة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Grannarna sänder signaler genom väggen och följer mig med kameror. Jag hör två röster som kommenterar allt jag gör.",
+   "ar": "الجيران يرسلون إشارات عبر الجدار ويتتبعونني بكاميرات. أسمع صوتين يعلقان على كل ما أفعل."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hör du rösterna som om någon pratar i rummet, och säger de åt dig att göra något farligt?",
+   "ar": "هل الأصوات كشخص يتكلم في الغرفة وهل تأمرك بفعل أشياء خطيرة؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "De säger att jag är värdelös och att jag ska sluta äta eftersom maten är förgiftad. Jag har gått ner fyra kilo.",
+   "ar": "تقول إنني عديم القيمة وتأمرني بالتوقف عن الأكل لأن الطعام مسموم. فقدت أربعة كيلوغرامات."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det du beskriver låter som psykotiska symtom: hallucinationer och förföljelseidéer. Har du använt cannabis, amfetamin eller alkohol den senaste månaden?",
+   "ar": "ما تصفه يشبه أعراضًا ذهانية: هلوسات وأفكار اضطهاد. هل استخدمت حشيشًا أو أمفيتامين أو كحولًا في الشهر الأخير؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag rökte cannabis varje dag förut, men slutade för två veckor sedan när rösterna började. Jag dricker nästan ingen alkohol.",
+   "ar": "كنت أدخن الحشيش يوميًا لكن توقفت قبل أسبوعين عندما بدأت الأصوات. نادرًا ما أشرب الكحول."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Cannabis kan utlösa psykos hos sårbara personer. Vi tar blodprov, kontrollerar sköldkörtel och gör en kroppslig undersökning för att utesluta andra orsaker.",
+   "ar": "الحشيش قد يثير ذهانًا لدى أشخاص معرضين. سنأخذ تحاليل دم ونفحص الغدة الدرقية وفحصًا جسديًا لاستبعاد أسباب أخرى."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är inte sjuk, det är grannarna som är problemet. Varför ska jag ta medicin?",
+   "ar": "أنا لست مريضًا المشكلة الجيران. لماذا آخذ دواءً؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag förstår att det känns verkligt och skrämmande. Medicin kan dämpa rösterna och ångesten så att du kan sova, oavsett orsak. Vi prövar tillsammans och utvärderar efter två veckor.",
+   "ar": "أفهم أن هذا يبدو حقيقيًا ومخيفًا. مهما كان السبب الدواء قد يخفف الأصوات والقلق ويجعلك تنام. سنجرب معًا ونقيم بعد أسبوعين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilken medicin och vilka biverkningar? Min kusin gick upp tjugo kilo av sin medicin.",
+   "ar": "أي دواء وما الآثار الجانبية؟ ابن عمي ازداد وزنه عشرين كيلوغرامًا بالدواء."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Aripiprazol tio milligram har lägre risk för viktuppgång än olanzapin. Biverkningar kan vara rastlöshet, illamående och sömnstörning i början.",
+   "ar": "أريبيبرازول عشرة مليغرامات خطر زيادة وزن أقل من أولانزابين. الآثار الجانبية في البداية قد تكون عدم استقرار وغثيانًا واضطراب نوم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Måste jag stanna på avdelningen? Jag vill hem till min lägenhet i kväll.",
+   "ar": "هل يجب أن أبقى في الجناح؟ أريد العودة إلى شقتي الليلة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag rekommenderar frivillig inläggning några dagar för sömn, mat och observation, eftersom du ätit lite och rösterna säger åt dig att sluta äta.",
+   "ar": "أنصح بدخول طوعي أيامًا للنوم والأكل والمراقبة لأنك تأكل قليلًا والأصوات تأمرك بالتوقف عن الأكل."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om jag vägrar, kan ni tvinga mig att stanna?",
+   "ar": "إذا رفضت هل تستطيعون إبقائي قسرًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Bara om kriterierna för tvångsvård enligt LPT är uppfyllda: allvarlig psykisk störning, oundgängligt vårdbehov och att du motsätter dig vård. Just nu hoppas jag vi kan samarbeta frivilligt.",
+   "ar": "فقط إذا انطبقت معايير قانون العلاج النفسي القسري: اضطراب نفسي خطير وحاجة علاج لا غنى عنها ورفضك العلاج. الآن آمل أن نتعاون طوعيًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får min mamma besöka mig och vara med på samtalen? Hon talar bara kinesiska.",
+   "ar": "هل تستطيع أمي زيارتي وحضور الحديث؟ تتكلم الصينية فقط."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, med ditt samtycke bjuder vi in henne med tolk i morgon klockan tio. Familjestöd och psykoedukation minskar risken för återfall.",
+   "ar": "نعم بموافقتك غدًا في العاشرة ندعوها مع مترجم. دعم العائلة والتثقيف النفسي يقللان خطر الانتكاس."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Okej, jag stannar i natt om jag får ett eget rum och kan ringa mamma nu. Men jag lovar inte att ta medicin länge.",
+   "ar": "حسنًا إذا غرفة فردية وأستطيع الاتصال بأمي الآن أبقى الليلة. لكن لا أعد بدواء طويلًا."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Din familj är orolig eftersom du inte sovit på fem nätter. Berätta vad som har hänt de senaste veckorna.",
+   "answer_start": 16.38,
+   "answer_lang": "ar",
+   "answer_text": "عائلتك قلقة لأنك لم تنم خمس ليالٍ. أخبرني ماذا حدث في الأسابيع الأخيرة.",
+   "end": 24.47
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 25.97,
+   "orig_lang": "ar",
+   "orig_text": "الجيران يرسلون إشارات عبر الجدار ويتتبعونني بكاميرات. أسمع صوتين يعلقان على كل ما أفعل.",
+   "answer_start": 41.07,
+   "answer_lang": "sv",
+   "answer_text": "Grannarna sänder signaler genom väggen och följer mig med kameror. Jag hör två röster som kommenterar allt jag gör.",
+   "end": 50.36
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 51.86,
+   "orig_lang": "sv",
+   "orig_text": "Hör du rösterna som om någon pratar i rummet, och säger de åt dig att göra något farligt?",
+   "answer_start": 63.86,
+   "answer_lang": "ar",
+   "answer_text": "هل الأصوات كشخص يتكلم في الغرفة وهل تأمرك بفعل أشياء خطيرة؟",
+   "end": 69.98
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 71.48,
+   "orig_lang": "ar",
+   "orig_text": "تقول إنني عديم القيمة وتأمرني بالتوقف عن الأكل لأن الطعام مسموم. فقدت أربعة كيلوغرامات.",
+   "answer_start": 87.0,
+   "answer_lang": "sv",
+   "answer_text": "De säger att jag är värdelös och att jag ska sluta äta eftersom maten är förgiftad. Jag har gått ner fyra kilo.",
+   "end": 96.08
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 97.58,
+   "orig_lang": "sv",
+   "orig_text": "Det du beskriver låter som psykotiska symtom: hallucinationer och förföljelseidéer. Har du använt cannabis, amfetamin eller alkohol den senaste månaden?",
+   "answer_start": 121.03,
+   "answer_lang": "ar",
+   "answer_text": "ما تصفه يشبه أعراضًا ذهانية: هلوسات وأفكار اضطهاد. هل استخدمت حشيشًا أو أمفيتامين أو كحولًا في الشهر الأخير؟",
+   "end": 131.83
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 133.33,
+   "orig_lang": "ar",
+   "orig_text": "كنت أدخن الحشيش يوميًا لكن توقفت قبل أسبوعين عندما بدأت الأصوات. نادرًا ما أشرب الكحول.",
+   "answer_start": 148.85,
+   "answer_lang": "sv",
+   "answer_text": "Jag rökte cannabis varje dag förut, men slutade för två veckor sedan när rösterna började. Jag dricker nästan ingen alkohol.",
+   "end": 158.96
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 160.46,
+   "orig_lang": "sv",
+   "orig_text": "Cannabis kan utlösa psykos hos sårbara personer. Vi tar blodprov, kontrollerar sköldkörtel och gör en kroppslig undersökning för att utesluta andra orsaker.",
+   "answer_start": 183.54,
+   "answer_lang": "ar",
+   "answer_text": "الحشيش قد يثير ذهانًا لدى أشخاص معرضين. سنأخذ تحاليل دم ونفحص الغدة الدرقية وفحصًا جسديًا لاستبعاد أسباب أخرى.",
+   "end": 194.89
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 196.39,
+   "orig_lang": "ar",
+   "orig_text": "أنا لست مريضًا المشكلة الجيران. لماذا آخذ دواءً؟",
+   "answer_start": 207.42,
+   "answer_lang": "sv",
+   "answer_text": "Jag är inte sjuk, det är grannarna som är problemet. Varför ska jag ta medicin?",
+   "end": 214.41
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 215.91,
+   "orig_lang": "sv",
+   "orig_text": "Jag förstår att det känns verkligt och skrämmande. Medicin kan dämpa rösterna och ångesten så att du kan sova, oavsett orsak. Vi prövar tillsammans och utvärderar efter två veckor.",
+   "answer_start": 243.44,
+   "answer_lang": "ar",
+   "answer_text": "أفهم أن هذا يبدو حقيقيًا ومخيفًا. مهما كان السبب الدواء قد يخفف الأصوات والقلق ويجعلك تنام. سنجرب معًا ونقيم بعد أسبوعين.",
+   "end": 256.97
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 258.47,
+   "orig_lang": "ar",
+   "orig_text": "أي دواء وما الآثار الجانبية؟ ابن عمي ازداد وزنه عشرين كيلوغرامًا بالدواء.",
+   "answer_start": 271.46,
+   "answer_lang": "sv",
+   "answer_text": "Vilken medicin och vilka biverkningar? Min kusin gick upp tjugo kilo av sin medicin.",
+   "end": 280.11
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 281.61,
+   "orig_lang": "sv",
+   "orig_text": "Aripiprazol tio milligram har lägre risk för viktuppgång än olanzapin. Biverkningar kan vara rastlöshet, illamående och sömnstörning i början.",
+   "answer_start": 304.14,
+   "answer_lang": "ar",
+   "answer_text": "أريبيبرازول عشرة مليغرامات خطر زيادة وزن أقل من أولانزابين. الآثار الجانبية في البداية قد تكون عدم استقرار وغثيانًا واضطراب نوم.",
+   "end": 316.72
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 318.22,
+   "orig_lang": "ar",
+   "orig_text": "هل يجب أن أبقى في الجناح؟ أريد العودة إلى شقتي الليلة.",
+   "answer_start": 329.06,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag stanna på avdelningen? Jag vill hem till min lägenhet i kväll.",
+   "end": 335.81
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 337.31,
+   "orig_lang": "sv",
+   "orig_text": "Jag rekommenderar frivillig inläggning några dagar för sömn, mat och observation, eftersom du ätit lite och rösterna säger åt dig att sluta äta.",
+   "answer_start": 356.09,
+   "answer_lang": "ar",
+   "answer_text": "أنصح بدخول طوعي أيامًا للنوم والأكل والمراقبة لأنك تأكل قليلًا والأصوات تأمرك بالتوقف عن الأكل.",
+   "end": 365.4
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 366.9,
+   "orig_lang": "ar",
+   "orig_text": "إذا رفضت هل تستطيعون إبقائي قسرًا؟",
+   "answer_start": 373.67,
+   "answer_lang": "sv",
+   "answer_text": "Om jag vägrar, kan ni tvinga mig att stanna?",
+   "end": 377.63
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 379.13,
+   "orig_lang": "sv",
+   "orig_text": "Bara om kriterierna för tvångsvård enligt LPT är uppfyllda: allvarlig psykisk störning, oundgängligt vårdbehov och att du motsätter dig vård. Just nu hoppas jag vi kan samarbeta frivilligt.",
+   "answer_start": 404.89,
+   "answer_lang": "ar",
+   "answer_text": "فقط إذا انطبقت معايير قانون العلاج النفسي القسري: اضطراب نفسي خطير وحاجة علاج لا غنى عنها ورفضك العلاج. الآن آمل أن نتعاون طوعيًا.",
+   "end": 417.99
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 419.49,
+   "orig_lang": "ar",
+   "orig_text": "هل تستطيع أمي زيارتي وحضور الحديث؟ تتكلم الصينية فقط.",
+   "answer_start": 431.41,
+   "answer_lang": "sv",
+   "answer_text": "Får min mamma besöka mig och vara med på samtalen? Hon talar bara kinesiska.",
+   "end": 438.76
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 440.26,
+   "orig_lang": "sv",
+   "orig_text": "Ja, med ditt samtycke bjuder vi in henne med tolk i morgon klockan tio. Familjestöd och psykoedukation minskar risken för återfall.",
+   "answer_start": 460.44,
+   "answer_lang": "ar",
+   "answer_text": "نعم بموافقتك غدًا في العاشرة ندعوها مع مترجم. دعم العائلة والتثقيف النفسي يقللان خطر الانتكاس.",
+   "end": 470.38
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 471.88,
+   "orig_lang": "ar",
+   "orig_text": "حسنًا إذا غرفة فردية وأستطيع الاتصال بأمي الآن أبقى الليلة. لكن لا أعد بدواء طويلًا.",
+   "answer_start": 486.56,
+   "answer_lang": "sv",
+   "answer_text": "Okej, jag stannar i natt om jag får ett eget rum och kan ringa mamma nu. Men jag lovar inte att ta medicin länge.",
+   "end": 495.37
+  }
+ ],
+ "duration": 497.68
+}

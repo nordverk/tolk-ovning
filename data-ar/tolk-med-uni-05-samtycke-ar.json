@@ -1,0 +1,240 @@
+{
+ "title": "医疗通用05 知情同意与检查说明 (Informerat samtycke)",
+ "lang": "ar",
+ "stem": "tolk-med-uni-05-samtycke",
+ "domain": "universal",
+ "group": "universal",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Jag föreslår en undersökning med kamera i magsäcken, en gastroskopi. Jag ska förklara hur det går till.",
+   "ar": "أوصي بإجراء تنظير المعدة. اسمحوا لي أن أشرح عملية التفتيش."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Gör det ont? Jag är nervös för slangar och för att inte kunna andas ordentligt.",
+   "ar": "هل سيؤذي؟ كنت متوتراً بسبب الأنبوب وصعوبة التنفس."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du får bedövning i svalget och lugnande medicin. De flesta känner obehag, men sällan stark smärta.",
+   "ar": "سيتم إعطاؤك تخديرًا للحلق وأدوية مهدئة. يشعر معظم الناس بعدم الراحة ولكن نادرًا ما يشعرون بألم شديد."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka risker finns det? Kan något gå fel under undersökningen?",
+   "ar": "ما هي المخاطر؟ هل يمكن أن يحدث خطأ ما أثناء الفحص؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Riskerna är små: blödning, infektion eller i sällsynta fall en skada på magsäcksväggen.",
+   "ar": "الخطر ضئيل: النزيف أو العدوى أو في حالات نادرة تلف جدار المعدة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det något alternativ, till exempel röntgen eller blodprov i stället?",
+   "ar": "هل هناك خيارات أخرى، مثل إجراء أشعة سينية أو فحص دم بدلاً من ذلك؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blodprov kan ge ledtrådar, men bara kameran visar slemhinnan direkt och låter oss ta vävnadsprov.",
+   "ar": "يمكن أن توفر اختبارات الدم أدلة، ولكن تنظير المعدة فقط هو الذي يمكنه رؤية الغشاء المخاطي مباشرة ويسمح لنا بأخذ خزعة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Måste jag göra det? Vad händer om jag säger nej eller vill vänta?",
+   "ar": "هل يجب علي أن أفعل ذلك؟ ماذا يحدث إذا رفضت أو أردت الانتظار؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du har alltid rätt att säga nej. Då diskuterar vi andra alternativ och vad det innebär för diagnosen.",
+   "ar": "لديك دائما الحق في أن تقول لا. بهذه الطريقة سنناقش الخيارات الأخرى والآثار المترتبة على التشخيص."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vill tänka på det och prata med min fru först. Kan jag få informationen skriftligt?",
+   "ar": "أريد أن أفكر في الأمر أولاً وأناقشه مع زوجتي. هل يمكنني الحصول على معلومات مكتوبة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Självklart. Du får broschyren på kinesiska, och vi bokar en ny tid för frågor med tolk.",
+   "ar": "بالتأكيد. سوف تتلقى كتيبًا صينيًا وسنحجز وقتًا جديدًا مع مترجم للأسئلة والأجوبة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Om jag bestämmer mig för undersökningen, hur ska jag förbereda mig hemma?",
+   "ar": "شكرًا. إذا قررت إجراء الاختبار، كيف يجب أن أستعد في المنزل؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du ska vara fastande från midnatt, och någon bör följa dig hem efter den lugnande medicinen.",
+   "ar": "سوف تكون صائمًا من منتصف الليل وسيرافقك شخص ما إلى المنزل بعد تخديرك."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag föreslår en undersökning med kamera i magsäcken, en gastroskopi. Jag ska förklara hur det går till.",
+   "answer_start": 16.29,
+   "answer_lang": "ar",
+   "answer_text": "أوصي بإجراء تنظير المعدة. اسمحوا لي أن أشرح عملية التفتيش.",
+   "end": 23.1
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 24.6,
+   "orig_lang": "ar",
+   "orig_text": "هل سيؤذي؟ كنت متوتراً بسبب الأنبوب وصعوبة التنفس.",
+   "answer_start": 35.86,
+   "answer_lang": "sv",
+   "answer_text": "Gör det ont? Jag är nervös för slangar och för att inte kunna andas ordentligt.",
+   "end": 43.19
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 44.69,
+   "orig_lang": "sv",
+   "orig_text": "Du får bedövning i svalget och lugnande medicin. De flesta känner obehag, men sällan stark smärta.",
+   "answer_start": 61.59,
+   "answer_lang": "ar",
+   "answer_text": "سيتم إعطاؤك تخديرًا للحلق وأدوية مهدئة. يشعر معظم الناس بعدم الراحة ولكن نادرًا ما يشعرون بألم شديد.",
+   "end": 72.6
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 74.1,
+   "orig_lang": "ar",
+   "orig_text": "ما هي المخاطر؟ هل يمكن أن يحدث خطأ ما أثناء الفحص؟",
+   "answer_start": 85.6,
+   "answer_lang": "sv",
+   "answer_text": "Vilka risker finns det? Kan något gå fel under undersökningen?",
+   "end": 92.01
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 93.51,
+   "orig_lang": "sv",
+   "orig_text": "Riskerna är små: blödning, infektion eller i sällsynta fall en skada på magsäcksväggen.",
+   "answer_start": 107.38,
+   "answer_lang": "ar",
+   "answer_text": "الخطر ضئيل: النزيف أو العدوى أو في حالات نادرة تلف جدار المعدة.",
+   "end": 113.91
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 115.41,
+   "orig_lang": "ar",
+   "orig_text": "هل هناك خيارات أخرى، مثل إجراء أشعة سينية أو فحص دم بدلاً من ذلك؟",
+   "answer_start": 126.86,
+   "answer_lang": "sv",
+   "answer_text": "Finns det något alternativ, till exempel röntgen eller blodprov i stället?",
+   "end": 132.84
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 134.34,
+   "orig_lang": "sv",
+   "orig_text": "Blodprov kan ge ledtrådar, men bara kameran visar slemhinnan direkt och låter oss ta vävnadsprov.",
+   "answer_start": 148.49,
+   "answer_lang": "ar",
+   "answer_text": "يمكن أن توفر اختبارات الدم أدلة، ولكن تنظير المعدة فقط هو الذي يمكنه رؤية الغشاء المخاطي مباشرة ويسمح لنا بأخذ خزعة.",
+   "end": 159.98
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 161.48,
+   "orig_lang": "ar",
+   "orig_text": "هل يجب علي أن أفعل ذلك؟ ماذا يحدث إذا رفضت أو أردت الانتظار؟",
+   "answer_start": 174.1,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag göra det? Vad händer om jag säger nej eller vill vänta?",
+   "end": 180.47
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 181.97,
+   "orig_lang": "sv",
+   "orig_text": "Du har alltid rätt att säga nej. Då diskuterar vi andra alternativ och vad det innebär för diagnosen.",
+   "answer_start": 197.6,
+   "answer_lang": "ar",
+   "answer_text": "لديك دائما الحق في أن تقول لا. بهذه الطريقة سنناقش الخيارات الأخرى والآثار المترتبة على التشخيص.",
+   "end": 207.3
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 208.8,
+   "orig_lang": "ar",
+   "orig_text": "أريد أن أفكر في الأمر أولاً وأناقشه مع زوجتي. هل يمكنني الحصول على معلومات مكتوبة؟",
+   "answer_start": 222.92,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill tänka på det och prata med min fru först. Kan jag få informationen skriftligt?",
+   "end": 230.44
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 231.94,
+   "orig_lang": "sv",
+   "orig_text": "Självklart. Du får broschyren på kinesiska, och vi bokar en ny tid för frågor med tolk.",
+   "answer_start": 247.48,
+   "answer_lang": "ar",
+   "answer_text": "بالتأكيد. سوف تتلقى كتيبًا صينيًا وسنحجز وقتًا جديدًا مع مترجم للأسئلة والأجوبة.",
+   "end": 256.48
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 257.98,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. إذا قررت إجراء الاختبار، كيف يجب أن أستعد في المنزل؟",
+   "answer_start": 270.18,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Om jag bestämmer mig för undersökningen, hur ska jag förbereda mig hemma?",
+   "end": 276.88
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 278.38,
+   "orig_lang": "sv",
+   "orig_text": "Du ska vara fastande från midnatt, och någon bör följa dig hem efter den lugnande medicinen.",
+   "answer_start": 291.08,
+   "answer_lang": "ar",
+   "answer_text": "سوف تكون صائمًا من منتصف الليل وسيرافقك شخص ما إلى المنزل بعد تخديرك.",
+   "end": 297.92
+  }
+ ],
+ "duration": 300.01
+}

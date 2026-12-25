@@ -1,0 +1,321 @@
+{
+ "title": "跨科：告知坏消息 (Svåra besked)",
+ "lang": "ar",
+ "stem": "tolk-med-tvar-02-svara-besked",
+ "priority": 105,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Tack för att ni kom båda två. Röntgen och vävnadsprovet är klara, och jag har ett svårt besked att lämna.",
+   "ar": "شكرًا لمجيئكما معًا. ظهرت نتائج التصوير وعينة النسيج ولدي خبر ثقيل أخبركما به."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är det cancer? Säg det rakt ut, doktorn, jag vill veta sanningen.",
+   "ar": "هل هو سرطان؟ قل مباشرة يا دكتور أريد معرفة الحقيقة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja. Provet visar bukspottkörtelcancer, och röntgen visar spridning till levern med flera metastaser.",
+   "ar": "نعم. العينة تظهر سرطان بنكرياس والتصوير يظهر انتشارًا إلى الكبد بنقائل كثيرة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Men jag har bara gått ner i vikt och haft ont i ryggen i två månader. Går det att operera bort?",
+   "ar": "لكن فقط نقص وزن وألم ظهر منذ شهرين. هل يمكن إزالته بعملية؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "När cancern spridit sig till levern kan operation inte bota. Behandlingen riktas i stället mot att bromsa sjukdomen och lindra symtom.",
+   "ar": "بعد انتشار السرطان إلى الكبد العملية لا تستطيع الشفاء. العلاج يتحول إلى إبطاء المرض وتخفيف الأعراض."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur lång tid har jag kvar? Jag behöver planera för familjen.",
+   "ar": "كم بقي لي من الوقت؟ أحتاج تخطيطًا للعائلة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det varierar mycket mellan individer. Utan behandling handlar det ofta om månader; med cellgifter kan en del leva längre, ibland över ett år. Jag kan inte lova en exakt tid.",
+   "ar": "يختلف فرديًا كثيرًا. دون علاج عادة أشهر؛ مع علاج كيميائي بعض الناس يعيشون أطول أحيانًا أكثر من سنة. لا أستطيع وعد وقت دقيق."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Cellgifter låter skrämmande. Blir jag väldigt sjuk av dem?",
+   "ar": "العلاج الكيميائي يبدو مخيفًا. هل سأعاني كثيرًا بسببه؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Palliativ kemoterapi ges i lägre doser med målet livskvalitet. Illamående, trötthet och infektionsrisk förekommer, och vi kan pausa eller avsluta om nackdelarna överväger.",
+   "ar": "علاج كيميائي تلطيفي جرعته أقل وهدفه جودة حياة. قد يحدث غثيان وتعب وخطر عدوى وإذا الضرر أكبر من الفائدة نستطيع إيقافًا مؤقتًا أو نهائيًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det kliniska studier eller en andra bedömning jag kan få?",
+   "ar": "هل توجد تجارب سريرية أو رأي ثانٍ؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, du har rätt till en andra bedömning, second opinion. Vi kan också kontrollera om det finns en studie som passar din tumörtyp.",
+   "ar": "نعم لك حق رأي ثانٍ. نستطيع أيضًا النظر هل توجد دراسة تناسب نوع ورمك."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Smärtan i ryggen är värst på natten. Jag sover nästan ingenting.",
+   "ar": "ألم الظهر أسوأ ليلًا. لا أكاد أنام."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi sätter in långtidsverkande morfin och en snabbverkande dos vid genombrottssmärta. Kontaktsjuksköterskan ringer dig varje vecka och justerar dosen.",
+   "ar": "سنستخدم مورفينًا طويل المفعول وجرعة سريعة عند ألم مفاجئ. ممرضة تواصل تتصل بك أسبوعيًا لتعديل الجرعة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min fru gråter. Finns det någon hon kan prata med?",
+   "ar": "زوجتي تبكي. هل يستطيع أحد الحديث معها؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kuratorn och det palliativa teamet stöttar er båda. Ni får också skriftlig information och ett direktnummer att ringa dygnet runt.",
+   "ar": "أخصائية اجتماعية وفريق رعاية تلطيفية يدعمانكما معًا. ستحصلان أيضًا على معلومات مكتوبة ورقم مباشر طوال اليوم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vill vara hemma så mycket som möjligt, inte på sjukhus.",
+   "ar": "أريد البقاء في المنزل قدر الإمكان لا في المستشفى."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det ska vi planera för med hemsjukvård och ASIH, avancerad sjukvård i hemmet. Vi tar en dag i taget och du bestämmer vad som är viktigt.",
+   "ar": "سنخطط عبر رعاية منزلية ورعاية طبية متقدمة في المنزل. نسير يومًا بيوم وأنت تقرر ما المهم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack för att ni var ärlig. Jag behöver tid att smälta detta med familjen.",
+   "ar": "شكرًا لصراحتك. أحتاج وقتًا مع العائلة لاستيعاب الخبر."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Tack för att ni kom båda två. Röntgen och vävnadsprovet är klara, och jag har ett svårt besked att lämna.",
+   "answer_start": 16.05,
+   "answer_lang": "ar",
+   "answer_text": "شكرًا لمجيئكما معًا. ظهرت نتائج التصوير وعينة النسيج ولدي خبر ثقيل أخبركما به.",
+   "end": 25.24
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 26.74,
+   "orig_lang": "ar",
+   "orig_text": "هل هو سرطان؟ قل مباشرة يا دكتور أريد معرفة الحقيقة.",
+   "answer_start": 37.91,
+   "answer_lang": "sv",
+   "answer_text": "Är det cancer? Säg det rakt ut, doktorn, jag vill veta sanningen.",
+   "end": 44.49
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 45.99,
+   "orig_lang": "sv",
+   "orig_text": "Ja. Provet visar bukspottkörtelcancer, och röntgen visar spridning till levern med flera metastaser.",
+   "answer_start": 62.2,
+   "answer_lang": "ar",
+   "answer_text": "نعم. العينة تظهر سرطان بنكرياس والتصوير يظهر انتشارًا إلى الكبد بنقائل كثيرة.",
+   "end": 70.96
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 72.46,
+   "orig_lang": "ar",
+   "orig_text": "لكن فقط نقص وزن وألم ظهر منذ شهرين. هل يمكن إزالته بعملية؟",
+   "answer_start": 84.75,
+   "answer_lang": "sv",
+   "answer_text": "Men jag har bara gått ner i vikt och haft ont i ryggen i två månader. Går det att operera bort?",
+   "end": 92.57
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 94.07,
+   "orig_lang": "sv",
+   "orig_text": "När cancern spridit sig till levern kan operation inte bota. Behandlingen riktas i stället mot att bromsa sjukdomen och lindra symtom.",
+   "answer_start": 113.8,
+   "answer_lang": "ar",
+   "answer_text": "بعد انتشار السرطان إلى الكبد العملية لا تستطيع الشفاء. العلاج يتحول إلى إبطاء المرض وتخفيف الأعراض.",
+   "end": 123.5
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 125.0,
+   "orig_lang": "ar",
+   "orig_text": "كم بقي لي من الوقت؟ أحتاج تخطيطًا للعائلة.",
+   "answer_start": 134.72,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid har jag kvar? Jag behöver planera för familjen.",
+   "end": 140.85
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 142.35,
+   "orig_lang": "sv",
+   "orig_text": "Det varierar mycket mellan individer. Utan behandling handlar det ofta om månader; med cellgifter kan en del leva längre, ibland över ett år. Jag kan inte lova en exakt tid.",
+   "answer_start": 169.59,
+   "answer_lang": "ar",
+   "answer_text": "يختلف فرديًا كثيرًا. دون علاج عادة أشهر؛ مع علاج كيميائي بعض الناس يعيشون أطول أحيانًا أكثر من سنة. لا أستطيع وعد وقت دقيق.",
+   "end": 183.32
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 184.82,
+   "orig_lang": "ar",
+   "orig_text": "العلاج الكيميائي يبدو مخيفًا. هل سأعاني كثيرًا بسببه؟",
+   "answer_start": 195.71,
+   "answer_lang": "sv",
+   "answer_text": "Cellgifter låter skrämmande. Blir jag väldigt sjuk av dem?",
+   "end": 202.05
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 203.55,
+   "orig_lang": "sv",
+   "orig_text": "Palliativ kemoterapi ges i lägre doser med målet livskvalitet. Illamående, trötthet och infektionsrisk förekommer, och vi kan pausa eller avsluta om nackdelarna överväger.",
+   "answer_start": 229.86,
+   "answer_lang": "ar",
+   "answer_text": "علاج كيميائي تلطيفي جرعته أقل وهدفه جودة حياة. قد يحدث غثيان وتعب وخطر عدوى وإذا الضرر أكبر من الفائدة نستطيع إيقافًا مؤقتًا أو نهائيًا.",
+   "end": 244.5
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 246.0,
+   "orig_lang": "ar",
+   "orig_text": "هل توجد تجارب سريرية أو رأي ثانٍ؟",
+   "answer_start": 252.82,
+   "answer_lang": "sv",
+   "answer_text": "Finns det kliniska studier eller en andra bedömning jag kan få?",
+   "end": 257.77
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 259.27,
+   "orig_lang": "sv",
+   "orig_text": "Ja, du har rätt till en andra bedömning, second opinion. Vi kan också kontrollera om det finns en studie som passar din tumörtyp.",
+   "answer_start": 278.37,
+   "answer_lang": "ar",
+   "answer_text": "نعم لك حق رأي ثانٍ. نستطيع أيضًا النظر هل توجد دراسة تناسب نوع ورمك.",
+   "end": 286.58
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 288.08,
+   "orig_lang": "ar",
+   "orig_text": "ألم الظهر أسوأ ليلًا. لا أكاد أنام.",
+   "answer_start": 297.33,
+   "answer_lang": "sv",
+   "answer_text": "Smärtan i ryggen är värst på natten. Jag sover nästan ingenting.",
+   "end": 304.24
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 305.74,
+   "orig_lang": "sv",
+   "orig_text": "Vi sätter in långtidsverkande morfin och en snabbverkande dos vid genombrottssmärta. Kontaktsjuksköterskan ringer dig varje vecka och justerar dosen.",
+   "answer_start": 326.26,
+   "answer_lang": "ar",
+   "answer_text": "سنستخدم مورفينًا طويل المفعول وجرعة سريعة عند ألم مفاجئ. ممرضة تواصل تتصل بك أسبوعيًا لتعديل الجرعة.",
+   "end": 337.35
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 338.85,
+   "orig_lang": "ar",
+   "orig_text": "زوجتي تبكي. هل يستطيع أحد الحديث معها؟",
+   "answer_start": 348.47,
+   "answer_lang": "sv",
+   "answer_text": "Min fru gråter. Finns det någon hon kan prata med?",
+   "end": 354.17
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 355.67,
+   "orig_lang": "sv",
+   "orig_text": "Kuratorn och det palliativa teamet stöttar er båda. Ni får också skriftlig information och ett direktnummer att ringa dygnet runt.",
+   "answer_start": 374.36,
+   "answer_lang": "ar",
+   "answer_text": "أخصائية اجتماعية وفريق رعاية تلطيفية يدعمانكما معًا. ستحصلان أيضًا على معلومات مكتوبة ورقم مباشر طوال اليوم.",
+   "end": 386.29
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 387.79,
+   "orig_lang": "ar",
+   "orig_text": "أريد البقاء في المنزل قدر الإمكان لا في المستشفى.",
+   "answer_start": 396.43,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill vara hemma så mycket som möjligt, inte på sjukhus.",
+   "end": 401.38
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 402.88,
+   "orig_lang": "sv",
+   "orig_text": "Det ska vi planera för med hemsjukvård och ASIH, avancerad sjukvård i hemmet. Vi tar en dag i taget och du bestämmer vad som är viktigt.",
+   "answer_start": 423.15,
+   "answer_lang": "ar",
+   "answer_text": "سنخطط عبر رعاية منزلية ورعاية طبية متقدمة في المنزل. نسير يومًا بيوم وأنت تقرر ما المهم.",
+   "end": 433.64
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 435.14,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا لصراحتك. أحتاج وقتًا مع العائلة لاستيعاب الخبر.",
+   "answer_start": 446.68,
+   "answer_lang": "sv",
+   "answer_text": "Tack för att ni var ärlig. Jag behöver tid att smälta detta med familjen.",
+   "end": 453.09
+  }
+ ],
+ "duration": 455.41
+}

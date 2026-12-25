@@ -1,0 +1,321 @@
+{
+ "title": "皮肤科：皮肤癌手术 (Hud – hudcanceroperation)",
+ "lang": "ar",
+ "stem": "tolk-med-hud-02-hudcancer",
+ "priority": 72,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Den pigmenterade förändringen på ryggen har vuxit till nio millimeter, är asymmetrisk och har flera färger. Dermatoskopi talar för malignt melanom.",
+   "ar": "الآفة المصطبغة على ظهرك نمت إلى تسعة مليمترات وغير متناظرة ومتعددة الألوان. منظار الجلد يشير إلى ورم ميلانيني خبيث."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är 55 år och har solat mycket. Måste den opereras bort direkt?",
+   "ar": "عمري خمسة وخمسون وأتعرض للشمس كثيرًا. هل يجب استئصالها فورًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, excision med två millimeters marginal för diagnos. Ingreppet görs i lokalbedövning och tar cirka 30 minuter.",
+   "ar": "نعم، أولًا استئصال بهامش مليمترين للتشخيص. عملية بتخدير موضعي حوالي ثلاثين دقيقة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När får jag patologsvaret?",
+   "ar": "متى تظهر نتيجة علم الأمراض؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Inom två till tre veckor. Viktigast är Breslowtjocklek, ulceration och om marginalerna är fria.",
+   "ar": "خلال أسبوعين إلى ثلاثة أسابيع. الأهم سماكة بريسلو والتقرح وهل حواف الاستئصال نظيفة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer om det verkligen är melanom?",
+   "ar": "ماذا إذا كان ورمًا ميلانينيًا فعلًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid tjocklek över 0,8 millimeter diskuteras utvidgad excision med en centimeters marginal och sentinel node-biopsi av portvaktskörteln.",
+   "ar": "عند سماكة فوق صفر فاصلة ثمانية مليمتر نناقش استئصالًا أوسع بهامش سنتيمتر واحد وخزعة العقدة اللمفاوية الحارسة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Varför undersöka lymfkörteln om den inte känns förstorad?",
+   "ar": "لماذا فحص العقد اللمفاوية إذا لم يُجس تورم؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Mikrometastaser kan finnas utan palpabel förstoring. Resultatet styr stadieindelning, uppföljning och eventuell immunterapi eller målriktad behandling.",
+   "ar": "قد توجد نقائل مجهرية لا تُجس. النتيجة تحدد المرحلة والمتابعة وهل يلزم علاج مناعي أو موجه."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur sköter jag såret efter operationen?",
+   "ar": "كيف أعتني بالجرح بعد العملية؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Håll förbandet torrt 48 timmar, duscha sedan försiktigt. Stygnen tas efter tio till fjorton dagar på ryggen. Sök vid ökande smärta, rodnad eller feber.",
+   "ar": "أبقِ الضماد جافًا ثمانٍ وأربعين ساعة، ثم دش بلطف. غرز الظهر تزال بعد عشرة إلى أربعة عشر يومًا. راجع الطبيب عند ألم أو ازدياد احمرار أو حمى."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Har mina barn ökad risk?",
+   "ar": "هل خطر أطفالي مرتفع؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, särskilt vid många nevi, ljus hud och familjehistoria. De bör kontrollera huden och undvika solbränna och solarium helt.",
+   "ar": "نعم، خاصة مع شامات كثيرة وجلد فاتح وتاريخ عائلي. يجب أن يفحصوا الجلد ويتجنبوا حروق الشمس وأسرّة التسمير تمامًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur ska jag skydda mig framöver?",
+   "ar": "كيف أحمي من الشمس لاحقًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Skugga mitt på dagen, kläder och hatt, solskydd SPF 50 som förnyas varannan timme utomhus. Undersök huden var tredje månad efter ABCDE-regeln.",
+   "ar": "ظل في منتصف النهار وملابس وقبعة وواقي شمس بعامل خمسين يعاد كل ساعتين في الخارج. افحص جلدك كل ثلاثة أشهر وفق قاعدة الأحرف الخمسة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur ofta blir det uppföljning om melanomet är tunt?",
+   "ar": "إذا كان الورم الميلانيني رقيقًا جدًا، كم المتابعة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid melanom under 0,8 millimeter utan ulceration ofta klinisk kontroll i fem år enligt nationellt vårdprogram, med helkroppsundersökning och lymfkörtelpalpation.",
+   "ar": "تحت صفر فاصلة ثمانية مليمتر دون تقرح، وفق الخطة الوطنية غالبًا متابعة سريرية خمس سنوات بفحص جسم كامل وجس عقد لمفاوية."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är orolig men vill göra allt som behövs. Boka operationen så snart som möjligt.",
+   "ar": "أنا قلق لكن أريد فعل كل ما يلزم. احجز العملية بأسرع ما يمكن."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Den pigmenterade förändringen på ryggen har vuxit till nio millimeter, är asymmetrisk och har flera färger. Dermatoskopi talar för malignt melanom.",
+   "answer_start": 21.25,
+   "answer_lang": "ar",
+   "answer_text": "الآفة المصطبغة على ظهرك نمت إلى تسعة مليمترات وغير متناظرة ومتعددة الألوان. منظار الجلد يشير إلى ورم ميلانيني خبيث.",
+   "end": 33.73
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 35.23,
+   "orig_lang": "ar",
+   "orig_text": "عمري خمسة وخمسون وأتعرض للشمس كثيرًا. هل يجب استئصالها فورًا؟",
+   "answer_start": 47.29,
+   "answer_lang": "sv",
+   "answer_text": "Jag är 55 år och har solat mycket. Måste den opereras bort direkt?",
+   "end": 54.74
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 56.24,
+   "orig_lang": "sv",
+   "orig_text": "Ja, excision med två millimeters marginal för diagnos. Ingreppet görs i lokalbedövning och tar cirka 30 minuter.",
+   "answer_start": 75.57,
+   "answer_lang": "ar",
+   "answer_text": "نعم، أولًا استئصال بهامش مليمترين للتشخيص. عملية بتخدير موضعي حوالي ثلاثين دقيقة.",
+   "end": 85.43
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 86.93,
+   "orig_lang": "ar",
+   "orig_text": "متى تظهر نتيجة علم الأمراض؟",
+   "answer_start": 93.14,
+   "answer_lang": "sv",
+   "answer_text": "När får jag patologsvaret?",
+   "end": 96.41
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 97.91,
+   "orig_lang": "sv",
+   "orig_text": "Inom två till tre veckor. Viktigast är Breslowtjocklek, ulceration och om marginalerna är fria.",
+   "answer_start": 114.72,
+   "answer_lang": "ar",
+   "answer_text": "خلال أسبوعين إلى ثلاثة أسابيع. الأهم سماكة بريسلو والتقرح وهل حواف الاستئصال نظيفة.",
+   "end": 123.65
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 125.15,
+   "orig_lang": "ar",
+   "orig_text": "ماذا إذا كان ورمًا ميلانينيًا فعلًا؟",
+   "answer_start": 131.6,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om det verkligen är melanom?",
+   "end": 135.42
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 136.92,
+   "orig_lang": "sv",
+   "orig_text": "Vid tjocklek över 0,8 millimeter diskuteras utvidgad excision med en centimeters marginal och sentinel node-biopsi av portvaktskörteln.",
+   "answer_start": 155.65,
+   "answer_lang": "ar",
+   "answer_text": "عند سماكة فوق صفر فاصلة ثمانية مليمتر نناقش استئصالًا أوسع بهامش سنتيمتر واحد وخزعة العقدة اللمفاوية الحارسة.",
+   "end": 166.52
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 168.02,
+   "orig_lang": "ar",
+   "orig_text": "لماذا فحص العقد اللمفاوية إذا لم يُجس تورم؟",
+   "answer_start": 175.82,
+   "answer_lang": "sv",
+   "answer_text": "Varför undersöka lymfkörteln om den inte känns förstorad?",
+   "end": 180.82
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 182.32,
+   "orig_lang": "sv",
+   "orig_text": "Mikrometastaser kan finnas utan palpabel förstoring. Resultatet styr stadieindelning, uppföljning och eventuell immunterapi eller målriktad behandling.",
+   "answer_start": 205.58,
+   "answer_lang": "ar",
+   "answer_text": "قد توجد نقائل مجهرية لا تُجس. النتيجة تحدد المرحلة والمتابعة وهل يلزم علاج مناعي أو موجه.",
+   "end": 216.1
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 217.6,
+   "orig_lang": "ar",
+   "orig_text": "كيف أعتني بالجرح بعد العملية؟",
+   "answer_start": 223.86,
+   "answer_lang": "sv",
+   "answer_text": "Hur sköter jag såret efter operationen?",
+   "end": 227.73
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 229.23,
+   "orig_lang": "sv",
+   "orig_text": "Håll förbandet torrt 48 timmar, duscha sedan försiktigt. Stygnen tas efter tio till fjorton dagar på ryggen. Sök vid ökande smärta, rodnad eller feber.",
+   "answer_start": 255.49,
+   "answer_lang": "ar",
+   "answer_text": "أبقِ الضماد جافًا ثمانٍ وأربعين ساعة، ثم دش بلطف. غرز الظهر تزال بعد عشرة إلى أربعة عشر يومًا. راجع الطبيب عند ألم أو ازدياد احمرار أو حمى.",
+   "end": 269.94
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 271.44,
+   "orig_lang": "ar",
+   "orig_text": "هل خطر أطفالي مرتفع؟",
+   "answer_start": 277.36,
+   "answer_lang": "sv",
+   "answer_text": "Har mina barn ökad risk?",
+   "end": 280.69
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 282.19,
+   "orig_lang": "sv",
+   "orig_text": "Ja, särskilt vid många nevi, ljus hud och familjehistoria. De bör kontrollera huden och undvika solbränna och solarium helt.",
+   "answer_start": 302.93,
+   "answer_lang": "ar",
+   "answer_text": "نعم، خاصة مع شامات كثيرة وجلد فاتح وتاريخ عائلي. يجب أن يفحصوا الجلد ويتجنبوا حروق الشمس وأسرّة التسمير تمامًا.",
+   "end": 315.14
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 316.64,
+   "orig_lang": "ar",
+   "orig_text": "كيف أحمي من الشمس لاحقًا؟",
+   "answer_start": 322.64,
+   "answer_lang": "sv",
+   "answer_text": "Hur ska jag skydda mig framöver?",
+   "end": 325.81
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 327.31,
+   "orig_lang": "sv",
+   "orig_text": "Skugga mitt på dagen, kläder och hatt, solskydd SPF 50 som förnyas varannan timme utomhus. Undersök huden var tredje månad efter ABCDE-regeln.",
+   "answer_start": 350.73,
+   "answer_lang": "ar",
+   "answer_text": "ظل في منتصف النهار وملابس وقبعة وواقي شمس بعامل خمسين يعاد كل ساعتين في الخارج. افحص جلدك كل ثلاثة أشهر وفق قاعدة الأحرف الخمسة.",
+   "end": 364.02
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 365.52,
+   "orig_lang": "ar",
+   "orig_text": "إذا كان الورم الميلانيني رقيقًا جدًا، كم المتابعة؟",
+   "answer_start": 373.97,
+   "answer_lang": "sv",
+   "answer_text": "Hur ofta blir det uppföljning om melanomet är tunt?",
+   "end": 378.81
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 380.31,
+   "orig_lang": "sv",
+   "orig_text": "Vid melanom under 0,8 millimeter utan ulceration ofta klinisk kontroll i fem år enligt nationellt vårdprogram, med helkroppsundersökning och lymfkörtelpalpation.",
+   "answer_start": 401.94,
+   "answer_lang": "ar",
+   "answer_text": "تحت صفر فاصلة ثمانية مليمتر دون تقرح، وفق الخطة الوطنية غالبًا متابعة سريرية خمس سنوات بفحص جسم كامل وجس عقد لمفاوية.",
+   "end": 414.78
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 416.28,
+   "orig_lang": "ar",
+   "orig_text": "أنا قلق لكن أريد فعل كل ما يلزم. احجز العملية بأسرع ما يمكن.",
+   "answer_start": 428.15,
+   "answer_lang": "sv",
+   "answer_text": "Jag är orolig men vill göra allt som behövs. Boka operationen så snart som möjligt.",
+   "end": 436.0
+  }
+ ],
+ "duration": 438.32
+}

@@ -1,0 +1,223 @@
+{
+ "title": "医疗通用02 过敏与既往病史 (Allergi och sjukhistoria)",
+ "lang": "ar",
+ "stem": "tolk-med-uni-02-allergi-sjukhistoria",
+ "domain": "universal",
+ "group": "universal",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Är du allergisk mot någon medicin, till exempel penicillin eller smärtstillande tabletter?",
+   "ar": "هل لديك حساسية تجاه أي دواء، مثل البنسلين أو مسكنات الألم؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, jag får utslag och klåda av penicillin. Det hände när jag var barn i Kina.",
+   "ar": "نعم، البنسلين يسبب لي طفح جلدي وحكة. حدث ذلك عندما كنت طفلاً في الصين."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det noterar jag tydligt i journalen. Reagerar du på kontrastmedel, latex eller någon mat?",
+   "ar": "سأذكر ذلك بوضوح في سجلي الطبي. هل كان لديك رد فعل تجاه وسائط التباين أو اللاتكس أو بعض الأطعمة؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tål inte skaldjur, läpparna svullnar. Latex och kontrast har jag aldrig provat.",
+   "ar": "لا أستطيع أكل المحار، وسوف تنتفخ شفتي. لم أتعرض مطلقًا لللاتكس أو وسائط التباين."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du några kroniska sjukdomar, som diabetes, astma, högt blodtryck eller hjärtsjukdom?",
+   "ar": "هل تعاني من حالة طبية مزمنة، مثل مرض السكري أو الربو أو ارتفاع ضغط الدم أو أمراض القلب؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har högt blodtryck sedan fem år och lite förhöjt blodsocker, men ingen diabetes ännu.",
+   "ar": "أعاني من ارتفاع ضغط الدم منذ خمس سنوات ومستوى السكر في الدم مرتفع قليلاً، لكني لست مصاباً بالسكري بعد."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du opererats någon gång eller legat på sjukhus för något allvarligt?",
+   "ar": "هل أجريت أي عملية جراحية؟ أو هل سبق لك أن دخلت المستشفى بسبب مرض خطير؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag opererade blindtarmen för tio år sedan. Annars har jag aldrig legat på sjukhus.",
+   "ar": "لقد أجريت لي عملية جراحية للزائدة الدودية منذ عشر سنوات. وبصرف النظر عن ذلك، لم أدخل المستشفى قط."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Finns det sjukdomar i familjen, till exempel hjärtinfarkt, stroke eller cancer hos föräldrarna?",
+   "ar": "هل هناك أي أمراض في العائلة، مثل إصابة أحد الوالدين باحتشاء عضلة القلب أو السكتة الدماغية أو السرطان؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min far dog i hjärtinfarkt vid sextio års ålder. Min mor har diabetes typ två.",
+   "ar": "توفي والدي بسبب احتشاء عضلة القلب عن عمر يناهز الستين. والدتي مصابة بداء السكري من النوع الثاني."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Röker du eller dricker alkohol regelbundet? Det påverkar både diagnos och behandling.",
+   "ar": "هل تدخن أو تشرب بانتظام؟ وهذا يؤثر على التشخيص والعلاج."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag slutade röka för tre år sedan. Alkohol dricker jag sällan, kanske ett glas vid högtider.",
+   "ar": "لقد أقلعت عن التدخين منذ ثلاث سنوات. نادرًا ما أشرب الكحول، وربما كأسًا خلال المهرجانات."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Är du allergisk mot någon medicin, till exempel penicillin eller smärtstillande tabletter?",
+   "answer_start": 12.59,
+   "answer_lang": "ar",
+   "answer_text": "هل لديك حساسية تجاه أي دواء، مثل البنسلين أو مسكنات الألم؟",
+   "end": 19.0
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 20.5,
+   "orig_lang": "ar",
+   "orig_text": "نعم، البنسلين يسبب لي طفح جلدي وحكة. حدث ذلك عندما كنت طفلاً في الصين.",
+   "answer_start": 34.99,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag får utslag och klåda av penicillin. Det hände när jag var barn i Kina.",
+   "end": 42.89
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 44.39,
+   "orig_lang": "sv",
+   "orig_text": "Det noterar jag tydligt i journalen. Reagerar du på kontrastmedel, latex eller någon mat?",
+   "answer_start": 60.6,
+   "answer_lang": "ar",
+   "answer_text": "سأذكر ذلك بوضوح في سجلي الطبي. هل كان لديك رد فعل تجاه وسائط التباين أو اللاتكس أو بعض الأطعمة؟",
+   "end": 70.72
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 72.22,
+   "orig_lang": "ar",
+   "orig_text": "لا أستطيع أكل المحار، وسوف تنتفخ شفتي. لم أتعرض مطلقًا لللاتكس أو وسائط التباين.",
+   "answer_start": 87.6,
+   "answer_lang": "sv",
+   "answer_text": "Jag tål inte skaldjur, läpparna svullnar. Latex och kontrast har jag aldrig provat.",
+   "end": 95.98
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 97.48,
+   "orig_lang": "sv",
+   "orig_text": "Har du några kroniska sjukdomar, som diabetes, astma, högt blodtryck eller hjärtsjukdom?",
+   "answer_start": 112.09,
+   "answer_lang": "ar",
+   "answer_text": "هل تعاني من حالة طبية مزمنة، مثل مرض السكري أو الربو أو ارتفاع ضغط الدم أو أمراض القلب؟",
+   "end": 120.45
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 121.95,
+   "orig_lang": "ar",
+   "orig_text": "أعاني من ارتفاع ضغط الدم منذ خمس سنوات ومستوى السكر في الدم مرتفع قليلاً، لكني لست مصاباً بالسكري بعد.",
+   "answer_start": 137.56,
+   "answer_lang": "sv",
+   "answer_text": "Jag har högt blodtryck sedan fem år och lite förhöjt blodsocker, men ingen diabetes ännu.",
+   "end": 144.73
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 146.23,
+   "orig_lang": "sv",
+   "orig_text": "Har du opererats någon gång eller legat på sjukhus för något allvarligt?",
+   "answer_start": 156.95,
+   "answer_lang": "ar",
+   "answer_text": "هل أجريت أي عملية جراحية؟ أو هل سبق لك أن دخلت المستشفى بسبب مرض خطير؟",
+   "end": 165.11
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 166.61,
+   "orig_lang": "ar",
+   "orig_text": "لقد أجريت لي عملية جراحية للزائدة الدودية منذ عشر سنوات. وبصرف النظر عن ذلك، لم أدخل المستشفى قط.",
+   "answer_start": 185.13,
+   "answer_lang": "sv",
+   "answer_text": "Jag opererade blindtarmen för tio år sedan. Annars har jag aldrig legat på sjukhus.",
+   "end": 193.0
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 194.5,
+   "orig_lang": "sv",
+   "orig_text": "Finns det sjukdomar i familjen, till exempel hjärtinfarkt, stroke eller cancer hos föräldrarna?",
+   "answer_start": 207.67,
+   "answer_lang": "ar",
+   "answer_text": "هل هناك أي أمراض في العائلة، مثل إصابة أحد الوالدين باحتشاء عضلة القلب أو السكتة الدماغية أو السرطان؟",
+   "end": 217.01
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 218.51,
+   "orig_lang": "ar",
+   "orig_text": "توفي والدي بسبب احتشاء عضلة القلب عن عمر يناهز الستين. والدتي مصابة بداء السكري من النوع الثاني.",
+   "answer_start": 234.97,
+   "answer_lang": "sv",
+   "answer_text": "Min far dog i hjärtinfarkt vid sextio års ålder. Min mor har diabetes typ två.",
+   "end": 242.87
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 244.37,
+   "orig_lang": "sv",
+   "orig_text": "Röker du eller dricker alkohol regelbundet? Det påverkar både diagnos och behandling.",
+   "answer_start": 259.78,
+   "answer_lang": "ar",
+   "answer_text": "هل تدخن أو تشرب بانتظام؟ وهذا يؤثر على التشخيص والعلاج.",
+   "end": 266.57
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 268.07,
+   "orig_lang": "ar",
+   "orig_text": "لقد أقلعت عن التدخين منذ ثلاث سنوات. نادرًا ما أشرب الكحول، وربما كأسًا خلال المهرجانات.",
+   "answer_start": 284.43,
+   "answer_lang": "sv",
+   "answer_text": "Jag slutade röka för tre år sedan. Alkohol dricker jag sällan, kanske ett glas vid högtider.",
+   "end": 293.09
+  }
+ ],
+ "duration": 295.14
+}

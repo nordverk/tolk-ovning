@@ -1,0 +1,321 @@
+{
+ "title": "社区门诊：失眠 (Vårdcentral – sömnlöshet)",
+ "lang": "ar",
+ "stem": "tolk-med-vardcentral-11-somnlosa",
+ "priority": 11,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, välkommen. Du söker för sömnproblem. Beskriv hur en vanlig natt ser ut.",
+   "ar": "مرحبًا وأهلًا بك. جئت بسبب مشاكل النوم. صف لي ليلة عادية."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det tar över en timme att somna, och sedan vaknar jag vid tre på natten och ligger vaken länge. Så har det varit i fyra månader.",
+   "ar": "أحتاج أكثر من ساعة للنوم، ثم أستيقظ في الثالثة ليلًا وأبقى مستلقيًا طويلًا دون نوم. هذا منذ أربعة أشهر."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hur påverkar det dagarna? Och snarkar du, eller har någon märkt andningsuppehåll när du sover?",
+   "ar": "كيف يؤثر ذلك نهارًا؟ هل تشخر؟ هل لاحظ أحد توقف تنفسك أثناء النوم؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är trött och okoncentrerad på jobbet. Min fru säger att jag snarkar högt, men några uppehåll har hon inte märkt.",
+   "ar": "أنا متعب نهارًا ولا أركز في العمل. تقول زوجتي إن شخيري عالٍ، لكنها لم تلاحظ توقف التنفس."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hur ser dina vanor ut: kaffe, alkohol, tupplurar och skärmar på kvällen?",
+   "ar": "كيف عاداتك: القهوة والكحول والقيلولة والشاشات في المساء؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag dricker kaffe fram till klockan fyra på eftermiddagen, tar en tupplur efter jobbet och tittar på mobilen i sängen. Ibland tar jag ett glas vin för att somna.",
+   "ar": "أشرب القهوة حتى الرابعة عصرًا، وأنام قليلًا بعد العمل، وأنظر إلى الهاتف في السرير. وأحيانًا أشرب كأس نبيذ للمساعدة على النوم."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Alkohol kan hjälpa dig att somna men försämrar sömnkvaliteten och gör att du vaknar tidigt. Har du mycket stress eller nedstämdhet också?",
+   "ar": "الكحول قد يساعدك على النوم لكنه يخفض جودة النوم ويسبب الاستيقاظ المبكر. هل لديك توتر كبير أو مزاج منخفض؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jobbet är stressigt, men jag känner mig inte deprimerad. Tankarna bara snurrar när jag lägger mig. Kan jag få sömntabletter? Min kollega har zopiklon och säger att de fungerar bra.",
+   "ar": "ضغط العمل كبير، لكن لا أشعر بالاكتئاب. فقط ما إن أستلقي حتى لا يتوقف عقلي. هل يمكنك وصف منوّم لي؟ لدى زميلي زوبيكلون ويقول إنه فعال جدًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Sömntabletter kan hjälpa kortvarigt men ger beroende och sämre sömn på sikt. Förstahandsbehandlingen vid långvarig sömnlöshet är KBT mot insomnia, som har bättre långtidseffekt.",
+   "ar": "المنومات فعالة قصيرًا لكنها على المدى الطويل تسبب الاعتماد ونومًا أسوأ. علاج الخط الأول للأرق المزمن هو العلاج المعرفي السلوكي للأرق، وتأثيره الطويل أفضل."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad innebär den behandlingen konkret?",
+   "ar": "ماذا يشمل هذا العلاج عمليًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Bland annat fasta tider, att bara använda sängen för sömn, och att gå upp om du legat vaken mer än tjugo minuter. Jag remitterar dig till vår KBT-behandling för sömn.",
+   "ar": "يشمل روتينًا ثابتًا، وأن يكون السرير للنوم فقط، والنهوض إذا لم تنم بعد عشرين دقيقة. سأحوّلك إلى علاج النوم المعرفي السلوكي لدينا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad kan jag börja med redan nu?",
+   "ar": "بماذا يمكنني البدء الآن؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Stig upp samma tid varje dag, till exempel halv sju, undvik kaffe efter klockan tolv, slopa tuppluren och lägg mobilen utanför sovrummet. Få dagsljus på morgonen.",
+   "ar": "استيقظ في الوقت نفسه كل يوم، مثلًا السادسة والنصف؛ لا قهوة بعد الظهر؛ ألغِ القيلولة؛ واترك الهاتف خارج غرفة النوم. وتعرّض لضوء النهار صباحًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag skriva upp hur jag sover?",
+   "ar": "هل يجب تسجيل النوم؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, för sömndagbok i två veckor: när du lägger dig, somnar, vaknar och stiger upp. Ta med den vid uppföljningen om fyra veckor.",
+   "ar": "نعم، سجل مذكرة نوم لأسبوعين: وقت الذهاب إلى السرير والنوم والاستيقاظ والنهوض. أحضرها في متابعة بعد أربعة أسابيع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om snarkningen är ett problem, då?",
+   "ar": "ماذا إذا كان الشخير مشكلة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om din fru märker andningsuppehåll, eller om du vaknar med huvudvärk och är mycket trött trots tillräcklig sömn, gör vi en sömnapnéutredning. Annars ses vi om fyra veckor.",
+   "ar": "إذا لاحظت زوجتك توقف التنفس، أو استيقظت بصداع وبقيت متعبًا رغم نوم كافٍ، سنجري فحص انقطاع النفس أثناء النوم. وإلا نلتقي بعد أربعة أسابيع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, jag provar det här i stället för tabletter.",
+   "ar": "شكرًا، سأجرب هذه الطرق أولًا دون دواء."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, välkommen. Du söker för sömnproblem. Beskriv hur en vanlig natt ser ut.",
+   "answer_start": 16.94,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا وأهلًا بك. جئت بسبب مشاكل النوم. صف لي ليلة عادية.",
+   "end": 24.96
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 26.46,
+   "orig_lang": "ar",
+   "orig_text": "أحتاج أكثر من ساعة للنوم، ثم أستيقظ في الثالثة ليلًا وأبقى مستلقيًا طويلًا دون نوم. هذا منذ أربعة أشهر.",
+   "answer_start": 43.9,
+   "answer_lang": "sv",
+   "answer_text": "Det tar över en timme att somna, och sedan vaknar jag vid tre på natten och ligger vaken länge. Så har det varit i fyra månader.",
+   "end": 53.43
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 54.93,
+   "orig_lang": "sv",
+   "orig_text": "Hur påverkar det dagarna? Och snarkar du, eller har någon märkt andningsuppehåll när du sover?",
+   "answer_start": 70.16,
+   "answer_lang": "ar",
+   "answer_text": "كيف يؤثر ذلك نهارًا؟ هل تشخر؟ هل لاحظ أحد توقف تنفسك أثناء النوم؟",
+   "end": 79.11
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 80.61,
+   "orig_lang": "ar",
+   "orig_text": "أنا متعب نهارًا ولا أركز في العمل. تقول زوجتي إن شخيري عالٍ، لكنها لم تلاحظ توقف التنفس.",
+   "answer_start": 95.99,
+   "answer_lang": "sv",
+   "answer_text": "Jag är trött och okoncentrerad på jobbet. Min fru säger att jag snarkar högt, men några uppehåll har hon inte märkt.",
+   "end": 105.81
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 107.31,
+   "orig_lang": "sv",
+   "orig_text": "Hur ser dina vanor ut: kaffe, alkohol, tupplurar och skärmar på kvällen?",
+   "answer_start": 120.19,
+   "answer_lang": "ar",
+   "answer_text": "كيف عاداتك: القهوة والكحول والقيلولة والشاشات في المساء؟",
+   "end": 126.22
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 127.72,
+   "orig_lang": "ar",
+   "orig_text": "أشرب القهوة حتى الرابعة عصرًا، وأنام قليلًا بعد العمل، وأنظر إلى الهاتف في السرير. وأحيانًا أشرب كأس نبيذ للمساعدة على النوم.",
+   "answer_start": 148.01,
+   "answer_lang": "sv",
+   "answer_text": "Jag dricker kaffe fram till klockan fyra på eftermiddagen, tar en tupplur efter jobbet och tittar på mobilen i sängen. Ibland tar jag ett glas vin för att somna.",
+   "end": 159.04
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 160.54,
+   "orig_lang": "sv",
+   "orig_text": "Alkohol kan hjälpa dig att somna men försämrar sömnkvaliteten och gör att du vaknar tidigt. Har du mycket stress eller nedstämdhet också?",
+   "answer_start": 180.3,
+   "answer_lang": "ar",
+   "answer_text": "الكحول قد يساعدك على النوم لكنه يخفض جودة النوم ويسبب الاستيقاظ المبكر. هل لديك توتر كبير أو مزاج منخفض؟",
+   "end": 191.68
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 193.18,
+   "orig_lang": "ar",
+   "orig_text": "ضغط العمل كبير، لكن لا أشعر بالاكتئاب. فقط ما إن أستلقي حتى لا يتوقف عقلي. هل يمكنك وصف منوّم لي؟ لدى زميلي زوبيكلون ويقول إنه فعال جدًا.",
+   "answer_start": 218.81,
+   "answer_lang": "sv",
+   "answer_text": "Jobbet är stressigt, men jag känner mig inte deprimerad. Tankarna bara snurrar när jag lägger mig. Kan jag få sömntabletter? Min kollega har zopiklon och säger att de fungerar bra.",
+   "end": 234.3
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 235.8,
+   "orig_lang": "sv",
+   "orig_text": "Sömntabletter kan hjälpa kortvarigt men ger beroende och sämre sömn på sikt. Förstahandsbehandlingen vid långvarig sömnlöshet är KBT mot insomnia, som har bättre långtidseffekt.",
+   "answer_start": 261.31,
+   "answer_lang": "ar",
+   "answer_text": "المنومات فعالة قصيرًا لكنها على المدى الطويل تسبب الاعتماد ونومًا أسوأ. علاج الخط الأول للأرق المزمن هو العلاج المعرفي السلوكي للأرق، وتأثيره الطويل أفضل.",
+   "end": 276.07
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 277.57,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يشمل هذا العلاج عمليًا؟",
+   "answer_start": 283.78,
+   "answer_lang": "sv",
+   "answer_text": "Vad innebär den behandlingen konkret?",
+   "end": 287.58
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 289.08,
+   "orig_lang": "sv",
+   "orig_text": "Bland annat fasta tider, att bara använda sängen för sömn, och att gå upp om du legat vaken mer än tjugo minuter. Jag remitterar dig till vår KBT-behandling för sömn.",
+   "answer_start": 312.39,
+   "answer_lang": "ar",
+   "answer_text": "يشمل روتينًا ثابتًا، وأن يكون السرير للنوم فقط، والنهوض إذا لم تنم بعد عشرين دقيقة. سأحوّلك إلى علاج النوم المعرفي السلوكي لدينا.",
+   "end": 325.61
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 327.11,
+   "orig_lang": "ar",
+   "orig_text": "بماذا يمكنني البدء الآن؟",
+   "answer_start": 333.11,
+   "answer_lang": "sv",
+   "answer_text": "Vad kan jag börja med redan nu?",
+   "end": 336.18
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 337.68,
+   "orig_lang": "sv",
+   "orig_text": "Stig upp samma tid varje dag, till exempel halv sju, undvik kaffe efter klockan tolv, slopa tuppluren och lägg mobilen utanför sovrummet. Få dagsljus på morgonen.",
+   "answer_start": 362.09,
+   "answer_lang": "ar",
+   "answer_text": "استيقظ في الوقت نفسه كل يوم، مثلًا السادسة والنصف؛ لا قهوة بعد الظهر؛ ألغِ القيلولة؛ واترك الهاتف خارج غرفة النوم. وتعرّض لضوء النهار صباحًا.",
+   "end": 376.39
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 377.89,
+   "orig_lang": "ar",
+   "orig_text": "هل يجب تسجيل النوم؟",
+   "answer_start": 383.6,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag skriva upp hur jag sover?",
+   "end": 387.06
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 388.56,
+   "orig_lang": "sv",
+   "orig_text": "Ja, för sömndagbok i två veckor: när du lägger dig, somnar, vaknar och stiger upp. Ta med den vid uppföljningen om fyra veckor.",
+   "answer_start": 409.82,
+   "answer_lang": "ar",
+   "answer_text": "نعم، سجل مذكرة نوم لأسبوعين: وقت الذهاب إلى السرير والنوم والاستيقاظ والنهوض. أحضرها في متابعة بعد أربعة أسابيع.",
+   "end": 421.8
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 423.3,
+   "orig_lang": "ar",
+   "orig_text": "ماذا إذا كان الشخير مشكلة؟",
+   "answer_start": 429.54,
+   "answer_lang": "sv",
+   "answer_text": "Om snarkningen är ett problem, då?",
+   "end": 433.44
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 434.94,
+   "orig_lang": "sv",
+   "orig_text": "Om din fru märker andningsuppehåll, eller om du vaknar med huvudvärk och är mycket trött trots tillräcklig sömn, gör vi en sömnapnéutredning. Annars ses vi om fyra veckor.",
+   "answer_start": 458.29,
+   "answer_lang": "ar",
+   "answer_text": "إذا لاحظت زوجتك توقف التنفس، أو استيقظت بصداع وبقيت متعبًا رغم نوم كافٍ، سنجري فحص انقطاع النفس أثناء النوم. وإلا نلتقي بعد أربعة أسابيع.",
+   "end": 472.33
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 473.83,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا، سأجرب هذه الطرق أولًا دون دواء.",
+   "answer_start": 481.44,
+   "answer_lang": "sv",
+   "answer_text": "Tack, jag provar det här i stället för tabletter.",
+   "end": 485.66
+  }
+ ],
+ "duration": 487.97
+}

@@ -1,0 +1,321 @@
+{
+ "title": "跨科：家属会议与 vårdplanering / SIP (Vårdplanering och SIP)",
+ "lang": "ar",
+ "stem": "tolk-med-tvar-07-vardplanering",
+ "priority": 110,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Välkomna till vårdplaneringen inför utskrivningen. Här sitter läkare, sjuksköterska, fysioterapeut, biståndshandläggare från kommunen och din dotter.",
+   "ar": "أهلًا بك في اجتماع تخطيط رعاية قبل الخروج. هنا طبيب وممرضة وأخصائية علاج طبيعي ومقيمة مساعدة بلدية وابنتك."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vill hem till min lägenhet, men benen är svaga efter höftoperationen och jag bor på andra våningen.",
+   "ar": "أريد العودة إلى شقتي لكن ساقاي ضعيفتان بعد عملية ورك وأعيش في الطابق الثاني."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Fysioterapeuten bedömer att du klarar tio meter med rollator men inte trappor säkert ännu. Därför föreslår vi korttidsboende i två veckor med daglig träning.",
+   "ar": "أخصائية العلاج الطبيعي تقيم أنك تستطيع المشي بمشاية عشرة أمتار لكن لا درج بأمان بعد. لذلك ننصح إقامة قصيرة أسبوعين مع تدريب يومي."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min dotter arbetar och kan bara hjälpa på helgerna. Vem hjälper mig med dusch och mat hemma sedan?",
+   "ar": "ابنتي تعمل وتستطيع المساعدة في عطلة نهاية الأسبوع فقط. بعدها من يساعدني في الاستحمام والطبخ في المنزل؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Biståndshandläggaren beviljar hemtjänst tre gånger om dagen: morgonhjälp med hygien, lunch och kvällsbesök, plus trygghetslarm och matdistribution.",
+   "ar": "مقيمة المساعدة وافقت خدمة منزلية ثلاث مرات يوميًا مساعدة نظافة صباحًا وغداء وزيارة مساء إضافة إنذار طوارئ وتوصيل طعام."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Medicinerna är många. Jag blandar ihop morgon- och kvällstabletterna.",
+   "ar": "أدوية كثيرة. لا أميز أقراص صباح ومساء."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Regionen ordnar dosdispensering, ApoDos, och hemsjukvården ger injektionen mot blodpropp i tio dagar till.",
+   "ar": "المنطقة ترتب أكياس جرعات مقسمة ورعاية منزلية تحقن إبر وقاية جلطة عشرة أيام أخرى."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vem håller ihop allt så att inget faller mellan stolarna mellan sjukhuset och kommunen?",
+   "ar": "من ينسق كل شيء حتى لا يضيع شيء بين مستشفى وبلدية؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi upprättar en samordnad individuell plan, SIP, med fast vårdkontakt på vårdcentralen. Planen beskriver vem som gör vad och när uppföljningen sker.",
+   "ar": "سنضع خطة فردية منسقة وفي المركز الصحي جهة اتصال رعاية ثابتة. الخطة تكتب من يفعل ماذا ومتى متابعة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Dottern vill veta om hon får information om min vård. Jag säger ja till det.",
+   "ar": "ابنتي تريد معرفة هل تستطيع الحصول على معلومات رعايتي. أوافق."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ditt samtycke dokumenteras i journalen. Hon blir kontaktperson och kallas till uppföljningsmötet om två veckor.",
+   "ar": "موافقتك توثق في السجل. تصبح جهة اتصال وتدعى اجتماع متابعة بعد أسبوعين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag behöver en duschstol och förhöjd toalettsits. Vem ordnar hjälpmedel?",
+   "ar": "أحتاج كرسي دش ومقعد مرحاض مرتفعًا. من يرتب وسائل مساعدة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Arbetsterapeuten beställer hjälpmedlen och de levereras hem innan du flyttar från korttidsboendet. Bostadsanpassning för handtag i badrummet ansöks hos kommunen.",
+   "ar": "أخصائية العلاج الوظيفي تطلب الوسائل وتوصل إلى المنزل قبل مغادرتك إقامة قصيرة. تعديل سكن مقابض حمام يطلب من بلدية."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer om jag blir sämre hemma på natten?",
+   "ar": "ماذا إذا ساءت حالتي ليلًا في المنزل؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tryck på trygghetslarmet så kommer hemtjänstens nattpatrull. Vid akut sjukdom ringer du 112, och fast vårdkontakt informeras nästa vardag.",
+   "ar": "اضغط إنذار طوارئ ودورية خدمة منزلية ليلية تأتي. مرض حاد اتصل برقم واحد واحد اثنين وجهة اتصال ثابتة تعلم يوم عمل تالٍ."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag accepterar korttidsboendet om målet är att komma hem efter två veckor.",
+   "ar": "إذا الهدف عودة منزل بعد أسبوعين أقبل إقامة قصيرة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Målet skrivs in i SIP-planen: hemgång med hemtjänst och träning. Vi utvärderar tillsammans den fjortonde dagen och justerar insatserna efter ditt behov.",
+   "ar": "الهدف يكتب في خطة منسقة عودة منزل مع خدمة منزلية وتدريب. نقيم معًا في اليوم الرابع عشر ونعدل خدمة حسب حاجتك."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack alla. Det känns tryggt att dottern och jag vet vem vi ska ringa.",
+   "ar": "شكرًا لكم جميعًا. ابنتي وأنا نعرف بمن نتصل وشعور مطمئن."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkomna till vårdplaneringen inför utskrivningen. Här sitter läkare, sjuksköterska, fysioterapeut, biståndshandläggare från kommunen och din dotter.",
+   "answer_start": 22.51,
+   "answer_lang": "ar",
+   "answer_text": "أهلًا بك في اجتماع تخطيط رعاية قبل الخروج. هنا طبيب وممرضة وأخصائية علاج طبيعي ومقيمة مساعدة بلدية وابنتك.",
+   "end": 34.78
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 36.28,
+   "orig_lang": "ar",
+   "orig_text": "أريد العودة إلى شقتي لكن ساقاي ضعيفتان بعد عملية ورك وأعيش في الطابق الثاني.",
+   "answer_start": 48.06,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill hem till min lägenhet, men benen är svaga efter höftoperationen och jag bor på andra våningen.",
+   "end": 55.27
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 56.77,
+   "orig_lang": "sv",
+   "orig_text": "Fysioterapeuten bedömer att du klarar tio meter med rollator men inte trappor säkert ännu. Därför föreslår vi korttidsboende i två veckor med daglig träning.",
+   "answer_start": 79.37,
+   "answer_lang": "ar",
+   "answer_text": "أخصائية العلاج الطبيعي تقيم أنك تستطيع المشي بمشاية عشرة أمتار لكن لا درج بأمان بعد. لذلك ننصح إقامة قصيرة أسبوعين مع تدريب يومي.",
+   "end": 93.44
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 94.94,
+   "orig_lang": "ar",
+   "orig_text": "ابنتي تعمل وتستطيع المساعدة في عطلة نهاية الأسبوع فقط. بعدها من يساعدني في الاستحمام والطبخ في المنزل؟",
+   "answer_start": 111.54,
+   "answer_lang": "sv",
+   "answer_text": "Min dotter arbetar och kan bara hjälpa på helgerna. Vem hjälper mig med dusch och mat hemma sedan?",
+   "end": 119.94
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 121.44,
+   "orig_lang": "sv",
+   "orig_text": "Biståndshandläggaren beviljar hemtjänst tre gånger om dagen: morgonhjälp med hygien, lunch och kvällsbesök, plus trygghetslarm och matdistribution.",
+   "answer_start": 140.69,
+   "answer_lang": "ar",
+   "answer_text": "مقيمة المساعدة وافقت خدمة منزلية ثلاث مرات يوميًا مساعدة نظافة صباحًا وغداء وزيارة مساء إضافة إنذار طوارئ وتوصيل طعام.",
+   "end": 153.05
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 154.55,
+   "orig_lang": "ar",
+   "orig_text": "أدوية كثيرة. لا أميز أقراص صباح ومساء.",
+   "answer_start": 164.45,
+   "answer_lang": "sv",
+   "answer_text": "Medicinerna är många. Jag blandar ihop morgon- och kvällstabletterna.",
+   "end": 171.66
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 173.16,
+   "orig_lang": "sv",
+   "orig_text": "Regionen ordnar dosdispensering, ApoDos, och hemsjukvården ger injektionen mot blodpropp i tio dagar till.",
+   "answer_start": 189.28,
+   "answer_lang": "ar",
+   "answer_text": "المنطقة ترتب أكياس جرعات مقسمة ورعاية منزلية تحقن إبر وقاية جلطة عشرة أيام أخرى.",
+   "end": 198.4
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 199.9,
+   "orig_lang": "ar",
+   "orig_text": "من ينسق كل شيء حتى لا يضيع شيء بين مستشفى وبلدية؟",
+   "answer_start": 208.49,
+   "answer_lang": "sv",
+   "answer_text": "Vem håller ihop allt så att inget faller mellan stolarna mellan sjukhuset och kommunen?",
+   "end": 214.58
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 216.08,
+   "orig_lang": "sv",
+   "orig_text": "Vi upprättar en samordnad individuell plan, SIP, med fast vårdkontakt på vårdcentralen. Planen beskriver vem som gör vad och när uppföljningen sker.",
+   "answer_start": 238.64,
+   "answer_lang": "ar",
+   "answer_text": "سنضع خطة فردية منسقة وفي المركز الصحي جهة اتصال رعاية ثابتة. الخطة تكتب من يفعل ماذا ومتى متابعة.",
+   "end": 249.9
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 251.4,
+   "orig_lang": "ar",
+   "orig_text": "ابنتي تريد معرفة هل تستطيع الحصول على معلومات رعايتي. أوافق.",
+   "answer_start": 263.18,
+   "answer_lang": "sv",
+   "answer_text": "Dottern vill veta om hon får information om min vård. Jag säger ja till det.",
+   "end": 270.16
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 271.66,
+   "orig_lang": "sv",
+   "orig_text": "Ditt samtycke dokumenteras i journalen. Hon blir kontaktperson och kallas till uppföljningsmötet om två veckor.",
+   "answer_start": 289.05,
+   "answer_lang": "ar",
+   "answer_text": "موافقتك توثق في السجل. تصبح جهة اتصال وتدعى اجتماع متابعة بعد أسبوعين.",
+   "end": 297.5
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 299.0,
+   "orig_lang": "ar",
+   "orig_text": "أحتاج كرسي دش ومقعد مرحاض مرتفعًا. من يرتب وسائل مساعدة؟",
+   "answer_start": 311.48,
+   "answer_lang": "sv",
+   "answer_text": "Jag behöver en duschstol och förhöjd toalettsits. Vem ordnar hjälpmedel?",
+   "end": 318.95
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 320.45,
+   "orig_lang": "sv",
+   "orig_text": "Arbetsterapeuten beställer hjälpmedlen och de levereras hem innan du flyttar från korttidsboendet. Bostadsanpassning för handtag i badrummet ansöks hos kommunen.",
+   "answer_start": 343.58,
+   "answer_lang": "ar",
+   "answer_text": "أخصائية العلاج الوظيفي تطلب الوسائل وتوصل إلى المنزل قبل مغادرتك إقامة قصيرة. تعديل سكن مقابض حمام يطلب من بلدية.",
+   "end": 355.6
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 357.1,
+   "orig_lang": "ar",
+   "orig_text": "ماذا إذا ساءت حالتي ليلًا في المنزل؟",
+   "answer_start": 363.87,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag blir sämre hemma på natten?",
+   "end": 367.72
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 369.22,
+   "orig_lang": "sv",
+   "orig_text": "Tryck på trygghetslarmet så kommer hemtjänstens nattpatrull. Vid akut sjukdom ringer du 112, och fast vårdkontakt informeras nästa vardag.",
+   "answer_start": 390.61,
+   "answer_lang": "ar",
+   "answer_text": "اضغط إنذار طوارئ ودورية خدمة منزلية ليلية تأتي. مرض حاد اتصل برقم واحد واحد اثنين وجهة اتصال ثابتة تعلم يوم عمل تالٍ.",
+   "end": 403.69
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 405.19,
+   "orig_lang": "ar",
+   "orig_text": "إذا الهدف عودة منزل بعد أسبوعين أقبل إقامة قصيرة.",
+   "answer_start": 414.11,
+   "answer_lang": "sv",
+   "answer_text": "Jag accepterar korttidsboendet om målet är att komma hem efter två veckor.",
+   "end": 420.26
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 421.76,
+   "orig_lang": "sv",
+   "orig_text": "Målet skrivs in i SIP-planen: hemgång med hemtjänst och träning. Vi utvärderar tillsammans den fjortonde dagen och justerar insatserna efter ditt behov.",
+   "answer_start": 444.28,
+   "answer_lang": "ar",
+   "answer_text": "الهدف يكتب في خطة منسقة عودة منزل مع خدمة منزلية وتدريب. نقيم معًا في اليوم الرابع عشر ونعدل خدمة حسب حاجتك.",
+   "end": 456.5
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 458.0,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا لكم جميعًا. ابنتي وأنا نعرف بمن نتصل وشعور مطمئن.",
+   "answer_start": 469.54,
+   "answer_lang": "sv",
+   "answer_text": "Tack alla. Det känns tryggt att dottern och jag vet vem vi ska ringa.",
+   "end": 475.9
+  }
+ ],
+ "duration": 478.2
+}

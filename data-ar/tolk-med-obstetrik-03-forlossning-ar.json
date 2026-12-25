@@ -1,0 +1,321 @@
+{
+ "title": "产科：分娩计划 (Obstetrik – förlossningsplan)",
+ "lang": "ar",
+ "stem": "tolk-med-obstetrik-03-forlossning",
+ "priority": 84,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du är i vecka trettionio. I dag går vi igenom förlossningsplanen, smärtlindring och vad som händer om förlossningen drar ut på tiden.",
+   "ar": "أنت حامل في الأسبوع التاسع والثلاثين. اليوم نمر على خطة الولادة وتسكين الألم وماذا يحدث إذا طالت الولادة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vill helst föda vaginalt och undvika kejsarsnitt om det inte är nödvändigt. Min man ska vara med hela tiden.",
+   "ar": "أريد ولادة مهبلية قدر الإمكان ولا عملية قيصرية دون ضرورة. زوجي سيبقى معي طوال الوقت."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det skriver vi in. När värkarna kommer var femte minut i en timme, eller vattnet går, ringer ni förlossningen på numret i journalen.",
+   "ar": "سندوّن ذلك. عندما تأتي الانقباضات كل خمس دقائق ساعة كاملة أو ينزل الماء، اتصلا برقم قسم الولادة في السجل."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilken smärtlindring kan jag få? Jag är rädd för epiduralnålen i ryggen.",
+   "ar": "ما تسكين الألم الذي يمكنني استخدامه؟ أخاف إبرة فوق الجافية في الظهر."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Alternativ är lustgas, bad, akupunktur, morfinliknande läkemedel och epidural. Epidural ger bäst lindring men kan förlänga utdrivningsskedet med ungefär en timme.",
+   "ar": "الخيارات أكسيد النيتروز أي غاز الضحك، وحمام ماء، ووخز بالإبر، وأدوية أفيونية، وتخدير فوق الجافية. فوق الجافية أفضل تسكين لكن قد يطيل المرحلة الثانية حوالي ساعة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om jag väljer epidural, kan jag ändå gå upp och röra mig?",
+   "ar": "إذا اخترت فوق الجافية هل أستطيع النهوض والحركة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Benstyrkan påverkas ofta, så de flesta stannar i sängen eller sitter på en pall. Vi övervakar barnet med CTG kontinuerligt då.",
+   "ar": "قوة الساقين تتأثر غالبًا فتبقى معظم النساء في السرير أو على كرسي. عندها نراقب الطفل باستمرار بتخطيط قلب الجنين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad betyder det om barnets hjärtljud går ner under värkarna?",
+   "ar": "ماذا يعني انخفاض نبض الطفل أثناء الانقباضات؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Korta nedgångar är vanliga. Om mönstret tyder på syrebrist tar vi ett blodprov från barnets skalp eller påskyndar förlossningen.",
+   "ar": "انخفاضات قصيرة شائعة جدًا. إذا أشار النمط إلى نقص أكسجين نأخذ عينة دم من فروة رأس الطفل أو نسرع الولادة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När använder ni sugklocka, och är det farligt för barnet?",
+   "ar": "متى يستخدم جهاز شفط الرأس وهل هو خطير على الطفل؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Sugklocka används om utdrivningen pågår över två timmar eller barnet behöver komma ut snabbt. Det kan ge en svullnad på huvudet som går tillbaka på några dagar.",
+   "ar": "عندما تتجاوز المرحلة الثانية ساعتين أو يحتاج الطفل خروجًا سريعًا. قد يسبب تورم رأس يختفي خلال أيام."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vill inte bli klippt i mellangården om det går att undvika. Hur förebygger ni bristningar?",
+   "ar": "إذا أمكن تجنبه لا أريد شق العجان. كيف تمنعون التمزقات؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi klipper bara vid medicinsk indikation. Varma kompresser och långsamt framfödande minskar risken för svåra bristningar av grad tre och fyra.",
+   "ar": "نشق فقط عند إشارة طبية. كمادات ساخنة وإخراج بطيء يقللان خطر تمزقات شديدة درجة ثالثة ورابعة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan barnet ligga hud mot hud direkt, och får min man klippa navelsträngen?",
+   "ar": "هل يمكن ملامسة جلد لجلد فورًا وهل يستطيع زوجي قطع الحبل السري؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, om barnet mår bra läggs det på ditt bröst direkt och vi väntar minst en minut innan navelsträngen klampas. Din man får gärna klippa.",
+   "ar": "نعم إذا كان الطفل بخير يوضع على صدرك فورًا وننتظر دقيقة على الأقل قبل مشبك الحبل. يستطيع زوجك القطع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om det blir akut kejsarsnitt, får jag vara vaken med ryggbedövning?",
+   "ar": "إذا عملية قيصرية طارئة هل أستطيع تخديرًا قطنيًا وأبقى مستيقظة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "I de flesta fall ja, med spinalbedövning. Bara vid mycket bråttom eller om bedövningen inte fungerar söver vi dig helt.",
+   "ar": "في معظم الحالات نعم بتخدير شوكي. تخدير عام فقط عند طارئ شديد جدًا أو فشل التخدير."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det känns tryggt. Skriv in att jag vill ha tolk vid viktiga beslut, även mitt i natten.",
+   "ar": "أشعر بالاطمئنان. أريد مترجمًا عند تدوين قرارات مهمة حتى في منتصف الليل."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du är i vecka trettionio. I dag går vi igenom förlossningsplanen, smärtlindring och vad som händer om förlossningen drar ut på tiden.",
+   "answer_start": 19.47,
+   "answer_lang": "ar",
+   "answer_text": "أنت حامل في الأسبوع التاسع والثلاثين. اليوم نمر على خطة الولادة وتسكين الألم وماذا يحدث إذا طالت الولادة.",
+   "end": 29.96
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 31.46,
+   "orig_lang": "ar",
+   "orig_text": "أريد ولادة مهبلية قدر الإمكان ولا عملية قيصرية دون ضرورة. زوجي سيبقى معي طوال الوقت.",
+   "answer_start": 46.42,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill helst föda vaginalt och undvika kejsarsnitt om det inte är nödvändigt. Min man ska vara med hela tiden.",
+   "end": 55.55
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 57.05,
+   "orig_lang": "sv",
+   "orig_text": "Det skriver vi in. När värkarna kommer var femte minut i en timme, eller vattnet går, ringer ni förlossningen på numret i journalen.",
+   "answer_start": 76.38,
+   "answer_lang": "ar",
+   "answer_text": "سندوّن ذلك. عندما تأتي الانقباضات كل خمس دقائق ساعة كاملة أو ينزل الماء، اتصلا برقم قسم الولادة في السجل.",
+   "end": 87.59
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 89.09,
+   "orig_lang": "ar",
+   "orig_text": "ما تسكين الألم الذي يمكنني استخدامه؟ أخاف إبرة فوق الجافية في الظهر.",
+   "answer_start": 101.76,
+   "answer_lang": "sv",
+   "answer_text": "Vilken smärtlindring kan jag få? Jag är rädd för epiduralnålen i ryggen.",
+   "end": 108.79
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 110.29,
+   "orig_lang": "sv",
+   "orig_text": "Alternativ är lustgas, bad, akupunktur, morfinliknande läkemedel och epidural. Epidural ger bäst lindring men kan förlänga utdrivningsskedet med ungefär en timme.",
+   "answer_start": 136.1,
+   "answer_lang": "ar",
+   "answer_text": "الخيارات أكسيد النيتروز أي غاز الضحك، وحمام ماء، ووخز بالإبر، وأدوية أفيونية، وتخدير فوق الجافية. فوق الجافية أفضل تسكين لكن قد يطيل المرحلة الثانية حوالي ساعة.",
+   "end": 152.83
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 154.33,
+   "orig_lang": "ar",
+   "orig_text": "إذا اخترت فوق الجافية هل أستطيع النهوض والحركة؟",
+   "answer_start": 162.32,
+   "answer_lang": "sv",
+   "answer_text": "Om jag väljer epidural, kan jag ändå gå upp och röra mig?",
+   "end": 167.5
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 169.0,
+   "orig_lang": "sv",
+   "orig_text": "Benstyrkan påverkas ofta, så de flesta stannar i sängen eller sitter på en pall. Vi övervakar barnet med CTG kontinuerligt då.",
+   "answer_start": 188.73,
+   "answer_lang": "ar",
+   "answer_text": "قوة الساقين تتأثر غالبًا فتبقى معظم النساء في السرير أو على كرسي. عندها نراقب الطفل باستمرار بتخطيط قلب الجنين.",
+   "end": 199.7
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 201.2,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يعني انخفاض نبض الطفل أثناء الانقباضات؟",
+   "answer_start": 208.95,
+   "answer_lang": "sv",
+   "answer_text": "Vad betyder det om barnets hjärtljud går ner under värkarna?",
+   "end": 213.97
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 215.47,
+   "orig_lang": "sv",
+   "orig_text": "Korta nedgångar är vanliga. Om mönstret tyder på syrebrist tar vi ett blodprov från barnets skalp eller påskyndar förlossningen.",
+   "answer_start": 234.06,
+   "answer_lang": "ar",
+   "answer_text": "انخفاضات قصيرة شائعة جدًا. إذا أشار النمط إلى نقص أكسجين نأخذ عينة دم من فروة رأس الطفل أو نسرع الولادة.",
+   "end": 245.29
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 246.79,
+   "orig_lang": "ar",
+   "orig_text": "متى يستخدم جهاز شفط الرأس وهل هو خطير على الطفل؟",
+   "answer_start": 255.34,
+   "answer_lang": "sv",
+   "answer_text": "När använder ni sugklocka, och är det farligt för barnet?",
+   "end": 260.1
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 261.6,
+   "orig_lang": "sv",
+   "orig_text": "Sugklocka används om utdrivningen pågår över två timmar eller barnet behöver komma ut snabbt. Det kan ge en svullnad på huvudet som går tillbaka på några dagar.",
+   "answer_start": 283.32,
+   "answer_lang": "ar",
+   "answer_text": "عندما تتجاوز المرحلة الثانية ساعتين أو يحتاج الطفل خروجًا سريعًا. قد يسبب تورم رأس يختفي خلال أيام.",
+   "end": 293.69
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 295.19,
+   "orig_lang": "ar",
+   "orig_text": "إذا أمكن تجنبه لا أريد شق العجان. كيف تمنعون التمزقات؟",
+   "answer_start": 306.69,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill inte bli klippt i mellangården om det går att undvika. Hur förebygger ni bristningar?",
+   "end": 314.59
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 316.09,
+   "orig_lang": "sv",
+   "orig_text": "Vi klipper bara vid medicinsk indikation. Varma kompresser och långsamt framfödande minskar risken för svåra bristningar av grad tre och fyra.",
+   "answer_start": 337.16,
+   "answer_lang": "ar",
+   "answer_text": "نشق فقط عند إشارة طبية. كمادات ساخنة وإخراج بطيء يقللان خطر تمزقات شديدة درجة ثالثة ورابعة.",
+   "end": 348.49
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 349.99,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكن ملامسة جلد لجلد فورًا وهل يستطيع زوجي قطع الحبل السري؟",
+   "answer_start": 360.6,
+   "answer_lang": "sv",
+   "answer_text": "Kan barnet ligga hud mot hud direkt, och får min man klippa navelsträngen?",
+   "end": 366.39
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 367.89,
+   "orig_lang": "sv",
+   "orig_text": "Ja, om barnet mår bra läggs det på ditt bröst direkt och vi väntar minst en minut innan navelsträngen klampas. Din man får gärna klippa.",
+   "answer_start": 387.23,
+   "answer_lang": "ar",
+   "answer_text": "نعم إذا كان الطفل بخير يوضع على صدرك فورًا وننتظر دقيقة على الأقل قبل مشبك الحبل. يستطيع زوجك القطع.",
+   "end": 398.17
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 399.67,
+   "orig_lang": "ar",
+   "orig_text": "إذا عملية قيصرية طارئة هل أستطيع تخديرًا قطنيًا وأبقى مستيقظة؟",
+   "answer_start": 409.76,
+   "answer_lang": "sv",
+   "answer_text": "Om det blir akut kejsarsnitt, får jag vara vaken med ryggbedövning?",
+   "end": 415.29
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 416.79,
+   "orig_lang": "sv",
+   "orig_text": "I de flesta fall ja, med spinalbedövning. Bara vid mycket bråttom eller om bedövningen inte fungerar söver vi dig helt.",
+   "answer_start": 435.0,
+   "answer_lang": "ar",
+   "answer_text": "في معظم الحالات نعم بتخدير شوكي. تخدير عام فقط عند طارئ شديد جدًا أو فشل التخدير.",
+   "end": 443.88
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 445.38,
+   "orig_lang": "ar",
+   "orig_text": "أشعر بالاطمئنان. أريد مترجمًا عند تدوين قرارات مهمة حتى في منتصف الليل.",
+   "answer_start": 459.22,
+   "answer_lang": "sv",
+   "answer_text": "Det känns tryggt. Skriv in att jag vill ha tolk vid viktiga beslut, även mitt i natten.",
+   "end": 466.81
+  }
+ ],
+ "duration": 469.11
+}

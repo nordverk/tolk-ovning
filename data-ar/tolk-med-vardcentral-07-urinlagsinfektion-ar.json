@@ -1,0 +1,321 @@
+{
+ "title": "社区门诊：尿路感染 (Vårdcentral – urinvägsinfektion)",
+ "lang": "ar",
+ "stem": "tolk-med-vardcentral-07-urinlagsinfektion",
+ "priority": 7,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, välkommen. Du söker för besvär när du kissar, stämmer det?",
+   "ar": "مرحبًا وأهلًا بك. جئت بسبب انزعاج عند التبول، أليس كذلك؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, sedan två dagar svider det jättemycket när jag kissar, och jag måste gå på toaletten hela tiden, fast det bara kommer lite.",
+   "ar": "نعم، منذ يومين أشعر بحرقة شديدة عند التبول وأحتاج إلى الحمام باستمرار، لكن كل مرة كمية قليلة فقط."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du sett blod i urinen, haft feber eller ont i ryggen eller sidan?",
+   "ar": "هل رأيت دمًا في البول؟ هل لديك حمى أو ألم في الظهر أو الخاصرة؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Urinen var lite rosa i morse. Temperaturen var 37,8, men jag har ingen ryggsmärta och mår inte illa.",
+   "ar": "كان البول ورديًا قليلًا هذا الصباح. حرارتي سبعٌ وثلاثون درجة وثمانية أعشار، لكن ظهري لا يؤلمني ولا أشعر بالغثيان."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du haft urinvägsinfektion förut? Och när hade du senaste mens, kan du vara gravid?",
+   "ar": "هل أصبت بالتهاب المسالك البولية من قبل؟ متى كانت آخر دورة شهرية؟ هل يمكن أن تكوني حاملًا؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag hade en infektion förra året som gick över med antibiotika. Mensen kom för två veckor sedan, så gravid är jag inte.",
+   "ar": "أصبت به مرة العام الماضي وشُفيت بالمضاد الحيوي. جاءت الدورة قبل أسبوعين، فأنا لست حاملًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag undersöker magen och tar ett urinprov med teststicka. Det visar vita blodkroppar och nitrit, vilket talar starkt för bakterier i urinen.",
+   "ar": "سأفحص البطن وأجري فحص بول بشريط الاختبار. تظهر النتيجة إيجابية للكريات البيضاء والنتريت، ما يشير بقوة إلى بكتيريا في البول."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver provet skickas till laboratoriet?",
+   "ar": "هل يجب إرسال عينة البول إلى المختبر؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, vi skickar en urinodling för att se vilken bakterie det är och att antibiotikan biter. Men vi börjar behandlingen redan i dag eftersom besvären är tydliga.",
+   "ar": "نعم، سنرسل مزرعة بول للتأكد من نوع البكتيريا وفعالية المضاد الحيوي. لكن لأن الأعراض واضحة سنبدأ العلاج اليوم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilken medicin får jag, och hur länge?",
+   "ar": "ما الدواء الذي أتناوله؟ وكم المدة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Pivmecillinam 200 milligram tre gånger om dagen i fem dagar. Drick ordentligt med vatten och kissa när du behöver, håll dig inte.",
+   "ar": "بيفميسيلينام مائتا مليغرام ثلاث مرات يوميًا لمدة خمسة أيام. اشربي الكثير من الماء واذهبي إلى الحمام عند الحاجة ولا تحبسي البول."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag ta något mot svedan och värken nere i magen?",
+   "ar": "هل يمكنني تناول شيء لحرقة مجرى البول وألم أسفل البطن؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Paracetamol hjälper mot värken. Svedan brukar minska redan efter ett dygn med antibiotika, men fullfölj kuren ändå.",
+   "ar": "الباراسيتامول يخفف الألم. عادة تخف الحرقة بعد يوم من المضاد الحيوي، لكن أكملي العلاج مع ذلك."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det något jag kan göra för att slippa få det igen?",
+   "ar": "هل توجد طريقة للوقاية من التكرار؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kissa efter samlag, torka framifrån och bakåt och drick tillräckligt. Tranbärsjuice har osäker effekt, men det skadar inte.",
+   "ar": "تبوّلي بعد الجماع، وامسحي من الأمام إلى الخلف، واشربي الكثير من الماء. فائدة عصير التوت البري غير مؤكدة لكنه غير ضار."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag höra av mig igen?",
+   "ar": "متى يجب أن أتواصل معكم مرة أخرى؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om du får feber över 38,5, frossa, ont i sidan eller kräks kan infektionen ha gått upp i njurarna, då ska du söka vård samma dag. Samma sak om besvären inte minskat efter tre dagar.",
+   "ar": "إذا تجاوزت الحمى ثمانيًا وثلاثين درجة ونصفًا، أو حدثت قشعريرة أو ألم في الخاصرة أو قيء، فقد تصعد العدوى إلى الكليتين ويجب مراجعة الطبيب في اليوم نفسه. تواصلي معنا أيضًا إذا لم تخف الأعراض بعد ثلاثة أيام."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack så mycket. Jag hämtar medicinen direkt efter besöket.",
+   "ar": "شكرًا جزيلًا. سأستلم الدواء فورًا بعد الموعد."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, välkommen. Du söker för besvär när du kissar, stämmer det?",
+   "answer_start": 13.24,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا وأهلًا بك. جئت بسبب انزعاج عند التبول، أليس كذلك؟",
+   "end": 20.32
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 21.82,
+   "orig_lang": "ar",
+   "orig_text": "نعم، منذ يومين أشعر بحرقة شديدة عند التبول وأحتاج إلى الحمام باستمرار، لكن كل مرة كمية قليلة فقط.",
+   "answer_start": 37.95,
+   "answer_lang": "sv",
+   "answer_text": "Ja, sedan två dagar svider det jättemycket när jag kissar, och jag måste gå på toaletten hela tiden, fast det bara kommer lite.",
+   "end": 46.19
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 47.69,
+   "orig_lang": "sv",
+   "orig_text": "Har du sett blod i urinen, haft feber eller ont i ryggen eller sidan?",
+   "answer_start": 59.02,
+   "answer_lang": "ar",
+   "answer_text": "هل رأيت دمًا في البول؟ هل لديك حمى أو ألم في الظهر أو الخاصرة؟",
+   "end": 65.43
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 66.93,
+   "orig_lang": "ar",
+   "orig_text": "كان البول ورديًا قليلًا هذا الصباح. حرارتي سبعٌ وثلاثون درجة وثمانية أعشار، لكن ظهري لا يؤلمني ولا أشعر بالغثيان.",
+   "answer_start": 86.05,
+   "answer_lang": "sv",
+   "answer_text": "Urinen var lite rosa i morse. Temperaturen var 37,8, men jag har ingen ryggsmärta och mår inte illa.",
+   "end": 95.74
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 97.24,
+   "orig_lang": "sv",
+   "orig_text": "Har du haft urinvägsinfektion förut? Och när hade du senaste mens, kan du vara gravid?",
+   "answer_start": 112.5,
+   "answer_lang": "ar",
+   "answer_text": "هل أصبت بالتهاب المسالك البولية من قبل؟ متى كانت آخر دورة شهرية؟ هل يمكن أن تكوني حاملًا؟",
+   "end": 122.63
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 124.13,
+   "orig_lang": "ar",
+   "orig_text": "أصبت به مرة العام الماضي وشُفيت بالمضاد الحيوي. جاءت الدورة قبل أسبوعين، فأنا لست حاملًا.",
+   "answer_start": 139.93,
+   "answer_lang": "sv",
+   "answer_text": "Jag hade en infektion förra året som gick över med antibiotika. Mensen kom för två veckor sedan, så gravid är jag inte.",
+   "end": 149.78
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 151.28,
+   "orig_lang": "sv",
+   "orig_text": "Jag undersöker magen och tar ett urinprov med teststicka. Det visar vita blodkroppar och nitrit, vilket talar starkt för bakterier i urinen.",
+   "answer_start": 172.43,
+   "answer_lang": "ar",
+   "answer_text": "سأفحص البطن وأجري فحص بول بشريط الاختبار. تظهر النتيجة إيجابية للكريات البيضاء والنتريت، ما يشير بقوة إلى بكتيريا في البول.",
+   "end": 184.89
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 186.39,
+   "orig_lang": "ar",
+   "orig_text": "هل يجب إرسال عينة البول إلى المختبر؟",
+   "answer_start": 193.49,
+   "answer_lang": "sv",
+   "answer_text": "Behöver provet skickas till laboratoriet?",
+   "end": 197.74
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 199.24,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vi skickar en urinodling för att se vilken bakterie det är och att antibiotikan biter. Men vi börjar behandlingen redan i dag eftersom besvären är tydliga.",
+   "answer_start": 222.38,
+   "answer_lang": "ar",
+   "answer_text": "نعم، سنرسل مزرعة بول للتأكد من نوع البكتيريا وفعالية المضاد الحيوي. لكن لأن الأعراض واضحة سنبدأ العلاج اليوم.",
+   "end": 234.14
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 235.64,
+   "orig_lang": "ar",
+   "orig_text": "ما الدواء الذي أتناوله؟ وكم المدة؟",
+   "answer_start": 244.56,
+   "answer_lang": "sv",
+   "answer_text": "Vilken medicin får jag, och hur länge?",
+   "end": 248.5
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 250.0,
+   "orig_lang": "sv",
+   "orig_text": "Pivmecillinam 200 milligram tre gånger om dagen i fem dagar. Drick ordentligt med vatten och kissa när du behöver, håll dig inte.",
+   "answer_start": 269.86,
+   "answer_lang": "ar",
+   "answer_text": "بيفميسيلينام مائتا مليغرام ثلاث مرات يوميًا لمدة خمسة أيام. اشربي الكثير من الماء واذهبي إلى الحمام عند الحاجة ولا تحبسي البول.",
+   "end": 281.88
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 283.38,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني تناول شيء لحرقة مجرى البول وألم أسفل البطن؟",
+   "answer_start": 292.21,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag ta något mot svedan och värken nere i magen?",
+   "end": 296.68
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 298.18,
+   "orig_lang": "sv",
+   "orig_text": "Paracetamol hjälper mot värken. Svedan brukar minska redan efter ett dygn med antibiotika, men fullfölj kuren ändå.",
+   "answer_start": 317.14,
+   "answer_lang": "ar",
+   "answer_text": "الباراسيتامول يخفف الألم. عادة تخف الحرقة بعد يوم من المضاد الحيوي، لكن أكملي العلاج مع ذلك.",
+   "end": 327.32
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 328.82,
+   "orig_lang": "ar",
+   "orig_text": "هل توجد طريقة للوقاية من التكرار؟",
+   "answer_start": 336.15,
+   "answer_lang": "sv",
+   "answer_text": "Finns det något jag kan göra för att slippa få det igen?",
+   "end": 340.19
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 341.69,
+   "orig_lang": "sv",
+   "orig_text": "Kissa efter samlag, torka framifrån och bakåt och drick tillräckligt. Tranbärsjuice har osäker effekt, men det skadar inte.",
+   "answer_start": 361.72,
+   "answer_lang": "ar",
+   "answer_text": "تبوّلي بعد الجماع، وامسحي من الأمام إلى الخلف، واشربي الكثير من الماء. فائدة عصير التوت البري غير مؤكدة لكنه غير ضار.",
+   "end": 374.01
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 375.51,
+   "orig_lang": "ar",
+   "orig_text": "متى يجب أن أتواصل معكم مرة أخرى؟",
+   "answer_start": 382.28,
+   "answer_lang": "sv",
+   "answer_text": "När ska jag höra av mig igen?",
+   "end": 385.57
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 387.07,
+   "orig_lang": "sv",
+   "orig_text": "Om du får feber över 38,5, frossa, ont i sidan eller kräks kan infektionen ha gått upp i njurarna, då ska du söka vård samma dag. Samma sak om besvären inte minskat efter tre dagar.",
+   "answer_start": 414.56,
+   "answer_lang": "ar",
+   "answer_text": "إذا تجاوزت الحمى ثمانيًا وثلاثين درجة ونصفًا، أو حدثت قشعريرة أو ألم في الخاصرة أو قيء، فقد تصعد العدوى إلى الكليتين ويجب مراجعة الطبيب في اليوم نفسه. تواصلي معنا أيضًا إذا لم تخف الأعراض بعد ثلاثة أيام.",
+   "end": 433.81
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 435.31,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا جزيلًا. سأستلم الدواء فورًا بعد الموعد.",
+   "answer_start": 445.45,
+   "answer_lang": "sv",
+   "answer_text": "Tack så mycket. Jag hämtar medicinen direkt efter besöket.",
+   "end": 451.76
+  }
+ ],
+ "duration": 454.08
+}

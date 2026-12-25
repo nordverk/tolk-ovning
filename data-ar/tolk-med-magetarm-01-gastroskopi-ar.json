@@ -1,0 +1,321 @@
+{
+ "title": "消化专科：胃镜检查 (Mag-tarmmottagning – gastroskopi)",
+ "lang": "ar",
+ "stem": "tolk-med-magetarm-01-gastroskopi",
+ "priority": 51,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du har haft övre magsmärta och sura uppstötningar i sex månader. Har du gått ner i vikt eller haft svårt att svälja?",
+   "ar": "لديك ألم أعلى البطن وارتجاع حمض منذ ستة أشهر. هل نقص وزنك أو صعب البلع؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har gått ner tre kilo eftersom maten känns som den fastnar bakom bröstbenet, särskilt bröd och kött.",
+   "ar": "فقدت ثلاثة كيلوغرامات لأن الطعام يبدو عالقًا خلف عظم الصدر، خاصة الخبز واللحم."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är alarmsymtom, så vi gör gastroskopi inom två veckor. Blodvärdet är 128 och järnet lågt, vilket kan tyda på långsam blödning.",
+   "ar": "هذه أعراض إنذار، فمنظار معدة خلال أسبوعين. الهيموغلوبين مائة وثمانية وعشرون والحديد منخفض، ما قد يشير إلى نزف مزمن."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur går undersökningen till? Jag är rädd för att kvävas.",
+   "ar": "كيف يجري الفحص؟ أخاف الاختناق."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "En tunn slang med kamera, cirka nio millimeter, förs via munnen ner i matstrupe, mage och tolvfingertarm. Det tar fem till tio minuter och luftvägen förblir fri.",
+   "ar": "أنبوب رفيع حوالي تسعة مليمترات فيه كاميرا يدخل عبر الفم إلى المريء والمعدة والاثني عشر. يستغرق خمس إلى عشر دقائق ويبقى مجرى الهواء مفتوحًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag lugnande medicin? Jag tar blodförtunnande apixaban.",
+   "ar": "هل يمكن إعطاء مهدئ؟ أتناول مضاد التخثر أبيكسابان."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, midazolam 2,5 milligram intravenöst och bedövningsspray i svalget. Apixaban pausas normalt ett dygn före biopsier; vi ger skriftliga instruktioner.",
+   "ar": "نعم، ميدازولام وريدي اثنان ونصف مليغرام وبخاخ تخدير للحلق. قبل الخزعة يوقف الأبيكسابان عادة يومًا؛ سنعطي تعليمات مكتوبة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur länge måste jag fasta? Jag har diabetes och tar metformin.",
+   "ar": "كم أصوم؟ لدي سكري وأتناول الميتفورمين."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ingen mat sex timmar före och ingen dryck två timmar före. Ta inte metformin på undersökningsmorgonen och kontrollera blodsockret.",
+   "ar": "لا أكل قبل الفحص بست ساعات ولا شرب قبل ساعتين. صباح يوم الفحص لا تتناول الميتفورمين وقِس سكر الدم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad letar ni efter? Kan det vara cancer?",
+   "ar": "عمّ تبحثون؟ هل يمكن أن يكون سرطانًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi letar efter inflammation, magsår, refluxskador, förträngning och tumör. Vävnadsprover tas för Helicobacter pylori och mikroskopi.",
+   "ar": "نبحث عن التهاب وقرحة معدة وضرر ارتجاع وتضيق وأورام. نأخذ نسيجًا لفحص الجرثومة الحلزونية والفحص المجهري."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om ni hittar ett sår, vad händer då?",
+   "ar": "ماذا إذا وجدتم قرحة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid bakterier ges antibiotika i sju till fjorton dagar plus syrahämmande omeprazol 20 milligram två gånger dagligen. Kontrollgastroskopi efter åtta veckor vid magsår.",
+   "ar": "إذا وجدت بكتيريا، مضاد حيوي سبعة إلى أربعة عشر يومًا مع مثبط حمض أوميبرازول عشرين مليغرامًا مرتين يوميًا. قرحة المعدة يعاد منظارها بعد ثمانية أسابيع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag köra bil hem efter lugnande?",
+   "ar": "هل أستطيع القيادة إلى المنزل بعد المهدئ؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, inte på 24 timmar. Ta med en anhörig eller åk taxi. Halsen kan vara öm ett dygn och rapningar är vanliga.",
+   "ar": "لا، ليس خلال أربعٍ وعشرين ساعة. اطلب مرافقة قريب أو سيارة أجرة. قد يؤلم الحلق يومًا والتجشؤ شائع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka komplikationer finns, och när får jag svar på proverna?",
+   "ar": "ما المضاعفات ومتى تظهر نتيجة الخزعة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blödning eller perforation är ovanligt, under en på tusen. Proverna besvaras inom tio till fjorton dagar och vi ringer dig.",
+   "ar": "النزف أو الانثقاب نادر، أقل من واحد في الألف. تظهر النتيجة خلال عشرة إلى أربعة عشر يومًا وسنتصل بك."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då fastar jag från klockan två på natten och ordnar skjuts hem.",
+   "ar": "سأبدأ الصيام في الثانية فجرًا إذن وأرتب من يوصلني إلى المنزل."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har haft övre magsmärta och sura uppstötningar i sex månader. Har du gått ner i vikt eller haft svårt att svälja?",
+   "answer_start": 17.08,
+   "answer_lang": "ar",
+   "answer_text": "لديك ألم أعلى البطن وارتجاع حمض منذ ستة أشهر. هل نقص وزنك أو صعب البلع؟",
+   "end": 25.29
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 26.79,
+   "orig_lang": "ar",
+   "orig_text": "فقدت ثلاثة كيلوغرامات لأن الطعام يبدو عالقًا خلف عظم الصدر، خاصة الخبز واللحم.",
+   "answer_start": 39.5,
+   "answer_lang": "sv",
+   "answer_text": "Jag har gått ner tre kilo eftersom maten känns som den fastnar bakom bröstbenet, särskilt bröd och kött.",
+   "end": 47.48
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 48.98,
+   "orig_lang": "sv",
+   "orig_text": "Det är alarmsymtom, så vi gör gastroskopi inom två veckor. Blodvärdet är 128 och järnet lågt, vilket kan tyda på långsam blödning.",
+   "answer_start": 72.1,
+   "answer_lang": "ar",
+   "answer_text": "هذه أعراض إنذار، فمنظار معدة خلال أسبوعين. الهيموغلوبين مائة وثمانية وعشرون والحديد منخفض، ما قد يشير إلى نزف مزمن.",
+   "end": 84.91
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 86.41,
+   "orig_lang": "ar",
+   "orig_text": "كيف يجري الفحص؟ أخاف الاختناق.",
+   "answer_start": 95.47,
+   "answer_lang": "sv",
+   "answer_text": "Hur går undersökningen till? Jag är rädd för att kvävas.",
+   "end": 101.57
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 103.07,
+   "orig_lang": "sv",
+   "orig_text": "En tunn slang med kamera, cirka nio millimeter, förs via munnen ner i matstrupe, mage och tolvfingertarm. Det tar fem till tio minuter och luftvägen förblir fri.",
+   "answer_start": 127.23,
+   "answer_lang": "ar",
+   "answer_text": "أنبوب رفيع حوالي تسعة مليمترات فيه كاميرا يدخل عبر الفم إلى المريء والمعدة والاثني عشر. يستغرق خمس إلى عشر دقائق ويبقى مجرى الهواء مفتوحًا.",
+   "end": 141.2
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 142.7,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكن إعطاء مهدئ؟ أتناول مضاد التخثر أبيكسابان.",
+   "answer_start": 153.49,
+   "answer_lang": "sv",
+   "answer_text": "Får jag lugnande medicin? Jag tar blodförtunnande apixaban.",
+   "end": 160.3
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 161.8,
+   "orig_lang": "sv",
+   "orig_text": "Ja, midazolam 2,5 milligram intravenöst och bedövningsspray i svalget. Apixaban pausas normalt ett dygn före biopsier; vi ger skriftliga instruktioner.",
+   "answer_start": 186.94,
+   "answer_lang": "ar",
+   "answer_text": "نعم، ميدازولام وريدي اثنان ونصف مليغرام وبخاخ تخدير للحلق. قبل الخزعة يوقف الأبيكسابان عادة يومًا؛ سنعطي تعليمات مكتوبة.",
+   "end": 200.04
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 201.54,
+   "orig_lang": "ar",
+   "orig_text": "كم أصوم؟ لدي سكري وأتناول الميتفورمين.",
+   "answer_start": 211.12,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge måste jag fasta? Jag har diabetes och tar metformin.",
+   "end": 217.67
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 219.17,
+   "orig_lang": "sv",
+   "orig_text": "Ingen mat sex timmar före och ingen dryck två timmar före. Ta inte metformin på undersökningsmorgonen och kontrollera blodsockret.",
+   "answer_start": 238.57,
+   "answer_lang": "ar",
+   "answer_text": "لا أكل قبل الفحص بست ساعات ولا شرب قبل ساعتين. صباح يوم الفحص لا تتناول الميتفورمين وقِس سكر الدم.",
+   "end": 248.75
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 250.25,
+   "orig_lang": "ar",
+   "orig_text": "عمّ تبحثون؟ هل يمكن أن يكون سرطانًا؟",
+   "answer_start": 259.36,
+   "answer_lang": "sv",
+   "answer_text": "Vad letar ni efter? Kan det vara cancer?",
+   "end": 264.43
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 265.93,
+   "orig_lang": "sv",
+   "orig_text": "Vi letar efter inflammation, magsår, refluxskador, förträngning och tumör. Vävnadsprover tas för Helicobacter pylori och mikroskopi.",
+   "answer_start": 289.15,
+   "answer_lang": "ar",
+   "answer_text": "نبحث عن التهاب وقرحة معدة وضرر ارتجاع وتضيق وأورام. نأخذ نسيجًا لفحص الجرثومة الحلزونية والفحص المجهري.",
+   "end": 300.53
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 302.03,
+   "orig_lang": "ar",
+   "orig_text": "ماذا إذا وجدتم قرحة؟",
+   "answer_start": 308.03,
+   "answer_lang": "sv",
+   "answer_text": "Om ni hittar ett sår, vad händer då?",
+   "end": 311.39
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 312.89,
+   "orig_lang": "sv",
+   "orig_text": "Vid bakterier ges antibiotika i sju till fjorton dagar plus syrahämmande omeprazol 20 milligram två gånger dagligen. Kontrollgastroskopi efter åtta veckor vid magsår.",
+   "answer_start": 337.2,
+   "answer_lang": "ar",
+   "answer_text": "إذا وجدت بكتيريا، مضاد حيوي سبعة إلى أربعة عشر يومًا مع مثبط حمض أوميبرازول عشرين مليغرامًا مرتين يوميًا. قرحة المعدة يعاد منظارها بعد ثمانية أسابيع.",
+   "end": 352.18
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 353.68,
+   "orig_lang": "ar",
+   "orig_text": "هل أستطيع القيادة إلى المنزل بعد المهدئ؟",
+   "answer_start": 360.96,
+   "answer_lang": "sv",
+   "answer_text": "Får jag köra bil hem efter lugnande?",
+   "end": 364.71
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 366.21,
+   "orig_lang": "sv",
+   "orig_text": "Nej, inte på 24 timmar. Ta med en anhörig eller åk taxi. Halsen kan vara öm ett dygn och rapningar är vanliga.",
+   "answer_start": 388.42,
+   "answer_lang": "ar",
+   "answer_text": "لا، ليس خلال أربعٍ وعشرين ساعة. اطلب مرافقة قريب أو سيارة أجرة. قد يؤلم الحلق يومًا والتجشؤ شائع.",
+   "end": 400.21
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 401.71,
+   "orig_lang": "ar",
+   "orig_text": "ما المضاعفات ومتى تظهر نتيجة الخزعة؟",
+   "answer_start": 408.62,
+   "answer_lang": "sv",
+   "answer_text": "Vilka komplikationer finns, och när får jag svar på proverna?",
+   "end": 413.52
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 415.02,
+   "orig_lang": "sv",
+   "orig_text": "Blödning eller perforation är ovanligt, under en på tusen. Proverna besvaras inom tio till fjorton dagar och vi ringer dig.",
+   "answer_start": 434.55,
+   "answer_lang": "ar",
+   "answer_text": "النزف أو الانثقاب نادر، أقل من واحد في الألف. تظهر النتيجة خلال عشرة إلى أربعة عشر يومًا وسنتصل بك.",
+   "end": 444.99
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 446.49,
+   "orig_lang": "ar",
+   "orig_text": "سأبدأ الصيام في الثانية فجرًا إذن وأرتب من يوصلني إلى المنزل.",
+   "answer_start": 456.68,
+   "answer_lang": "sv",
+   "answer_text": "Då fastar jag från klockan två på natten och ordnar skjuts hem.",
+   "end": 461.58
+  }
+ ],
+ "duration": 463.87
+}

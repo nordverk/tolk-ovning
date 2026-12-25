@@ -1,0 +1,304 @@
+{
+ "title": "社区门诊：头晕与耳石症 (Vårdcentral – yrsel och kristallsjuka)",
+ "lang": "ar",
+ "stem": "tolk-med-vardcentral-18-yrsel",
+ "priority": 18,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, du ringde i morse om yrsel. Beskriv hur det känns när det kommer.",
+   "ar": "مرحبًا، اتصلت هذا الصباح بسبب الدوخة. صف لي الإحساس عند النوبة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När jag vänder mig i sängen eller tittar uppåt snurrar hela rummet i ungefär trettio sekunder. Jag blir illamående men har inte kräkts.",
+   "ar": "عندما أتقلب في السرير أو أنظر إلى الأعلى، تدور الغرفة كلها حوالي ثلاثين ثانية. أشعر بالغثيان لكن دون قيء."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "När började det, och har du haft öronsus, hörselnedsättning, dubbelseende eller svaghet i armar och ben?",
+   "ar": "متى بدأ؟ هل لديك طنين أو ضعف سمع أو رؤية مزدوجة أو ضعف في اليدين والقدمين؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det började för fem dagar sedan efter att jag hade legat förkyld. Hörseln är normal, och jag kan gå, men jag är rädd för att ramla.",
+   "ar": "بدأ قبل خمسة أيام، بعد أن بقيت في السرير أيامًا بسبب البرد. سمعي طبيعي وأستطيع المشي، لكن أخاف السقوط."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du slagit i huvudet nyligen? Vilka mediciner tar du, och hur är blodtrycket vanligtvis?",
+   "ar": "هل ضربت رأسك مؤخرًا؟ ما الأدوية التي تتناولها؟ كيف ضغط دمك عادة؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Nej, ingen skada. Jag tar blodtrycksmedicin på morgonen. Hemma brukar det ligga runt hundratrettio över åttio.",
+   "ar": "لا إصابة. أتناول دواء ضغط الدم صباحًا. في المنزل يكون عادة حوالي مائة وثلاثين على ثمانين."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag mäter blodtrycket liggande och stående och undersöker öronen. Sedan gör vi ett lägestest, Dix-Hallpike, för att se om ögonen rör sig på ett typiskt sätt.",
+   "ar": "سأقيس الضغط مستلقيًا وواقفًا وأفحص الأذنين. ثم أجري اختبار وضعية يسمى ديكس هولبايك لرؤية حركة العينين النموذجية."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kommer testet att göra mig yr igen? Jag är lite nervös.",
+   "ar": "هل سيجعلني هذا الفحص أدور مرة أخرى؟ أنا متوتر قليلًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det kan utlösa yrseln kort, men det hjälper oss att ställa diagnos. Jag håller i dig hela tiden och vi stannar om det blir för obehagligt.",
+   "ar": "قد يثير الدوخة مؤقتًا، لكنه يساعد في التشخيص. سأمسكك طوال الوقت ونتوقف إذا كان مزعجًا جدًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Okej. Nu snurrar det verkligen, precis som hemma i sängen.",
+   "ar": "حسنًا. الآن يدور فعلًا، تمامًا كما في السرير في المنزل."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Testet är positivt för kristallsjuka, godartad lägesyrsel från höger öra. Små kristaller har hamnat fel i båggångarna.",
+   "ar": "النتيجة إيجابية، إنه دوار الوضعة الانتيابي الحميد في الأذن اليمنى. بلورات صغيرة من الأذن الداخلية دخلت القناة نصف الدائرية."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är det farligt? Behöver jag röntga hjärnan eller ta medicin?",
+   "ar": "هل هذا خطير؟ هل أحتاج إلى تصوير للدماغ أو دواء؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är ofarligt och brukar gå över. Vi gör en Epley-manöver nu för att flytta tillbaka kristallerna. Medicin mot yrsel hjälper sällan och kan göra dig trött.",
+   "ar": "ليس خطيرًا وعادة يتحسن. سنقوم الآن بمناورة إيبلي لإعادة البلورات إلى مكانها. أدوية الدوخة نادرًا ما تنفع وتسبب النعاس."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur ska jag sova i natt, och får jag köra bil till jobbet i morgon?",
+   "ar": "كيف أنام الليلة؟ هل يمكنني القيادة إلى العمل غدًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Sov med huvudet lite högt den första natten och undvik snabba huvudrörelser i ett par dagar. Kör inte bil så länge du får yrselanfall; sjukskrivning i tre dagar kan behövas.",
+   "ar": "في الليلة الأولى نم ورأسك مرفوع قليلًا، وتجنب حركات الرأس السريعة في الأيام القليلة القادمة. لا تقد ما دامت نوبات الدوخة تحدث؛ قد تحتاج إلى إجازة مرضية لثلاثة أيام."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om det kommer tillbaka, kan jag göra manövern själv hemma?",
+   "ar": "إذا تكرر، هل يمكنني إجراء هذه المناورة بنفسي في المنزل؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, jag visar dig övningen och ger en skriftlig instruktion. Men sök akut vid plötslig kraftig yrsel med tal- eller synstörning, svaghet eller om du inte kan gå rakt.",
+   "ar": "نعم، سأعلمك الحركات وأعطيك تعليمات مكتوبة. لكن إذا حدثت دوخة شديدة مفاجئة مع اضطراب كلام أو رؤية أو ضعف، أو لم تستطع المشي مستقيمًا، اذهب إلى الطوارئ فورًا."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, du ringde i morse om yrsel. Beskriv hur det känns när det kommer.",
+   "answer_start": 12.64,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا، اتصلت هذا الصباح بسبب الدوخة. صف لي الإحساس عند النوبة.",
+   "end": 20.05
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 21.55,
+   "orig_lang": "ar",
+   "orig_text": "عندما أتقلب في السرير أو أنظر إلى الأعلى، تدور الغرفة كلها حوالي ثلاثين ثانية. أشعر بالغثيان لكن دون قيء.",
+   "answer_start": 39.13,
+   "answer_lang": "sv",
+   "answer_text": "När jag vänder mig i sängen eller tittar uppåt snurrar hela rummet i ungefär trettio sekunder. Jag blir illamående men har inte kräkts.",
+   "end": 49.43
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 50.93,
+   "orig_lang": "sv",
+   "orig_text": "När började det, och har du haft öronsus, hörselnedsättning, dubbelseende eller svaghet i armar och ben?",
+   "answer_start": 66.76,
+   "answer_lang": "ar",
+   "answer_text": "متى بدأ؟ هل لديك طنين أو ضعف سمع أو رؤية مزدوجة أو ضعف في اليدين والقدمين؟",
+   "end": 75.38
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 76.88,
+   "orig_lang": "ar",
+   "orig_text": "بدأ قبل خمسة أيام، بعد أن بقيت في السرير أيامًا بسبب البرد. سمعي طبيعي وأستطيع المشي، لكن أخاف السقوط.",
+   "answer_start": 95.11,
+   "answer_lang": "sv",
+   "answer_text": "Det började för fem dagar sedan efter att jag hade legat förkyld. Hörseln är normal, och jag kan gå, men jag är rädd för att ramla.",
+   "end": 105.3
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 106.8,
+   "orig_lang": "sv",
+   "orig_text": "Har du slagit i huvudet nyligen? Vilka mediciner tar du, och hur är blodtrycket vanligtvis?",
+   "answer_start": 123.15,
+   "answer_lang": "ar",
+   "answer_text": "هل ضربت رأسك مؤخرًا؟ ما الأدوية التي تتناولها؟ كيف ضغط دمك عادة؟",
+   "end": 131.62
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 133.12,
+   "orig_lang": "ar",
+   "orig_text": "لا إصابة. أتناول دواء ضغط الدم صباحًا. في المنزل يكون عادة حوالي مائة وثلاثين على ثمانين.",
+   "answer_start": 150.7,
+   "answer_lang": "sv",
+   "answer_text": "Nej, ingen skada. Jag tar blodtrycksmedicin på morgonen. Hemma brukar det ligga runt hundratrettio över åttio.",
+   "end": 161.57
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 163.07,
+   "orig_lang": "sv",
+   "orig_text": "Jag mäter blodtrycket liggande och stående och undersöker öronen. Sedan gör vi ett lägestest, Dix-Hallpike, för att se om ögonen rör sig på ett typiskt sätt.",
+   "answer_start": 185.98,
+   "answer_lang": "ar",
+   "answer_text": "سأقيس الضغط مستلقيًا وواقفًا وأفحص الأذنين. ثم أجري اختبار وضعية يسمى ديكس هولبايك لرؤية حركة العينين النموذجية.",
+   "end": 197.43
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 198.93,
+   "orig_lang": "ar",
+   "orig_text": "هل سيجعلني هذا الفحص أدور مرة أخرى؟ أنا متوتر قليلًا.",
+   "answer_start": 209.91,
+   "answer_lang": "sv",
+   "answer_text": "Kommer testet att göra mig yr igen? Jag är lite nervös.",
+   "end": 215.72
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 217.22,
+   "orig_lang": "sv",
+   "orig_text": "Det kan utlösa yrseln kort, men det hjälper oss att ställa diagnos. Jag håller i dig hela tiden och vi stannar om det blir för obehagligt.",
+   "answer_start": 237.17,
+   "answer_lang": "ar",
+   "answer_text": "قد يثير الدوخة مؤقتًا، لكنه يساعد في التشخيص. سأمسكك طوال الوقت ونتوقف إذا كان مزعجًا جدًا.",
+   "end": 247.2
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 248.7,
+   "orig_lang": "ar",
+   "orig_text": "حسنًا. الآن يدور فعلًا، تمامًا كما في السرير في المنزل.",
+   "answer_start": 260.62,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Nu snurrar det verkligen, precis som hemma i sängen.",
+   "end": 267.03
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 268.53,
+   "orig_lang": "sv",
+   "orig_text": "Testet är positivt för kristallsjuka, godartad lägesyrsel från höger öra. Små kristaller har hamnat fel i båggångarna.",
+   "answer_start": 287.87,
+   "answer_lang": "ar",
+   "answer_text": "النتيجة إيجابية، إنه دوار الوضعة الانتيابي الحميد في الأذن اليمنى. بلورات صغيرة من الأذن الداخلية دخلت القناة نصف الدائرية.",
+   "end": 300.02
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 301.52,
+   "orig_lang": "ar",
+   "orig_text": "هل هذا خطير؟ هل أحتاج إلى تصوير للدماغ أو دواء؟",
+   "answer_start": 311.85,
+   "answer_lang": "sv",
+   "answer_text": "Är det farligt? Behöver jag röntga hjärnan eller ta medicin?",
+   "end": 317.83
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 319.33,
+   "orig_lang": "sv",
+   "orig_text": "Det är ofarligt och brukar gå över. Vi gör en Epley-manöver nu för att flytta tillbaka kristallerna. Medicin mot yrsel hjälper sällan och kan göra dig trött.",
+   "answer_start": 343.63,
+   "answer_lang": "ar",
+   "answer_text": "ليس خطيرًا وعادة يتحسن. سنقوم الآن بمناورة إيبلي لإعادة البلورات إلى مكانها. أدوية الدوخة نادرًا ما تنفع وتسبب النعاس.",
+   "end": 356.95
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 358.45,
+   "orig_lang": "ar",
+   "orig_text": "كيف أنام الليلة؟ هل يمكنني القيادة إلى العمل غدًا؟",
+   "answer_start": 368.45,
+   "answer_lang": "sv",
+   "answer_text": "Hur ska jag sova i natt, och får jag köra bil till jobbet i morgon?",
+   "end": 373.45
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 374.95,
+   "orig_lang": "sv",
+   "orig_text": "Sov med huvudet lite högt den första natten och undvik snabba huvudrörelser i ett par dagar. Kör inte bil så länge du får yrselanfall; sjukskrivning i tre dagar kan behövas.",
+   "answer_start": 398.78,
+   "answer_lang": "ar",
+   "answer_text": "في الليلة الأولى نم ورأسك مرفوع قليلًا، وتجنب حركات الرأس السريعة في الأيام القليلة القادمة. لا تقد ما دامت نوبات الدوخة تحدث؛ قد تحتاج إلى إجازة مرضية لثلاثة أيام.",
+   "end": 414.59
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 416.09,
+   "orig_lang": "ar",
+   "orig_text": "إذا تكرر، هل يمكنني إجراء هذه المناورة بنفسي في المنزل؟",
+   "answer_start": 425.85,
+   "answer_lang": "sv",
+   "answer_text": "Om det kommer tillbaka, kan jag göra manövern själv hemma?",
+   "end": 430.57
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 432.07,
+   "orig_lang": "sv",
+   "orig_text": "Ja, jag visar dig övningen och ger en skriftlig instruktion. Men sök akut vid plötslig kraftig yrsel med tal- eller synstörning, svaghet eller om du inte kan gå rakt.",
+   "answer_start": 455.95,
+   "answer_lang": "ar",
+   "answer_text": "نعم، سأعلمك الحركات وأعطيك تعليمات مكتوبة. لكن إذا حدثت دوخة شديدة مفاجئة مع اضطراب كلام أو رؤية أو ضعف، أو لم تستطع المشي مستقيمًا، اذهب إلى الطوارئ فورًا.",
+   "end": 472.19
+  }
+ ],
+ "duration": 474.46
+}

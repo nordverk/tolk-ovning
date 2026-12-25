@@ -1,0 +1,321 @@
+{
+ "title": "社区门诊：肥胖与生活方式 (Vårdcentral – övervikt och livsstil)",
+ "lang": "ar",
+ "stem": "tolk-med-vardcentral-28-overvikt-livsstil",
+ "priority": 28,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej och välkommen till livsstilsmottagningen. Du ville prata om vikten. Vad är ditt eget mål?",
+   "ar": "مرحبًا وأهلًا بك في عيادة نمط الحياة. تريد الحديث عن الوزن. ما هدفك بنفسك؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag väger etthundrafyra kilo till hundrasjuttiotvå centimeter och vill gå ner minst tio kilo. Knäna gör ont och jag snarkar mycket.",
+   "ar": "طولي مائة واثنان وسبعون سنتيمترًا ووزني مائة وأربعة كيلوغرامات، وأريد إنقاص عشرة كيلوغرامات على الأقل. ركبتاي تؤلماني وأشخر بشدة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ditt BMI är trettiofem. Blodtrycket är hundrafyrtioåtta över nittiotvå och långtidsblodsockret ligger på gränsen till diabetes. Har du försökt gå ner förut?",
+   "ar": "مؤشر كتلة جسمك خمسة وثلاثون. ضغط الدم مائة وثمانية وأربعون على اثنين وتسعين، والهيموغلوبين السكري عند حد السكري. هل حاولت إنقاص الوزن من قبل؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Många gånger. Jag går ner fem kilo och upp sju. På kvällen äter jag chips framför tv:n, och läsk dricker jag kanske en liter om dagen.",
+   "ar": "مرات كثيرة. أنقص خمسة كيلوغرامات ثم أزيد سبعة. آكل رقائق البطاطس أمام التلفاز مساءً وأشرب حوالي لتر مشروبات غازية يوميًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi fokuserar på hållbara vanor, inte förbud. Att byta läsk mot vatten sparar ungefär fyrahundra kilokalorier om dagen. Hur ser frukost och lunch ut?",
+   "ar": "نركز على عادات مستدامة لا على الصيام. استبدال المشروبات الغازية بالماء يوفر حوالي أربعمائة سعرة حرارية يوميًا. ماذا تأكل على الإفطار والغداء؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag hoppar ofta över frukosten och äter stor lunch på jobbet, sedan är jag vrålhungrig på kvällen.",
+   "ar": "غالبًا لا آكل الإفطار، وآكل كثيرًا في غداء العمل، ثم أجوع بشدة مساءً."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Regelbunden frukost med protein och fibrer, till exempel yoghurt och havre, kan minska kvällshungern. Hur mycket rör du dig i dag?",
+   "ar": "إفطار منتظم فيه بروتين وألياف، مثل اللبن والشوفان، قد يقلل جوع المساء. كم نشاطك الآن؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kanske fyratusen steg om dagen. Knäna gör att jag undviker trappor.",
+   "ar": "حوالي أربعة آلاف خطوة يوميًا. ألم الركبتين يجعلني أتجنب الدرج."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi sätter ett första mål på sjutusen steg och styrketräning två gånger i veckan för att skydda muskler och knän. En fysioterapeut kan visa övningar.",
+   "ar": "الهدف الأول سبعة آلاف خطوة وتدريب قوة مرتين أسبوعيًا لحماية العضلات والركبتين. يمكن لأخصائي العلاج الطبيعي تعليم الحركات."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har läst om läkemedel som Wegovy. Skulle det passa mig?",
+   "ar": "قرأت عن أدوية مثل ويغوفي. هل يناسبني؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "GLP-1-läkemedel kan vara ett alternativ vid BMI över trettio, men de är dyra, ges som injektion varje vecka och kan ge illamående. Vi prövar först strukturerad livsstilsbehandling i tre månader och utvärderar.",
+   "ar": "عند مؤشر كتلة جسم فوق ثلاثين يمكن التفكير في أدوية مستقبلات الببتيد الشبيه بالغلوكاغون، لكنها غالية وتحقن مرة أسبوعيًا وقد تسبب غثيانًا. نجرب أولًا ثلاثة أشهر علاج نمط حياة منظم ثم نقيم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Och operation, gastric bypass? Min granne gick ner trettio kilo.",
+   "ar": "وماذا عن الجراحة، تحويل مسار المعدة؟ جاري أنقص ثلاثين كيلوغرامًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Operation övervägs vid BMI över trettiofem med följdsjukdomar, efter utredning på obesitasmottagning. Det är ett stort ingrepp med livslång uppföljning, så vi diskuterar det om livsstilsbehandlingen inte räcker.",
+   "ar": "عند مؤشر فوق خمسة وثلاثين مع مضاعفات، يمكن التفكير في الجراحة بعد تقييم عيادة السمنة. إنها عملية كبيرة وتحتاج متابعة مدى الحياة، فسنناقشها إذا لم يكفِ علاج نمط الحياة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Snarkningen då, min fru säger att jag ibland slutar andas på natten.",
+   "ar": "وماذا عن الشخير، تقول زوجتي إن تنفسي يتوقف أحيانًا ليلًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det kan vara sömnapné, som förvärrar blodtryck och trötthet. Jag remitterar dig för sömnregistrering hemma; svaret brukar komma inom fyra veckor.",
+   "ar": "قد يكون انقطاع نفس أثناء النوم، وهو يزيد ضغط الدم والتعب. سأحوّلك إلى مراقبة نوم منزلية؛ النتيجة عادة خلال أربعة أسابيع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur följer vi upp? Jag behöver någon som kontrollerar mig, annars tappar jag motivationen.",
+   "ar": "كيف المتابعة؟ أحتاج من يدفعني وإلا فقدت الحافز."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi ses var fjärde vecka, nästa gång den tjugonde februari. Väg dig en gång i veckan, samma tid, och skriv matdagbok tre dagar innan besöket.",
+   "ar": "نلتقي كل أربعة أسابيع، والموعد التالي في العشرين من شباط. زِن نفسك مرة أسبوعيًا في الوقت نفسه، وسجل مذكرة طعام ثلاثة أيام قبل الزيارة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Fem procents viktnedgång, alltså ungefär fem kilo, förbättrar redan blodtryck och blodsocker märkbart. Vi tar det steg för steg.",
+   "ar": "إنقاص خمسة بالمائة من الوزن، أي حوالي خمسة كيلوغرامات، يحسن ضغط الدم وسكر الدم بشكل واضح. سنسير خطوة خطوة."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej och välkommen till livsstilsmottagningen. Du ville prata om vikten. Vad är ditt eget mål?",
+   "answer_start": 17.5,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا وأهلًا بك في عيادة نمط الحياة. تريد الحديث عن الوزن. ما هدفك بنفسك؟",
+   "end": 26.79
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 28.29,
+   "orig_lang": "ar",
+   "orig_text": "طولي مائة واثنان وسبعون سنتيمترًا ووزني مائة وأربعة كيلوغرامات، وأريد إنقاص عشرة كيلوغرامات على الأقل. ركبتاي تؤلماني وأشخر بشدة.",
+   "answer_start": 49.1,
+   "answer_lang": "sv",
+   "answer_text": "Jag väger etthundrafyra kilo till hundrasjuttiotvå centimeter och vill gå ner minst tio kilo. Knäna gör ont och jag snarkar mycket.",
+   "end": 60.0
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 61.5,
+   "orig_lang": "sv",
+   "orig_text": "Ditt BMI är trettiofem. Blodtrycket är hundrafyrtioåtta över nittiotvå och långtidsblodsockret ligger på gränsen till diabetes. Har du försökt gå ner förut?",
+   "answer_start": 87.11,
+   "answer_lang": "ar",
+   "answer_text": "مؤشر كتلة جسمك خمسة وثلاثون. ضغط الدم مائة وثمانية وأربعون على اثنين وتسعين، والهيموغلوبين السكري عند حد السكري. هل حاولت إنقاص الوزن من قبل؟",
+   "end": 102.4
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 103.9,
+   "orig_lang": "ar",
+   "orig_text": "مرات كثيرة. أنقص خمسة كيلوغرامات ثم أزيد سبعة. آكل رقائق البطاطس أمام التلفاز مساءً وأشرب حوالي لتر مشروبات غازية يوميًا.",
+   "answer_start": 126.63,
+   "answer_lang": "sv",
+   "answer_text": "Många gånger. Jag går ner fem kilo och upp sju. På kvällen äter jag chips framför tv:n, och läsk dricker jag kanske en liter om dagen.",
+   "end": 138.65
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 140.15,
+   "orig_lang": "sv",
+   "orig_text": "Vi fokuserar på hållbara vanor, inte förbud. Att byta läsk mot vatten sparar ungefär fyrahundra kilokalorier om dagen. Hur ser frukost och lunch ut?",
+   "answer_start": 165.78,
+   "answer_lang": "ar",
+   "answer_text": "نركز على عادات مستدامة لا على الصيام. استبدال المشروبات الغازية بالماء يوفر حوالي أربعمائة سعرة حرارية يوميًا. ماذا تأكل على الإفطار والغداء؟",
+   "end": 180.42
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 181.92,
+   "orig_lang": "ar",
+   "orig_text": "غالبًا لا آكل الإفطار، وآكل كثيرًا في غداء العمل، ثم أجوع بشدة مساءً.",
+   "answer_start": 194.21,
+   "answer_lang": "sv",
+   "answer_text": "Jag hoppar ofta över frukosten och äter stor lunch på jobbet, sedan är jag vrålhungrig på kvällen.",
+   "end": 201.05
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 202.55,
+   "orig_lang": "sv",
+   "orig_text": "Regelbunden frukost med protein och fibrer, till exempel yoghurt och havre, kan minska kvällshungern. Hur mycket rör du dig i dag?",
+   "answer_start": 222.23,
+   "answer_lang": "ar",
+   "answer_text": "إفطار منتظم فيه بروتين وألياف، مثل اللبن والشوفان، قد يقلل جوع المساء. كم نشاطك الآن؟",
+   "end": 232.04
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 233.54,
+   "orig_lang": "ar",
+   "orig_text": "حوالي أربعة آلاف خطوة يوميًا. ألم الركبتين يجعلني أتجنب الدرج.",
+   "answer_start": 246.25,
+   "answer_lang": "sv",
+   "answer_text": "Kanske fyratusen steg om dagen. Knäna gör att jag undviker trappor.",
+   "end": 253.38
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 254.88,
+   "orig_lang": "sv",
+   "orig_text": "Vi sätter ett första mål på sjutusen steg och styrketräning två gånger i veckan för att skydda muskler och knän. En fysioterapeut kan visa övningar.",
+   "answer_start": 275.77,
+   "answer_lang": "ar",
+   "answer_text": "الهدف الأول سبعة آلاف خطوة وتدريب قوة مرتين أسبوعيًا لحماية العضلات والركبتين. يمكن لأخصائي العلاج الطبيعي تعليم الحركات.",
+   "end": 288.42
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 289.92,
+   "orig_lang": "ar",
+   "orig_text": "قرأت عن أدوية مثل ويغوفي. هل يناسبني؟",
+   "answer_start": 299.31,
+   "answer_lang": "sv",
+   "answer_text": "Jag har läst om läkemedel som Wegovy. Skulle det passa mig?",
+   "end": 305.55
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 307.05,
+   "orig_lang": "sv",
+   "orig_text": "GLP-1-läkemedel kan vara ett alternativ vid BMI över trettio, men de är dyra, ges som injektion varje vecka och kan ge illamående. Vi prövar först strukturerad livsstilsbehandling i tre månader och utvärderar.",
+   "answer_start": 336.13,
+   "answer_lang": "ar",
+   "answer_text": "عند مؤشر كتلة جسم فوق ثلاثين يمكن التفكير في أدوية مستقبلات الببتيد الشبيه بالغلوكاغون، لكنها غالية وتحقن مرة أسبوعيًا وقد تسبب غثيانًا. نجرب أولًا ثلاثة أشهر علاج نمط حياة منظم ثم نقيم.",
+   "end": 355.72
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 357.22,
+   "orig_lang": "ar",
+   "orig_text": "وماذا عن الجراحة، تحويل مسار المعدة؟ جاري أنقص ثلاثين كيلوغرامًا.",
+   "answer_start": 370.35,
+   "answer_lang": "sv",
+   "answer_text": "Och operation, gastric bypass? Min granne gick ner trettio kilo.",
+   "end": 377.33
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 378.83,
+   "orig_lang": "sv",
+   "orig_text": "Operation övervägs vid BMI över trettiofem med följdsjukdomar, efter utredning på obesitasmottagning. Det är ett stort ingrepp med livslång uppföljning, så vi diskuterar det om livsstilsbehandlingen inte räcker.",
+   "answer_start": 407.1,
+   "answer_lang": "ar",
+   "answer_text": "عند مؤشر فوق خمسة وثلاثين مع مضاعفات، يمكن التفكير في الجراحة بعد تقييم عيادة السمنة. إنها عملية كبيرة وتحتاج متابعة مدى الحياة، فسنناقشها إذا لم يكفِ علاج نمط الحياة.",
+   "end": 424.52
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 426.02,
+   "orig_lang": "ar",
+   "orig_text": "وماذا عن الشخير، تقول زوجتي إن تنفسي يتوقف أحيانًا ليلًا.",
+   "answer_start": 436.06,
+   "answer_lang": "sv",
+   "answer_text": "Snarkningen då, min fru säger att jag ibland slutar andas på natten.",
+   "end": 441.93
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 443.43,
+   "orig_lang": "sv",
+   "orig_text": "Det kan vara sömnapné, som förvärrar blodtryck och trötthet. Jag remitterar dig för sömnregistrering hemma; svaret brukar komma inom fyra veckor.",
+   "answer_start": 464.97,
+   "answer_lang": "ar",
+   "answer_text": "قد يكون انقطاع نفس أثناء النوم، وهو يزيد ضغط الدم والتعب. سأحوّلك إلى مراقبة نوم منزلية؛ النتيجة عادة خلال أربعة أسابيع.",
+   "end": 477.91
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 479.41,
+   "orig_lang": "ar",
+   "orig_text": "كيف المتابعة؟ أحتاج من يدفعني وإلا فقدت الحافز.",
+   "answer_start": 489.92,
+   "answer_lang": "sv",
+   "answer_text": "Hur följer vi upp? Jag behöver någon som kontrollerar mig, annars tappar jag motivationen.",
+   "end": 498.04
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 499.54,
+   "orig_lang": "sv",
+   "orig_text": "Vi ses var fjärde vecka, nästa gång den tjugonde februari. Väg dig en gång i veckan, samma tid, och skriv matdagbok tre dagar innan besöket.",
+   "answer_start": 521.68,
+   "answer_lang": "ar",
+   "answer_text": "نلتقي كل أربعة أسابيع، والموعد التالي في العشرين من شباط. زِن نفسك مرة أسبوعيًا في الوقت نفسه، وسجل مذكرة طعام ثلاثة أيام قبل الزيارة.",
+   "end": 535.02
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 536.52,
+   "orig_lang": "ar",
+   "orig_text": "إنقاص خمسة بالمائة من الوزن، أي حوالي خمسة كيلوغرامات، يحسن ضغط الدم وسكر الدم بشكل واضح. سنسير خطوة خطوة.",
+   "answer_start": 556.11,
+   "answer_lang": "sv",
+   "answer_text": "Fem procents viktnedgång, alltså ungefär fem kilo, förbättrar redan blodtryck och blodsocker märkbart. Vi tar det steg för steg.",
+   "end": 567.08
+  }
+ ],
+ "duration": 569.4
+}

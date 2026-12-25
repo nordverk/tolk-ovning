@@ -1,0 +1,321 @@
+{
+ "title": "肿瘤科：乳腺癌告知 (Onkologi – bröstcancerbesked)",
+ "lang": "ar",
+ "stem": "tolk-med-onkologi-01-brostcancer",
+ "priority": 91,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Tack för att din man är med. Vi har svaret från vävnadsprovet på knutan i vänster bröst. Är du redo att höra beskedet?",
+   "ar": "شكرًا لمرافقة زوجك. لدينا نتيجة عينة نسيج كتلة الثدي الأيسر. هل أنت مستعدة لسماع النتيجة؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, jag har anat det värsta sedan mammografin. Är det cancer?",
+   "ar": "نعم منذ تصوير الثدي توقعت الأسوأ. هل هو سرطان؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, det är bröstcancer, invasiv duktal cancer, arton millimeter. Den är hormonkänslig, östrogenreceptor positiv, och HER2-negativ.",
+   "ar": "نعم سرطان ثدي، سرطان قنوي غازٍ ثمانية عشر مليمترًا. حساس للهرمونات ومستقبل الإستروجين إيجابي ومستقبل عامل نمو البشرة البشري اثنان سلبي."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Har den spridit sig? Jag är fyrtiofem år och har barn på åtta och elva år hemma.",
+   "ar": "هل انتشر؟ عمري خمسة وأربعون ولدي طفلان في الثامنة والحادية عشرة في المنزل."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ultraljud av armhålan visar inga misstänkta lymfkörtlar. Vid operationen tar vi portvaktskörteln för att kontrollera spridning mikroskopiskt.",
+   "ar": "موجات الإبط فوق الصوتية لا عقد لمفاوية مشبوهة. أثناء العملية نأخذ العقدة الحارسة ونفحص الانتشار مجهريًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Måste hela bröstet tas bort, eller kan ni spara det?",
+   "ar": "هل يجب إزالة الثدي كله أم يمكن الحفاظ عليه؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tumören är arton millimeter och bröstet tillräckligt stort, så bröstbevarande operation med efterföljande strålbehandling i femton behandlingar är standard.",
+   "ar": "الورم ثمانية عشر مليمترًا والثدي كبير كفاية فعملية الحفاظ على الثدي ثم خمس عشرة جلسة إشعاع هي المعيار."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag cytostatika, cellgifter? Jag är rädd för att tappa håret och bli sjukskriven länge.",
+   "ar": "هل أحتاج علاجًا كيميائيًا؟ أخاف تساقط الشعر وإجازة مرضية طويلة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det beror på portvaktskörteln och tumörens tillväxtindex, Ki-67, som är tjugo procent. Multidisciplinära teamet rekommenderar efter operationen, men hormonbehandling i fem till tio år är säker.",
+   "ar": "يعتمد على العقدة الحارسة ومؤشر تكاثر الورم وهو عشرون بالمائة. فريق متعدد التخصصات ينصح بعد العملية لكن علاجًا هرمونيًا خمس إلى عشر سنوات مؤكد."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad är prognosen? Kommer jag att överleva för att se barnen växa upp?",
+   "ar": "ما التوقعات؟ هل أعيش لأرى أطفالي يكبرون؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid tidig hormonkänslig bröstcancer utan spridning är tioårsöverlevnaden över nittio procent. Vi gör allt för att bota, men ingen kan ge garantier.",
+   "ar": "سرطان ثدي مبكر حساس للهرمونات دون انتشار بقاء عشر سنوات فوق تسعين بالمائة. نفعل كل شيء للشفاء لكن لا أحد يستطيع الضمان."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur snabbt blir operationen, och vad händer om marginalerna inte är fria?",
+   "ar": "كم بسرعة العملية وماذا إذا لم تكن الحواف نظيفة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Operation inom tre veckor. Om cancerceller finns i kanten kan vi behöva operera igen eller i sällsynta fall ta hela bröstet.",
+   "ar": "عملية خلال ثلاثة أسابيع. إذا وجدت خلايا سرطانية في الحافة قد تلزم عملية أخرى ونادرًا إزالة الثدي كله."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska mina döttrar testas för ärftlighet? Min mamma fick bröstcancer vid femtio år.",
+   "ar": "هل تحتاج ابنتي فحصًا وراثيًا؟ أمي أصيبت بسرطان الثدي في الخمسين."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi remitterar dig till genetisk rådgivning för BRCA-testning utifrån familjehistorien. Döttrarna testas först i vuxen ålder om en mutation hittas.",
+   "ar": "وفق تاريخ العائلة سنحوّلك إلى استشارة وراثية لجينات سرطان الثدي. إذا وجدت طفرة تفحص الابنة بالغة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vem kan jag ringa på natten när ångesten kommer? Jag sover knappt.",
+   "ar": "من أتصل به عندما يأتي القلق ليلًا؟ لا أكاد أنام."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du får en kontaktsjuksköterska med direktnummer vardagar åtta till sexton, och kuratorstöd. Vid akut ångest kan du ringa 1177 eller psykiatriska akuten.",
+   "ar": "لديك ممرضة تواصل برقم مباشر أيام العمل من الثامنة إلى السادسة عشرة ودعم أخصائية اجتماعية. عند قلق حاد اتصلي برقم واحد واحد سبعة سبعة أو طوارئ الطب النفسي."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack för att ni berättade rakt. Jag vill ha planen skriftligt och tid för operation så snart som möjligt.",
+   "ar": "شكرًا لصراحتكم. أريد خطة مكتوبة وعملية بأسرع ما يمكن."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Tack för att din man är med. Vi har svaret från vävnadsprovet på knutan i vänster bröst. Är du redo att höra beskedet?",
+   "answer_start": 20.17,
+   "answer_lang": "ar",
+   "answer_text": "شكرًا لمرافقة زوجك. لدينا نتيجة عينة نسيج كتلة الثدي الأيسر. هل أنت مستعدة لسماع النتيجة؟",
+   "end": 31.26
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 32.76,
+   "orig_lang": "ar",
+   "orig_text": "نعم منذ تصوير الثدي توقعت الأسوأ. هل هو سرطان؟",
+   "answer_start": 43.27,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag har anat det värsta sedan mammografin. Är det cancer?",
+   "end": 49.69
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 51.19,
+   "orig_lang": "sv",
+   "orig_text": "Ja, det är bröstcancer, invasiv duktal cancer, arton millimeter. Den är hormonkänslig, östrogenreceptor positiv, och HER2-negativ.",
+   "answer_start": 75.43,
+   "answer_lang": "ar",
+   "answer_text": "نعم سرطان ثدي، سرطان قنوي غازٍ ثمانية عشر مليمترًا. حساس للهرمونات ومستقبل الإستروجين إيجابي ومستقبل عامل نمو البشرة البشري اثنان سلبي.",
+   "end": 89.88
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 91.38,
+   "orig_lang": "ar",
+   "orig_text": "هل انتشر؟ عمري خمسة وأربعون ولدي طفلان في الثامنة والحادية عشرة في المنزل.",
+   "answer_start": 105.12,
+   "answer_lang": "sv",
+   "answer_text": "Har den spridit sig? Jag är fyrtiofem år och har barn på åtta och elva år hemma.",
+   "end": 112.88
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 114.38,
+   "orig_lang": "sv",
+   "orig_text": "Ultraljud av armhålan visar inga misstänkta lymfkörtlar. Vid operationen tar vi portvaktskörteln för att kontrollera spridning mikroskopiskt.",
+   "answer_start": 135.02,
+   "answer_lang": "ar",
+   "answer_text": "موجات الإبط فوق الصوتية لا عقد لمفاوية مشبوهة. أثناء العملية نأخذ العقدة الحارسة ونفحص الانتشار مجهريًا.",
+   "end": 145.73
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 147.23,
+   "orig_lang": "ar",
+   "orig_text": "هل يجب إزالة الثدي كله أم يمكن الحفاظ عليه؟",
+   "answer_start": 155.26,
+   "answer_lang": "sv",
+   "answer_text": "Måste hela bröstet tas bort, eller kan ni spara det?",
+   "end": 160.04
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 161.54,
+   "orig_lang": "sv",
+   "orig_text": "Tumören är arton millimeter och bröstet tillräckligt stort, så bröstbevarande operation med efterföljande strålbehandling i femton behandlingar är standard.",
+   "answer_start": 180.79,
+   "answer_lang": "ar",
+   "answer_text": "الورم ثمانية عشر مليمترًا والثدي كبير كفاية فعملية الحفاظ على الثدي ثم خمس عشرة جلسة إشعاع هي المعيار.",
+   "end": 190.87
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 192.37,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج علاجًا كيميائيًا؟ أخاف تساقط الشعر وإجازة مرضية طويلة.",
+   "answer_start": 204.9,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag cytostatika, cellgifter? Jag är rädd för att tappa håret och bli sjukskriven länge.",
+   "end": 213.85
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 215.35,
+   "orig_lang": "sv",
+   "orig_text": "Det beror på portvaktskörteln och tumörens tillväxtindex, Ki-67, som är tjugo procent. Multidisciplinära teamet rekommenderar efter operationen, men hormonbehandling i fem till tio år är säker.",
+   "answer_start": 244.44,
+   "answer_lang": "ar",
+   "answer_text": "يعتمد على العقدة الحارسة ومؤشر تكاثر الورم وهو عشرون بالمائة. فريق متعدد التخصصات ينصح بعد العملية لكن علاجًا هرمونيًا خمس إلى عشر سنوات مؤكد.",
+   "end": 259.17
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 260.67,
+   "orig_lang": "ar",
+   "orig_text": "ما التوقعات؟ هل أعيش لأرى أطفالي يكبرون؟",
+   "answer_start": 270.01,
+   "answer_lang": "sv",
+   "answer_text": "Vad är prognosen? Kommer jag att överleva för att se barnen växa upp?",
+   "end": 276.56
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 278.06,
+   "orig_lang": "sv",
+   "orig_text": "Vid tidig hormonkänslig bröstcancer utan spridning är tioårsöverlevnaden över nittio procent. Vi gör allt för att bota, men ingen kan ge garantier.",
+   "answer_start": 300.69,
+   "answer_lang": "ar",
+   "answer_text": "سرطان ثدي مبكر حساس للهرمونات دون انتشار بقاء عشر سنوات فوق تسعين بالمائة. نفعل كل شيء للشفاء لكن لا أحد يستطيع الضمان.",
+   "end": 313.17
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 314.67,
+   "orig_lang": "ar",
+   "orig_text": "كم بسرعة العملية وماذا إذا لم تكن الحواف نظيفة؟",
+   "answer_start": 323.08,
+   "answer_lang": "sv",
+   "answer_text": "Hur snabbt blir operationen, och vad händer om marginalerna inte är fria?",
+   "end": 328.99
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 330.49,
+   "orig_lang": "sv",
+   "orig_text": "Operation inom tre veckor. Om cancerceller finns i kanten kan vi behöva operera igen eller i sällsynta fall ta hela bröstet.",
+   "answer_start": 349.55,
+   "answer_lang": "ar",
+   "answer_text": "عملية خلال ثلاثة أسابيع. إذا وجدت خلايا سرطانية في الحافة قد تلزم عملية أخرى ونادرًا إزالة الثدي كله.",
+   "end": 360.39
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 361.89,
+   "orig_lang": "ar",
+   "orig_text": "هل تحتاج ابنتي فحصًا وراثيًا؟ أمي أصيبت بسرطان الثدي في الخمسين.",
+   "answer_start": 374.51,
+   "answer_lang": "sv",
+   "answer_text": "Ska mina döttrar testas för ärftlighet? Min mamma fick bröstcancer vid femtio år.",
+   "end": 382.41
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 383.91,
+   "orig_lang": "sv",
+   "orig_text": "Vi remitterar dig till genetisk rådgivning för BRCA-testning utifrån familjehistorien. Döttrarna testas först i vuxen ålder om en mutation hittas.",
+   "answer_start": 406.25,
+   "answer_lang": "ar",
+   "answer_text": "وفق تاريخ العائلة سنحوّلك إلى استشارة وراثية لجينات سرطان الثدي. إذا وجدت طفرة تفحص الابنة بالغة.",
+   "end": 416.42
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 417.92,
+   "orig_lang": "ar",
+   "orig_text": "من أتصل به عندما يأتي القلق ليلًا؟ لا أكاد أنام.",
+   "answer_start": 428.25,
+   "answer_lang": "sv",
+   "answer_text": "Vem kan jag ringa på natten när ångesten kommer? Jag sover knappt.",
+   "end": 434.79
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 436.29,
+   "orig_lang": "sv",
+   "orig_text": "Du får en kontaktsjuksköterska med direktnummer vardagar åtta till sexton, och kuratorstöd. Vid akut ångest kan du ringa 1177 eller psykiatriska akuten.",
+   "answer_start": 459.83,
+   "answer_lang": "ar",
+   "answer_text": "لديك ممرضة تواصل برقم مباشر أيام العمل من الثامنة إلى السادسة عشرة ودعم أخصائية اجتماعية. عند قلق حاد اتصلي برقم واحد واحد سبعة سبعة أو طوارئ الطب النفسي.",
+   "end": 474.92
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 476.42,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا لصراحتكم. أريد خطة مكتوبة وعملية بأسرع ما يمكن.",
+   "answer_start": 488.15,
+   "answer_lang": "sv",
+   "answer_text": "Tack för att ni berättade rakt. Jag vill ha planen skriftligt och tid för operation så snart som möjligt.",
+   "end": 496.43
+  }
+ ],
+ "duration": 498.76
+}

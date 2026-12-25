@@ -1,0 +1,287 @@
+{
+ "title": "社区门诊：感冒发烧 (Vårdcentral – förkylning och feber)",
+ "lang": "ar",
+ "stem": "tolk-med-vardcentral-01-forkylning",
+ "priority": 1,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej och välkommen till vårdcentralen. Vad är det som besvärar dig i dag?",
+   "ar": "مرحبًا، أهلًا بك في المركز الصحي. ما الذي يزعجك اليوم؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har haft feber i tre dagar, runt trettioåtta och en halv, och jag hostar mycket på nätterna.",
+   "ar": "أعاني من الحمى منذ ثلاثة أيام، حوالي ثمانٍ وثلاثين درجة ونصف، وأسعل بشدة في الليل."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du ont i halsen, snuva eller värk i kroppen? Har någon i familjen varit sjuk?",
+   "ar": "هل تعاني من ألم في الحلق أو سيلان في الأنف أو آلام في الجسم؟ هل يوجد شخص مريض في المنزل؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, halsen gör ont när jag sväljer och näsan är täppt. Min dotter var förkyld förra veckan.",
+   "ar": "نعم، يؤلمني حلقي عند البلع وأنفي مسدود. أصيبت ابنتي بنزلة برد الأسبوع الماضي."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag ska lyssna på lungorna och titta i halsen. Andas djupt in och ut genom munnen.",
+   "ar": "سأستمع إلى رئتيك وأنظر إلى حلقك. تنفس بعمق من فمك من فضلك."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det gör lite ont i bröstet när jag hostar, men jag blir inte andfådd när jag går.",
+   "ar": "عندما أسعل أشعر ببعض الألم في صدري، لكن لا يضيق نفسي عند المشي."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Lungorna låter rena och halsen är röd men utan beläggningar. Det verkar vara en virusinfektion, troligen influensa.",
+   "ar": "تبدو الرئتان نظيفتين، والحلق أحمر لكن دون بقع صديدية. يبدو أنها عدوى فيروسية، ربما إنفلونزا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag antibiotika? Förra gången fick jag penicillin och blev frisk snabbt.",
+   "ar": "هل أحتاج إلى مضاد حيوي؟ في المرة الماضية تناولت البنسلين وتحسنت بسرعة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Antibiotika hjälper inte mot virus. Vila, drick mycket vätska och ta paracetamol mot febern, högst fyra gram per dygn.",
+   "ar": "المضادات الحيوية لا تنفع ضد الفيروسات. استرح واشرب الكثير من الماء، وتناول الباراسيتامول عند الحمى، بحد أقصى أربعة غرامات في اليوم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur länge ska jag stanna hemma från jobbet? Jag arbetar på ett äldreboende.",
+   "ar": "كم من الوقت يجب أن أبقى في المنزل؟ أعمل في دار لرعاية المسنين."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Stanna hemma tills du varit feberfri ett dygn. Jag skriver ett sjukintyg för fem dagar.",
+   "ar": "عد إلى العمل بعد مرور أربعٍ وعشرين ساعة كاملة دون حمى. سأكتب لك إجازة مرضية لخمسة أيام."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag söka vård igen om det inte blir bättre?",
+   "ar": "إذا لم أتحسن، متى يجب أن أراجع الطبيب مرة أخرى؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om febern håller i sig mer än fem dagar, om du får andnöd eller ont i örat, ring oss eller 1177.",
+   "ar": "إذا استمرت الحمى أكثر من خمسة أيام، أو ظهر ضيق في التنفس أو ألم في الأذن، اتصل بنا أو اتصل برقم واحد واحد سبعة سبعة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack så mycket. Ska jag ta hostmedicin också?",
+   "ar": "شكرًا جزيلًا. هل أحتاج أيضًا إلى دواء للسعال؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hostmedicin har begränsad effekt. Honung i varmt te kan lindra, men undvik det till barn under ett år.",
+   "ar": "أدوية السعال محدودة الفائدة. الشاي الساخن مع العسل قد يخفف، لكن لا يجوز إعطاء العسل للأطفال دون السنة الأولى من العمر."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då provar jag det. Tack för hjälpen, doktorn.",
+   "ar": "سأجرب ذلك إذن. شكرًا لك يا دكتور."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej och välkommen till vårdcentralen. Vad är det som besvärar dig i dag?",
+   "answer_start": 12.59,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا، أهلًا بك في المركز الصحي. ما الذي يزعجك اليوم؟",
+   "end": 19.02
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 20.52,
+   "orig_lang": "ar",
+   "orig_text": "أعاني من الحمى منذ ثلاثة أيام، حوالي ثمانٍ وثلاثين درجة ونصف، وأسعل بشدة في الليل.",
+   "answer_start": 34.26,
+   "answer_lang": "sv",
+   "answer_text": "Jag har haft feber i tre dagar, runt trettioåtta och en halv, och jag hostar mycket på nätterna.",
+   "end": 41.15
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 42.65,
+   "orig_lang": "sv",
+   "orig_text": "Har du ont i halsen, snuva eller värk i kroppen? Har någon i familjen varit sjuk?",
+   "answer_start": 57.5,
+   "answer_lang": "ar",
+   "answer_text": "هل تعاني من ألم في الحلق أو سيلان في الأنف أو آلام في الجسم؟ هل يوجد شخص مريض في المنزل؟",
+   "end": 66.05
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 67.55,
+   "orig_lang": "ar",
+   "orig_text": "نعم، يؤلمني حلقي عند البلع وأنفي مسدود. أصيبت ابنتي بنزلة برد الأسبوع الماضي.",
+   "answer_start": 82.32,
+   "answer_lang": "sv",
+   "answer_text": "Ja, halsen gör ont när jag sväljer och näsan är täppt. Min dotter var förkyld förra veckan.",
+   "end": 90.79
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 92.29,
+   "orig_lang": "sv",
+   "orig_text": "Jag ska lyssna på lungorna och titta i halsen. Andas djupt in och ut genom munnen.",
+   "answer_start": 106.59,
+   "answer_lang": "ar",
+   "answer_text": "سأستمع إلى رئتيك وأنظر إلى حلقك. تنفس بعمق من فمك من فضلك.",
+   "end": 114.22
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 115.72,
+   "orig_lang": "ar",
+   "orig_text": "عندما أسعل أشعر ببعض الألم في صدري، لكن لا يضيق نفسي عند المشي.",
+   "answer_start": 126.7,
+   "answer_lang": "sv",
+   "answer_text": "Det gör lite ont i bröstet när jag hostar, men jag blir inte andfådd när jag går.",
+   "end": 132.44
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 133.94,
+   "orig_lang": "sv",
+   "orig_text": "Lungorna låter rena och halsen är röd men utan beläggningar. Det verkar vara en virusinfektion, troligen influensa.",
+   "answer_start": 152.95,
+   "answer_lang": "ar",
+   "answer_text": "تبدو الرئتان نظيفتين، والحلق أحمر لكن دون بقع صديدية. يبدو أنها عدوى فيروسية، ربما إنفلونزا.",
+   "end": 163.44
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 164.94,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج إلى مضاد حيوي؟ في المرة الماضية تناولت البنسلين وتحسنت بسرعة.",
+   "answer_start": 178.03,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag antibiotika? Förra gången fick jag penicillin och blev frisk snabbt.",
+   "end": 185.64
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 187.14,
+   "orig_lang": "sv",
+   "orig_text": "Antibiotika hjälper inte mot virus. Vila, drick mycket vätska och ta paracetamol mot febern, högst fyra gram per dygn.",
+   "answer_start": 206.77,
+   "answer_lang": "ar",
+   "answer_text": "المضادات الحيوية لا تنفع ضد الفيروسات. استرح واشرب الكثير من الماء، وتناول الباراسيتامول عند الحمى، بحد أقصى أربعة غرامات في اليوم.",
+   "end": 219.85
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 221.35,
+   "orig_lang": "ar",
+   "orig_text": "كم من الوقت يجب أن أبقى في المنزل؟ أعمل في دار لرعاية المسنين.",
+   "answer_start": 233.22,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge ska jag stanna hemma från jobbet? Jag arbetar på ett äldreboende.",
+   "end": 240.21
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 241.71,
+   "orig_lang": "sv",
+   "orig_text": "Stanna hemma tills du varit feberfri ett dygn. Jag skriver ett sjukintyg för fem dagar.",
+   "answer_start": 256.83,
+   "answer_lang": "ar",
+   "answer_text": "عد إلى العمل بعد مرور أربعٍ وعشرين ساعة كاملة دون حمى. سأكتب لك إجازة مرضية لخمسة أيام.",
+   "end": 266.84
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 268.34,
+   "orig_lang": "ar",
+   "orig_text": "إذا لم أتحسن، متى يجب أن أراجع الطبيب مرة أخرى؟",
+   "answer_start": 277.31,
+   "answer_lang": "sv",
+   "answer_text": "När ska jag söka vård igen om det inte blir bättre?",
+   "end": 281.27
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 282.77,
+   "orig_lang": "sv",
+   "orig_text": "Om febern håller i sig mer än fem dagar, om du får andnöd eller ont i örat, ring oss eller 1177.",
+   "answer_start": 298.19,
+   "answer_lang": "ar",
+   "answer_text": "إذا استمرت الحمى أكثر من خمسة أيام، أو ظهر ضيق في التنفس أو ألم في الأذن، اتصل بنا أو اتصل برقم واحد واحد سبعة سبعة.",
+   "end": 309.08
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 310.58,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا جزيلًا. هل أحتاج أيضًا إلى دواء للسعال؟",
+   "answer_start": 320.72,
+   "answer_lang": "sv",
+   "answer_text": "Tack så mycket. Ska jag ta hostmedicin också?",
+   "end": 326.1
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 327.6,
+   "orig_lang": "sv",
+   "orig_text": "Hostmedicin har begränsad effekt. Honung i varmt te kan lindra, men undvik det till barn under ett år.",
+   "answer_start": 345.77,
+   "answer_lang": "ar",
+   "answer_text": "أدوية السعال محدودة الفائدة. الشاي الساخن مع العسل قد يخفف، لكن لا يجوز إعطاء العسل للأطفال دون السنة الأولى من العمر.",
+   "end": 357.22
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 358.72,
+   "orig_lang": "ar",
+   "orig_text": "سأجرب ذلك إذن. شكرًا لك يا دكتور.",
+   "answer_start": 368.2,
+   "answer_lang": "sv",
+   "answer_text": "Då provar jag det. Tack för hjälpen, doktorn.",
+   "end": 373.95
+  }
+ ],
+ "duration": 376.18
+}

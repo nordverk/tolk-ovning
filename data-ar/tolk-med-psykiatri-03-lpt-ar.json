@@ -1,0 +1,321 @@
+{
+ "title": "精神科：强制医疗LPT (Psykiatri – tvångsvård enligt LPT)",
+ "lang": "ar",
+ "stem": "tolk-med-psykiatri-03-lpt",
+ "priority": 90,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Jag är chefsöverläkare och ska förklara beslutet om tvångsvård enligt lagen om psykiatrisk tvångsvård, LPT. Tolken översätter allt.",
+   "ar": "أنا الطبيبة المسؤولة وسأشرح قرار العلاج القسري وفق قانون العلاج النفسي القسري. المترجم سيترجم كل شيء."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Varför hålls jag kvar mot min vilja? Jag vill skrivas ut i dag och gå hem.",
+   "ar": "لماذا تبقونني ضد إرادتي؟ سأخرج إلى المنزل اليوم."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vårdintyget beskriver allvarlig psykisk störning med maniska symtom: du har inte sovit på sex dygn, spenderat åttiotusen kronor och hotat personal. Du motsätter dig vård och vårdbehovet kan inte tillgodoses på annat sätt.",
+   "ar": "الشهادة الطبية تصف اضطرابًا نفسيًا خطيرًا مع أعراض هوس: لم تنم ستة أيام وأنفقت ثمانين ألف كرونة وهددت الموظفين. ترفض العلاج وحاجة العلاج لا يمكن تلبيتها بطريقة أخرى."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag mår bättre än någonsin och behöver ingen medicin. Vem bestämmer hur länge jag stannar?",
+   "ar": "أشعر أنني أفضل من أي وقت ولا أحتاج دواءً. من يقرر كم أبقى؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag har ansökt hos förvaltningsrätten inom fyra dagar från inläggningen. Rätten beslutar om tvångsvård i högst fyra veckor i första omgången.",
+   "ar": "سأقدم طلبًا إلى المحكمة الإدارية خلال أربعة أيام من الدخول. المحكمة تقرر فترة علاج قسري أولى أربعة أسابيع كحد أقصى."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag överklaga och få en advokat? Jag vill att domstolen hör min version.",
+   "ar": "هل أستطيع الاستئناف والحصول على محامٍ؟ أريد أن تسمع المحكمة كلامي."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, du har rätt till offentligt biträde, en advokat som betalas av staten, och muntlig förhandling. Du kan också överklaga varje beslut till kammarrätten.",
+   "ar": "نعم لك حق وكيل عام محامٍ تدفع الدولة وجلسة شفوية. تستطيع أيضًا استئناف كل قرار إلى المحكمة الإدارية العليا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad är en stödperson? Min syster bor i Kina och kan inte komma.",
+   "ar": "ما الشخص الداعم؟ أختي تعيش في الصين ولا تستطيع المجيء."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "En stödperson är en frivillig person utanför vården som kan besöka dig och hjälpa till med praktiska frågor. Vi anmäler till patientnämnden om du vill.",
+   "ar": "الشخص الداعم متطوع خارج نظام الرعاية يستطيع زيارتك ومساعدتك في أمور عملية. إذا أردت نطلب من لجنة المرضى."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan ni ge mig spruta mot min vilja om jag vägrar tabletter?",
+   "ar": "إذا رفضت الأقراص هل تستطيعون حقني ضد إرادتي؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tvångsmedicinering får bara ges om det är nödvändigt och proportionerligt, efter att vi försökt motivera dig. Beslutet dokumenteras och du informeras om rätten att överklaga.",
+   "ar": "الدواء القسري يعطى فقط عند الضرورة والتناسب وبعد محاولة إقناعك. يوثق القرار وتُبلغ حق الاستئناف."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vill gå ut på promenad och ringa min syster. Är det förbjudet?",
+   "ar": "أريد الخروج للمشي والاتصال بأختي. هل هذا ممنوع؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Permission utanför avdelningen beslutas av mig utifrån riskbedömning. Telefonsamtal till systern kan vi ordna i dag med tolk, och promenad med personal i morgon om natten varit lugn.",
+   "ar": "إذن مغادرة الجناح أقرره أنا وفق تقييم الخطر. مكالمة أختك يمكن ترتيبها اليوم مع مترجم وإذا هدأت ليلًا مشي مع موظف غدًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När skrivs jag ut? Jag har ett jobb och hyran ska betalas den tjugofemte.",
+   "ar": "متى أخرج؟ لدي عمل والإيجار يدفع في الخامس والعشرين."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Så snart kriterierna inte längre är uppfyllda ska tvångsvården upphöra, även före fyra veckor. Kuratorn hjälper till med hyra och kontakt med arbetsgivaren, utan att lämna diagnosdetaljer.",
+   "ar": "بمجرد عدم انطباق المعايير يجب إنهاء العلاج القسري حتى قبل أربعة أسابيع. الأخصائية الاجتماعية تساعد في الإيجار والتواصل مع صاحب العمل دون كشف تفاصيل تشخيص."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om jag accepterar medicin frivilligt, kan vården bli frivillig i stället?",
+   "ar": "إذا قبلت الدواء طوعيًا هل يصبح العلاج طوعيًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, målet är alltid frivillig vård enligt hälso- och sjukvårdslagen. Om du samarbetar och symtomen förbättras kan vi omvandla vården och planera uppföljning i öppenvård.",
+   "ar": "نعم الهدف دائمًا علاج طوعي وفق قانون الرعاية الصحية. إذا تعاونت وتحسنت الأعراض يمكننا التحول إلى طوعي وتخطيط متابعة عيادة خارجية."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då vill jag ha advokatens telefonnummer skriftligt och prata med stödpersonen innan förhandlingen.",
+   "ar": "أريد رقم هاتف المحامي كتابة والحديث مع الشخص الداعم قبل الجلسة إذن."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag är chefsöverläkare och ska förklara beslutet om tvångsvård enligt lagen om psykiatrisk tvångsvård, LPT. Tolken översätter allt.",
+   "answer_start": 21.01,
+   "answer_lang": "ar",
+   "answer_text": "أنا الطبيبة المسؤولة وسأشرح قرار العلاج القسري وفق قانون العلاج النفسي القسري. المترجم سيترجم كل شيء.",
+   "end": 31.65
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 33.15,
+   "orig_lang": "ar",
+   "orig_text": "لماذا تبقونني ضد إرادتي؟ سأخرج إلى المنزل اليوم.",
+   "answer_start": 43.76,
+   "answer_lang": "sv",
+   "answer_text": "Varför hålls jag kvar mot min vilja? Jag vill skrivas ut i dag och gå hem.",
+   "end": 51.32
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 52.82,
+   "orig_lang": "sv",
+   "orig_text": "Vårdintyget beskriver allvarlig psykisk störning med maniska symtom: du har inte sovit på sex dygn, spenderat åttiotusen kronor och hotat personal. Du motsätter dig vård och vårdbehovet kan inte tillgodoses på annat sätt.",
+   "answer_start": 82.7,
+   "answer_lang": "ar",
+   "answer_text": "الشهادة الطبية تصف اضطرابًا نفسيًا خطيرًا مع أعراض هوس: لم تنم ستة أيام وأنفقت ثمانين ألف كرونة وهددت الموظفين. ترفض العلاج وحاجة العلاج لا يمكن تلبيتها بطريقة أخرى.",
+   "end": 99.02
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 100.52,
+   "orig_lang": "ar",
+   "orig_text": "أشعر أنني أفضل من أي وقت ولا أحتاج دواءً. من يقرر كم أبقى؟",
+   "answer_start": 111.97,
+   "answer_lang": "sv",
+   "answer_text": "Jag mår bättre än någonsin och behöver ingen medicin. Vem bestämmer hur länge jag stannar?",
+   "end": 119.8
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 121.3,
+   "orig_lang": "sv",
+   "orig_text": "Jag har ansökt hos förvaltningsrätten inom fyra dagar från inläggningen. Rätten beslutar om tvångsvård i högst fyra veckor i första omgången.",
+   "answer_start": 141.81,
+   "answer_lang": "ar",
+   "answer_text": "سأقدم طلبًا إلى المحكمة الإدارية خلال أربعة أيام من الدخول. المحكمة تقرر فترة علاج قسري أولى أربعة أسابيع كحد أقصى.",
+   "end": 154.02
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 155.52,
+   "orig_lang": "ar",
+   "orig_text": "هل أستطيع الاستئناف والحصول على محامٍ؟ أريد أن تسمع المحكمة كلامي.",
+   "answer_start": 167.67,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag överklaga och få en advokat? Jag vill att domstolen hör min version.",
+   "end": 175.07
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 176.57,
+   "orig_lang": "sv",
+   "orig_text": "Ja, du har rätt till offentligt biträde, en advokat som betalas av staten, och muntlig förhandling. Du kan också överklaga varje beslut till kammarrätten.",
+   "answer_start": 198.9,
+   "answer_lang": "ar",
+   "answer_text": "نعم لك حق وكيل عام محامٍ تدفع الدولة وجلسة شفوية. تستطيع أيضًا استئناف كل قرار إلى المحكمة الإدارية العليا.",
+   "end": 210.15
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 211.65,
+   "orig_lang": "ar",
+   "orig_text": "ما الشخص الداعم؟ أختي تعيش في الصين ولا تستطيع المجيء.",
+   "answer_start": 222.44,
+   "answer_lang": "sv",
+   "answer_text": "Vad är en stödperson? Min syster bor i Kina och kan inte komma.",
+   "end": 228.77
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 230.27,
+   "orig_lang": "sv",
+   "orig_text": "En stödperson är en frivillig person utanför vården som kan besöka dig och hjälpa till med praktiska frågor. Vi anmäler till patientnämnden om du vill.",
+   "answer_start": 251.1,
+   "answer_lang": "ar",
+   "answer_text": "الشخص الداعم متطوع خارج نظام الرعاية يستطيع زيارتك ومساعدتك في أمور عملية. إذا أردت نطلب من لجنة المرضى.",
+   "end": 262.21
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 263.71,
+   "orig_lang": "ar",
+   "orig_text": "إذا رفضت الأقراص هل تستطيعون حقني ضد إرادتي؟",
+   "answer_start": 271.56,
+   "answer_lang": "sv",
+   "answer_text": "Kan ni ge mig spruta mot min vilja om jag vägrar tabletter?",
+   "end": 276.46
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 277.96,
+   "orig_lang": "sv",
+   "orig_text": "Tvångsmedicinering får bara ges om det är nödvändigt och proportionerligt, efter att vi försökt motivera dig. Beslutet dokumenteras och du informeras om rätten att överklaga.",
+   "answer_start": 302.31,
+   "answer_lang": "ar",
+   "answer_text": "الدواء القسري يعطى فقط عند الضرورة والتناسب وبعد محاولة إقناعك. يوثق القرار وتُبلغ حق الاستئناف.",
+   "end": 312.56
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 314.06,
+   "orig_lang": "ar",
+   "orig_text": "أريد الخروج للمشي والاتصال بأختي. هل هذا ممنوع؟",
+   "answer_start": 324.62,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill gå ut på promenad och ringa min syster. Är det förbjudet?",
+   "end": 331.06
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 332.56,
+   "orig_lang": "sv",
+   "orig_text": "Permission utanför avdelningen beslutas av mig utifrån riskbedömning. Telefonsamtal till systern kan vi ordna i dag med tolk, och promenad med personal i morgon om natten varit lugn.",
+   "answer_start": 357.46,
+   "answer_lang": "ar",
+   "answer_text": "إذن مغادرة الجناح أقرره أنا وفق تقييم الخطر. مكالمة أختك يمكن ترتيبها اليوم مع مترجم وإذا هدأت ليلًا مشي مع موظف غدًا.",
+   "end": 369.89
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 371.39,
+   "orig_lang": "ar",
+   "orig_text": "متى أخرج؟ لدي عمل والإيجار يدفع في الخامس والعشرين.",
+   "answer_start": 382.65,
+   "answer_lang": "sv",
+   "answer_text": "När skrivs jag ut? Jag har ett jobb och hyran ska betalas den tjugofemte.",
+   "end": 389.98
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 391.48,
+   "orig_lang": "sv",
+   "orig_text": "Så snart kriterierna inte längre är uppfyllda ska tvångsvården upphöra, även före fyra veckor. Kuratorn hjälper till med hyra och kontakt med arbetsgivaren, utan att lämna diagnosdetaljer.",
+   "answer_start": 416.57,
+   "answer_lang": "ar",
+   "answer_text": "بمجرد عدم انطباق المعايير يجب إنهاء العلاج القسري حتى قبل أربعة أسابيع. الأخصائية الاجتماعية تساعد في الإيجار والتواصل مع صاحب العمل دون كشف تفاصيل تشخيص.",
+   "end": 431.3
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 432.8,
+   "orig_lang": "ar",
+   "orig_text": "إذا قبلت الدواء طوعيًا هل يصبح العلاج طوعيًا؟",
+   "answer_start": 440.6,
+   "answer_lang": "sv",
+   "answer_text": "Om jag accepterar medicin frivilligt, kan vården bli frivillig i stället?",
+   "end": 446.63
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 448.13,
+   "orig_lang": "sv",
+   "orig_text": "Ja, målet är alltid frivillig vård enligt hälso- och sjukvårdslagen. Om du samarbetar och symtomen förbättras kan vi omvandla vården och planera uppföljning i öppenvård.",
+   "answer_start": 472.29,
+   "answer_lang": "ar",
+   "answer_text": "نعم الهدف دائمًا علاج طوعي وفق قانون الرعاية الصحية. إذا تعاونت وتحسنت الأعراض يمكننا التحول إلى طوعي وتخطيط متابعة عيادة خارجية.",
+   "end": 485.66
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 487.16,
+   "orig_lang": "ar",
+   "orig_text": "أريد رقم هاتف المحامي كتابة والحديث مع الشخص الداعم قبل الجلسة إذن.",
+   "answer_start": 497.81,
+   "answer_lang": "sv",
+   "answer_text": "Då vill jag ha advokatens telefonnummer skriftligt och prata med stödpersonen innan förhandlingen.",
+   "end": 504.57
+  }
+ ],
+ "duration": 506.88
+}

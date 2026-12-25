@@ -1,0 +1,321 @@
+{
+ "title": "神经专科：帕金森病 (Neurologmottagning – Parkinsons sjukdom)",
+ "lang": "ar",
+ "stem": "tolk-med-neurologi-02-parkinson",
+ "priority": 59,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du har haft skakningar i höger hand i ett år. Är skakningen värst i vila eller när du använder handen?",
+   "ar": "لديك رعشة في اليد اليمنى منذ سنة. هل هي أوضح عند الراحة أم عند استخدام اليد؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "I vila, som om jag rullar piller mellan fingrarna. När jag dricker kaffe blir det bättre, men knappar tar lång tid.",
+   "ar": "عند الراحة، كأنني أفرك حبة دواء بين أصابعي. تتحسن عند شرب القهوة، لكن تزرير الأزرار بطيء جدًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Undersökningen visar vilotremor, rigiditet i höger arm och långsamma rörelser, bradykinesi. Gången är småstegig med nedsatt armsving.",
+   "ar": "يظهر الفحص رعشة راحة وتيبسًا في الذراع اليمنى وبطء حركة. المشي بخطوات صغيرة وتأرجح الذراعين منخفض."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är det Parkinson? Min far hade det och blev dement på slutet.",
+   "ar": "هل هو مرض باركنسون؟ والدي أصيب به وأصيب بالخرف في مرحلة متأخرة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Mönstret talar starkt för Parkinsons sjukdom. DatScan kan bekräfta dopaminbrist, men diagnosen är främst klinisk.",
+   "ar": "الصورة تشير بقوة إلى مرض باركنسون. فحص ناقل الدوبامين قد يؤكد نقص الدوبامين، لكن التشخيص أساسًا سريري."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har också tappat luktsinnet, är förstoppad och skriker i sömnen. Hör det ihop?",
+   "ar": "فقدت حاسة الشم أيضًا ولدي إمساك وأصرخ في نومي. هل له علاقة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, luktnedsättning, förstoppning och REM-sömnstörning kan föregå motoriska symtom med flera år. Depression och trötthet är också vanliga.",
+   "ar": "نعم، ضعف الشم والإمساك واضطراب نوم حركة العين السريعة قد تسبق أعراض الحركة بسنوات. الاكتئاب والتعب شائعان أيضًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilken medicin hjälper bäst? Jag är sextioåtta år och arbetar fortfarande deltid.",
+   "ar": "ما الدواء الأكثر فعالية؟ عمري ثمانية وستون وما زلت أعمل بدوام جزئي."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Levodopa med karbidopa 100 milligram tre gånger dagligen är mest effektivt. Vi trappar upp under fyra veckor och bedömer effekten.",
+   "ar": "ليفودوبا مع كاربيدوبا مائة مليغرام ثلاث مرات يوميًا هو الأكثر فعالية. سنزيد الجرعة خلال أربعة أسابيع ونقيم التأثير."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har hört att levodopa slutar verka efter några år. Ska jag spara den?",
+   "ar": "سمعت أن الليفودوبا يفقد فعاليته بعد سنوات. هل أحتفظ به لاحقًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, att skjuta upp ger sämre livskvalitet utan att spara effekt. Senare kan dosen delas upp eller tillägg ges vid wearing-off.",
+   "ar": "لا، التأجيل يخفض جودة الحياة فقط ولا يحفظ الفعالية. لاحقًا يمكن تقسيم الجرعات أو إضافة دواء عند انتهاء تأثير الجرعة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur ska jag ta tabletterna i förhållande till mat?",
+   "ar": "كيف أتناول الدواء مع الطعام؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ta dem trettio minuter före eller en timme efter proteinrik mat, eftersom protein försämrar upptaget. Illamående i början kan lindras med liten måltid.",
+   "ar": "قبل وجبة غنية بالبروتين بثلاثين دقيقة أو بعدها بساعة، لأن البروتين يؤثر في الامتصاص. الغثيان في البداية قد يخف بأكل قليل."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag faller ibland när jag vänder mig i köket. Hur kan jag minska risken?",
+   "ar": "أحيانًا أسقط عند الاستدارة في المطبخ. كيف أخفض الخطر؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Fysioterapi med gång- och balansträning, ta bort mattor, använd käpp vid behov och res dig långsamt eftersom blodtrycket kan sjunka.",
+   "ar": "تدريب مشي وتوازن بالعلاج الطبيعي، وإزالة السجاد، وعصا عند الحاجة، ونهوض ببطء لأن ضغط الدم قد ينخفض."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det operationer om medicinen inte räcker?",
+   "ar": "هل توجد عملية إذا لم يكفِ الدواء؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Djup hjärnstimulering, DBS, kan övervägas vid svåra motoriska fluktuationer trots optimerad medicin, efter omfattande utredning.",
+   "ar": "مع تقلبات حركة شديدة رغم تحسين الدواء، يمكن بعد تقييم شامل التفكير في التحفيز العميق للدماغ."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då börjar jag levodopa i morgon och bokar fysioterapi.",
+   "ar": "سأبدأ الليفودوبا غدًا وأحجز العلاج الطبيعي إذن."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har haft skakningar i höger hand i ett år. Är skakningen värst i vila eller när du använder handen?",
+   "answer_start": 16.15,
+   "answer_lang": "ar",
+   "answer_text": "لديك رعشة في اليد اليمنى منذ سنة. هل هي أوضح عند الراحة أم عند استخدام اليد؟",
+   "end": 23.99
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 25.49,
+   "orig_lang": "ar",
+   "orig_text": "عند الراحة، كأنني أفرك حبة دواء بين أصابعي. تتحسن عند شرب القهوة، لكن تزرير الأزرار بطيء جدًا.",
+   "answer_start": 42.46,
+   "answer_lang": "sv",
+   "answer_text": "I vila, som om jag rullar piller mellan fingrarna. När jag dricker kaffe blir det bättre, men knappar tar lång tid.",
+   "end": 52.04
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 53.54,
+   "orig_lang": "sv",
+   "orig_text": "Undersökningen visar vilotremor, rigiditet i höger arm och långsamma rörelser, bradykinesi. Gången är småstegig med nedsatt armsving.",
+   "answer_start": 75.64,
+   "answer_lang": "ar",
+   "answer_text": "يظهر الفحص رعشة راحة وتيبسًا في الذراع اليمنى وبطء حركة. المشي بخطوات صغيرة وتأرجح الذراعين منخفض.",
+   "end": 86.27
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 87.77,
+   "orig_lang": "ar",
+   "orig_text": "هل هو مرض باركنسون؟ والدي أصيب به وأصيب بالخرف في مرحلة متأخرة.",
+   "answer_start": 99.87,
+   "answer_lang": "sv",
+   "answer_text": "Är det Parkinson? Min far hade det och blev dement på slutet.",
+   "end": 106.44
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 107.94,
+   "orig_lang": "sv",
+   "orig_text": "Mönstret talar starkt för Parkinsons sjukdom. DatScan kan bekräfta dopaminbrist, men diagnosen är främst klinisk.",
+   "answer_start": 127.27,
+   "answer_lang": "ar",
+   "answer_text": "الصورة تشير بقوة إلى مرض باركنسون. فحص ناقل الدوبامين قد يؤكد نقص الدوبامين، لكن التشخيص أساسًا سريري.",
+   "end": 138.24
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 139.74,
+   "orig_lang": "ar",
+   "orig_text": "فقدت حاسة الشم أيضًا ولدي إمساك وأصرخ في نومي. هل له علاقة؟",
+   "answer_start": 150.95,
+   "answer_lang": "sv",
+   "answer_text": "Jag har också tappat luktsinnet, är förstoppad och skriker i sömnen. Hör det ihop?",
+   "end": 158.45
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 159.95,
+   "orig_lang": "sv",
+   "orig_text": "Ja, luktnedsättning, förstoppning och REM-sömnstörning kan föregå motoriska symtom med flera år. Depression och trötthet är också vanliga.",
+   "answer_start": 181.77,
+   "answer_lang": "ar",
+   "answer_text": "نعم، ضعف الشم والإمساك واضطراب نوم حركة العين السريعة قد تسبق أعراض الحركة بسنوات. الاكتئاب والتعب شائعان أيضًا.",
+   "end": 193.65
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 195.15,
+   "orig_lang": "ar",
+   "orig_text": "ما الدواء الأكثر فعالية؟ عمري ثمانية وستون وما زلت أعمل بدوام جزئي.",
+   "answer_start": 208.0,
+   "answer_lang": "sv",
+   "answer_text": "Vilken medicin hjälper bäst? Jag är sextioåtta år och arbetar fortfarande deltid.",
+   "end": 216.64
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 218.14,
+   "orig_lang": "sv",
+   "orig_text": "Levodopa med karbidopa 100 milligram tre gånger dagligen är mest effektivt. Vi trappar upp under fyra veckor och bedömer effekten.",
+   "answer_start": 238.71,
+   "answer_lang": "ar",
+   "answer_text": "ليفودوبا مع كاربيدوبا مائة مليغرام ثلاث مرات يوميًا هو الأكثر فعالية. سنزيد الجرعة خلال أربعة أسابيع ونقيم التأثير.",
+   "end": 250.37
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 251.87,
+   "orig_lang": "ar",
+   "orig_text": "سمعت أن الليفودوبا يفقد فعاليته بعد سنوات. هل أحتفظ به لاحقًا؟",
+   "answer_start": 263.97,
+   "answer_lang": "sv",
+   "answer_text": "Jag har hört att levodopa slutar verka efter några år. Ska jag spara den?",
+   "end": 271.18
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 272.68,
+   "orig_lang": "sv",
+   "orig_text": "Nej, att skjuta upp ger sämre livskvalitet utan att spara effekt. Senare kan dosen delas upp eller tillägg ges vid wearing-off.",
+   "answer_start": 293.15,
+   "answer_lang": "ar",
+   "answer_text": "لا، التأجيل يخفض جودة الحياة فقط ولا يحفظ الفعالية. لاحقًا يمكن تقسيم الجرعات أو إضافة دواء عند انتهاء تأثير الجرعة.",
+   "end": 305.25
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 306.75,
+   "orig_lang": "ar",
+   "orig_text": "كيف أتناول الدواء مع الطعام؟",
+   "answer_start": 312.79,
+   "answer_lang": "sv",
+   "answer_text": "Hur ska jag ta tabletterna i förhållande till mat?",
+   "end": 317.17
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 318.67,
+   "orig_lang": "sv",
+   "orig_text": "Ta dem trettio minuter före eller en timme efter proteinrik mat, eftersom protein försämrar upptaget. Illamående i början kan lindras med liten måltid.",
+   "answer_start": 341.2,
+   "answer_lang": "ar",
+   "answer_text": "قبل وجبة غنية بالبروتين بثلاثين دقيقة أو بعدها بساعة، لأن البروتين يؤثر في الامتصاص. الغثيان في البداية قد يخف بأكل قليل.",
+   "end": 353.7
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 355.2,
+   "orig_lang": "ar",
+   "orig_text": "أحيانًا أسقط عند الاستدارة في المطبخ. كيف أخفض الخطر؟",
+   "answer_start": 366.88,
+   "answer_lang": "sv",
+   "answer_text": "Jag faller ibland när jag vänder mig i köket. Hur kan jag minska risken?",
+   "end": 373.92
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 375.42,
+   "orig_lang": "sv",
+   "orig_text": "Fysioterapi med gång- och balansträning, ta bort mattor, använd käpp vid behov och res dig långsamt eftersom blodtrycket kan sjunka.",
+   "answer_start": 393.63,
+   "answer_lang": "ar",
+   "answer_text": "تدريب مشي وتوازن بالعلاج الطبيعي، وإزالة السجاد، وعصا عند الحاجة، ونهوض ببطء لأن ضغط الدم قد ينخفض.",
+   "end": 404.36
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 405.86,
+   "orig_lang": "ar",
+   "orig_text": "هل توجد عملية إذا لم يكفِ الدواء؟",
+   "answer_start": 412.26,
+   "answer_lang": "sv",
+   "answer_text": "Finns det operationer om medicinen inte räcker?",
+   "end": 416.57
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 418.07,
+   "orig_lang": "sv",
+   "orig_text": "Djup hjärnstimulering, DBS, kan övervägas vid svåra motoriska fluktuationer trots optimerad medicin, efter omfattande utredning.",
+   "answer_start": 437.41,
+   "answer_lang": "ar",
+   "answer_text": "مع تقلبات حركة شديدة رغم تحسين الدواء، يمكن بعد تقييم شامل التفكير في التحفيز العميق للدماغ.",
+   "end": 446.36
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 447.86,
+   "orig_lang": "ar",
+   "orig_text": "سأبدأ الليفودوبا غدًا وأحجز العلاج الطبيعي إذن.",
+   "answer_start": 456.27,
+   "answer_lang": "sv",
+   "answer_text": "Då börjar jag levodopa i morgon och bokar fysioterapi.",
+   "end": 461.33
+  }
+ ],
+ "duration": 463.65
+}

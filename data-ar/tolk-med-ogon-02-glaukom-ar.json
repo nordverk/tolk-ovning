@@ -1,0 +1,321 @@
+{
+ "title": "眼科：青光眼 (Ögon – glaukom)",
+ "lang": "ar",
+ "stem": "tolk-med-ogon-02-glaukom",
+ "priority": 74,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du har öppenvinkelglaukom. Ögontrycket är 28 millimeter kvicksilver på höger öga och synfältet visar en bågformad defekt.",
+   "ar": "لديك زرق مفتوح الزاوية. ضغط العين اليمنى ثمانية وعشرون مليمترًا زئبقيًا ومجال البصر يظهر عيبًا قوسيًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är 67 år och märker inget själv. Hur kan synnerven vara skadad?",
+   "ar": "عمري سبعة وستون ولا أشعر بشيء. كيف يتضرر العصب البصري؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Glaukom skadar synnervsfibrer långsamt och smärtfritt. OCT visar tunn retinal nervfiberlager, 62 mikrometer, och ökad exkavation av papillen.",
+   "ar": "الزرق يضر ألياف العصب البصري ببطء ودون ألم. التصوير المقطعي البصري يظهر ترقق طبقة ألياف الشبكية العصبية إلى اثنين وستين ميكرومترًا وتقعر قرص بصري متزايدًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan förlorad syn komma tillbaka med droppar?",
+   "ar": "هل قطرات العين تعيد البصر المفقود؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, behandlingen sänker trycket för att bromsa fortsatt skada. Måltrycket är under 18, minst 30 procents sänkning från utgångsvärdet.",
+   "ar": "لا، العلاج يخفض ضغط العين لإبطاء مزيد من الضرر. هدف الضغط أقل من ثمانية عشر، انخفاض ثلاثين بالمائة على الأقل عن البداية."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka droppar börjar jag med?",
+   "ar": "أي قطرة أولًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Latanoprost en droppe på kvällen i båda ögonen. Det kan ge röda ögon, längre ögonfransar och mörkare iris över tid.",
+   "ar": "لاتانوبروست قطرة واحدة كل مساء في كلتا العينين. قد يحدث احمرار عين ونمو رموش واسمرار قزحية تدريجي."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har astma. Är betablockerande droppar farliga för mig?",
+   "ar": "لدي ربو. هل قطرات حاصرات بيتا خطيرة عليّ؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Timolol kan förvärra astma och sänka pulsen, så vi undviker det i första hand. Tryck på tårkanalen en minut efter droppen minskar systemisk upptagning.",
+   "ar": "التيمولول قد يزيد الربو سوءًا ويخفض النبض، فنتجنبه أولًا. بعد التقطير اضغط مجرى الدمع دقيقة لتقليل الامتصاص العام."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det laserbehandling?",
+   "ar": "هل يوجد علاج بالليزر؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Selektiv lasertrabekuloplastik, SLT, kan sänka trycket med cirka 20 procent och vara alternativ eller tillägg. Effekten avtar ofta efter några år.",
+   "ar": "رأب التربيق بالليزر الانتقائي قد يخفض ضغط العين حوالي عشرين بالمائة ويمكن أن يكون بديلًا أو مكملًا. تأثيره يضعف غالبًا بعد سنوات."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När behövs operation?",
+   "ar": "متى تلزم عملية؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om synfältet försämras trots droppar och laser övervägs trabekulektomi eller dränageimplantat. Operation sänker trycket mer men har risk för infektion och för lågt tryck.",
+   "ar": "إذا ساء مجال البصر رغم الدواء والليزر، نفكر في استئصال التربيق أو زرع تصريف. العملية تخفض الضغط أكثر لكن فيها خطر عدوى وضغط منخفض جدًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur ofta ska jag kontrolleras?",
+   "ar": "كم مرة المراجعة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tryckkontroll om fyra veckor, synfält och OCT var sjätte till tolfte månad. Ta med dropplistan och berätta ärligt om du missar doser.",
+   "ar": "فحص ضغط العين بعد أربعة أسابيع، ومجال البصر والتصوير المقطعي كل ستة إلى اثني عشر شهرًا. أحضر قائمة أدوية وكن صريحًا عن نسيان القطرات."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag ska använda dropparna varje kväll, även om jag inte känner någon skillnad.",
+   "ar": "سأقطر كل مساء حتى لو لم أشعر بفرق."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Precis, följsamhet är avgörande eftersom sjukdomen är symtomfri tills skadan är avancerad.",
+   "ar": "بالضبط، الالتزام حاسم لأن المرض دون أعراض حتى ضرر متأخر."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, jag sätter droppen bredvid tandborsten.",
+   "ar": "شكرًا، سأضع قطرات العين بجانب فرشاة الأسنان."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har öppenvinkelglaukom. Ögontrycket är 28 millimeter kvicksilver på höger öga och synfältet visar en bågformad defekt.",
+   "answer_start": 19.94,
+   "answer_lang": "ar",
+   "answer_text": "لديك زرق مفتوح الزاوية. ضغط العين اليمنى ثمانية وعشرون مليمترًا زئبقيًا ومجال البصر يظهر عيبًا قوسيًا.",
+   "end": 30.71
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 32.21,
+   "orig_lang": "ar",
+   "orig_text": "عمري سبعة وستون ولا أشعر بشيء. كيف يتضرر العصب البصري؟",
+   "answer_start": 44.08,
+   "answer_lang": "sv",
+   "answer_text": "Jag är 67 år och märker inget själv. Hur kan synnerven vara skadad?",
+   "end": 51.4
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 52.9,
+   "orig_lang": "sv",
+   "orig_text": "Glaukom skadar synnervsfibrer långsamt och smärtfritt. OCT visar tunn retinal nervfiberlager, 62 mikrometer, och ökad exkavation av papillen.",
+   "answer_start": 77.4,
+   "answer_lang": "ar",
+   "answer_text": "الزرق يضر ألياف العصب البصري ببطء ودون ألم. التصوير المقطعي البصري يظهر ترقق طبقة ألياف الشبكية العصبية إلى اثنين وستين ميكرومترًا وتقعر قرص بصري متزايدًا.",
+   "end": 93.38
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 94.88,
+   "orig_lang": "ar",
+   "orig_text": "هل قطرات العين تعيد البصر المفقود؟",
+   "answer_start": 101.46,
+   "answer_lang": "sv",
+   "answer_text": "Kan förlorad syn komma tillbaka med droppar?",
+   "end": 105.57
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 107.07,
+   "orig_lang": "sv",
+   "orig_text": "Nej, behandlingen sänker trycket för att bromsa fortsatt skada. Måltrycket är under 18, minst 30 procents sänkning från utgångsvärdet.",
+   "answer_start": 128.61,
+   "answer_lang": "ar",
+   "answer_text": "لا، العلاج يخفض ضغط العين لإبطاء مزيد من الضرر. هدف الضغط أقل من ثمانية عشر، انخفاض ثلاثين بالمائة على الأقل عن البداية.",
+   "end": 141.09
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 142.59,
+   "orig_lang": "ar",
+   "orig_text": "أي قطرة أولًا؟",
+   "answer_start": 148.3,
+   "answer_lang": "sv",
+   "answer_text": "Vilka droppar börjar jag med?",
+   "end": 151.35
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 152.85,
+   "orig_lang": "sv",
+   "orig_text": "Latanoprost en droppe på kvällen i båda ögonen. Det kan ge röda ögon, längre ögonfransar och mörkare iris över tid.",
+   "answer_start": 172.1,
+   "answer_lang": "ar",
+   "answer_text": "لاتانوبروست قطرة واحدة كل مساء في كلتا العينين. قد يحدث احمرار عين ونمو رموش واسمرار قزحية تدريجي.",
+   "end": 183.26
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 184.76,
+   "orig_lang": "ar",
+   "orig_text": "لدي ربو. هل قطرات حاصرات بيتا خطيرة عليّ؟",
+   "answer_start": 194.29,
+   "answer_lang": "sv",
+   "answer_text": "Jag har astma. Är betablockerande droppar farliga för mig?",
+   "end": 200.48
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 201.98,
+   "orig_lang": "sv",
+   "orig_text": "Timolol kan förvärra astma och sänka pulsen, så vi undviker det i första hand. Tryck på tårkanalen en minut efter droppen minskar systemisk upptagning.",
+   "answer_start": 223.91,
+   "answer_lang": "ar",
+   "answer_text": "التيمولول قد يزيد الربو سوءًا ويخفض النبض، فنتجنبه أولًا. بعد التقطير اضغط مجرى الدمع دقيقة لتقليل الامتصاص العام.",
+   "end": 235.43
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 236.93,
+   "orig_lang": "ar",
+   "orig_text": "هل يوجد علاج بالليزر؟",
+   "answer_start": 242.95,
+   "answer_lang": "sv",
+   "answer_text": "Finns det laserbehandling?",
+   "end": 246.07
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 247.57,
+   "orig_lang": "sv",
+   "orig_text": "Selektiv lasertrabekuloplastik, SLT, kan sänka trycket med cirka 20 procent och vara alternativ eller tillägg. Effekten avtar ofta efter några år.",
+   "answer_start": 271.27,
+   "answer_lang": "ar",
+   "answer_text": "رأب التربيق بالليزر الانتقائي قد يخفض ضغط العين حوالي عشرين بالمائة ويمكن أن يكون بديلًا أو مكملًا. تأثيره يضعف غالبًا بعد سنوات.",
+   "end": 284.25
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 285.75,
+   "orig_lang": "ar",
+   "orig_text": "متى تلزم عملية؟",
+   "answer_start": 291.31,
+   "answer_lang": "sv",
+   "answer_text": "När behövs operation?",
+   "end": 294.32
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 295.82,
+   "orig_lang": "sv",
+   "orig_text": "Om synfältet försämras trots droppar och laser övervägs trabekulektomi eller dränageimplantat. Operation sänker trycket mer men har risk för infektion och för lågt tryck.",
+   "answer_start": 320.13,
+   "answer_lang": "ar",
+   "answer_text": "إذا ساء مجال البصر رغم الدواء والليزر، نفكر في استئصال التربيق أو زرع تصريف. العملية تخفض الضغط أكثر لكن فيها خطر عدوى وضغط منخفض جدًا.",
+   "end": 333.98
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 335.48,
+   "orig_lang": "ar",
+   "orig_text": "كم مرة المراجعة؟",
+   "answer_start": 341.09,
+   "answer_lang": "sv",
+   "answer_text": "Hur ofta ska jag kontrolleras?",
+   "end": 344.45
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 345.95,
+   "orig_lang": "sv",
+   "orig_text": "Tryckkontroll om fyra veckor, synfält och OCT var sjätte till tolfte månad. Ta med dropplistan och berätta ärligt om du missar doser.",
+   "answer_start": 366.56,
+   "answer_lang": "ar",
+   "answer_text": "فحص ضغط العين بعد أربعة أسابيع، ومجال البصر والتصوير المقطعي كل ستة إلى اثني عشر شهرًا. أحضر قائمة أدوية وكن صريحًا عن نسيان القطرات.",
+   "end": 380.6
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 382.1,
+   "orig_lang": "ar",
+   "orig_text": "سأقطر كل مساء حتى لو لم أشعر بفرق.",
+   "answer_start": 389.01,
+   "answer_lang": "sv",
+   "answer_text": "Jag ska använda dropparna varje kväll, även om jag inte känner någon skillnad.",
+   "end": 394.83
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 396.33,
+   "orig_lang": "sv",
+   "orig_text": "Precis, följsamhet är avgörande eftersom sjukdomen är symtomfri tills skadan är avancerad.",
+   "answer_start": 411.16,
+   "answer_lang": "ar",
+   "answer_text": "بالضبط، الالتزام حاسم لأن المرض دون أعراض حتى ضرر متأخر.",
+   "end": 417.47
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 418.97,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا، سأضع قطرات العين بجانب فرشاة الأسنان.",
+   "answer_start": 427.84,
+   "answer_lang": "sv",
+   "answer_text": "Tack, jag sätter droppen bredvid tandborsten.",
+   "end": 432.12
+  }
+ ],
+ "duration": 434.45
+}

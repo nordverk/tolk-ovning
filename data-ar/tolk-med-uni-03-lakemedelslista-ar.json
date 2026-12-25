@@ -1,0 +1,223 @@
+{
+ "title": "医疗通用03 用药清单核对 (Läkemedelslista)",
+ "lang": "ar",
+ "stem": "tolk-med-uni-03-lakemedelslista",
+ "domain": "universal",
+ "group": "universal",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Nu går vi igenom dina mediciner en i taget. Vilken blodtrycksmedicin tar du och i vilken dos?",
+   "ar": "الآن دعونا نراجع أدويتك واحدًا تلو الآخر. ما هو نوع الدواء الخافضة للضغط الذي تتناوله وما هي الجرعة؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tar amlodipin fem milligram på morgonen och enalapril tio milligram på kvällen.",
+   "ar": "أتناول خمسة ملليجرامات من أملوديبين في الصباح وعشرة ملليجرامات من إنالابريل في المساء."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tar du medicinerna varje dag, eller händer det att du glömmer eller hoppar över ibland?",
+   "ar": "هل تتناول الدواء كل يوم؟ أم أنك أحيانا تنساه أو تتخطاه؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "För det mesta varje dag, men när jag jobbar nattpass blir det ibland oregelbundet.",
+   "ar": "أتناوله كل يوم معظم الوقت، ولكن في بعض الأحيان بشكل غير منتظم عندما أعمل في النوبة الليلية."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Använder du receptfria läkemedel, vitaminer eller naturläkemedel från apoteket eller nätet?",
+   "ar": "هل تستخدم أدوية أو فيتامينات أو علاجات طبيعية لا تستلزم وصفة طبية من الصيدليات أو عبر الإنترنت؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tar ibuprofen ibland mot ryggvärk och ett kinesiskt örtte på kvällarna.",
+   "ar": "أحيانًا أتناول الإيبوبروفين لعلاج آلام الظهر وأشرب شاي الأعشاب الصيني في الليل."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är viktigt att du berättar om allt, även örtte, eftersom det kan påverka andra mediciner.",
+   "ar": "من المهم أن تخبرنا بكل شيء، بما في ذلك شاي الأعشاب، لأنه قد يؤثر على أدوية أخرى."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag visste inte det. Ska jag sluta med teet medan jag tar de här medicinerna?",
+   "ar": "أنا لا أعرف هذا. هل يجب أن أتوقف عن تناول الشاي أثناء تناول هذه الأدوية؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi kontrollerar det innan du går hem. Har du fått biverkningar, som hosta, yrsel eller svullna fötter?",
+   "ar": "سوف نتحقق قبل العودة إلى المنزل. هل تعاني من آثار جانبية، مثل السعال أو الدوخة أو تورم القدمين؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag hostar lite på nätterna sedan jag började med kvällstabletten. Kan det hänga ihop?",
+   "ar": "منذ أن بدأت بتناول حبوب المساء، أعاني من السعال أثناء الليل. هل يمكن أن يكون هذا مرتبطًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det kan det göra. Vi skriver ut en uppdaterad läkemedelslista som du alltid ska ha med dig.",
+   "ar": "هذا ممكن. سنقوم بطباعة قائمة الأدوية المحدثة لتأخذها معك."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Jag fotograferar listan med telefonen också, så har jag den alltid tillgänglig.",
+   "ar": "شكرًا. أقوم أيضًا بالتقاط صورة للقائمة على هاتفي حتى أتمكن من مراجعتها في أي وقت."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Nu går vi igenom dina mediciner en i taget. Vilken blodtrycksmedicin tar du och i vilken dos?",
+   "answer_start": 16.43,
+   "answer_lang": "ar",
+   "answer_text": "الآن دعونا نراجع أدويتك واحدًا تلو الآخر. ما هو نوع الدواء الخافضة للضغط الذي تتناوله وما هي الجرعة؟",
+   "end": 26.53
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 28.03,
+   "orig_lang": "ar",
+   "orig_text": "أتناول خمسة ملليجرامات من أملوديبين في الصباح وعشرة ملليجرامات من إنالابريل في المساء.",
+   "answer_start": 40.93,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar amlodipin fem milligram på morgonen och enalapril tio milligram på kvällen.",
+   "end": 47.34
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 48.84,
+   "orig_lang": "sv",
+   "orig_text": "Tar du medicinerna varje dag, eller händer det att du glömmer eller hoppar över ibland?",
+   "answer_start": 60.51,
+   "answer_lang": "ar",
+   "answer_text": "هل تتناول الدواء كل يوم؟ أم أنك أحيانا تنساه أو تتخطاه؟",
+   "end": 67.04
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 68.54,
+   "orig_lang": "ar",
+   "orig_text": "أتناوله كل يوم معظم الوقت، ولكن في بعض الأحيان بشكل غير منتظم عندما أعمل في النوبة الليلية.",
+   "answer_start": 82.24,
+   "answer_lang": "sv",
+   "answer_text": "För det mesta varje dag, men när jag jobbar nattpass blir det ibland oregelbundet.",
+   "end": 88.34
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 89.84,
+   "orig_lang": "sv",
+   "orig_text": "Använder du receptfria läkemedel, vitaminer eller naturläkemedel från apoteket eller nätet?",
+   "answer_start": 104.08,
+   "answer_lang": "ar",
+   "answer_text": "هل تستخدم أدوية أو فيتامينات أو علاجات طبيعية لا تستلزم وصفة طبية من الصيدليات أو عبر الإنترنت؟",
+   "end": 113.63
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 115.13,
+   "orig_lang": "ar",
+   "orig_text": "أحيانًا أتناول الإيبوبروفين لعلاج آلام الظهر وأشرب شاي الأعشاب الصيني في الليل.",
+   "answer_start": 126.95,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar ibuprofen ibland mot ryggvärk och ett kinesiskt örtte på kvällarna.",
+   "end": 133.23
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 134.73,
+   "orig_lang": "sv",
+   "orig_text": "Det är viktigt att du berättar om allt, även örtte, eftersom det kan påverka andra mediciner.",
+   "answer_start": 147.51,
+   "answer_lang": "ar",
+   "answer_text": "من المهم أن تخبرنا بكل شيء، بما في ذلك شاي الأعشاب، لأنه قد يؤثر على أدوية أخرى.",
+   "end": 155.79
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 157.29,
+   "orig_lang": "ar",
+   "orig_text": "أنا لا أعرف هذا. هل يجب أن أتوقف عن تناول الشاي أثناء تناول هذه الأدوية؟",
+   "answer_start": 170.52,
+   "answer_lang": "sv",
+   "answer_text": "Jag visste inte det. Ska jag sluta med teet medan jag tar de här medicinerna?",
+   "end": 177.37
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 178.87,
+   "orig_lang": "sv",
+   "orig_text": "Vi kontrollerar det innan du går hem. Har du fått biverkningar, som hosta, yrsel eller svullna fötter?",
+   "answer_start": 196.05,
+   "answer_lang": "ar",
+   "answer_text": "سوف نتحقق قبل العودة إلى المنزل. هل تعاني من آثار جانبية، مثل السعال أو الدوخة أو تورم القدمين؟",
+   "end": 206.17
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 207.67,
+   "orig_lang": "ar",
+   "orig_text": "منذ أن بدأت بتناول حبوب المساء، أعاني من السعال أثناء الليل. هل يمكن أن يكون هذا مرتبطًا؟",
+   "answer_start": 223.05,
+   "answer_lang": "sv",
+   "answer_text": "Jag hostar lite på nätterna sedan jag började med kvällstabletten. Kan det hänga ihop?",
+   "end": 229.84
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 231.34,
+   "orig_lang": "sv",
+   "orig_text": "Det kan det göra. Vi skriver ut en uppdaterad läkemedelslista som du alltid ska ha med dig.",
+   "answer_start": 246.01,
+   "answer_lang": "ar",
+   "answer_text": "هذا ممكن. سنقوم بطباعة قائمة الأدوية المحدثة لتأخذها معك.",
+   "end": 253.52
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 255.02,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. أقوم أيضًا بالتقاط صورة للقائمة على هاتفي حتى أتمكن من مراجعتها في أي وقت.",
+   "answer_start": 269.74,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag fotograferar listan med telefonen också, så har jag den alltid tillgänglig.",
+   "end": 277.24
+  }
+ ],
+ "duration": 279.3
+}

@@ -1,0 +1,321 @@
+{
+ "title": "泌尿科：前列腺癌 (Urologi – prostatacancer)",
+ "lang": "ar",
+ "stem": "tolk-med-urologi-01-prostatacancer",
+ "priority": 77,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Välkommen till urologmottagningen. Vi ska gå igenom provsvaren från magnetkameran och biopsierna. Vill du att vi börjar med det viktigaste?",
+   "ar": "أهلًا بك في عيادة المسالك البولية. سننظر معًا إلى نتائج الرنين والخزعة. هل تريد أن أقول أهم نتيجة أولًا؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, tack. Jag har varit väldigt orolig sedan PSA-provet visade tolv. Betyder det att jag har cancer?",
+   "ar": "نعم شكرًا. منذ ظهر مستضد البروستاتا اثني عشر وأنا قلق جدًا. هل يعني أن لدي سرطانًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Biopsierna visar tyvärr prostatacancer. Av tolv vävnadsprov var fem positiva, med Gleason-poäng fyra plus tre, alltså sju.",
+   "ar": "للأسف تظهر الخزعة سرطان بروستاتا. خمس عينات نسيج من اثنتي عشرة إيجابية ونتيجة غليسون أربعة زائد ثلاثة، أي سبعة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är sju mycket? Och har cancern spridit sig till skelettet eller lymfkörtlarna?",
+   "ar": "هل سبعة مرتفعة؟ هل انتشر السرطان إلى العظام أو العقد اللمفاوية؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Gleason sju är medelhög risk. Magnetkameran visar en tumör på arton millimeter i höger lob, stadium T2b, utan tecken på spridning utanför kapseln.",
+   "ar": "غليسون سبعة خطر متوسط. يظهر الرنين ورمًا ثمانية عشر مليمترًا في الفص الأيمن، مرحلة تي اثنين باء، دون علامات انتشار خارج المحفظة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är sextioåtta år och i övrigt frisk. Kan ni operera bort prostatan helt?",
+   "ar": "عمري ثمانية وستون وبصحة جيدة عدا ذلك. هل تستطيعون إزالة البروستاتا كاملة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, radikal prostatektomi med robot är ett alternativ. Vi tar även bort närliggande lymfkörtlar för att kontrollera spridning.",
+   "ar": "نعم، استئصال البروستاتا الجذري بمساعدة الروبوت خيار. سنزيل أيضًا عقدًا لمفاوية قريبة لفحص الانتشار."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka är riskerna? Jag har hört om urinläckage och problem med erektionen efteråt.",
+   "ar": "ما المخاطر؟ سمعت عن سلس بول ومشاكل انتصاب بعد العملية."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ungefär en av tio har kvarstående läckage efter ett år och behöver skydd. Erektionen påverkas ofta, men vi försöker spara nerverna på vänster sida.",
+   "ar": "حوالي واحد من عشرة ما زال لديه تسرب بول بعد سنة ويحتاج فوطًا. وظيفة الانتصاب تتأثر غالبًا، لكن سنحاول الحفاظ على أعصاب الجانب الأيسر."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det strålbehandling i stället? Jag vill helst undvika en stor operation.",
+   "ar": "هل يوجد علاج إشعاعي بديل؟ لا أرغب كثيرًا في عملية كبيرة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Extern strålbehandling i tjugo behandlingar under fyra veckor, kombinerat med sex månaders hormonbehandling, ger likvärdig botchans i din riskgrupp.",
+   "ar": "علاج إشعاعي خارجي عشرون جلسة خلال أربعة أسابيع مع علاج هرموني ستة أشهر يعطي فرصة شفاء مماثلة في مجموعة خطرك."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer om jag bara väntar och kontrollerar PSA var tredje månad?",
+   "ar": "ماذا إذا انتظرت فقط وأعدت المستضد كل ثلاثة أشهر؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Aktiv övervakning rekommenderar vi främst vid Gleason sex och lågt PSA. Med Gleason fyra plus tre är risken för spridning för hög för att vänta.",
+   "ar": "المراقبة النشطة ننصح بها أساسًا لغليسون ستة ومستضد منخفض. لديك أربعة زائد ثلاثة وخطر الانتشار مرتفع جدًا للانتظار."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur stor är chansen att jag blir botad om jag väljer operation inom sex veckor?",
+   "ar": "إذا اخترت العملية خلال ستة أسابيع، كم فرصة الشفاء؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid lokaliserad sjukdom lever över nittio procent efter tio år. Efter operationen följer vi PSA, som ska bli omätbart, under noll komma ett.",
+   "ar": "في مرض محدود البقاء عشر سنوات فوق تسعين بالمائة. بعد العملية نراقب المستضد ويجب أن ينخفض إلى غير قابل للكشف، أقل من صفر فاصلة واحد."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om PSA stiger igen efter operationen, vad gör ni då?",
+   "ar": "إذا ارتفع المستضد مجددًا بعد العملية، ماذا تفعلون؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då diskuterar vi kompletterande strålbehandling mot prostataområdet, helst tidigt när PSA passerar noll komma två.",
+   "ar": "عندها نناقش علاجًا إشعاعيًا إضافيًا لمنطقة البروستاتا، ويفضل مبكرًا عندما يتجاوز المستضد صفر فاصلة اثنين."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag behöver prata med min fru och tänka några dagar. Kan jag få informationen skriftligt och ett nytt samtal på torsdag?",
+   "ar": "أحتاج مناقشة زوجتي والتفكير أيامًا. هل تعطيني المعلومات كتابة وتحجز حديثًا آخر الخميس؟"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till urologmottagningen. Vi ska gå igenom provsvaren från magnetkameran och biopsierna. Vill du att vi börjar med det viktigaste?",
+   "answer_start": 22.32,
+   "answer_lang": "ar",
+   "answer_text": "أهلًا بك في عيادة المسالك البولية. سننظر معًا إلى نتائج الرنين والخزعة. هل تريد أن أقول أهم نتيجة أولًا؟",
+   "end": 33.51
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 35.01,
+   "orig_lang": "ar",
+   "orig_text": "نعم شكرًا. منذ ظهر مستضد البروستاتا اثني عشر وأنا قلق جدًا. هل يعني أن لدي سرطانًا؟",
+   "answer_start": 51.89,
+   "answer_lang": "sv",
+   "answer_text": "Ja, tack. Jag har varit väldigt orolig sedan PSA-provet visade tolv. Betyder det att jag har cancer?",
+   "end": 62.31
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 63.81,
+   "orig_lang": "sv",
+   "orig_text": "Biopsierna visar tyvärr prostatacancer. Av tolv vävnadsprov var fem positiva, med Gleason-poäng fyra plus tre, alltså sju.",
+   "answer_start": 84.46,
+   "answer_lang": "ar",
+   "answer_text": "للأسف تظهر الخزعة سرطان بروستاتا. خمس عينات نسيج من اثنتي عشرة إيجابية ونتيجة غليسون أربعة زائد ثلاثة، أي سبعة.",
+   "end": 96.49
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 97.99,
+   "orig_lang": "ar",
+   "orig_text": "هل سبعة مرتفعة؟ هل انتشر السرطان إلى العظام أو العقد اللمفاوية؟",
+   "answer_start": 110.37,
+   "answer_lang": "sv",
+   "answer_text": "Är sju mycket? Och har cancern spridit sig till skelettet eller lymfkörtlarna?",
+   "end": 117.46
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 118.96,
+   "orig_lang": "sv",
+   "orig_text": "Gleason sju är medelhög risk. Magnetkameran visar en tumör på arton millimeter i höger lob, stadium T2b, utan tecken på spridning utanför kapseln.",
+   "answer_start": 143.04,
+   "answer_lang": "ar",
+   "answer_text": "غليسون سبعة خطر متوسط. يظهر الرنين ورمًا ثمانية عشر مليمترًا في الفص الأيمن، مرحلة تي اثنين باء، دون علامات انتشار خارج المحفظة.",
+   "end": 156.4
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 157.9,
+   "orig_lang": "ar",
+   "orig_text": "عمري ثمانية وستون وبصحة جيدة عدا ذلك. هل تستطيعون إزالة البروستاتا كاملة؟",
+   "answer_start": 172.11,
+   "answer_lang": "sv",
+   "answer_text": "Jag är sextioåtta år och i övrigt frisk. Kan ni operera bort prostatan helt?",
+   "end": 179.8
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 181.3,
+   "orig_lang": "sv",
+   "orig_text": "Ja, radikal prostatektomi med robot är ett alternativ. Vi tar även bort närliggande lymfkörtlar för att kontrollera spridning.",
+   "answer_start": 200.63,
+   "answer_lang": "ar",
+   "answer_text": "نعم، استئصال البروستاتا الجذري بمساعدة الروبوت خيار. سنزيل أيضًا عقدًا لمفاوية قريبة لفحص الانتشار.",
+   "end": 210.88
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 212.38,
+   "orig_lang": "ar",
+   "orig_text": "ما المخاطر؟ سمعت عن سلس بول ومشاكل انتصاب بعد العملية.",
+   "answer_start": 224.11,
+   "answer_lang": "sv",
+   "answer_text": "Vilka är riskerna? Jag har hört om urinläckage och problem med erektionen efteråt.",
+   "end": 231.74
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 233.24,
+   "orig_lang": "sv",
+   "orig_text": "Ungefär en av tio har kvarstående läckage efter ett år och behöver skydd. Erektionen påverkas ofta, men vi försöker spara nerverna på vänster sida.",
+   "answer_start": 255.45,
+   "answer_lang": "ar",
+   "answer_text": "حوالي واحد من عشرة ما زال لديه تسرب بول بعد سنة ويحتاج فوطًا. وظيفة الانتصاب تتأثر غالبًا، لكن سنحاول الحفاظ على أعصاب الجانب الأيسر.",
+   "end": 269.22
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 270.72,
+   "orig_lang": "ar",
+   "orig_text": "هل يوجد علاج إشعاعي بديل؟ لا أرغب كثيرًا في عملية كبيرة.",
+   "answer_start": 282.12,
+   "answer_lang": "sv",
+   "answer_text": "Finns det strålbehandling i stället? Jag vill helst undvika en stor operation.",
+   "end": 289.75
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 291.25,
+   "orig_lang": "sv",
+   "orig_text": "Extern strålbehandling i tjugo behandlingar under fyra veckor, kombinerat med sex månaders hormonbehandling, ger likvärdig botchans i din riskgrupp.",
+   "answer_start": 310.27,
+   "answer_lang": "ar",
+   "answer_text": "علاج إشعاعي خارجي عشرون جلسة خلال أربعة أسابيع مع علاج هرموني ستة أشهر يعطي فرصة شفاء مماثلة في مجموعة خطرك.",
+   "end": 321.94
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 323.44,
+   "orig_lang": "ar",
+   "orig_text": "ماذا إذا انتظرت فقط وأعدت المستضد كل ثلاثة أشهر؟",
+   "answer_start": 332.17,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag bara väntar och kontrollerar PSA var tredje månad?",
+   "end": 337.9
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 339.4,
+   "orig_lang": "sv",
+   "orig_text": "Aktiv övervakning rekommenderar vi främst vid Gleason sex och lågt PSA. Med Gleason fyra plus tre är risken för spridning för hög för att vänta.",
+   "answer_start": 361.4,
+   "answer_lang": "ar",
+   "answer_text": "المراقبة النشطة ننصح بها أساسًا لغليسون ستة ومستضد منخفض. لديك أربعة زائد ثلاثة وخطر الانتشار مرتفع جدًا للانتظار.",
+   "end": 373.81
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 375.31,
+   "orig_lang": "ar",
+   "orig_text": "إذا اخترت العملية خلال ستة أسابيع، كم فرصة الشفاء؟",
+   "answer_start": 384.7,
+   "answer_lang": "sv",
+   "answer_text": "Hur stor är chansen att jag blir botad om jag väljer operation inom sex veckor?",
+   "end": 390.75
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 392.25,
+   "orig_lang": "sv",
+   "orig_text": "Vid lokaliserad sjukdom lever över nittio procent efter tio år. Efter operationen följer vi PSA, som ska bli omätbart, under noll komma ett.",
+   "answer_start": 415.24,
+   "answer_lang": "ar",
+   "answer_text": "في مرض محدود البقاء عشر سنوات فوق تسعين بالمائة. بعد العملية نراقب المستضد ويجب أن ينخفض إلى غير قابل للكشف، أقل من صفر فاصلة واحد.",
+   "end": 429.21
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 430.71,
+   "orig_lang": "ar",
+   "orig_text": "إذا ارتفع المستضد مجددًا بعد العملية، ماذا تفعلون؟",
+   "answer_start": 439.82,
+   "answer_lang": "sv",
+   "answer_text": "Om PSA stiger igen efter operationen, vad gör ni då?",
+   "end": 444.84
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 446.34,
+   "orig_lang": "sv",
+   "orig_text": "Då diskuterar vi kompletterande strålbehandling mot prostataområdet, helst tidigt när PSA passerar noll komma två.",
+   "answer_start": 462.73,
+   "answer_lang": "ar",
+   "answer_text": "عندها نناقش علاجًا إشعاعيًا إضافيًا لمنطقة البروستاتا، ويفضل مبكرًا عندما يتجاوز المستضد صفر فاصلة اثنين.",
+   "end": 472.88
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 474.38,
+   "orig_lang": "ar",
+   "orig_text": "أحتاج مناقشة زوجتي والتفكير أيامًا. هل تعطيني المعلومات كتابة وتحجز حديثًا آخر الخميس؟",
+   "answer_start": 489.85,
+   "answer_lang": "sv",
+   "answer_text": "Jag behöver prata med min fru och tänka några dagar. Kan jag få informationen skriftligt och ett nytt samtal på torsdag?",
+   "end": 498.82
+  }
+ ],
+ "duration": 501.14
+}

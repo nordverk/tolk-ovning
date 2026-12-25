@@ -1,0 +1,321 @@
+{
+ "title": "社区门诊：儿童发烧咳嗽 (Vårdcentral – barn med feber och hosta)",
+ "lang": "ar",
+ "stem": "tolk-med-vardcentral-13-barn-feber",
+ "priority": 13,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, välkommen. Jag förstår att det är din fyraåring som är sjuk. Berätta hur han mår.",
+   "ar": "مرحبًا وأهلًا بك. فهمت أن طفلك ذا الأربع سنوات مريض. أخبرني عن حالته."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Han har haft feber i två dagar, upp till 39,4 grader, och hostar mycket, särskilt på natten. Näsan rinner och han äter sämre än vanligt.",
+   "ar": "لديه حمى منذ يومين، حتى تسعٍ وثلاثين درجة وأربعة أعشار، ويسعل بشدة خاصة ليلًا. أنفه يسيل ويأكل أقل من المعتاد."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Dricker han ordentligt och kissar som vanligt? Har han ont i öronen eller svårt att andas?",
+   "ar": "هل يشرب بما يكفي؟ هل يتبول بشكل طبيعي؟ هل لديه ألم أذن أو صعوبة تنفس؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Han dricker vatten och kissar flera gånger om dagen. Andningen låter lite rosslig när han hostar, men han verkar inte ansträngd.",
+   "ar": "يشرب ويتبول عدة مرات في اليوم. عند السعال تنفسه فيه صوت خرخرة قليلًا، لكن لا يبدو مجهدًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Är han vaccinerad enligt barnvaccinationsprogrammet? Och går han på förskola?",
+   "ar": "هل تلقى اللقاحات وفق برنامج تطعيم الأطفال؟ هل يذهب إلى الروضة؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, alla vaccinationer är tagna på barnavårdscentralen. Han går på förskola och flera barn där är förkylda just nu.",
+   "ar": "نعم، تلقى كل اللقاحات في مركز صحة الطفل. يذهب إلى الروضة، وعدة أطفال مصابون بالبرد الآن."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag lyssnar på lungorna, tittar i öron och hals och mäter syresättningen. Han väger 16 kilo, stämmer det?",
+   "ar": "سأستمع إلى الرئتين وأنظر إلى الأذنين والحلق وأقيس تشبع الأكسجين. وزنه ستة عشر كيلوغرامًا، صحيح؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, 16 kilo vid senaste kontrollen. Behöver han antibiotika, tror du?",
+   "ar": "صحيح، ستة عشر كيلوغرامًا في آخر فحص. هل تعتقد أنه يحتاج إلى مضاد حيوي؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Lungorna låter rena, öronen är lite röda men utan öroninflammation, och syresättningen är 97 procent. Det här är med största sannolikhet en virusinfektion, så antibiotika hjälper inte.",
+   "ar": "سماع الرئتين نظيف، والأذنان حمراوان قليلًا دون التهاب أذن وسطى، وتشبع الأكسجين سبعة وتسعون بالمائة. هذه على الأرجح عدوى فيروسية، والمضاد الحيوي لا ينفع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad kan jag ge mot febern? Jag har paracetamol hemma men är osäker på dosen.",
+   "ar": "ماذا أعطيه لخفض الحمى؟ لدي باراسيتامول في المنزل لكنني غير متأكد من الجرعة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Paracetamol 15 milligram per kilo, alltså ungefär 240 milligram för honom, högst fyra gånger per dygn. Med oral lösning 24 milligram per milliliter blir det 10 milliliter per dos.",
+   "ar": "الباراسيتامول خمسة عشر مليغرامًا لكل كيلوغرام، أي له حوالي مائتين وأربعين مليغرامًا، بحد أقصى أربع مرات يوميًا. استخدم المحلول الفموي بتركيز أربعة وعشرين مليغرامًا في المليلتر، عشرة مليلترات في كل مرة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag väcka honom på natten för att ge medicin?",
+   "ar": "هل أوقظه ليلًا لإعطاء الدواء؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, låt honom sova om han sover lugnt. Ge febernedsättande främst om han är påverkad och mår dåligt, och se till att han får i sig vätska i små klunkar ofta.",
+   "ar": "لا، إذا كان نائمًا بهدوء دعه ينم. أعطِ خافض الحمى أساسًا عندما يكون متعبًا ومتضايقًا، واجعله يشرب كميات صغيرة مرارًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När kan han gå tillbaka till förskolan?",
+   "ar": "متى يمكنه العودة إلى الروضة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "När han varit feberfri ett dygn och orkar delta i verksamheten. Hosta kan sitta i någon vecka utan att det är farligt.",
+   "ar": "عندما تمر أربعٌ وعشرون ساعة دون حمى ويكون لديه طاقة للمشاركة في الأنشطة. قد يستمر السعال حوالي أسبوع، وهذا ليس خطيرًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka tecken ska jag vara uppmärksam på?",
+   "ar": "ما العلامات التي يجب أن أحذر منها؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Sök vård direkt eller ring 1177 om han får ansträngd andning med indragningar mellan revbenen, blir slö och svår att väcka, kissar mycket lite eller får feber i mer än fyra dagar.",
+   "ar": "إذا كان تنفسه مجهدًا وانكمشت المسافات بين الأضلاع، أو كان خاملًا يصعب إيقاظه، أو قلّ بوله كثيرًا، أو استمرت الحمى أكثر من أربعة أيام، راجع الطبيب فورًا أو اتصل برقم واحد واحد سبعة سبعة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, det känns lugnare nu. Jag ringer om det blir sämre.",
+   "ar": "شكرًا، أنا مطمئن أكثر الآن. سأتصل إذا ساءت الحالة."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, välkommen. Jag förstår att det är din fyraåring som är sjuk. Berätta hur han mår.",
+   "answer_start": 17.41,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا وأهلًا بك. فهمت أن طفلك ذا الأربع سنوات مريض. أخبرني عن حالته.",
+   "end": 26.05
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 27.55,
+   "orig_lang": "ar",
+   "orig_text": "لديه حمى منذ يومين، حتى تسعٍ وثلاثين درجة وأربعة أعشار، ويسعل بشدة خاصة ليلًا. أنفه يسيل ويأكل أقل من المعتاد.",
+   "answer_start": 46.81,
+   "answer_lang": "sv",
+   "answer_text": "Han har haft feber i två dagar, upp till 39,4 grader, och hostar mycket, särskilt på natten. Näsan rinner och han äter sämre än vanligt.",
+   "end": 59.04
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 60.54,
+   "orig_lang": "sv",
+   "orig_text": "Dricker han ordentligt och kissar som vanligt? Har han ont i öronen eller svårt att andas?",
+   "answer_start": 75.2,
+   "answer_lang": "ar",
+   "answer_text": "هل يشرب بما يكفي؟ هل يتبول بشكل طبيعي؟ هل لديه ألم أذن أو صعوبة تنفس؟",
+   "end": 84.44
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 85.94,
+   "orig_lang": "ar",
+   "orig_text": "يشرب ويتبول عدة مرات في اليوم. عند السعال تنفسه فيه صوت خرخرة قليلًا، لكن لا يبدو مجهدًا.",
+   "answer_start": 102.16,
+   "answer_lang": "sv",
+   "answer_text": "Han dricker vatten och kissar flera gånger om dagen. Andningen låter lite rosslig när han hostar, men han verkar inte ansträngd.",
+   "end": 111.81
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 113.31,
+   "orig_lang": "sv",
+   "orig_text": "Är han vaccinerad enligt barnvaccinationsprogrammet? Och går han på förskola?",
+   "answer_start": 127.09,
+   "answer_lang": "ar",
+   "answer_text": "هل تلقى اللقاحات وفق برنامج تطعيم الأطفال؟ هل يذهب إلى الروضة؟",
+   "end": 133.97
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 135.47,
+   "orig_lang": "ar",
+   "orig_text": "نعم، تلقى كل اللقاحات في مركز صحة الطفل. يذهب إلى الروضة، وعدة أطفال مصابون بالبرد الآن.",
+   "answer_start": 152.11,
+   "answer_lang": "sv",
+   "answer_text": "Ja, alla vaccinationer är tagna på barnavårdscentralen. Han går på förskola och flera barn där är förkylda just nu.",
+   "end": 162.28
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 163.78,
+   "orig_lang": "sv",
+   "orig_text": "Jag lyssnar på lungorna, tittar i öron och hals och mäter syresättningen. Han väger 16 kilo, stämmer det?",
+   "answer_start": 181.85,
+   "answer_lang": "ar",
+   "answer_text": "سأستمع إلى الرئتين وأنظر إلى الأذنين والحلق وأقيس تشبع الأكسجين. وزنه ستة عشر كيلوغرامًا، صحيح؟",
+   "end": 192.39
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 193.89,
+   "orig_lang": "ar",
+   "orig_text": "صحيح، ستة عشر كيلوغرامًا في آخر فحص. هل تعتقد أنه يحتاج إلى مضاد حيوي؟",
+   "answer_start": 208.05,
+   "answer_lang": "sv",
+   "answer_text": "Ja, 16 kilo vid senaste kontrollen. Behöver han antibiotika, tror du?",
+   "end": 216.08
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 217.58,
+   "orig_lang": "sv",
+   "orig_text": "Lungorna låter rena, öronen är lite röda men utan öroninflammation, och syresättningen är 97 procent. Det här är med största sannolikhet en virusinfektion, så antibiotika hjälper inte.",
+   "answer_start": 244.92,
+   "answer_lang": "ar",
+   "answer_text": "سماع الرئتين نظيف، والأذنان حمراوان قليلًا دون التهاب أذن وسطى، وتشبع الأكسجين سبعة وتسعون بالمائة. هذه على الأرجح عدوى فيروسية، والمضاد الحيوي لا ينفع.",
+   "end": 260.69
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 262.19,
+   "orig_lang": "ar",
+   "orig_text": "ماذا أعطيه لخفض الحمى؟ لدي باراسيتامول في المنزل لكنني غير متأكد من الجرعة.",
+   "answer_start": 275.56,
+   "answer_lang": "sv",
+   "answer_text": "Vad kan jag ge mot febern? Jag har paracetamol hemma men är osäker på dosen.",
+   "end": 283.0
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 284.5,
+   "orig_lang": "sv",
+   "orig_text": "Paracetamol 15 milligram per kilo, alltså ungefär 240 milligram för honom, högst fyra gånger per dygn. Med oral lösning 24 milligram per milliliter blir det 10 milliliter per dos.",
+   "answer_start": 311.48,
+   "answer_lang": "ar",
+   "answer_text": "الباراسيتامول خمسة عشر مليغرامًا لكل كيلوغرام، أي له حوالي مائتين وأربعين مليغرامًا، بحد أقصى أربع مرات يوميًا. استخدم المحلول الفموي بتركيز أربعة وعشرين مليغرامًا في المليلتر، عشرة مليلترات في كل مرة.",
+   "end": 331.18
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 332.68,
+   "orig_lang": "ar",
+   "orig_text": "هل أوقظه ليلًا لإعطاء الدواء؟",
+   "answer_start": 338.87,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag väcka honom på natten för att ge medicin?",
+   "end": 342.65
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 344.15,
+   "orig_lang": "sv",
+   "orig_text": "Nej, låt honom sova om han sover lugnt. Ge febernedsättande främst om han är påverkad och mår dåligt, och se till att han får i sig vätska i små klunkar ofta.",
+   "answer_start": 367.31,
+   "answer_lang": "ar",
+   "answer_text": "لا، إذا كان نائمًا بهدوء دعه ينم. أعطِ خافض الحمى أساسًا عندما يكون متعبًا ومتضايقًا، واجعله يشرب كميات صغيرة مرارًا.",
+   "end": 380.01
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 381.51,
+   "orig_lang": "ar",
+   "orig_text": "متى يمكنه العودة إلى الروضة؟",
+   "answer_start": 387.6,
+   "answer_lang": "sv",
+   "answer_text": "När kan han gå tillbaka till förskolan?",
+   "end": 391.3
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 392.8,
+   "orig_lang": "sv",
+   "orig_text": "När han varit feberfri ett dygn och orkar delta i verksamheten. Hosta kan sitta i någon vecka utan att det är farligt.",
+   "answer_start": 410.97,
+   "answer_lang": "ar",
+   "answer_text": "عندما تمر أربعٌ وعشرون ساعة دون حمى ويكون لديه طاقة للمشاركة في الأنشطة. قد يستمر السعال حوالي أسبوع، وهذا ليس خطيرًا.",
+   "end": 423.28
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 424.78,
+   "orig_lang": "ar",
+   "orig_text": "ما العلامات التي يجب أن أحذر منها؟",
+   "answer_start": 431.46,
+   "answer_lang": "sv",
+   "answer_text": "Vilka tecken ska jag vara uppmärksam på?",
+   "end": 435.2
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 436.7,
+   "orig_lang": "sv",
+   "orig_text": "Sök vård direkt eller ring 1177 om han får ansträngd andning med indragningar mellan revbenen, blir slö och svår att väcka, kissar mycket lite eller får feber i mer än fyra dagar.",
+   "answer_start": 459.8,
+   "answer_lang": "ar",
+   "answer_text": "إذا كان تنفسه مجهدًا وانكمشت المسافات بين الأضلاع، أو كان خاملًا يصعب إيقاظه، أو قلّ بوله كثيرًا، أو استمرت الحمى أكثر من أربعة أيام، راجع الطبيب فورًا أو اتصل برقم واحد واحد سبعة سبعة.",
+   "end": 476.65
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 478.15,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا، أنا مطمئن أكثر الآن. سأتصل إذا ساءت الحالة.",
+   "answer_start": 489.83,
+   "answer_lang": "sv",
+   "answer_text": "Tack, det känns lugnare nu. Jag ringer om det blir sämre.",
+   "end": 495.91
+  }
+ ],
+ "duration": 498.22
+}

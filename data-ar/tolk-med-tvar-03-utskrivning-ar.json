@@ -1,0 +1,321 @@
+{
+ "title": "跨科：出院用药指导 (Utskrivning – läkemedelsinformation)",
+ "lang": "ar",
+ "stem": "tolk-med-tvar-03-utskrivning",
+ "priority": 106,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du skrivs ut i dag efter fem dagar med hjärtsvikt. Vi går igenom läkemedelslistan noga, eftersom flera doser har ändrats.",
+   "ar": "بقيت في المستشفى خمسة أيام لقصور قلب وتخرج اليوم. سنمر على قائمة الأدوية بعناية لأن جرعات كثيرة عدلت."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har fått så många nya tabletter. Vilka ska jag ta på morgonen?",
+   "ar": "حصلت على أقراص جديدة كثيرة. ماذا آخذ صباحًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "På morgonen: furosemid fyrtio milligram, metoprolol femtio milligram och dapagliflozin tio milligram. På kvällen tar du spironolakton tjugofem milligram.",
+   "ar": "صباحًا فوروسيميد أربعون مليغرامًا وميتوبرولول خمسون مليغرامًا وداباغليفلوزين عشرة مليغرامات. مساءً سبيرونولاكتون خمسة وعشرون مليغرامًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Den gamla blodtryckstabletten enalapril, ska jag fortsätta med den?",
+   "ar": "هل أستمر بدواء ضغط الدم القديم إنالابريل؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, den är utsatt och ersatt av sakubitril-valsartan, Entresto, två gånger om dagen. Ta inte båda, det kan ge farligt lågt blodtryck.",
+   "ar": "لا أوقف واستبدل بساكوبيتريل فالسارتان مرتين يوميًا. لا تأخذ كليهما فقد يسبب انخفاض ضغط خطيرًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur vet jag om hjärtsvikten blir sämre hemma?",
+   "ar": "كيف أعرف في المنزل أن قصور القلب يسوء؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Väg dig varje morgon efter toalettbesök. Går du upp två kilo på tre dagar eller blir andfådd i vila ska du ringa hjärtsviktsmottagningen samma dag.",
+   "ar": "زِن نفسك كل صباح بعد الحمام. زيادة كيلوغرامين في ثلاثة أيام أو ضيق نفس عند الراحة اتصل بعيادة قصور القلب في اليوم نفسه."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag dricka som vanligt? Jag älskar te.",
+   "ar": "هل أستطيع شرب ماء كالمعتاد؟ أحب الشاي."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Begränsa vätskan till en och en halv liter per dygn och salta sparsamt. Te räknas in i vätskemängden.",
+   "ar": "حدد السوائل بلتر ونصف يوميًا وملح قليل. الشاي يحسب في السوائل."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag bor ensam och är rädd att blanda ihop tabletterna.",
+   "ar": "أعيش وحدي وأخاف خلط الأقراص."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Apoteket levererar dospåsar, ApoDos, från nästa vecka. Tills dess har distriktssköterskan fyllt en dosett för sju dagar.",
+   "ar": "الصيدلية ستوصل أكياس جرعات مقسمة من الأسبوع القادم. قبل ذلك ممرضة منطقة جهزت علبة أدوية سبعة أيام."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Recepten, finns de på apoteket redan?",
+   "ar": "هل الوصفة في الصيدلية بالفعل؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, e-recepten är skickade och gäller i ett år. Hämta ut inom tre dagar så att du inte blir utan, och ta med legitimation.",
+   "ar": "نعم وصفة إلكترونية أرسلت وصالحة سنة. استلم الدواء خلال ثلاثة أيام حتى لا ينقطع وأحضر وثيقة هوية."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska prover tas och vem följer upp mig?",
+   "ar": "متى تحاليل ومن يتابعني؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blodprover på vårdcentralen om en vecka: njurfunktion, kalium och blodvärde. Återbesök här om fyra veckor med ultraljud av hjärtat om tre månader.",
+   "ar": "بعد أسبوع تحاليل دم في المركز الصحي وظائف كلى وبوتاسيوم وهيموغلوبين. مراجعة هنا بعد أربعة أسابيع وموجات قلب بعد ثلاثة أشهر."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag promenera och arbeta i trädgården?",
+   "ar": "هل أستطيع المشي والعمل في الحديقة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, dagliga promenader är bra, börja med tio minuter och öka långsamt. Undvik tunga lyft den första veckan.",
+   "ar": "نعم مشي يومي جيد ابدأ بعشر دقائق وزد ببطء. تجنب رفع أثقال الأسبوع الأول."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Jag har listan på kylskåpet och vågen bredvid sängen nu.",
+   "ar": "شكرًا سألصق القائمة على الثلاجة ووضعت الميزان بجانب السرير."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du skrivs ut i dag efter fem dagar med hjärtsvikt. Vi går igenom läkemedelslistan noga, eftersom flera doser har ändrats.",
+   "answer_start": 19.47,
+   "answer_lang": "ar",
+   "answer_text": "بقيت في المستشفى خمسة أيام لقصور قلب وتخرج اليوم. سنمر على قائمة الأدوية بعناية لأن جرعات كثيرة عدلت.",
+   "end": 30.73
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 32.23,
+   "orig_lang": "ar",
+   "orig_text": "حصلت على أقراص جديدة كثيرة. ماذا آخذ صباحًا؟",
+   "answer_start": 42.88,
+   "answer_lang": "sv",
+   "answer_text": "Jag har fått så många nya tabletter. Vilka ska jag ta på morgonen?",
+   "end": 49.33
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 50.83,
+   "orig_lang": "sv",
+   "orig_text": "På morgonen: furosemid fyrtio milligram, metoprolol femtio milligram och dapagliflozin tio milligram. På kvällen tar du spironolakton tjugofem milligram.",
+   "answer_start": 74.0,
+   "answer_lang": "ar",
+   "answer_text": "صباحًا فوروسيميد أربعون مليغرامًا وميتوبرولول خمسون مليغرامًا وداباغليفلوزين عشرة مليغرامات. مساءً سبيرونولاكتون خمسة وعشرون مليغرامًا.",
+   "end": 87.61
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 89.11,
+   "orig_lang": "ar",
+   "orig_text": "هل أستمر بدواء ضغط الدم القديم إنالابريل؟",
+   "answer_start": 96.3,
+   "answer_lang": "sv",
+   "answer_text": "Den gamla blodtryckstabletten enalapril, ska jag fortsätta med den?",
+   "end": 101.9
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 103.4,
+   "orig_lang": "sv",
+   "orig_text": "Nej, den är utsatt och ersatt av sakubitril-valsartan, Entresto, två gånger om dagen. Ta inte båda, det kan ge farligt lågt blodtryck.",
+   "answer_start": 126.2,
+   "answer_lang": "ar",
+   "answer_text": "لا أوقف واستبدل بساكوبيتريل فالسارتان مرتين يوميًا. لا تأخذ كليهما فقد يسبب انخفاض ضغط خطيرًا.",
+   "end": 136.25
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 137.75,
+   "orig_lang": "ar",
+   "orig_text": "كيف أعرف في المنزل أن قصور القلب يسوء؟",
+   "answer_start": 144.52,
+   "answer_lang": "sv",
+   "answer_text": "Hur vet jag om hjärtsvikten blir sämre hemma?",
+   "end": 148.48
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 149.98,
+   "orig_lang": "sv",
+   "orig_text": "Väg dig varje morgon efter toalettbesök. Går du upp två kilo på tre dagar eller blir andfådd i vila ska du ringa hjärtsviktsmottagningen samma dag.",
+   "answer_start": 170.92,
+   "answer_lang": "ar",
+   "answer_text": "زِن نفسك كل صباح بعد الحمام. زيادة كيلوغرامين في ثلاثة أيام أو ضيق نفس عند الراحة اتصل بعيادة قصور القلب في اليوم نفسه.",
+   "end": 182.73
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 184.23,
+   "orig_lang": "ar",
+   "orig_text": "هل أستطيع شرب ماء كالمعتاد؟ أحب الشاي.",
+   "answer_start": 193.62,
+   "answer_lang": "sv",
+   "answer_text": "Får jag dricka som vanligt? Jag älskar te.",
+   "end": 199.05
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 200.55,
+   "orig_lang": "sv",
+   "orig_text": "Begränsa vätskan till en och en halv liter per dygn och salta sparsamt. Te räknas in i vätskemängden.",
+   "answer_start": 216.99,
+   "answer_lang": "ar",
+   "answer_text": "حدد السوائل بلتر ونصف يوميًا وملح قليل. الشاي يحسب في السوائل.",
+   "end": 224.4
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 225.9,
+   "orig_lang": "ar",
+   "orig_text": "أعيش وحدي وأخاف خلط الأقراص.",
+   "answer_start": 232.33,
+   "answer_lang": "sv",
+   "answer_text": "Jag bor ensam och är rädd att blanda ihop tabletterna.",
+   "end": 236.89
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 238.39,
+   "orig_lang": "sv",
+   "orig_text": "Apoteket levererar dospåsar, ApoDos, från nästa vecka. Tills dess har distriktssköterskan fyllt en dosett för sju dagar.",
+   "answer_start": 258.77,
+   "answer_lang": "ar",
+   "answer_text": "الصيدلية ستوصل أكياس جرعات مقسمة من الأسبوع القادم. قبل ذلك ممرضة منطقة جهزت علبة أدوية سبعة أيام.",
+   "end": 270.17
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 271.67,
+   "orig_lang": "ar",
+   "orig_text": "هل الوصفة في الصيدلية بالفعل؟",
+   "answer_start": 278.03,
+   "answer_lang": "sv",
+   "answer_text": "Recepten, finns de på apoteket redan?",
+   "end": 282.5
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 284.0,
+   "orig_lang": "sv",
+   "orig_text": "Ja, e-recepten är skickade och gäller i ett år. Hämta ut inom tre dagar så att du inte blir utan, och ta med legitimation.",
+   "answer_start": 303.95,
+   "answer_lang": "ar",
+   "answer_text": "نعم وصفة إلكترونية أرسلت وصالحة سنة. استلم الدواء خلال ثلاثة أيام حتى لا ينقطع وأحضر وثيقة هوية.",
+   "end": 314.91
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 316.41,
+   "orig_lang": "ar",
+   "orig_text": "متى تحاليل ومن يتابعني؟",
+   "answer_start": 322.33,
+   "answer_lang": "sv",
+   "answer_text": "När ska prover tas och vem följer upp mig?",
+   "end": 326.21
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 327.71,
+   "orig_lang": "sv",
+   "orig_text": "Blodprover på vårdcentralen om en vecka: njurfunktion, kalium och blodvärde. Återbesök här om fyra veckor med ultraljud av hjärtat om tre månader.",
+   "answer_start": 350.46,
+   "answer_lang": "ar",
+   "answer_text": "بعد أسبوع تحاليل دم في المركز الصحي وظائف كلى وبوتاسيوم وهيموغلوبين. مراجعة هنا بعد أربعة أسابيع وموجات قلب بعد ثلاثة أشهر.",
+   "end": 363.04
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 364.54,
+   "orig_lang": "ar",
+   "orig_text": "هل أستطيع المشي والعمل في الحديقة؟",
+   "answer_start": 370.97,
+   "answer_lang": "sv",
+   "answer_text": "Får jag promenera och arbeta i trädgården?",
+   "end": 375.32
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 376.82,
+   "orig_lang": "sv",
+   "orig_text": "Ja, dagliga promenader är bra, börja med tio minuter och öka långsamt. Undvik tunga lyft den första veckan.",
+   "answer_start": 394.8,
+   "answer_lang": "ar",
+   "answer_text": "نعم مشي يومي جيد ابدأ بعشر دقائق وزد ببطء. تجنب رفع أثقال الأسبوع الأول.",
+   "end": 403.46
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 404.96,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا سألصق القائمة على الثلاجة ووضعت الميزان بجانب السرير.",
+   "answer_start": 415.47,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag har listan på kylskåpet och vågen bredvid sängen nu.",
+   "end": 421.57
+  }
+ ],
+ "duration": 423.88
+}

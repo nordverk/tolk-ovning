@@ -1,0 +1,321 @@
+{
+ "title": "耳科：听力下降与助听器 (Öron – hörselnedsättning och hörapparat)",
+ "lang": "ar",
+ "stem": "tolk-med-oron-01-horselnedsattning",
+ "priority": 75,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Audiogrammet visar bilateral sensorineural hörselnedsättning, i genomsnitt 55 decibel på talfrekvenserna. Trumhinnorna är normala.",
+   "ar": "يظهر مخطط السمع فقدان سمع حسيًا عصبيًا في الجانبين، متوسط خمسة وخمسين ديسيبلًا في ترددات الكلام. طبلتا الأذن طبيعيتان."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är 70 år. Jag hör att folk pratar men förstår inte orden, särskilt på restaurang.",
+   "ar": "عمري سبعون. أسمع الناس يتكلمون لكن لا أفهم الكلمات، خاصة في المطاعم."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är typiskt vid åldersrelaterad nedsättning i diskanten. Taluppfattningen är 72 procent i tyst miljö men betydligt sämre i buller.",
+   "ar": "هذا نموذجي لفقدان سمع الترددات العالية مع التقدم في العمر. فهم الكلام في الهدوء اثنان وسبعون بالمائة وفي الضجيج أسوأ بكثير."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag hörapparat på båda öronen?",
+   "ar": "هل أحتاج سماعتين للأذنين؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, bilateral anpassning ger bättre riktningshörsel och talförståelse. Vi provar bakom-örat-apparater med individuell öroninsats.",
+   "ar": "نعم، لبس الجانبين يعطي سمعًا اتجاهيًا وفهم كلام أفضل. سنجرب سماعات خلف الأذن مع قوالب أذن مخصصة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur lång är provperioden och vad kostar det?",
+   "ar": "كم فترة التجربة وكم التكلفة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du provar i tre månader med uppföljningar efter två och sex veckor. Egenavgiften beror på regionen; audionomen informerar skriftligt före beslut.",
+   "ar": "تجربة ثلاثة أشهر ومراجعتان بعد أسبوعين وستة أسابيع. المبلغ الذاتي يعتمد على المنطقة؛ أخصائية السمع ستخبرك كتابة قبل القرار."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kommer ljudet att kännas onaturligt i början?",
+   "ar": "هل يبدو الصوت غير طبيعي في البداية؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, hjärnan behöver fyra till åtta veckor att vänja sig. Börja hemma i tyst miljö, öka tiden gradvis till hela dagen.",
+   "ar": "نعم، يحتاج الدماغ أربعة إلى ثمانية أسابيع للتكيف. البسها أولًا في المنزل بهدوء وزد تدريجيًا إلى طوال اليوم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan hörapparaten hjälpa min tinnitus också?",
+   "ar": "هل تساعد السماعات طنيني أيضًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ofta ja, eftersom förstärkta omgivningsljud minskar kontrasten mot tinnitus. Vissa modeller har inbyggd ljudgenerator.",
+   "ar": "غالبًا نعم، لأن صوت البيئة المضخم يقلل التباين مع الطنين. بعض الطرازات فيها مولد صوت مدمج."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka kommunikationstips ska familjen få?",
+   "ar": "ما تقنيات التواصل التي يجب أن تعرفها العائلة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tala vända mot dig, en i taget, minska bakgrundsbuller och upprepa med andra ord i stället för att skrika. Textning på tv hjälper.",
+   "ar": "الكلام مواجهًا لك، شخص واحد في كل مرة، تقليل ضجيج الخلفية، والتكرار بصياغة مختلفة لا بالصراخ. ترجمة التلفاز تساعد."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag söka akut för hörseln?",
+   "ar": "متى يكون فقدان السمع طارئًا؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid plötslig ensidig hörselnedsättning inom 72 timmar, yrsel, öronsmärta eller flytning ska du söka samma dag; kortison kan behöva startas snabbt.",
+   "ar": "فقدان سمع مفاجئ في جانب واحد خلال اثنتين وسبعين ساعة أو دوار أو ألم أذن أو إفراز أذن يستلزم مراجعة الطبيب في اليوم نفسه؛ قد يلزم كورتيزون بسرعة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur sköter jag apparaterna?",
+   "ar": "كيف أعتني بالسماعات؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Rengör insatsen dagligen, byt vaxfilter varannan till var fjärde vecka och förvara torrt. Vaxpropp är en vanlig orsak till svagt ljud.",
+   "ar": "نظف قالب الأذن يوميًا وغيّر مرشح الشمع كل أسبوعين إلى أربعة أسابيع واحفظها جافة. انسداد الشمع سبب شائع لضعف الصوت."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vill prova. Barnbarnens röster är viktigast för mig.",
+   "ar": "أريد التجربة. أصوات الأحفاد الأهم لي."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Audiogrammet visar bilateral sensorineural hörselnedsättning, i genomsnitt 55 decibel på talfrekvenserna. Trumhinnorna är normala.",
+   "answer_start": 20.83,
+   "answer_lang": "ar",
+   "answer_text": "يظهر مخطط السمع فقدان سمع حسيًا عصبيًا في الجانبين، متوسط خمسة وخمسين ديسيبلًا في ترددات الكلام. طبلتا الأذن طبيعيتان.",
+   "end": 33.52
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 35.02,
+   "orig_lang": "ar",
+   "orig_text": "عمري سبعون. أسمع الناس يتكلمون لكن لا أفهم الكلمات، خاصة في المطاعم.",
+   "answer_start": 48.53,
+   "answer_lang": "sv",
+   "answer_text": "Jag är 70 år. Jag hör att folk pratar men förstår inte orden, särskilt på restaurang.",
+   "end": 56.6
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 58.1,
+   "orig_lang": "sv",
+   "orig_text": "Det är typiskt vid åldersrelaterad nedsättning i diskanten. Taluppfattningen är 72 procent i tyst miljö men betydligt sämre i buller.",
+   "answer_start": 79.07,
+   "answer_lang": "ar",
+   "answer_text": "هذا نموذجي لفقدان سمع الترددات العالية مع التقدم في العمر. فهم الكلام في الهدوء اثنان وسبعون بالمائة وفي الضجيج أسوأ بكثير.",
+   "end": 90.81
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 92.31,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج سماعتين للأذنين؟",
+   "answer_start": 98.5,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag hörapparat på båda öronen?",
+   "end": 102.63
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 104.13,
+   "orig_lang": "sv",
+   "orig_text": "Ja, bilateral anpassning ger bättre riktningshörsel och talförståelse. Vi provar bakom-örat-apparater med individuell öroninsats.",
+   "answer_start": 125.07,
+   "answer_lang": "ar",
+   "answer_text": "نعم، لبس الجانبين يعطي سمعًا اتجاهيًا وفهم كلام أفضل. سنجرب سماعات خلف الأذن مع قوالب أذن مخصصة.",
+   "end": 136.3
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 137.8,
+   "orig_lang": "ar",
+   "orig_text": "كم فترة التجربة وكم التكلفة؟",
+   "answer_start": 144.2,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång är provperioden och vad kostar det?",
+   "end": 148.25
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 149.75,
+   "orig_lang": "sv",
+   "orig_text": "Du provar i tre månader med uppföljningar efter två och sex veckor. Egenavgiften beror på regionen; audionomen informerar skriftligt före beslut.",
+   "answer_start": 171.75,
+   "answer_lang": "ar",
+   "answer_text": "تجربة ثلاثة أشهر ومراجعتان بعد أسبوعين وستة أسابيع. المبلغ الذاتي يعتمد على المنطقة؛ أخصائية السمع ستخبرك كتابة قبل القرار.",
+   "end": 185.0
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 186.5,
+   "orig_lang": "ar",
+   "orig_text": "هل يبدو الصوت غير طبيعي في البداية؟",
+   "answer_start": 193.08,
+   "answer_lang": "sv",
+   "answer_text": "Kommer ljudet att kännas onaturligt i början?",
+   "end": 197.31
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 198.81,
+   "orig_lang": "sv",
+   "orig_text": "Ja, hjärnan behöver fyra till åtta veckor att vänja sig. Börja hemma i tyst miljö, öka tiden gradvis till hela dagen.",
+   "answer_start": 218.66,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يحتاج الدماغ أربعة إلى ثمانية أسابيع للتكيف. البسها أولًا في المنزل بهدوء وزد تدريجيًا إلى طوال اليوم.",
+   "end": 229.44
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 230.94,
+   "orig_lang": "ar",
+   "orig_text": "هل تساعد السماعات طنيني أيضًا؟",
+   "answer_start": 237.34,
+   "answer_lang": "sv",
+   "answer_text": "Kan hörapparaten hjälpa min tinnitus också?",
+   "end": 241.53
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 243.03,
+   "orig_lang": "sv",
+   "orig_text": "Ofta ja, eftersom förstärkta omgivningsljud minskar kontrasten mot tinnitus. Vissa modeller har inbyggd ljudgenerator.",
+   "answer_start": 262.6,
+   "answer_lang": "ar",
+   "answer_text": "غالبًا نعم، لأن صوت البيئة المضخم يقلل التباين مع الطنين. بعض الطرازات فيها مولد صوت مدمج.",
+   "end": 272.59
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 274.09,
+   "orig_lang": "ar",
+   "orig_text": "ما تقنيات التواصل التي يجب أن تعرفها العائلة؟",
+   "answer_start": 281.61,
+   "answer_lang": "sv",
+   "answer_text": "Vilka kommunikationstips ska familjen få?",
+   "end": 285.84
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 287.34,
+   "orig_lang": "sv",
+   "orig_text": "Tala vända mot dig, en i taget, minska bakgrundsbuller och upprepa med andra ord i stället för att skrika. Textning på tv hjälper.",
+   "answer_start": 307.19,
+   "answer_lang": "ar",
+   "answer_text": "الكلام مواجهًا لك، شخص واحد في كل مرة، تقليل ضجيج الخلفية، والتكرار بصياغة مختلفة لا بالصراخ. ترجمة التلفاز تساعد.",
+   "end": 319.77
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 321.27,
+   "orig_lang": "ar",
+   "orig_text": "متى يكون فقدان السمع طارئًا؟",
+   "answer_start": 327.41,
+   "answer_lang": "sv",
+   "answer_text": "När ska jag söka akut för hörseln?",
+   "end": 330.85
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 332.35,
+   "orig_lang": "sv",
+   "orig_text": "Vid plötslig ensidig hörselnedsättning inom 72 timmar, yrsel, öronsmärta eller flytning ska du söka samma dag; kortison kan behöva startas snabbt.",
+   "answer_start": 353.46,
+   "answer_lang": "ar",
+   "answer_text": "فقدان سمع مفاجئ في جانب واحد خلال اثنتين وسبعين ساعة أو دوار أو ألم أذن أو إفراز أذن يستلزم مراجعة الطبيب في اليوم نفسه؛ قد يلزم كورتيزون بسرعة.",
+   "end": 367.53
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 369.03,
+   "orig_lang": "ar",
+   "orig_text": "كيف أعتني بالسماعات؟",
+   "answer_start": 374.83,
+   "answer_lang": "sv",
+   "answer_text": "Hur sköter jag apparaterna?",
+   "end": 378.06
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 379.56,
+   "orig_lang": "sv",
+   "orig_text": "Rengör insatsen dagligen, byt vaxfilter varannan till var fjärde vecka och förvara torrt. Vaxpropp är en vanlig orsak till svagt ljud.",
+   "answer_start": 399.88,
+   "answer_lang": "ar",
+   "answer_text": "نظف قالب الأذن يوميًا وغيّر مرشح الشمع كل أسبوعين إلى أربعة أسابيع واحفظها جافة. انسداد الشمع سبب شائع لضعف الصوت.",
+   "end": 411.74
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 413.24,
+   "orig_lang": "ar",
+   "orig_text": "أريد التجربة. أصوات الأحفاد الأهم لي.",
+   "answer_start": 422.4,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill prova. Barnbarnens röster är viktigast för mig.",
+   "end": 428.72
+  }
+ ],
+ "duration": 431.01
+}

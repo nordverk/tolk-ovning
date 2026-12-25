@@ -1,0 +1,321 @@
+{
+ "title": "皮肤科：银屑病与生物制剂 (Hud – psoriasis och biologisk behandling)",
+ "lang": "ar",
+ "stem": "tolk-med-hud-01-psoriasis",
+ "priority": 71,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du har plackpsoriasis sedan tio år. PASI är 18, kroppsyta 25 procent och DLQI 16, vilket betyder svår sjukdom med stor livskvalitetspåverkan.",
+   "ar": "لديك صدفية لويحية منذ عشر سنوات. مؤشر شدة الصدفية ثمانية عشر، ومساحة سطح الجسم خمسة وعشرون بالمائة، ومؤشر جودة الحياة ستة عشر، ما يعني شديدة وتأثيرًا كبيرًا في جودة الحياة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är 38 år. Salvor och metotrexat 20 milligram i veckan hjälpte bara delvis och jag mår illa.",
+   "ar": "عمري ثمانية وثلاثون. المراهم والميثوتريكسات عشرون مليغرامًا مرة أسبوعيًا فعالة جزئيًا فقط وتسبب غثيانًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då är du kandidat för biologisk behandling. Vi diskuterar IL-23-hämmare som risankizumab eller TNF-hämmare beroende på leder och andra sjukdomar.",
+   "ar": "إذن يناسبك دواء بيولوجي. وفق المفاصل وأمراض أخرى نناقش مثبط إنترلوكين ثلاثة وعشرين مثل ريزانكيزوماب أو مثبط عامل نخر الورم."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Har jag psoriasisartrit också? Fingrarna svullnar ibland.",
+   "ar": "هل لدي التهاب مفاصل صدفي أيضًا؟ أصابعي تتورم أحيانًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Möjligt. Vi undersöker leder, naglar och senfästen och remitterar vid behov till reumatolog. Tidig behandling förhindrar ledskada.",
+   "ar": "ممكن. سنفحص المفاصل والأظافر ونقاط ارتباط الأوتار ونحوّل عند الحاجة إلى الروماتيزم. العلاج المبكر يقي من ضرر المفاصل."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka prover krävs innan biologisk behandling?",
+   "ar": "ما الفحوصات قبل الدواء البيولوجي؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Screening för tuberkulos med IGRA, hepatit B och C, hiv, blodstatus, lever och njure. Vaccinationer ses över; levande vacciner undviks under behandling.",
+   "ar": "فحص دم للسل، والتهاب الكبد باء وجيم، وفيروس نقص المناعة، وتعداد دم، وكبد وكلى. تحقق من اللقاحات؛ تجنب اللقاحات الحية أثناء العلاج."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur ges risankizumab?",
+   "ar": "كيف يعطى الريزانكيزوماب؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Injektion under huden vecka noll och fyra, därefter var tolfte vecka. Många uppnår PASI 90, alltså 90 procents förbättring, inom 16 veckor.",
+   "ar": "حقن تحت الجلد في الأسبوع صفر والأسبوع أربعة، ثم كل اثني عشر أسبوعًا. كثيرون يصلون خلال ستة عشر أسبوعًا إلى تحسن تسعين بالمائة في المؤشر."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka risker finns?",
+   "ar": "ما المخاطر؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ökad infektionsrisk, reaktion vid injektionsstället och sällsynta allvarliga infektioner. Sök vid feber över 38,5, hosta eller smärtsam hudrodnad och pausa vid svår infektion efter läkarkontakt.",
+   "ar": "ازدياد خطر العدوى وتفاعلات موضع الحقن وعدوى خطيرة نادرة. راجع الطبيب عند حمى فوق ثمانٍ وثلاثين درجة ونصف أو سعال أو جلد مؤلم أحمر، وعند عدوى خطيرة أوقف بعد التواصل مع الطبيب."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Påverkar psoriasis hjärtat?",
+   "ar": "هل تؤثر الصدفية في القلب؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, svår psoriasis ökar hjärt-kärlrisk. Vi följer blodtryck, lipider, blodsocker, vikt, rökning och alkohol och behandlar riskfaktorerna.",
+   "ar": "نعم، الصدفية الشديدة تزيد خطر القلب والأوعية. نراقب ضغط الدم ودهون الدم وسكر الدم والوزن والتدخين والكحول ونعالج عوامل الخطر."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag fortsätta med salvor och ljusbehandling?",
+   "ar": "هل أستمر في المراهم والعلاج الضوئي؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Mjukgörande och kortison med D-vitaminanalog kan användas på kvarvarande fläckar. Ljusbehandling kombineras sällan med biologiskt läkemedel.",
+   "ar": "المرطبات والكورتيزون مع نظير فيتامين دال يمكن استخدامها للويحات المتبقية. العلاج الضوئي نادرًا ما يجمع مع الدواء البيولوجي."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När utvärderar vi effekten?",
+   "ar": "متى يقيم التأثير؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Efter 16 veckor med PASI och DLQI. Målet är PASI under tre och DLQI noll till ett. Annars byter vi preparatklass.",
+   "ar": "بعد ستة عشر أسبوعًا بمؤشر الشدة وجودة الحياة. الهدف مؤشر شدة أقل من ثلاثة وجودة حياة صفر إلى واحد. وإلا نغير فئة الدواء."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag hoppas kunna gå i kortärmat utan att skämmas i sommar.",
+   "ar": "آمل أن ألبس أكمامًا قصيرة في الصيف دون خجل."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har plackpsoriasis sedan tio år. PASI är 18, kroppsyta 25 procent och DLQI 16, vilket betyder svår sjukdom med stor livskvalitetspåverkan.",
+   "answer_start": 24.8,
+   "answer_lang": "ar",
+   "answer_text": "لديك صدفية لويحية منذ عشر سنوات. مؤشر شدة الصدفية ثمانية عشر، ومساحة سطح الجسم خمسة وعشرون بالمائة، ومؤشر جودة الحياة ستة عشر، ما يعني شديدة وتأثيرًا كبيرًا في جودة الحياة.",
+   "end": 43.09
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 44.59,
+   "orig_lang": "ar",
+   "orig_text": "عمري ثمانية وثلاثون. المراهم والميثوتريكسات عشرون مليغرامًا مرة أسبوعيًا فعالة جزئيًا فقط وتسبب غثيانًا.",
+   "answer_start": 62.5,
+   "answer_lang": "sv",
+   "answer_text": "Jag är 38 år. Salvor och metotrexat 20 milligram i veckan hjälpte bara delvis och jag mår illa.",
+   "end": 72.06
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 73.56,
+   "orig_lang": "sv",
+   "orig_text": "Då är du kandidat för biologisk behandling. Vi diskuterar IL-23-hämmare som risankizumab eller TNF-hämmare beroende på leder och andra sjukdomar.",
+   "answer_start": 96.92,
+   "answer_lang": "ar",
+   "answer_text": "إذن يناسبك دواء بيولوجي. وفق المفاصل وأمراض أخرى نناقش مثبط إنترلوكين ثلاثة وعشرين مثل ريزانكيزوماب أو مثبط عامل نخر الورم.",
+   "end": 109.97
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 111.47,
+   "orig_lang": "ar",
+   "orig_text": "هل لدي التهاب مفاصل صدفي أيضًا؟ أصابعي تتورم أحيانًا.",
+   "answer_start": 122.83,
+   "answer_lang": "sv",
+   "answer_text": "Har jag psoriasisartrit också? Fingrarna svullnar ibland.",
+   "end": 129.49
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 130.99,
+   "orig_lang": "sv",
+   "orig_text": "Möjligt. Vi undersöker leder, naglar och senfästen och remitterar vid behov till reumatolog. Tidig behandling förhindrar ledskada.",
+   "answer_start": 154.81,
+   "answer_lang": "ar",
+   "answer_text": "ممكن. سنفحص المفاصل والأظافر ونقاط ارتباط الأوتار ونحوّل عند الحاجة إلى الروماتيزم. العلاج المبكر يقي من ضرر المفاصل.",
+   "end": 167.22
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 168.72,
+   "orig_lang": "ar",
+   "orig_text": "ما الفحوصات قبل الدواء البيولوجي؟",
+   "answer_start": 175.15,
+   "answer_lang": "sv",
+   "answer_text": "Vilka prover krävs innan biologisk behandling?",
+   "end": 179.84
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 181.34,
+   "orig_lang": "sv",
+   "orig_text": "Screening för tuberkulos med IGRA, hepatit B och C, hiv, blodstatus, lever och njure. Vaccinationer ses över; levande vacciner undviks under behandling.",
+   "answer_start": 208.39,
+   "answer_lang": "ar",
+   "answer_text": "فحص دم للسل، والتهاب الكبد باء وجيم، وفيروس نقص المناعة، وتعداد دم، وكبد وكلى. تحقق من اللقاحات؛ تجنب اللقاحات الحية أثناء العلاج.",
+   "end": 223.08
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 224.58,
+   "orig_lang": "ar",
+   "orig_text": "كيف يعطى الريزانكيزوماب؟",
+   "answer_start": 230.41,
+   "answer_lang": "sv",
+   "answer_text": "Hur ges risankizumab?",
+   "end": 233.68
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 235.18,
+   "orig_lang": "sv",
+   "orig_text": "Injektion under huden vecka noll och fyra, därefter var tolfte vecka. Många uppnår PASI 90, alltså 90 procents förbättring, inom 16 veckor.",
+   "answer_start": 257.75,
+   "answer_lang": "ar",
+   "answer_text": "حقن تحت الجلد في الأسبوع صفر والأسبوع أربعة، ثم كل اثني عشر أسبوعًا. كثيرون يصلون خلال ستة عشر أسبوعًا إلى تحسن تسعين بالمائة في المؤشر.",
+   "end": 271.19
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 272.69,
+   "orig_lang": "ar",
+   "orig_text": "ما المخاطر؟",
+   "answer_start": 278.11,
+   "answer_lang": "sv",
+   "answer_text": "Vilka risker finns?",
+   "end": 280.9
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 282.4,
+   "orig_lang": "sv",
+   "orig_text": "Ökad infektionsrisk, reaktion vid injektionsstället och sällsynta allvarliga infektioner. Sök vid feber över 38,5, hosta eller smärtsam hudrodnad och pausa vid svår infektion efter läkarkontakt.",
+   "answer_start": 311.85,
+   "answer_lang": "ar",
+   "answer_text": "ازدياد خطر العدوى وتفاعلات موضع الحقن وعدوى خطيرة نادرة. راجع الطبيب عند حمى فوق ثمانٍ وثلاثين درجة ونصف أو سعال أو جلد مؤلم أحمر، وعند عدوى خطيرة أوقف بعد التواصل مع الطبيب.",
+   "end": 328.96
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 330.46,
+   "orig_lang": "ar",
+   "orig_text": "هل تؤثر الصدفية في القلب؟",
+   "answer_start": 336.58,
+   "answer_lang": "sv",
+   "answer_text": "Påverkar psoriasis hjärtat?",
+   "end": 340.23
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 341.73,
+   "orig_lang": "sv",
+   "orig_text": "Ja, svår psoriasis ökar hjärt-kärlrisk. Vi följer blodtryck, lipider, blodsocker, vikt, rökning och alkohol och behandlar riskfaktorerna.",
+   "answer_start": 366.22,
+   "answer_lang": "ar",
+   "answer_text": "نعم، الصدفية الشديدة تزيد خطر القلب والأوعية. نراقب ضغط الدم ودهون الدم وسكر الدم والوزن والتدخين والكحول ونعالج عوامل الخطر.",
+   "end": 379.76
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 381.26,
+   "orig_lang": "ar",
+   "orig_text": "هل أستمر في المراهم والعلاج الضوئي؟",
+   "answer_start": 387.84,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag fortsätta med salvor och ljusbehandling?",
+   "end": 391.97
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 393.47,
+   "orig_lang": "sv",
+   "orig_text": "Mjukgörande och kortison med D-vitaminanalog kan användas på kvarvarande fläckar. Ljusbehandling kombineras sällan med biologiskt läkemedel.",
+   "answer_start": 417.03,
+   "answer_lang": "ar",
+   "answer_text": "المرطبات والكورتيزون مع نظير فيتامين دال يمكن استخدامها للويحات المتبقية. العلاج الضوئي نادرًا ما يجمع مع الدواء البيولوجي.",
+   "end": 428.64
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 430.14,
+   "orig_lang": "ar",
+   "orig_text": "متى يقيم التأثير؟",
+   "answer_start": 435.82,
+   "answer_lang": "sv",
+   "answer_text": "När utvärderar vi effekten?",
+   "end": 439.36
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 440.86,
+   "orig_lang": "sv",
+   "orig_text": "Efter 16 veckor med PASI och DLQI. Målet är PASI under tre och DLQI noll till ett. Annars byter vi preparatklass.",
+   "answer_start": 464.37,
+   "answer_lang": "ar",
+   "answer_text": "بعد ستة عشر أسبوعًا بمؤشر الشدة وجودة الحياة. الهدف مؤشر شدة أقل من ثلاثة وجودة حياة صفر إلى واحد. وإلا نغير فئة الدواء.",
+   "end": 478.41
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 479.91,
+   "orig_lang": "ar",
+   "orig_text": "آمل أن ألبس أكمامًا قصيرة في الصيف دون خجل.",
+   "answer_start": 488.08,
+   "answer_lang": "sv",
+   "answer_text": "Jag hoppas kunna gå i kortärmat utan att skämmas i sommar.",
+   "end": 492.77
+  }
+ ],
+ "duration": 495.08
+}

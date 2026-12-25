@@ -1,0 +1,321 @@
+{
+ "title": "社区门诊：湿疹与过敏 (Vårdcentral – eksem och allergi)",
+ "lang": "ar",
+ "stem": "tolk-med-vardcentral-12-eksem-allergi",
+ "priority": 12,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej, välkommen. Berätta om dina hudbesvär, var sitter de och hur känns det?",
+   "ar": "مرحبًا وأهلًا بك. أخبرني عن مشكلة الجلد، أين تظهر وكيف تشعر؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har kliande, torra och röda utslag i armvecken och bakom knäna. På vintern blir det värre och jag kliar mig så att jag vaknar på natten.",
+   "ar": "لدي طفح مثير للحكة وجاف وأحمر في ثنية المرفق وخلف الركبتين. يسوء في الشتاء وأستيقظ ليلًا من الحكة."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du haft eksem som barn, astma eller hösnuva? Och har du bytt tvättmedel eller hudprodukter nyligen?",
+   "ar": "هل كان لديك إكزيما أو ربو أو حساسية حبوب اللقاح في طفولتك؟ هل غيّرت منظف الغسيل أو منتجات العناية بالجلد مؤخرًا؟"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag hade böjveckseksem som barn och får hösnuva på våren. Tvättmedlet bytte jag för en månad sedan, men besvären fanns innan dess.",
+   "ar": "كان لدي إكزيما في الثنيات طفلًا وحساسية حبوب لقاح في الربيع. غيّرت منظف الغسيل قبل شهر، لكن الأعراض كانت موجودة قبل ذلك."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag tittar på huden nu. Den är torr, förtjockad av kliande och lite fjällande, men jag ser inga gula skorpor eller var som vid infektion.",
+   "ar": "سأنظر إلى الجلد. الجلد جاف وسميك بسبب الحك وفيه بعض القشور، لكن لا أرى قشورًا صفراء أو صديدًا كما في العدوى."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är det allergi? Ska jag göra allergitest och sluta med mjölk och ägg?",
+   "ar": "هل هذه حساسية؟ هل أحتاج إلى فحص حساسية والامتناع عن الحليب والبيض؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det här är atopiskt eksem, där huden är extra känslig och torr. Allergitest görs bara vid tydlig misstanke, och att utesluta mat utan anledning rekommenderas inte.",
+   "ar": "هذه إكزيما تأتبية، الجلد حساس وجاف بشكل خاص. نجري فحص الحساسية فقط عند اشتباه واضح، ولا ننصح بالحمية دون سبب."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad ska jag smörja med? Vanlig hudkräm hjälper knappt.",
+   "ar": "ماذا أدهن؟ المرطب العادي لا ينفع تقريبًا."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Grunden är mjukgörande kräm utan parfym, minst två gånger om dagen och direkt efter dusch. Smörj rikligt, det går åt mer än man tror.",
+   "ar": "الأساس كريم مرطب دون عطر، مرتين يوميًا على الأقل، ويُدهن مباشرة بعد الاستحمام. ضع طبقة سميكة، بكمية أكبر مما تتخيل."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag kortisonkräm också? Jag har hört att den tunnar ut huden.",
+   "ar": "هل أحتاج أيضًا إلى مرهم كورتيزون؟ سمعت أنه يرقق الجلد."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid uppblossning använder du mometason 0,1 procent, en gång dagligen i två veckor på de röda områdena. Rätt använt under begränsad tid är risken för hudförtunning liten.",
+   "ar": "عند التهيج استخدم موميتازون صفر فاصلة واحد بالمائة مرة يوميًا على المناطق الحمراء لمدة أسبوعين. عند الاستخدام الصحيح المحدود زمنيًا يكون خطر ترقق الجلد صغيرًا جدًا."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur mycket kräm är lagom?",
+   "ar": "ما الكمية المناسبة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "En fingertoppsenhet, alltså kräm längs pekfingrets yttersta led, räcker till en yta stor som två handflator. När huden lugnat sig kan du smörja kortison två kvällar i veckan som underhåll.",
+   "ar": "وحدة طرف الإصبع، أي كمية بطول الجزء الأخير من السبابة، تكفي لمساحة بحجم راحتي يد. بعد استقرار الجلد يمكن دهن الكورتيزون ليلتين في الأسبوع للصيانة."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det tabletter mot klådan?",
+   "ar": "هل توجد أقراص للحكة؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Cetirizin 10 milligram dagligen kan hjälpa mot hösnuvan och lite mot klådan, men det ersätter inte smörjningen. Undvik ull direkt mot huden och starkt parfymerade produkter.",
+   "ar": "السيتيريزين عشرة مليغرامات يوميًا يساعد في حساسية حبوب اللقاح وله بعض التأثير في الحكة، لكنه لا يعوض الدهن. تجنب الصوف مباشرة على الجلد والمنتجات شديدة العطر."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag höra av mig igen?",
+   "ar": "متى أتواصل معكم مرة أخرى؟"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om huden blir kraftigt röd, varm och öm med gula skorpor eller feber kan det vara bakterieinfektion, då ska du söka vård samma dag. Annars uppföljning om sex veckor.",
+   "ar": "إذا أصبح الجلد أحمر بشكل واضح وساخنًا ومؤلمًا مع قشور صفراء أو حمى، فقد تكون عدوى بكتيرية ويجب مراجعة الطبيب في اليوم نفسه. وإلا المتابعة بعد ستة أسابيع."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Jag börjar med mjukgörande kräm morgon och kväll direkt.",
+   "ar": "شكرًا. سأبدأ بدهن المرطب صباحًا ومساءً فورًا."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, välkommen. Berätta om dina hudbesvär, var sitter de och hur känns det?",
+   "answer_start": 13.9,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا وأهلًا بك. أخبرني عن مشكلة الجلد، أين تظهر وكيف تشعر؟",
+   "end": 21.27
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 22.77,
+   "orig_lang": "ar",
+   "orig_text": "لدي طفح مثير للحكة وجاف وأحمر في ثنية المرفق وخلف الركبتين. يسوء في الشتاء وأستيقظ ليلًا من الحكة.",
+   "answer_start": 40.16,
+   "answer_lang": "sv",
+   "answer_text": "Jag har kliande, torra och röda utslag i armvecken och bakom knäna. På vintern blir det värre och jag kliar mig så att jag vaknar på natten.",
+   "end": 51.01
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 52.51,
+   "orig_lang": "sv",
+   "orig_text": "Har du haft eksem som barn, astma eller hösnuva? Och har du bytt tvättmedel eller hudprodukter nyligen?",
+   "answer_start": 69.56,
+   "answer_lang": "ar",
+   "answer_text": "هل كان لديك إكزيما أو ربو أو حساسية حبوب اللقاح في طفولتك؟ هل غيّرت منظف الغسيل أو منتجات العناية بالجلد مؤخرًا؟",
+   "end": 80.99
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 82.49,
+   "orig_lang": "ar",
+   "orig_text": "كان لدي إكزيما في الثنيات طفلًا وحساسية حبوب لقاح في الربيع. غيّرت منظف الغسيل قبل شهر، لكن الأعراض كانت موجودة قبل ذلك.",
+   "answer_start": 103.67,
+   "answer_lang": "sv",
+   "answer_text": "Jag hade böjveckseksem som barn och får hösnuva på våren. Tvättmedlet bytte jag för en månad sedan, men besvären fanns innan dess.",
+   "end": 114.41
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 115.91,
+   "orig_lang": "sv",
+   "orig_text": "Jag tittar på huden nu. Den är torr, förtjockad av kliande och lite fjällande, men jag ser inga gula skorpor eller var som vid infektion.",
+   "answer_start": 136.14,
+   "answer_lang": "ar",
+   "answer_text": "سأنظر إلى الجلد. الجلد جاف وسميك بسبب الحك وفيه بعض القشور، لكن لا أرى قشورًا صفراء أو صديدًا كما في العدوى.",
+   "end": 147.33
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 148.83,
+   "orig_lang": "ar",
+   "orig_text": "هل هذه حساسية؟ هل أحتاج إلى فحص حساسية والامتناع عن الحليب والبيض؟",
+   "answer_start": 161.73,
+   "answer_lang": "sv",
+   "answer_text": "Är det allergi? Ska jag göra allergitest och sluta med mjölk och ägg?",
+   "end": 168.62
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 170.12,
+   "orig_lang": "sv",
+   "orig_text": "Det här är atopiskt eksem, där huden är extra känslig och torr. Allergitest görs bara vid tydlig misstanke, och att utesluta mat utan anledning rekommenderas inte.",
+   "answer_start": 193.86,
+   "answer_lang": "ar",
+   "answer_text": "هذه إكزيما تأتبية، الجلد حساس وجاف بشكل خاص. نجري فحص الحساسية فقط عند اشتباه واضح، ولا ننصح بالحمية دون سبب.",
+   "end": 206.32
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 207.82,
+   "orig_lang": "ar",
+   "orig_text": "ماذا أدهن؟ المرطب العادي لا ينفع تقريبًا.",
+   "answer_start": 217.63,
+   "answer_lang": "sv",
+   "answer_text": "Vad ska jag smörja med? Vanlig hudkräm hjälper knappt.",
+   "end": 223.75
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 225.25,
+   "orig_lang": "sv",
+   "orig_text": "Grunden är mjukgörande kräm utan parfym, minst två gånger om dagen och direkt efter dusch. Smörj rikligt, det går åt mer än man tror.",
+   "answer_start": 246.14,
+   "answer_lang": "ar",
+   "answer_text": "الأساس كريم مرطب دون عطر، مرتين يوميًا على الأقل، ويُدهن مباشرة بعد الاستحمام. ضع طبقة سميكة، بكمية أكبر مما تتخيل.",
+   "end": 259.49
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 260.99,
+   "orig_lang": "ar",
+   "orig_text": "هل أحتاج أيضًا إلى مرهم كورتيزون؟ سمعت أنه يرقق الجلد.",
+   "answer_start": 272.39,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag kortisonkräm också? Jag har hört att den tunnar ut huden.",
+   "end": 279.04
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 280.54,
+   "orig_lang": "sv",
+   "orig_text": "Vid uppblossning använder du mometason 0,1 procent, en gång dagligen i två veckor på de röda områdena. Rätt använt under begränsad tid är risken för hudförtunning liten.",
+   "answer_start": 305.69,
+   "answer_lang": "ar",
+   "answer_text": "عند التهيج استخدم موميتازون صفر فاصلة واحد بالمائة مرة يوميًا على المناطق الحمراء لمدة أسبوعين. عند الاستخدام الصحيح المحدود زمنيًا يكون خطر ترقق الجلد صغيرًا جدًا.",
+   "end": 320.95
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 322.45,
+   "orig_lang": "ar",
+   "orig_text": "ما الكمية المناسبة؟",
+   "answer_start": 328.35,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket kräm är lagom?",
+   "end": 331.65
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 333.15,
+   "orig_lang": "sv",
+   "orig_text": "En fingertoppsenhet, alltså kräm längs pekfingrets yttersta led, räcker till en yta stor som två handflator. När huden lugnat sig kan du smörja kortison två kvällar i veckan som underhåll.",
+   "answer_start": 359.03,
+   "answer_lang": "ar",
+   "answer_text": "وحدة طرف الإصبع، أي كمية بطول الجزء الأخير من السبابة، تكفي لمساحة بحجم راحتي يد. بعد استقرار الجلد يمكن دهن الكورتيزون ليلتين في الأسبوع للصيانة.",
+   "end": 373.69
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 375.19,
+   "orig_lang": "ar",
+   "orig_text": "هل توجد أقراص للحكة؟",
+   "answer_start": 381.19,
+   "answer_lang": "sv",
+   "answer_text": "Finns det tabletter mot klådan?",
+   "end": 384.61
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 386.11,
+   "orig_lang": "sv",
+   "orig_text": "Cetirizin 10 milligram dagligen kan hjälpa mot hösnuvan och lite mot klådan, men det ersätter inte smörjningen. Undvik ull direkt mot huden och starkt parfymerade produkter.",
+   "answer_start": 410.54,
+   "answer_lang": "ar",
+   "answer_text": "السيتيريزين عشرة مليغرامات يوميًا يساعد في حساسية حبوب اللقاح وله بعض التأثير في الحكة، لكنه لا يعوض الدهن. تجنب الصوف مباشرة على الجلد والمنتجات شديدة العطر.",
+   "end": 426.11
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 427.61,
+   "orig_lang": "ar",
+   "orig_text": "متى أتواصل معكم مرة أخرى؟",
+   "answer_start": 433.82,
+   "answer_lang": "sv",
+   "answer_text": "När ska jag höra av mig igen?",
+   "end": 437.11
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->ar",
+   "start": 438.61,
+   "orig_lang": "sv",
+   "orig_text": "Om huden blir kraftigt röd, varm och öm med gula skorpor eller feber kan det vara bakterieinfektion, då ska du söka vård samma dag. Annars uppföljning om sex veckor.",
+   "answer_start": 462.07,
+   "answer_lang": "ar",
+   "answer_text": "إذا أصبح الجلد أحمر بشكل واضح وساخنًا ومؤلمًا مع قشور صفراء أو حمى، فقد تكون عدوى بكتيرية ويجب مراجعة الطبيب في اليوم نفسه. وإلا المتابعة بعد ستة أسابيع.",
+   "end": 477.36
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "ar->sv",
+   "start": 478.86,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. سأبدأ بدهن المرطب صباحًا ومساءً فورًا.",
+   "answer_start": 489.37,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag börjar med mjukgörande kräm morgon och kväll direkt.",
+   "end": 495.59
+  }
+ ],
+ "duration": 497.92
+}
