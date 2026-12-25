@@ -1,0 +1,291 @@
+{
+ "title": "受保护住所 (Skyddat boende)",
+ "lang": "ar",
+ "stem": "tolk-soc-vald-01-skyddat-boende",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har utsatts för våld av din partner och behöver skyddat boende. Din säkerhet är viktigast nu.",
+   "ar": "أنت تعاني من عنف الشريك وتحتاج إلى سكن محمي. سلامتك لها أهمية قصوى الآن."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han slog mig i går och hotade att döda mig om jag lämnar. Barnen såg allt.",
+   "ar": "لقد ضربني بالأمس وهدد بقتلي إذا غادرت. الأطفال جميعا شاهدوا ذلك."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Socialtjänsten erbjuder skyddat boende på hemlig adress, med personal och säkerhetsplanering.",
+   "ar": "توفر الخدمات الاجتماعية أماكن إقامة محمية في عنوان سري، مع وجود موظفين وخطة أمنية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får barnen följa med? De är fyra och sju år och går på förskola och skola.",
+   "ar": "هل يمكن لطفلي أن يتبعني؟ يبلغان من العمر أربع وسبع سنوات ويذهبان إلى روضة الأطفال والمدرسة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, barnen följer med. Skola och förskola ordnas på nya orten utan att adressen röjs.",
+   "ar": "حسنًا، يمكن للأطفال المتابعة. ترتيب روضة الأطفال في موقع جديد دون الكشف عن العنوان."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har inga pengar eller kläder med mig. Han tog mitt bankkort och pass.",
+   "ar": "ولم أحضر أي أموال أو ملابس. لقد أخذ بطاقتي المصرفية وجواز السفر."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi ordnar akut ekonomiskt bistånd, kläder och hjälp att spärra kort och skaffa nya handlingar.",
+   "ar": "نقوم بترتيب المساعدة المالية الطارئة والملابس والمساعدة في حظر البطاقات ومعالجة المستندات الجديدة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur länge kan vi stanna på boendet? Jag har ingenstans att ta vägen efteråt.",
+   "ar": "إلى متى يمكننا البقاء في مسكننا؟ لم يكن لدي مكان أذهب إليه بعد ذلك."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Placeringen omprövas regelbundet. Målet är eget tryggt boende med stöd, i samarbete med bostadsbolag.",
+   "ar": "تتم مراجعة المواضع بانتظام. الهدف هو العمل مع شركات الإسكان للحصول على سكن آمن ودعم خاص بهم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han vet var min syster bor och ringer hela tiden. Jag vågar inte svara.",
+   "ar": "كان يعرف مكان إقامة أختي وكان دائمًا على الهاتف. لا أجرؤ على الإجابة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Byt telefonnummer, stäng av platstjänster och berätta inte adressen för någon. Polisen kan ge skyddsåtgärder.",
+   "ar": "قم بتغيير رقم هاتفك، وأوقف تشغيل الموقع، ولا تخبر أحداً بعنوانك. يمكن للشرطة توفير تدابير الحماية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnen är rädda och kissar i sängen igen. Finns det stöd för dem?",
+   "ar": "كان الطفل خائفا وبلل السرير مرة أخرى. هل هناك دعم لهم؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Barn som upplevt våld har rätt till stöd. Trappan-samtal och BUP kopplas in vid behov.",
+   "ar": "للأطفال الذين يتعرضون للعنف الحق في الحصول على الدعم. اتصل بمقابلة Trappan والطب النفسي للأطفال إذا لزم الأمر."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag skäms och familjen säger att jag ska gå tillbaka för barnens skull.",
+   "ar": "شعرت بالخجل، وقالت عائلتي إن عليّ العودة من أجل أطفالي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Våld är aldrig ditt fel. Stödcentrum och kvinnojouren kan stötta dig i beslutet, utan press.",
+   "ar": "العنف ليس خطأك أبدًا. مراكز الدعم وملاجئ النساء متاحة لدعم قرارك دون ضغوط."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag åker till boendet i dag och polisanmäler med ert stöd.",
+   "ar": "شكرًا. ذهبت إلى المنزل اليوم واتصلت بالشرطة لدعمكم."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har utsatts för våld av din partner och behöver skyddat boende. Din säkerhet är viktigast nu.",
+   "answer_start": 14.79,
+   "answer_lang": "ar",
+   "answer_text": "أنت تعاني من عنف الشريك وتحتاج إلى سكن محمي. سلامتك لها أهمية قصوى الآن.",
+   "end": 23.17
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 24.67,
+   "orig_lang": "ar",
+   "orig_text": "لقد ضربني بالأمس وهدد بقتلي إذا غادرت. الأطفال جميعا شاهدوا ذلك.",
+   "answer_start": 37.38,
+   "answer_lang": "sv",
+   "answer_text": "Han slog mig i går och hotade att döda mig om jag lämnar. Barnen såg allt.",
+   "end": 44.92
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 46.42,
+   "orig_lang": "sv",
+   "orig_text": "Socialtjänsten erbjuder skyddat boende på hemlig adress, med personal och säkerhetsplanering.",
+   "answer_start": 59.49,
+   "answer_lang": "ar",
+   "answer_text": "توفر الخدمات الاجتماعية أماكن إقامة محمية في عنوان سري، مع وجود موظفين وخطة أمنية.",
+   "end": 68.35
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 69.85,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكن لطفلي أن يتبعني؟ يبلغان من العمر أربع وسبع سنوات ويذهبان إلى روضة الأطفال والمدرسة.",
+   "answer_start": 85.84,
+   "answer_lang": "sv",
+   "answer_text": "Får barnen följa med? De är fyra och sju år och går på förskola och skola.",
+   "end": 93.29
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 94.79,
+   "orig_lang": "sv",
+   "orig_text": "Ja, barnen följer med. Skola och förskola ordnas på nya orten utan att adressen röjs.",
+   "answer_start": 110.84,
+   "answer_lang": "ar",
+   "answer_text": "حسنًا، يمكن للأطفال المتابعة. ترتيب روضة الأطفال في موقع جديد دون الكشف عن العنوان.",
+   "end": 119.96
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 121.46,
+   "orig_lang": "ar",
+   "orig_text": "ولم أحضر أي أموال أو ملابس. لقد أخذ بطاقتي المصرفية وجواز السفر.",
+   "answer_start": 135.34,
+   "answer_lang": "sv",
+   "answer_text": "Jag har inga pengar eller kläder med mig. Han tog mitt bankkort och pass.",
+   "end": 142.31
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 143.81,
+   "orig_lang": "sv",
+   "orig_text": "Vi ordnar akut ekonomiskt bistånd, kläder och hjälp att spärra kort och skaffa nya handlingar.",
+   "answer_start": 157.48,
+   "answer_lang": "ar",
+   "answer_text": "نقوم بترتيب المساعدة المالية الطارئة والملابس والمساعدة في حظر البطاقات ومعالجة المستندات الجديدة.",
+   "end": 166.57
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 168.07,
+   "orig_lang": "ar",
+   "orig_text": "إلى متى يمكننا البقاء في مسكننا؟ لم يكن لدي مكان أذهب إليه بعد ذلك.",
+   "answer_start": 180.92,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge kan vi stanna på boendet? Jag har ingenstans att ta vägen efteråt.",
+   "end": 188.08
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 189.58,
+   "orig_lang": "sv",
+   "orig_text": "Placeringen omprövas regelbundet. Målet är eget tryggt boende med stöd, i samarbete med bostadsbolag.",
+   "answer_start": 207.6,
+   "answer_lang": "ar",
+   "answer_text": "تتم مراجعة المواضع بانتظام. الهدف هو العمل مع شركات الإسكان للحصول على سكن آمن ودعم خاص بهم.",
+   "end": 217.87
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 219.37,
+   "orig_lang": "ar",
+   "orig_text": "كان يعرف مكان إقامة أختي وكان دائمًا على الهاتف. لا أجرؤ على الإجابة.",
+   "answer_start": 231.99,
+   "answer_lang": "sv",
+   "answer_text": "Han vet var min syster bor och ringer hela tiden. Jag vågar inte svara.",
+   "end": 238.98
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 240.48,
+   "orig_lang": "sv",
+   "orig_text": "Byt telefonnummer, stäng av platstjänster och berätta inte adressen för någon. Polisen kan ge skyddsåtgärder.",
+   "answer_start": 258.09,
+   "answer_lang": "ar",
+   "answer_text": "قم بتغيير رقم هاتفك، وأوقف تشغيل الموقع، ولا تخبر أحداً بعنوانك. يمكن للشرطة توفير تدابير الحماية.",
+   "end": 269.08
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 270.58,
+   "orig_lang": "ar",
+   "orig_text": "كان الطفل خائفا وبلل السرير مرة أخرى. هل هناك دعم لهم؟",
+   "answer_start": 281.84,
+   "answer_lang": "sv",
+   "answer_text": "Barnen är rädda och kissar i sängen igen. Finns det stöd för dem?",
+   "end": 288.68
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 290.18,
+   "orig_lang": "sv",
+   "orig_text": "Barn som upplevt våld har rätt till stöd. Trappan-samtal och BUP kopplas in vid behov.",
+   "answer_start": 305.04,
+   "answer_lang": "ar",
+   "answer_text": "للأطفال الذين يتعرضون للعنف الحق في الحصول على الدعم. اتصل بمقابلة Trappan والطب النفسي للأطفال إذا لزم الأمر.",
+   "end": 315.98
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 317.48,
+   "orig_lang": "ar",
+   "orig_text": "شعرت بالخجل، وقالت عائلتي إن عليّ العودة من أجل أطفالي.",
+   "answer_start": 327.29,
+   "answer_lang": "sv",
+   "answer_text": "Jag skäms och familjen säger att jag ska gå tillbaka för barnens skull.",
+   "end": 332.43
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 333.93,
+   "orig_lang": "sv",
+   "orig_text": "Våld är aldrig ditt fel. Stödcentrum och kvinnojouren kan stötta dig i beslutet, utan press.",
+   "answer_start": 350.09,
+   "answer_lang": "ar",
+   "answer_text": "العنف ليس خطأك أبدًا. مراكز الدعم وملاجئ النساء متاحة لدعم قرارك دون ضغوط.",
+   "end": 358.82
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 360.32,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. ذهبت إلى المنزل اليوم واتصلت بالشرطة لدعمكم.",
+   "answer_start": 371.77,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag åker till boendet i dag och polisanmäler med ert stöd.",
+   "end": 378.06
+  }
+ ],
+ "duration": 380.31
+}

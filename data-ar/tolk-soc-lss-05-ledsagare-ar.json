@@ -1,0 +1,291 @@
+{
+ "title": "陪同服务申请 (Ledsagarservice)",
+ "lang": "ar",
+ "stem": "tolk-soc-lss-05-ledsagare",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du ansöker om ledsagarservice enligt LSS för att kunna delta i fritidsaktiviteter.",
+   "ar": "يمكنك التقدم بطلب للحصول على خدمة مرافقة LSS من أجل المشاركة في الأنشطة الترفيهية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är synskadad och vill gå på simning och konserter, men jag hittar inte och vågar inte ensam.",
+   "ar": "أنا ضعيف البصر وأريد الذهاب للسباحة وحضور الحفلات الموسيقية، لكن لا أستطيع إيجاد الطريق وأخاف أن أذهب وحدي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ledsagaren följer med, beskriver omgivningen och hjälper praktiskt. Insatsen är avgiftsfri.",
+   "ar": "يرافق الجولة مرافق ويصف البيئة ويقدم المساعدة العملية. الخدمة مجانية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur många timmar kan jag få? Jag vill simma två gånger i veckan.",
+   "ar": "كم عدد الساعات التي يمكنني الحصول عليها؟ أريد السباحة مرتين في الأسبوع."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi bedömer behovet: simning, kultur och besök hos vänner. Förslag är 20 timmar i månaden.",
+   "ar": "نقوم بتقييم الاحتياجات: السباحة والأنشطة الثقافية وزيارة الأصدقاء. يوصى بعشرين ساعة شهريًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag välja ledsagare? Jag vill ha någon som talar kinesiska ibland.",
+   "ar": "هل يمكنني اختيار مرافقتي؟ أريد أحيانًا شخصًا يمكنه التحدث باللغة الصينية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi försöker matcha språk och intressen. Du får träffa ledsagaren innan ni börjar.",
+   "ar": "نحن نحاول التوفيق بين اللغات والاهتمامات. سوف تقابل مرافقتك قبل البدء."
+  },
+  {
+   "speaker": "client",
+   "sv": "Betalar ledsagaren sin egen biljett på konserten? Det blir dyrt för mig annars.",
+   "ar": "هل يدفع المرافق ثمن تذاكر الحفل بنفسه؟ وإلا فإنه مكلف للغاية بالنسبة لي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kommunen ersätter ledsagarens omkostnader enligt riktlinjerna, du betalar din egen biljett.",
+   "ar": "تقوم البلدية بتعويض الشخص المرافق حسب اللوائح، وأنت تدفع ثمن التذكرة الخاصة بك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan ledsagaren hjälpa mig handla kläder och läsa prislappar?",
+   "ar": "هل يمكن للمرافق أن يساعدني في شراء الملابس وقراءة بطاقات الأسعار؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ledsagarservice är främst för fritid och socialt liv. Inköp kan ingå i hemtjänst eller boendestöd.",
+   "ar": "تُستخدم خدمات المرافقة بشكل أساسي في أوقات الفراغ والحياة الاجتماعية. يمكن تضمين التسوق في الخدمات المنزلية أو دعم الإسكان."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill också gå på svensk-kinesiska föreningens träffar på lördagar.",
+   "ar": "وأريد أيضًا حضور اجتماع الجمعية السويسرية الصينية يوم السبت."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är ett bra exempel på delaktighet. Vi skriver in det i genomförandeplanen.",
+   "ar": "وهذا مثال جيد على المشاركة الاجتماعية. نكتب خطة التنفيذ."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om ledsagaren blir sjuk, får jag en vikarie eller ställs simningen in?",
+   "ar": "إذا مرض المرافق، هل سيكون لدي بديل أم سيتم إلغاء السباحة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Utföraren försöker ordna vikarie. Du avbokar senast dagen före om du själv är sjuk.",
+   "ar": "وعلى الطرف المنفذ أن يبذل قصارى جهده لترتيب البدائل. إذا كنت مريضًا، قم بالإلغاء في موعد لا يتجاوز يوم واحد مقدمًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Att komma ut bland folk betyder mycket för min psykiska hälsa.",
+   "ar": "شكرًا. إن القدرة على الخروج والتواجد حول الناس كان له تأثير كبير على صحتي العقلية."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du ansöker om ledsagarservice enligt LSS för att kunna delta i fritidsaktiviteter.",
+   "answer_start": 12.64,
+   "answer_lang": "ar",
+   "answer_text": "يمكنك التقدم بطلب للحصول على خدمة مرافقة LSS من أجل المشاركة في الأنشطة الترفيهية.",
+   "end": 20.87
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 22.37,
+   "orig_lang": "ar",
+   "orig_text": "أنا ضعيف البصر وأريد الذهاب للسباحة وحضور الحفلات الموسيقية، لكن لا أستطيع إيجاد الطريق وأخاف أن أذهب وحدي.",
+   "answer_start": 38.22,
+   "answer_lang": "sv",
+   "answer_text": "Jag är synskadad och vill gå på simning och konserter, men jag hittar inte och vågar inte ensam.",
+   "end": 45.04
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 46.54,
+   "orig_lang": "sv",
+   "orig_text": "Ledsagaren följer med, beskriver omgivningen och hjälper praktiskt. Insatsen är avgiftsfri.",
+   "answer_start": 62.98,
+   "answer_lang": "ar",
+   "answer_text": "يرافق الجولة مرافق ويصف البيئة ويقدم المساعدة العملية. الخدمة مجانية.",
+   "end": 71.36
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 72.86,
+   "orig_lang": "ar",
+   "orig_text": "كم عدد الساعات التي يمكنني الحصول عليها؟ أريد السباحة مرتين في الأسبوع.",
+   "answer_start": 85.9,
+   "answer_lang": "sv",
+   "answer_text": "Hur många timmar kan jag få? Jag vill simma två gånger i veckan.",
+   "end": 92.02
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 93.52,
+   "orig_lang": "sv",
+   "orig_text": "Vi bedömer behovet: simning, kultur och besök hos vänner. Förslag är 20 timmar i månaden.",
+   "answer_start": 110.95,
+   "answer_lang": "ar",
+   "answer_text": "نقوم بتقييم الاحتياجات: السباحة والأنشطة الثقافية وزيارة الأصدقاء. يوصى بعشرين ساعة شهريًا.",
+   "end": 121.13
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 122.63,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني اختيار مرافقتي؟ أريد أحيانًا شخصًا يمكنه التحدث باللغة الصينية.",
+   "answer_start": 135.72,
+   "answer_lang": "sv",
+   "answer_text": "Får jag välja ledsagare? Jag vill ha någon som talar kinesiska ibland.",
+   "end": 142.47
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 143.97,
+   "orig_lang": "sv",
+   "orig_text": "Vi försöker matcha språk och intressen. Du får träffa ledsagaren innan ni börjar.",
+   "answer_start": 158.35,
+   "answer_lang": "ar",
+   "answer_text": "نحن نحاول التوفيق بين اللغات والاهتمامات. سوف تقابل مرافقتك قبل البدء.",
+   "end": 166.34
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 167.84,
+   "orig_lang": "ar",
+   "orig_text": "هل يدفع المرافق ثمن تذاكر الحفل بنفسه؟ وإلا فإنه مكلف للغاية بالنسبة لي.",
+   "answer_start": 181.02,
+   "answer_lang": "sv",
+   "answer_text": "Betalar ledsagaren sin egen biljett på konserten? Det blir dyrt för mig annars.",
+   "end": 188.89
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 190.39,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen ersätter ledsagarens omkostnader enligt riktlinjerna, du betalar din egen biljett.",
+   "answer_start": 203.66,
+   "answer_lang": "ar",
+   "answer_text": "تقوم البلدية بتعويض الشخص المرافق حسب اللوائح، وأنت تدفع ثمن التذكرة الخاصة بك.",
+   "end": 211.41
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 212.91,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكن للمرافق أن يساعدني في شراء الملابس وقراءة بطاقات الأسعار؟",
+   "answer_start": 223.28,
+   "answer_lang": "sv",
+   "answer_text": "Kan ledsagaren hjälpa mig handla kläder och läsa prislappar?",
+   "end": 228.69
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 230.19,
+   "orig_lang": "sv",
+   "orig_text": "Ledsagarservice är främst för fritid och socialt liv. Inköp kan ingå i hemtjänst eller boendestöd.",
+   "answer_start": 247.13,
+   "answer_lang": "ar",
+   "answer_text": "تُستخدم خدمات المرافقة بشكل أساسي في أوقات الفراغ والحياة الاجتماعية. يمكن تضمين التسوق في الخدمات المنزلية أو دعم الإسكان.",
+   "end": 258.92
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 260.42,
+   "orig_lang": "ar",
+   "orig_text": "وأريد أيضًا حضور اجتماع الجمعية السويسرية الصينية يوم السبت.",
+   "answer_start": 270.46,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill också gå på svensk-kinesiska föreningens träffar på lördagar.",
+   "end": 275.85
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 277.35,
+   "orig_lang": "sv",
+   "orig_text": "Det är ett bra exempel på delaktighet. Vi skriver in det i genomförandeplanen.",
+   "answer_start": 291.45,
+   "answer_lang": "ar",
+   "answer_text": "وهذا مثال جيد على المشاركة الاجتماعية. نكتب خطة التنفيذ.",
+   "end": 298.53
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 300.03,
+   "orig_lang": "ar",
+   "orig_text": "إذا مرض المرافق، هل سيكون لدي بديل أم سيتم إلغاء السباحة؟",
+   "answer_start": 310.17,
+   "answer_lang": "sv",
+   "answer_text": "Om ledsagaren blir sjuk, får jag en vikarie eller ställs simningen in?",
+   "end": 316.29
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 317.79,
+   "orig_lang": "sv",
+   "orig_text": "Utföraren försöker ordna vikarie. Du avbokar senast dagen före om du själv är sjuk.",
+   "answer_start": 333.16,
+   "answer_lang": "ar",
+   "answer_text": "وعلى الطرف المنفذ أن يبذل قصارى جهده لترتيب البدائل. إذا كنت مريضًا، قم بالإلغاء في موعد لا يتجاوز يوم واحد مقدمًا.",
+   "end": 344.61
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 346.11,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. إن القدرة على الخروج والتواجد حول الناس كان له تأثير كبير على صحتي العقلية.",
+   "answer_start": 360.32,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Att komma ut bland folk betyder mycket för min psykiska hälsa.",
+   "end": 366.66
+  }
+ ],
+ "duration": 368.88
+}

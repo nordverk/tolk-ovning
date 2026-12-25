@@ -1,0 +1,223 @@
+{
+ "title": "通用05 电话口译技术检查 (Telefontolkning – teknikkontroll)",
+ "lang": "ar",
+ "stem": "tolk-uni-05-telefontolkning",
+ "domain": "universal",
+ "group": "universal",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Hej, det här är ett trepartssamtal med tolk. Hör ni mig tydligt båda två?",
+   "ar": "مرحبًا، هذه مكالمة ثلاثية مع مترجم. هل يمكنكما سماعي بوضوح؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag hör dig, men ljudet är lite lågt. Kan du tala högre eller komma närmare telefonen?",
+   "ar": "أستطيع سماعك، لكنه هادئ قليلاً. هل يمكن أن تكون أعلى أو أقرب إلى الهاتف؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nu sätter jag på högtalaren. Är det bättre så här, eller ekar det i rummet?",
+   "ar": "سأقوم بتشغيل مكبرات الصوت الآن. هل هذا أفضل؟ هل هناك صدى في الغرفة؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Nu hörs det bra. Jag sitter i ett tyst rum och har stängt dörren.",
+   "ar": "اسمعها بوضوح الآن. جلست في غرفة هادئة والباب مغلق."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra. Eftersom vi inte ser varandra måste vi säga våra namn varje gång vi börjar prata.",
+   "ar": "جيد جدًا. نظرًا لأننا لم نتمكن من رؤية بعضنا البعض، كان علينا أن نقول أسمائنا في كل مرة نبدأ فيها الحديث."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om samtalet bryts, vem ringer upp igen? Jag har bara ett kontantkort med lite saldo.",
+   "ar": "إذا انقطعت المكالمة، من يتصل؟ بطاقتي المدفوعة مسبقًا على وشك النفاد."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag ringer upp dig igen på samma nummer. Du behöver inte ringa själv och det kostar dig ingenting.",
+   "ar": "سأتصل بك مرة أخرى من نفس الرقم. ليس عليك أن تفعل ذلك بنفسك ولا يكلفك ذلك شيئًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan du stava namnet på handläggaren långsamt? Jag vill skriva ner det rätt.",
+   "ar": "هل يمكنك من فضلك تهجئة اسم الشخص المسؤول ببطء؟ أريد أن أكتبها بشكل صحيح."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Visst. Och om du behöver läsa upp ett nummer, säg en siffra i taget och pausa mellan grupperna.",
+   "ar": "بالتأكيد. إذا كنت بحاجة إلى قراءة رقم، قله واحدًا تلو الآخر، وتوقف مؤقتًا بين المجموعات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det brusar ibland när någon pratar samtidigt. Ska vi vänta tills tolken är klar?",
+   "ar": "سيكون هناك ضجيج عندما يتحدث شخص ما في نفس الوقت. هل يجب أن ننتظر حتى ينتهي المترجم من حديثه؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, prata en i taget och vänta på tolkningen. Annars försvinner ord i telefonlinjen.",
+   "ar": "نعم، يرجى التناوب في التحدث وانتظار الترجمة. وإلا سيتم فقدان الكلمات على خط الهاتف."
+  },
+  {
+   "speaker": "client",
+   "sv": "Förstått. Jag är redo, och jag har papper och penna framför mig.",
+   "ar": "مفهوم. أنا جاهز، أمامي ورقة وقلم."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, det här är ett trepartssamtal med tolk. Hör ni mig tydligt båda två?",
+   "answer_start": 13.57,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا، هذه مكالمة ثلاثية مع مترجم. هل يمكنكما سماعي بوضوح؟",
+   "end": 21.59
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 23.09,
+   "orig_lang": "ar",
+   "orig_text": "أستطيع سماعك، لكنه هادئ قليلاً. هل يمكن أن تكون أعلى أو أقرب إلى الهاتف؟",
+   "answer_start": 36.6,
+   "answer_lang": "sv",
+   "answer_text": "Jag hör dig, men ljudet är lite lågt. Kan du tala högre eller komma närmare telefonen?",
+   "end": 44.74
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 46.24,
+   "orig_lang": "sv",
+   "orig_text": "Nu sätter jag på högtalaren. Är det bättre så här, eller ekar det i rummet?",
+   "answer_start": 59.36,
+   "answer_lang": "ar",
+   "answer_text": "سأقوم بتشغيل مكبرات الصوت الآن. هل هذا أفضل؟ هل هناك صدى في الغرفة؟",
+   "end": 67.73
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 69.23,
+   "orig_lang": "ar",
+   "orig_text": "اسمعها بوضوح الآن. جلست في غرفة هادئة والباب مغلق.",
+   "answer_start": 80.63,
+   "answer_lang": "sv",
+   "answer_text": "Nu hörs det bra. Jag sitter i ett tyst rum och har stängt dörren.",
+   "end": 86.9
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 88.4,
+   "orig_lang": "sv",
+   "orig_text": "Bra. Eftersom vi inte ser varandra måste vi säga våra namn varje gång vi börjar prata.",
+   "answer_start": 102.12,
+   "answer_lang": "ar",
+   "answer_text": "جيد جدًا. نظرًا لأننا لم نتمكن من رؤية بعضنا البعض، كان علينا أن نقول أسمائنا في كل مرة نبدأ فيها الحديث.",
+   "end": 112.97
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 114.47,
+   "orig_lang": "ar",
+   "orig_text": "إذا انقطعت المكالمة، من يتصل؟ بطاقتي المدفوعة مسبقًا على وشك النفاد.",
+   "answer_start": 128.21,
+   "answer_lang": "sv",
+   "answer_text": "Om samtalet bryts, vem ringer upp igen? Jag har bara ett kontantkort med lite saldo.",
+   "end": 136.08
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 137.58,
+   "orig_lang": "sv",
+   "orig_text": "Jag ringer upp dig igen på samma nummer. Du behöver inte ringa själv och det kostar dig ingenting.",
+   "answer_start": 152.16,
+   "answer_lang": "ar",
+   "answer_text": "سأتصل بك مرة أخرى من نفس الرقم. ليس عليك أن تفعل ذلك بنفسك ولا يكلفك ذلك شيئًا.",
+   "end": 161.25
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 162.75,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنك من فضلك تهجئة اسم الشخص المسؤول ببطء؟ أريد أن أكتبها بشكل صحيح.",
+   "answer_start": 176.73,
+   "answer_lang": "sv",
+   "answer_text": "Kan du stava namnet på handläggaren långsamt? Jag vill skriva ner det rätt.",
+   "end": 183.91
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 185.41,
+   "orig_lang": "sv",
+   "orig_text": "Visst. Och om du behöver läsa upp ett nummer, säg en siffra i taget och pausa mellan grupperna.",
+   "answer_start": 199.98,
+   "answer_lang": "ar",
+   "answer_text": "بالتأكيد. إذا كنت بحاجة إلى قراءة رقم، قله واحدًا تلو الآخر، وتوقف مؤقتًا بين المجموعات.",
+   "end": 210.08
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 211.58,
+   "orig_lang": "ar",
+   "orig_text": "سيكون هناك ضجيج عندما يتحدث شخص ما في نفس الوقت. هل يجب أن ننتظر حتى ينتهي المترجم من حديثه؟",
+   "answer_start": 227.29,
+   "answer_lang": "sv",
+   "answer_text": "Det brusar ibland när någon pratar samtidigt. Ska vi vänta tills tolken är klar?",
+   "end": 235.03
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 236.53,
+   "orig_lang": "sv",
+   "orig_text": "Ja, prata en i taget och vänta på tolkningen. Annars försvinner ord i telefonlinjen.",
+   "answer_start": 252.2,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يرجى التناوب في التحدث وانتظار الترجمة. وإلا سيتم فقدان الكلمات على خط الهاتف.",
+   "end": 261.11
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 262.61,
+   "orig_lang": "ar",
+   "orig_text": "مفهوم. أنا جاهز، أمامي ورقة وقلم.",
+   "answer_start": 272.8,
+   "answer_lang": "sv",
+   "answer_text": "Förstått. Jag är redo, och jag har papper och penna framför mig.",
+   "end": 278.85
+  }
+ ],
+ "duration": 280.91
+}

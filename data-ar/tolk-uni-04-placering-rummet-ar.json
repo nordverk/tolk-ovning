@@ -1,0 +1,223 @@
+{
+ "title": "通用04 座位与现场安排 (Placering i rummet)",
+ "lang": "ar",
+ "stem": "tolk-uni-04-placering-rummet",
+ "domain": "universal",
+ "group": "universal",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Sätt dig gärna här mittemot mig. Tolken sitter bredvid dig, lite snett bakom, så att vi kan ha ögonkontakt.",
+   "ar": "من فضلك اجلس أمامي. يجلس المترجم بجانبك وخلفك قليلاً حتى نتمكن من الحفاظ على التواصل البصري."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ska jag titta på tolken eller på dig när jag svarar på frågorna?",
+   "ar": "عند الإجابة على سؤال هل يجب أن أنظر إلى المترجم أم إليك؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Titta på mig, eftersom det är jag som ställer frågorna och fattar besluten i ärendet.",
+   "ar": "أرجوكم أن تنظروا إلي، لأني أنا من يطرح الأسئلة وأنا من يتخذ القرار."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min fru följde med som stöd. Får hon sitta kvar i rummet under samtalet?",
+   "ar": "رافقتني زوجتي لتقديم الدعم. هل يمكنها البقاء في الغرفة أثناء المحادثة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, om du vill det. Men hon ska inte tolka, och frågorna riktas till dig personligen.",
+   "ar": "نعم، إذا كنت ترغب في ذلك. لكنها لا تستطيع العمل كمترجمة فورية والسؤال موجه إليك شخصيًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Varför får inte min son tolka? Han talar både svenska och kinesiska flytande.",
+   "ar": "لماذا لا يستطيع ابني الترجمة؟ يجيد اللغتين السويدية والصينية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Barn och anhöriga ska inte tolka. Det kan bli fel, och vissa ämnen är för känsliga för familjen.",
+   "ar": "لا يجوز للأطفال والأقارب العمل كمترجمين فوريين. يمكن أن تسوء الأمور، وبعض المواضيع حساسة للغاية بالنسبة للعائلات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har svårt att höra på vänster öra. Kan tolken sitta på min högra sida i stället?",
+   "ar": "أعاني من ضعف السمع في أذني اليسرى. هل يمكن للمترجم أن يجلس على يميني بدلاً مني؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Självklart, vi flyttar stolen. Säg till om ljudet eller ljuset i rummet stör dig.",
+   "ar": "بالطبع، قمنا بنقل الكراسي. إذا كان هناك أي صوت أو ضوء يزعجك في الغرفة، فيرجى إبلاغي بذلك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Dörren står på glänt. Kan vi stänga den så att ingen utanför hör vad vi säger?",
+   "ar": "كان الباب مفتوحا صدع. هل يمكننا إغلاقه حتى لا يسمعنا أحد بالخارج؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, vi stänger dörren. Om du behöver en paus för vatten eller toalett, säg bara till.",
+   "ar": "حسنًا، دعنا نغلق الباب. إذا كنت بحاجة إلى أخذ قسط من الراحة لشرب الماء أو استخدام الحمام، فقط قل ذلك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, nu sitter jag bra. Vi kan börja när du är redo.",
+   "ar": "شكرا لك، أنا جالس بشكل مريح للغاية الآن. يمكننا البدء عندما تكون مستعدًا."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Sätt dig gärna här mittemot mig. Tolken sitter bredvid dig, lite snett bakom, så att vi kan ha ögonkontakt.",
+   "answer_start": 16.33,
+   "answer_lang": "ar",
+   "answer_text": "من فضلك اجلس أمامي. يجلس المترجم بجانبك وخلفك قليلاً حتى نتمكن من الحفاظ على التواصل البصري.",
+   "end": 26.37
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 27.87,
+   "orig_lang": "ar",
+   "orig_text": "عند الإجابة على سؤال هل يجب أن أنظر إلى المترجم أم إليك؟",
+   "answer_start": 37.4,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag titta på tolken eller på dig när jag svarar på frågorna?",
+   "end": 42.22
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 43.72,
+   "orig_lang": "sv",
+   "orig_text": "Titta på mig, eftersom det är jag som ställer frågorna och fattar besluten i ärendet.",
+   "answer_start": 55.87,
+   "answer_lang": "ar",
+   "answer_text": "أرجوكم أن تنظروا إلي، لأني أنا من يطرح الأسئلة وأنا من يتخذ القرار.",
+   "end": 62.81
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 64.31,
+   "orig_lang": "ar",
+   "orig_text": "رافقتني زوجتي لتقديم الدعم. هل يمكنها البقاء في الغرفة أثناء المحادثة؟",
+   "answer_start": 77.3,
+   "answer_lang": "sv",
+   "answer_text": "Min fru följde med som stöd. Får hon sitta kvar i rummet under samtalet?",
+   "end": 84.66
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 86.16,
+   "orig_lang": "sv",
+   "orig_text": "Ja, om du vill det. Men hon ska inte tolka, och frågorna riktas till dig personligen.",
+   "answer_start": 100.82,
+   "answer_lang": "ar",
+   "answer_text": "نعم، إذا كنت ترغب في ذلك. لكنها لا تستطيع العمل كمترجمة فورية والسؤال موجه إليك شخصيًا.",
+   "end": 111.28
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 112.78,
+   "orig_lang": "ar",
+   "orig_text": "لماذا لا يستطيع ابني الترجمة؟ يجيد اللغتين السويدية والصينية.",
+   "answer_start": 124.65,
+   "answer_lang": "sv",
+   "answer_text": "Varför får inte min son tolka? Han talar både svenska och kinesiska flytande.",
+   "end": 132.21
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 133.71,
+   "orig_lang": "sv",
+   "orig_text": "Barn och anhöriga ska inte tolka. Det kan bli fel, och vissa ämnen är för känsliga för familjen.",
+   "answer_start": 149.5,
+   "answer_lang": "ar",
+   "answer_text": "لا يجوز للأطفال والأقارب العمل كمترجمين فوريين. يمكن أن تسوء الأمور، وبعض المواضيع حساسة للغاية بالنسبة للعائلات.",
+   "end": 161.67
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 163.17,
+   "orig_lang": "ar",
+   "orig_text": "أعاني من ضعف السمع في أذني اليسرى. هل يمكن للمترجم أن يجلس على يميني بدلاً مني؟",
+   "answer_start": 176.63,
+   "answer_lang": "sv",
+   "answer_text": "Jag har svårt att höra på vänster öra. Kan tolken sitta på min högra sida i stället?",
+   "end": 184.36
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 185.86,
+   "orig_lang": "sv",
+   "orig_text": "Självklart, vi flyttar stolen. Säg till om ljudet eller ljuset i rummet stör dig.",
+   "answer_start": 200.43,
+   "answer_lang": "ar",
+   "answer_text": "بالطبع، قمنا بنقل الكراسي. إذا كان هناك أي صوت أو ضوء يزعجك في الغرفة، فيرجى إبلاغي بذلك.",
+   "end": 210.29
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 211.79,
+   "orig_lang": "ar",
+   "orig_text": "كان الباب مفتوحا صدع. هل يمكننا إغلاقه حتى لا يسمعنا أحد بالخارج؟",
+   "answer_start": 224.64,
+   "answer_lang": "sv",
+   "answer_text": "Dörren står på glänt. Kan vi stänga den så att ingen utanför hör vad vi säger?",
+   "end": 231.96
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 233.46,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vi stänger dörren. Om du behöver en paus för vatten eller toalett, säg bara till.",
+   "answer_start": 248.08,
+   "answer_lang": "ar",
+   "answer_text": "حسنًا، دعنا نغلق الباب. إذا كنت بحاجة إلى أخذ قسط من الراحة لشرب الماء أو استخدام الحمام، فقط قل ذلك.",
+   "end": 258.81
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 260.31,
+   "orig_lang": "ar",
+   "orig_text": "شكرا لك، أنا جالس بشكل مريح للغاية الآن. يمكننا البدء عندما تكون مستعدًا.",
+   "answer_start": 274.52,
+   "answer_lang": "sv",
+   "answer_text": "Tack, nu sitter jag bra. Vi kan börja när du är redo.",
+   "end": 280.4
+  }
+ ],
+ "duration": 282.46
+}

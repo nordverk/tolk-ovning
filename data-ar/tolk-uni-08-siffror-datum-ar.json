@@ -1,0 +1,223 @@
+{
+ "title": "通用08 数字日期与金额 (Siffror, datum och belopp)",
+ "lang": "ar",
+ "stem": "tolk-uni-08-siffror-datum",
+ "domain": "universal",
+ "group": "universal",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Nu går vi igenom viktiga siffror. Säg gärna ditt personnummer långsamt, en siffra i taget.",
+   "ar": "الآن نتحقق من الأرقام المهمة. من فضلك قل رقمك الشخصي ببطء، واحدًا تلو الآخر."
+  },
+  {
+   "speaker": "client",
+   "sv": "Åttiofem, noll tre, fjorton, sedan fyra siffror: fem, sex, sju, åtta.",
+   "ar": "ثمانية خمسة، صفر ثلاثة، واحد أربعة، ثم أربعة أرقام: خمسة، ستة، سبعة، ثمانية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tack. Nästa möte är tisdagen den fjärde mars klockan halv tio på förmiddagen.",
+   "ar": "شكرًا. اللقاء القادم يوم الثلاثاء أربعة مارس الساعة تسعة وثلاثون صباحا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Halv tio betyder alltså nio trettio, inte tio trettio? Det är lätt att blanda ihop.",
+   "ar": "التاسعة والنصف هي التاسعة والنصف، وليس العاشرة والنصف؟ من السهل أن تشعر بالارتباك."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Precis, halv tio är nio trettio. Jag skriver också tiden med siffror på kallelsen.",
+   "ar": "نعم، التاسعة والنصف هي التاسعة والنصف. أنا أيضا أضع الوقت بالأرقام على الإشعار."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur mycket ska jag betala tillbaka varje månad, och när ska första betalningen vara inne?",
+   "ar": "كم يجب علي سداده كل شهر؟ متى ستصل الدفعة الأولى؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Beloppet är ettusen tvåhundra femtio kronor i månaden, med förfallodag den tjugosjunde.",
+   "ar": "وكان المبلغ ألف ومائتين وخمسين كرونة شهريا، وكان موعد الاستحقاق هو السابع والعشرون."
+  },
+  {
+   "speaker": "client",
+   "sv": "Var det ettusen tvåhundra femtio, eller ettusen femhundra tjugo? Siffrorna låter lika.",
+   "ar": "ألف ومائتان وخمسون أم ألف وخمسمائة وعشرون؟ الأرقام تبدو هكذا إلى حد كبير."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ettusen tvåhundra femtio kronor. Tolken upprepar alltid belopp, och du får gärna kontrollera efteråt.",
+   "ar": "ألف ومئتان وخمسون كرونة. يقوم المترجم دائمًا بتكرار المبلغ ويمكنك التحقق منه بعد ذلك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mitt telefonnummer är noll sju tre, ett två tre, fyra fem sex sju.",
+   "ar": "رقم هاتفي هو صفر، سبعة، ثلاثة، واحد، اثنان، ثلاثة، أربعة، خمسة، ستة، سبعة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag läser tillbaka numret för att kontrollera. Säg till direkt om någon siffra är fel.",
+   "ar": "قرأت الرقم مرة أخرى للتحقق. إذا كان هناك أي أخطاء رقمية، واسمحوا لي أن أعرف على الفور."
+  },
+  {
+   "speaker": "client",
+   "sv": "Allt stämmer. Jag har skrivit ner datumet, tiden och beloppet i min kalender.",
+   "ar": "كل شيء صحيح. لقد قمت بوضع التاريخ والوقت والمبلغ في التقويم الخاص بي."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Nu går vi igenom viktiga siffror. Säg gärna ditt personnummer långsamt, en siffra i taget.",
+   "answer_start": 15.54,
+   "answer_lang": "ar",
+   "answer_text": "الآن نتحقق من الأرقام المهمة. من فضلك قل رقمك الشخصي ببطء، واحدًا تلو الآخر.",
+   "end": 24.51
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 26.01,
+   "orig_lang": "ar",
+   "orig_text": "ثمانية خمسة، صفر ثلاثة، واحد أربعة، ثم أربعة أرقام: خمسة، ستة، سبعة، ثمانية.",
+   "answer_start": 42.51,
+   "answer_lang": "sv",
+   "answer_text": "Åttiofem, noll tre, fjorton, sedan fyra siffror: fem, sex, sju, åtta.",
+   "end": 51.69
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 53.19,
+   "orig_lang": "sv",
+   "orig_text": "Tack. Nästa möte är tisdagen den fjärde mars klockan halv tio på förmiddagen.",
+   "answer_start": 67.34,
+   "answer_lang": "ar",
+   "answer_text": "شكرًا. اللقاء القادم يوم الثلاثاء أربعة مارس الساعة تسعة وثلاثون صباحا.",
+   "end": 75.36
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 76.86,
+   "orig_lang": "ar",
+   "orig_text": "التاسعة والنصف هي التاسعة والنصف، وليس العاشرة والنصف؟ من السهل أن تشعر بالارتباك.",
+   "answer_start": 91.87,
+   "answer_lang": "sv",
+   "answer_text": "Halv tio betyder alltså nio trettio, inte tio trettio? Det är lätt att blanda ihop.",
+   "end": 100.2
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 101.7,
+   "orig_lang": "sv",
+   "orig_text": "Precis, halv tio är nio trettio. Jag skriver också tiden med siffror på kallelsen.",
+   "answer_start": 117.11,
+   "answer_lang": "ar",
+   "answer_text": "نعم، التاسعة والنصف هي التاسعة والنصف. أنا أيضا أضع الوقت بالأرقام على الإشعار.",
+   "end": 125.97
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 127.47,
+   "orig_lang": "ar",
+   "orig_text": "كم يجب علي سداده كل شهر؟ متى ستصل الدفعة الأولى؟",
+   "answer_start": 138.36,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket ska jag betala tillbaka varje månad, och när ska första betalningen vara inne?",
+   "end": 144.51
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 146.01,
+   "orig_lang": "sv",
+   "orig_text": "Beloppet är ettusen tvåhundra femtio kronor i månaden, med förfallodag den tjugosjunde.",
+   "answer_start": 158.94,
+   "answer_lang": "ar",
+   "answer_text": "وكان المبلغ ألف ومائتين وخمسين كرونة شهريا، وكان موعد الاستحقاق هو السابع والعشرون.",
+   "end": 167.6
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 169.1,
+   "orig_lang": "ar",
+   "orig_text": "ألف ومائتان وخمسون أم ألف وخمسمائة وعشرون؟ الأرقام تبدو هكذا إلى حد كبير.",
+   "answer_start": 183.03,
+   "answer_lang": "sv",
+   "answer_text": "Var det ettusen tvåhundra femtio, eller ettusen femhundra tjugo? Siffrorna låter lika.",
+   "end": 191.94
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 193.44,
+   "orig_lang": "sv",
+   "orig_text": "Ettusen tvåhundra femtio kronor. Tolken upprepar alltid belopp, och du får gärna kontrollera efteråt.",
+   "answer_start": 210.06,
+   "answer_lang": "ar",
+   "answer_text": "ألف ومئتان وخمسون كرونة. يقوم المترجم دائمًا بتكرار المبلغ ويمكنك التحقق منه بعد ذلك.",
+   "end": 219.73
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 221.23,
+   "orig_lang": "ar",
+   "orig_text": "رقم هاتفي هو صفر، سبعة، ثلاثة، واحد، اثنان، ثلاثة، أربعة، خمسة، ستة، سبعة.",
+   "answer_start": 238.72,
+   "answer_lang": "sv",
+   "answer_text": "Mitt telefonnummer är noll sju tre, ett två tre, fyra fem sex sju.",
+   "end": 246.31
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 247.81,
+   "orig_lang": "sv",
+   "orig_text": "Jag läser tillbaka numret för att kontrollera. Säg till direkt om någon siffra är fel.",
+   "answer_start": 262.42,
+   "answer_lang": "ar",
+   "answer_text": "قرأت الرقم مرة أخرى للتحقق. إذا كان هناك أي أخطاء رقمية، واسمحوا لي أن أعرف على الفور.",
+   "end": 271.64
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 273.14,
+   "orig_lang": "ar",
+   "orig_text": "كل شيء صحيح. لقد قمت بوضع التاريخ والوقت والمبلغ في التقويم الخاص بي.",
+   "answer_start": 286.13,
+   "answer_lang": "sv",
+   "answer_text": "Allt stämmer. Jag har skrivit ner datumet, tiden och beloppet i min kalender.",
+   "end": 293.68
+  }
+ ],
+ "duration": 295.72
+}

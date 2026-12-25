@@ -1,0 +1,291 @@
+{
+ "title": "疾病津贴 sjukpenning (Sjukpenning)",
+ "lang": "ar",
+ "stem": "tolk-soc-arbete-06-sjukpenning",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du ansöker om sjukpenning efter 14 dagars sjuklön från arbetsgivaren. Läkarintyget är inskickat.",
+   "ar": "بعد أن يدفع لك صاحب العمل الأجر المرضي لمدة أربعة عشر يومًا، يمكنك التقدم بطلب للحصول على إعانات المرض. مذكرة الطبيب المقدمة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har utmattningssyndrom och är sjukskriven 100 procent i fyra veckor till.",
+   "ar": "أعاني من متلازمة الإرهاق وأنا في إجازة مرضية من الدوام الكامل لمدة أربعة أسابيع أخرى."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Försäkringskassan bedömer arbetsförmågan mot ditt vanliga arbete de första 90 dagarna, sedan mot hela arbetsmarknaden.",
+   "ar": "تقوم إدارة الضمان الاجتماعي بتقييم القدرة على العمل بناءً على عملك المنتظم خلال أول تسعون يومًا، ثم بناءً على سوق العمل بأكمله."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad betyder rehabiliteringskedjan? Jag är rädd att förlora ersättningen efter 180 dagar.",
+   "ar": "ماذا تعني سلسلة الاسترداد؟ أخشى أن أفقد راتبي بعد مائة وثمانين يومًا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vid dag 180 prövas arbetsförmågan mot normalt förekommande arbete, med undantag om återgång är sannolik.",
+   "ar": "في اليوم الـ مائة وثمانون، سيتم تقييم القدرة على العمل على أساس العمل العادي، مع وجود استثناءات إذا أمكن العودة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Läkaren föreslår upptrappning: 25 procent arbete efter en månad med anpassade uppgifter.",
+   "ar": "يوصي الطبيب بالزيادة التدريجية: بعد شهر واحد سيتم إنجاز خمسة وعشرون بالمائة من العمل، وسيتم تعديل المهام."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Partiell sjukskrivning är ofta bra för återgång. Arbetsgivaren ska göra rehabiliteringsplan och anpassningar.",
+   "ar": "غالبًا ما تسهل الإجازة المرضية الجزئية العودة. يجب على أصحاب العمل تطوير خطط إعادة التأهيل والتعديلات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur mycket sjukpenning får jag? Lönen är 32 000 kronor i månaden.",
+   "ar": "ما مقدار الإعانة المرضية التي أحصل عليها؟ الراتب اثنان وثلاثون ألف كرونة شهريا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Sjukpenningen är knappt 80 procent av sjukpenninggrundande inkomst upp till taket, med karensavdrag första dagen.",
+   "ar": "تبلغ مخصصات المرض حوالي ثمانون بالمائة من الدخل الأساسي لبدلات المرض حتى الحد الأعلى، مع انتظار إجراء الخصومات في اليوم الأول."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har också kollektivavtal med extra ersättning. Ska jag anmäla det?",
+   "ar": "لدي أيضًا تعويض إضافي بموجب اتفاقية جماعية. هل تريد أن تعلن ذلك؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Avtalsförsäkring via AFA kan ge kompletterande ersättning. Anmäl dit separat med läkarintyg.",
+   "ar": "التعويض التكميلي متاح من خلال التأمين المتفق عليه من قبل AFA. أعلن بشكل منفصل مع شهادة الطبيب."
+  },
+  {
+   "speaker": "client",
+   "sv": "Måste jag delta i möte med Försäkringskassan och arbetsgivaren? Jag orkar knappt prata.",
+   "ar": "هل يجب علي حضور اجتماع مع الضمان الاجتماعي وصاحب العمل؟ بالكاد كان لدي الطاقة للتحدث."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Avstämningsmöte planeras när det behövs för rehabiliteringen. Du kan ha stödperson och tolk med.",
+   "ar": "خطط لاجتماعات التنسيق عند الحاجة إلى التعافي. يمكنك إحضار موظفي الدعم والمترجمين."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill bli frisk och arbeta igen, men i lagom takt utan att krascha.",
+   "ar": "أريد التعافي والعودة إلى العمل، ولكن بوتيرة معتدلة دون الانهيار."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Beslut om sjukpenning kommer inom 30 dagar. Anmäl ändringar i arbetsförmåga direkt.",
+   "ar": "ويتم اتخاذ القرار بشأن استحقاقات المرض في غضون ثلاثين يومًا. الإبلاغ عن التغييرات في القدرة على العمل على الفور."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Skicka information om rehabilitering på kinesiska om det går.",
+   "ar": "شكرًا. إذا أمكن، قم بإرسال معلومات الاسترداد باللغة الصينية."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du ansöker om sjukpenning efter 14 dagars sjuklön från arbetsgivaren. Läkarintyget är inskickat.",
+   "answer_start": 16.94,
+   "answer_lang": "ar",
+   "answer_text": "بعد أن يدفع لك صاحب العمل الأجر المرضي لمدة أربعة عشر يومًا، يمكنك التقدم بطلب للحصول على إعانات المرض. مذكرة الطبيب المقدمة.",
+   "end": 29.71
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 31.21,
+   "orig_lang": "ar",
+   "orig_text": "أعاني من متلازمة الإرهاق وأنا في إجازة مرضية من الدوام الكامل لمدة أربعة أسابيع أخرى.",
+   "answer_start": 44.2,
+   "answer_lang": "sv",
+   "answer_text": "Jag har utmattningssyndrom och är sjukskriven 100 procent i fyra veckor till.",
+   "end": 50.53
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 52.03,
+   "orig_lang": "sv",
+   "orig_text": "Försäkringskassan bedömer arbetsförmågan mot ditt vanliga arbete de första 90 dagarna, sedan mot hela arbetsmarknaden.",
+   "answer_start": 68.27,
+   "answer_lang": "ar",
+   "answer_text": "تقوم إدارة الضمان الاجتماعي بتقييم القدرة على العمل بناءً على عملك المنتظم خلال أول تسعون يومًا، ثم بناءً على سوق العمل بأكمله.",
+   "end": 79.48
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 80.98,
+   "orig_lang": "ar",
+   "orig_text": "ماذا تعني سلسلة الاسترداد؟ أخشى أن أفقد راتبي بعد مائة وثمانين يومًا.",
+   "answer_start": 93.46,
+   "answer_lang": "sv",
+   "answer_text": "Vad betyder rehabiliteringskedjan? Jag är rädd att förlora ersättningen efter 180 dagar.",
+   "end": 101.99
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 103.49,
+   "orig_lang": "sv",
+   "orig_text": "Vid dag 180 prövas arbetsförmågan mot normalt förekommande arbete, med undantag om återgång är sannolik.",
+   "answer_start": 119.82,
+   "answer_lang": "ar",
+   "answer_text": "في اليوم الـ مائة وثمانون، سيتم تقييم القدرة على العمل على أساس العمل العادي، مع وجود استثناءات إذا أمكن العودة.",
+   "end": 130.12
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 131.62,
+   "orig_lang": "ar",
+   "orig_text": "يوصي الطبيب بالزيادة التدريجية: بعد شهر واحد سيتم إنجاز خمسة وعشرون بالمائة من العمل، وسيتم تعديل المهام.",
+   "answer_start": 147.98,
+   "answer_lang": "sv",
+   "answer_text": "Läkaren föreslår upptrappning: 25 procent arbete efter en månad med anpassade uppgifter.",
+   "end": 155.69
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 157.19,
+   "orig_lang": "sv",
+   "orig_text": "Partiell sjukskrivning är ofta bra för återgång. Arbetsgivaren ska göra rehabiliteringsplan och anpassningar.",
+   "answer_start": 173.95,
+   "answer_lang": "ar",
+   "answer_text": "غالبًا ما تسهل الإجازة المرضية الجزئية العودة. يجب على أصحاب العمل تطوير خطط إعادة التأهيل والتعديلات.",
+   "end": 184.1
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 185.6,
+   "orig_lang": "ar",
+   "orig_text": "ما مقدار الإعانة المرضية التي أحصل عليها؟ الراتب اثنان وثلاثون ألف كرونة شهريا.",
+   "answer_start": 199.9,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket sjukpenning får jag? Lönen är 32 000 kronor i månaden.",
+   "end": 207.31
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 208.81,
+   "orig_lang": "sv",
+   "orig_text": "Sjukpenningen är knappt 80 procent av sjukpenninggrundande inkomst upp till taket, med karensavdrag första dagen.",
+   "answer_start": 224.12,
+   "answer_lang": "ar",
+   "answer_text": "تبلغ مخصصات المرض حوالي ثمانون بالمائة من الدخل الأساسي لبدلات المرض حتى الحد الأعلى، مع انتظار إجراء الخصومات في اليوم الأول.",
+   "end": 235.04
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 236.54,
+   "orig_lang": "ar",
+   "orig_text": "لدي أيضًا تعويض إضافي بموجب اتفاقية جماعية. هل تريد أن تعلن ذلك؟",
+   "answer_start": 249.44,
+   "answer_lang": "sv",
+   "answer_text": "Jag har också kollektivavtal med extra ersättning. Ska jag anmäla det?",
+   "end": 256.38
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 257.88,
+   "orig_lang": "sv",
+   "orig_text": "Avtalsförsäkring via AFA kan ge kompletterande ersättning. Anmäl dit separat med läkarintyg.",
+   "answer_start": 274.55,
+   "answer_lang": "ar",
+   "answer_text": "التعويض التكميلي متاح من خلال التأمين المتفق عليه من قبل AFA. أعلن بشكل منفصل مع شهادة الطبيب.",
+   "end": 284.54
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 286.04,
+   "orig_lang": "ar",
+   "orig_text": "هل يجب علي حضور اجتماع مع الضمان الاجتماعي وصاحب العمل؟ بالكاد كان لدي الطاقة للتحدث.",
+   "answer_start": 301.33,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag delta i möte med Försäkringskassan och arbetsgivaren? Jag orkar knappt prata.",
+   "end": 309.73
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 311.23,
+   "orig_lang": "sv",
+   "orig_text": "Avstämningsmöte planeras när det behövs för rehabiliteringen. Du kan ha stödperson och tolk med.",
+   "answer_start": 326.88,
+   "answer_lang": "ar",
+   "answer_text": "خطط لاجتماعات التنسيق عند الحاجة إلى التعافي. يمكنك إحضار موظفي الدعم والمترجمين.",
+   "end": 335.31
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 336.81,
+   "orig_lang": "ar",
+   "orig_text": "أريد التعافي والعودة إلى العمل، ولكن بوتيرة معتدلة دون الانهيار.",
+   "answer_start": 347.42,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill bli frisk och arbeta igen, men i lagom takt utan att krascha.",
+   "end": 353.18
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 354.68,
+   "orig_lang": "sv",
+   "orig_text": "Beslut om sjukpenning kommer inom 30 dagar. Anmäl ändringar i arbetsförmåga direkt.",
+   "answer_start": 370.1,
+   "answer_lang": "ar",
+   "answer_text": "ويتم اتخاذ القرار بشأن استحقاقات المرض في غضون ثلاثين يومًا. الإبلاغ عن التغييرات في القدرة على العمل على الفور.",
+   "end": 380.56
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 382.06,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. إذا أمكن، قم بإرسال معلومات الاسترداد باللغة الصينية.",
+   "answer_start": 394.59,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Skicka information om rehabilitering på kinesiska om det går.",
+   "end": 401.32
+  }
+ ],
+ "duration": 403.54
+}

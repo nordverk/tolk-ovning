@@ -1,0 +1,223 @@
+{
+ "title": "通用09 结尾与下一步 (Avslutning och nästa steg)",
+ "lang": "ar",
+ "stem": "tolk-uni-09-avslutning",
+ "domain": "universal",
+ "group": "universal",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Nu börjar vi runda av. Jag sammanfattar vad vi har kommit överens om i dag.",
+   "ar": "الآن نبدأ في الانتهاء. اسمحوا لي أن ألخص ما اتفقنا عليه اليوم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ja tack, en sammanfattning hjälper mig att komma ihåg allt när jag kommer hem.",
+   "ar": "حسنًا، شكرًا، الملخص يساعدني على تذكر كل شيء عندما أعود إلى المنزل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du ska skicka in intyget senast den femtonde, och jag fattar beslut inom två veckor efter det.",
+   "ar": "لديك حتى اليوم الخامس عشر لتقديم الشهادة وسأتخذ القرار في غضون أسبوعين."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag inte hinner få intyget i tid, vem ska jag kontakta och hur?",
+   "ar": "إذا تأخرت في الحصول على الشهادة في الوقت المحدد، بمن يجب أن أتصل وكيف يمكنني الاتصال بكم؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ring växeln och be att få prata med mig, eller skicka ett meddelande via vår e-tjänst.",
+   "ar": "يرجى الاتصال بلوحة التبديل وطلب التحدث معي أو إرسال رسالة عبر خدمتنا الإلكترونية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kommer nästa möte också att ha tolk? Jag vill gärna ha samma tolk om det går.",
+   "ar": "هل سيكون هناك مترجم في الاجتماع القادم أيضًا؟ إذا كان ذلك ممكنا، أفضل أن يكون نفس المترجم."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi bokar tolk till nästa möte också. Jag kan inte lova samma tolk, men jag skriver önskemålet i journalen.",
+   "ar": "وسوف نحجز أيضًا مترجمًا فوريًا للاجتماع التالي. لا أستطيع أن أضمن أنه نفس الشخص، لكني سأسجل هذه الرغبة في السجل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Har jag förstått rätt att jag inte behöver göra något mer förrän beslutet kommer?",
+   "ar": "هل أفهم بشكل صحيح أنني لست بحاجة إلى القيام بأي شيء آخر حتى يتم اتخاذ القرار؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det stämmer, förutom intyget. Har du några sista frågor innan vi avslutar?",
+   "ar": "نعم، باستثناء تلك الشهادة. هل لديك أي أسئلة أخيرة قبل أن نختتم؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Nej, allt känns tydligt nu. Tack för ett lugnt och respektfullt samtal.",
+   "ar": "لا أكثر، كل شيء واضح الآن. شكرا لك على هذا الحوار الهادئ والمحترم."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tack själv för att du kom. Du får en skriftlig sammanfattning hemskickad inom några dagar.",
+   "ar": "شكرا لحضوركم أيضا. سوف تتلقى ملخصًا مكتوبًا يتم إرساله إلى منزلك في غضون أيام قليلة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hej då, och tack till tolken också. Vi ses vid nästa möte.",
+   "ar": "وداعا وشكرا لك أيها المترجم. نراكم في الاجتماع القادم."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Nu börjar vi runda av. Jag sammanfattar vad vi har kommit överens om i dag.",
+   "answer_start": 13.1,
+   "answer_lang": "ar",
+   "answer_text": "الآن نبدأ في الانتهاء. اسمحوا لي أن ألخص ما اتفقنا عليه اليوم.",
+   "end": 19.82
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 21.32,
+   "orig_lang": "ar",
+   "orig_text": "حسنًا، شكرًا، الملخص يساعدني على تذكر كل شيء عندما أعود إلى المنزل.",
+   "answer_start": 33.24,
+   "answer_lang": "sv",
+   "answer_text": "Ja tack, en sammanfattning hjälper mig att komma ihåg allt när jag kommer hem.",
+   "end": 38.69
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 40.19,
+   "orig_lang": "sv",
+   "orig_text": "Du ska skicka in intyget senast den femtonde, och jag fattar beslut inom två veckor efter det.",
+   "answer_start": 53.08,
+   "answer_lang": "ar",
+   "answer_text": "لديك حتى اليوم الخامس عشر لتقديم الشهادة وسأتخذ القرار في غضون أسبوعين.",
+   "end": 60.08
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 61.58,
+   "orig_lang": "ar",
+   "orig_text": "إذا تأخرت في الحصول على الشهادة في الوقت المحدد، بمن يجب أن أتصل وكيف يمكنني الاتصال بكم؟",
+   "answer_start": 75.42,
+   "answer_lang": "sv",
+   "answer_text": "Om jag inte hinner få intyget i tid, vem ska jag kontakta och hur?",
+   "end": 80.53
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 82.03,
+   "orig_lang": "sv",
+   "orig_text": "Ring växeln och be att få prata med mig, eller skicka ett meddelande via vår e-tjänst.",
+   "answer_start": 94.18,
+   "answer_lang": "ar",
+   "answer_text": "يرجى الاتصال بلوحة التبديل وطلب التحدث معي أو إرسال رسالة عبر خدمتنا الإلكترونية.",
+   "end": 101.9
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 103.4,
+   "orig_lang": "ar",
+   "orig_text": "هل سيكون هناك مترجم في الاجتماع القادم أيضًا؟ إذا كان ذلك ممكنا، أفضل أن يكون نفس المترجم.",
+   "answer_start": 118.83,
+   "answer_lang": "sv",
+   "answer_text": "Kommer nästa möte också att ha tolk? Jag vill gärna ha samma tolk om det går.",
+   "end": 125.77
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 127.27,
+   "orig_lang": "sv",
+   "orig_text": "Vi bokar tolk till nästa möte också. Jag kan inte lova samma tolk, men jag skriver önskemålet i journalen.",
+   "answer_start": 144.6,
+   "answer_lang": "ar",
+   "answer_text": "وسوف نحجز أيضًا مترجمًا فوريًا للاجتماع التالي. لا أستطيع أن أضمن أنه نفس الشخص، لكني سأسجل هذه الرغبة في السجل.",
+   "end": 156.0
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 157.5,
+   "orig_lang": "ar",
+   "orig_text": "هل أفهم بشكل صحيح أنني لست بحاجة إلى القيام بأي شيء آخر حتى يتم اتخاذ القرار؟",
+   "answer_start": 170.17,
+   "answer_lang": "sv",
+   "answer_text": "Har jag förstått rätt att jag inte behöver göra något mer förrän beslutet kommer?",
+   "end": 175.53
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 177.03,
+   "orig_lang": "sv",
+   "orig_text": "Det stämmer, förutom intyget. Har du några sista frågor innan vi avslutar?",
+   "answer_start": 191.64,
+   "answer_lang": "ar",
+   "answer_text": "نعم، باستثناء تلك الشهادة. هل لديك أي أسئلة أخيرة قبل أن نختتم؟",
+   "end": 199.22
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 200.72,
+   "orig_lang": "ar",
+   "orig_text": "لا أكثر، كل شيء واضح الآن. شكرا لك على هذا الحوار الهادئ والمحترم.",
+   "answer_start": 213.95,
+   "answer_lang": "sv",
+   "answer_text": "Nej, allt känns tydligt nu. Tack för ett lugnt och respektfullt samtal.",
+   "end": 221.16
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 222.66,
+   "orig_lang": "sv",
+   "orig_text": "Tack själv för att du kom. Du får en skriftlig sammanfattning hemskickad inom några dagar.",
+   "answer_start": 237.31,
+   "answer_lang": "ar",
+   "answer_text": "شكرا لحضوركم أيضا. سوف تتلقى ملخصًا مكتوبًا يتم إرساله إلى منزلك في غضون أيام قليلة.",
+   "end": 246.72
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 248.22,
+   "orig_lang": "ar",
+   "orig_text": "وداعا وشكرا لك أيها المترجم. نراكم في الاجتماع القادم.",
+   "answer_start": 259.43,
+   "answer_lang": "sv",
+   "answer_text": "Hej då, och tack till tolken också. Vi ses vid nästa möte.",
+   "end": 265.83
+  }
+ ],
+ "duration": 267.88
+}

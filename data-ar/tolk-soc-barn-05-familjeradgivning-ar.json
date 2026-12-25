@@ -1,0 +1,291 @@
+{
+ "title": "家庭咨询 (Familjerådgivning)",
+ "lang": "ar",
+ "stem": "tolk-soc-barn-05-familjeradgivning",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkomna till familjerådgivningen. Samtalen är frivilliga och vi har förstärkt sekretess, inga journaler förs.",
+   "ar": "مرحبا بكم في الاستشارة الأسرية. المحادثة طوعية، وسوف نضمن السرية ولن نحتفظ بالسجلات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi bråkar om pengar, barnuppfostran och svärföräldrarna. Vi pratar knappt längre.",
+   "ar": "تشاجرنا من أجل المال، ورعاية الأطفال، وحماتي. بالكاد تحدثنا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Berätta var och en vad ni önskar förändra. Vi avbryter inte varandra och tolken översätter allt.",
+   "ar": "من فضلك قل لنا ما الذي تريد تغييره. نحن لا نقاطع بعضنا البعض والمترجم يترجم كل شيء."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han arbetar alltid och hjälper aldrig hemma. Jag känner mig ensam med barnen.",
+   "ar": "كان يعمل دائمًا ولم يساعد أبدًا في أعمال المنزل. شعرت بالوحدة مع أطفالي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hur ser arbetsfördelningen ut en vanlig vecka, och vad skulle kännas rättvist för båda?",
+   "ar": "ما هو تقسيم العمل في أسبوع نموذجي، وكيف يمكن أن يكون عادلاً لكلا الطرفين؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag tar övertid för att betala lånet. Hemma får jag bara kritik, aldrig uppskattning.",
+   "ar": "لقد عملت ساعات إضافية لسداد القرض. في المنزل، لم أتلقى سوى النقد، ولم أتلق التأكيد مطلقًا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ni beskriver samma mönster: kritik, försvar och tystnad. Vi övar på att uttrycka behov utan anklagelser.",
+   "ar": "أنت تصف نفس النمط: النقد، والدفاع، والصمت. نحن نمارس التعبير عن الاحتياجات دون اتهام."
+  },
+  {
+   "speaker": "client",
+   "sv": "I vår kultur ska man inte skiljas. Mina föräldrar skulle skämmas. Men jag är olycklig.",
+   "ar": "الطلاق ليس له مكان في ثقافتنا. سيشعر والداي بالخجل. لكنني لست سعيدا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Familjerådgivning kan handla om att reparera relationen eller att separera på ett bra sätt för barnen.",
+   "ar": "يمكن أن تكون الاستشارة العائلية حول إصلاح العلاقات أو الانفصال بطريقة مفيدة للأطفال."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnen hör våra bråk på natten. Det är det värsta. Vi måste sluta skrika.",
+   "ar": "سمعنا الأطفال نتجادل في الليل. هذا هو الأسوأ. يجب أن نتوقف عن الصراخ."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi gör en plan för paus vid konflikt: stoppord, gå till varsitt rum, återuppta samtalet nästa dag.",
+   "ar": "قمنا بوضع خطة مهلة للصراع: توقف عن الكلام، واذهب إلى غرفنا الخاصة، وتحدث مرة أخرى في اليوم التالي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Finns det våld eller hot i relationen? Jag måste fråga för säkerheten.",
+   "ar": "هل هناك عنف أو تهديد في العلاقة؟ كان علي أن أطلب السلامة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Nej, inget våld. Men han slår i dörrar och jag gråter mycket.",
+   "ar": "لا يوجد عنف. لكنه أغلق الباب وبكيت كثيراً."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi träffas fem gånger till att börja med, varannan vecka. Avgift 200 kronor per samtal, kan reduceras.",
+   "ar": "التقينا خمس مرات، مرة كل أسبوعين. يمكن تخفيض مائتي كرونة في كل مرة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi provar. Hemläxa: prata tjugo minuter utan telefon varje kväll.",
+   "ar": "دعونا نحاول. الواجب المنزلي: تحدث على هاتفك لمدة عشرين دقيقة كل ليلة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bra. Nästa samtal om två veckor följer vi upp hur hemläxan och pausplanen fungerat.",
+   "ar": "نعم. متابعة الواجبات المنزلية وإيقاف تأثيرات التخطيط مؤقتًا مع المحادثة التالية خلال أسبوعين."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkomna till familjerådgivningen. Samtalen är frivilliga och vi har förstärkt sekretess, inga journaler förs.",
+   "answer_start": 17.46,
+   "answer_lang": "ar",
+   "answer_text": "مرحبا بكم في الاستشارة الأسرية. المحادثة طوعية، وسوف نضمن السرية ولن نحتفظ بالسجلات.",
+   "end": 27.15
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 28.65,
+   "orig_lang": "ar",
+   "orig_text": "تشاجرنا من أجل المال، ورعاية الأطفال، وحماتي. بالكاد تحدثنا.",
+   "answer_start": 42.35,
+   "answer_lang": "sv",
+   "answer_text": "Vi bråkar om pengar, barnuppfostran och svärföräldrarna. Vi pratar knappt längre.",
+   "end": 50.64
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 52.14,
+   "orig_lang": "sv",
+   "orig_text": "Berätta var och en vad ni önskar förändra. Vi avbryter inte varandra och tolken översätter allt.",
+   "answer_start": 68.29,
+   "answer_lang": "ar",
+   "answer_text": "من فضلك قل لنا ما الذي تريد تغييره. نحن لا نقاطع بعضنا البعض والمترجم يترجم كل شيء.",
+   "end": 77.36
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 78.86,
+   "orig_lang": "ar",
+   "orig_text": "كان يعمل دائمًا ولم يساعد أبدًا في أعمال المنزل. شعرت بالوحدة مع أطفالي.",
+   "answer_start": 91.71,
+   "answer_lang": "sv",
+   "answer_text": "Han arbetar alltid och hjälper aldrig hemma. Jag känner mig ensam med barnen.",
+   "end": 99.15
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 100.65,
+   "orig_lang": "sv",
+   "orig_text": "Hur ser arbetsfördelningen ut en vanlig vecka, och vad skulle kännas rättvist för båda?",
+   "answer_start": 112.93,
+   "answer_lang": "ar",
+   "answer_text": "ما هو تقسيم العمل في أسبوع نموذجي، وكيف يمكن أن يكون عادلاً لكلا الطرفين؟",
+   "end": 120.08
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 121.58,
+   "orig_lang": "ar",
+   "orig_text": "لقد عملت ساعات إضافية لسداد القرض. في المنزل، لم أتلقى سوى النقد، ولم أتلق التأكيد مطلقًا.",
+   "answer_start": 138.18,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar övertid för att betala lånet. Hemma får jag bara kritik, aldrig uppskattning.",
+   "end": 146.27
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 147.77,
+   "orig_lang": "sv",
+   "orig_text": "Ni beskriver samma mönster: kritik, försvar och tystnad. Vi övar på att uttrycka behov utan anklagelser.",
+   "answer_start": 166.51,
+   "answer_lang": "ar",
+   "answer_text": "أنت تصف نفس النمط: النقد، والدفاع، والصمت. نحن نمارس التعبير عن الاحتياجات دون اتهام.",
+   "end": 176.13
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 177.63,
+   "orig_lang": "ar",
+   "orig_text": "الطلاق ليس له مكان في ثقافتنا. سيشعر والداي بالخجل. لكنني لست سعيدا.",
+   "answer_start": 193.1,
+   "answer_lang": "sv",
+   "answer_text": "I vår kultur ska man inte skiljas. Mina föräldrar skulle skämmas. Men jag är olycklig.",
+   "end": 202.62
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 204.12,
+   "orig_lang": "sv",
+   "orig_text": "Familjerådgivning kan handla om att reparera relationen eller att separera på ett bra sätt för barnen.",
+   "answer_start": 217.42,
+   "answer_lang": "ar",
+   "answer_text": "يمكن أن تكون الاستشارة العائلية حول إصلاح العلاقات أو الانفصال بطريقة مفيدة للأطفال.",
+   "end": 225.27
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 226.77,
+   "orig_lang": "ar",
+   "orig_text": "سمعنا الأطفال نتجادل في الليل. هذا هو الأسوأ. يجب أن نتوقف عن الصراخ.",
+   "answer_start": 242.01,
+   "answer_lang": "sv",
+   "answer_text": "Barnen hör våra bråk på natten. Det är det värsta. Vi måste sluta skrika.",
+   "end": 250.22
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 251.72,
+   "orig_lang": "sv",
+   "orig_text": "Vi gör en plan för paus vid konflikt: stoppord, gå till varsitt rum, återuppta samtalet nästa dag.",
+   "answer_start": 266.67,
+   "answer_lang": "ar",
+   "answer_text": "قمنا بوضع خطة مهلة للصراع: توقف عن الكلام، واذهب إلى غرفنا الخاصة، وتحدث مرة أخرى في اليوم التالي.",
+   "end": 276.7
+  },
+  {
+   "turn": 12,
+   "speaker": "soc",
+   "direction": "ar->sv",
+   "start": 278.2,
+   "orig_lang": "ar",
+   "orig_text": "هل هناك عنف أو تهديد في العلاقة؟ كان علي أن أطلب السلامة.",
+   "answer_start": 291.1,
+   "answer_lang": "sv",
+   "answer_text": "Finns det våld eller hot i relationen? Jag måste fråga för säkerheten.",
+   "end": 297.75
+  },
+  {
+   "turn": 13,
+   "speaker": "client",
+   "direction": "sv->ar",
+   "start": 299.25,
+   "orig_lang": "sv",
+   "orig_text": "Nej, inget våld. Men han slår i dörrar och jag gråter mycket.",
+   "answer_start": 312.93,
+   "answer_lang": "ar",
+   "answer_text": "لا يوجد عنف. لكنه أغلق الباب وبكيت كثيراً.",
+   "end": 318.02
+  },
+  {
+   "turn": 14,
+   "speaker": "soc",
+   "direction": "ar->sv",
+   "start": 319.52,
+   "orig_lang": "ar",
+   "orig_text": "التقينا خمس مرات، مرة كل أسبوعين. يمكن تخفيض مائتي كرونة في كل مرة.",
+   "answer_start": 336.58,
+   "answer_lang": "sv",
+   "answer_text": "Vi träffas fem gånger till att börja med, varannan vecka. Avgift 200 kronor per samtal, kan reduceras.",
+   "end": 345.91
+  },
+  {
+   "turn": 15,
+   "speaker": "client",
+   "direction": "sv->ar",
+   "start": 347.41,
+   "orig_lang": "sv",
+   "orig_text": "Vi provar. Hemläxa: prata tjugo minuter utan telefon varje kväll.",
+   "answer_start": 362.53,
+   "answer_lang": "ar",
+   "answer_text": "دعونا نحاول. الواجب المنزلي: تحدث على هاتفك لمدة عشرين دقيقة كل ليلة.",
+   "end": 369.71
+  },
+  {
+   "turn": 16,
+   "speaker": "soc",
+   "direction": "ar->sv",
+   "start": 371.21,
+   "orig_lang": "ar",
+   "orig_text": "نعم. متابعة الواجبات المنزلية وإيقاف تأثيرات التخطيط مؤقتًا مع المحادثة التالية خلال أسبوعين.",
+   "answer_start": 390.24,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Nästa samtal om två veckor följer vi upp hur hemläxan och pausplanen fungerat.",
+   "end": 397.49
+  }
+ ],
+ "duration": 399.71
+}

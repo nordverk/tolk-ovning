@@ -1,0 +1,291 @@
+{
+ "title": "工资补贴 nystartsjobb (Lönestöd)",
+ "lang": "ar",
+ "stem": "tolk-soc-arbete-05-lonestod",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "En arbetsgivare vill anställa dig med lönestöd. Vi går igenom nystartsjobb och villkoren.",
+   "ar": "يريد أصحاب العمل توظيفك مع دعم للأجور. نقوم بفرز نقطة البداية الجديدة للعمل والشروط."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har varit arbetslös i 14 månader. Arbetsgivaren är ett städföretag med kollektivavtal.",
+   "ar": "لقد كنت عاطلاً عن العمل لمدة أربعة عشر شهرًا. صاحب العمل هو شركة تنظيف باتفاقية جماعية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nystartsjobb ger arbetsgivaren ekonomiskt stöd motsvarande arbetsgivaravgifter, under begränsad tid.",
+   "ar": "تمنح Newstart Jobs أصحاب العمل دعمًا ماليًا مساوٍ لرسوم صاحب العمل لفترة محدودة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag vanlig lön och samma rättigheter som andra anställda?",
+   "ar": "هل أحصل على راتب منتظم وعلى نفس الحقوق التي يتمتع بها الموظفون الآخرون؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, lön enligt kollektivavtal, semester och försäkringar gäller. Anställningen ska vara på heltid eller deltid enligt avtal.",
+   "ar": "نعم، يتم تطبيق أجور الاتفاقية الجماعية والإجازات والتأمين. التوظيف يتم بالاتفاق بدوام كامل أو جزئي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur länge varar stödet och vad händer efteråt? Jag vill ha fast jobb.",
+   "ar": "إلى متى يستمر الدعم، وماذا يحدث بعد ذلك؟ أريد وظيفة منتظمة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Stödperioden beror på arbetslöshetens längd och ålder. Målet är fortsatt anställning utan stöd.",
+   "ar": "تعتمد فترة الدعم على مدة البطالة والعمر. والهدف هو استمرار العمل دون دعم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Arbetsgivaren måste väl inte säga upp andra för att anställa mig med stöd?",
+   "ar": "لا يمكن لأصحاب العمل طرد الأشخاص فقط لتوظيفي على أساس مدعوم، أليس كذلك؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, stödet får inte tränga undan ordinarie anställningar. Arbetsförmedlingen kontrollerar arbetsgivaren.",
+   "ar": "لا، يجب ألا يستبعد الدعم العمل العادي. تقوم إدارة التوظيف بفحص أصحاب العمل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Introduktionsjobb har jag hört om för nyanlända. Vad är skillnaden?",
+   "ar": "سمعت عن وظائف الدخول للوافدين الجدد. ما الفرق؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Introduktionsjobb kombinerar arbete med utbildning, till exempel SFI, och har högre stödnivå.",
+   "ar": "تجمع الوظائف المبتدئة بين العمل والتعليم، مثل SFI، وتتمتع بمستويات أعلى من الدعم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag läser SFI på kvällar. Kan jag fortsätta under anställningen?",
+   "ar": "أدرس SFI في الليل. هل يمكنني الاستمرار خلال فترة عملي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, utbildning vid sidan av arbete uppmuntras. Schemat anpassas så det fungerar med familjen.",
+   "ar": "نعم، يتم تشجيع التعليم بعد العمل. تم تعديل جداول الفصول الدراسية لتناسب العائلات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad ska jag kontrollera i anställningsavtalet innan jag skriver på?",
+   "ar": "ما الذي يجب علي التحقق منه في عقد العمل قبل التوقيع عليه؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Lön, arbetstid, anställningsform, uppsägningstid och kollektivavtal. Skicka kopia till Arbetsförmedlingen.",
+   "ar": "الأجور وساعات العمل وأشكال العمل وفترات الإخطار والاتفاقيات الجماعية. أرسل نسخة إلى مكتب التوظيف."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag börjar den 1 juni och hoppas det blir tillsvidareanställning.",
+   "ar": "شكرًا. سأبدأ في الأول من يونيو وأتمنى أن يتم تعييني بشكل دائم."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "En arbetsgivare vill anställa dig med lönestöd. Vi går igenom nystartsjobb och villkoren.",
+   "answer_start": 14.88,
+   "answer_lang": "ar",
+   "answer_text": "يريد أصحاب العمل توظيفك مع دعم للأجور. نقوم بفرز نقطة البداية الجديدة للعمل والشروط.",
+   "end": 24.27
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 25.77,
+   "orig_lang": "ar",
+   "orig_text": "لقد كنت عاطلاً عن العمل لمدة أربعة عشر شهرًا. صاحب العمل هو شركة تنظيف باتفاقية جماعية.",
+   "answer_start": 41.2,
+   "answer_lang": "sv",
+   "answer_text": "Jag har varit arbetslös i 14 månader. Arbetsgivaren är ett städföretag med kollektivavtal.",
+   "end": 49.94
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 51.44,
+   "orig_lang": "sv",
+   "orig_text": "Nystartsjobb ger arbetsgivaren ekonomiskt stöd motsvarande arbetsgivaravgifter, under begränsad tid.",
+   "answer_start": 66.01,
+   "answer_lang": "ar",
+   "answer_text": "تمنح Newstart Jobs أصحاب العمل دعمًا ماليًا مساوٍ لرسوم صاحب العمل لفترة محدودة.",
+   "end": 73.74
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 75.24,
+   "orig_lang": "ar",
+   "orig_text": "هل أحصل على راتب منتظم وعلى نفس الحقوق التي يتمتع بها الموظفون الآخرون؟",
+   "answer_start": 86.13,
+   "answer_lang": "sv",
+   "answer_text": "Får jag vanlig lön och samma rättigheter som andra anställda?",
+   "end": 91.01
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 92.51,
+   "orig_lang": "sv",
+   "orig_text": "Ja, lön enligt kollektivavtal, semester och försäkringar gäller. Anställningen ska vara på heltid eller deltid enligt avtal.",
+   "answer_start": 113.06,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يتم تطبيق أجور الاتفاقية الجماعية والإجازات والتأمين. التوظيف يتم بالاتفاق بدوام كامل أو جزئي.",
+   "end": 124.03
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 125.53,
+   "orig_lang": "ar",
+   "orig_text": "إلى متى يستمر الدعم، وماذا يحدث بعد ذلك؟ أريد وظيفة منتظمة.",
+   "answer_start": 138.48,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge varar stödet och vad händer efteråt? Jag vill ha fast jobb.",
+   "end": 145.4
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 146.9,
+   "orig_lang": "sv",
+   "orig_text": "Stödperioden beror på arbetslöshetens längd och ålder. Målet är fortsatt anställning utan stöd.",
+   "answer_start": 163.52,
+   "answer_lang": "ar",
+   "answer_text": "تعتمد فترة الدعم على مدة البطالة والعمر. والهدف هو استمرار العمل دون دعم.",
+   "end": 171.53
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 173.03,
+   "orig_lang": "ar",
+   "orig_text": "لا يمكن لأصحاب العمل طرد الأشخاص فقط لتوظيفي على أساس مدعوم، أليس كذلك؟",
+   "answer_start": 185.04,
+   "answer_lang": "sv",
+   "answer_text": "Arbetsgivaren måste väl inte säga upp andra för att anställa mig med stöd?",
+   "end": 190.54
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 192.04,
+   "orig_lang": "sv",
+   "orig_text": "Nej, stödet får inte tränga undan ordinarie anställningar. Arbetsförmedlingen kontrollerar arbetsgivaren.",
+   "answer_start": 209.56,
+   "answer_lang": "ar",
+   "answer_text": "لا، يجب ألا يستبعد الدعم العمل العادي. تقوم إدارة التوظيف بفحص أصحاب العمل.",
+   "end": 217.98
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 219.48,
+   "orig_lang": "ar",
+   "orig_text": "سمعت عن وظائف الدخول للوافدين الجدد. ما الفرق؟",
+   "answer_start": 229.9,
+   "answer_lang": "sv",
+   "answer_text": "Introduktionsjobb har jag hört om för nyanlända. Vad är skillnaden?",
+   "end": 236.48
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 237.98,
+   "orig_lang": "sv",
+   "orig_text": "Introduktionsjobb kombinerar arbete med utbildning, till exempel SFI, och har högre stödnivå.",
+   "answer_start": 252.08,
+   "answer_lang": "ar",
+   "answer_text": "تجمع الوظائف المبتدئة بين العمل والتعليم، مثل SFI، وتتمتع بمستويات أعلى من الدعم.",
+   "end": 260.89
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 262.39,
+   "orig_lang": "ar",
+   "orig_text": "أدرس SFI في الليل. هل يمكنني الاستمرار خلال فترة عملي؟",
+   "answer_start": 273.75,
+   "answer_lang": "sv",
+   "answer_text": "Jag läser SFI på kvällar. Kan jag fortsätta under anställningen?",
+   "end": 280.71
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 282.21,
+   "orig_lang": "sv",
+   "orig_text": "Ja, utbildning vid sidan av arbete uppmuntras. Schemat anpassas så det fungerar med familjen.",
+   "answer_start": 298.66,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يتم تشجيع التعليم بعد العمل. تم تعديل جداول الفصول الدراسية لتناسب العائلات.",
+   "end": 307.66
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 309.16,
+   "orig_lang": "ar",
+   "orig_text": "ما الذي يجب علي التحقق منه في عقد العمل قبل التوقيع عليه؟",
+   "answer_start": 318.03,
+   "answer_lang": "sv",
+   "answer_text": "Vad ska jag kontrollera i anställningsavtalet innan jag skriver på?",
+   "end": 323.25
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 324.75,
+   "orig_lang": "sv",
+   "orig_text": "Lön, arbetstid, anställningsform, uppsägningstid och kollektivavtal. Skicka kopia till Arbetsförmedlingen.",
+   "answer_start": 344.0,
+   "answer_lang": "ar",
+   "answer_text": "الأجور وساعات العمل وأشكال العمل وفترات الإخطار والاتفاقيات الجماعية. أرسل نسخة إلى مكتب التوظيف.",
+   "end": 353.91
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 355.41,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. سأبدأ في الأول من يونيو وأتمنى أن يتم تعييني بشكل دائم.",
+   "answer_start": 367.14,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag börjar den 1 juni och hoppas det blir tillsvidareanställning.",
+   "end": 373.67
+  }
+ ],
+ "duration": 375.88
+}

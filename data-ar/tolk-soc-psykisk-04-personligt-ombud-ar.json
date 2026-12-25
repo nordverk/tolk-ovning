@@ -1,0 +1,291 @@
+{
+ "title": "个人代理 personligt ombud (Personligt ombud)",
+ "lang": "ar",
+ "stem": "tolk-soc-psykisk-04-personligt-ombud",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Jag är personligt ombud. Jag arbetar på ditt uppdrag, fristående från myndigheter, för att stärka dina rättigheter.",
+   "ar": "أنا وكيل شخصي. أنا أعمل نيابة عنكم، بشكل مستقل عن المؤسسات، لتعزيز حقوقكم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har psykisk funktionsnedsättning och bollas mellan psykiatri, socialtjänst och Försäkringskassan. Ingen lyssnar.",
+   "ar": "كنت أعاني من خلل عقلي، وكنت أتنقل ذهابًا وإيابًا بين الطب النفسي والخدمات الاجتماعية وإدارة الضمان الاجتماعي. لم يستمع أحد."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ombudet hjälper kartlägga behov, samordna kontakter och följa med på möten. Du bestämmer vad vi arbetar med.",
+   "ar": "يساعد الوكلاء في ترتيب الاحتياجات وتنسيق الاتصالات ومرافقة الاجتماعات. عليك أن تقرر ما نتعامل معه."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ekonomin är kaos, bostaden hotas av uppsägning och medicinen fungerar dåligt.",
+   "ar": "الاقتصاد في حالة اضطراب، والشقة مهددة بالإنهاء، والدواء غير فعال."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi prioriterar tillsammans: först bostad och ekonomi, sedan vårdkontakt och SIP-möte med alla parter.",
+   "ar": "معًا نعطي الأولوية: تمويل الإقامة أولاً، ثم الاتصال الطبي واجتماع SIP لجميع الأطراف."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kostar personligt ombud något? Jag lever på sjukersättning.",
+   "ar": "هل هناك أي رسوم للتمثيل الشخصي؟ أنا أعيش على تعويض المرض."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Verksamheten är kostnadsfri och finansieras av kommun och region. Ingen journal förs hos myndighet.",
+   "ar": "الخدمة مجانية وممولة من قبل البلدية والمنطقة. المؤسسات لا تسجل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan du hjälpa överklaga avslag på boendestöd från socialtjänsten?",
+   "ar": "هل يمكنك المساعدة في الاستئناف على الحرمان من دعم السكن الخاص بالخدمات الاجتماعية؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, ombudet hjälper formulera överklagande till förvaltningsrätten och hålla tidsfrister.",
+   "ar": "نعم، يساعد الوكيل في صياغة الاستئناف أمام المحكمة الإدارية ويلتزم بالمواعيد النهائية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag litar inte på myndigheter efter tvångsvård förra året. Du är på min sida, eller hur?",
+   "ar": "أنا لا أثق بالمؤسسات بعد العلاج القسري العام الماضي. أنت بجانبي، أليس كذلك؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ombudet är lojalt mot dig och har tystnadsplikt. Vi agerar bara med ditt samtycke.",
+   "ar": "الوكلاء مخلصون لك ويحافظون على السرية. نحن نتصرف فقط بموافقتك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Målet är eget boende med stöd, sysselsättning och att må stabilt utan inläggningar.",
+   "ar": "الهدف هو دعم المنزل والأنشطة والاستقرار دون دخول المستشفى."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi gör en plan med delmål och följer upp varje månad. Samverkan med psykiatrin sker på dina villkor.",
+   "ar": "نقوم بوضع خطة فرعية للأهداف ومتابعتها كل شهر. اعمل مع الطب النفسي وفقًا لشروطك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Anhöriga i Kina oroar sig. Kan ombudet informera dem med mitt tillstånd?",
+   "ar": "يشعر الأقارب الصينيون بالقلق. هل لدى الوكيل إذن مني لإخطارهم؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Med ditt samtycke kan vi ha anhörigkontakt med tolk. Du bestämmer vilken information som delas.",
+   "ar": "بموافقتك، يمكنك إحضار مترجم للاتصال بأقاربك. عليك أن تقرر ما هي المعلومات التي تريد مشاركتها."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. För första gången känner jag att någon arbetar för mig, inte mot mig.",
+   "ar": "شكرًا. لأول مرة شعرت وكأن هناك من يعمل لصالحي وليس ضدي."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag är personligt ombud. Jag arbetar på ditt uppdrag, fristående från myndigheter, för att stärka dina rättigheter.",
+   "answer_start": 17.83,
+   "answer_lang": "ar",
+   "answer_text": "أنا وكيل شخصي. أنا أعمل نيابة عنكم، بشكل مستقل عن المؤسسات، لتعزيز حقوقكم.",
+   "end": 27.58
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 29.08,
+   "orig_lang": "ar",
+   "orig_text": "كنت أعاني من خلل عقلي، وكنت أتنقل ذهابًا وإيابًا بين الطب النفسي والخدمات الاجتماعية وإدارة الضمان الاجتماعي. لم يستمع أحد.",
+   "answer_start": 49.09,
+   "answer_lang": "sv",
+   "answer_text": "Jag har psykisk funktionsnedsättning och bollas mellan psykiatri, socialtjänst och Försäkringskassan. Ingen lyssnar.",
+   "end": 58.99
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 60.49,
+   "orig_lang": "sv",
+   "orig_text": "Ombudet hjälper kartlägga behov, samordna kontakter och följa med på möten. Du bestämmer vad vi arbetar med.",
+   "answer_start": 77.78,
+   "answer_lang": "ar",
+   "answer_text": "يساعد الوكلاء في ترتيب الاحتياجات وتنسيق الاتصالات ومرافقة الاجتماعات. عليك أن تقرر ما نتعامل معه.",
+   "end": 87.88
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 89.38,
+   "orig_lang": "ar",
+   "orig_text": "الاقتصاد في حالة اضطراب، والشقة مهددة بالإنهاء، والدواء غير فعال.",
+   "answer_start": 100.59,
+   "answer_lang": "sv",
+   "answer_text": "Ekonomin är kaos, bostaden hotas av uppsägning och medicinen fungerar dåligt.",
+   "end": 107.73
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 109.23,
+   "orig_lang": "sv",
+   "orig_text": "Vi prioriterar tillsammans: först bostad och ekonomi, sedan vårdkontakt och SIP-möte med alla parter.",
+   "answer_start": 125.06,
+   "answer_lang": "ar",
+   "answer_text": "معًا نعطي الأولوية: تمويل الإقامة أولاً، ثم الاتصال الطبي واجتماع SIP لجميع الأطراف.",
+   "end": 133.25
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 134.75,
+   "orig_lang": "ar",
+   "orig_text": "هل هناك أي رسوم للتمثيل الشخصي؟ أنا أعيش على تعويض المرض.",
+   "answer_start": 146.11,
+   "answer_lang": "sv",
+   "answer_text": "Kostar personligt ombud något? Jag lever på sjukersättning.",
+   "end": 152.62
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 154.12,
+   "orig_lang": "sv",
+   "orig_text": "Verksamheten är kostnadsfri och finansieras av kommun och region. Ingen journal förs hos myndighet.",
+   "answer_start": 171.16,
+   "answer_lang": "ar",
+   "answer_text": "الخدمة مجانية وممولة من قبل البلدية والمنطقة. المؤسسات لا تسجل.",
+   "end": 179.49
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 180.99,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنك المساعدة في الاستئناف على الحرمان من دعم السكن الخاص بالخدمات الاجتماعية؟",
+   "answer_start": 192.81,
+   "answer_lang": "sv",
+   "answer_text": "Kan du hjälpa överklaga avslag på boendestöd från socialtjänsten?",
+   "end": 198.73
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 200.23,
+   "orig_lang": "sv",
+   "orig_text": "Ja, ombudet hjälper formulera överklagande till förvaltningsrätten och hålla tidsfrister.",
+   "answer_start": 213.3,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يساعد الوكيل في صياغة الاستئناف أمام المحكمة الإدارية ويلتزم بالمواعيد النهائية.",
+   "end": 221.41
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 222.91,
+   "orig_lang": "ar",
+   "orig_text": "أنا لا أثق بالمؤسسات بعد العلاج القسري العام الماضي. أنت بجانبي، أليس كذلك؟",
+   "answer_start": 237.59,
+   "answer_lang": "sv",
+   "answer_text": "Jag litar inte på myndigheter efter tvångsvård förra året. Du är på min sida, eller hur?",
+   "end": 245.81
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 247.31,
+   "orig_lang": "sv",
+   "orig_text": "Ombudet är lojalt mot dig och har tystnadsplikt. Vi agerar bara med ditt samtycke.",
+   "answer_start": 261.96,
+   "answer_lang": "ar",
+   "answer_text": "الوكلاء مخلصون لك ويحافظون على السرية. نحن نتصرف فقط بموافقتك.",
+   "end": 269.97
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 271.47,
+   "orig_lang": "ar",
+   "orig_text": "الهدف هو دعم المنزل والأنشطة والاستقرار دون دخول المستشفى.",
+   "answer_start": 281.19,
+   "answer_lang": "sv",
+   "answer_text": "Målet är eget boende med stöd, sysselsättning och att må stabilt utan inläggningar.",
+   "end": 288.4
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 289.9,
+   "orig_lang": "sv",
+   "orig_text": "Vi gör en plan med delmål och följer upp varje månad. Samverkan med psykiatrin sker på dina villkor.",
+   "answer_start": 306.89,
+   "answer_lang": "ar",
+   "answer_text": "نقوم بوضع خطة فرعية للأهداف ومتابعتها كل شهر. اعمل مع الطب النفسي وفقًا لشروطك.",
+   "end": 316.06
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 317.56,
+   "orig_lang": "ar",
+   "orig_text": "يشعر الأقارب الصينيون بالقلق. هل لدى الوكيل إذن مني لإخطارهم؟",
+   "answer_start": 329.1,
+   "answer_lang": "sv",
+   "answer_text": "Anhöriga i Kina oroar sig. Kan ombudet informera dem med mitt tillstånd?",
+   "end": 337.22
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 338.72,
+   "orig_lang": "sv",
+   "orig_text": "Med ditt samtycke kan vi ha anhörigkontakt med tolk. Du bestämmer vilken information som delas.",
+   "answer_start": 354.82,
+   "answer_lang": "ar",
+   "answer_text": "بموافقتك، يمكنك إحضار مترجم للاتصال بأقاربك. عليك أن تقرر ما هي المعلومات التي تريد مشاركتها.",
+   "end": 365.53
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 367.03,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. لأول مرة شعرت وكأن هناك من يعمل لصالحي وليس ضدي.",
+   "answer_start": 378.85,
+   "answer_lang": "sv",
+   "answer_text": "Tack. För första gången känner jag att någon arbetar för mig, inte mot mig.",
+   "end": 385.35
+  }
+ ],
+ "duration": 387.55
+}

@@ -1,0 +1,223 @@
+{
+ "title": "通用03 第一人称与对话规则 (Första person och samtalsregler)",
+ "lang": "ar",
+ "stem": "tolk-uni-03-forsta-person",
+ "domain": "universal",
+ "group": "universal",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Tolken översätter i första person. När du säger jag, säger tolken också jag på det andra språket.",
+   "ar": "المترجم يترجم بضمير المتكلم. عندما تقول \"أنا\"، فإن المترجم يقول أيضًا \"أنا\" في اللغة الأخرى."
+  },
+  {
+   "speaker": "client",
+   "sv": "Så jag ska inte säga säg till henne att jag är trött, utan bara jag är trött?",
+   "ar": "إذن بدلاً من قول \"أخبرها أنني متعب\" يجب أن أقول \"أنا متعب\" فحسب؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Precis. Tala direkt till mig, som om vi förstod varandras språk, och titta gärna på mig när du pratar.",
+   "ar": "بالضبط هكذا. من فضلك تحدث معي مباشرة كما لو أننا نفهم لغة بعضنا البعض وانظر إلي وأنت تتحدث."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur långa meningar kan jag säga innan jag måste pausa för tolkningen?",
+   "ar": "كم عدد الجمل التي يمكنني أن أقولها في المرة الواحدة ثم أتوقف وأنتظر الترجمة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Säg en eller två meningar i taget och pausa sedan. Då hinner tolken översätta allt korrekt.",
+   "ar": "قل جملة أو جملتين في كل مرة، ثم توقف. بهذه الطريقة يكون لدى المترجم الوقت لترجمة كل شيء بدقة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ibland blir jag ivrig och pratar länge. Får tolken avbryta mig då?",
+   "ar": "أحيانًا أتحدث لفترة طويلة عندما أكون متحمسًا. هل يمكن للمترجم أن يقاطعني إذن؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, tolken kan lyfta handen som tecken på att det är dags att pausa. Det är bara för att inget ska tappas bort.",
+   "ar": "نعم، يمكن للمترجم أن يرفع يده للإشارة إلى أن الوقت قد حان للتوقف. هذا فقط حتى لا يفوتك أي شيء."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ska jag undvika ordspråk och skämt? De kan vara svåra att översätta.",
+   "ar": "هل يجب أن أتجنب الأمثال والنكات؟ قد يكون من الصعب ترجمتها."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du får gärna använda dem, men förklara gärna vad du menar om uttrycket är bildligt.",
+   "ar": "يمكنك استخدامه بالتأكيد، ولكن إذا كان التعبير مجازي، فمن الأفضل شرح ما تعنيه."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag använder ett ord från mitt hemland som inte finns på svenska, vad gör vi då?",
+   "ar": "ماذا يجب أن نفعل إذا استخدمت كلمة للوطن ليست باللغة السويدية؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då beskriver vi ordet tillsammans tills betydelsen är tydlig för alla i rummet.",
+   "ar": "ثم دعونا نصف الكلمة معًا حتى يفهم كل من في الغرفة معناها."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej, jag ska försöka prata lugnt och pausa ofta. Säg till om jag pratar för fort.",
+   "ar": "حسنًا، سأحاول التحدث ببطء والتوقف كثيرًا. من فضلك قل لي إذا كنت أتحدث بسرعة كبيرة."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Tolken översätter i första person. När du säger jag, säger tolken också jag på det andra språket.",
+   "answer_start": 15.58,
+   "answer_lang": "ar",
+   "answer_text": "المترجم يترجم بضمير المتكلم. عندما تقول \"أنا\"، فإن المترجم يقول أيضًا \"أنا\" في اللغة الأخرى.",
+   "end": 26.1
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 27.6,
+   "orig_lang": "ar",
+   "orig_text": "إذن بدلاً من قول \"أخبرها أنني متعب\" يجب أن أقول \"أنا متعب\" فحسب؟",
+   "answer_start": 38.53,
+   "answer_lang": "sv",
+   "answer_text": "Så jag ska inte säga säg till henne att jag är trött, utan bara jag är trött?",
+   "end": 43.85
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 45.35,
+   "orig_lang": "sv",
+   "orig_text": "Precis. Tala direkt till mig, som om vi förstod varandras språk, och titta gärna på mig när du pratar.",
+   "answer_start": 61.93,
+   "answer_lang": "ar",
+   "answer_text": "بالضبط هكذا. من فضلك تحدث معي مباشرة كما لو أننا نفهم لغة بعضنا البعض وانظر إلي وأنت تتحدث.",
+   "end": 72.2
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 73.7,
+   "orig_lang": "ar",
+   "orig_text": "كم عدد الجمل التي يمكنني أن أقولها في المرة الواحدة ثم أتوقف وأنتظر الترجمة؟",
+   "answer_start": 86.08,
+   "answer_lang": "sv",
+   "answer_text": "Hur långa meningar kan jag säga innan jag måste pausa för tolkningen?",
+   "end": 91.23
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 92.73,
+   "orig_lang": "sv",
+   "orig_text": "Säg en eller två meningar i taget och pausa sedan. Då hinner tolken översätta allt korrekt.",
+   "answer_start": 108.56,
+   "answer_lang": "ar",
+   "answer_text": "قل جملة أو جملتين في كل مرة، ثم توقف. بهذه الطريقة يكون لدى المترجم الوقت لترجمة كل شيء بدقة.",
+   "end": 119.5
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 121.0,
+   "orig_lang": "ar",
+   "orig_text": "أحيانًا أتحدث لفترة طويلة عندما أكون متحمسًا. هل يمكن للمترجم أن يقاطعني إذن؟",
+   "answer_start": 135.16,
+   "answer_lang": "sv",
+   "answer_text": "Ibland blir jag ivrig och pratar länge. Får tolken avbryta mig då?",
+   "end": 142.26
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 143.76,
+   "orig_lang": "sv",
+   "orig_text": "Ja, tolken kan lyfta handen som tecken på att det är dags att pausa. Det är bara för att inget ska tappas bort.",
+   "answer_start": 160.42,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يمكن للمترجم أن يرفع يده للإشارة إلى أن الوقت قد حان للتوقف. هذا فقط حتى لا يفوتك أي شيء.",
+   "end": 171.17
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 172.67,
+   "orig_lang": "ar",
+   "orig_text": "هل يجب أن أتجنب الأمثال والنكات؟ قد يكون من الصعب ترجمتها.",
+   "answer_start": 184.26,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag undvika ordspråk och skämt? De kan vara svåra att översätta.",
+   "end": 191.53
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 193.03,
+   "orig_lang": "sv",
+   "orig_text": "Du får gärna använda dem, men förklara gärna vad du menar om uttrycket är bildligt.",
+   "answer_start": 205.36,
+   "answer_lang": "ar",
+   "answer_text": "يمكنك استخدامه بالتأكيد، ولكن إذا كان التعبير مجازي، فمن الأفضل شرح ما تعنيه.",
+   "end": 213.52
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 215.02,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يجب أن نفعل إذا استخدمت كلمة للوطن ليست باللغة السويدية؟",
+   "answer_start": 225.02,
+   "answer_lang": "sv",
+   "answer_text": "Om jag använder ett ord från mitt hemland som inte finns på svenska, vad gör vi då?",
+   "end": 230.76
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 232.26,
+   "orig_lang": "sv",
+   "orig_text": "Då beskriver vi ordet tillsammans tills betydelsen är tydlig för alla i rummet.",
+   "answer_start": 243.97,
+   "answer_lang": "ar",
+   "answer_text": "ثم دعونا نصف الكلمة معًا حتى يفهم كل من في الغرفة معناها.",
+   "end": 249.78
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 251.28,
+   "orig_lang": "ar",
+   "orig_text": "حسنًا، سأحاول التحدث ببطء والتوقف كثيرًا. من فضلك قل لي إذا كنت أتحدث بسرعة كبيرة.",
+   "answer_start": 266.52,
+   "answer_lang": "sv",
+   "answer_text": "Okej, jag ska försöka prata lugnt och pausa ofta. Säg till om jag pratar för fort.",
+   "end": 274.42
+  }
+ ],
+ "duration": 276.47
+}

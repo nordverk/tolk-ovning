@@ -1,0 +1,291 @@
+{
+ "title": "抚养支持 underhållsstöd (Underhållsstöd)",
+ "lang": "ar",
+ "stem": "tolk-soc-arbete-11-underhallsstod",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du ansöker om underhållsstöd för din dotter, åtta år. Pappan betalar inte underhållsbidrag regelbundet.",
+   "ar": "يمكنك التقدم بطلب للحصول على دعم حضانة ابنتك البالغة من العمر ثماني سنوات. يدفع الأب إعالة الطفل بشكل غير منتظم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han bor i annan stad och betalar ibland 500 kronor, ibland ingenting. Jag klarar inte ekonomin.",
+   "ar": "كان يعيش في مدينة أخرى، وكان يدفع أحيانًا خمسمائة كرونة، وأحيانًا لا. لا أستطيع دعمه ماليا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Underhållsstöd betalas av Försäkringskassan när den andra föräldern inte betalar. Beloppet beror på barnets ålder.",
+   "ar": "تدفع إدارة الضمان الاجتماعي دعم الدعم عندما لا يدفع الوالد الآخر. المبلغ يعتمد على عمر الطفل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur mycket är det för åttaåring? Och måste jag bevisa att han inte betalar?",
+   "ar": "كم عمر الثامنة؟ هل يجب أن أثبت أنه لم يدفع؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "För barn 7 till 14 år är stödet drygt 1 800 kronor i månaden. Vi utreder betalningar och hans inkomst.",
+   "ar": "يتم دعم الأطفال الذين تتراوح أعمارهم بين السابعة والرابعة عشرة بحوالي ألف وثمانمائة كرونة شهريًا. نحن نحقق في الدفع ودخله."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han säger att han har låg inkomst och nya barn. Ska han betala tillbaka till er?",
+   "ar": "وقال إنه كان لديه دخل منخفض ولديه طفل جديد. هل يريد أن يسدد لك؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Försäkringskassan kräver tillbaka från den bidragsskyldige föräldern utifrån betalningsförmåga.",
+   "ar": "سيقوم مكتب الضمان الاجتماعي باسترداد الدين من الوالدين المدينين به بناءً على قدرتهم على الدفع."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om han börjar betala direkt till mig, ska jag meddela er då?",
+   "ar": "إذا بدأ بالدفع لي مباشرةً، فهل يجب عليّ إخطارك؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, anmäl ändringar direkt för att undvika återkrav. Underhåll kan också regleras i avtal eller dom.",
+   "ar": "نعم، أعلن عن التغييرات على الفور لتجنب استردادها. ويمكن أيضًا تقديم الدعم بالاتفاق أو الحكم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Dottern träffar honom varannan helg. Påverkar umgänget stödet?",
+   "ar": "ابنتي تراه كل عطلة نهاية أسبوع. هل تؤثر الزيارة على الدعم؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vid växelvis boende gäller andra regler. Vid umgänge kan avdrag göras om barnet bor hos honom längre perioder.",
+   "ar": "قواعد تناوب الإقامة مختلفة. ويمكن خصم ذلك إذا كان الطفل يعيش في مكان آخر لفترة أطول أثناء الزيارة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill inte bråka med honom inför dottern. Kan ni sköta kontakten om pengar?",
+   "ar": "لا أريد أن أتجادل معه بشأن المال أمام ابنتي. هل يمكنك التعامل مع الاتصالات المالية؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, Försäkringskassan sköter kravet mot honom. Du fokuserar på dotterns vardag och umgänge.",
+   "ar": "نعم، ستتعامل إدارة الضمان الاجتماعي مع المطالبة المرفوعة ضده. أنت تركز على روتين ابنتك اليومي وزياراتها."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ansökan gör jag på Mina sidor med BankID. Behövs dom om vårdnad?",
+   "ar": "لقد تقدمت بطلب باستخدام BankID على صفحتي. هل هناك حاجة لحكم الحضانة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bifoga avtal eller beslut om boende om det finns. Beslut inom sex veckor om underlaget är komplett.",
+   "ar": "إذا كان لديك اتفاقية أو قرار إقامة، يرجى إرفاقه. سيتم اتخاذ القرار في غضون ستة أسابيع بمجرد اكتمال المواد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Stabil ekonomi gör att jag kan köpa vinterkläder till henne.",
+   "ar": "شكرًا. استقرار الاقتصاد يسمح لي بشراء ملابسها الشتوية."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du ansöker om underhållsstöd för din dotter, åtta år. Pappan betalar inte underhållsbidrag regelbundet.",
+   "answer_start": 17.46,
+   "answer_lang": "ar",
+   "answer_text": "يمكنك التقدم بطلب للحصول على دعم حضانة ابنتك البالغة من العمر ثماني سنوات. يدفع الأب إعالة الطفل بشكل غير منتظم.",
+   "end": 29.29
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 30.79,
+   "orig_lang": "ar",
+   "orig_text": "كان يعيش في مدينة أخرى، وكان يدفع أحيانًا خمسمائة كرونة، وأحيانًا لا. لا أستطيع دعمه ماليا.",
+   "answer_start": 47.34,
+   "answer_lang": "sv",
+   "answer_text": "Han bor i annan stad och betalar ibland 500 kronor, ibland ingenting. Jag klarar inte ekonomin.",
+   "end": 56.9
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 58.4,
+   "orig_lang": "sv",
+   "orig_text": "Underhållsstöd betalas av Försäkringskassan när den andra föräldern inte betalar. Beloppet beror på barnets ålder.",
+   "answer_start": 75.95,
+   "answer_lang": "ar",
+   "answer_text": "تدفع إدارة الضمان الاجتماعي دعم الدعم عندما لا يدفع الوالد الآخر. المبلغ يعتمد على عمر الطفل.",
+   "end": 85.19
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 86.69,
+   "orig_lang": "ar",
+   "orig_text": "كم عمر الثامنة؟ هل يجب أن أثبت أنه لم يدفع؟",
+   "answer_start": 96.69,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket är det för åttaåring? Och måste jag bevisa att han inte betalar?",
+   "end": 103.34
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 104.84,
+   "orig_lang": "sv",
+   "orig_text": "För barn 7 till 14 år är stödet drygt 1 800 kronor i månaden. Vi utreder betalningar och hans inkomst.",
+   "answer_start": 124.32,
+   "answer_lang": "ar",
+   "answer_text": "يتم دعم الأطفال الذين تتراوح أعمارهم بين السابعة والرابعة عشرة بحوالي ألف وثمانمائة كرونة شهريًا. نحن نحقق في الدفع ودخله.",
+   "end": 136.92
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 138.42,
+   "orig_lang": "ar",
+   "orig_text": "وقال إنه كان لديه دخل منخفض ولديه طفل جديد. هل يريد أن يسدد لك؟",
+   "answer_start": 151.09,
+   "answer_lang": "sv",
+   "answer_text": "Han säger att han har låg inkomst och nya barn. Ska han betala tillbaka till er?",
+   "end": 158.51
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 160.01,
+   "orig_lang": "sv",
+   "orig_text": "Försäkringskassan kräver tillbaka från den bidragsskyldige föräldern utifrån betalningsförmåga.",
+   "answer_start": 173.27,
+   "answer_lang": "ar",
+   "answer_text": "سيقوم مكتب الضمان الاجتماعي باسترداد الدين من الوالدين المدينين به بناءً على قدرتهم على الدفع.",
+   "end": 181.69
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 183.19,
+   "orig_lang": "ar",
+   "orig_text": "إذا بدأ بالدفع لي مباشرةً، فهل يجب عليّ إخطارك؟",
+   "answer_start": 191.88,
+   "answer_lang": "sv",
+   "answer_text": "Om han börjar betala direkt till mig, ska jag meddela er då?",
+   "end": 196.71
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 198.21,
+   "orig_lang": "sv",
+   "orig_text": "Ja, anmäl ändringar direkt för att undvika återkrav. Underhåll kan också regleras i avtal eller dom.",
+   "answer_start": 215.72,
+   "answer_lang": "ar",
+   "answer_text": "نعم، أعلن عن التغييرات على الفور لتجنب استردادها. ويمكن أيضًا تقديم الدعم بالاتفاق أو الحكم.",
+   "end": 225.35
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 226.85,
+   "orig_lang": "ar",
+   "orig_text": "ابنتي تراه كل عطلة نهاية أسبوع. هل تؤثر الزيارة على الدعم؟",
+   "answer_start": 238.35,
+   "answer_lang": "sv",
+   "answer_text": "Dottern träffar honom varannan helg. Påverkar umgänget stödet?",
+   "end": 245.19
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 246.69,
+   "orig_lang": "sv",
+   "orig_text": "Vid växelvis boende gäller andra regler. Vid umgänge kan avdrag göras om barnet bor hos honom längre perioder.",
+   "answer_start": 264.31,
+   "answer_lang": "ar",
+   "answer_text": "قواعد تناوب الإقامة مختلفة. ويمكن خصم ذلك إذا كان الطفل يعيش في مكان آخر لفترة أطول أثناء الزيارة.",
+   "end": 274.72
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 276.22,
+   "orig_lang": "ar",
+   "orig_text": "لا أريد أن أتجادل معه بشأن المال أمام ابنتي. هل يمكنك التعامل مع الاتصالات المالية؟",
+   "answer_start": 290.38,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill inte bråka med honom inför dottern. Kan ni sköta kontakten om pengar?",
+   "end": 297.11
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 298.61,
+   "orig_lang": "sv",
+   "orig_text": "Ja, Försäkringskassan sköter kravet mot honom. Du fokuserar på dotterns vardag och umgänge.",
+   "answer_start": 314.82,
+   "answer_lang": "ar",
+   "answer_text": "نعم، ستتعامل إدارة الضمان الاجتماعي مع المطالبة المرفوعة ضده. أنت تركز على روتين ابنتك اليومي وزياراتها.",
+   "end": 325.79
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 327.29,
+   "orig_lang": "ar",
+   "orig_text": "لقد تقدمت بطلب باستخدام BankID على صفحتي. هل هناك حاجة لحكم الحضانة؟",
+   "answer_start": 340.42,
+   "answer_lang": "sv",
+   "answer_text": "Ansökan gör jag på Mina sidor med BankID. Behövs dom om vårdnad?",
+   "end": 347.66
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 349.16,
+   "orig_lang": "sv",
+   "orig_text": "Bifoga avtal eller beslut om boende om det finns. Beslut inom sex veckor om underlaget är komplett.",
+   "answer_start": 366.77,
+   "answer_lang": "ar",
+   "answer_text": "إذا كان لديك اتفاقية أو قرار إقامة، يرجى إرفاقه. سيتم اتخاذ القرار في غضون ستة أسابيع بمجرد اكتمال المواد.",
+   "end": 377.97
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 379.47,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. استقرار الاقتصاد يسمح لي بشراء ملابسها الشتوية.",
+   "answer_start": 390.73,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Stabil ekonomi gör att jag kan köpa vinterkläder till henne.",
+   "end": 396.83
+  }
+ ],
+ "duration": 399.06
+}

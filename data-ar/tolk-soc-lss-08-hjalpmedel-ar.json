@@ -1,0 +1,291 @@
+{
+ "title": "辅助器具申请 (Hjälpmedel)",
+ "lang": "ar",
+ "stem": "tolk-soc-lss-08-hjalpmedel",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Arbetsterapeuten har bedömt att du behöver en aktiv rullstol och duschstol. I dag provar vi ut dem.",
+   "ar": "يقوم المعالج المهني بتقييم حاجتك إلى كرسي متحرك نشط وكرسي للاستحمام. اليوم لدينا مباراة تجريبية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Den gamla rullstolen är tung och jag får ont i axlarna. Jag vill kunna ta mig till affären själv.",
+   "ar": "كان الكرسي المتحرك القديم ثقيلًا وأكتافي تؤلمني. أريد أن أكون قادرًا على الذهاب إلى المتجر بنفسي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hjälpmedel förskrivs utifrån behov och provas ut individuellt. Regionen ansvarar för rullstolar.",
+   "ar": "يتم وصف الأجهزة المساعدة وفقًا للاحتياجات ويتم تركيبها بشكل فردي. المنطقة مسؤولة عن الكراسي المتحركة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kostar det något? Jag har hört om egenavgift för hjälpmedel.",
+   "ar": "هل هناك أي تهمة؟ سمعت أن هناك دفعًا مشتركًا للأجهزة المساعدة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vissa hjälpmedel har egenavgift, andra är kostnadsfria. Vi informerar innan förskrivning.",
+   "ar": "تتمتع بعض الأجهزة المساعدة بدفع مشترك، والبعض الآخر مجاني. سنخبرك قبل إصدار الطلب."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hemma kommer jag inte in i badrummet med rullstolen. Dörren är för smal.",
+   "ar": "لا يمكن للكرسي المتحرك دخول الحمام في المنزل. الباب ضيق جداً."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då ansöker du om bostadsanpassningsbidrag hos kommunen för breddning av dörr och ramp vid entrén.",
+   "ar": "ثم تقوم بتقديم طلب للحصول على منحة التكيف السكني من المدينة لتوسيع الباب وبناء منحدر عند المدخل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hyresvärden måste väl godkänna? Jag bor i hyresrätt på andra våningen med hiss.",
+   "ar": "وهل يجب على المالك الموافقة عليه؟ أعيش في غرفة مستأجرة في الطابق الثاني بها مصعد."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Fastighetsägaren ska medge åtgärderna. Kommunen hjälper till med handlingarna och intyg från arbetsterapeut.",
+   "ar": "يجب على أصحاب العقارات الموافقة على هذه التدابير. توثيق المساعدة البلدية، مصدقة من طبيب العلاج المهني."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag behöver också griptång, strumppådragare och förhöjd toalettstol.",
+   "ar": "أحتاج أيضًا إلى ملقط، وخيط جورب، ومقعد مرحاض مرتفع."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Enkla hjälpmedel kan du köpa själv, men vi förskriver det som kräver utprovning för säkerheten.",
+   "ar": "يمكنك شراء أجهزة مساعدة بسيطة بنفسك، لكننا سنصفها لك إذا كنت بحاجة إلى تجربتها لضمان السلامة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om rullstolen går sönder på helgen, vem reparerar den?",
+   "ar": "إذا تعطل الكرسي المتحرك خلال عطلة نهاية الأسبوع، فمن سيصلحه؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hjälpmedelscentralen har jour för akuta fel. Numret står på rullstolens etikett.",
+   "ar": "مركز الأجهزة المساعدة جاهز للاستدعاء في حالة حدوث أعطال طارئة. الرقم موجود على بطاقة الكرسي المتحرك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag få elrullstol för längre sträckor utomhus? Jag orkar inte rulla långt.",
+   "ar": "هل يمكنني الحصول على كرسي متحرك كهربائي للمسافات الطويلة في الهواء الطلق؟ لم يكن لدي القوة لدفعها بعيدا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Elrullstol kräver bedömning av körförmåga, förvaring och laddning. Vi bokar en särskild utprovning.",
+   "ar": "يجب تقييم الكراسي المتحركة الكهربائية من حيث القدرة على القيادة والتخزين والشحن. نقوم بتحديد موعد خصيصًا للتركيب التجريبي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bra. Med rätt hjälpmedel kan jag fortsätta arbeta och träffa vänner.",
+   "ar": "نعم. وباستخدام الأجهزة المساعدة المناسبة، يمكنني الاستمرار في العمل ورؤية الأصدقاء."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Arbetsterapeuten har bedömt att du behöver en aktiv rullstol och duschstol. I dag provar vi ut dem.",
+   "answer_start": 15.49,
+   "answer_lang": "ar",
+   "answer_text": "يقوم المعالج المهني بتقييم حاجتك إلى كرسي متحرك نشط وكرسي للاستحمام. اليوم لدينا مباراة تجريبية.",
+   "end": 26.24
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 27.74,
+   "orig_lang": "ar",
+   "orig_text": "كان الكرسي المتحرك القديم ثقيلًا وأكتافي تؤلمني. أريد أن أكون قادرًا على الذهاب إلى المتجر بنفسي.",
+   "answer_start": 43.63,
+   "answer_lang": "sv",
+   "answer_text": "Den gamla rullstolen är tung och jag får ont i axlarna. Jag vill kunna ta mig till affären själv.",
+   "end": 51.52
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 53.02,
+   "orig_lang": "sv",
+   "orig_text": "Hjälpmedel förskrivs utifrån behov och provas ut individuellt. Regionen ansvarar för rullstolar.",
+   "answer_start": 70.34,
+   "answer_lang": "ar",
+   "answer_text": "يتم وصف الأجهزة المساعدة وفقًا للاحتياجات ويتم تركيبها بشكل فردي. المنطقة مسؤولة عن الكراسي المتحركة.",
+   "end": 81.45
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 82.95,
+   "orig_lang": "ar",
+   "orig_text": "هل هناك أي تهمة؟ سمعت أن هناك دفعًا مشتركًا للأجهزة المساعدة.",
+   "answer_start": 94.82,
+   "answer_lang": "sv",
+   "answer_text": "Kostar det något? Jag har hört om egenavgift för hjälpmedel.",
+   "end": 101.21
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 102.71,
+   "orig_lang": "sv",
+   "orig_text": "Vissa hjälpmedel har egenavgift, andra är kostnadsfria. Vi informerar innan förskrivning.",
+   "answer_start": 119.15,
+   "answer_lang": "ar",
+   "answer_text": "تتمتع بعض الأجهزة المساعدة بدفع مشترك، والبعض الآخر مجاني. سنخبرك قبل إصدار الطلب.",
+   "end": 128.75
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 130.25,
+   "orig_lang": "ar",
+   "orig_text": "لا يمكن للكرسي المتحرك دخول الحمام في المنزل. الباب ضيق جداً.",
+   "answer_start": 142.96,
+   "answer_lang": "sv",
+   "answer_text": "Hemma kommer jag inte in i badrummet med rullstolen. Dörren är för smal.",
+   "end": 149.88
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 151.38,
+   "orig_lang": "sv",
+   "orig_text": "Då ansöker du om bostadsanpassningsbidrag hos kommunen för breddning av dörr och ramp vid entrén.",
+   "answer_start": 164.72,
+   "answer_lang": "ar",
+   "answer_text": "ثم تقوم بتقديم طلب للحصول على منحة التكيف السكني من المدينة لتوسيع الباب وبناء منحدر عند المدخل.",
+   "end": 174.03
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 175.53,
+   "orig_lang": "ar",
+   "orig_text": "وهل يجب على المالك الموافقة عليه؟ أعيش في غرفة مستأجرة في الطابق الثاني بها مصعد.",
+   "answer_start": 189.37,
+   "answer_lang": "sv",
+   "answer_text": "Hyresvärden måste väl godkänna? Jag bor i hyresrätt på andra våningen med hiss.",
+   "end": 197.2
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 198.7,
+   "orig_lang": "sv",
+   "orig_text": "Fastighetsägaren ska medge åtgärderna. Kommunen hjälper till med handlingarna och intyg från arbetsterapeut.",
+   "answer_start": 215.46,
+   "answer_lang": "ar",
+   "answer_text": "يجب على أصحاب العقارات الموافقة على هذه التدابير. توثيق المساعدة البلدية، مصدقة من طبيب العلاج المهني.",
+   "end": 225.93
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 227.43,
+   "orig_lang": "ar",
+   "orig_text": "أحتاج أيضًا إلى ملقط، وخيط جورب، ومقعد مرحاض مرتفع.",
+   "answer_start": 237.9,
+   "answer_lang": "sv",
+   "answer_text": "Jag behöver också griptång, strumppådragare och förhöjd toalettstol.",
+   "end": 243.64
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 245.14,
+   "orig_lang": "sv",
+   "orig_text": "Enkla hjälpmedel kan du köpa själv, men vi förskriver det som kräver utprovning för säkerheten.",
+   "answer_start": 258.21,
+   "answer_lang": "ar",
+   "answer_text": "يمكنك شراء أجهزة مساعدة بسيطة بنفسك، لكننا سنصفها لك إذا كنت بحاجة إلى تجربتها لضمان السلامة.",
+   "end": 268.43
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 269.93,
+   "orig_lang": "ar",
+   "orig_text": "إذا تعطل الكرسي المتحرك خلال عطلة نهاية الأسبوع، فمن سيصلحه؟",
+   "answer_start": 280.49,
+   "answer_lang": "sv",
+   "answer_text": "Om rullstolen går sönder på helgen, vem reparerar den?",
+   "end": 285.36
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 286.86,
+   "orig_lang": "sv",
+   "orig_text": "Hjälpmedelscentralen har jour för akuta fel. Numret står på rullstolens etikett.",
+   "answer_start": 301.77,
+   "answer_lang": "ar",
+   "answer_text": "مركز الأجهزة المساعدة جاهز للاستدعاء في حالة حدوث أعطال طارئة. الرقم موجود على بطاقة الكرسي المتحرك.",
+   "end": 312.3
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 313.8,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني الحصول على كرسي متحرك كهربائي للمسافات الطويلة في الهواء الطلق؟ لم يكن لدي القوة لدفعها بعيدا.",
+   "answer_start": 330.82,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag få elrullstol för längre sträckor utomhus? Jag orkar inte rulla långt.",
+   "end": 338.24
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 339.74,
+   "orig_lang": "sv",
+   "orig_text": "Elrullstol kräver bedömning av körförmåga, förvaring och laddning. Vi bokar en särskild utprovning.",
+   "answer_start": 356.74,
+   "answer_lang": "ar",
+   "answer_text": "يجب تقييم الكراسي المتحركة الكهربائية من حيث القدرة على القيادة والتخزين والشحن. نقوم بتحديد موعد خصيصًا للتركيب التجريبي.",
+   "end": 368.74
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 370.24,
+   "orig_lang": "ar",
+   "orig_text": "نعم. وباستخدام الأجهزة المساعدة المناسبة، يمكنني الاستمرار في العمل ورؤية الأصدقاء.",
+   "answer_start": 385.53,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Med rätt hjälpmedel kan jag fortsätta arbeta och träffa vänner.",
+   "end": 391.8
+  }
+ ],
+ "duration": 394.04
+}

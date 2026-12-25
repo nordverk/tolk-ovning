@@ -1,0 +1,291 @@
+{
+ "title": "LSS支持申请评估 (LSS-ansökan)",
+ "lang": "ar",
+ "stem": "tolk-soc-lss-01-lss-ansokan",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen. Du ansöker om stöd enligt LSS, lagen om stöd och service till vissa funktionshindrade.",
+   "ar": "مرحباً. أنت تتقدم بطلب للحصول على الدعم بموجب قانون دعم وخدمات LSS للأشخاص ذوي الإعاقات المحددة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har autism och adhd. Jag klarar inte vardagen ensam, särskilt ekonomi, städning och kontakter.",
+   "ar": "لدي مرض التوحد و ADHD. لا أستطيع التعامل مع الحياة اليومية بمفردي، وخاصة الشؤون المالية والتنظيف والاتصالات."
+  },
+  {
+   "speaker": "soc",
+   "sv": "För LSS krävs att du tillhör personkretsen. Diagnosintyg från psykiatrin behövs i utredningen.",
+   "ar": "يتطلب LSS أن تنتمي إلى المجموعة المناسبة. يتطلب التحقيق دليلاً على التشخيص النفسي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har utredning från 2019. Behöver jag göra en ny? Den var väldigt jobbig.",
+   "ar": "لدي تقييم لعام ألفان وتسعة عشر. هل أحتاج إلى إجرائه مرة أخرى؟ كان الأمر صعبًا جدًا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Oftast räcker befintligt underlag. Vi kompletterar med aktuell funktionsbedömning hemma hos dig.",
+   "ar": "عادة ما تكون المواد الموجودة كافية. نحن نكمل التقييم الوظيفي الحالي الذي يتم إجراؤه في منزلك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vilka insatser kan jag få? Jag har hört om boendestöd och daglig verksamhet.",
+   "ar": "ما هي الخدمات التي يمكنني الحصول عليها؟ سمعت عن دعم الإسكان والبرامج النهارية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "LSS-insatser är till exempel personlig assistans, ledsagarservice, kontaktperson, daglig verksamhet och bostad med särskild service.",
+   "ar": "خدمات LSS مثل المساعدين الشخصيين وخدمات المرافقة والاتصالات والأنشطة اليومية وخدمات الإقامة الخاصة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Boendestöd är väl enligt socialtjänstlagen, inte LSS? Jag vill ha rätt stöd.",
+   "ar": "يعتمد دعم الإسكان على قانون الخدمات الاجتماعية، وليس LSS؟ أريد الحصول على الدعم المناسب."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Precis, boendestöd ges enligt SoL. Vi prövar båda lagarna så du får det stöd som bäst motsvarar behovet.",
+   "ar": "نعم، يعتمد دعم السكن على SoL. نقوم بمراجعة كلا القانونين في نفس الوقت حتى تحصل على الدعم الذي يناسب احتياجاتك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag behöver hjälp att komma igång på morgonen och att handla. Annars äter jag bara nudlar.",
+   "ar": "أحتاج إلى مساعدة للبدء والتسوق في الصباح. وإلا فأنا آكل الشعرية فقط."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi kartlägger vad du klarar själv, med påminnelser och med praktisk hjälp. Målet är självständighet och delaktighet.",
+   "ar": "نحن نقوم بفرز ما يمكنك القيام به بنفسك، وما يمكنك القيام به بعد أن يتم تذكيرك، وما تحتاج إلى مساعدة عملية بشأنه. الهدف هو الاستقلال والمشاركة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång tid tar utredningen? Jag har väntat länge på hjälp.",
+   "ar": "كم من الوقت سيستغرق التحقيق؟ لقد كنت أنتظر المساعدة لفترة طويلة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Handläggningen ska vara skyndsam, vanligtvis sex till åtta veckor. Beslutet kan överklagas till förvaltningsrätten.",
+   "ar": "يجب أن يكون العلاج سريعًا، عادةً من ستة إلى ثمانية أسابيع. ويجوز استئناف القرار أمام المحكمة الإدارية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kostar LSS-insatser något? Jag lever på aktivitetsersättning.",
+   "ar": "هل هناك أي رسوم لخدمات LSS؟ أنا أعيش على تعويض النشاط."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Insatserna är i princip avgiftsfria, men du betalar själv hyra, mat och fritidsaktiviteter.",
+   "ar": "الخدمة مجانية من حيث المبدأ، ولكنك تدفع تكاليف الإيجار والطعام والأنشطة الترفيهية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bra. Jag vill också ha en individuell plan så alla vet vem som gör vad.",
+   "ar": "نعم. أريد أيضًا خططًا شخصية حتى يعرف الجميع من يفعل ماذا."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen. Du ansöker om stöd enligt LSS, lagen om stöd och service till vissa funktionshindrade.",
+   "answer_start": 16.94,
+   "answer_lang": "ar",
+   "answer_text": "مرحباً. أنت تتقدم بطلب للحصول على الدعم بموجب قانون دعم وخدمات LSS للأشخاص ذوي الإعاقات المحددة.",
+   "end": 27.33
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 28.83,
+   "orig_lang": "ar",
+   "orig_text": "لدي مرض التوحد و ADHD. لا أستطيع التعامل مع الحياة اليومية بمفردي، وخاصة الشؤون المالية والتنظيف والاتصالات.",
+   "answer_start": 47.67,
+   "answer_lang": "sv",
+   "answer_text": "Jag har autism och adhd. Jag klarar inte vardagen ensam, särskilt ekonomi, städning och kontakter.",
+   "end": 57.77
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 59.27,
+   "orig_lang": "sv",
+   "orig_text": "För LSS krävs att du tillhör personkretsen. Diagnosintyg från psykiatrin behövs i utredningen.",
+   "answer_start": 77.1,
+   "answer_lang": "ar",
+   "answer_text": "يتطلب LSS أن تنتمي إلى المجموعة المناسبة. يتطلب التحقيق دليلاً على التشخيص النفسي.",
+   "end": 85.77
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 87.27,
+   "orig_lang": "ar",
+   "orig_text": "لدي تقييم لعام ألفان وتسعة عشر. هل أحتاج إلى إجرائه مرة أخرى؟ كان الأمر صعبًا جدًا.",
+   "answer_start": 104.1,
+   "answer_lang": "sv",
+   "answer_text": "Jag har utredning från 2019. Behöver jag göra en ny? Den var väldigt jobbig.",
+   "end": 113.54
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 115.04,
+   "orig_lang": "sv",
+   "orig_text": "Oftast räcker befintligt underlag. Vi kompletterar med aktuell funktionsbedömning hemma hos dig.",
+   "answer_start": 131.19,
+   "answer_lang": "ar",
+   "answer_text": "عادة ما تكون المواد الموجودة كافية. نحن نكمل التقييم الوظيفي الحالي الذي يتم إجراؤه في منزلك.",
+   "end": 140.79
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 142.29,
+   "orig_lang": "ar",
+   "orig_text": "ما هي الخدمات التي يمكنني الحصول عليها؟ سمعت عن دعم الإسكان والبرامج النهارية.",
+   "answer_start": 155.99,
+   "answer_lang": "sv",
+   "answer_text": "Vilka insatser kan jag få? Jag har hört om boendestöd och daglig verksamhet.",
+   "end": 163.51
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 165.01,
+   "orig_lang": "sv",
+   "orig_text": "LSS-insatser är till exempel personlig assistans, ledsagarservice, kontaktperson, daglig verksamhet och bostad med särskild service.",
+   "answer_start": 184.25,
+   "answer_lang": "ar",
+   "answer_text": "خدمات LSS مثل المساعدين الشخصيين وخدمات المرافقة والاتصالات والأنشطة اليومية وخدمات الإقامة الخاصة.",
+   "end": 193.59
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 195.09,
+   "orig_lang": "ar",
+   "orig_text": "يعتمد دعم الإسكان على قانون الخدمات الاجتماعية، وليس LSS؟ أريد الحصول على الدعم المناسب.",
+   "answer_start": 210.94,
+   "answer_lang": "sv",
+   "answer_text": "Boendestöd är väl enligt socialtjänstlagen, inte LSS? Jag vill ha rätt stöd.",
+   "end": 219.12
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 220.62,
+   "orig_lang": "sv",
+   "orig_text": "Precis, boendestöd ges enligt SoL. Vi prövar båda lagarna så du får det stöd som bäst motsvarar behovet.",
+   "answer_start": 238.62,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يعتمد دعم السكن على SoL. نقوم بمراجعة كلا القانونين في نفس الوقت حتى تحصل على الدعم الذي يناسب احتياجاتك.",
+   "end": 250.04
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 251.54,
+   "orig_lang": "ar",
+   "orig_text": "أحتاج إلى مساعدة للبدء والتسوق في الصباح. وإلا فأنا آكل الشعرية فقط.",
+   "answer_start": 265.09,
+   "answer_lang": "sv",
+   "answer_text": "Jag behöver hjälp att komma igång på morgonen och att handla. Annars äter jag bara nudlar.",
+   "end": 272.33
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 273.83,
+   "orig_lang": "sv",
+   "orig_text": "Vi kartlägger vad du klarar själv, med påminnelser och med praktisk hjälp. Målet är självständighet och delaktighet.",
+   "answer_start": 291.95,
+   "answer_lang": "ar",
+   "answer_text": "نحن نقوم بفرز ما يمكنك القيام به بنفسك، وما يمكنك القيام به بعد أن يتم تذكيرك، وما تحتاج إلى مساعدة عملية بشأنه. الهدف هو الاستقلال والمشاركة.",
+   "end": 307.02
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 308.52,
+   "orig_lang": "ar",
+   "orig_text": "كم من الوقت سيستغرق التحقيق؟ لقد كنت أنتظر المساعدة لفترة طويلة.",
+   "answer_start": 320.72,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid tar utredningen? Jag har väntat länge på hjälp.",
+   "end": 327.42
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 328.92,
+   "orig_lang": "sv",
+   "orig_text": "Handläggningen ska vara skyndsam, vanligtvis sex till åtta veckor. Beslutet kan överklagas till förvaltningsrätten.",
+   "answer_start": 347.37,
+   "answer_lang": "ar",
+   "answer_text": "يجب أن يكون العلاج سريعًا، عادةً من ستة إلى ثمانية أسابيع. ويجوز استئناف القرار أمام المحكمة الإدارية.",
+   "end": 357.6
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 359.1,
+   "orig_lang": "ar",
+   "orig_text": "هل هناك أي رسوم لخدمات LSS؟ أنا أعيش على تعويض النشاط.",
+   "answer_start": 370.64,
+   "answer_lang": "sv",
+   "answer_text": "Kostar LSS-insatser något? Jag lever på aktivitetsersättning.",
+   "end": 378.18
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 379.68,
+   "orig_lang": "sv",
+   "orig_text": "Insatserna är i princip avgiftsfria, men du betalar själv hyra, mat och fritidsaktiviteter.",
+   "answer_start": 393.92,
+   "answer_lang": "ar",
+   "answer_text": "الخدمة مجانية من حيث المبدأ، ولكنك تدفع تكاليف الإيجار والطعام والأنشطة الترفيهية.",
+   "end": 402.18
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 403.68,
+   "orig_lang": "ar",
+   "orig_text": "نعم. أريد أيضًا خططًا شخصية حتى يعرف الجميع من يفعل ماذا.",
+   "answer_start": 415.88,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Jag vill också ha en individuell plan så alla vet vem som gör vad.",
+   "end": 422.53
+  }
+ ],
+ "duration": 424.74
+}

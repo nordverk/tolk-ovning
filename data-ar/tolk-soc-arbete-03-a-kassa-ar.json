@@ -1,0 +1,291 @@
+{
+ "title": "失业保险 a-kassa 申请 (A-kassa)",
+ "lang": "ar",
+ "stem": "tolk-soc-arbete-03-a-kassa",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du ansöker om ersättning från a-kassan. Vi kontrollerar arbetsvillkor, medlemskap och inkomst.",
+   "ar": "يمكنك التقدم بطلب للحصول على إعانات التأمين ضد البطالة. نحن نتحقق من ظروف العمل والعضوية والدخل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har varit medlem i två år och arbetat heltid i 18 månader. Lönen var 28 000 kronor.",
+   "ar": "لقد كنت عضوًا لمدة عامين وعملت بدوام كامل لمدة ثمانية عشر شهرًا. الراتب ثمانية وعشرون ألف كرونة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Arbetsvillkoret kräver arbete i viss omfattning under ramtiden. Ersättningen är inkomstbaserad upp till taket.",
+   "ar": "تتطلب ظروف العمل قدرًا معينًا من العمل خلال فترة الإطار. يتم احتساب البدلات على أساس الدخل حتى الحد الأقصى."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur mycket får jag och hur länge? Jag har hört 300 dagar.",
+   "ar": "كم يمكنني الحصول عليه وإلى متى؟ سمعت ثلاثمائة يوم."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ersättningsperioden är 300 dagar, 450 om du har barn under 18 år. Nivån trappas ned efter 100 och 200 dagar.",
+   "ar": "مدة الدعم هي ثلاثمائة يوم، وأربعمائة وخمسون يوم إذا كان هناك أطفال أقل من ثمانية عشر سنة. تنخفض المستويات بعد مائة ومائتي يوم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag fick avgångsvederlag tre månadslöner. Påverkar det startdatumet?",
+   "ar": "لقد تلقيت راتب ثلاثة أشهر كمكافأة نهاية الخدمة. هل يؤثر على تاريخ البدء؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Avgångsvederlag kan skjuta upp ersättningen. Skicka anställningsavtal och slutlönespecifikation.",
+   "ar": "قد يؤدي تعويض نهاية الخدمة إلى تأجيل الفوائد. يرجى إرسال عقد العمل وقسيمة الراتب النهائية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Karensdagar då? Jag har hört om sex dagars karens.",
+   "ar": "وماذا عن فترة الانتظار؟ سمعت عن الانتظار لمدة ستة أيام."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Sex karensdagar gäller innan ersättning betalas, om du uppfyller villkoren.",
+   "ar": "عند استيفاء الشروط، تكون هناك فترة انتظار مدتها ستة أيام قبل دفع الراتب."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag arbetar extra timmar på helger ibland. Hur redovisar jag det på tidrapporten?",
+   "ar": "أعمل أحيانًا بشكل إضافي في عطلات نهاية الأسبوع. كيف يمكنني أن أعلن ذلك في تقرير الوقت؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Allt arbete redovisas på kassakortet. Ersättningen minskas med arbetade timmar, felaktiga uppgifter kan ge återkrav.",
+   "ar": "يتم الإعلان عن جميع الأعمال على بطاقة التأمين. يتم تقليل الفوائد حسب ساعات العمل ويمكن أن تؤدي المعلومات غير الصحيحة إلى عمليات استرداد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag säger upp mig själv i framtiden, blir jag avstängd då?",
+   "ar": "إذا استقلت من نفسي في المستقبل، هل سيتم إيقاف راتبي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Egen uppsägning utan giltig anledning ger avstängning, vanligtvis 45 ersättningsdagar.",
+   "ar": "إذا قمت بالاستقالة دون أسباب مبررة، فسيتم تعليق راتبك، وعادة ما يكون هذا البدل لمدة خمسة وأربعين يومًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag söker jobb aktivt och rapporterar till Arbetsförmedlingen varje månad.",
+   "ar": "أبحث بنشاط عن عمل وأقدم تقريرًا إلى مكتب التوظيف كل شهر."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Beslut kommer inom tre veckor om handlingarna är kompletta. Utbetalning sker var fjärde vecka.",
+   "ar": "سيتم اتخاذ القرار في غضون ثلاثة أسابيع بمجرد اكتمال المستندات. تتم الدفعات كل أربعة أسابيع."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Skicka beslutet med förklaring så jag förstår beräkningen.",
+   "ar": "شكرًا. برجاء إرسال القرار مع التوضيح حتى أفهم الحسابات."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du ansöker om ersättning från a-kassan. Vi kontrollerar arbetsvillkor, medlemskap och inkomst.",
+   "answer_start": 17.27,
+   "answer_lang": "ar",
+   "answer_text": "يمكنك التقدم بطلب للحصول على إعانات التأمين ضد البطالة. نحن نتحقق من ظروف العمل والعضوية والدخل.",
+   "end": 27.4
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 28.9,
+   "orig_lang": "ar",
+   "orig_text": "لقد كنت عضوًا لمدة عامين وعملت بدوام كامل لمدة ثمانية عشر شهرًا. الراتب ثمانية وعشرون ألف كرونة.",
+   "answer_start": 45.5,
+   "answer_lang": "sv",
+   "answer_text": "Jag har varit medlem i två år och arbetat heltid i 18 månader. Lönen var 28 000 kronor.",
+   "end": 55.08
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 56.58,
+   "orig_lang": "sv",
+   "orig_text": "Arbetsvillkoret kräver arbete i viss omfattning under ramtiden. Ersättningen är inkomstbaserad upp till taket.",
+   "answer_start": 74.89,
+   "answer_lang": "ar",
+   "answer_text": "تتطلب ظروف العمل قدرًا معينًا من العمل خلال فترة الإطار. يتم احتساب البدلات على أساس الدخل حتى الحد الأقصى.",
+   "end": 85.43
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 86.93,
+   "orig_lang": "ar",
+   "orig_text": "كم يمكنني الحصول عليه وإلى متى؟ سمعت ثلاثمائة يوم.",
+   "answer_start": 97.3,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket får jag och hur länge? Jag har hört 300 dagar.",
+   "end": 103.72
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 105.22,
+   "orig_lang": "sv",
+   "orig_text": "Ersättningsperioden är 300 dagar, 450 om du har barn under 18 år. Nivån trappas ned efter 100 och 200 dagar.",
+   "answer_start": 127.12,
+   "answer_lang": "ar",
+   "answer_text": "مدة الدعم هي ثلاثمائة يوم، وأربعمائة وخمسون يوم إذا كان هناك أطفال أقل من ثمانية عشر سنة. تنخفض المستويات بعد مائة ومائتي يوم.",
+   "end": 140.34
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 141.84,
+   "orig_lang": "ar",
+   "orig_text": "لقد تلقيت راتب ثلاثة أشهر كمكافأة نهاية الخدمة. هل يؤثر على تاريخ البدء؟",
+   "answer_start": 155.39,
+   "answer_lang": "sv",
+   "answer_text": "Jag fick avgångsvederlag tre månadslöner. Påverkar det startdatumet?",
+   "end": 163.13
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 164.63,
+   "orig_lang": "sv",
+   "orig_text": "Avgångsvederlag kan skjuta upp ersättningen. Skicka anställningsavtal och slutlönespecifikation.",
+   "answer_start": 180.98,
+   "answer_lang": "ar",
+   "answer_text": "قد يؤدي تعويض نهاية الخدمة إلى تأجيل الفوائد. يرجى إرسال عقد العمل وقسيمة الراتب النهائية.",
+   "end": 190.08
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 191.58,
+   "orig_lang": "ar",
+   "orig_text": "وماذا عن فترة الانتظار؟ سمعت عن الانتظار لمدة ستة أيام.",
+   "answer_start": 203.36,
+   "answer_lang": "sv",
+   "answer_text": "Karensdagar då? Jag har hört om sex dagars karens.",
+   "end": 209.56
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 211.06,
+   "orig_lang": "sv",
+   "orig_text": "Sex karensdagar gäller innan ersättning betalas, om du uppfyller villkoren.",
+   "answer_start": 223.0,
+   "answer_lang": "ar",
+   "answer_text": "عند استيفاء الشروط، تكون هناك فترة انتظار مدتها ستة أيام قبل دفع الراتب.",
+   "end": 230.39
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 231.89,
+   "orig_lang": "ar",
+   "orig_text": "أعمل أحيانًا بشكل إضافي في عطلات نهاية الأسبوع. كيف يمكنني أن أعلن ذلك في تقرير الوقت؟",
+   "answer_start": 246.29,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetar extra timmar på helger ibland. Hur redovisar jag det på tidrapporten?",
+   "end": 254.05
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 255.55,
+   "orig_lang": "sv",
+   "orig_text": "Allt arbete redovisas på kassakortet. Ersättningen minskas med arbetade timmar, felaktiga uppgifter kan ge återkrav.",
+   "answer_start": 274.98,
+   "answer_lang": "ar",
+   "answer_text": "يتم الإعلان عن جميع الأعمال على بطاقة التأمين. يتم تقليل الفوائد حسب ساعات العمل ويمكن أن تؤدي المعلومات غير الصحيحة إلى عمليات استرداد.",
+   "end": 287.72
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 289.22,
+   "orig_lang": "ar",
+   "orig_text": "إذا استقلت من نفسي في المستقبل، هل سيتم إيقاف راتبي؟",
+   "answer_start": 298.8,
+   "answer_lang": "sv",
+   "answer_text": "Om jag säger upp mig själv i framtiden, blir jag avstängd då?",
+   "end": 303.89
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 305.39,
+   "orig_lang": "sv",
+   "orig_text": "Egen uppsägning utan giltig anledning ger avstängning, vanligtvis 45 ersättningsdagar.",
+   "answer_start": 319.07,
+   "answer_lang": "ar",
+   "answer_text": "إذا قمت بالاستقالة دون أسباب مبررة، فسيتم تعليق راتبك، وعادة ما يكون هذا البدل لمدة خمسة وأربعين يومًا.",
+   "end": 329.99
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 331.49,
+   "orig_lang": "ar",
+   "orig_text": "أبحث بنشاط عن عمل وأقدم تقريرًا إلى مكتب التوظيف كل شهر.",
+   "answer_start": 341.3,
+   "answer_lang": "sv",
+   "answer_text": "Jag söker jobb aktivt och rapporterar till Arbetsförmedlingen varje månad.",
+   "end": 347.37
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 348.87,
+   "orig_lang": "sv",
+   "orig_text": "Beslut kommer inom tre veckor om handlingarna är kompletta. Utbetalning sker var fjärde vecka.",
+   "answer_start": 364.34,
+   "answer_lang": "ar",
+   "answer_text": "سيتم اتخاذ القرار في غضون ثلاثة أسابيع بمجرد اكتمال المستندات. تتم الدفعات كل أربعة أسابيع.",
+   "end": 373.96
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 375.46,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. برجاء إرسال القرار مع التوضيح حتى أفهم الحسابات.",
+   "answer_start": 387.19,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Skicka beslutet med förklaring så jag förstår beräkningen.",
+   "end": 393.31
+  }
+ ],
+ "duration": 395.54
+}

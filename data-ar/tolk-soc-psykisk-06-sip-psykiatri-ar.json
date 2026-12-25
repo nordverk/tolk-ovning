@@ -1,0 +1,291 @@
+{
+ "title": "精神科SIP协调计划 (SIP psykiatri)",
+ "lang": "ar",
+ "stem": "tolk-soc-psykisk-06-sip-psykiatri",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkomna till SIP-möte. Psykiatri, socialtjänst och du ska göra en samordnad individuell plan.",
+   "ar": "مرحبًا بك في اجتماعات SIP. الطب النفسي والخدمات الاجتماعية وتقوم بوضع خطة فردية منسقة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har schizoaffektiv sjukdom. Medicin, boendestöd och sysselsättning måste hänga ihop.",
+   "ar": "لدي اضطراب فصامي عاطفي. يجب أن تكون الأدوية والدعم السكني والأنشطة متماسكة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "SIP är din plan. Vi skriver mål, vem som gör vad och uppföljning. Du godkänner planen.",
+   "ar": "SIP هي خطتك. نكتب الأهداف، ومن يفعل ماذا، ونتابعها. أنت توافق على الخطة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Psykiatrin byter läkare ofta. Jag måste berätta min historia om och om igen.",
+   "ar": "الأطباء النفسيين غالبا ما يغيرون الأطباء. يجب أن أقول التاريخ مرارا وتكرارا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Fast vårdkontakt utses i psykiatrin. Krisplan med varningssignaler delas med boendestöd med ditt samtycke.",
+   "ar": "تعيين شخص اتصال طبي دائم لقسم الطب النفسي. تتم مشاركة العلامات التحذيرية لخطة الأزمات مع دعم الإسكان بموافقتك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Boendestöd tre gånger i veckan fungerar bra. Sysselsättning vill jag öka till tre dagar.",
+   "ar": "يتوفر دعم السكن ثلاث مرات في الأسبوع. أريد تمديد الحدث إلى ثلاثة أيام."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Socialtjänsten ansvarar för boendestöd och sysselsättning, regionen för vård och medicin. Ansvarsfördelningen skrivs tydligt.",
+   "ar": "الخدمات الاجتماعية مسؤولة عن أنشطة دعم الإسكان والمنطقة مسؤولة عن الأدوية الطبية. يتم تعيين المسؤوليات بوضوح."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ekonomin med sjukersättning och bostadstillägg är stabil nu. God man hjälper räkningar.",
+   "ar": "إعانة الإسكان التعويض عن المرض الاقتصاد الآن مستقر. الأوصياء يساعدون في الفواتير."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ekonomi och bostad följs upp i planen. Vid inläggning på psykiatrin meddelas boendestöd och god man.",
+   "ar": "متابعة برنامج السكن الميسر. إخطار الاستشفاء النفسي إلى دعم الإسكان والأوصياء."
+  },
+  {
+   "speaker": "client",
+   "sv": "Anhöriga ska kontaktas vid kris, min syster i Sverige. Skriv hennes nummer i planen.",
+   "ar": "قريب الاتصال في الأزمات، أختي في السويد. ضع رقمها في الخطة"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Anhörigkontakt och samtycke dokumenteras. Du kan ändra samtycke när som helst.",
+   "ar": "سجلات موافقة جهة الاتصال النسبية. يمكنك تغيير موافقتك في أي وقت."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mål för året: stabil hälsa, egen lägenhet kvar och praktik på bibliotek.",
+   "ar": "أهداف هذا العام: الصحة الجيدة والاستقرار، والاحتفاظ بشقتي الخاصة، والتدريب في المكتبة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Målen bryts ned i delmål med datum. Uppföljning av SIP om tre månader, eller tidigare vid förändring.",
+   "ar": "يتم تقسيم الأهداف إلى أهداف فرعية مع التواريخ. قم بمتابعة SIP خلال ثلاثة أشهر، وستحدث التغييرات مبكرًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag får kopia av planen på papper. Digitala system är svåra för mig.",
+   "ar": "أحصل على نسخة ورقية من الخطة. أنظمة الأرقام صعبة بالنسبة لي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Planen skickas hem och finns i journalen. Kontaktpersoner med telefonnummer står på första sidan.",
+   "ar": "يتم إرسال الخطط إلى المنزل ووضعها في السجلات الطبية. رقم التواصل موجود في الصفحة الأولى."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. När alla samarbetar känner jag mig tryggare i vardagen.",
+   "ar": "شكرًا. أشعر براحة أكبر كل يوم عندما يعمل الجميع معًا."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkomna till SIP-möte. Psykiatri, socialtjänst och du ska göra en samordnad individuell plan.",
+   "answer_start": 17.22,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا بك في اجتماعات SIP. الطب النفسي والخدمات الاجتماعية وتقوم بوضع خطة فردية منسقة.",
+   "end": 26.68
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 28.18,
+   "orig_lang": "ar",
+   "orig_text": "لدي اضطراب فصامي عاطفي. يجب أن تكون الأدوية والدعم السكني والأنشطة متماسكة.",
+   "answer_start": 42.3,
+   "answer_lang": "sv",
+   "answer_text": "Jag har schizoaffektiv sjukdom. Medicin, boendestöd och sysselsättning måste hänga ihop.",
+   "end": 50.8
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 52.3,
+   "orig_lang": "sv",
+   "orig_text": "SIP är din plan. Vi skriver mål, vem som gör vad och uppföljning. Du godkänner planen.",
+   "answer_start": 71.22,
+   "answer_lang": "ar",
+   "answer_text": "SIP هي خطتك. نكتب الأهداف، ومن يفعل ماذا، ونتابعها. أنت توافق على الخطة.",
+   "end": 81.35
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 82.85,
+   "orig_lang": "ar",
+   "orig_text": "الأطباء النفسيين غالبا ما يغيرون الأطباء. يجب أن أقول التاريخ مرارا وتكرارا.",
+   "answer_start": 96.55,
+   "answer_lang": "sv",
+   "answer_text": "Psykiatrin byter läkare ofta. Jag måste berätta min historia om och om igen.",
+   "end": 104.04
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 105.54,
+   "orig_lang": "sv",
+   "orig_text": "Fast vårdkontakt utses i psykiatrin. Krisplan med varningssignaler delas med boendestöd med ditt samtycke.",
+   "answer_start": 123.25,
+   "answer_lang": "ar",
+   "answer_text": "تعيين شخص اتصال طبي دائم لقسم الطب النفسي. تتم مشاركة العلامات التحذيرية لخطة الأزمات مع دعم الإسكان بموافقتك.",
+   "end": 134.57
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 136.07,
+   "orig_lang": "ar",
+   "orig_text": "يتوفر دعم السكن ثلاث مرات في الأسبوع. أريد تمديد الحدث إلى ثلاثة أيام.",
+   "answer_start": 149.44,
+   "answer_lang": "sv",
+   "answer_text": "Boendestöd tre gånger i veckan fungerar bra. Sysselsättning vill jag öka till tre dagar.",
+   "end": 157.75
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 159.25,
+   "orig_lang": "sv",
+   "orig_text": "Socialtjänsten ansvarar för boendestöd och sysselsättning, regionen för vård och medicin. Ansvarsfördelningen skrivs tydligt.",
+   "answer_start": 179.52,
+   "answer_lang": "ar",
+   "answer_text": "الخدمات الاجتماعية مسؤولة عن أنشطة دعم الإسكان والمنطقة مسؤولة عن الأدوية الطبية. يتم تعيين المسؤوليات بوضوح.",
+   "end": 190.8
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 192.3,
+   "orig_lang": "ar",
+   "orig_text": "إعانة الإسكان التعويض عن المرض الاقتصاد الآن مستقر. الأوصياء يساعدون في الفواتير.",
+   "answer_start": 206.51,
+   "answer_lang": "sv",
+   "answer_text": "Ekonomin med sjukersättning och bostadstillägg är stabil nu. God man hjälper räkningar.",
+   "end": 214.96
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 216.46,
+   "orig_lang": "sv",
+   "orig_text": "Ekonomi och bostad följs upp i planen. Vid inläggning på psykiatrin meddelas boendestöd och god man.",
+   "answer_start": 233.42,
+   "answer_lang": "ar",
+   "answer_text": "متابعة برنامج السكن الميسر. إخطار الاستشفاء النفسي إلى دعم الإسكان والأوصياء.",
+   "end": 241.43
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 242.93,
+   "orig_lang": "ar",
+   "orig_text": "قريب الاتصال في الأزمات، أختي في السويد. ضع رقمها في الخطة",
+   "answer_start": 255.27,
+   "answer_lang": "sv",
+   "answer_text": "Anhöriga ska kontaktas vid kris, min syster i Sverige. Skriv hennes nummer i planen.",
+   "end": 263.62
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 265.12,
+   "orig_lang": "sv",
+   "orig_text": "Anhörigkontakt och samtycke dokumenteras. Du kan ändra samtycke när som helst.",
+   "answer_start": 279.75,
+   "answer_lang": "ar",
+   "answer_text": "سجلات موافقة جهة الاتصال النسبية. يمكنك تغيير موافقتك في أي وقت.",
+   "end": 287.79
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 289.29,
+   "orig_lang": "ar",
+   "orig_text": "أهداف هذا العام: الصحة الجيدة والاستقرار، والاحتفاظ بشقتي الخاصة، والتدريب في المكتبة.",
+   "answer_start": 303.64,
+   "answer_lang": "sv",
+   "answer_text": "Mål för året: stabil hälsa, egen lägenhet kvar och praktik på bibliotek.",
+   "end": 310.67
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 312.17,
+   "orig_lang": "sv",
+   "orig_text": "Målen bryts ned i delmål med datum. Uppföljning av SIP om tre månader, eller tidigare vid förändring.",
+   "answer_start": 330.82,
+   "answer_lang": "ar",
+   "answer_text": "يتم تقسيم الأهداف إلى أهداف فرعية مع التواريخ. قم بمتابعة SIP خلال ثلاثة أشهر، وستحدث التغييرات مبكرًا.",
+   "end": 341.79
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 343.29,
+   "orig_lang": "ar",
+   "orig_text": "أحصل على نسخة ورقية من الخطة. أنظمة الأرقام صعبة بالنسبة لي.",
+   "answer_start": 355.35,
+   "answer_lang": "sv",
+   "answer_text": "Jag får kopia av planen på papper. Digitala system är svåra för mig.",
+   "end": 362.79
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 364.29,
+   "orig_lang": "sv",
+   "orig_text": "Planen skickas hem och finns i journalen. Kontaktpersoner med telefonnummer står på första sidan.",
+   "answer_start": 379.89,
+   "answer_lang": "ar",
+   "answer_text": "يتم إرسال الخطط إلى المنزل ووضعها في السجلات الطبية. رقم التواصل موجود في الصفحة الأولى.",
+   "end": 388.75
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 390.25,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. أشعر براحة أكبر كل يوم عندما يعمل الجميع معًا.",
+   "answer_start": 401.32,
+   "answer_lang": "sv",
+   "answer_text": "Tack. När alla samarbetar känner jag mig tryggare i vardagen.",
+   "end": 407.36
+  }
+ ],
+ "duration": 409.59
+}

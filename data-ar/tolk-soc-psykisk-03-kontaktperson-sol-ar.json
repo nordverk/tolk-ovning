@@ -1,0 +1,291 @@
+{
+ "title": "SoL联系人心理健康 (Kontaktperson SoL)",
+ "lang": "ar",
+ "stem": "tolk-soc-psykisk-03-kontaktperson-sol",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har beviljats kontaktperson enligt socialtjänstlagen för social samvaro och stöd i vardagen.",
+   "ar": "لقد تمت الموافقة عليك كجهة اتصال SoL للتفاعل الاجتماعي والدعم اليومي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har depression och ångest och träffar nästan ingen. Familjen bor i Kina.",
+   "ar": "كنت أعاني من الاكتئاب والقلق ولم أر أحداً إلا نادراً. عائلتي تعيش في الصين."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kontaktpersonen träffar dig två gånger i månaden för promenad, fika eller kulturaktivitet.",
+   "ar": "تقابلك جهات الاتصال مرتين في الشهر للتنزه أو تناول القهوة أو المناسبات الثقافية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Är kontaktpersonen utbildad i psykisk ohälsa? Jag vill inte förklara allt från början.",
+   "ar": "هل جهة الاتصال مدربة في مجال الصحة العقلية؟ لا أريد أن أشرح كل شيء من الصفر."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kontaktpersoner får introduktion och handledning. Matchning sker efter intressen och erfarenhet.",
+   "ar": "يتم تقديم جهات الاتصال وتوجيهها. المباراة حسب تجربة الفائدة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag tycker om natur och fotografering. En lugn person passar mig bäst.",
+   "ar": "أحب الطبيعة والتصوير الفوتوغرافي. الأشخاص الهادئون يناسبونني أكثر."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi föreslår en kontaktperson med samma intressen. Ni provar tre träffar och utvärderar.",
+   "ar": "نوصي بالاتصالات ذات الاهتمامات المماثلة. تحاول الالتقاء والتقييم ثلاث مرات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan kontaktpersonen följa med till vårdcentralen eller myndigheter som stöd?",
+   "ar": "هل يمكن لشخص الاتصال مرافقتي إلى المركز الصحي أو المنشأة للحصول على الدعم؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Socialt stöd vid besök kan ingå om det skrivs i planen, men inte terapi eller myndighetsbeslut.",
+   "ar": "قد يتم تضمين الزيارات المصاحبة للحصول على الدعم الاجتماعي إذا كانت محددة في الخطة، ولكنها ليست قرارًا علاجيًا أو مؤسسيًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Sekretess gäller väl? Jag berättar privata saker när vi promenerar.",
+   "ar": "السرية تنطبق، أليس كذلك؟ أثناء المشي أروي قصصًا شخصية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kontaktpersonen har tystnadsplikt. Vid allvarlig oro för din säkerhet kontaktas handläggaren.",
+   "ar": "يخضع الأشخاص الذين يتم الاتصال بهم لالتزامات السرية. اتصل بالمقيم إذا كانت لديك مخاوف جدية بشأن سلامتك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om vi inte trivs ihop, kan jag byta utan att det blir konstigt?",
+   "ar": "إذا لم نتمكن من الانسجام، فهل يمكننا أن نتغير دون إحراج؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, meddela handläggaren så ordnar vi ny matchning. Relationen ska kännas trygg för båda.",
+   "ar": "نعم، قم بإبلاغ المقيم لتحديد موعد مباراة جديدة. يجب أن تكون العلاقات آمنة لكلا الطرفين."
+  },
+  {
+   "speaker": "client",
+   "sv": "Målet är att jag vågar gå till träffpunkten själv så småningom.",
+   "ar": "الهدف هو أن أجرؤ أخيرًا على الذهاب إلى مركز الأنشطة بمفردي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kontaktperson kan vara brygga till andra sociala sammanhang. Uppföljning om sex månader.",
+   "ar": "يمكن أن تكون جهات الاتصال بمثابة جسر للتواصل الاجتماعي الآخر. متابعة لمدة ستة أشهر."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. En människa som väntar på mig gör veckan lättare.",
+   "ar": "شكرًا. وجود شخص ينتظرني يجعل الأسبوع أسهل."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har beviljats kontaktperson enligt socialtjänstlagen för social samvaro och stöd i vardagen.",
+   "answer_start": 13.2,
+   "answer_lang": "ar",
+   "answer_text": "لقد تمت الموافقة عليك كجهة اتصال SoL للتفاعل الاجتماعي والدعم اليومي.",
+   "end": 20.04
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 21.54,
+   "orig_lang": "ar",
+   "orig_text": "كنت أعاني من الاكتئاب والقلق ولم أر أحداً إلا نادراً. عائلتي تعيش في الصين.",
+   "answer_start": 34.77,
+   "answer_lang": "sv",
+   "answer_text": "Jag har depression och ångest och träffar nästan ingen. Familjen bor i Kina.",
+   "end": 42.34
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 43.84,
+   "orig_lang": "sv",
+   "orig_text": "Kontaktpersonen träffar dig två gånger i månaden för promenad, fika eller kulturaktivitet.",
+   "answer_start": 56.99,
+   "answer_lang": "ar",
+   "answer_text": "تقابلك جهات الاتصال مرتين في الشهر للتنزه أو تناول القهوة أو المناسبات الثقافية.",
+   "end": 64.58
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 66.08,
+   "orig_lang": "ar",
+   "orig_text": "هل جهة الاتصال مدربة في مجال الصحة العقلية؟ لا أريد أن أشرح كل شيء من الصفر.",
+   "answer_start": 79.96,
+   "answer_lang": "sv",
+   "answer_text": "Är kontaktpersonen utbildad i psykisk ohälsa? Jag vill inte förklara allt från början.",
+   "end": 88.15
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 89.65,
+   "orig_lang": "sv",
+   "orig_text": "Kontaktpersoner får introduktion och handledning. Matchning sker efter intressen och erfarenhet.",
+   "answer_start": 105.8,
+   "answer_lang": "ar",
+   "answer_text": "يتم تقديم جهات الاتصال وتوجيهها. المباراة حسب تجربة الفائدة.",
+   "end": 113.1
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 114.6,
+   "orig_lang": "ar",
+   "orig_text": "أحب الطبيعة والتصوير الفوتوغرافي. الأشخاص الهادئون يناسبونني أكثر.",
+   "answer_start": 127.36,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker om natur och fotografering. En lugn person passar mig bäst.",
+   "end": 134.47
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 135.97,
+   "orig_lang": "sv",
+   "orig_text": "Vi föreslår en kontaktperson med samma intressen. Ni provar tre träffar och utvärderar.",
+   "answer_start": 151.66,
+   "answer_lang": "ar",
+   "answer_text": "نوصي بالاتصالات ذات الاهتمامات المماثلة. تحاول الالتقاء والتقييم ثلاث مرات.",
+   "end": 159.7
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 161.2,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكن لشخص الاتصال مرافقتي إلى المركز الصحي أو المنشأة للحصول على الدعم؟",
+   "answer_start": 173.02,
+   "answer_lang": "sv",
+   "answer_text": "Kan kontaktpersonen följa med till vårdcentralen eller myndigheter som stöd?",
+   "end": 178.86
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 180.36,
+   "orig_lang": "sv",
+   "orig_text": "Socialt stöd vid besök kan ingå om det skrivs i planen, men inte terapi eller myndighetsbeslut.",
+   "answer_start": 194.8,
+   "answer_lang": "ar",
+   "answer_text": "قد يتم تضمين الزيارات المصاحبة للحصول على الدعم الاجتماعي إذا كانت محددة في الخطة، ولكنها ليست قرارًا علاجيًا أو مؤسسيًا.",
+   "end": 206.25
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 207.75,
+   "orig_lang": "ar",
+   "orig_text": "السرية تنطبق، أليس كذلك؟ أثناء المشي أروي قصصًا شخصية.",
+   "answer_start": 220.46,
+   "answer_lang": "sv",
+   "answer_text": "Sekretess gäller väl? Jag berättar privata saker när vi promenerar.",
+   "end": 227.55
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 229.05,
+   "orig_lang": "sv",
+   "orig_text": "Kontaktpersonen har tystnadsplikt. Vid allvarlig oro för din säkerhet kontaktas handläggaren.",
+   "answer_start": 245.1,
+   "answer_lang": "ar",
+   "answer_text": "يخضع الأشخاص الذين يتم الاتصال بهم لالتزامات السرية. اتصل بالمقيم إذا كانت لديك مخاوف جدية بشأن سلامتك.",
+   "end": 256.05
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 257.55,
+   "orig_lang": "ar",
+   "orig_text": "إذا لم نتمكن من الانسجام، فهل يمكننا أن نتغير دون إحراج؟",
+   "answer_start": 267.13,
+   "answer_lang": "sv",
+   "answer_text": "Om vi inte trivs ihop, kan jag byta utan att det blir konstigt?",
+   "end": 272.36
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 273.86,
+   "orig_lang": "sv",
+   "orig_text": "Ja, meddela handläggaren så ordnar vi ny matchning. Relationen ska kännas trygg för båda.",
+   "answer_start": 289.05,
+   "answer_lang": "ar",
+   "answer_text": "نعم، قم بإبلاغ المقيم لتحديد موعد مباراة جديدة. يجب أن تكون العلاقات آمنة لكلا الطرفين.",
+   "end": 298.67
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 300.17,
+   "orig_lang": "ar",
+   "orig_text": "الهدف هو أن أجرؤ أخيرًا على الذهاب إلى مركز الأنشطة بمفردي.",
+   "answer_start": 309.93,
+   "answer_lang": "sv",
+   "answer_text": "Målet är att jag vågar gå till träffpunkten själv så småningom.",
+   "end": 314.79
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 316.29,
+   "orig_lang": "sv",
+   "orig_text": "Kontaktperson kan vara brygga till andra sociala sammanhang. Uppföljning om sex månader.",
+   "answer_start": 331.14,
+   "answer_lang": "ar",
+   "answer_text": "يمكن أن تكون جهات الاتصال بمثابة جسر للتواصل الاجتماعي الآخر. متابعة لمدة ستة أشهر.",
+   "end": 340.65
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 342.15,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. وجود شخص ينتظرني يجعل الأسبوع أسهل.",
+   "answer_start": 352.57,
+   "answer_lang": "sv",
+   "answer_text": "Tack. En människa som väntar på mig gör veckan lättare.",
+   "end": 358.29
+  }
+ ],
+ "duration": 360.5
+}

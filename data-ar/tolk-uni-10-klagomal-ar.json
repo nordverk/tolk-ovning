@@ -1,0 +1,223 @@
+{
+ "title": "通用10 投诉与不满处理 (Klagomål och missnöje)",
+ "lang": "ar",
+ "stem": "tolk-uni-10-klagomal",
+ "domain": "universal",
+ "group": "universal",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "client",
+   "sv": "Ursäkta, jag måste säga att jag har svårt att förstå tolken i dag. Dialekten är annorlunda än min.",
+   "ar": "آسف، يجب أن أقول، لقد واجهت صعوبة في فهم المترجم اليوم. اللهجة تختلف عن لغتي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tack för att du säger det direkt. Vi pausar samtalet och ser om vi kan lösa det på en gång.",
+   "ar": "شكرا لك على التحدث. أوقفنا المحادثة مؤقتًا لمعرفة ما إذا كان بإمكاننا حلها على الفور."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det är inte tolkens fel, men vissa ord betyder något annat där jag kommer ifrån.",
+   "ar": "إنه ليس خطأ المترجم، لكن بعض الكلمات تعني شيئًا مختلفًا في مسقط رأسي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi kan boka en ny tid med en annan tolk, eller fortsätta långsammare om du vill försöka.",
+   "ar": "يمكننا حجز موعد جديد مع مترجم فوري، أو يمكننا الإبطاء والاستمرار إذا كنت ترغب في المحاولة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill helst boka om. Det här samtalet är för viktigt för att jag ska missförstå något.",
+   "ar": "أفضل إعادة الجدولة. هذه المحادثة مهمة جدًا بالنسبة لي بحيث لا أستطيع فهم أي شيء بشكل خاطئ."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det respekterar jag. Jag bokar om mötet och noterar att du önskar en tolk med din dialekt.",
+   "ar": "أنا أحترم ذلك. أود إعادة جدولة الاجتماع وأشير إلى أنك بحاجة إلى مترجم فوري يتحدث لهجتك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är också missnöjd med att beslutet tog så lång tid. Vart kan jag vända mig med det?",
+   "ar": "أنا أيضًا لست سعيدًا لأن القرار استغرق وقتًا طويلاً. أين يمكنني الإبلاغ عن هذا؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan lämna ett skriftligt klagomål till vår chef. Jag ger dig adressen och förklarar hur det går till.",
+   "ar": "يمكنك تقديم شكوى مكتوبة إلى المشرف لدينا. سأعطيك العنوان وأشرح لك العملية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Påverkar ett klagomål mitt ärende negativt? Jag vill inte få problem för att jag klagar.",
+   "ar": "هل تقديم الشكوى سيؤثر سلباً على قضيتي؟ لا أريد أن أقع في مشكلة بسبب الشكوى."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, du har rätt att klaga. Klagomålet hanteras separat och påverkar inte bedömningen av ditt ärende.",
+   "ar": "لا، لديك الحق في تقديم شكوى. سيتم التعامل مع الشكاوى بشكل فردي ولن تؤثر على تقييم مسألتك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan tolken hjälpa mig att skriva klagomålet efter mötet?",
+   "ar": "هل يمكن للمترجم مساعدتي في كتابة رسالة شكوى بعد الاجتماع؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tolken översätter bara under uppdraget. Men jag kan boka en tid där vi går igenom klagomålet tillsammans med tolk.",
+   "ar": "المترجمون الفوريون يترجمون فقط خلال المهمة. لكن يمكنني تحديد موعد لنا لمراجعة الشكوى مع مترجم."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "client",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ursäkta, jag måste säga att jag har svårt att förstå tolken i dag. Dialekten är annorlunda än min.",
+   "answer_start": 16.66,
+   "answer_lang": "ar",
+   "answer_text": "آسف، يجب أن أقول، لقد واجهت صعوبة في فهم المترجم اليوم. اللهجة تختلف عن لغتي.",
+   "end": 24.61
+  },
+  {
+   "turn": 2,
+   "speaker": "soc",
+   "direction": "ar->sv",
+   "start": 26.11,
+   "orig_lang": "ar",
+   "orig_text": "شكرا لك على التحدث. أوقفنا المحادثة مؤقتًا لمعرفة ما إذا كان بإمكاننا حلها على الفور.",
+   "answer_start": 44.25,
+   "answer_lang": "sv",
+   "answer_text": "Tack för att du säger det direkt. Vi pausar samtalet och ser om vi kan lösa det på en gång.",
+   "end": 51.45
+  },
+  {
+   "turn": 3,
+   "speaker": "client",
+   "direction": "sv->ar",
+   "start": 52.95,
+   "orig_lang": "sv",
+   "orig_text": "Det är inte tolkens fel, men vissa ord betyder något annat där jag kommer ifrån.",
+   "answer_start": 64.48,
+   "answer_lang": "ar",
+   "answer_text": "إنه ليس خطأ المترجم، لكن بعض الكلمات تعني شيئًا مختلفًا في مسقط رأسي.",
+   "end": 70.17
+  },
+  {
+   "turn": 4,
+   "speaker": "soc",
+   "direction": "ar->sv",
+   "start": 71.67,
+   "orig_lang": "ar",
+   "orig_text": "يمكننا حجز موعد جديد مع مترجم فوري، أو يمكننا الإبطاء والاستمرار إذا كنت ترغب في المحاولة.",
+   "answer_start": 89.39,
+   "answer_lang": "sv",
+   "answer_text": "Vi kan boka en ny tid med en annan tolk, eller fortsätta långsammare om du vill försöka.",
+   "end": 95.54
+  },
+  {
+   "turn": 5,
+   "speaker": "client",
+   "direction": "sv->ar",
+   "start": 97.04,
+   "orig_lang": "sv",
+   "orig_text": "Jag vill helst boka om. Det här samtalet är för viktigt för att jag ska missförstå något.",
+   "answer_start": 112.02,
+   "answer_lang": "ar",
+   "answer_text": "أفضل إعادة الجدولة. هذه المحادثة مهمة جدًا بالنسبة لي بحيث لا أستطيع فهم أي شيء بشكل خاطئ.",
+   "end": 119.92
+  },
+  {
+   "turn": 6,
+   "speaker": "soc",
+   "direction": "ar->sv",
+   "start": 121.42,
+   "orig_lang": "ar",
+   "orig_text": "أنا أحترم ذلك. أود إعادة جدولة الاجتماع وأشير إلى أنك بحاجة إلى مترجم فوري يتحدث لهجتك.",
+   "answer_start": 141.57,
+   "answer_lang": "sv",
+   "answer_text": "Det respekterar jag. Jag bokar om mötet och noterar att du önskar en tolk med din dialekt.",
+   "end": 149.29
+  },
+  {
+   "turn": 7,
+   "speaker": "client",
+   "direction": "sv->ar",
+   "start": 150.79,
+   "orig_lang": "sv",
+   "orig_text": "Jag är också missnöjd med att beslutet tog så lång tid. Vart kan jag vända mig med det?",
+   "answer_start": 165.26,
+   "answer_lang": "ar",
+   "answer_text": "أنا أيضًا لست سعيدًا لأن القرار استغرق وقتًا طويلاً. أين يمكنني الإبلاغ عن هذا؟",
+   "end": 171.86
+  },
+  {
+   "turn": 8,
+   "speaker": "soc",
+   "direction": "ar->sv",
+   "start": 173.36,
+   "orig_lang": "ar",
+   "orig_text": "يمكنك تقديم شكوى مكتوبة إلى المشرف لدينا. سأعطيك العنوان وأشرح لك العملية.",
+   "answer_start": 189.91,
+   "answer_lang": "sv",
+   "answer_text": "Du kan lämna ett skriftligt klagomål till vår chef. Jag ger dig adressen och förklarar hur det går till.",
+   "end": 197.76
+  },
+  {
+   "turn": 9,
+   "speaker": "client",
+   "direction": "sv->ar",
+   "start": 199.26,
+   "orig_lang": "sv",
+   "orig_text": "Påverkar ett klagomål mitt ärende negativt? Jag vill inte få problem för att jag klagar.",
+   "answer_start": 215.28,
+   "answer_lang": "ar",
+   "answer_text": "هل تقديم الشكوى سيؤثر سلباً على قضيتي؟ لا أريد أن أقع في مشكلة بسبب الشكوى.",
+   "end": 222.27
+  },
+  {
+   "turn": 10,
+   "speaker": "soc",
+   "direction": "ar->sv",
+   "start": 223.77,
+   "orig_lang": "ar",
+   "orig_text": "لا، لديك الحق في تقديم شكوى. سيتم التعامل مع الشكاوى بشكل فردي ولن تؤثر على تقييم مسألتك.",
+   "answer_start": 243.78,
+   "answer_lang": "sv",
+   "answer_text": "Nej, du har rätt att klaga. Klagomålet hanteras separat och påverkar inte bedömningen av ditt ärende.",
+   "end": 252.24
+  },
+  {
+   "turn": 11,
+   "speaker": "client",
+   "direction": "sv->ar",
+   "start": 253.74,
+   "orig_lang": "sv",
+   "orig_text": "Kan tolken hjälpa mig att skriva klagomålet efter mötet?",
+   "answer_start": 263.96,
+   "answer_lang": "ar",
+   "answer_text": "هل يمكن للمترجم مساعدتي في كتابة رسالة شكوى بعد الاجتماع؟",
+   "end": 268.57
+  },
+  {
+   "turn": 12,
+   "speaker": "soc",
+   "direction": "ar->sv",
+   "start": 270.07,
+   "orig_lang": "ar",
+   "orig_text": "المترجمون الفوريون يترجمون فقط خلال المهمة. لكن يمكنني تحديد موعد لنا لمراجعة الشكوى مع مترجم.",
+   "answer_start": 290.69,
+   "answer_lang": "sv",
+   "answer_text": "Tolken översätter bara under uppdraget. Men jag kan boka en tid där vi går igenom klagomålet tillsammans med tolk.",
+   "end": 299.71
+  }
+ ],
+ "duration": 301.75
+}

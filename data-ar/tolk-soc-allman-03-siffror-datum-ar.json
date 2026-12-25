@@ -1,0 +1,308 @@
+{
+ "title": "数字日期口译 (Siffror och datum)",
+ "lang": "ar",
+ "stem": "tolk-soc-allman-03-siffror-datum",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Vi övar siffror i dag: ersättningen är 12 450 kronor i månaden från den 1 mars 2027.",
+   "ar": "أرقام الممارسة اليوم: يبدأ البدل اعتبارًا من واحد مارس ألفان وسبعة وعشرون بسعر اثنا عشر ألفًا وأربعمائة وخمسون كرونة شهريًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Personnumret är 19850312-1234. Ska jag läsa det siffra för siffra för tolken?",
+   "ar": "المعرف رقم واحد، تسعة، ثمانية، خمسة، صفر، ثلاثة، واحد، اثنان، واحد، اثنان، ثلاثة، أربعة. هل يجب أن أقرأها شيئًا فشيئًا للمترجم؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, personnummer, telefonnummer och kontonummer läses siffra för siffra och upprepas tillbaka.",
+   "ar": "نعم، اقرأ رقم الهوية ورقم الهاتف رقما رقما وأكد مرة أخرى."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mötet är tisdagen den 14 oktober klockan 13.30 på kontoret i Växjö.",
+   "ar": "الاجتماع يوم الثلاثاء أربعة عشر أكتوبر الساعة ثلاثة عشر وثلاثون في مكتب فاكسيو."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Datum skrivs år-månad-dag i Sverige. Kontrollera alltid veckodag och datum tillsammans.",
+   "ar": "التاريخ السويدي سنة-شهر-يوم. تحقق دائمًا من يوم الأسبوع والتاريخ معًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hyran höjs med 3,2 procent till 9 850 kronor. Procent och decimaler är svåra.",
+   "ar": "وارتفعت الإيجارات بنسبة ثلاثة فاصلة اثنان بالمئة إلى تسعة ألفًا وثمانمائة وخمسون كرونة. النسبة المئوية للكسور العشرية صعبة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Decimalkomma på svenska: tre komma två procent. Tolken återger exakt och ber om upprepning vid osäkerhet.",
+   "ar": "الفاصلة العشرية السويدية: ثلاثة فاصلة اثنان بالمائة. نقلها المترجم بدقة، غير متأكد من طلب التكرار."
+  },
+  {
+   "speaker": "client",
+   "sv": "Läkemedlet tas 2 tabletter 3 gånger dagligen i 10 dagar. Totalt 60 tabletter.",
+   "ar": "تناول حبتين ثلاث مرات يوميا لمدة عشرة أيام. ستين شريحة في المجموع."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Dosering och antal kontrolleras noggrant. Missförstånd om siffror i vård kan vara farliga.",
+   "ar": "تحقق من كميات الجرعة بعناية. مخاطر سوء فهم الأرقام الطبية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Överklagandet ska vara inne inom tre veckor, senast den 5 december.",
+   "ar": "وينبغي تقديم الطعون في غضون ثلاثة أسابيع، في موعد أقصاه خمسة ديسمبر/كانون الأول."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tidsfrister räknas från delgivning. Skriv sista datum tydligt och skicka i god tid.",
+   "ar": "يتم احتساب المدة من التسليم. اكتب التاريخ الأخير بوضوح وأرسله مقدمًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Telefonnumret till handläggaren är 0470-123 45. Riktnummer först, eller hur?",
+   "ar": "رقم هاتف المقيم أربعمائة وواحد وسبعون ومائة وثلاثة وعشرون وخمسة وأربعون. رمز المنطقة يأتي أولاً، أليس كذلك؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, och mobilnummer börjar med 07. Upprepa numret tillbaka för kontroll innan samtalet avslutas.",
+   "ar": "نعم، رقم الهاتف يبدأ بالرقم سبعة. كرر التحقق من الرقم قبل انتهاء المحادثة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Beloppet 1 250 000 kronor för huset är svårt att säga på svenska.",
+   "ar": "تبلغ تكلفة المنزل واحد فاصلة اثنان خمسة مليون كرونة. من الصعب التحدث باللغة السويدية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Stora tal delas upp: en miljon tvåhundrafemtiotusen. Tolken skriver ned siffror under samtalet.",
+   "ar": "توزيع الأرقام الكبيرة: واحد فاصلة اثنان خمسة مليون. قم بتدوين الأرقام بينما يتحدث المترجم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag ska alltid be om upprepning av siffror och datum.",
+   "ar": "شكرًا. أطلب دائمًا تواريخ رقمية متكررة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är professionellt att kontrollera. Bättre fråga en gång extra än missförstå beslut.",
+   "ar": "التحقق من الاحتراف. من الأفضل أن نسأل أكثر من أن نسيء فهم القرار."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vi övar siffror i dag: ersättningen är 12 450 kronor i månaden från den 1 mars 2027.",
+   "answer_start": 16.66,
+   "answer_lang": "ar",
+   "answer_text": "أرقام الممارسة اليوم: يبدأ البدل اعتبارًا من واحد مارس ألفان وسبعة وعشرون بسعر اثنا عشر ألفًا وأربعمائة وخمسون كرونة شهريًا.",
+   "end": 28.3
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 29.8,
+   "orig_lang": "ar",
+   "orig_text": "المعرف رقم واحد، تسعة، ثمانية، خمسة، صفر، ثلاثة، واحد، اثنان، واحد، اثنان، ثلاثة، أربعة. هل يجب أن أقرأها شيئًا فشيئًا للمترجم؟",
+   "answer_start": 55.85,
+   "answer_lang": "sv",
+   "answer_text": "Personnumret är 19850312-1234. Ska jag läsa det siffra för siffra för tolken?",
+   "end": 68.21
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 69.71,
+   "orig_lang": "sv",
+   "orig_text": "Ja, personnummer, telefonnummer och kontonummer läses siffra för siffra och upprepas tillbaka.",
+   "answer_start": 84.38,
+   "answer_lang": "ar",
+   "answer_text": "نعم، اقرأ رقم الهوية ورقم الهاتف رقما رقما وأكد مرة أخرى.",
+   "end": 91.07
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 92.57,
+   "orig_lang": "ar",
+   "orig_text": "الاجتماع يوم الثلاثاء أربعة عشر أكتوبر الساعة ثلاثة عشر وثلاثون في مكتب فاكسيو.",
+   "answer_start": 104.77,
+   "answer_lang": "sv",
+   "answer_text": "Mötet är tisdagen den 14 oktober klockan 13.30 på kontoret i Växjö.",
+   "end": 111.9
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 113.4,
+   "orig_lang": "sv",
+   "orig_text": "Datum skrivs år-månad-dag i Sverige. Kontrollera alltid veckodag och datum tillsammans.",
+   "answer_start": 129.0,
+   "answer_lang": "ar",
+   "answer_text": "التاريخ السويدي سنة-شهر-يوم. تحقق دائمًا من يوم الأسبوع والتاريخ معًا.",
+   "end": 136.51
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 138.01,
+   "orig_lang": "ar",
+   "orig_text": "وارتفعت الإيجارات بنسبة ثلاثة فاصلة اثنان بالمئة إلى تسعة ألفًا وثمانمائة وخمسون كرونة. النسبة المئوية للكسور العشرية صعبة.",
+   "answer_start": 157.74,
+   "answer_lang": "sv",
+   "answer_text": "Hyran höjs med 3,2 procent till 9 850 kronor. Procent och decimaler är svåra.",
+   "end": 167.94
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 169.44,
+   "orig_lang": "sv",
+   "orig_text": "Decimalkomma på svenska: tre komma två procent. Tolken återger exakt och ber om upprepning vid osäkerhet.",
+   "answer_start": 187.43,
+   "answer_lang": "ar",
+   "answer_text": "الفاصلة العشرية السويدية: ثلاثة فاصلة اثنان بالمائة. نقلها المترجم بدقة، غير متأكد من طلب التكرار.",
+   "end": 198.47
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 199.97,
+   "orig_lang": "ar",
+   "orig_text": "تناول حبتين ثلاث مرات يوميا لمدة عشرة أيام. ستين شريحة في المجموع.",
+   "answer_start": 213.81,
+   "answer_lang": "sv",
+   "answer_text": "Läkemedlet tas 2 tabletter 3 gånger dagligen i 10 dagar. Totalt 60 tabletter.",
+   "end": 222.55
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 224.05,
+   "orig_lang": "sv",
+   "orig_text": "Dosering och antal kontrolleras noggrant. Missförstånd om siffror i vård kan vara farliga.",
+   "answer_start": 239.65,
+   "answer_lang": "ar",
+   "answer_text": "تحقق من كميات الجرعة بعناية. مخاطر سوء فهم الأرقام الطبية.",
+   "end": 246.63
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 248.13,
+   "orig_lang": "ar",
+   "orig_text": "وينبغي تقديم الطعون في غضون ثلاثة أسابيع، في موعد أقصاه خمسة ديسمبر/كانون الأول.",
+   "answer_start": 261.31,
+   "answer_lang": "sv",
+   "answer_text": "Överklagandet ska vara inne inom tre veckor, senast den 5 december.",
+   "end": 267.6
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 269.1,
+   "orig_lang": "sv",
+   "orig_text": "Tidsfrister räknas från delgivning. Skriv sista datum tydligt och skicka i god tid.",
+   "answer_start": 284.7,
+   "answer_lang": "ar",
+   "answer_text": "يتم احتساب المدة من التسليم. اكتب التاريخ الأخير بوضوح وأرسله مقدمًا.",
+   "end": 292.6
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 294.1,
+   "orig_lang": "ar",
+   "orig_text": "رقم هاتف المقيم أربعمائة وواحد وسبعون ومائة وثلاثة وعشرون وخمسة وأربعون. رمز المنطقة يأتي أولاً، أليس كذلك؟",
+   "answer_start": 313.22,
+   "answer_lang": "sv",
+   "answer_text": "Telefonnumret till handläggaren är 0470-123 45. Riktnummer först, eller hur?",
+   "end": 324.22
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 325.72,
+   "orig_lang": "sv",
+   "orig_text": "Ja, och mobilnummer börjar med 07. Upprepa numret tillbaka för kontroll innan samtalet avslutas.",
+   "answer_start": 343.57,
+   "answer_lang": "ar",
+   "answer_text": "نعم، رقم الهاتف يبدأ بالرقم سبعة. كرر التحقق من الرقم قبل انتهاء المحادثة.",
+   "end": 351.93
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 353.43,
+   "orig_lang": "ar",
+   "orig_text": "تبلغ تكلفة المنزل واحد فاصلة اثنان خمسة مليون كرونة. من الصعب التحدث باللغة السويدية.",
+   "answer_start": 368.34,
+   "answer_lang": "sv",
+   "answer_text": "Beloppet 1 250 000 kronor för huset är svårt att säga på svenska.",
+   "end": 375.45
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 376.95,
+   "orig_lang": "sv",
+   "orig_text": "Stora tal delas upp: en miljon tvåhundrafemtiotusen. Tolken skriver ned siffror under samtalet.",
+   "answer_start": 393.76,
+   "answer_lang": "ar",
+   "answer_text": "توزيع الأرقام الكبيرة: واحد فاصلة اثنان خمسة مليون. قم بتدوين الأرقام بينما يتحدث المترجم.",
+   "end": 403.55
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 405.05,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. أطلب دائمًا تواريخ رقمية متكررة.",
+   "answer_start": 414.58,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag ska alltid be om upprepning av siffror och datum.",
+   "end": 420.63
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 422.13,
+   "orig_lang": "sv",
+   "orig_text": "Det är professionellt att kontrollera. Bättre fråga en gång extra än missförstå beslut.",
+   "answer_start": 437.08,
+   "answer_lang": "ar",
+   "answer_text": "التحقق من الاحتراف. من الأفضل أن نسأل أكثر من أن نسيء فهم القرار.",
+   "end": 444.32
+  }
+ ],
+ "duration": 446.61
+}

@@ -1,0 +1,291 @@
+{
+ "title": "寄养家庭安置 (Familjehem)",
+ "lang": "ar",
+ "stem": "tolk-soc-barn-03-familjehem",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Er dotter, tolv år, ska placeras i familjehem enligt vårdplanen. I dag träffar ni familjehemmet.",
+   "ar": "سيتم وضع ابنتك البالغة من العمر اثني عشر عامًا في دار رعاية بموجب خطة الرعاية. اليوم تقابل العائلة الحاضنة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag förstår att jag inte kan ta hand om henne just nu på grund av mitt missbruk, men det gör ont.",
+   "ar": "أتفهم عدم قدرتي على الاعتناء بها الآن بسبب مشاكل الإدمان التي أعاني منها، لكن الأمر مؤلم."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Placeringen är frivillig enligt SoL så länge samtycket gäller. Målet är återförening när situationen stabiliserats.",
+   "ar": "وطالما أن الموافقة صالحة، فإن التنسيب يكون طوعيًا بموجب قانون العمل. الهدف هو لم الشمل بمجرد استقرار الوضع."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur ofta får jag träffa henne? Hon är det viktigaste i mitt liv.",
+   "ar": "كم مرة يمكنني رؤيتها؟ إنها أهم شيء في حياتي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Umgänge planeras varannan helg med stöd i början, och telefonsamtal två gånger i veckan.",
+   "ar": "يتم التخطيط للزيارة كل أسبوعين، مع الدعم في البداية ومكالمات هاتفية مرتين أسبوعيًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Familjehemmet talar bara svenska. Hon ska inte glömma kinesiska och vår kultur.",
+   "ar": "الأسرة الحاضنة تتحدث اللغة السويدية فقط. ولا ينبغي لها أن تنسى اللغة الصينية وثقافتنا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi skriver i genomförandeplanen: modersmålsundervisning, kinesisk mat ibland och firande av högtider.",
+   "ar": "وكتبنا خطة تنفيذ: التدريس باللغة الأم، والوجبات الصينية في بعض الأحيان، والاحتفالات بالأعياد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vem bestämmer om skola, läkare och pass? Jag är fortfarande hennes mamma.",
+   "ar": "ومن الذي يقرر بشأن المدارس والأطباء وجوازات السفر؟ وما زلت والدتها."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du behåller vårdnaden vid SoL-placering, men socialnämnden ansvarar för den dagliga omsorgen under placeringen.",
+   "ar": "ستحتفظ بالحضانة أثناء وضع SoL، لكن اللجنة الاجتماعية مسؤولة عن الرعاية اليومية أثناء التنسيب."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur länge ska hon bo där? Jag går i behandling och lämnar prover varje vecka.",
+   "ar": "كم من الوقت سوف تعيش هناك؟ أنا في العلاج ويجب أن أقدم عينات اختبار كل أسبوع."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vårdplanen följs upp var sjätte månad. Omprövning sker utifrån hennes behov och din förändring.",
+   "ar": "متابعة خطط الرعاية كل ستة أشهر. قم بإعادة الزيارة بناءً على احتياجاتها وتغييراتك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får hon en egen socialsekreterare som hon kan ringa om hon är ledsen?",
+   "ar": "هل لديها أخصائي اجتماعي خاص بها يمكنها الاتصال به عندما تكون منزعجة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, barnsekreteraren besöker henne regelbundet och hon får nummer till jouren på kvällar.",
+   "ar": "نعم، تقوم الأخصائية الاجتماعية للأطفال بزيارتها بانتظام ولديها رقم مسائي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill skriva brev till henne varje vecka. Kan familjehemmet läsa dem för henne?",
+   "ar": "أريد أن أكتب لها كل أسبوع. هل يمكن للعائلة الحاضنة أن تقرأ لها؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Självklart, kontakt mellan er uppmuntras om det är bra för henne. Vi planerar första umgänget på lördag.",
+   "ar": "بالطبع، نشجعك على التواصل إذا كان ذلك مفيدًا لها. نحن نخطط لزيارتنا الأولى يوم السبت."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Säg till henne att mamma kämpar för att bli frisk och komma tillbaka.",
+   "ar": "شكرًا. أخبر والدتها أنها تحاول التعافي والعودة."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Er dotter, tolv år, ska placeras i familjehem enligt vårdplanen. I dag träffar ni familjehemmet.",
+   "answer_start": 17.22,
+   "answer_lang": "ar",
+   "answer_text": "سيتم وضع ابنتك البالغة من العمر اثني عشر عامًا في دار رعاية بموجب خطة الرعاية. اليوم تقابل العائلة الحاضنة.",
+   "end": 28.14
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 29.64,
+   "orig_lang": "ar",
+   "orig_text": "أتفهم عدم قدرتي على الاعتناء بها الآن بسبب مشاكل الإدمان التي أعاني منها، لكن الأمر مؤلم.",
+   "answer_start": 43.52,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår att jag inte kan ta hand om henne just nu på grund av mitt missbruk, men det gör ont.",
+   "end": 49.64
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 51.14,
+   "orig_lang": "sv",
+   "orig_text": "Placeringen är frivillig enligt SoL så länge samtycket gäller. Målet är återförening när situationen stabiliserats.",
+   "answer_start": 69.93,
+   "answer_lang": "ar",
+   "answer_text": "وطالما أن الموافقة صالحة، فإن التنسيب يكون طوعيًا بموجب قانون العمل. الهدف هو لم الشمل بمجرد استقرار الوضع.",
+   "end": 80.97
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 82.47,
+   "orig_lang": "ar",
+   "orig_text": "كم مرة يمكنني رؤيتها؟ إنها أهم شيء في حياتي.",
+   "answer_start": 92.28,
+   "answer_lang": "sv",
+   "answer_text": "Hur ofta får jag träffa henne? Hon är det viktigaste i mitt liv.",
+   "end": 98.38
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 99.88,
+   "orig_lang": "sv",
+   "orig_text": "Umgänge planeras varannan helg med stöd i början, och telefonsamtal två gånger i veckan.",
+   "answer_start": 113.04,
+   "answer_lang": "ar",
+   "answer_text": "يتم التخطيط للزيارة كل أسبوعين، مع الدعم في البداية ومكالمات هاتفية مرتين أسبوعيًا.",
+   "end": 121.44
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 122.94,
+   "orig_lang": "ar",
+   "orig_text": "الأسرة الحاضنة تتحدث اللغة السويدية فقط. ولا ينبغي لها أن تنسى اللغة الصينية وثقافتنا.",
+   "answer_start": 137.9,
+   "answer_lang": "sv",
+   "answer_text": "Familjehemmet talar bara svenska. Hon ska inte glömma kinesiska och vår kultur.",
+   "end": 145.47
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 146.97,
+   "orig_lang": "sv",
+   "orig_text": "Vi skriver i genomförandeplanen: modersmålsundervisning, kinesisk mat ibland och firande av högtider.",
+   "answer_start": 162.88,
+   "answer_lang": "ar",
+   "answer_text": "وكتبنا خطة تنفيذ: التدريس باللغة الأم، والوجبات الصينية في بعض الأحيان، والاحتفالات بالأعياد.",
+   "end": 172.27
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 173.77,
+   "orig_lang": "ar",
+   "orig_text": "ومن الذي يقرر بشأن المدارس والأطباء وجوازات السفر؟ وما زلت والدتها.",
+   "answer_start": 187.32,
+   "answer_lang": "sv",
+   "answer_text": "Vem bestämmer om skola, läkare och pass? Jag är fortfarande hennes mamma.",
+   "end": 195.09
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 196.59,
+   "orig_lang": "sv",
+   "orig_text": "Du behåller vårdnaden vid SoL-placering, men socialnämnden ansvarar för den dagliga omsorgen under placeringen.",
+   "answer_start": 211.52,
+   "answer_lang": "ar",
+   "answer_text": "ستحتفظ بالحضانة أثناء وضع SoL، لكن اللجنة الاجتماعية مسؤولة عن الرعاية اليومية أثناء التنسيب.",
+   "end": 220.81
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 222.31,
+   "orig_lang": "ar",
+   "orig_text": "كم من الوقت سوف تعيش هناك؟ أنا في العلاج ويجب أن أقدم عينات اختبار كل أسبوع.",
+   "answer_start": 235.82,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge ska hon bo där? Jag går i behandling och lämnar prover varje vecka.",
+   "end": 243.0
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 244.5,
+   "orig_lang": "sv",
+   "orig_text": "Vårdplanen följs upp var sjätte månad. Omprövning sker utifrån hennes behov och din förändring.",
+   "answer_start": 260.28,
+   "answer_lang": "ar",
+   "answer_text": "متابعة خطط الرعاية كل ستة أشهر. قم بإعادة الزيارة بناءً على احتياجاتها وتغييراتك.",
+   "end": 269.28
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 270.78,
+   "orig_lang": "ar",
+   "orig_text": "هل لديها أخصائي اجتماعي خاص بها يمكنها الاتصال به عندما تكون منزعجة؟",
+   "answer_start": 280.87,
+   "answer_lang": "sv",
+   "answer_text": "Får hon en egen socialsekreterare som hon kan ringa om hon är ledsen?",
+   "end": 286.13
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 287.63,
+   "orig_lang": "sv",
+   "orig_text": "Ja, barnsekreteraren besöker henne regelbundet och hon får nummer till jouren på kvällar.",
+   "answer_start": 300.14,
+   "answer_lang": "ar",
+   "answer_text": "نعم، تقوم الأخصائية الاجتماعية للأطفال بزيارتها بانتظام ولديها رقم مسائي.",
+   "end": 307.84
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 309.34,
+   "orig_lang": "ar",
+   "orig_text": "أريد أن أكتب لها كل أسبوع. هل يمكن للعائلة الحاضنة أن تقرأ لها؟",
+   "answer_start": 321.3,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill skriva brev till henne varje vecka. Kan familjehemmet läsa dem för henne?",
+   "end": 328.41
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 329.91,
+   "orig_lang": "sv",
+   "orig_text": "Självklart, kontakt mellan er uppmuntras om det är bra för henne. Vi planerar första umgänget på lördag.",
+   "answer_start": 346.46,
+   "answer_lang": "ar",
+   "answer_text": "بالطبع، نشجعك على التواصل إذا كان ذلك مفيدًا لها. نحن نخطط لزيارتنا الأولى يوم السبت.",
+   "end": 355.84
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 357.34,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. أخبر والدتها أنها تحاول التعافي والعودة.",
+   "answer_start": 367.38,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Säg till henne att mamma kämpar för att bli frisk och komma tillbaka.",
+   "end": 373.78
+  }
+ ],
+ "duration": 376.02
+}

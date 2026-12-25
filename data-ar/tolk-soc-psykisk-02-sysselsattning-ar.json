@@ -1,0 +1,291 @@
+{
+ "title": "心理健康日间活动 sysselsättning (Sysselsättning)",
+ "lang": "ar",
+ "stem": "tolk-soc-psykisk-02-sysselsattning",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du ansöker om sysselsättning enligt SoL. Verksamheten erbjuder arbete i kök, trädgård och hantverk.",
+   "ar": "يمكنك التقدم بطلب للحصول على أنشطة SoL. يوفر المبنى مطبخًا وحديقة وأعمالًا حرفية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har bipolär sjukdom och har varit sjukskriven länge. Dagarna hemma blir tomma och ångesten växer.",
+   "ar": "أعاني من اضطراب ثنائي القطب وأنا في إجازة طبية طويلة الأمد. الحياة في المنزل فارغة والقلق ينمو."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Sysselsättning ger struktur, social gemenskap och meningsfullhet, anpassat efter dagsform.",
+   "ar": "توفر الأنشطة البنية والتنشئة الاجتماعية والمعنى، بما يتناسب مع حالة اليوم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur många dagar i veckan? Jag orkar inte heltid ännu.",
+   "ar": "كم يوما في الأسبوع؟ لا أستطيع أن أفعل ذلك بدوام كامل بعد."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Börja två dagar i veckan, tre timmar per gång. Öka gradvis om det fungerar.",
+   "ar": "أول يومين في الأسبوع، ثلاث ساعات في كل مرة. إذا سارت الأمور بسلاسة، فسوف تزيد تدريجياً."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag ersättning för att delta? Jag lever på sjukersättning.",
+   "ar": "هل تدفع للمشاركة؟ أنا أعيش على تعويض المرض."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kommunen betalar flitpeng per dag i vissa verksamheter. Sjukersättningen påverkas inte av sysselsättning enligt SoL.",
+   "ar": "تقوم بعض البلديات بدفع رسوم العناية اليومية. نشاط SoL لا يؤثر على تعويض المرض."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag tycker om att laga mat och odla. Kan jag välja grupp själv?",
+   "ar": "أحب الطبخ والنمو. هل يمكنني اختيار مجموعتي الخاصة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, genomförandeplanen utgår från dina intressen och mål, till exempel praktik på sikt.",
+   "ar": "نعم، تعتمد خطة التنفيذ على اهتماماتك، مثل التدريب طويل الأمد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Psykiatrin stödjer ansökan. Medicinen gör mig trött på morgonen.",
+   "ar": "طلب الدعم النفسي. الدواء يجعلني أشعر بالتعب في الصباح."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tider anpassas, start klockan tio i stället för åtta. Handledaren känner till din situation med samtycke.",
+   "ar": "تعديل الوقت، ابتداءً من الساعة العاشرة بدلاً من الساعة الثامنة. بالموافقة، سوف يفهم المدرب موقفك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag får en depressiv period och inte kommer, förlorar jag platsen?",
+   "ar": "إذا لم تأتي فترة الاكتئاب هل سأفقد مكاني؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Platsen behålls under sjukperiod med kontakt. Vi planerar återgång mjukt utan krav på prestation.",
+   "ar": "احتفظ بمكانك وتواصل معنا أثناء مرضك. لدينا برنامج عائد متواضع دون أي متطلبات للأداء."
+  },
+  {
+   "speaker": "client",
+   "sv": "Målet på sikt är arbete på deltid. Arbetsförmedlingen och Försäkringskassan kopplas in senare.",
+   "ar": "الأهداف طويلة المدى للعمل بدوام جزئي. سيتم الاتصال بمكتب التوظيف ومكتب الضمان الاجتماعي لاحقًا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Sysselsättning kan vara steg mot arbetslivsinriktad rehabilitering. Vi följer upp var tredje månad.",
+   "ar": "يمكن أن يكون النشاط خطوة نحو استعادة العمل. نتابع كل ثلاثة أشهر."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Att ha någonstans att gå på morgonen betyder mycket.",
+   "ar": "شكرًا. إن الحصول على مكان تذهب إليه في الصباح يعني الكثير."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du ansöker om sysselsättning enligt SoL. Verksamheten erbjuder arbete i kök, trädgård och hantverk.",
+   "answer_start": 17.83,
+   "answer_lang": "ar",
+   "answer_text": "يمكنك التقدم بطلب للحصول على أنشطة SoL. يوفر المبنى مطبخًا وحديقة وأعمالًا حرفية.",
+   "end": 27.0
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 28.5,
+   "orig_lang": "ar",
+   "orig_text": "أعاني من اضطراب ثنائي القطب وأنا في إجازة طبية طويلة الأمد. الحياة في المنزل فارغة والقلق ينمو.",
+   "answer_start": 45.05,
+   "answer_lang": "sv",
+   "answer_text": "Jag har bipolär sjukdom och har varit sjukskriven länge. Dagarna hemma blir tomma och ångesten växer.",
+   "end": 54.08
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 55.58,
+   "orig_lang": "sv",
+   "orig_text": "Sysselsättning ger struktur, social gemenskap och meningsfullhet, anpassat efter dagsform.",
+   "answer_start": 69.91,
+   "answer_lang": "ar",
+   "answer_text": "توفر الأنشطة البنية والتنشئة الاجتماعية والمعنى، بما يتناسب مع حالة اليوم.",
+   "end": 77.23
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 78.73,
+   "orig_lang": "ar",
+   "orig_text": "كم يوما في الأسبوع؟ لا أستطيع أن أفعل ذلك بدوام كامل بعد.",
+   "answer_start": 90.41,
+   "answer_lang": "sv",
+   "answer_text": "Hur många dagar i veckan? Jag orkar inte heltid ännu.",
+   "end": 96.63
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 98.13,
+   "orig_lang": "sv",
+   "orig_text": "Börja två dagar i veckan, tre timmar per gång. Öka gradvis om det fungerar.",
+   "answer_start": 112.79,
+   "answer_lang": "ar",
+   "answer_text": "أول يومين في الأسبوع، ثلاث ساعات في كل مرة. إذا سارت الأمور بسلاسة، فسوف تزيد تدريجياً.",
+   "end": 122.58
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 124.08,
+   "orig_lang": "ar",
+   "orig_text": "هل تدفع للمشاركة؟ أنا أعيش على تعويض المرض.",
+   "answer_start": 134.17,
+   "answer_lang": "sv",
+   "answer_text": "Får jag ersättning för att delta? Jag lever på sjukersättning.",
+   "end": 140.39
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 141.89,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen betalar flitpeng per dag i vissa verksamheter. Sjukersättningen påverkas inte av sysselsättning enligt SoL.",
+   "answer_start": 160.53,
+   "answer_lang": "ar",
+   "answer_text": "تقوم بعض البلديات بدفع رسوم العناية اليومية. نشاط SoL لا يؤثر على تعويض المرض.",
+   "end": 169.05
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 170.55,
+   "orig_lang": "ar",
+   "orig_text": "أحب الطبخ والنمو. هل يمكنني اختيار مجموعتي الخاصة؟",
+   "answer_start": 181.3,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker om att laga mat och odla. Kan jag välja grupp själv?",
+   "end": 187.61
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 189.11,
+   "orig_lang": "sv",
+   "orig_text": "Ja, genomförandeplanen utgår från dina intressen och mål, till exempel praktik på sikt.",
+   "answer_start": 203.17,
+   "answer_lang": "ar",
+   "answer_text": "نعم، تعتمد خطة التنفيذ على اهتماماتك، مثل التدريب طويل الأمد.",
+   "end": 209.82
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 211.32,
+   "orig_lang": "ar",
+   "orig_text": "طلب الدعم النفسي. الدواء يجعلني أشعر بالتعب في الصباح.",
+   "answer_start": 222.39,
+   "answer_lang": "sv",
+   "answer_text": "Psykiatrin stödjer ansökan. Medicinen gör mig trött på morgonen.",
+   "end": 229.48
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 230.98,
+   "orig_lang": "sv",
+   "orig_text": "Tider anpassas, start klockan tio i stället för åtta. Handledaren känner till din situation med samtycke.",
+   "answer_start": 248.36,
+   "answer_lang": "ar",
+   "answer_text": "تعديل الوقت، ابتداءً من الساعة العاشرة بدلاً من الساعة الثامنة. بالموافقة، سوف يفهم المدرب موقفك.",
+   "end": 258.23
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 259.73,
+   "orig_lang": "ar",
+   "orig_text": "إذا لم تأتي فترة الاكتئاب هل سأفقد مكاني؟",
+   "answer_start": 267.2,
+   "answer_lang": "sv",
+   "answer_text": "Om jag får en depressiv period och inte kommer, förlorar jag platsen?",
+   "end": 272.8
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 274.3,
+   "orig_lang": "sv",
+   "orig_text": "Platsen behålls under sjukperiod med kontakt. Vi planerar återgång mjukt utan krav på prestation.",
+   "answer_start": 290.68,
+   "answer_lang": "ar",
+   "answer_text": "احتفظ بمكانك وتواصل معنا أثناء مرضك. لدينا برنامج عائد متواضع دون أي متطلبات للأداء.",
+   "end": 300.67
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 302.17,
+   "orig_lang": "ar",
+   "orig_text": "الأهداف طويلة المدى للعمل بدوام جزئي. سيتم الاتصال بمكتب التوظيف ومكتب الضمان الاجتماعي لاحقًا.",
+   "answer_start": 318.72,
+   "answer_lang": "sv",
+   "answer_text": "Målet på sikt är arbete på deltid. Arbetsförmedlingen och Försäkringskassan kopplas in senare.",
+   "end": 327.53
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 329.03,
+   "orig_lang": "sv",
+   "orig_text": "Sysselsättning kan vara steg mot arbetslivsinriktad rehabilitering. Vi följer upp var tredje månad.",
+   "answer_start": 345.43,
+   "answer_lang": "ar",
+   "answer_text": "يمكن أن يكون النشاط خطوة نحو استعادة العمل. نتابع كل ثلاثة أشهر.",
+   "end": 352.77
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 354.27,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. إن الحصول على مكان تذهب إليه في الصباح يعني الكثير.",
+   "answer_start": 365.67,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Att ha någonstans att gå på morgonen betyder mycket.",
+   "end": 371.36
+  }
+ ],
+ "duration": 373.6
+}

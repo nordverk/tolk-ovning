@@ -1,0 +1,223 @@
+{
+ "title": "通用07 澄清与打断 (Förtydligande och avbrott)",
+ "lang": "ar",
+ "stem": "tolk-uni-07-fortydligande",
+ "domain": "universal",
+ "group": "universal",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Ursäkta, tolken behöver ett förtydligande. Vad menar du med att situationen hemma är tung?",
+   "ar": "عذرا، المترجم يحتاج إلى توضيح. ماذا تقصد عندما تقول أن الوضع في المنزل ثقيل؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag menar att min mamma är sjuk och att jag hjälper henne varje dag efter jobbet.",
+   "ar": "أعني أن والدتي كانت مريضة وكان علي أن أعتني بها كل يوم بعد العمل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tack, nu förstår jag. Tolken frågar alltid öppet, så att båda parter hör förklaringen.",
+   "ar": "شكرا، الآن فهمت. يقوم المترجم دائمًا بفتح السؤال حتى يتمكن الطرفان من سماع الشرح."
+  },
+  {
+   "speaker": "client",
+   "sv": "Förlåt, jag förstod inte det sista ordet. Kan du upprepa meningen långsammare?",
+   "ar": "آسف لم أفهم الكلمة الأخيرة. هل يمكنك تكرار هذا بشكل أبطأ؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Självklart. Jag sa att beslutet kan överklagas inom tre veckor från den dag du får det.",
+   "ar": "بالتأكيد. ما أقوله هو أنه يمكن استئناف القرار خلال ثلاثة أسابيع من تاريخ استلامه."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad betyder överklaga? Är det samma sak som att klaga eller att ansöka igen?",
+   "ar": "ماذا تعني \"الشكوى\"؟ هل هو نفس الشيء مثل تقديم شكوى أو إعادة تقديم الطلب؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Att överklaga betyder att en högre instans prövar beslutet på nytt. Det är inte samma sak som en ny ansökan.",
+   "ar": "ويشير الاستئناف إلى قرار إعادة النظر الصادر عن سلطة أعلى. هذا ليس نفس الشيء مثل إعادة التقديم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan tolken förklara svåra ord åt mig, eller ska jag fråga dig direkt?",
+   "ar": "هل يمكن للمترجم أن يشرح لي الكلمات الصعبة، أم يجب أن أسألك مباشرة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Fråga mig direkt, så förklarar jag. Tolken översätter min förklaring, men lägger inte till egna förklaringar.",
+   "ar": "من فضلك اسألني مباشرة وسأشرح لك. قام المترجم بترجمة شرحي دون إضافة شرحه."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ibland säger du två saker samtidigt, ett datum och en summa. Då tappar jag bort mig.",
+   "ar": "في بعض الأحيان تقول شيئين في نفس الوقت، تاريخ ومبلغ. لم أستطع مواكبة ذلك الحين."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då delar vi upp informationen. Först datumet, sedan summan, och tolken översätter mellan varje del.",
+   "ar": "لذلك دعونا نحلل المعلومات. قل التاريخ أولاً، ثم المبلغ، وسيقوم المترجم بالترجمة بين كل جزء."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack, det hjälper mycket. Nu vågar jag säga till när jag inte förstår.",
+   "ar": "شكرا، هذا مفيد. الآن أجرؤ على التحدث عندما لا أفهم."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ursäkta, tolken behöver ett förtydligande. Vad menar du med att situationen hemma är tung?",
+   "answer_start": 15.3,
+   "answer_lang": "ar",
+   "answer_text": "عذرا، المترجم يحتاج إلى توضيح. ماذا تقصد عندما تقول أن الوضع في المنزل ثقيل؟",
+   "end": 24.04
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 25.54,
+   "orig_lang": "ar",
+   "orig_text": "أعني أن والدتي كانت مريضة وكان علي أن أعتني بها كل يوم بعد العمل.",
+   "answer_start": 35.07,
+   "answer_lang": "sv",
+   "answer_text": "Jag menar att min mamma är sjuk och att jag hjälper henne varje dag efter jobbet.",
+   "end": 40.52
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 42.02,
+   "orig_lang": "sv",
+   "orig_text": "Tack, nu förstår jag. Tolken frågar alltid öppet, så att båda parter hör förklaringen.",
+   "answer_start": 57.01,
+   "answer_lang": "ar",
+   "answer_text": "شكرا، الآن فهمت. يقوم المترجم دائمًا بفتح السؤال حتى يتمكن الطرفان من سماع الشرح.",
+   "end": 66.16
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 67.66,
+   "orig_lang": "ar",
+   "orig_text": "آسف لم أفهم الكلمة الأخيرة. هل يمكنك تكرار هذا بشكل أبطأ؟",
+   "answer_start": 79.39,
+   "answer_lang": "sv",
+   "answer_text": "Förlåt, jag förstod inte det sista ordet. Kan du upprepa meningen långsammare?",
+   "end": 87.13
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 88.63,
+   "orig_lang": "sv",
+   "orig_text": "Självklart. Jag sa att beslutet kan överklagas inom tre veckor från den dag du får det.",
+   "answer_start": 103.56,
+   "answer_lang": "ar",
+   "answer_text": "بالتأكيد. ما أقوله هو أنه يمكن استئناف القرار خلال ثلاثة أسابيع من تاريخ استلامه.",
+   "end": 111.74
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 113.24,
+   "orig_lang": "ar",
+   "orig_text": "ماذا تعني \"الشكوى\"؟ هل هو نفس الشيء مثل تقديم شكوى أو إعادة تقديم الطلب؟",
+   "answer_start": 126.42,
+   "answer_lang": "sv",
+   "answer_text": "Vad betyder överklaga? Är det samma sak som att klaga eller att ansöka igen?",
+   "end": 133.69
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 135.19,
+   "orig_lang": "sv",
+   "orig_text": "Att överklaga betyder att en högre instans prövar beslutet på nytt. Det är inte samma sak som en ny ansökan.",
+   "answer_start": 152.9,
+   "answer_lang": "ar",
+   "answer_text": "ويشير الاستئناف إلى قرار إعادة النظر الصادر عن سلطة أعلى. هذا ليس نفس الشيء مثل إعادة التقديم.",
+   "end": 162.5
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 164.0,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكن للمترجم أن يشرح لي الكلمات الصعبة، أم يجب أن أسألك مباشرة؟",
+   "answer_start": 175.12,
+   "answer_lang": "sv",
+   "answer_text": "Kan tolken förklara svåra ord åt mig, eller ska jag fråga dig direkt?",
+   "end": 180.93
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 182.43,
+   "orig_lang": "sv",
+   "orig_text": "Fråga mig direkt, så förklarar jag. Tolken översätter min förklaring, men lägger inte till egna förklaringar.",
+   "answer_start": 199.62,
+   "answer_lang": "ar",
+   "answer_text": "من فضلك اسألني مباشرة وسأشرح لك. قام المترجم بترجمة شرحي دون إضافة شرحه.",
+   "end": 208.17
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 209.67,
+   "orig_lang": "ar",
+   "orig_text": "في بعض الأحيان تقول شيئين في نفس الوقت، تاريخ ومبلغ. لم أستطع مواكبة ذلك الحين.",
+   "answer_start": 224.39,
+   "answer_lang": "sv",
+   "answer_text": "Ibland säger du två saker samtidigt, ett datum och en summa. Då tappar jag bort mig.",
+   "end": 232.71
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 234.21,
+   "orig_lang": "sv",
+   "orig_text": "Då delar vi upp informationen. Först datumet, sedan summan, och tolken översätter mellan varje del.",
+   "answer_start": 252.61,
+   "answer_lang": "ar",
+   "answer_text": "لذلك دعونا نحلل المعلومات. قل التاريخ أولاً، ثم المبلغ، وسيقوم المترجم بالترجمة بين كل جزء.",
+   "end": 263.03
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 264.53,
+   "orig_lang": "ar",
+   "orig_text": "شكرا، هذا مفيد. الآن أجرؤ على التحدث عندما لا أفهم.",
+   "answer_start": 275.93,
+   "answer_lang": "sv",
+   "answer_text": "Tack, det hjälper mycket. Nu vågar jag säga till när jag inte förstår.",
+   "end": 282.53
+  }
+ ],
+ "duration": 284.58
+}

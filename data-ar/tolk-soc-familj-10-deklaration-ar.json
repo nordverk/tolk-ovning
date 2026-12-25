@@ -1,0 +1,291 @@
+{
+ "title": "报税 deklaration (Deklaration)",
+ "lang": "ar",
+ "stem": "tolk-soc-familj-10-deklaration",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Inkomstdeklarationen ska lämnas senast 2 maj. Vi går igenom förtryckta uppgifter och avdrag.",
+   "ar": "يجب تقديم إقرارات ضريبة الدخل بحلول الثاني من مايو على أبعد تقدير. نحن نقوم بتمشيط المعلومات والاستقطاعات المملوءة مسبقًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag arbetar som undersköterska och har också hyresintäkt från en lägenhet jag hyr ut.",
+   "ar": "أعمل كمساعد ممرضة وأحصل أيضًا على دخل إيجار من استئجار شقة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Lön och skatteavdrag är förtryckta från arbetsgivaren. Hyresintäkt deklareras som inkomst av kapital med schablonavdrag.",
+   "ar": "يتم ملء كشوف المرتبات والخصومات الضريبية مسبقًا من قبل صاحب العمل. يتم تسجيل إيرادات الإيجار كدخل رأسمالي، مع الخصم القياسي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Reseavdrag för pendling till arbetet, 45 kilometer enkel väg med bil. Gäller det?",
+   "ar": "خصم التنقل، القيادة لمسافة خمسة وأربعون كيلومترًا في اتجاه واحد. هل ينطبق؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Reseavdrag kräver tidsvinst jämfört med kollektivtrafik och avstånd. Spara underlag om Skatteverket frågar.",
+   "ar": "تتطلب خصومات التنقل توفير الوقت والمسافة مقارنة بوسائل النقل العام. احفظ المواد في حال طلب مكتب الضرائب ذلك."
+  },
+  {
+   "speaker": "client",
+   "sv": "ROT-avdrag för badrumsrenovering förra året, fakturan var 80 000 kronor.",
+   "ar": "تم خصم تجديد الحمام العام الماضي من ROT، وكانت الفاتورة ثمانون فاصلة صفر صفر صفر كرونة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "ROT ger skattereduktion för arbetskostnad om du äger bostaden och betalat via bank. Företaget rapporterar till Skatteverket.",
+   "ar": "إذا كنت تمتلك منزلًا وتدفع ثمنه من خلال أحد البنوك، فإن ROT تقدم إعفاءً ضريبيًا على تكاليف العمالة. تقوم الشركة بإبلاغ مكتب الضرائب."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag sålde fonder med vinst 12 000 kronor. ISK-kontot beskattas väl schablonmässigt?",
+   "ar": "لقد حققت ربحًا قدره اثني عشر ألف كرونة من بيع الصندوق. هل يتم فرض ضريبة على حساب ISK وفقًا للمعيار؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "ISK beskattas med schablonintäkt som är förtryckt. Vanlig depå deklareras på K4-blankett för värdepapper.",
+   "ar": "يتم فرض ضريبة ISK على الدخل القياسي المأهول مسبقًا. تعلن الحسابات العادية عن الأوراق المالية في النموذج Kأربعة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kvarskatt eller skatteåterbäring, när betalas den ut om jag deklarerar digitalt?",
+   "ar": "استرداد الضريبة أو استرداد الضريبة، متى سيتم دفع العوائد الرقمية؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Digital deklaration utan ändringar ger återbäring i april. Kvarskatt betalas senast november.",
+   "ar": "لا توجد تغييرات على الأرقام المقدمة لاسترداد ضريبة أبريل. يجب دفع الضريبة المتأخرة بحلول شهر نوفمبر على أبعد تقدير."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har inkomst från Kina, pension till mamma som jag förvaltar. Ska det deklareras?",
+   "ar": "لدي دخل صيني وأدير معاش والدتي. هل تريد أن تعلن ذلك؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Din egen utländska inkomst deklareras i Sverige om du är obegränsat skattskyldig. Mammas pengar är inte din inkomst om du bara förvaltar.",
+   "ar": "إذا كنت تدفع ضرائب غير محدودة، فسيتم الإعلان عن دخلك الأجنبي في السويد. أموال والدتك هي التي تديرها أنت فقط، وليس دخلك."
+  },
+  {
+   "speaker": "client",
+   "sv": "BankID har jag nu. Jag deklarerar på nätet och kontrollerar kontonummer för återbäring.",
+   "ar": "لدي BankID الآن. لقد قمت بالإعلان عبر الإنترنت وتحققت من رقم حساب استرداد الضريبة الخاص بي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kontrollera förtryckta uppgifter noga, fel kan ge skattetillägg. Spara deklarationen i sju år.",
+   "ar": "تحقق من المعلومات المملوءة مسبقًا بعناية، فقد تؤدي الأخطاء إلى فرض ضرائب إضافية. يتم الاحتفاظ بالتصريحات لمدة سبع سنوات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Nästa år för jag anteckningar om resor och kvitton löpande.",
+   "ar": "شكرًا. واصلت تسجيل رحلاتي وإيصالاتي خلال العام التالي."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Inkomstdeklarationen ska lämnas senast 2 maj. Vi går igenom förtryckta uppgifter och avdrag.",
+   "answer_start": 15.82,
+   "answer_lang": "ar",
+   "answer_text": "يجب تقديم إقرارات ضريبة الدخل بحلول الثاني من مايو على أبعد تقدير. نحن نقوم بتمشيط المعلومات والاستقطاعات المملوءة مسبقًا.",
+   "end": 27.79
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 29.29,
+   "orig_lang": "ar",
+   "orig_text": "أعمل كمساعد ممرضة وأحصل أيضًا على دخل إيجار من استئجار شقة.",
+   "answer_start": 39.38,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetar som undersköterska och har också hyresintäkt från en lägenhet jag hyr ut.",
+   "end": 45.82
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 47.32,
+   "orig_lang": "sv",
+   "orig_text": "Lön och skatteavdrag är förtryckta från arbetsgivaren. Hyresintäkt deklareras som inkomst av kapital med schablonavdrag.",
+   "answer_start": 66.89,
+   "answer_lang": "ar",
+   "answer_text": "يتم ملء كشوف المرتبات والخصومات الضريبية مسبقًا من قبل صاحب العمل. يتم تسجيل إيرادات الإيجار كدخل رأسمالي، مع الخصم القياسي.",
+   "end": 79.39
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 80.89,
+   "orig_lang": "ar",
+   "orig_text": "خصم التنقل، القيادة لمسافة خمسة وأربعون كيلومترًا في اتجاه واحد. هل ينطبق؟",
+   "answer_start": 95.71,
+   "answer_lang": "sv",
+   "answer_text": "Reseavdrag för pendling till arbetet, 45 kilometer enkel väg med bil. Gäller det?",
+   "end": 104.4
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 105.9,
+   "orig_lang": "sv",
+   "orig_text": "Reseavdrag kräver tidsvinst jämfört med kollektivtrafik och avstånd. Spara underlag om Skatteverket frågar.",
+   "answer_start": 124.64,
+   "answer_lang": "ar",
+   "answer_text": "تتطلب خصومات التنقل توفير الوقت والمسافة مقارنة بوسائل النقل العام. احفظ المواد في حال طلب مكتب الضرائب ذلك.",
+   "end": 135.65
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 137.15,
+   "orig_lang": "ar",
+   "orig_text": "تم خصم تجديد الحمام العام الماضي من ROT، وكانت الفاتورة ثمانون فاصلة صفر صفر صفر كرونة.",
+   "answer_start": 150.75,
+   "answer_lang": "sv",
+   "answer_text": "ROT-avdrag för badrumsrenovering förra året, fakturan var 80 000 kronor.",
+   "end": 157.93
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 159.43,
+   "orig_lang": "sv",
+   "orig_text": "ROT ger skattereduktion för arbetskostnad om du äger bostaden och betalat via bank. Företaget rapporterar till Skatteverket.",
+   "answer_start": 179.52,
+   "answer_lang": "ar",
+   "answer_text": "إذا كنت تمتلك منزلًا وتدفع ثمنه من خلال أحد البنوك، فإن ROT تقدم إعفاءً ضريبيًا على تكاليف العمالة. تقوم الشركة بإبلاغ مكتب الضرائب.",
+   "end": 192.77
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 194.27,
+   "orig_lang": "ar",
+   "orig_text": "لقد حققت ربحًا قدره اثني عشر ألف كرونة من بيع الصندوق. هل يتم فرض ضريبة على حساب ISK وفقًا للمعيار؟",
+   "answer_start": 210.54,
+   "answer_lang": "sv",
+   "answer_text": "Jag sålde fonder med vinst 12 000 kronor. ISK-kontot beskattas väl schablonmässigt?",
+   "end": 219.3
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 220.8,
+   "orig_lang": "sv",
+   "orig_text": "ISK beskattas med schablonintäkt som är förtryckt. Vanlig depå deklareras på K4-blankett för värdepapper.",
+   "answer_start": 239.4,
+   "answer_lang": "ar",
+   "answer_text": "يتم فرض ضريبة ISK على الدخل القياسي المأهول مسبقًا. تعلن الحسابات العادية عن الأوراق المالية في النموذج Kأربعة.",
+   "end": 249.86
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 251.36,
+   "orig_lang": "ar",
+   "orig_text": "استرداد الضريبة أو استرداد الضريبة، متى سيتم دفع العوائد الرقمية؟",
+   "answer_start": 262.48,
+   "answer_lang": "sv",
+   "answer_text": "Kvarskatt eller skatteåterbäring, när betalas den ut om jag deklarerar digitalt?",
+   "end": 269.47
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 270.97,
+   "orig_lang": "sv",
+   "orig_text": "Digital deklaration utan ändringar ger återbäring i april. Kvarskatt betalas senast november.",
+   "answer_start": 287.69,
+   "answer_lang": "ar",
+   "answer_text": "لا توجد تغييرات على الأرقام المقدمة لاسترداد ضريبة أبريل. يجب دفع الضريبة المتأخرة بحلول شهر نوفمبر على أبعد تقدير.",
+   "end": 299.42
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 300.92,
+   "orig_lang": "ar",
+   "orig_text": "لدي دخل صيني وأدير معاش والدتي. هل تريد أن تعلن ذلك؟",
+   "answer_start": 312.13,
+   "answer_lang": "sv",
+   "answer_text": "Jag har inkomst från Kina, pension till mamma som jag förvaltar. Ska det deklareras?",
+   "end": 320.33
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 321.83,
+   "orig_lang": "sv",
+   "orig_text": "Din egen utländska inkomst deklareras i Sverige om du är obegränsat skattskyldig. Mammas pengar är inte din inkomst om du bara förvaltar.",
+   "answer_start": 342.71,
+   "answer_lang": "ar",
+   "answer_text": "إذا كنت تدفع ضرائب غير محدودة، فسيتم الإعلان عن دخلك الأجنبي في السويد. أموال والدتك هي التي تديرها أنت فقط، وليس دخلك.",
+   "end": 355.19
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 356.69,
+   "orig_lang": "ar",
+   "orig_text": "لدي BankID الآن. لقد قمت بالإعلان عبر الإنترنت وتحققت من رقم حساب استرداد الضريبة الخاص بي.",
+   "answer_start": 372.68,
+   "answer_lang": "sv",
+   "answer_text": "BankID har jag nu. Jag deklarerar på nätet och kontrollerar kontonummer för återbäring.",
+   "end": 380.96
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 382.46,
+   "orig_lang": "sv",
+   "orig_text": "Kontrollera förtryckta uppgifter noga, fel kan ge skattetillägg. Spara deklarationen i sju år.",
+   "answer_start": 399.05,
+   "answer_lang": "ar",
+   "answer_text": "تحقق من المعلومات المملوءة مسبقًا بعناية، فقد تؤدي الأخطاء إلى فرض ضرائب إضافية. يتم الاحتفاظ بالتصريحات لمدة سبع سنوات.",
+   "end": 411.31
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 412.81,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. واصلت تسجيل رحلاتي وإيصالاتي خلال العام التالي.",
+   "answer_start": 424.02,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Nästa år för jag anteckningar om resor och kvitton löpande.",
+   "end": 430.54
+  }
+ ],
+ "duration": 432.79
+}

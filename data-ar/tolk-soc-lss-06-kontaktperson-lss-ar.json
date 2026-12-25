@@ -1,0 +1,291 @@
+{
+ "title": "LSS联系人 (Kontaktperson LSS)",
+ "lang": "ar",
+ "stem": "tolk-soc-lss-06-kontaktperson-lss",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har beviljats kontaktperson enligt LSS. I dag träffar du Erik som kan bli din kontaktperson.",
+   "ar": "لقد تمت الموافقة عليك كمسؤول اتصال في LSS. تقابل إريك اليوم وقد يكون هو جهة الاتصال الخاصة بك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag bor i gruppbostad men har inga vänner utanför. Jag känner mig ensam på helgerna.",
+   "ar": "أعيش في منزل جماعي ولكن ليس لدي أصدقاء في الخارج. أشعر بالوحدة في عطلة نهاية الأسبوع."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kontaktpersonen är en medmänniska, inte personal. Ni träffas för samvaro, till exempel fika, promenad eller bio.",
+   "ar": "جهات الاتصال هم شركاء وليسوا موظفين. تجتمعان لقضاء بعض الوقت معًا، مثل تناول القهوة أو الذهاب للنزهة أو مشاهدة فيلم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur ofta träffas man? Och vem betalar fikat?",
+   "ar": "كم مرة نلتقي؟ من يدفع ثمن القهوة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vanligt är två till fyra gånger i månaden. Kontaktpersonen får arvode och omkostnadsersättning från kommunen.",
+   "ar": "عادة مرتين إلى أربع مرات في الشهر. يحصل الأشخاص المسؤولون عن الاتصال على التعويضات وسداد النفقات من البلدية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag tycker om fotboll och matlagning. Erik, gillar du det också?",
+   "ar": "أحب كرة القدم والطبخ. إريك، هل يعجبك ذلك أيضًا؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi matchar efter intressen. Ni provar tre träffar och utvärderar sedan om det känns bra för båda.",
+   "ar": "نحن نتطابق حسب الاهتمام. تحاول أن تلتقي ثلاث مرات ثم تقوم بتقييم ما إذا كان كلاكما يشعر بالرضا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan kontaktpersonen hjälpa mig med myndighetsbrev och bankärenden?",
+   "ar": "هل يمكن لجهة الاتصال مساعدتي في المراسلات الحكومية والأمور المصرفية؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, det är god mans eller boendestödets uppgift. Kontaktpersonen är för socialt stöd och fritid.",
+   "ar": "لا، هذه وظيفة الوصي أو دعم السكن. مسؤول الاتصال مسؤول عن الدعم الاجتماعي والترفيه."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om vi inte trivs ihop? Jag vågar inte säga nej.",
+   "ar": "ماذا لو لم نتفق؟ لا أجرؤ على قول لا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan alltid kontakta handläggaren och byta kontaktperson utan att förklara i detalj.",
+   "ar": "يمكنك تغيير جهة الاتصال في أي وقت عن طريق الاتصال بالمقيم دون شرح مفصل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill lära mig åka buss till stan själv. Kan Erik öva med mig?",
+   "ar": "أريد أن أتعلم كيفية ركوب الحافلة إلى المدينة بنفسي. هل يستطيع إريك التدرب معي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, att stärka självständighet i vardagen kan ingå, steg för steg med trygghet.",
+   "ar": "نعم، من الممكن تضمين زيادة الاستقلالية تدريجيًا في الحياة اليومية، طالما كان ذلك آمنًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mina föräldrar vill träffa Erik först. Är det okej?",
+   "ar": "أراد والداي مقابلة إريك أولاً. ربما أنا؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Självklart, vi ordnar ett gemensamt möte. Sekretess gäller för det du berättar för kontaktpersonen.",
+   "ar": "بالطبع، نرتب للقاء معًا. ما تقوله لجهة الاتصال الخاصة بك محمي بالسرية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bra. Jag hoppas vi kan gå på fotboll tillsammans i vår.",
+   "ar": "نعم. آمل أن نتمكن من مشاهدة كرة القدم معًا في الربيع."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har beviljats kontaktperson enligt LSS. I dag träffar du Erik som kan bli din kontaktperson.",
+   "answer_start": 16.33,
+   "answer_lang": "ar",
+   "answer_text": "لقد تمت الموافقة عليك كمسؤول اتصال في LSS. تقابل إريك اليوم وقد يكون هو جهة الاتصال الخاصة بك.",
+   "end": 26.65
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 28.15,
+   "orig_lang": "ar",
+   "orig_text": "أعيش في منزل جماعي ولكن ليس لدي أصدقاء في الخارج. أشعر بالوحدة في عطلة نهاية الأسبوع.",
+   "answer_start": 43.58,
+   "answer_lang": "sv",
+   "answer_text": "Jag bor i gruppbostad men har inga vänner utanför. Jag känner mig ensam på helgerna.",
+   "end": 51.19
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 52.69,
+   "orig_lang": "sv",
+   "orig_text": "Kontaktpersonen är en medmänniska, inte personal. Ni träffas för samvaro, till exempel fika, promenad eller bio.",
+   "answer_start": 72.03,
+   "answer_lang": "ar",
+   "answer_text": "جهات الاتصال هم شركاء وليسوا موظفين. تجتمعان لقضاء بعض الوقت معًا، مثل تناول القهوة أو الذهاب للنزهة أو مشاهدة فيلم.",
+   "end": 84.08
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 85.58,
+   "orig_lang": "ar",
+   "orig_text": "كم مرة نلتقي؟ من يدفع ثمن القهوة؟",
+   "answer_start": 94.45,
+   "answer_lang": "sv",
+   "answer_text": "Hur ofta träffas man? Och vem betalar fikat?",
+   "end": 100.44
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 101.94,
+   "orig_lang": "sv",
+   "orig_text": "Vanligt är två till fyra gånger i månaden. Kontaktpersonen får arvode och omkostnadsersättning från kommunen.",
+   "answer_start": 119.41,
+   "answer_lang": "ar",
+   "answer_text": "عادة مرتين إلى أربع مرات في الشهر. يحصل الأشخاص المسؤولون عن الاتصال على التعويضات وسداد النفقات من البلدية.",
+   "end": 129.63
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 131.13,
+   "orig_lang": "ar",
+   "orig_text": "أحب كرة القدم والطبخ. إريك، هل يعجبك ذلك أيضًا؟",
+   "answer_start": 142.34,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker om fotboll och matlagning. Erik, gillar du det också?",
+   "end": 148.85
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 150.35,
+   "orig_lang": "sv",
+   "orig_text": "Vi matchar efter intressen. Ni provar tre träffar och utvärderar sedan om det känns bra för båda.",
+   "answer_start": 166.2,
+   "answer_lang": "ar",
+   "answer_text": "نحن نتطابق حسب الاهتمام. تحاول أن تلتقي ثلاث مرات ثم تقوم بتقييم ما إذا كان كلاكما يشعر بالرضا.",
+   "end": 176.54
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 178.04,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكن لجهة الاتصال مساعدتي في المراسلات الحكومية والأمور المصرفية؟",
+   "answer_start": 189.25,
+   "answer_lang": "sv",
+   "answer_text": "Kan kontaktpersonen hjälpa mig med myndighetsbrev och bankärenden?",
+   "end": 194.72
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 196.22,
+   "orig_lang": "sv",
+   "orig_text": "Nej, det är god mans eller boendestödets uppgift. Kontaktpersonen är för socialt stöd och fritid.",
+   "answer_start": 213.58,
+   "answer_lang": "ar",
+   "answer_text": "لا، هذه وظيفة الوصي أو دعم السكن. مسؤول الاتصال مسؤول عن الدعم الاجتماعي والترفيه.",
+   "end": 222.7
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 224.2,
+   "orig_lang": "ar",
+   "orig_text": "ماذا لو لم نتفق؟ لا أجرؤ على قول لا.",
+   "answer_start": 233.31,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om vi inte trivs ihop? Jag vågar inte säga nej.",
+   "end": 239.43
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 240.93,
+   "orig_lang": "sv",
+   "orig_text": "Du kan alltid kontakta handläggaren och byta kontaktperson utan att förklara i detalj.",
+   "answer_start": 252.93,
+   "answer_lang": "ar",
+   "answer_text": "يمكنك تغيير جهة الاتصال في أي وقت عن طريق الاتصال بالمقيم دون شرح مفصل.",
+   "end": 260.01
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 261.51,
+   "orig_lang": "ar",
+   "orig_text": "أريد أن أتعلم كيفية ركوب الحافلة إلى المدينة بنفسي. هل يستطيع إريك التدرب معي؟",
+   "answer_start": 275.25,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill lära mig åka buss till stan själv. Kan Erik öva med mig?",
+   "end": 281.95
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 283.45,
+   "orig_lang": "sv",
+   "orig_text": "Ja, att stärka självständighet i vardagen kan ingå, steg för steg med trygghet.",
+   "answer_start": 296.19,
+   "answer_lang": "ar",
+   "answer_text": "نعم، من الممكن تضمين زيادة الاستقلالية تدريجيًا في الحياة اليومية، طالما كان ذلك آمنًا.",
+   "end": 304.81
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 306.31,
+   "orig_lang": "ar",
+   "orig_text": "أراد والداي مقابلة إريك أولاً. ربما أنا؟",
+   "answer_start": 316.03,
+   "answer_lang": "sv",
+   "answer_text": "Mina föräldrar vill träffa Erik först. Är det okej?",
+   "end": 322.1
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 323.6,
+   "orig_lang": "sv",
+   "orig_text": "Självklart, vi ordnar ett gemensamt möte. Sekretess gäller för det du berättar för kontaktpersonen.",
+   "answer_start": 340.28,
+   "answer_lang": "ar",
+   "answer_text": "بالطبع، نرتب للقاء معًا. ما تقوله لجهة الاتصال الخاصة بك محمي بالسرية.",
+   "end": 348.8
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 350.3,
+   "orig_lang": "ar",
+   "orig_text": "نعم. آمل أن نتمكن من مشاهدة كرة القدم معًا في الربيع.",
+   "answer_start": 361.09,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Jag hoppas vi kan gå på fotboll tillsammans i vår.",
+   "end": 366.58
+  }
+ ],
+ "duration": 368.81
+}

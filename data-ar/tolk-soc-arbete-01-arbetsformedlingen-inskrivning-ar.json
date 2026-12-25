@@ -1,0 +1,291 @@
+{
+ "title": "就业局登记求职 (Arbetsförmedlingen – inskrivning)",
+ "lang": "ar",
+ "stem": "tolk-soc-arbete-01-arbetsformedlingen-inskrivning",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till Arbetsförmedlingen. Du ska skriva in dig som arbetssökande. Har du legitimation och CV med dig?",
+   "ar": "مرحبا بكم في مكتب التوظيف. تريد التسجيل كباحث عن عمل. هل أحضرت هويتك والسيرة الذاتية؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Ja. Jag blev uppsagd från lagret förra månaden efter tre år. Jag söker arbete inom lager och logistik.",
+   "ar": "جلبت ذلك. في الشهر الماضي، تم الاستغناء عني بعد العمل في أحد المستودعات لمدة ثلاث سنوات. أبحث عن عمل في مجال التخزين والخدمات اللوجستية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi kartlägger utbildning, erfarenhet, språk och vilka arbeten du kan söka. Du får en handlingsplan.",
+   "ar": "نقوم بفرز التعليم والخبرة واللغات والوظائف التي يمكنك التقدم لها. سيتم إعطاؤك خطة عمل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har truckkort B och körkort. Svenska talar jag på SFI D-nivå, engelska flytande.",
+   "ar": "لدي رخصة رافعة شوكية من الفئة ب ورخصة قيادة. اللغة السويدية SFI المستوى D، وتجيد اللغة الإنجليزية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du ska söka lämpliga arbeten aktivt och aktivitetsrapportera varje månad. Annars påverkas ersättningen.",
+   "ar": "يجب عليك البحث بنشاط عن عمل مناسب وتقديم تقرير شهري عن أنشطتك. وإلا فإن البدل سوف يتأثر."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur många jobb måste jag söka per månad? Jag vill inte söka jobb jag inte kan få.",
+   "ar": "كم عدد الوظائف التي يجب أن أتقدم إليها كل شهر؟ لا أريد التقدم لوظيفة لا أستطيع الحصول عليها."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Planen anger antal och inriktning utifrån arbetsmarknaden. Kvalitet och bredd är viktiga, även pendlingsavstånd.",
+   "ar": "وتحدد الخطط الكميات والاتجاهات بناء على سوق العمل. الجودة والاتساع مهمان، بما في ذلك مسافة التنقل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag få hjälp med CV och personligt brev på svenska? Jag skriver bättre på kinesiska.",
+   "ar": "هل يمكنني الحصول على مساعدة في السيرة الذاتية السويدية وخطاب التقديم؟ أستطيع أن أكتب بشكل أفضل باللغة الصينية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, vi erbjuder CV-stöd, intervjuträning och digitala tjänster. Du kan också validera din utbildning från Kina.",
+   "ar": "نعم، نحن نقدم دعم السيرة الذاتية والتدريب على إجراء المقابلات والخدمات الرقمية. يمكنك أيضًا التصديق على المؤهلات الأكاديمية الصينية."
+  },
+  {
+   "speaker": "client",
+   "sv": "A-kassan kräver att jag är inskriven från första arbetslösa dagen. Stämmer det?",
+   "ar": "التأمين ضد البطالة يتطلب مني التسجيل منذ اليوم الأول الذي أصبحت فيه عاطلاً عن العمل. هل هذا صحيح؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, anmäl dig första dagen för att inte förlora ersättningsdagar. Arbetsförmedlingen meddelar a-kassan.",
+   "ar": "نعم، قم بالتسجيل في اليوم الأول لتجنب فقدان أيام الراتب. مكتب العمل يخطر التأمين ضد البطالة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har barn på förskola och kan arbeta dagtid, men inte nätter just nu.",
+   "ar": "لدي أطفال في روضة الأطفال وأستطيع العمل أثناء النهار، لكن الآن لا أستطيع العمل في نوبات ليلية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Begränsningar skrivs i planen om de är godtagbara. Du ska stå till arbetsmarknadens förfogande.",
+   "ar": "الحدود المقبولة مكتوبة في الخطة. يجب أن تكون متاحًا لسوق العمل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Finns det praktik eller lönestöd för arbetsgivare som anställer mig?",
+   "ar": "هل هناك تدريب داخلي أو إعانات للأجور لصاحب العمل؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Praktik, nystartsjobb och introduktionsjobb kan vara aktuella beroende på hur länge du varit arbetslös.",
+   "ar": "قد يتم تطبيق التدريب الداخلي، ووظائف البداية الجديدة، ووظائف المبتدئين، اعتمادًا على مدة البطالة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag rapporterar aktiviteter senast den 14:e varje månad, det ska jag komma ihåg.",
+   "ar": "شكرًا. سأقوم بالإبلاغ عن أنشطتي في الرابع عشر من كل شهر على أبعد تقدير وسأتذكرها."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till Arbetsförmedlingen. Du ska skriva in dig som arbetssökande. Har du legitimation och CV med dig?",
+   "answer_start": 19.61,
+   "answer_lang": "ar",
+   "answer_text": "مرحبا بكم في مكتب التوظيف. تريد التسجيل كباحث عن عمل. هل أحضرت هويتك والسيرة الذاتية؟",
+   "end": 29.62
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 31.12,
+   "orig_lang": "ar",
+   "orig_text": "جلبت ذلك. في الشهر الماضي، تم الاستغناء عني بعد العمل في أحد المستودعات لمدة ثلاث سنوات. أبحث عن عمل في مجال التخزين والخدمات اللوجستية.",
+   "answer_start": 56.0,
+   "answer_lang": "sv",
+   "answer_text": "Ja. Jag blev uppsagd från lagret förra månaden efter tre år. Jag söker arbete inom lager och logistik.",
+   "end": 66.42
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 67.92,
+   "orig_lang": "sv",
+   "orig_text": "Vi kartlägger utbildning, erfarenhet, språk och vilka arbeten du kan söka. Du får en handlingsplan.",
+   "answer_start": 85.81,
+   "answer_lang": "ar",
+   "answer_text": "نقوم بفرز التعليم والخبرة واللغات والوظائف التي يمكنك التقدم لها. سيتم إعطاؤك خطة عمل.",
+   "end": 95.36
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 96.86,
+   "orig_lang": "ar",
+   "orig_text": "لدي رخصة رافعة شوكية من الفئة ب ورخصة قيادة. اللغة السويدية SFI المستوى D، وتجيد اللغة الإنجليزية.",
+   "answer_start": 114.81,
+   "answer_lang": "sv",
+   "answer_text": "Jag har truckkort B och körkort. Svenska talar jag på SFI D-nivå, engelska flytande.",
+   "end": 124.95
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 126.45,
+   "orig_lang": "sv",
+   "orig_text": "Du ska söka lämpliga arbeten aktivt och aktivitetsrapportera varje månad. Annars påverkas ersättningen.",
+   "answer_start": 143.45,
+   "answer_lang": "ar",
+   "answer_text": "يجب عليك البحث بنشاط عن عمل مناسب وتقديم تقرير شهري عن أنشطتك. وإلا فإن البدل سوف يتأثر.",
+   "end": 153.77
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 155.27,
+   "orig_lang": "ar",
+   "orig_text": "كم عدد الوظائف التي يجب أن أتقدم إليها كل شهر؟ لا أريد التقدم لوظيفة لا أستطيع الحصول عليها.",
+   "answer_start": 171.16,
+   "answer_lang": "sv",
+   "answer_text": "Hur många jobb måste jag söka per månad? Jag vill inte söka jobb jag inte kan få.",
+   "end": 178.33
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 179.83,
+   "orig_lang": "sv",
+   "orig_text": "Planen anger antal och inriktning utifrån arbetsmarknaden. Kvalitet och bredd är viktiga, även pendlingsavstånd.",
+   "answer_start": 198.69,
+   "answer_lang": "ar",
+   "answer_text": "وتحدد الخطط الكميات والاتجاهات بناء على سوق العمل. الجودة والاتساع مهمان، بما في ذلك مسافة التنقل.",
+   "end": 209.37
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 210.87,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني الحصول على مساعدة في السيرة الذاتية السويدية وخطاب التقديم؟ أستطيع أن أكتب بشكل أفضل باللغة الصينية.",
+   "answer_start": 228.5,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag få hjälp med CV och personligt brev på svenska? Jag skriver bättre på kinesiska.",
+   "end": 236.79
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 238.29,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vi erbjuder CV-stöd, intervjuträning och digitala tjänster. Du kan också validera din utbildning från Kina.",
+   "answer_start": 257.38,
+   "answer_lang": "ar",
+   "answer_text": "نعم، نحن نقدم دعم السيرة الذاتية والتدريب على إجراء المقابلات والخدمات الرقمية. يمكنك أيضًا التصديق على المؤهلات الأكاديمية الصينية.",
+   "end": 269.77
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 271.27,
+   "orig_lang": "ar",
+   "orig_text": "التأمين ضد البطالة يتطلب مني التسجيل منذ اليوم الأول الذي أصبحت فيه عاطلاً عن العمل. هل هذا صحيح؟",
+   "answer_start": 287.45,
+   "answer_lang": "sv",
+   "answer_text": "A-kassan kräver att jag är inskriven från första arbetslösa dagen. Stämmer det?",
+   "end": 294.7
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 296.2,
+   "orig_lang": "sv",
+   "orig_text": "Ja, anmäl dig första dagen för att inte förlora ersättningsdagar. Arbetsförmedlingen meddelar a-kassan.",
+   "answer_start": 313.58,
+   "answer_lang": "ar",
+   "answer_text": "نعم، قم بالتسجيل في اليوم الأول لتجنب فقدان أيام الراتب. مكتب العمل يخطر التأمين ضد البطالة.",
+   "end": 323.32
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 324.82,
+   "orig_lang": "ar",
+   "orig_text": "لدي أطفال في روضة الأطفال وأستطيع العمل أثناء النهار، لكن الآن لا أستطيع العمل في نوبات ليلية.",
+   "answer_start": 339.12,
+   "answer_lang": "sv",
+   "answer_text": "Jag har barn på förskola och kan arbeta dagtid, men inte nätter just nu.",
+   "end": 345.23
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 346.73,
+   "orig_lang": "sv",
+   "orig_text": "Begränsningar skrivs i planen om de är godtagbara. Du ska stå till arbetsmarknadens förfogande.",
+   "answer_start": 362.51,
+   "answer_lang": "ar",
+   "answer_text": "الحدود المقبولة مكتوبة في الخطة. يجب أن تكون متاحًا لسوق العمل.",
+   "end": 369.69
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 371.19,
+   "orig_lang": "ar",
+   "orig_text": "هل هناك تدريب داخلي أو إعانات للأجور لصاحب العمل؟",
+   "answer_start": 379.64,
+   "answer_lang": "sv",
+   "answer_text": "Finns det praktik eller lönestöd för arbetsgivare som anställer mig?",
+   "end": 385.15
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 386.65,
+   "orig_lang": "sv",
+   "orig_text": "Praktik, nystartsjobb och introduktionsjobb kan vara aktuella beroende på hur länge du varit arbetslös.",
+   "answer_start": 400.94,
+   "answer_lang": "ar",
+   "answer_text": "قد يتم تطبيق التدريب الداخلي، ووظائف البداية الجديدة، ووظائف المبتدئين، اعتمادًا على مدة البطالة.",
+   "end": 410.37
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 411.87,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. سأقوم بالإبلاغ عن أنشطتي في الرابع عشر من كل شهر على أبعد تقدير وسأتذكرها.",
+   "answer_start": 426.22,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag rapporterar aktiviteter senast den 14:e varje månad, det ska jag komma ihåg.",
+   "end": 434.0
+  }
+ ],
+ "duration": 436.22
+}

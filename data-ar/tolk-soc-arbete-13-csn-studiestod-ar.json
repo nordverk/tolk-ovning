@@ -1,0 +1,291 @@
+{
+ "title": "CSN学习资助 (CSN studiestöd)",
+ "lang": "ar",
+ "stem": "tolk-soc-arbete-13-csn-studiestod",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du ansöker om studiemedel från CSN för komvuxstudier på heltid. Vi går igenom bidrag och lån.",
+   "ar": "يمكنك التقدم بطلب للحصول على تمويل دراسة CSN للدراسة بدوام كامل في تعليم الكبار. نقوم بفرز المنح والقروض."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag läser svenska som andraspråk och matematik för att bli behörig till undersköterskeutbildning.",
+   "ar": "لقد درست اللغة السويدية كلغة ثانية والرياضيات لأتأهل للعمل كمساعد ممرضة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Studiemedel består av studiebidrag och frivilligt studielån. Beloppet beror på studietakt och veckor.",
+   "ar": "يشمل تمويل الدراسة المنح الدراسية وقروض الدراسة التطوعية. المبلغ يعتمد على التقدم في الدراسة وعدد الأسابيع."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag arbetar extra på helger. Hur mycket får jag tjäna utan att stödet minskas?",
+   "ar": "أنا أعمل بشكل إضافي في عطلات نهاية الأسبوع. كم يمكنك أن تجني دون خسارة التمويل؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Fribeloppet reglerar inkomst vid sidan av studier. Överskridande minskar studiemedlen och kan ge återkrav.",
+   "ar": "الدخل خارج الدراسة معفى من الحصة. الإفراط في تخفيض المساعدات الدراسية وإمكانية التعافي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Måste jag klara kurserna för att få fortsatt stöd nästa termin?",
+   "ar": "هل يجب علي اجتياز الفصل الدراسي لمواصلة تلقي المساعدة في الفصل الدراسي القادم؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, studieresultat prövas: du ska klara minst 75 procent av poängen, annars kan stödet stoppas.",
+   "ar": "نعم، تتم مراجعة نتائج الدراسة: تم اجتياز ما لا يقل عن خمسة وسبعين بالمائة من الاعتمادات، وإلا فقد يتم إيقاف التمويل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Lånet ska betalas tillbaka. När börjar återbetalningen och hur mycket per år?",
+   "ar": "يجب سداد القرض. متى يبدأ السداد وكم في السنة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Återbetalning börjar året efter studierna avslutas, under högst 25 år med ränta. Beloppet beror på skuld och inkomst.",
+   "ar": "يبدأ السداد في العام التالي لانتهاء الدراسة ويمكن أن يستمر لمدة تصل إلى خمسة وعشرين عامًا مع الفائدة. المبلغ يعتمد على الدين والدخل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har barn och kan få tilläggsbidrag, eller hur? Det hjälper ekonomin.",
+   "ar": "أحصل على مزايا إضافية إذا كان لدي أطفال، أليس كذلك؟ وهذا يساعد الاقتصاد."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tilläggsbidrag ges för barn under 18 år när du studerar med studiemedel. Ansök samtidigt.",
+   "ar": "عند الدراسة بمساعدة مالية، يتم تزويد الأطفال الذين تقل أعمارهم عن ثمانية عشر عامًا بإعانات إضافية. تنطبق في نفس الوقت."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag blir sjuk under studierna, ska jag anmäla till CSN och Försäkringskassan?",
+   "ar": "إذا مرضت أثناء الدراسة، هل أحتاج إلى إخطار CSN ومكتب الضمان الاجتماعي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, sjukanmälan skyddar studiemedel och kan ge avskrivning av lån för sjukperioden.",
+   "ar": "نعم، المطالبة بالإجازة المرضية يحمي تمويل الدراسة ويعفي القروض المرضية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ansökan görs på CSN Mina sidor med BankID. Skolan rapporterar studietakt.",
+   "ar": "تقدم بطلب لاستخدام BankID على CSN My Page. تقارير المدرسة عن التقدم الأكاديمي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Beslut inom fyra veckor. Utbetalning månadsvis i förskott om du lämnar studieförsäkran.",
+   "ar": "القرار خلال أربعة أسابيع. ادفع مقدمًا شهريًا بعد تقديم ضمان دراستك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Med studiemedel kan jag studera utan att arbeta för mycket.",
+   "ar": "شكرًا. بفضل التمويل الدراسي، يمكنني الدراسة دون العمل كثيرًا."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du ansöker om studiemedel från CSN för komvuxstudier på heltid. Vi går igenom bidrag och lån.",
+   "answer_start": 17.13,
+   "answer_lang": "ar",
+   "answer_text": "يمكنك التقدم بطلب للحصول على تمويل دراسة CSN للدراسة بدوام كامل في تعليم الكبار. نقوم بفرز المنح والقروض.",
+   "end": 28.55
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 30.05,
+   "orig_lang": "ar",
+   "orig_text": "لقد درست اللغة السويدية كلغة ثانية والرياضيات لأتأهل للعمل كمساعد ممرضة.",
+   "answer_start": 42.11,
+   "answer_lang": "sv",
+   "answer_text": "Jag läser svenska som andraspråk och matematik för att bli behörig till undersköterskeutbildning.",
+   "end": 49.29
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 50.79,
+   "orig_lang": "sv",
+   "orig_text": "Studiemedel består av studiebidrag och frivilligt studielån. Beloppet beror på studietakt och veckor.",
+   "answer_start": 67.6,
+   "answer_lang": "ar",
+   "answer_text": "يشمل تمويل الدراسة المنح الدراسية وقروض الدراسة التطوعية. المبلغ يعتمد على التقدم في الدراسة وعدد الأسابيع.",
+   "end": 78.43
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 79.93,
+   "orig_lang": "ar",
+   "orig_text": "أنا أعمل بشكل إضافي في عطلات نهاية الأسبوع. كم يمكنك أن تجني دون خسارة التمويل؟",
+   "answer_start": 94.09,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetar extra på helger. Hur mycket får jag tjäna utan att stödet minskas?",
+   "end": 101.88
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 103.38,
+   "orig_lang": "sv",
+   "orig_text": "Fribeloppet reglerar inkomst vid sidan av studier. Överskridande minskar studiemedlen och kan ge återkrav.",
+   "answer_start": 121.32,
+   "answer_lang": "ar",
+   "answer_text": "الدخل خارج الدراسة معفى من الحصة. الإفراط في تخفيض المساعدات الدراسية وإمكانية التعافي.",
+   "end": 130.29
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 131.79,
+   "orig_lang": "ar",
+   "orig_text": "هل يجب علي اجتياز الفصل الدراسي لمواصلة تلقي المساعدة في الفصل الدراسي القادم؟",
+   "answer_start": 143.8,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag klara kurserna för att få fortsatt stöd nästa termin?",
+   "end": 148.63
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 150.13,
+   "orig_lang": "sv",
+   "orig_text": "Ja, studieresultat prövas: du ska klara minst 75 procent av poängen, annars kan stödet stoppas.",
+   "answer_start": 165.86,
+   "answer_lang": "ar",
+   "answer_text": "نعم، تتم مراجعة نتائج الدراسة: تم اجتياز ما لا يقل عن خمسة وسبعين بالمائة من الاعتمادات، وإلا فقد يتم إيقاف التمويل.",
+   "end": 177.53
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 179.03,
+   "orig_lang": "ar",
+   "orig_text": "يجب سداد القرض. متى يبدأ السداد وكم في السنة؟",
+   "answer_start": 189.54,
+   "answer_lang": "sv",
+   "answer_text": "Lånet ska betalas tillbaka. När börjar återbetalningen och hur mycket per år?",
+   "end": 197.27
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 198.77,
+   "orig_lang": "sv",
+   "orig_text": "Återbetalning börjar året efter studierna avslutas, under högst 25 år med ränta. Beloppet beror på skuld och inkomst.",
+   "answer_start": 218.44,
+   "answer_lang": "ar",
+   "answer_text": "يبدأ السداد في العام التالي لانتهاء الدراسة ويمكن أن يستمر لمدة تصل إلى خمسة وعشرين عامًا مع الفائدة. المبلغ يعتمد على الدين والدخل.",
+   "end": 231.04
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 232.54,
+   "orig_lang": "ar",
+   "orig_text": "أحصل على مزايا إضافية إذا كان لدي أطفال، أليس كذلك؟ وهذا يساعد الاقتصاد.",
+   "answer_start": 247.08,
+   "answer_lang": "sv",
+   "answer_text": "Jag har barn och kan få tilläggsbidrag, eller hur? Det hjälper ekonomin.",
+   "end": 254.4
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 255.9,
+   "orig_lang": "sv",
+   "orig_text": "Tilläggsbidrag ges för barn under 18 år när du studerar med studiemedel. Ansök samtidigt.",
+   "answer_start": 271.93,
+   "answer_lang": "ar",
+   "answer_text": "عند الدراسة بمساعدة مالية، يتم تزويد الأطفال الذين تقل أعمارهم عن ثمانية عشر عامًا بإعانات إضافية. تنطبق في نفس الوقت.",
+   "end": 283.78
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 285.28,
+   "orig_lang": "ar",
+   "orig_text": "إذا مرضت أثناء الدراسة، هل أحتاج إلى إخطار CSN ومكتب الضمان الاجتماعي؟",
+   "answer_start": 296.49,
+   "answer_lang": "sv",
+   "answer_text": "Om jag blir sjuk under studierna, ska jag anmäla till CSN och Försäkringskassan?",
+   "end": 302.99
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 304.49,
+   "orig_lang": "sv",
+   "orig_text": "Ja, sjukanmälan skyddar studiemedel och kan ge avskrivning av lån för sjukperioden.",
+   "answer_start": 317.08,
+   "answer_lang": "ar",
+   "answer_text": "نعم، المطالبة بالإجازة المرضية يحمي تمويل الدراسة ويعفي القروض المرضية.",
+   "end": 324.35
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 325.85,
+   "orig_lang": "ar",
+   "orig_text": "تقدم بطلب لاستخدام BankID على CSN My Page. تقارير المدرسة عن التقدم الأكاديمي.",
+   "answer_start": 340.15,
+   "answer_lang": "sv",
+   "answer_text": "Ansökan görs på CSN Mina sidor med BankID. Skolan rapporterar studietakt.",
+   "end": 348.71
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 350.21,
+   "orig_lang": "sv",
+   "orig_text": "Beslut inom fyra veckor. Utbetalning månadsvis i förskott om du lämnar studieförsäkran.",
+   "answer_start": 365.99,
+   "answer_lang": "ar",
+   "answer_text": "القرار خلال أربعة أسابيع. ادفع مقدمًا شهريًا بعد تقديم ضمان دراستك.",
+   "end": 373.89
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 375.39,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. بفضل التمويل الدراسي، يمكنني الدراسة دون العمل كثيرًا.",
+   "answer_start": 387.77,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Med studiemedel kan jag studera utan att arbeta för mycket.",
+   "end": 394.12
+  }
+ ],
+ "duration": 396.34
+}

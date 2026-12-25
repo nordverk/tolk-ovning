@@ -1,0 +1,291 @@
+{
+ "title": "社保康复协调 (Rehabilitering Försäkringskassan)",
+ "lang": "ar",
+ "stem": "tolk-soc-arbete-07-rehabilitering-fk",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkomna till avstämningsmöte. Syftet är en plan för återgång i arbete efter sex månaders sjukskrivning.",
+   "ar": "مرحبا بكم في الاجتماع التنسيقي. الهدف هو تطوير خطة العودة إلى العمل بعد ستة أشهر من الإجازة المرضية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har kronisk ryggsmärta efter diskbråck. Tunga lyft på lagret klarar jag inte längre.",
+   "ar": "أعاني من آلام الظهر المزمنة بعد الانزلاق الغضروفي. لم يعد بإمكاني القيام برفع المستودعات الثقيلة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Arbetsgivaren ska utreda anpassning och omplacering. Finns lättare uppgifter, till exempel orderplock med hjälpmedel?",
+   "ar": "يجب على أصحاب العمل التحقيق في التعديلات وإعادة التعيين. هل هناك مهام أخف، مثل انتقاء الطلبات باستخدام الأدوات المساعدة؟"
+  },
+  {
+   "speaker": "client",
+   "sv": "Chefen säger att alla ska kunna allt. Men jag har arbetat där i tio år och vill stanna.",
+   "ar": "وقال المدير أن الجميع يجب أن يكونوا قادرين على القيام بكل شيء. لكنني عملت هناك لمدة عشر سنوات وأردت البقاء."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Arbetsmiljölagen kräver anpassning efter arbetstagarens förutsättningar. Företagshälsovården gör funktionsbedömning.",
+   "ar": "يتطلب قانون بيئة العمل تعديلات بناءً على ظروف الموظف. تقوم الخدمات الصحية للشركات بإجراء تقييمات وظيفية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Arbetsträning har jag hört om. Får jag behålla sjukpenningen under träningen?",
+   "ar": "سمعت عن التدريب الوظيفي. هل يتم الاحتفاظ بالاستحقاقات المرضية أثناء التدريب؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Arbetsträning hos arbetsgivaren kan ske med rehabiliteringspenning, upp till tre månader i taget.",
+   "ar": "يمكن الحصول على بدل إعادة التأهيل للتدريب على العمل لدى صاحب العمل لمدة أقصاها ثلاثة أشهر في المرة الواحدة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Sjukgymnasten säger att rörelse är bra, men lyft över tio kilo ska undvikas.",
+   "ar": "ويقول أخصائيو العلاج الطبيعي أن ممارسة الرياضة مفيدة، ولكن تجنب رفع أكثر من عشرة كيلوغرامات."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Planen: arbetsträning 50 procent i fyra veckor, sedan utvärdering. Hjälpmedel: lyftbord och vagnar.",
+   "ar": "الخطة: أربعة أسابيع من التدريب العملي بنسبة خمسون بالمائة، ثم التقييم. الأدوات المساعدة: طاولات الرفع والعربات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om det inte fungerar hos arbetsgivaren, vad händer då med min anställning?",
+   "ar": "إذا لم ينجح الأمر مع صاحب العمل، فماذا يحدث لعملي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då prövas omställning via Arbetsförmedlingen och eventuell sjukersättning om arbetsförmågan är stadigvarande nedsatt.",
+   "ar": "وفي ذلك الوقت، سيتم مراجعة عملية الانتقال من قبل مكتب التوظيف. إذا انخفضت القدرة على العمل لفترة طويلة، فقد يتم تقديم تعويض عن المرض."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill omskola mig till truckförare med sittande arbete. Finns det stöd?",
+   "ar": "أريد أن أغير مسيرتي المهنية لأصبح سائق رافعة شوكية. هل هناك دعم؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Arbetslivsinriktad rehabilitering kan omfatta utbildning om det leder till arbete du klarar.",
+   "ar": "يمكن أن تشمل إعادة التأهيل للحياة العملية التعليم إذا كان يؤدي إلى وظيفة مؤهلة لها."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ekonomin är pressad med sjukpenning. Finns det extra stöd för familjen?",
+   "ar": "الموارد المالية ضيقة في ظل إعانات المرض. هل هناك دعم إضافي للعائلة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bostadsbidrag och ekonomiskt bistånd prövas utifrån inkomst. Vi bokar budgetrådgivning.",
+   "ar": "ويتم اختبار إعانات الإسكان والمساعدة المالية على مستوى الدخل. نحن نحدد موعدًا للتشاور بشأن الميزانية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack för planen. Jag börjar arbetsträning på måndag med lättare uppgifter.",
+   "ar": "شكرا على الخطة. أبدأ التدريب على العمل بمهام أخف يوم الاثنين."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkomna till avstämningsmöte. Syftet är en plan för återgång i arbete efter sex månaders sjukskrivning.",
+   "answer_start": 17.6,
+   "answer_lang": "ar",
+   "answer_text": "مرحبا بكم في الاجتماع التنسيقي. الهدف هو تطوير خطة العودة إلى العمل بعد ستة أشهر من الإجازة المرضية.",
+   "end": 27.7
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 29.2,
+   "orig_lang": "ar",
+   "orig_text": "أعاني من آلام الظهر المزمنة بعد الانزلاق الغضروفي. لم يعد بإمكاني القيام برفع المستودعات الثقيلة.",
+   "answer_start": 45.24,
+   "answer_lang": "sv",
+   "answer_text": "Jag har kronisk ryggsmärta efter diskbråck. Tunga lyft på lagret klarar jag inte längre.",
+   "end": 53.16
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 54.66,
+   "orig_lang": "sv",
+   "orig_text": "Arbetsgivaren ska utreda anpassning och omplacering. Finns lättare uppgifter, till exempel orderplock med hjälpmedel?",
+   "answer_start": 72.74,
+   "answer_lang": "ar",
+   "answer_text": "يجب على أصحاب العمل التحقيق في التعديلات وإعادة التعيين. هل هناك مهام أخف، مثل انتقاء الطلبات باستخدام الأدوات المساعدة؟",
+   "end": 84.07
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 85.57,
+   "orig_lang": "ar",
+   "orig_text": "وقال المدير أن الجميع يجب أن يكونوا قادرين على القيام بكل شيء. لكنني عملت هناك لمدة عشر سنوات وأردت البقاء.",
+   "answer_start": 103.38,
+   "answer_lang": "sv",
+   "answer_text": "Chefen säger att alla ska kunna allt. Men jag har arbetat där i tio år och vill stanna.",
+   "end": 111.41
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 112.91,
+   "orig_lang": "sv",
+   "orig_text": "Arbetsmiljölagen kräver anpassning efter arbetstagarens förutsättningar. Företagshälsovården gör funktionsbedömning.",
+   "answer_start": 131.6,
+   "answer_lang": "ar",
+   "answer_text": "يتطلب قانون بيئة العمل تعديلات بناءً على ظروف الموظف. تقوم الخدمات الصحية للشركات بإجراء تقييمات وظيفية.",
+   "end": 142.52
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 144.02,
+   "orig_lang": "ar",
+   "orig_text": "سمعت عن التدريب الوظيفي. هل يتم الاحتفاظ بالاستحقاقات المرضية أثناء التدريب؟",
+   "answer_start": 157.48,
+   "answer_lang": "sv",
+   "answer_text": "Arbetsträning har jag hört om. Får jag behålla sjukpenningen under träningen?",
+   "end": 164.49
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 165.99,
+   "orig_lang": "sv",
+   "orig_text": "Arbetsträning hos arbetsgivaren kan ske med rehabiliteringspenning, upp till tre månader i taget.",
+   "answer_start": 179.44,
+   "answer_lang": "ar",
+   "answer_text": "يمكن الحصول على بدل إعادة التأهيل للتدريب على العمل لدى صاحب العمل لمدة أقصاها ثلاثة أشهر في المرة الواحدة.",
+   "end": 188.82
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 190.32,
+   "orig_lang": "ar",
+   "orig_text": "ويقول أخصائيو العلاج الطبيعي أن ممارسة الرياضة مفيدة، ولكن تجنب رفع أكثر من عشرة كيلوغرامات.",
+   "answer_start": 205.14,
+   "answer_lang": "sv",
+   "answer_text": "Sjukgymnasten säger att rörelse är bra, men lyft över tio kilo ska undvikas.",
+   "end": 211.74
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 213.24,
+   "orig_lang": "sv",
+   "orig_text": "Planen: arbetsträning 50 procent i fyra veckor, sedan utvärdering. Hjälpmedel: lyftbord och vagnar.",
+   "answer_start": 232.03,
+   "answer_lang": "ar",
+   "answer_text": "الخطة: أربعة أسابيع من التدريب العملي بنسبة خمسون بالمائة، ثم التقييم. الأدوات المساعدة: طاولات الرفع والعربات.",
+   "end": 243.83
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 245.33,
+   "orig_lang": "ar",
+   "orig_text": "إذا لم ينجح الأمر مع صاحب العمل، فماذا يحدث لعملي؟",
+   "answer_start": 254.49,
+   "answer_lang": "sv",
+   "answer_text": "Om det inte fungerar hos arbetsgivaren, vad händer då med min anställning?",
+   "end": 259.89
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 261.39,
+   "orig_lang": "sv",
+   "orig_text": "Då prövas omställning via Arbetsförmedlingen och eventuell sjukersättning om arbetsförmågan är stadigvarande nedsatt.",
+   "answer_start": 277.32,
+   "answer_lang": "ar",
+   "answer_text": "وفي ذلك الوقت، سيتم مراجعة عملية الانتقال من قبل مكتب التوظيف. إذا انخفضت القدرة على العمل لفترة طويلة، فقد يتم تقديم تعويض عن المرض.",
+   "end": 291.22
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 292.72,
+   "orig_lang": "ar",
+   "orig_text": "أريد أن أغير مسيرتي المهنية لأصبح سائق رافعة شوكية. هل هناك دعم؟",
+   "answer_start": 305.25,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill omskola mig till truckförare med sittande arbete. Finns det stöd?",
+   "end": 312.09
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 313.59,
+   "orig_lang": "sv",
+   "orig_text": "Arbetslivsinriktad rehabilitering kan omfatta utbildning om det leder till arbete du klarar.",
+   "answer_start": 326.39,
+   "answer_lang": "ar",
+   "answer_text": "يمكن أن تشمل إعادة التأهيل للحياة العملية التعليم إذا كان يؤدي إلى وظيفة مؤهلة لها.",
+   "end": 334.35
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 335.85,
+   "orig_lang": "ar",
+   "orig_text": "الموارد المالية ضيقة في ظل إعانات المرض. هل هناك دعم إضافي للعائلة؟",
+   "answer_start": 348.66,
+   "answer_lang": "sv",
+   "answer_text": "Ekonomin är pressad med sjukpenning. Finns det extra stöd för familjen?",
+   "end": 356.2
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 357.7,
+   "orig_lang": "sv",
+   "orig_text": "Bostadsbidrag och ekonomiskt bistånd prövas utifrån inkomst. Vi bokar budgetrådgivning.",
+   "answer_start": 374.65,
+   "answer_lang": "ar",
+   "answer_text": "ويتم اختبار إعانات الإسكان والمساعدة المالية على مستوى الدخل. نحن نحدد موعدًا للتشاور بشأن الميزانية.",
+   "end": 384.73
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 386.23,
+   "orig_lang": "ar",
+   "orig_text": "شكرا على الخطة. أبدأ التدريب على العمل بمهام أخف يوم الاثنين.",
+   "answer_start": 397.77,
+   "answer_lang": "sv",
+   "answer_text": "Tack för planen. Jag börjar arbetsträning på måndag med lättare uppgifter.",
+   "end": 404.78
+  }
+ ],
+ "duration": 407.01
+}

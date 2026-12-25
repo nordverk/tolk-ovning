@@ -1,0 +1,291 @@
+{
+ "title": "结婚与离婚手续 (Äktenskap och skilsmässa)",
+ "lang": "ar",
+ "stem": "tolk-soc-familj-01-aktenskap-skilsmassa",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Ni vill gifta er. Först ansöker ni om hindersprövning hos Skatteverket för att kontrollera att inga hinder finns.",
+   "ar": "تريد الزواج. قم أولاً بتقديم طلب إلى مكتب الضرائب لمراجعة العوائق للتأكد من عدم وجود عوائق."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är svensk medborgare, min partner har uppehållstillstånd. Vilka dokument behövs?",
+   "ar": "أنا مواطن سويدي وشريكي لديه تصريح إقامة. ما هي المستندات المطلوبة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Personbevis, legitimation och om någon varit gift tidigare: skilsmässodom eller dödsbevis översatt.",
+   "ar": "إثبات شخصي، وثيقة هوية إذا كان متزوجاً سابقاً: حكم الطلاق أو شهادة الوفاة المترجمة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hindersprövningen gäller hur länge? Vi planerar vigsel i juni på rådhuset.",
+   "ar": "ما هي مدة صلاحية مراجعة الإعاقة؟ نحن نخطط لإقامة حفل زفاف في قاعة المدينة في يونيو."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Intyget gäller fyra månader. Borgerlig vigsel bokas hos kommunen, två vittnen ska närvara.",
+   "ar": "ثبت فعاليته لمدة أربعة أشهر. يتم ترتيب حفلات الزفاف المدنية عن طريق التعيين مع البلدية وبحضور شاهدين."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer juridiskt när vi gifter oss med egendom och skulder?",
+   "ar": "ما هو الوضع القانوني للممتلكات والديون بعد الزواج؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Giftorättsgods delas lika vid skilsmässa om ni inte skriver äktenskapsförord om enskild egendom.",
+   "ar": "يتم تقسيم الممتلكات الزوجية بالتساوي عند الطلاق، إلا إذا قمت بكتابة اتفاقية ما قبل الزواج التي تنص على ملكية منفصلة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min syster ska skilja sig. Hur går skilsmässa till om båda är överens?",
+   "ar": "أختي سوف تحصل على الطلاق. كيف يتم الطلاق إذا وافق الطرفان؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ansökan skickas till tingsrätten. Finns barn under 16 år eller om bara en vill skiljas gäller betänketid sex månader.",
+   "ar": "يتم إرسال الطلب إلى المحكمة الجزئية. إذا كان هناك أطفال تحت سن السادسة عشرة أو كان أحد الطرفين فقط يريد الطلاق، ففكر في فترة ستة أشهر."
+  },
+  {
+   "speaker": "client",
+   "sv": "Under betänketiden, måste de bo tillsammans? De bråkar varje dag.",
+   "ar": "هل يجب علينا أن نعيش معًا خلال فترة النظر؟ يتشاجرون كل يوم."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, de kan bo isär. Efter betänketiden ska skilsmässan fullföljas inom sex månader, annars förfaller ansökan.",
+   "ar": "لا، يمكنك العيش بشكل منفصل. يجب أن يتم الطلاق خلال ستة أشهر من فترة النظر، وإلا أصبح الطلب باطلا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bodelning av lägenhet och lån, vem hjälper till om de inte kommer överens?",
+   "ar": "إذا تم تقسيم الشقة والممتلكات المقترضة بشكل غير متسق، فمن يمكنه المساعدة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bodelningsförrättare kan utses av tingsrätten. Avtal om vårdnad och underhåll prövas separat.",
+   "ar": "يجوز للمحكمة المحلية تعيين منفذ لتقسيم الممتلكات. تتم مراجعة اتفاقيات الحضانة والدعم بشكل فردي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Efternamn efter vigsel, kan vi behålla våra egna namn?",
+   "ar": "هل يمكننا الاحتفاظ بلقبنا بعد الزواج؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, ni väljer gemensamt efternamn eller behåller era. Anmälan görs till Skatteverket.",
+   "ar": "نعم، يمكنك اختيار اسم العائلة الشائع أو الاحتفاظ باسمك. إبلاغ مكتب الضرائب."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Vi ansöker om hindersprövning i dag och bokar vigsel i juni.",
+   "ar": "شكرًا. لقد تقدمنا ​​بطلب لمراجعة الإعاقة اليوم وحددنا موعدًا لحضور حفل زفاف في شهر يونيو."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ni vill gifta er. Först ansöker ni om hindersprövning hos Skatteverket för att kontrollera att inga hinder finns.",
+   "answer_start": 16.99,
+   "answer_lang": "ar",
+   "answer_text": "تريد الزواج. قم أولاً بتقديم طلب إلى مكتب الضرائب لمراجعة العوائق للتأكد من عدم وجود عوائق.",
+   "end": 26.64
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 28.14,
+   "orig_lang": "ar",
+   "orig_text": "أنا مواطن سويدي وشريكي لديه تصريح إقامة. ما هي المستندات المطلوبة؟",
+   "answer_start": 40.71,
+   "answer_lang": "sv",
+   "answer_text": "Jag är svensk medborgare, min partner har uppehållstillstånd. Vilka dokument behövs?",
+   "end": 49.16
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 50.66,
+   "orig_lang": "sv",
+   "orig_text": "Personbevis, legitimation och om någon varit gift tidigare: skilsmässodom eller dödsbevis översatt.",
+   "answer_start": 65.75,
+   "answer_lang": "ar",
+   "answer_text": "إثبات شخصي، وثيقة هوية إذا كان متزوجاً سابقاً: حكم الطلاق أو شهادة الوفاة المترجمة.",
+   "end": 74.53
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 76.03,
+   "orig_lang": "ar",
+   "orig_text": "ما هي مدة صلاحية مراجعة الإعاقة؟ نحن نخطط لإقامة حفل زفاف في قاعة المدينة في يونيو.",
+   "answer_start": 91.36,
+   "answer_lang": "sv",
+   "answer_text": "Hindersprövningen gäller hur länge? Vi planerar vigsel i juni på rådhuset.",
+   "end": 99.2
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 100.7,
+   "orig_lang": "sv",
+   "orig_text": "Intyget gäller fyra månader. Borgerlig vigsel bokas hos kommunen, två vittnen ska närvara.",
+   "answer_start": 116.95,
+   "answer_lang": "ar",
+   "answer_text": "ثبت فعاليته لمدة أربعة أشهر. يتم ترتيب حفلات الزفاف المدنية عن طريق التعيين مع البلدية وبحضور شاهدين.",
+   "end": 127.94
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 129.44,
+   "orig_lang": "ar",
+   "orig_text": "ما هو الوضع القانوني للممتلكات والديون بعد الزواج؟",
+   "answer_start": 137.94,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer juridiskt när vi gifter oss med egendom och skulder?",
+   "end": 143.2
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 144.7,
+   "orig_lang": "sv",
+   "orig_text": "Giftorättsgods delas lika vid skilsmässa om ni inte skriver äktenskapsförord om enskild egendom.",
+   "answer_start": 158.61,
+   "answer_lang": "ar",
+   "answer_text": "يتم تقسيم الممتلكات الزوجية بالتساوي عند الطلاق، إلا إذا قمت بكتابة اتفاقية ما قبل الزواج التي تنص على ملكية منفصلة.",
+   "end": 169.6
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 171.1,
+   "orig_lang": "ar",
+   "orig_text": "أختي سوف تحصل على الطلاق. كيف يتم الطلاق إذا وافق الطرفان؟",
+   "answer_start": 182.5,
+   "answer_lang": "sv",
+   "answer_text": "Min syster ska skilja sig. Hur går skilsmässa till om båda är överens?",
+   "end": 189.73
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 191.23,
+   "orig_lang": "sv",
+   "orig_text": "Ansökan skickas till tingsrätten. Finns barn under 16 år eller om bara en vill skiljas gäller betänketid sex månader.",
+   "answer_start": 210.29,
+   "answer_lang": "ar",
+   "answer_text": "يتم إرسال الطلب إلى المحكمة الجزئية. إذا كان هناك أطفال تحت سن السادسة عشرة أو كان أحد الطرفين فقط يريد الطلاق، ففكر في فترة ستة أشهر.",
+   "end": 223.7
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 225.2,
+   "orig_lang": "ar",
+   "orig_text": "هل يجب علينا أن نعيش معًا خلال فترة النظر؟ يتشاجرون كل يوم.",
+   "answer_start": 237.26,
+   "answer_lang": "sv",
+   "answer_text": "Under betänketiden, måste de bo tillsammans? De bråkar varje dag.",
+   "end": 244.73
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 246.23,
+   "orig_lang": "sv",
+   "orig_text": "Nej, de kan bo isär. Efter betänketiden ska skilsmässan fullföljas inom sex månader, annars förfaller ansökan.",
+   "answer_start": 265.57,
+   "answer_lang": "ar",
+   "answer_text": "لا، يمكنك العيش بشكل منفصل. يجب أن يتم الطلاق خلال ستة أشهر من فترة النظر، وإلا أصبح الطلب باطلا.",
+   "end": 276.73
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 278.23,
+   "orig_lang": "ar",
+   "orig_text": "إذا تم تقسيم الشقة والممتلكات المقترضة بشكل غير متسق، فمن يمكنه المساعدة؟",
+   "answer_start": 290.8,
+   "answer_lang": "sv",
+   "answer_text": "Bodelning av lägenhet och lån, vem hjälper till om de inte kommer överens?",
+   "end": 297.16
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 298.66,
+   "orig_lang": "sv",
+   "orig_text": "Bodelningsförrättare kan utses av tingsrätten. Avtal om vårdnad och underhåll prövas separat.",
+   "answer_start": 315.43,
+   "answer_lang": "ar",
+   "answer_text": "يجوز للمحكمة المحلية تعيين منفذ لتقسيم الممتلكات. تتم مراجعة اتفاقيات الحضانة والدعم بشكل فردي.",
+   "end": 326.14
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 327.64,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكننا الاحتفاظ بلقبنا بعد الزواج؟",
+   "answer_start": 334.41,
+   "answer_lang": "sv",
+   "answer_text": "Efternamn efter vigsel, kan vi behålla våra egna namn?",
+   "end": 339.5
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 341.0,
+   "orig_lang": "sv",
+   "orig_text": "Ja, ni väljer gemensamt efternamn eller behåller era. Anmälan görs till Skatteverket.",
+   "answer_start": 356.69,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يمكنك اختيار اسم العائلة الشائع أو الاحتفاظ باسمك. إبلاغ مكتب الضرائب.",
+   "end": 364.83
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 366.33,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. لقد تقدمنا ​​بطلب لمراجعة الإعاقة اليوم وحددنا موعدًا لحضور حفل زفاف في شهر يونيو.",
+   "answer_start": 382.37,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Vi ansöker om hindersprövning i dag och bokar vigsel i juni.",
+   "end": 389.19
+  }
+ ],
+ "duration": 391.42
+}

@@ -1,0 +1,291 @@
+{
+ "title": "银行与身份 BankID (Bank och ID)",
+ "lang": "ar",
+ "stem": "tolk-soc-familj-11-bank-id",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du ska öppna bankkonto och skaffa BankID. Ta med pass, uppehållstillstånd och personbevis.",
+   "ar": "تحتاج إلى فتح حساب مصرفي والتقدم بطلب للحصول على BankID. إحضار جواز السفر وتصريح الإقامة والهوية الشخصية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har personnummer nu och arbete. Lönen ska betalas till kontot nästa månad.",
+   "ar": "لدي الآن رقم هوية ووظيفة. يتم دفع الراتب في الحساب الشهر المقبل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Banken kontrollerar identitet och ställer frågor om inkomst och transaktioner enligt penningtvättslagen.",
+   "ar": "تقوم البنوك بالتحقق من الهويات والاستعلام عن الدخل والمعاملات بموجب قوانين مكافحة غسيل الأموال."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag skickar pengar till föräldrarna i Kina varje månad. Är det tillåtet?",
+   "ar": "أرسل المال إلى والدي في الصين كل شهر. هل مسموح به؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, men banken kan fråga om syfte och mottagare. Spara kvitton på överföringar och växelkurs.",
+   "ar": "نعم، ولكن قد يسأل البنك عن الغرض والمستفيد. حفظ إيصالات التحويل وأسعار الصرف."
+  },
+  {
+   "speaker": "client",
+   "sv": "BankID på mobilen, hur aktiverar jag det säkert? Jag är rädd för bedrägerier.",
+   "ar": "كيفية تفعيل BankID على الهاتف المحمول بشكل آمن؟ أنا خائف من عمليات الاحتيال."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Aktivera via bankens app eller kontor. Lämna aldrig koder till någon som ringer, banken frågar aldrig så.",
+   "ar": "التفعيل عبر تطبيق البنك أو المكتب. لا تقم أبدًا بإعطاء الرمز للمتصل، فالبنك لا يسألك أبدًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Swish vill jag ha för att betala vänner och på marknaden.",
+   "ar": "أود أن يكون لدى Swish أصدقاء يدفعون ويسوقون."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Swish kopplas till mobilnummer och konto. Sätt beloppsgräns i appen för säkerheten.",
+   "ar": "يقوم Swish بربط أرقام الهواتف المحمولة والحسابات. قم بتعيين حد للمبلغ في التطبيق للبقاء آمنًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Id-kort från Skatteverket har jag ansökt om. Räcker passet tills det kommer?",
+   "ar": "لقد تقدمت بطلب للحصول على بطاقة هوية مكتب الضرائب. هل لديك ما يكفي من جواز السفر قبل الوصول؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Pass gäller som legitimation. Id-kortet underlättar vardagen och krävs för vissa tjänster.",
+   "ar": "يمكن استخدام جواز السفر كوثيقة هوية. بطاقات الهوية ملائمة للاستخدام اليومي ومطلوبة لبعض الخدمات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Autogiro för hyra och el vill jag ha så räkningar betalas i tid.",
+   "ar": "أريد أن يتم خصم الإيجار والكهرباء تلقائيا حتى أتمكن من دفع الفواتير في الوقت المحدد."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi registrerar autogiro med medgivande till hyresvärd och elbolag. Kontrollera saldot före dragning.",
+   "ar": "نقوم بالتسجيل للحصول على الخصومات التلقائية، وتفويض الملاك وشركات الطاقة. التحقق من الرصيد قبل خصم المال."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om kortet tappas bort, hur spärrar jag det snabbt även på natten?",
+   "ar": "في حالة فقدان البطاقة، كيف يمكن تجميدها بسرعة في الليل؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Spärra i appen direkt eller ring bankens spärrnummer dygnet runt. Numret står på kortet och hemsidan.",
+   "ar": "قم بالتجميد في التطبيق فورًا أو اتصل برقم التجميد البنكي طوال اليوم. الرقم موجود على البطاقة والموقع الإلكتروني."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Med konto och BankID kan jag sköta myndighetsärenden själv.",
+   "ar": "شكرًا. باستخدام حساب وBankID، يمكنني التعامل مع الشؤون الحكومية بنفسي."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du ska öppna bankkonto och skaffa BankID. Ta med pass, uppehållstillstånd och personbevis.",
+   "answer_start": 15.63,
+   "answer_lang": "ar",
+   "answer_text": "تحتاج إلى فتح حساب مصرفي والتقدم بطلب للحصول على BankID. إحضار جواز السفر وتصريح الإقامة والهوية الشخصية.",
+   "end": 26.91
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 28.41,
+   "orig_lang": "ar",
+   "orig_text": "لدي الآن رقم هوية ووظيفة. يتم دفع الراتب في الحساب الشهر المقبل.",
+   "answer_start": 41.45,
+   "answer_lang": "sv",
+   "answer_text": "Jag har personnummer nu och arbete. Lönen ska betalas till kontot nästa månad.",
+   "end": 49.37
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 50.87,
+   "orig_lang": "sv",
+   "orig_text": "Banken kontrollerar identitet och ställer frågor om inkomst och transaktioner enligt penningtvättslagen.",
+   "answer_start": 64.88,
+   "answer_lang": "ar",
+   "answer_text": "تقوم البنوك بالتحقق من الهويات والاستعلام عن الدخل والمعاملات بموجب قوانين مكافحة غسيل الأموال.",
+   "end": 73.62
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 75.12,
+   "orig_lang": "ar",
+   "orig_text": "أرسل المال إلى والدي في الصين كل شهر. هل مسموح به؟",
+   "answer_start": 86.01,
+   "answer_lang": "sv",
+   "answer_text": "Jag skickar pengar till föräldrarna i Kina varje månad. Är det tillåtet?",
+   "end": 92.87
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 94.37,
+   "orig_lang": "sv",
+   "orig_text": "Ja, men banken kan fråga om syfte och mottagare. Spara kvitton på överföringar och växelkurs.",
+   "answer_start": 111.62,
+   "answer_lang": "ar",
+   "answer_text": "نعم، ولكن قد يسأل البنك عن الغرض والمستفيد. حفظ إيصالات التحويل وأسعار الصرف.",
+   "end": 120.26
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 121.76,
+   "orig_lang": "ar",
+   "orig_text": "كيفية تفعيل BankID على الهاتف المحمول بشكل آمن؟ أنا خائف من عمليات الاحتيال.",
+   "answer_start": 135.64,
+   "answer_lang": "sv",
+   "answer_text": "BankID på mobilen, hur aktiverar jag det säkert? Jag är rädd för bedrägerier.",
+   "end": 143.4
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 144.9,
+   "orig_lang": "sv",
+   "orig_text": "Aktivera via bankens app eller kontor. Lämna aldrig koder till någon som ringer, banken frågar aldrig så.",
+   "answer_start": 161.89,
+   "answer_lang": "ar",
+   "answer_text": "التفعيل عبر تطبيق البنك أو المكتب. لا تقم أبدًا بإعطاء الرمز للمتصل، فالبنك لا يسألك أبدًا.",
+   "end": 171.8
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 173.3,
+   "orig_lang": "ar",
+   "orig_text": "أود أن يكون لدى Swish أصدقاء يدفعون ويسوقون.",
+   "answer_start": 181.33,
+   "answer_lang": "sv",
+   "answer_text": "Swish vill jag ha för att betala vänner och på marknaden.",
+   "end": 185.85
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 187.35,
+   "orig_lang": "sv",
+   "orig_text": "Swish kopplas till mobilnummer och konto. Sätt beloppsgräns i appen för säkerheten.",
+   "answer_start": 202.38,
+   "answer_lang": "ar",
+   "answer_text": "يقوم Swish بربط أرقام الهواتف المحمولة والحسابات. قم بتعيين حد للمبلغ في التطبيق للبقاء آمنًا.",
+   "end": 211.98
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 213.48,
+   "orig_lang": "ar",
+   "orig_text": "لقد تقدمت بطلب للحصول على بطاقة هوية مكتب الضرائب. هل لديك ما يكفي من جواز السفر قبل الوصول؟",
+   "answer_start": 229.28,
+   "answer_lang": "sv",
+   "answer_text": "Id-kort från Skatteverket har jag ansökt om. Räcker passet tills det kommer?",
+   "end": 236.63
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 238.13,
+   "orig_lang": "sv",
+   "orig_text": "Pass gäller som legitimation. Id-kortet underlättar vardagen och krävs för vissa tjänster.",
+   "answer_start": 253.3,
+   "answer_lang": "ar",
+   "answer_text": "يمكن استخدام جواز السفر كوثيقة هوية. بطاقات الهوية ملائمة للاستخدام اليومي ومطلوبة لبعض الخدمات.",
+   "end": 263.62
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 265.12,
+   "orig_lang": "ar",
+   "orig_text": "أريد أن يتم خصم الإيجار والكهرباء تلقائيا حتى أتمكن من دفع الفواتير في الوقت المحدد.",
+   "answer_start": 278.07,
+   "answer_lang": "sv",
+   "answer_text": "Autogiro för hyra och el vill jag ha så räkningar betalas i tid.",
+   "end": 283.72
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 285.22,
+   "orig_lang": "sv",
+   "orig_text": "Vi registrerar autogiro med medgivande till hyresvärd och elbolag. Kontrollera saldot före dragning.",
+   "answer_start": 302.44,
+   "answer_lang": "ar",
+   "answer_text": "نقوم بالتسجيل للحصول على الخصومات التلقائية، وتفويض الملاك وشركات الطاقة. التحقق من الرصيد قبل خصم المال.",
+   "end": 313.36
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 314.86,
+   "orig_lang": "ar",
+   "orig_text": "في حالة فقدان البطاقة، كيف يمكن تجميدها بسرعة في الليل؟",
+   "answer_start": 324.58,
+   "answer_lang": "sv",
+   "answer_text": "Om kortet tappas bort, hur spärrar jag det snabbt även på natten?",
+   "end": 330.08
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 331.58,
+   "orig_lang": "sv",
+   "orig_text": "Spärra i appen direkt eller ring bankens spärrnummer dygnet runt. Numret står på kortet och hemsidan.",
+   "answer_start": 348.21,
+   "answer_lang": "ar",
+   "answer_text": "قم بالتجميد في التطبيق فورًا أو اتصل برقم التجميد البنكي طوال اليوم. الرقم موجود على البطاقة والموقع الإلكتروني.",
+   "end": 358.67
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 360.17,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. باستخدام حساب وBankID، يمكنني التعامل مع الشؤون الحكومية بنفسي.",
+   "answer_start": 374.19,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Med konto och BankID kan jag sköta myndighetsärenden själv.",
+   "end": 380.79
+  }
+ ],
+ "duration": 383.04
+}

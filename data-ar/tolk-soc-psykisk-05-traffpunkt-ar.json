@@ -1,0 +1,291 @@
+{
+ "title": "心理健康活动中心 (Träffpunkt)",
+ "lang": "ar",
+ "stem": "tolk-soc-psykisk-05-traffpunkt",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till träffpunkten. Här träffas personer med psykisk ohälsa för gemenskap, fika och aktiviteter.",
+   "ar": "مرحبًا بك في مركز النشاط. هنا يجتمع الأشخاص الذين يعانون من مشاكل الصحة العقلية للاختلاط وشرب القهوة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har ångest och isolerar mig hemma. Att komma hit första gången var svårt.",
+   "ar": "أعاني من القلق وأنا معزولة في المنزل. من الصعب المجيء إلى هنا للمرة الأولى."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Träffpunkten är öppen vardagar tio till femton, ingen remiss behövs. Du deltar i din takt.",
+   "ar": "مركز النشاط مفتوح طوال أيام الأسبوع من الساعة عشرة إلى الساعة خمسة عشر، ولا يتطلب أي إحالة. أنت تشارك بالسرعة التي تناسبك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Aktiviteter som promenadgrupp, måleri och matlagning på fredagar låter bra.",
+   "ar": "تبدو مجموعات المشي والرسم وأنشطة الطبخ يوم الجمعة جيدة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Schema finns på anslagstavlan. Personal finns för samtal och stöd att hitta vidare till sysselsättning.",
+   "ar": "الجدول الزمني موجود على لوحة الإعلانات. يتحدث الموظفون ويدعمون العثور على الأنشطة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kostar fika och lunch? Jag har låg inkomst från aktivitetsersättning.",
+   "ar": "هل هناك رسوم على غداء القهوة؟ دخل تعويض النشاط الخاص بي منخفض."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Fika är billigt, lunch serveras till självkostnadspris vissa dagar. Ingen ska avstå av ekonomiska skäl, prata med personalen.",
+   "ar": "القهوة رخيصة والغداء بسعر التكلفة في بعض الأيام. لا ينبغي لأحد أن يستسلم بسبب الاقتصاد، والتحدث إلى الموظفين."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill träffa andra som förstår psykisk ohälsa utan att döma.",
+   "ar": "أريد أن أقابل أشخاصًا آخرين يفهمون أن الصحة العقلية ليست حكمية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Peer support finns: personer med egen erfarenhet arbetar här och leder grupper om återhämtning.",
+   "ar": "دعم الأقران: يعمل هنا الأشخاص الذين يتمتعون بخبراتهم الخاصة ويقودون مجموعات التعافي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag få hjälp med dator och myndighetskontakter här?",
+   "ar": "هل يمكنني الحصول على مساعدة في مجال الاتصال بالكمبيوتر والمؤسسات هنا؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Datorrum och stöd med digitala tjänster finns tisdagar. Personligt ombud besöker en gång i månaden.",
+   "ar": "يوجد معمل كمبيوتر ودعم للخدمات الرقمية في أيام الثلاثاء. وكيل شخصي يأتي مرة واحدة في الشهر."
+  },
+  {
+   "speaker": "client",
+   "sv": "Högtider firas tillsammans? Jul och midsommar är ensamma hemma.",
+   "ar": "الاحتفال بالعطلات معا؟ وحيدا في المنزل خلال عيد الميلاد وفي منتصف الصيف."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi firar högtider med mat och gemenskap. Anmälan på listan så maten räcker till alla.",
+   "ar": "نحتفل بالأعياد اجتماعيًا بالطعام. قم بالتسجيل في القائمة للحصول على ما يكفي من الطعام."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag börjar med promenadgruppen på onsdagar. Steg för steg ut ur isoleringen.",
+   "ar": "أبدأ مع مجموعة المشي يوم الأربعاء. الخروج من العزلة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Välkommen tillbaka. Personalen lär känna dig och du bestämmer hur mycket du berättar.",
+   "ar": "مرحبًا بعودتك. يتعرف عليك الموظفون وأنت تقرر مقدار ما ستقوله."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack för värmen. Här känner jag mig som människa, inte bara diagnos.",
+   "ar": "شكرا لك على الدفء. أشعر وكأنني إنسان هنا، وليس مجرد تشخيص."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till träffpunkten. Här träffas personer med psykisk ohälsa för gemenskap, fika och aktiviteter.",
+   "answer_start": 17.5,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا بك في مركز النشاط. هنا يجتمع الأشخاص الذين يعانون من مشاكل الصحة العقلية للاختلاط وشرب القهوة.",
+   "end": 27.46
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 28.96,
+   "orig_lang": "ar",
+   "orig_text": "أعاني من القلق وأنا معزولة في المنزل. من الصعب المجيء إلى هنا للمرة الأولى.",
+   "answer_start": 42.61,
+   "answer_lang": "sv",
+   "answer_text": "Jag har ångest och isolerar mig hemma. Att komma hit första gången var svårt.",
+   "end": 49.74
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 51.24,
+   "orig_lang": "sv",
+   "orig_text": "Träffpunkten är öppen vardagar tio till femton, ingen remiss behövs. Du deltar i din takt.",
+   "answer_start": 67.5,
+   "answer_lang": "ar",
+   "answer_text": "مركز النشاط مفتوح طوال أيام الأسبوع من الساعة عشرة إلى الساعة خمسة عشر، ولا يتطلب أي إحالة. أنت تشارك بالسرعة التي تناسبك.",
+   "end": 79.93
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 81.43,
+   "orig_lang": "ar",
+   "orig_text": "تبدو مجموعات المشي والرسم وأنشطة الطبخ يوم الجمعة جيدة.",
+   "answer_start": 90.96,
+   "answer_lang": "sv",
+   "answer_text": "Aktiviteter som promenadgrupp, måleri och matlagning på fredagar låter bra.",
+   "end": 97.71
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 99.21,
+   "orig_lang": "sv",
+   "orig_text": "Schema finns på anslagstavlan. Personal finns för samtal och stöd att hitta vidare till sysselsättning.",
+   "answer_start": 115.74,
+   "answer_lang": "ar",
+   "answer_text": "الجدول الزمني موجود على لوحة الإعلانات. يتحدث الموظفون ويدعمون العثور على الأنشطة.",
+   "end": 124.55
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 126.05,
+   "orig_lang": "ar",
+   "orig_text": "هل هناك رسوم على غداء القهوة؟ دخل تعويض النشاط الخاص بي منخفض.",
+   "answer_start": 138.06,
+   "answer_lang": "sv",
+   "answer_text": "Kostar fika och lunch? Jag har låg inkomst från aktivitetsersättning.",
+   "end": 145.4
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 146.9,
+   "orig_lang": "sv",
+   "orig_text": "Fika är billigt, lunch serveras till självkostnadspris vissa dagar. Ingen ska avstå av ekonomiska skäl, prata med personalen.",
+   "answer_start": 167.71,
+   "answer_lang": "ar",
+   "answer_text": "القهوة رخيصة والغداء بسعر التكلفة في بعض الأيام. لا ينبغي لأحد أن يستسلم بسبب الاقتصاد، والتحدث إلى الموظفين.",
+   "end": 179.32
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 180.82,
+   "orig_lang": "ar",
+   "orig_text": "أريد أن أقابل أشخاصًا آخرين يفهمون أن الصحة العقلية ليست حكمية.",
+   "answer_start": 191.43,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill träffa andra som förstår psykisk ohälsa utan att döma.",
+   "end": 196.73
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 198.23,
+   "orig_lang": "sv",
+   "orig_text": "Peer support finns: personer med egen erfarenhet arbetar här och leder grupper om återhämtning.",
+   "answer_start": 212.25,
+   "answer_lang": "ar",
+   "answer_text": "دعم الأقران: يعمل هنا الأشخاص الذين يتمتعون بخبراتهم الخاصة ويقودون مجموعات التعافي.",
+   "end": 220.56
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 222.06,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني الحصول على مساعدة في مجال الاتصال بالكمبيوتر والمؤسسات هنا؟",
+   "answer_start": 233.23,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag få hjälp med dator och myndighetskontakter här?",
+   "end": 237.75
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 239.25,
+   "orig_lang": "sv",
+   "orig_text": "Datorrum och stöd med digitala tjänster finns tisdagar. Personligt ombud besöker en gång i månaden.",
+   "answer_start": 256.06,
+   "answer_lang": "ar",
+   "answer_text": "يوجد معمل كمبيوتر ودعم للخدمات الرقمية في أيام الثلاثاء. وكيل شخصي يأتي مرة واحدة في الشهر.",
+   "end": 265.9
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 267.4,
+   "orig_lang": "ar",
+   "orig_text": "الاحتفال بالعطلات معا؟ وحيدا في المنزل خلال عيد الميلاد وفي منتصف الصيف.",
+   "answer_start": 280.91,
+   "answer_lang": "sv",
+   "answer_text": "Högtider firas tillsammans? Jul och midsommar är ensamma hemma.",
+   "end": 288.23
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 289.73,
+   "orig_lang": "sv",
+   "orig_text": "Vi firar högtider med mat och gemenskap. Anmälan på listan så maten räcker till alla.",
+   "answer_start": 305.1,
+   "answer_lang": "ar",
+   "answer_text": "نحتفل بالأعياد اجتماعيًا بالطعام. قم بالتسجيل في القائمة للحصول على ما يكفي من الطعام.",
+   "end": 313.69
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 315.19,
+   "orig_lang": "ar",
+   "orig_text": "أبدأ مع مجموعة المشي يوم الأربعاء. الخروج من العزلة.",
+   "answer_start": 325.89,
+   "answer_lang": "sv",
+   "answer_text": "Jag börjar med promenadgruppen på onsdagar. Steg för steg ut ur isoleringen.",
+   "end": 333.64
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 335.14,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen tillbaka. Personalen lär känna dig och du bestämmer hur mycket du berättar.",
+   "answer_start": 349.16,
+   "answer_lang": "ar",
+   "answer_text": "مرحبًا بعودتك. يتعرف عليك الموظفون وأنت تقرر مقدار ما ستقوله.",
+   "end": 356.81
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 358.31,
+   "orig_lang": "ar",
+   "orig_text": "شكرا لك على الدفء. أشعر وكأنني إنسان هنا، وليس مجرد تشخيص.",
+   "answer_start": 370.98,
+   "answer_lang": "sv",
+   "answer_text": "Tack för värmen. Här känner jag mig som människa, inte bara diagnos.",
+   "end": 378.02
+  }
+ ],
+ "duration": 380.25
+}

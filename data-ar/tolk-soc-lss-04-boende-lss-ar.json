@@ -1,0 +1,291 @@
+{
+ "title": "LSS特殊住所 (Bostad med särskild service LSS)",
+ "lang": "ar",
+ "stem": "tolk-soc-lss-04-boende-lss",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du står i kö till gruppbostad enligt LSS. I dag visar vi en lägenhet som blir ledig i juni.",
+   "ar": "أنت في الطابور للحصول على سكن مجموعة LSS. اليوم ننظر إلى شقة أصبحت متاحة في يونيو."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag bor hos föräldrarna och är 28 år. Jag vill flytta hemifrån men behöver personal nära.",
+   "ar": "عمري ثمانية وعشرون عامًا وأعيش في منزل والدي. أريد الخروج ولكن أحتاج إلى موظفين قريبين."
+  },
+  {
+   "speaker": "soc",
+   "sv": "I gruppbostaden har du egen lägenhet med kök och badrum, plus gemensamma utrymmen och personal dygnet runt.",
+   "ar": "في المنزل الجماعي لديك شقق فردية مع مطابخ وحمامات، بالإضافة إلى مساحات مشتركة وموظفين بدوام كامل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bestämmer personalen när jag ska sova och vad jag äter? Jag vill bestämma själv.",
+   "ar": "هل يقرر الموظفون متى أنام وماذا آكل؟ أريد أن أقرر بنفسي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du bestämmer över ditt liv. Personalen ger stöd enligt genomförandeplanen, till exempel matlagning och medicin.",
+   "ar": "عليك أن تقرر حياتك الخاصة. يقدم الموظفون الدعم كما هو مخطط له، مثل الوجبات والأدوية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad kostar hyran? Jag har aktivitetsersättning och bostadstillägg.",
+   "ar": "كم هو الإيجار؟ لدي تعويض النشاط وبدل السكن."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hyran är 6 800 kronor. Bostadstillägg från Försäkringskassan kan täcka en stor del.",
+   "ar": "الإيجار ستة آلاف وثمانمائة كرونة. يمكن أن تغطي إعانات الإسكان من إدارة الضمان الاجتماعي جزءًا كبيرًا من هذا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får min flickvän sova över? Och kan jag ha katt?",
+   "ar": "هل يمكن لصديقتي قضاء الليل؟ هل يمكنني الحصول على قطة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Besök och övernattning är tillåtet som i eget hem. Husdjur prövas med hänsyn till allergier hos andra.",
+   "ar": "يُسمح بالزيارات والمبيت كما لو كنت في منزلك. يجب مراجعة الحيوانات الأليفة مع مراعاة حساسية الآخرين."
+  },
+  {
+   "speaker": "client",
+   "sv": "Föräldrarna är oroliga att jag ska bli ensam eller utnyttjad ekonomiskt.",
+   "ar": "كان والداي يشعران بالقلق من أن أكون وحدي أو يتم استغلالي ماليًا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi arbetar med trygghet, ekonomi med god man vid behov och sociala aktiviteter i huset.",
+   "ar": "نحن نركز على السلامة، والمساعدة المالية من الأوصياء عند الضرورة، والأنشطة الاجتماعية داخل السكن."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång tid har jag att tacka ja? Jag vill prata med familjen först.",
+   "ar": "كم من الوقت يجب أن أقبل؟ أريد أن أتحدث مع عائلتي أولا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du har en vecka att svara. Om du tackar nej behåller du beslutet men kan få vänta på nästa lediga plats.",
+   "ar": "لديك اسبوع واحد للرد إذا تم الرفض، فستحتفظ بأهلية اتخاذ القرار ولكن قد تضطر إلى الانتظار للمكان التالي المتاح."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag provbo en helg innan jag flyttar in på riktigt?",
+   "ar": "هل يمكنني الحصول على إقامة تجريبية لعطلة نهاية الأسبوع قبل الانتقال للسكن؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, inskolning planeras stegvis med övernattningar och personal du lär känna.",
+   "ar": "نعم، فترة التأقلم تكون تدريجية وتشمل المبيت والتعرف على طاقم العمل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Lägenheten känns bra. Jag vill tacka ja, men mamma ska få se den först på torsdag.",
+   "ar": "الشقة تبدو جيدة. أريد أن أقبله، لكن أمي تريد رؤيته أولًا يوم الخميس."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du står i kö till gruppbostad enligt LSS. I dag visar vi en lägenhet som blir ledig i juni.",
+   "answer_start": 16.19,
+   "answer_lang": "ar",
+   "answer_text": "أنت في الطابور للحصول على سكن مجموعة LSS. اليوم ننظر إلى شقة أصبحت متاحة في يونيو.",
+   "end": 25.31
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 26.81,
+   "orig_lang": "ar",
+   "orig_text": "عمري ثمانية وعشرون عامًا وأعيش في منزل والدي. أريد الخروج ولكن أحتاج إلى موظفين قريبين.",
+   "answer_start": 41.82,
+   "answer_lang": "sv",
+   "answer_text": "Jag bor hos föräldrarna och är 28 år. Jag vill flytta hemifrån men behöver personal nära.",
+   "end": 50.22
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 51.72,
+   "orig_lang": "sv",
+   "orig_text": "I gruppbostaden har du egen lägenhet med kök och badrum, plus gemensamma utrymmen och personal dygnet runt.",
+   "answer_start": 66.53,
+   "answer_lang": "ar",
+   "answer_text": "في المنزل الجماعي لديك شقق فردية مع مطابخ وحمامات، بالإضافة إلى مساحات مشتركة وموظفين بدوام كامل.",
+   "end": 76.92
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 78.42,
+   "orig_lang": "ar",
+   "orig_text": "هل يقرر الموظفون متى أنام وماذا آكل؟ أريد أن أقرر بنفسي.",
+   "answer_start": 89.87,
+   "answer_lang": "sv",
+   "answer_text": "Bestämmer personalen när jag ska sova och vad jag äter? Jag vill bestämma själv.",
+   "end": 97.15
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 98.65,
+   "orig_lang": "sv",
+   "orig_text": "Du bestämmer över ditt liv. Personalen ger stöd enligt genomförandeplanen, till exempel matlagning och medicin.",
+   "answer_start": 116.44,
+   "answer_lang": "ar",
+   "answer_text": "عليك أن تقرر حياتك الخاصة. يقدم الموظفون الدعم كما هو مخطط له، مثل الوجبات والأدوية.",
+   "end": 126.11
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 127.61,
+   "orig_lang": "ar",
+   "orig_text": "كم هو الإيجار؟ لدي تعويض النشاط وبدل السكن.",
+   "answer_start": 137.89,
+   "answer_lang": "sv",
+   "answer_text": "Vad kostar hyran? Jag har aktivitetsersättning och bostadstillägg.",
+   "end": 144.9
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 146.4,
+   "orig_lang": "sv",
+   "orig_text": "Hyran är 6 800 kronor. Bostadstillägg från Försäkringskassan kan täcka en stor del.",
+   "answer_start": 163.59,
+   "answer_lang": "ar",
+   "answer_text": "الإيجار ستة آلاف وثمانمائة كرونة. يمكن أن تغطي إعانات الإسكان من إدارة الضمان الاجتماعي جزءًا كبيرًا من هذا.",
+   "end": 174.42
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 175.92,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكن لصديقتي قضاء الليل؟ هل يمكنني الحصول على قطة؟",
+   "answer_start": 186.71,
+   "answer_lang": "sv",
+   "answer_text": "Får min flickvän sova över? Och kan jag ha katt?",
+   "end": 192.34
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 193.84,
+   "orig_lang": "sv",
+   "orig_text": "Besök och övernattning är tillåtet som i eget hem. Husdjur prövas med hänsyn till allergier hos andra.",
+   "answer_start": 211.12,
+   "answer_lang": "ar",
+   "answer_text": "يُسمح بالزيارات والمبيت كما لو كنت في منزلك. يجب مراجعة الحيوانات الأليفة مع مراعاة حساسية الآخرين.",
+   "end": 221.61
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 223.11,
+   "orig_lang": "ar",
+   "orig_text": "كان والداي يشعران بالقلق من أن أكون وحدي أو يتم استغلالي ماليًا.",
+   "answer_start": 232.92,
+   "answer_lang": "sv",
+   "answer_text": "Föräldrarna är oroliga att jag ska bli ensam eller utnyttjad ekonomiskt.",
+   "end": 239.26
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 240.76,
+   "orig_lang": "sv",
+   "orig_text": "Vi arbetar med trygghet, ekonomi med god man vid behov och sociala aktiviteter i huset.",
+   "answer_start": 254.77,
+   "answer_lang": "ar",
+   "answer_text": "نحن نركز على السلامة، والمساعدة المالية من الأوصياء عند الضرورة، والأنشطة الاجتماعية داخل السكن.",
+   "end": 263.98
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 265.48,
+   "orig_lang": "ar",
+   "orig_text": "كم من الوقت يجب أن أقبل؟ أريد أن أتحدث مع عائلتي أولا.",
+   "answer_start": 276.41,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid har jag att tacka ja? Jag vill prata med familjen först.",
+   "end": 283.0
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 284.5,
+   "orig_lang": "sv",
+   "orig_text": "Du har en vecka att svara. Om du tackar nej behåller du beslutet men kan få vänta på nästa lediga plats.",
+   "answer_start": 300.94,
+   "answer_lang": "ar",
+   "answer_text": "لديك اسبوع واحد للرد إذا تم الرفض، فستحتفظ بأهلية اتخاذ القرار ولكن قد تضطر إلى الانتظار للمكان التالي المتاح.",
+   "end": 311.45
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 312.95,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني الحصول على إقامة تجريبية لعطلة نهاية الأسبوع قبل الانتقال للسكن؟",
+   "answer_start": 324.68,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag provbo en helg innan jag flyttar in på riktigt?",
+   "end": 329.41
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 330.91,
+   "orig_lang": "sv",
+   "orig_text": "Ja, inskolning planeras stegvis med övernattningar och personal du lär känna.",
+   "answer_start": 343.19,
+   "answer_lang": "ar",
+   "answer_text": "نعم، فترة التأقلم تكون تدريجية وتشمل المبيت والتعرف على طاقم العمل.",
+   "end": 350.48
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 351.98,
+   "orig_lang": "ar",
+   "orig_text": "الشقة تبدو جيدة. أريد أن أقبله، لكن أمي تريد رؤيته أولًا يوم الخميس.",
+   "answer_start": 365.77,
+   "answer_lang": "sv",
+   "answer_text": "Lägenheten känns bra. Jag vill tacka ja, men mamma ska få se den först på torsdag.",
+   "end": 373.12
+  }
+ ],
+ "duration": 375.35
+}

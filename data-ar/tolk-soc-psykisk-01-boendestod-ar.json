@@ -1,0 +1,291 @@
+{
+ "title": "心理健康住房支持 (Boendestöd)",
+ "lang": "ar",
+ "stem": "tolk-soc-psykisk-01-boendestod",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har beviljats boendestöd enligt socialtjänstlagen. Stödet hjälper dig klara vardagen i eget boende.",
+   "ar": "لقد تمت الموافقة على حصولك على دعم الإسكان SoL. الدعم لمساعدتك على التعامل مع الحياة اليومية في منزلك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har schizofreni och perioder när jag inte orkar städa, handla eller öppna post.",
+   "ar": "أعاني من انفصام الشخصية، وفي بعض الأحيان لا أملك الطاقة اللازمة للتنظيف أو التسوق أو فتح البريد."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Boendestödjaren kommer tre gånger i veckan: struktur, matlagning, tvätt och myndighetskontakter tillsammans.",
+   "ar": "يأتي عمال دعم الإسكان ثلاث مرات في الأسبوع: للهيكلة والطهي وغسل الملابس والعمل معًا للاتصال بالوكالات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill inte att personalen gör allt åt mig. Jag vill lära mig själv igen.",
+   "ar": "لا أريد أن يفعل الموظفون كل شيء من أجلي. أريد أن أتعلم بمفردي مرة أخرى."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Målet är självständighet. Vi gör saker tillsammans och tränar färdigheter steg för steg.",
+   "ar": "الهدف هو الاستقلال. نحن نفعل الأشياء معًا ونبني المهارات خطوة بخطوة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Medicinen tar jag via psykiatrin. Boendestöd påminner mig ibland när jag glömmer.",
+   "ar": "العلاج عن طريق الطب النفسي. يذكرني دعم السكن أحيانًا عندما أنسى."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Samverkan med psykiatrin sker med ditt samtycke, gärna via SIP så alla har samma plan.",
+   "ar": "بموافقتك على العمل مع قسم الطب النفسي، فمن الأفضل أن تجعل الجميع في نفس الخطة عبر SIP."
+  },
+  {
+   "speaker": "client",
+   "sv": "Grannarna klagar på lukt från lägenheten när jag mår dåligt. Jag skäms.",
+   "ar": "اشتكى جيراني من رائحة الشقة عندما كنت في حالة سيئة. أشعر بالخجل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi arbetar förebyggande med städning och sophantering för att behålla bostaden. Hyresvärden informeras vid behov med samtycke.",
+   "ar": "نقوم بالتنظيف الوقائي وإزالة القمامة للحفاظ على السكن. قم بإخطار المالك إذا لزم الأمر بالموافقة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ekonomin: räkningar blir liggande och inkasso kommer. God man har jag funderat på.",
+   "ar": "الاقتصاد: الفواتير معلقة، والتحصيل قادم. فكرت في الوصاية."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Boendestöd hjälper sortera post och betala i tid. God man prövas separat hos överförmyndaren.",
+   "ar": "يساعد دعم الإسكان في فرز البريد والدفع في الوقت المحدد. يقدم الوصي مراجعة مستقلة إلى وكالة الإشراف على الوصاية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Socialt isolerar jag mig. Vänner har försvunnit under sjukdomsåren.",
+   "ar": "لقد كنت معزولاً اجتماعياً. يختفي الأصدقاء خلال سنوات المرض."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Träffpunkt och sysselsättning kan ingå i planen för social gemenskap i din takt.",
+   "ar": "يمكن دمج مراكز الأنشطة والفعاليات في البرنامج للتواصل الاجتماعي بالسرعة التي تناسبك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag blir akut dålig på natten, vem ringer jag? Boendestöd är dagtid.",
+   "ar": "بمن تتصل إذا ساءت الأمور في الليل؟ دعم السكن متاح خلال النهار."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Psykiatrins jour, 1177 eller 112 vid akut fara. Krisplan skrivs med varningssignaler och kontakter.",
+   "ar": "الواجب النفسي ألف ومائة وسبعة وسبعون أو الخطر الشديد مائة واثني عشر. خطة الأزمات تكتب علامات التحذير والاتصالات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Med boendestöd kan jag bo kvar hemma och må bättre.",
+   "ar": "شكرًا. بفضل دعم السكن، يمكنني البقاء في المنزل والتحسن."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har beviljats boendestöd enligt socialtjänstlagen. Stödet hjälper dig klara vardagen i eget boende.",
+   "answer_start": 16.99,
+   "answer_lang": "ar",
+   "answer_text": "لقد تمت الموافقة على حصولك على دعم الإسكان SoL. الدعم لمساعدتك على التعامل مع الحياة اليومية في منزلك.",
+   "end": 27.28
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 28.78,
+   "orig_lang": "ar",
+   "orig_text": "أعاني من انفصام الشخصية، وفي بعض الأحيان لا أملك الطاقة اللازمة للتنظيف أو التسوق أو فتح البريد.",
+   "answer_start": 43.55,
+   "answer_lang": "sv",
+   "answer_text": "Jag har schizofreni och perioder när jag inte orkar städa, handla eller öppna post.",
+   "end": 50.25
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 51.75,
+   "orig_lang": "sv",
+   "orig_text": "Boendestödjaren kommer tre gånger i veckan: struktur, matlagning, tvätt och myndighetskontakter tillsammans.",
+   "answer_start": 67.44,
+   "answer_lang": "ar",
+   "answer_text": "يأتي عمال دعم الإسكان ثلاث مرات في الأسبوع: للهيكلة والطهي وغسل الملابس والعمل معًا للاتصال بالوكالات.",
+   "end": 76.9
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 78.4,
+   "orig_lang": "ar",
+   "orig_text": "لا أريد أن يفعل الموظفون كل شيء من أجلي. أريد أن أتعلم بمفردي مرة أخرى.",
+   "answer_start": 91.53,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill inte att personalen gör allt åt mig. Jag vill lära mig själv igen.",
+   "end": 97.93
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 99.43,
+   "orig_lang": "sv",
+   "orig_text": "Målet är självständighet. Vi gör saker tillsammans och tränar färdigheter steg för steg.",
+   "answer_start": 114.7,
+   "answer_lang": "ar",
+   "answer_text": "الهدف هو الاستقلال. نحن نفعل الأشياء معًا ونبني المهارات خطوة بخطوة.",
+   "end": 122.35
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 123.85,
+   "orig_lang": "ar",
+   "orig_text": "العلاج عن طريق الطب النفسي. يذكرني دعم السكن أحيانًا عندما أنسى.",
+   "answer_start": 135.53,
+   "answer_lang": "sv",
+   "answer_text": "Medicinen tar jag via psykiatrin. Boendestöd påminner mig ibland när jag glömmer.",
+   "end": 143.36
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 144.86,
+   "orig_lang": "sv",
+   "orig_text": "Samverkan med psykiatrin sker med ditt samtycke, gärna via SIP så alla har samma plan.",
+   "answer_start": 158.21,
+   "answer_lang": "ar",
+   "answer_text": "بموافقتك على العمل مع قسم الطب النفسي، فمن الأفضل أن تجعل الجميع في نفس الخطة عبر SIP.",
+   "end": 166.44
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 167.94,
+   "orig_lang": "ar",
+   "orig_text": "اشتكى جيراني من رائحة الشقة عندما كنت في حالة سيئة. أشعر بالخجل.",
+   "answer_start": 180.42,
+   "answer_lang": "sv",
+   "answer_text": "Grannarna klagar på lukt från lägenheten när jag mår dåligt. Jag skäms.",
+   "end": 187.56
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 189.06,
+   "orig_lang": "sv",
+   "orig_text": "Vi arbetar förebyggande med städning och sophantering för att behålla bostaden. Hyresvärden informeras vid behov med samtycke.",
+   "answer_start": 208.2,
+   "answer_lang": "ar",
+   "answer_text": "نقوم بالتنظيف الوقائي وإزالة القمامة للحفاظ على السكن. قم بإخطار المالك إذا لزم الأمر بالموافقة.",
+   "end": 217.92
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 219.42,
+   "orig_lang": "ar",
+   "orig_text": "الاقتصاد: الفواتير معلقة، والتحصيل قادم. فكرت في الوصاية.",
+   "answer_start": 232.51,
+   "answer_lang": "sv",
+   "answer_text": "Ekonomin: räkningar blir liggande och inkasso kommer. God man har jag funderat på.",
+   "end": 240.87
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 242.37,
+   "orig_lang": "sv",
+   "orig_text": "Boendestöd hjälper sortera post och betala i tid. God man prövas separat hos överförmyndaren.",
+   "answer_start": 259.55,
+   "answer_lang": "ar",
+   "answer_text": "يساعد دعم الإسكان في فرز البريد والدفع في الوقت المحدد. يقدم الوصي مراجعة مستقلة إلى وكالة الإشراف على الوصاية.",
+   "end": 270.47
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 271.97,
+   "orig_lang": "ar",
+   "orig_text": "لقد كنت معزولاً اجتماعياً. يختفي الأصدقاء خلال سنوات المرض.",
+   "answer_start": 284.5,
+   "answer_lang": "sv",
+   "answer_text": "Socialt isolerar jag mig. Vänner har försvunnit under sjukdomsåren.",
+   "end": 291.58
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 293.08,
+   "orig_lang": "sv",
+   "orig_text": "Träffpunkt och sysselsättning kan ingå i planen för social gemenskap i din takt.",
+   "answer_start": 305.27,
+   "answer_lang": "ar",
+   "answer_text": "يمكن دمج مراكز الأنشطة والفعاليات في البرنامج للتواصل الاجتماعي بالسرعة التي تناسبك.",
+   "end": 313.48
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 314.98,
+   "orig_lang": "ar",
+   "orig_text": "بمن تتصل إذا ساءت الأمور في الليل؟ دعم السكن متاح خلال النهار.",
+   "answer_start": 327.27,
+   "answer_lang": "sv",
+   "answer_text": "Om jag blir akut dålig på natten, vem ringer jag? Boendestöd är dagtid.",
+   "end": 334.64
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 336.14,
+   "orig_lang": "sv",
+   "orig_text": "Psykiatrins jour, 1177 eller 112 vid akut fara. Krisplan skrivs med varningssignaler och kontakter.",
+   "answer_start": 355.62,
+   "answer_lang": "ar",
+   "answer_text": "الواجب النفسي ألف ومائة وسبعة وسبعون أو الخطر الشديد مائة واثني عشر. خطة الأزمات تكتب علامات التحذير والاتصالات.",
+   "end": 367.02
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 368.52,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. بفضل دعم السكن، يمكنني البقاء في المنزل والتحسن.",
+   "answer_start": 381.05,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Med boendestöd kan jag bo kvar hemma och må bättre.",
+   "end": 387.08
+  }
+ ],
+ "duration": 389.31
+}

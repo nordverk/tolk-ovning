@@ -1,0 +1,291 @@
+{
+ "title": "驾照考试与换证 (Körkort)",
+ "lang": "ar",
+ "stem": "tolk-soc-familj-06-korkort",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du vill ta svenskt körkort. Först ansöker du om körkortstillstånd hos Transportstyrelsen med syntest.",
+   "ar": "تريد إجراء امتحان رخصة القيادة السويدية. تقدم أولاً بطلب للحصول على رخصة قيادة من مكتب النقل وقم بإجراء اختبار الرؤية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har kinesiskt körkort sedan tio år. Kan jag byta det mot svenskt?",
+   "ar": "لقد حصلت على رخصة قيادة صينية لمدة عشر سنوات. هل يمكنني استبدال رخصة قيادتي السويدية؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Körkort från länder utanför EES kan i regel inte bytas, du måste ta svenskt körkort genom prov.",
+   "ar": "لا يمكن بشكل عام تغيير رخص القيادة الصادرة من دول خارج المنطقة الاقتصادية الأوروبية، ويجب عليك اجتياز اختبار للحصول على رخصة قيادة سويدية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag köra med kinesiskt körkort och internationellt körkortstillstånd i Sverige?",
+   "ar": "هل يمكنني القيادة في السويد برخصة قيادة صينية ورخصة قيادة دولية؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vid tillfällig vistelse ja, men när du är folkbokförd i Sverige gäller begränsad tid. Kontrollera reglerna noga.",
+   "ar": "الإقامة المؤقتة ممكنة، لكن فترة تسجيل الإقامة في السويد محدودة. تحقق من القواعد بعناية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Riskutbildning, teoriprov och uppkörning. Teorin finns på kinesiska?",
+   "ar": "التدريب على المخاطر، واختبار النظرية واختبار الطريق. هل النظرية متوفرة باللغة الصينية؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Teoriprov kan göras på flera språk och med tolk i vissa fall. Boka via Trafikverket, öva på trafikregler.",
+   "ar": "تتوفر الاختبارات النظرية بلغات متعددة، مع توفر مترجمين فوريين في بعض الحالات. تحديد موعد مع وزارة المواصلات لممارسة قواعد المرور."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag körde mycket i Kina men vinterväglag och rondeller i Sverige är nya för mig.",
+   "ar": "أقود سيارتي كثيرًا في الصين، لكن ظروف الطرق والدوارات الشتوية في السويد جديدة بالنسبة لي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Körskola rekommenderas för att lära svensk körstil: eco-driving, hastighetsanpassning och oskyddade trafikanter.",
+   "ar": "من المستحسن أن تتعلم مدارس تعليم القيادة أسلوب القيادة السويدي: القيادة البيئية، والتكيف مع السرعة، والمشاركين في حركة المرور المعرضين للخطر."
+  },
+  {
+   "speaker": "client",
+   "sv": "Privat övningskörning med min man som handledare, vad krävs?",
+   "ar": "ما الذي يتطلبه الأمر للتدرب على انفراد مع زوجك كمدرس؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Handledarutbildning, introduktionsutbildning för er båda och godkännande från Transportstyrelsen.",
+   "ar": "تدريب المدربين والتدريب التعريفي لكلا الطرفين وموافقة وزارة النقل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad kostar körkortet totalt ungefär? Jag sparar till lektioner.",
+   "ar": "كم تبلغ تكلفة رخصة القيادة إجمالاً؟ لقد وفرت المال لأخذ الدروس."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kostnaden varierar, ofta 15 000 till 25 000 kronor med lektioner, prov och avgifter.",
+   "ar": "تتراوح الرسوم من خمسة عشر فاصلة صفر صفر صفر إلى خمسة وعشرون فاصلة صفر صفر صفر كرونة شاملة الدورات والامتحانات والرسوم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag kör för fort eller rattfull under prövotiden, vad händer?",
+   "ar": "ماذا يجب أن أفعل إذا تم ضبطي مسرعة أو أقود السيارة تحت تأثير الكحول خلال فترة المراقبة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Prövotiden är två år. Allvarliga brott leder till återkallelse och nytt prov. Rattfylleri är brott.",
+   "ar": "فترة الاختبار هي سنتين. تؤدي الانتهاكات الجسيمة إلى الإلغاء وإعادة الفحص. القيادة في حالة سكر هي جريمة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag ansöker om körkortstillstånd i dag och bokar syntest hos optiker.",
+   "ar": "شكرًا. تقدمت بطلب للحصول على رخصة القيادة اليوم وحددت موعدًا مع طبيب العيون لإجراء اختبار الرؤية."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du vill ta svenskt körkort. Först ansöker du om körkortstillstånd hos Transportstyrelsen med syntest.",
+   "answer_start": 16.66,
+   "answer_lang": "ar",
+   "answer_text": "تريد إجراء امتحان رخصة القيادة السويدية. تقدم أولاً بطلب للحصول على رخصة قيادة من مكتب النقل وقم بإجراء اختبار الرؤية.",
+   "end": 28.23
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 29.73,
+   "orig_lang": "ar",
+   "orig_text": "لقد حصلت على رخصة قيادة صينية لمدة عشر سنوات. هل يمكنني استبدال رخصة قيادتي السويدية؟",
+   "answer_start": 45.2,
+   "answer_lang": "sv",
+   "answer_text": "Jag har kinesiskt körkort sedan tio år. Kan jag byta det mot svenskt?",
+   "end": 52.17
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 53.67,
+   "orig_lang": "sv",
+   "orig_text": "Körkort från länder utanför EES kan i regel inte bytas, du måste ta svenskt körkort genom prov.",
+   "answer_start": 67.92,
+   "answer_lang": "ar",
+   "answer_text": "لا يمكن بشكل عام تغيير رخص القيادة الصادرة من دول خارج المنطقة الاقتصادية الأوروبية، ويجب عليك اجتياز اختبار للحصول على رخصة قيادة سويدية.",
+   "end": 80.71
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 82.21,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني القيادة في السويد برخصة قيادة صينية ورخصة قيادة دولية؟",
+   "answer_start": 92.25,
+   "answer_lang": "sv",
+   "answer_text": "Får jag köra med kinesiskt körkort och internationellt körkortstillstånd i Sverige?",
+   "end": 98.51
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 100.01,
+   "orig_lang": "sv",
+   "orig_text": "Vid tillfällig vistelse ja, men när du är folkbokförd i Sverige gäller begränsad tid. Kontrollera reglerna noga.",
+   "answer_start": 118.12,
+   "answer_lang": "ar",
+   "answer_text": "الإقامة المؤقتة ممكنة، لكن فترة تسجيل الإقامة في السويد محدودة. تحقق من القواعد بعناية.",
+   "end": 128.11
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 129.61,
+   "orig_lang": "ar",
+   "orig_text": "التدريب على المخاطر، واختبار النظرية واختبار الطريق. هل النظرية متوفرة باللغة الصينية؟",
+   "answer_start": 145.08,
+   "answer_lang": "sv",
+   "answer_text": "Riskutbildning, teoriprov och uppkörning. Teorin finns på kinesiska?",
+   "end": 153.01
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 154.51,
+   "orig_lang": "sv",
+   "orig_text": "Teoriprov kan göras på flera språk och med tolk i vissa fall. Boka via Trafikverket, öva på trafikregler.",
+   "answer_start": 172.55,
+   "answer_lang": "ar",
+   "answer_text": "تتوفر الاختبارات النظرية بلغات متعددة، مع توفر مترجمين فوريين في بعض الحالات. تحديد موعد مع وزارة المواصلات لممارسة قواعد المرور.",
+   "end": 186.11
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 187.61,
+   "orig_lang": "ar",
+   "orig_text": "أقود سيارتي كثيرًا في الصين، لكن ظروف الطرق والدوارات الشتوية في السويد جديدة بالنسبة لي.",
+   "answer_start": 201.07,
+   "answer_lang": "sv",
+   "answer_text": "Jag körde mycket i Kina men vinterväglag och rondeller i Sverige är nya för mig.",
+   "end": 207.1
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 208.6,
+   "orig_lang": "sv",
+   "orig_text": "Körskola rekommenderas för att lära svensk körstil: eco-driving, hastighetsanpassning och oskyddade trafikanter.",
+   "answer_start": 224.33,
+   "answer_lang": "ar",
+   "answer_text": "من المستحسن أن تتعلم مدارس تعليم القيادة أسلوب القيادة السويدي: القيادة البيئية، والتكيف مع السرعة، والمشاركين في حركة المرور المعرضين للخطر.",
+   "end": 237.46
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 238.96,
+   "orig_lang": "ar",
+   "orig_text": "ما الذي يتطلبه الأمر للتدرب على انفراد مع زوجك كمدرس؟",
+   "answer_start": 248.63,
+   "answer_lang": "sv",
+   "answer_text": "Privat övningskörning med min man som handledare, vad krävs?",
+   "end": 254.15
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 255.65,
+   "orig_lang": "sv",
+   "orig_text": "Handledarutbildning, introduktionsutbildning för er båda och godkännande från Transportstyrelsen.",
+   "answer_start": 269.43,
+   "answer_lang": "ar",
+   "answer_text": "تدريب المدربين والتدريب التعريفي لكلا الطرفين وموافقة وزارة النقل.",
+   "end": 275.86
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 277.36,
+   "orig_lang": "ar",
+   "orig_text": "كم تبلغ تكلفة رخصة القيادة إجمالاً؟ لقد وفرت المال لأخذ الدروس.",
+   "answer_start": 290.03,
+   "answer_lang": "sv",
+   "answer_text": "Vad kostar körkortet totalt ungefär? Jag sparar till lektioner.",
+   "end": 296.95
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 298.45,
+   "orig_lang": "sv",
+   "orig_text": "Kostnaden varierar, ofta 15 000 till 25 000 kronor med lektioner, prov och avgifter.",
+   "answer_start": 313.29,
+   "answer_lang": "ar",
+   "answer_text": "تتراوح الرسوم من خمسة عشر فاصلة صفر صفر صفر إلى خمسة وعشرون فاصلة صفر صفر صفر كرونة شاملة الدورات والامتحانات والرسوم.",
+   "end": 324.67
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 326.17,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يجب أن أفعل إذا تم ضبطي مسرعة أو أقود السيارة تحت تأثير الكحول خلال فترة المراقبة؟",
+   "answer_start": 339.72,
+   "answer_lang": "sv",
+   "answer_text": "Om jag kör för fort eller rattfull under prövotiden, vad händer?",
+   "end": 345.11
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 346.61,
+   "orig_lang": "sv",
+   "orig_text": "Prövotiden är två år. Allvarliga brott leder till återkallelse och nytt prov. Rattfylleri är brott.",
+   "answer_start": 365.86,
+   "answer_lang": "ar",
+   "answer_text": "فترة الاختبار هي سنتين. تؤدي الانتهاكات الجسيمة إلى الإلغاء وإعادة الفحص. القيادة في حالة سكر هي جريمة.",
+   "end": 377.31
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 378.81,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. تقدمت بطلب للحصول على رخصة القيادة اليوم وحددت موعدًا مع طبيب العيون لإجراء اختبار الرؤية.",
+   "answer_start": 395.22,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag ansöker om körkortstillstånd i dag och bokar syntest hos optiker.",
+   "end": 402.68
+  }
+ ],
+ "duration": 404.88
+}

@@ -1,0 +1,291 @@
+{
+ "title": "康复 habilitering 计划 (Habilitering)",
+ "lang": "ar",
+ "stem": "tolk-soc-lss-07-habilitering",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkomna till habiliteringen. Er son har cerebral pares och vi gör en habiliteringsplan tillsammans.",
+   "ar": "مرحبا بكم في إعادة التأهيل. يعاني ابنك من الشلل الدماغي، وسنضع خطة إعادة تأهيل معًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han är sju år, sitter i rullstol och talar lite. Vi vill att han ska kunna leka med andra barn.",
+   "ar": "يبلغ من العمر سبع سنوات، ويستخدم كرسيًا متحركًا ولا يتحدث كثيرًا. نريده أن يلعب مع الأطفال الآخرين."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Teamet består av läkare, fysioterapeut, arbetsterapeut, logoped och kurator. Ni föräldrar är viktigast.",
+   "ar": "يضم الفريق أطباء، وأخصائيي علاج طبيعي، وأخصائيي علاج وظيفي، وأخصائيي علاج النطق، وأخصائيين اجتماعيين. والديك هما الأهم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Logopeden sa att han behöver kommunikationshjälpmedel. Vad finns det?",
+   "ar": "قال معالج النطق إنه يحتاج إلى أدوات مساعدة في التواصل. ماذا هناك؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi provar bildstöd, tecken som stöd och en talapparat med symboler på svenska och kinesiska.",
+   "ar": "لقد جربنا دعم الصور ودعم الإيماءات والأجهزة الصوتية ذات الرموز السويدية والصينية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han har spasticitet i benen och ont på natten. Medicinen hjälper bara lite.",
+   "ar": "كان يعاني من تشنجات في الساق وألم في الليل. الأدوية ذات فائدة محدودة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Läkaren bedömer botoxinjektioner och ortoser. Fysioterapeuten tränar rörlighet och sittställning.",
+   "ar": "يقوم الطبيب بتقييم حقن البوتوكس وتقويم العظام. يتدرب المعالجون الفيزيائيون على نطاق الحركة ووضعية الجلوس."
+  },
+  {
+   "speaker": "client",
+   "sv": "Skolan säger att han behöver assistent hela dagen. Vem beslutar det?",
+   "ar": "قالت المدرسة إنه يحتاج إلى مساعد طوال اليوم. من يقرر؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Skolan ansvarar för särskilt stöd i skolan. Personlig assistans enligt LSS prövas av kommunen och Försäkringskassan.",
+   "ar": "المدرسة مسؤولة عن الدعم الخاص داخل المدرسة. يتم فحص المساعدين الشخصيين لـ LSS من قبل البلديات ومكاتب الضمان الاجتماعي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi föräldrar är utmattade. Finns det avlösning och föräldragrupp på kinesiska?",
+   "ar": "نحن الآباء مرهقون. هل هناك مقدمي رعاية ومجموعات آباء صينيين؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ni kan söka avlösarservice och korttidsvistelse enligt LSS. Föräldrastöd ordnas med tolk vid behov.",
+   "ar": "يمكنك التقدم بطلب للحصول على خدمات التمريض LSS والإقامة قصيرة الأجل. يتوفر دعم الوالدين من خلال مترجمين فوريين عند الطلب."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bostaden är trång och badrummet litet. Rullstolen kommer inte in.",
+   "ar": "السكن ضيق والحمام صغير لا يمكن الوصول إليه بواسطة الكراسي المتحركة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Arbetsterapeuten skriver intyg för bostadsanpassningsbidrag hos kommunen, till exempel ramp och dusch.",
+   "ar": "يقوم المعالج الوظيفي بإصدار شهادة لتقديم طلب إلى البلدية للحصول على منح التكيف مع السكن، مثل المنحدرات والاستحمام."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur ofta följer vi upp planen? Jag vill veta vem jag ringer med frågor.",
+   "ar": "كم مرة تخطط للمتابعة؟ أريد أن أعرف بمن أتصل لطرح الأسئلة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Uppföljning var sjätte månad. Ni får en fast vårdkontakt och planen i journalen via 1177.",
+   "ar": "المتابعة كل ستة أشهر. لديك اتصال طبي منتظم ويمكن الاطلاع على الخطة في السجل الطبي ألف ومائة وسبعة وسبعون."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Målet är att han ska vara glad, smärtfri och med i gemenskapen.",
+   "ar": "شكرًا. الهدف هو أن يكون سعيدًا وخاليًا من الألم ومندمجًا في المجموعة."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkomna till habiliteringen. Er son har cerebral pares och vi gör en habiliteringsplan tillsammans.",
+   "answer_start": 16.66,
+   "answer_lang": "ar",
+   "answer_text": "مرحبا بكم في إعادة التأهيل. يعاني ابنك من الشلل الدماغي، وسنضع خطة إعادة تأهيل معًا.",
+   "end": 26.19
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 27.69,
+   "orig_lang": "ar",
+   "orig_text": "يبلغ من العمر سبع سنوات، ويستخدم كرسيًا متحركًا ولا يتحدث كثيرًا. نريده أن يلعب مع الأطفال الآخرين.",
+   "answer_start": 44.8,
+   "answer_lang": "sv",
+   "answer_text": "Han är sju år, sitter i rullstol och talar lite. Vi vill att han ska kunna leka med andra barn.",
+   "end": 53.15
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 54.65,
+   "orig_lang": "sv",
+   "orig_text": "Teamet består av läkare, fysioterapeut, arbetsterapeut, logoped och kurator. Ni föräldrar är viktigast.",
+   "answer_start": 74.24,
+   "answer_lang": "ar",
+   "answer_text": "يضم الفريق أطباء، وأخصائيي علاج طبيعي، وأخصائيي علاج وظيفي، وأخصائيي علاج النطق، وأخصائيين اجتماعيين. والديك هما الأهم.",
+   "end": 87.58
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 89.08,
+   "orig_lang": "ar",
+   "orig_text": "قال معالج النطق إنه يحتاج إلى أدوات مساعدة في التواصل. ماذا هناك؟",
+   "answer_start": 101.28,
+   "answer_lang": "sv",
+   "answer_text": "Logopeden sa att han behöver kommunikationshjälpmedel. Vad finns det?",
+   "end": 107.96
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 109.46,
+   "orig_lang": "sv",
+   "orig_text": "Vi provar bildstöd, tecken som stöd och en talapparat med symboler på svenska och kinesiska.",
+   "answer_start": 123.36,
+   "answer_lang": "ar",
+   "answer_text": "لقد جربنا دعم الصور ودعم الإيماءات والأجهزة الصوتية ذات الرموز السويدية والصينية.",
+   "end": 130.68
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 132.18,
+   "orig_lang": "ar",
+   "orig_text": "كان يعاني من تشنجات في الساق وألم في الليل. الأدوية ذات فائدة محدودة.",
+   "answer_start": 145.08,
+   "answer_lang": "sv",
+   "answer_text": "Han har spasticitet i benen och ont på natten. Medicinen hjälper bara lite.",
+   "end": 152.89
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 154.39,
+   "orig_lang": "sv",
+   "orig_text": "Läkaren bedömer botoxinjektioner och ortoser. Fysioterapeuten tränar rörlighet och sittställning.",
+   "answer_start": 171.24,
+   "answer_lang": "ar",
+   "answer_text": "يقوم الطبيب بتقييم حقن البوتوكس وتقويم العظام. يتدرب المعالجون الفيزيائيون على نطاق الحركة ووضعية الجلوس.",
+   "end": 181.82
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 183.32,
+   "orig_lang": "ar",
+   "orig_text": "قالت المدرسة إنه يحتاج إلى مساعد طوال اليوم. من يقرر؟",
+   "answer_start": 194.63,
+   "answer_lang": "sv",
+   "answer_text": "Skolan säger att han behöver assistent hela dagen. Vem beslutar det?",
+   "end": 201.45
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 202.95,
+   "orig_lang": "sv",
+   "orig_text": "Skolan ansvarar för särskilt stöd i skolan. Personlig assistans enligt LSS prövas av kommunen och Försäkringskassan.",
+   "answer_start": 222.2,
+   "answer_lang": "ar",
+   "answer_text": "المدرسة مسؤولة عن الدعم الخاص داخل المدرسة. يتم فحص المساعدين الشخصيين لـ LSS من قبل البلديات ومكاتب الضمان الاجتماعي.",
+   "end": 234.05
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 235.55,
+   "orig_lang": "ar",
+   "orig_text": "نحن الآباء مرهقون. هل هناك مقدمي رعاية ومجموعات آباء صينيين؟",
+   "answer_start": 247.61,
+   "answer_lang": "sv",
+   "answer_text": "Vi föräldrar är utmattade. Finns det avlösning och föräldragrupp på kinesiska?",
+   "end": 255.59
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 257.09,
+   "orig_lang": "sv",
+   "orig_text": "Ni kan söka avlösarservice och korttidsvistelse enligt LSS. Föräldrastöd ordnas med tolk vid behov.",
+   "answer_start": 275.1,
+   "answer_lang": "ar",
+   "answer_text": "يمكنك التقدم بطلب للحصول على خدمات التمريض LSS والإقامة قصيرة الأجل. يتوفر دعم الوالدين من خلال مترجمين فوريين عند الطلب.",
+   "end": 287.46
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 288.96,
+   "orig_lang": "ar",
+   "orig_text": "السكن ضيق والحمام صغير لا يمكن الوصول إليه بواسطة الكراسي المتحركة.",
+   "answer_start": 300.22,
+   "answer_lang": "sv",
+   "answer_text": "Bostaden är trång och badrummet litet. Rullstolen kommer inte in.",
+   "end": 307.47
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 308.97,
+   "orig_lang": "sv",
+   "orig_text": "Arbetsterapeuten skriver intyg för bostadsanpassningsbidrag hos kommunen, till exempel ramp och dusch.",
+   "answer_start": 323.35,
+   "answer_lang": "ar",
+   "answer_text": "يقوم المعالج الوظيفي بإصدار شهادة لتقديم طلب إلى البلدية للحصول على منح التكيف مع السكن، مثل المنحدرات والاستحمام.",
+   "end": 334.03
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 335.53,
+   "orig_lang": "ar",
+   "orig_text": "كم مرة تخطط للمتابعة؟ أريد أن أعرف بمن أتصل لطرح الأسئلة.",
+   "answer_start": 347.26,
+   "answer_lang": "sv",
+   "answer_text": "Hur ofta följer vi upp planen? Jag vill veta vem jag ringer med frågor.",
+   "end": 354.06
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 355.56,
+   "orig_lang": "sv",
+   "orig_text": "Uppföljning var sjätte månad. Ni får en fast vårdkontakt och planen i journalen via 1177.",
+   "answer_start": 372.13,
+   "answer_lang": "ar",
+   "answer_text": "المتابعة كل ستة أشهر. لديك اتصال طبي منتظم ويمكن الاطلاع على الخطة في السجل الطبي ألف ومائة وسبعة وسبعون.",
+   "end": 383.51
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 385.01,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. الهدف هو أن يكون سعيدًا وخاليًا من الألم ومندمجًا في المجموعة.",
+   "answer_start": 397.54,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Målet är att han ska vara glad, smärtfri och med i gemenskapen.",
+   "end": 404.51
+  }
+ ],
+ "duration": 406.76
+}

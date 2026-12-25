@@ -1,0 +1,291 @@
+{
+ "title": "遗产清册与继承 (Bouppteckning och arv)",
+ "lang": "ar",
+ "stem": "tolk-soc-familj-02-bouppteckning-arv",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Din mamma har avlidit. Bouppteckning ska göras inom tre månader och registreras hos Skatteverket.",
+   "ar": "ماتت والدتك. ويجب استكمال جرد التركة وتسجيلها لدى مأمورية الضرائب خلال ثلاثة أشهر."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag och min bror är arvingar. Mamma hade lägenhet, bankkonton och skulder på kreditkort.",
+   "ar": "أنا وأخي الورثة. أمي لديها شقة، وحساب مصرفي، وديون بطاقة الائتمان."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bouppteckningen listar tillgångar och skulder på dödsdagen, samt arvingar och testamente om det finns.",
+   "ar": "يدرج جرد التركة الأصول والديون في تاريخ الوفاة، وكذلك الورثة والوصية (إن وجدت)."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bror bor i Kina och kan inte komma. Kan han ge fullmakt till mig?",
+   "ar": "أخي يعيش في الصين ولا يستطيع القدوم. هل يستطيع أن يمنحني توكيلاً؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, fullmakt för bouppteckning och arvskifte. Två förrättningsmän ska intyga uppgifterna.",
+   "ar": "نعم جرد التركة وتفويض تقسيم التركات. اثنان من المنفذين يشهدان على المعلومات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om skulderna är större än tillgångarna? Ärver vi skulderna?",
+   "ar": "ماذا لو كانت الديون أكبر من الأصول؟ هل نرث الديون؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "I Sverige ärver man inte skulder personligen. Dödsboet betalar skulderna så långt tillgångarna räcker.",
+   "ar": "لا يوجد ديون الميراث الشخصية في السويد. تقوم التركة بسداد الديون بقدر الأصول."
+  },
+  {
+   "speaker": "client",
+   "sv": "Lägenheten är bostadsrätt värd 2,5 miljoner. Ska den säljas eller kan jag köpa ut bror?",
+   "ar": "الشقة عبارة عن وحدة سكنية تعاونية وقيمتها اثنان فاصلة خمسة مليون دولار. هل أبيعه أم أشتري حصة أخي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Arvskifte avtalas mellan arvingarna. Värdering görs av mäklare, lagfart och föreningens godkännande behövs.",
+   "ar": "وتتم تقسيم التركة بالاتفاق بين الورثة. مطلوب تقييم الوسيط وتسجيل الملكية وموافقة الجمعية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mamma hade testamente som ger mig mer eftersom jag vårdade henne. Gäller det?",
+   "ar": "أمي لديها الإرادة لتعطيني المزيد لأنني أعتني بها. هل هي فعالة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Testamente ska delges arvingarna. Bröstarvingar har rätt till laglott, hälften av arvslotten, trots testamente.",
+   "ar": "وينبغي إخطار الوصية للورثة. يحق للورثة المباشرين الحصول على حصة قانونية، أي نصف الحصة الموروثة، بغض النظر عن الوصية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bankkontona är spärrade. Hur betalar vi begravning och räkningar under tiden?",
+   "ar": "الحسابات البنكية مجمدة. كيفية دفع تكاليف الجنازات والفواتير خلال هذا الوقت؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Dödsboets räkningar, begravning och bouppteckning kan betalas från kontot med fakturor till banken.",
+   "ar": "يمكن دفع فواتير العقارات والجنازات والمخزونات من الحساب إلى البنك مع الفواتير."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi anlitar jurist för bouppteckningen. Kostnaden tas från dödsboet, eller hur?",
+   "ar": "قمنا بتعيين محامٍ للقيام بجرد العقارات. النفقات تأتي من التركة، أليس كذلك؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, skäliga kostnader betalas av dödsboet. Skatteverket registrerar bouppteckningen inom ungefär fyra veckor.",
+   "ar": "نعم، يتم دفع النفقات المعقولة من قبل التركة. سيقوم مكتب الضرائب بتسجيل جرد العقارات في حوالي أربعة أسابيع."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag samlar kontoutdrag, lagfart och testamentet till mötet nästa vecka.",
+   "ar": "شكرًا. أقوم بجمع البيانات والعنوان والإرادة لاجتماع الأسبوع المقبل."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Din mamma har avlidit. Bouppteckning ska göras inom tre månader och registreras hos Skatteverket.",
+   "answer_start": 16.57,
+   "answer_lang": "ar",
+   "answer_text": "ماتت والدتك. ويجب استكمال جرد التركة وتسجيلها لدى مأمورية الضرائب خلال ثلاثة أشهر.",
+   "end": 25.5
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 27.0,
+   "orig_lang": "ar",
+   "orig_text": "أنا وأخي الورثة. أمي لديها شقة، وحساب مصرفي، وديون بطاقة الائتمان.",
+   "answer_start": 41.3,
+   "answer_lang": "sv",
+   "answer_text": "Jag och min bror är arvingar. Mamma hade lägenhet, bankkonton och skulder på kreditkort.",
+   "end": 50.03
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 51.53,
+   "orig_lang": "sv",
+   "orig_text": "Bouppteckningen listar tillgångar och skulder på dödsdagen, samt arvingar och testamente om det finns.",
+   "answer_start": 65.53,
+   "answer_lang": "ar",
+   "answer_text": "يدرج جرد التركة الأصول والديون في تاريخ الوفاة، وكذلك الورثة والوصية (إن وجدت).",
+   "end": 73.66
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 75.16,
+   "orig_lang": "ar",
+   "orig_text": "أخي يعيش في الصين ولا يستطيع القدوم. هل يستطيع أن يمنحني توكيلاً؟",
+   "answer_start": 87.03,
+   "answer_lang": "sv",
+   "answer_text": "Bror bor i Kina och kan inte komma. Kan han ge fullmakt till mig?",
+   "end": 93.58
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 95.08,
+   "orig_lang": "sv",
+   "orig_text": "Ja, fullmakt för bouppteckning och arvskifte. Två förrättningsmän ska intyga uppgifterna.",
+   "answer_start": 110.83,
+   "answer_lang": "ar",
+   "answer_text": "نعم جرد التركة وتفويض تقسيم التركات. اثنان من المنفذين يشهدان على المعلومات.",
+   "end": 119.25
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 120.75,
+   "orig_lang": "ar",
+   "orig_text": "ماذا لو كانت الديون أكبر من الأصول؟ هل نرث الديون؟",
+   "answer_start": 131.17,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om skulderna är större än tillgångarna? Ärver vi skulderna?",
+   "end": 138.18
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 139.68,
+   "orig_lang": "sv",
+   "orig_text": "I Sverige ärver man inte skulder personligen. Dödsboet betalar skulderna så långt tillgångarna räcker.",
+   "answer_start": 156.03,
+   "answer_lang": "ar",
+   "answer_text": "لا يوجد ديون الميراث الشخصية في السويد. تقوم التركة بسداد الديون بقدر الأصول.",
+   "end": 164.17
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 165.67,
+   "orig_lang": "ar",
+   "orig_text": "الشقة عبارة عن وحدة سكنية تعاونية وقيمتها اثنان فاصلة خمسة مليون دولار. هل أبيعه أم أشتري حصة أخي؟",
+   "answer_start": 182.31,
+   "answer_lang": "sv",
+   "answer_text": "Lägenheten är bostadsrätt värd 2,5 miljoner. Ska den säljas eller kan jag köpa ut bror?",
+   "end": 191.42
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 192.92,
+   "orig_lang": "sv",
+   "orig_text": "Arvskifte avtalas mellan arvingarna. Värdering görs av mäklare, lagfart och föreningens godkännande behövs.",
+   "answer_start": 211.04,
+   "answer_lang": "ar",
+   "answer_text": "وتتم تقسيم التركة بالاتفاق بين الورثة. مطلوب تقييم الوسيط وتسجيل الملكية وموافقة الجمعية.",
+   "end": 220.86
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 222.36,
+   "orig_lang": "ar",
+   "orig_text": "أمي لديها الإرادة لتعطيني المزيد لأنني أعتني بها. هل هي فعالة؟",
+   "answer_start": 233.57,
+   "answer_lang": "sv",
+   "answer_text": "Mamma hade testamente som ger mig mer eftersom jag vårdade henne. Gäller det?",
+   "end": 240.38
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 241.88,
+   "orig_lang": "sv",
+   "orig_text": "Testamente ska delges arvingarna. Bröstarvingar har rätt till laglott, hälften av arvslotten, trots testamente.",
+   "answer_start": 260.6,
+   "answer_lang": "ar",
+   "answer_text": "وينبغي إخطار الوصية للورثة. يحق للورثة المباشرين الحصول على حصة قانونية، أي نصف الحصة الموروثة، بغض النظر عن الوصية.",
+   "end": 273.01
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 274.51,
+   "orig_lang": "ar",
+   "orig_text": "الحسابات البنكية مجمدة. كيفية دفع تكاليف الجنازات والفواتير خلال هذا الوقت؟",
+   "answer_start": 288.35,
+   "answer_lang": "sv",
+   "answer_text": "Bankkontona är spärrade. Hur betalar vi begravning och räkningar under tiden?",
+   "end": 296.13
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 297.63,
+   "orig_lang": "sv",
+   "orig_text": "Dödsboets räkningar, begravning och bouppteckning kan betalas från kontot med fakturor till banken.",
+   "answer_start": 312.01,
+   "answer_lang": "ar",
+   "answer_text": "يمكن دفع فواتير العقارات والجنازات والمخزونات من الحساب إلى البنك مع الفواتير.",
+   "end": 319.21
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 320.71,
+   "orig_lang": "ar",
+   "orig_text": "قمنا بتعيين محامٍ للقيام بجرد العقارات. النفقات تأتي من التركة، أليس كذلك؟",
+   "answer_start": 335.15,
+   "answer_lang": "sv",
+   "answer_text": "Vi anlitar jurist för bouppteckningen. Kostnaden tas från dödsboet, eller hur?",
+   "end": 343.66
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 345.16,
+   "orig_lang": "sv",
+   "orig_text": "Ja, skäliga kostnader betalas av dödsboet. Skatteverket registrerar bouppteckningen inom ungefär fyra veckor.",
+   "answer_start": 364.36,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يتم دفع النفقات المعقولة من قبل التركة. سيقوم مكتب الضرائب بتسجيل جرد العقارات في حوالي أربعة أسابيع.",
+   "end": 375.45
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 376.95,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. أقوم بجمع البيانات والعنوان والإرادة لاجتماع الأسبوع المقبل.",
+   "answer_start": 389.9,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag samlar kontoutdrag, lagfart och testamentet till mötet nästa vecka.",
+   "end": 397.7
+  }
+ ],
+ "duration": 399.91
+}

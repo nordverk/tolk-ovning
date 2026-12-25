@@ -1,0 +1,291 @@
+{
+ "title": "遗嘱订立咨询 (Testamente)",
+ "lang": "ar",
+ "stem": "tolk-soc-familj-03-testamente",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du vill skriva testamente. Vi går igenom familj, egendom och dina önskemål för fördelningen.",
+   "ar": "تريد أن تكتب وصية. نقوم بفرز رغبات الأسرة والممتلكات والتوزيع."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har två barn och sambo sedan tio år. Sambon ärver ju inte automatiskt i Sverige.",
+   "ar": "لدي طفلان وشريك مقيم منذ عشر سنوات. لا يرث شركاء القانون العام تلقائيًا في السويد."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Precis, sambor har ingen arvsrätt utan testamente. Barnen är bröstarvingar med rätt till laglott.",
+   "ar": "نعم، لا يتمتع شركاء القانون العام عديمي الوصية بأي حقوق في الميراث. الأطفال هم ورثة مباشرون ولهم حقوق قانونية للمشاركة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill att sambon ska kunna bo kvar i huset och få hälften av sparandet.",
+   "ar": "أريد أن يتمكن شريكي المتعايش من الاستمرار في العيش في المنزل والحصول على نصف المدخرات."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Testamentet kan ge sambon nyttjanderätt eller äganderätt, med hänsyn till barnens laglott.",
+   "ar": "يمكن أن تمنح الوصية شركاء القانون العام حقوق الاستخدام أو الملكية، مع مراعاة الحصة القانونية للأطفال."
+  },
+  {
+   "speaker": "client",
+   "sv": "Formkraven är stränga, eller hur? Två vittnen samtidigt när jag skriver under.",
+   "ar": "الشكل صارم، أليس كذلك؟ وكان شاهدان حاضرين وقت التوقيع."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, skriftligt, underskrivet i samtidig närvaro av två vittnen som inte är arvingar. De ska veta att det är testamente.",
+   "ar": "نعم، كتابياً، موقعاً بحضور شاهدين من غير الورثة. وعليهم أن يعلموا أنها إرادة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag ändra testamentet senare om livet förändras?",
+   "ar": "هل يمكنني تغيير إرادتي لاحقًا إذا تغيرت حياتي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, nytt testamente upphäver det gamla om det framgår. Förvara originalet säkert, till exempel hos jurist.",
+   "ar": "نعم الوصية الجديدة ستبطل الوصية القديمة إذا وردت. احتفظ بالنسخ الأصلية في مكان آمن، مثلًا لدى محامٍ."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill också ge 50 000 kronor till kinesiska föreningen och mina böcker till biblioteket.",
+   "ar": "أريد أيضًا أن أعطي خمسون ألف كرونة للجمعية الصينية والكتب للمكتبة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Legat skrivs tydligt med mottagare och belopp. Utse testamentsexekutor som verkställer önskemålen.",
+   "ar": "تنص الوصية بوضوح على المستلم والمبلغ. تعيين منفذ لتنفيذ الرغبات."
+  },
+  {
+   "speaker": "client",
+   "sv": "Enskild egendom för barnen, så deras arv inte delas vid skilsmässa. Går det?",
+   "ar": "الممتلكات الشخصية للأبناء حتى لا يتم تقسيم الميراث في حالة الطلاق. ربما أنا؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, villkor om enskild egendom skrivs i testamentet och gäller även avkastning om du anger det.",
+   "ar": "نعم، شروط الملكية الشخصية مكتوبة في الوصية وستنطبق أيضًا على العائدات إذا تم تحديدها."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnen är vuxna och förstår. Jag pratar med dem innan jag skriver under.",
+   "ar": "يفهم الأطفال مثل البالغين. التحدث معهم قبل أن أوقع."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Öppenhet minskar tvister. Vi upprättar utkast, du läser i lugn och ro med tolk innan underskrift.",
+   "ar": "الانفتاح يقلل من الخلافات. نقوم بصياغتها وتطلب من المترجم قراءتها بهدوء قبل التوقيع."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Det känns tryggt att ha papperen i ordning för familjen.",
+   "ar": "شكرًا. إن الحصول على مستندات منظمة لعائلتك أمر مطمئن."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du vill skriva testamente. Vi går igenom familj, egendom och dina önskemål för fördelningen.",
+   "answer_start": 16.05,
+   "answer_lang": "ar",
+   "answer_text": "تريد أن تكتب وصية. نقوم بفرز رغبات الأسرة والممتلكات والتوزيع.",
+   "end": 23.52
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 25.02,
+   "orig_lang": "ar",
+   "orig_text": "لدي طفلان وشريك مقيم منذ عشر سنوات. لا يرث شركاء القانون العام تلقائيًا في السويد.",
+   "answer_start": 39.65,
+   "answer_lang": "sv",
+   "answer_text": "Jag har två barn och sambo sedan tio år. Sambon ärver ju inte automatiskt i Sverige.",
+   "end": 47.74
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 49.24,
+   "orig_lang": "sv",
+   "orig_text": "Precis, sambor har ingen arvsrätt utan testamente. Barnen är bröstarvingar med rätt till laglott.",
+   "answer_start": 66.67,
+   "answer_lang": "ar",
+   "answer_text": "نعم، لا يتمتع شركاء القانون العام عديمي الوصية بأي حقوق في الميراث. الأطفال هم ورثة مباشرون ولهم حقوق قانونية للمشاركة.",
+   "end": 79.46
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 80.96,
+   "orig_lang": "ar",
+   "orig_text": "أريد أن يتمكن شريكي المتعايش من الاستمرار في العيش في المنزل والحصول على نصف المدخرات.",
+   "answer_start": 93.63,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill att sambon ska kunna bo kvar i huset och få hälften av sparandet.",
+   "end": 99.35
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 100.85,
+   "orig_lang": "sv",
+   "orig_text": "Testamentet kan ge sambon nyttjanderätt eller äganderätt, med hänsyn till barnens laglott.",
+   "answer_start": 114.05,
+   "answer_lang": "ar",
+   "answer_text": "يمكن أن تمنح الوصية شركاء القانون العام حقوق الاستخدام أو الملكية، مع مراعاة الحصة القانونية للأطفال.",
+   "end": 123.27
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 124.77,
+   "orig_lang": "ar",
+   "orig_text": "الشكل صارم، أليس كذلك؟ وكان شاهدان حاضرين وقت التوقيع.",
+   "answer_start": 137.11,
+   "answer_lang": "sv",
+   "answer_text": "Formkraven är stränga, eller hur? Två vittnen samtidigt när jag skriver under.",
+   "end": 145.16
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 146.66,
+   "orig_lang": "sv",
+   "orig_text": "Ja, skriftligt, underskrivet i samtidig närvaro av två vittnen som inte är arvingar. De ska veta att det är testamente.",
+   "answer_start": 166.04,
+   "answer_lang": "ar",
+   "answer_text": "نعم، كتابياً، موقعاً بحضور شاهدين من غير الورثة. وعليهم أن يعلموا أنها إرادة.",
+   "end": 175.16
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 176.66,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني تغيير إرادتي لاحقًا إذا تغيرت حياتي؟",
+   "answer_start": 184.51,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag ändra testamentet senare om livet förändras?",
+   "end": 189.29
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 190.79,
+   "orig_lang": "sv",
+   "orig_text": "Ja, nytt testamente upphäver det gamla om det framgår. Förvara originalet säkert, till exempel hos jurist.",
+   "answer_start": 209.34,
+   "answer_lang": "ar",
+   "answer_text": "نعم الوصية الجديدة ستبطل الوصية القديمة إذا وردت. احتفظ بالنسخ الأصلية في مكان آمن، مثلًا لدى محامٍ.",
+   "end": 220.3
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 221.8,
+   "orig_lang": "ar",
+   "orig_text": "أريد أيضًا أن أعطي خمسون ألف كرونة للجمعية الصينية والكتب للمكتبة.",
+   "answer_start": 233.06,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill också ge 50 000 kronor till kinesiska föreningen och mina böcker till biblioteket.",
+   "end": 239.96
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 241.46,
+   "orig_lang": "sv",
+   "orig_text": "Legat skrivs tydligt med mottagare och belopp. Utse testamentsexekutor som verkställer önskemålen.",
+   "answer_start": 258.35,
+   "answer_lang": "ar",
+   "answer_text": "تنص الوصية بوضوح على المستلم والمبلغ. تعيين منفذ لتنفيذ الرغبات.",
+   "end": 265.98
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 267.48,
+   "orig_lang": "ar",
+   "orig_text": "الممتلكات الشخصية للأبناء حتى لا يتم تقسيم الميراث في حالة الطلاق. ربما أنا؟",
+   "answer_start": 281.5,
+   "answer_lang": "sv",
+   "answer_text": "Enskild egendom för barnen, så deras arv inte delas vid skilsmässa. Går det?",
+   "end": 289.33
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 290.83,
+   "orig_lang": "sv",
+   "orig_text": "Ja, villkor om enskild egendom skrivs i testamentet och gäller även avkastning om du anger det.",
+   "answer_start": 305.21,
+   "answer_lang": "ar",
+   "answer_text": "نعم، شروط الملكية الشخصية مكتوبة في الوصية وستنطبق أيضًا على العائدات إذا تم تحديدها.",
+   "end": 313.75
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 315.25,
+   "orig_lang": "ar",
+   "orig_text": "يفهم الأطفال مثل البالغين. التحدث معهم قبل أن أوقع.",
+   "answer_start": 326.14,
+   "answer_lang": "sv",
+   "answer_text": "Barnen är vuxna och förstår. Jag pratar med dem innan jag skriver under.",
+   "end": 333.35
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 334.85,
+   "orig_lang": "sv",
+   "orig_text": "Öppenhet minskar tvister. Vi upprättar utkast, du läser i lugn och ro med tolk innan underskrift.",
+   "answer_start": 352.4,
+   "answer_lang": "ar",
+   "answer_text": "الانفتاح يقلل من الخلافات. نقوم بصياغتها وتطلب من المترجم قراءتها بهدوء قبل التوقيع.",
+   "end": 362.02
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 363.52,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. إن الحصول على مستندات منظمة لعائلتك أمر مطمئن.",
+   "answer_start": 374.88,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Det känns tryggt att ha papperen i ordning för familjen.",
+   "end": 380.67
+  }
+ ],
+ "duration": 382.9
+}

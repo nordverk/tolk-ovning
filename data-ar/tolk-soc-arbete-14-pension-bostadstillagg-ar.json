@@ -1,0 +1,291 @@
+{
+ "title": "养老金与住房补贴 (Pension och bostadstillägg)",
+ "lang": "ar",
+ "stem": "tolk-soc-arbete-14-pension-bostadstillagg",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har allmän pension och ansöker om bostadstillägg hos Pensionsmyndigheten. Vi räknar på inkomst och hyra.",
+   "ar": "إذا كان لديك معاش تقاعدي عام، تقدم بطلب للحصول على بدل سكن من خدمة التقاعد. نحن نحسب الدخل والإيجار."
+  },
+  {
+   "speaker": "client",
+   "sv": "Pensionen är 13 500 kronor före skatt. Hyran är 8 900 kronor för två rum och kök.",
+   "ar": "المعاش هو ثلاثة عشر ألفًا وخمسمائة كرونة قبل الضريبة. إيجار غرفتي نوم وغرفة معيشة واحدة هو ثمانية ألفًا وتسعمائة كرونة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bostadstillägg kan täcka stor del av hyran upp till taket, beroende på inkomst, förmögenhet och bostadskostnad.",
+   "ar": "يمكن أن تغطي إعانة السكن معظم الإيجار بحد أقصى، اعتمادًا على الدخل والممتلكات وتكاليف السكن."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har sparande på 80 000 kronor. Påverkar det tillägget?",
+   "ar": "لدي ثمانين ألف كرونة في المدخرات. هل سيؤثر على الدعم؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Förmögenhet över fribeloppet räknas som inkomst. Ange alla tillgångar ärligt i ansökan.",
+   "ar": "يتم احتساب الممتلكات التي تزيد عن الإعفاء كدخل. كن صادقًا بشأن جميع أصولك الموجودة في التطبيق."
+  },
+  {
+   "speaker": "client",
+   "sv": "Garantipension får jag delvis eftersom jag bott i Sverige 22 år. Stämmer det?",
+   "ar": "لدي معاش تقاعدي مضمون جزئيًا لأنني عشت في السويد لمدة اثنين وعشرين عامًا. هل هذا صحيح؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Garantipension kräver bosättningstid i Sverige, full efter 40 år. Din pension beräknas proportionellt.",
+   "ar": "يتطلب المعاش المضمون الإقامة في السويد لمدة أربعين سنة كاملة. يتم احتساب معاشك التقاعدي على أساس تناسبي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tjänstepension från kommunen får jag 1 200 kronor. Ska den räknas med?",
+   "ar": "أحصل على معاش مهني من البلدية قدره ألف ومائتي كرونة. هل يحسب؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, all pension och inkomst räknas. Pensionsmyndigheten hämtar uppgifter från Skatteverket och utbetalare.",
+   "ar": "نعم، جميع المعاشات التقاعدية والدخل مشمولة. تحصل خدمة التقاعد على المعلومات من مكتب الضرائب والدافعين."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om hyran höjs eller jag flyttar, måste jag anmäla ändring?",
+   "ar": "إذا ارتفع الإيجار أو انتقلت، هل يجب علي الإبلاغ عن التغييرات؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Anmäl ändringar inom 14 dagar för att undvika återkrav. Bostadstillägg omprövas årligen.",
+   "ar": "قم بالإبلاغ عن التغييرات في غضون أربعة عشر يومًا لتجنب استردادها. تتم مراجعة إعانات الإسكان سنويًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Äldreförsörjningsstöd har jag hört om för dem med låg pension. Vad är det?",
+   "ar": "سمعت عن دعم المعيشة لكبار السن لأصحاب المعاشات المنخفضة. ما هذا؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det garanterar skälig levnadsnivå om pension och bostadstillägg inte räcker, efter prövning av alla inkomster.",
+   "ar": "وإذا كانت المعاشات التقاعدية وبدلات السكن غير كافية، يتم ضمان مستوى معيشي معقول بعد فحص جميع الدخل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ansökan gör jag på papper med hjälp av dottern. BankID har jag inte.",
+   "ar": "تقدمت أنا وابنتي بطلب على الورق. ليس لدي BankID."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Pappersansökan går bra, bifoga hyreskontrakt och inkomstuppgifter. Beslut inom åtta veckor.",
+   "ar": "تُقبل الطلبات الورقية، مع إرفاق عقود الإيجار ومعلومات الدخل. القرار خلال ثمانية أسابيع."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Med bostadstillägg kan jag bo kvar nära barnbarnen.",
+   "ar": "شكرًا. وبفضل إعانات الإسكان، يمكنني الاستمرار في العيش بالقرب من أحفادي."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har allmän pension och ansöker om bostadstillägg hos Pensionsmyndigheten. Vi räknar på inkomst och hyra.",
+   "answer_start": 17.22,
+   "answer_lang": "ar",
+   "answer_text": "إذا كان لديك معاش تقاعدي عام، تقدم بطلب للحصول على بدل سكن من خدمة التقاعد. نحن نحسب الدخل والإيجار.",
+   "end": 28.12
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 29.62,
+   "orig_lang": "ar",
+   "orig_text": "المعاش هو ثلاثة عشر ألفًا وخمسمائة كرونة قبل الضريبة. إيجار غرفتي نوم وغرفة معيشة واحدة هو ثمانية ألفًا وتسعمائة كرونة.",
+   "answer_start": 48.84,
+   "answer_lang": "sv",
+   "answer_text": "Pensionen är 13 500 kronor före skatt. Hyran är 8 900 kronor för två rum och kök.",
+   "end": 59.33
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 60.83,
+   "orig_lang": "sv",
+   "orig_text": "Bostadstillägg kan täcka stor del av hyran upp till taket, beroende på inkomst, förmögenhet och bostadskostnad.",
+   "answer_start": 76.62,
+   "answer_lang": "ar",
+   "answer_text": "يمكن أن تغطي إعانة السكن معظم الإيجار بحد أقصى، اعتمادًا على الدخل والممتلكات وتكاليف السكن.",
+   "end": 85.59
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 87.09,
+   "orig_lang": "ar",
+   "orig_text": "لدي ثمانين ألف كرونة في المدخرات. هل سيؤثر على الدعم؟",
+   "answer_start": 98.4,
+   "answer_lang": "sv",
+   "answer_text": "Jag har sparande på 80 000 kronor. Påverkar det tillägget?",
+   "end": 105.31
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 106.81,
+   "orig_lang": "sv",
+   "orig_text": "Förmögenhet över fribeloppet räknas som inkomst. Ange alla tillgångar ärligt i ansökan.",
+   "answer_start": 123.73,
+   "answer_lang": "ar",
+   "answer_text": "يتم احتساب الممتلكات التي تزيد عن الإعفاء كدخل. كن صادقًا بشأن جميع أصولك الموجودة في التطبيق.",
+   "end": 133.26
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 134.76,
+   "orig_lang": "ar",
+   "orig_text": "لدي معاش تقاعدي مضمون جزئيًا لأنني عشت في السويد لمدة اثنين وعشرين عامًا. هل هذا صحيح؟",
+   "answer_start": 149.86,
+   "answer_lang": "sv",
+   "answer_text": "Garantipension får jag delvis eftersom jag bott i Sverige 22 år. Stämmer det?",
+   "end": 157.45
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 158.95,
+   "orig_lang": "sv",
+   "orig_text": "Garantipension kräver bosättningstid i Sverige, full efter 40 år. Din pension beräknas proportionellt.",
+   "answer_start": 176.93,
+   "answer_lang": "ar",
+   "answer_text": "يتطلب المعاش المضمون الإقامة في السويد لمدة أربعين سنة كاملة. يتم احتساب معاشك التقاعدي على أساس تناسبي.",
+   "end": 187.73
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 189.23,
+   "orig_lang": "ar",
+   "orig_text": "أحصل على معاش مهني من البلدية قدره ألف ومائتي كرونة. هل يحسب؟",
+   "answer_start": 201.24,
+   "answer_lang": "sv",
+   "answer_text": "Tjänstepension från kommunen får jag 1 200 kronor. Ska den räknas med?",
+   "end": 209.02
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 210.52,
+   "orig_lang": "sv",
+   "orig_text": "Ja, all pension och inkomst räknas. Pensionsmyndigheten hämtar uppgifter från Skatteverket och utbetalare.",
+   "answer_start": 228.97,
+   "answer_lang": "ar",
+   "answer_text": "نعم، جميع المعاشات التقاعدية والدخل مشمولة. تحصل خدمة التقاعد على المعلومات من مكتب الضرائب والدافعين.",
+   "end": 239.41
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 240.91,
+   "orig_lang": "ar",
+   "orig_text": "إذا ارتفع الإيجار أو انتقلت، هل يجب علي الإبلاغ عن التغييرات؟",
+   "answer_start": 250.77,
+   "answer_lang": "sv",
+   "answer_text": "Om hyran höjs eller jag flyttar, måste jag anmäla ändring?",
+   "end": 256.12
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 257.62,
+   "orig_lang": "sv",
+   "orig_text": "Anmäl ändringar inom 14 dagar för att undvika återkrav. Bostadstillägg omprövas årligen.",
+   "answer_start": 273.98,
+   "answer_lang": "ar",
+   "answer_text": "قم بالإبلاغ عن التغييرات في غضون أربعة عشر يومًا لتجنب استردادها. تتم مراجعة إعانات الإسكان سنويًا.",
+   "end": 284.08
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 285.58,
+   "orig_lang": "ar",
+   "orig_text": "سمعت عن دعم المعيشة لكبار السن لأصحاب المعاشات المنخفضة. ما هذا؟",
+   "answer_start": 298.29,
+   "answer_lang": "sv",
+   "answer_text": "Äldreförsörjningsstöd har jag hört om för dem med låg pension. Vad är det?",
+   "end": 305.09
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 306.59,
+   "orig_lang": "sv",
+   "orig_text": "Det garanterar skälig levnadsnivå om pension och bostadstillägg inte räcker, efter prövning av alla inkomster.",
+   "answer_start": 321.8,
+   "answer_lang": "ar",
+   "answer_text": "وإذا كانت المعاشات التقاعدية وبدلات السكن غير كافية، يتم ضمان مستوى معيشي معقول بعد فحص جميع الدخل.",
+   "end": 331.55
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 333.05,
+   "orig_lang": "ar",
+   "orig_text": "تقدمت أنا وابنتي بطلب على الورق. ليس لدي BankID.",
+   "answer_start": 343.7,
+   "answer_lang": "sv",
+   "answer_text": "Ansökan gör jag på papper med hjälp av dottern. BankID har jag inte.",
+   "end": 350.57
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 352.07,
+   "orig_lang": "sv",
+   "orig_text": "Pappersansökan går bra, bifoga hyreskontrakt och inkomstuppgifter. Beslut inom åtta veckor.",
+   "answer_start": 368.81,
+   "answer_lang": "ar",
+   "answer_text": "تُقبل الطلبات الورقية، مع إرفاق عقود الإيجار ومعلومات الدخل. القرار خلال ثمانية أسابيع.",
+   "end": 378.09
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 379.59,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. وبفضل إعانات الإسكان، يمكنني الاستمرار في العيش بالقرب من أحفادي.",
+   "answer_start": 393.29,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Med bostadstillägg kan jag bo kvar nära barnbarnen.",
+   "end": 399.12
+  }
+ ],
+ "duration": 401.35
+}

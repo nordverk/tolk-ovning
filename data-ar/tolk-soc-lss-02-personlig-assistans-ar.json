@@ -1,0 +1,291 @@
+{
+ "title": "个人助理申请 (Personlig assistans)",
+ "lang": "ar",
+ "stem": "tolk-soc-lss-02-personlig-assistans",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du ansöker om personlig assistans. Vi går igenom dina grundläggande behov: hygien, måltider, påklädning och kommunikation.",
+   "ar": "أنت تتقدم بطلب للحصول على مساعد شخصي. نقوم بترتيب احتياجاتك الأساسية: النظافة والأكل وارتداء الملابس والتواصل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har muskelsjukdom och sitter i elrullstol. Jag behöver hjälp med allt utom att äta med specialbestick.",
+   "ar": "أعاني من اضطراب عضلي وأستخدم كرسيًا متحركًا كهربائيًا. بحاجة إلى مساعدة في كل شيء ما عدا تناول الطعام بأدوات خاصة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Om grundläggande behov överstiger 20 timmar i veckan ansöker du om assistansersättning hos Försäkringskassan.",
+   "ar": "إذا تجاوزت الاحتياجات الأساسية عشرين ساعة في الأسبوع، يمكنك التقدم بطلب للحصول على تعويض مساعد من إدارة الضمان الاجتماعي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kommunen sa att jag behöver 35 timmar grundläggande och 20 timmar övriga behov. Stämmer det?",
+   "ar": "قالت البلدة إنني بحاجة إلى خمس وثلاثين ساعة من الاحتياجات الأساسية وعشرين ساعة من الاحتياجات الأخرى. هل هذا صحيح؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det prövar Försäkringskassan i sin utredning, ofta med hembesök och medicinskt underlag.",
+   "ar": "تقوم إدارة الضمان الاجتماعي بمراجعتها في تحقيقاتها، والتي تتضمن عادةً زيارة منزلية ومواد طبية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill anställa mina egna assistenter via ett kooperativ. Får jag välja vem som kommer?",
+   "ar": "أريد تعيين مساعد خاص بي من خلال التعاونية. هل يمكنني اختيار من يأتي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, självbestämmande är centralt. Du kan välja kommunen, ett företag eller kooperativ som anordnare.",
+   "ar": "نعم، تقرير المصير هو الأساس. يمكنك اختيار بلدية أو شركة أو جمعية تعاونية كمنظم."
+  },
+  {
+   "speaker": "client",
+   "sv": "På natten behöver jag vändas var tredje timme för att undvika trycksår.",
+   "ar": "أحتاج إلى الدوران كل ثلاث ساعات ليلاً لتجنب تقرحات الضغط."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nattbehov bedöms särskilt: vaken assistans eller jour. Läkarintyg om trycksår och andning är viktigt.",
+   "ar": "يتم تقييم الاحتياجات الليلية بشكل فردي: مساعد رصين أو في الخدمة. ملاحظة الطبيب بخصوص تقرحات الضغط والتنفس مهمة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag arbetar 50 procent på distans. Assistansen måste fungera även under arbetstid.",
+   "ar": "أنا أعمل خمسين بالمائة عن بعد. يجب أيضًا أن يكون هناك مساعد لساعات العمل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Assistans kan beviljas för arbete, studier och fritid som övriga personliga behov, om grundbehoven är uppfyllda.",
+   "ar": "إذا تم تلبية الاحتياجات الأساسية، يمكن استخدام المساعدين لتلبية الاحتياجات الشخصية الأخرى مثل العمل والدراسة والترفيه."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om assistenten blir sjuk? Jag kan inte vara ensam.",
+   "ar": "ماذا يحدث إذا مرض أحد المساعدين؟ لا أستطيع أن أكون وحدي."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Anordnaren ansvarar för vikarie. Kommunen har yttersta ansvaret om assistansen tillfälligt bryter samman.",
+   "ar": "المنظم هو المسؤول عن البدائل. إذا تم إيقاف مساعد مؤقتا، فإن البلدية هي المسؤولة في نهاية المطاف."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill leva som andra: träffa vänner, resa och bestämma över min dag.",
+   "ar": "أريد أن أعيش مثل أي شخص آخر: رؤية الأصدقاء، والسفر، وتحديد يومي الخاص."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är precis lagens syfte: goda levnadsvillkor och full delaktighet i samhällslivet.",
+   "ar": "وهذا هو بالتحديد غرض القانون: ظروف معيشية جيدة والمشاركة الكاملة في الحياة الاجتماعية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag skickar läkarintygen i morgon och väntar på Försäkringskassans utredning.",
+   "ar": "شكرًا. سأرسل شهادة الطبيب غدًا وأنتظر مكتب الضمان الاجتماعي للتحقيق."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du ansöker om personlig assistans. Vi går igenom dina grundläggande behov: hygien, måltider, påklädning och kommunikation.",
+   "answer_start": 21.01,
+   "answer_lang": "ar",
+   "answer_text": "أنت تتقدم بطلب للحصول على مساعد شخصي. نقوم بترتيب احتياجاتك الأساسية: النظافة والأكل وارتداء الملابس والتواصل.",
+   "end": 32.77
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 34.27,
+   "orig_lang": "ar",
+   "orig_text": "أعاني من اضطراب عضلي وأستخدم كرسيًا متحركًا كهربائيًا. بحاجة إلى مساعدة في كل شيء ما عدا تناول الطعام بأدوات خاصة.",
+   "answer_start": 52.46,
+   "answer_lang": "sv",
+   "answer_text": "Jag har muskelsjukdom och sitter i elrullstol. Jag behöver hjälp med allt utom att äta med specialbestick.",
+   "end": 61.72
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 63.22,
+   "orig_lang": "sv",
+   "orig_text": "Om grundläggande behov överstiger 20 timmar i veckan ansöker du om assistansersättning hos Försäkringskassan.",
+   "answer_start": 77.85,
+   "answer_lang": "ar",
+   "answer_text": "إذا تجاوزت الاحتياجات الأساسية عشرين ساعة في الأسبوع، يمكنك التقدم بطلب للحصول على تعويض مساعد من إدارة الضمان الاجتماعي.",
+   "end": 88.82
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 90.32,
+   "orig_lang": "ar",
+   "orig_text": "قالت البلدة إنني بحاجة إلى خمس وثلاثين ساعة من الاحتياجات الأساسية وعشرين ساعة من الاحتياجات الأخرى. هل هذا صحيح؟",
+   "answer_start": 108.7,
+   "answer_lang": "sv",
+   "answer_text": "Kommunen sa att jag behöver 35 timmar grundläggande och 20 timmar övriga behov. Stämmer det?",
+   "end": 117.08
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 118.58,
+   "orig_lang": "sv",
+   "orig_text": "Det prövar Försäkringskassan i sin utredning, ofta med hembesök och medicinskt underlag.",
+   "answer_start": 131.6,
+   "answer_lang": "ar",
+   "answer_text": "تقوم إدارة الضمان الاجتماعي بمراجعتها في تحقيقاتها، والتي تتضمن عادةً زيارة منزلية ومواد طبية.",
+   "end": 141.56
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 143.06,
+   "orig_lang": "ar",
+   "orig_text": "أريد تعيين مساعد خاص بي من خلال التعاونية. هل يمكنني اختيار من يأتي؟",
+   "answer_start": 155.35,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill anställa mina egna assistenter via ett kooperativ. Får jag välja vem som kommer?",
+   "end": 163.2
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 164.7,
+   "orig_lang": "sv",
+   "orig_text": "Ja, självbestämmande är centralt. Du kan välja kommunen, ett företag eller kooperativ som anordnare.",
+   "answer_start": 182.73,
+   "answer_lang": "ar",
+   "answer_text": "نعم، تقرير المصير هو الأساس. يمكنك اختيار بلدية أو شركة أو جمعية تعاونية كمنظم.",
+   "end": 192.45
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 193.95,
+   "orig_lang": "ar",
+   "orig_text": "أحتاج إلى الدوران كل ثلاث ساعات ليلاً لتجنب تقرحات الضغط.",
+   "answer_start": 203.76,
+   "answer_lang": "sv",
+   "answer_text": "På natten behöver jag vändas var tredje timme för att undvika trycksår.",
+   "end": 209.07
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 210.57,
+   "orig_lang": "sv",
+   "orig_text": "Nattbehov bedöms särskilt: vaken assistans eller jour. Läkarintyg om trycksår och andning är viktigt.",
+   "answer_start": 228.27,
+   "answer_lang": "ar",
+   "answer_text": "يتم تقييم الاحتياجات الليلية بشكل فردي: مساعد رصين أو في الخدمة. ملاحظة الطبيب بخصوص تقرحات الضغط والتنفس مهمة.",
+   "end": 240.08
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 241.58,
+   "orig_lang": "ar",
+   "orig_text": "أنا أعمل خمسين بالمائة عن بعد. يجب أيضًا أن يكون هناك مساعد لساعات العمل.",
+   "answer_start": 255.09,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetar 50 procent på distans. Assistansen måste fungera även under arbetstid.",
+   "end": 263.76
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 265.26,
+   "orig_lang": "sv",
+   "orig_text": "Assistans kan beviljas för arbete, studier och fritid som övriga personliga behov, om grundbehoven är uppfyllda.",
+   "answer_start": 281.32,
+   "answer_lang": "ar",
+   "answer_text": "إذا تم تلبية الاحتياجات الأساسية، يمكن استخدام المساعدين لتلبية الاحتياجات الشخصية الأخرى مثل العمل والدراسة والترفيه.",
+   "end": 291.81
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 293.31,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يحدث إذا مرض أحد المساعدين؟ لا أستطيع أن أكون وحدي.",
+   "answer_start": 305.09,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om assistenten blir sjuk? Jag kan inte vara ensam.",
+   "end": 311.67
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 313.17,
+   "orig_lang": "sv",
+   "orig_text": "Anordnaren ansvarar för vikarie. Kommunen har yttersta ansvaret om assistansen tillfälligt bryter samman.",
+   "answer_start": 330.5,
+   "answer_lang": "ar",
+   "answer_text": "المنظم هو المسؤول عن البدائل. إذا تم إيقاف مساعد مؤقتا، فإن البلدية هي المسؤولة في نهاية المطاف.",
+   "end": 340.72
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 342.22,
+   "orig_lang": "ar",
+   "orig_text": "أريد أن أعيش مثل أي شخص آخر: رؤية الأصدقاء، والسفر، وتحديد يومي الخاص.",
+   "answer_start": 355.77,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill leva som andra: träffa vänner, resa och bestämma över min dag.",
+   "end": 361.92
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 363.42,
+   "orig_lang": "sv",
+   "orig_text": "Det är precis lagens syfte: goda levnadsvillkor och full delaktighet i samhällslivet.",
+   "answer_start": 376.65,
+   "answer_lang": "ar",
+   "answer_text": "وهذا هو بالتحديد غرض القانون: ظروف معيشية جيدة والمشاركة الكاملة في الحياة الاجتماعية.",
+   "end": 385.19
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 386.69,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. سأرسل شهادة الطبيب غدًا وأنتظر مكتب الضمان الاجتماعي للتحقيق.",
+   "answer_start": 399.82,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag skickar läkarintygen i morgon och väntar på Försäkringskassans utredning.",
+   "end": 407.4
+  }
+ ],
+ "duration": 409.63
+}

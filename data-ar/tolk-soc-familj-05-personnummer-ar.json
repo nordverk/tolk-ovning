@@ -1,0 +1,291 @@
+{
+ "title": "身份证号与协调号 (Personnummer och samordningsnummer)",
+ "lang": "ar",
+ "stem": "tolk-soc-familj-05-personnummer",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har fått uppehållstillstånd och ska folkbokföras. Då får du personnummer från Skatteverket.",
+   "ar": "عندما تحصل على تصريح إقامة، يجب عليك تسجيل مكان إقامتك. سوف تحصل بعد ذلك على رقم هويتك من مكتب الضرائب."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har samordningsnummer sedan asyltiden. Vad är skillnaden mot personnummer?",
+   "ar": "كان لدي رقم تنسيق عندما كنت في اللجوء. ما هو الفرق بين رقم الهوية؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Samordningsnummer ges till personer som inte folkbokförs, för kontakt med myndigheter och arbete.",
+   "ar": "أرقام التنسيق تعطى لمن ليس لديه إقامة مسجلة وتستخدم للاتصال بالمؤسسات والعمل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Med personnummer kan jag få BankID, bankkonto och id-kort, eller hur?",
+   "ar": "باستخدام رقم الهوية يمكنني الحصول على BankID والحساب البنكي وبطاقة الهوية، أليس كذلك؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, personnummer underlättar bank, vård, skola och myndighetskontakter. Id-kort ansöks hos Skatteverket.",
+   "ar": "نعم، أرقام الهوية تسهل الاتصال البنكي والطبي والمدرسي والمؤسسي. التقدم بطلب للحصول على بطاقة الهوية إلى مكتب الضرائب."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnen föddes i Sverige under asyltiden. Får de personnummer automatiskt?",
+   "ar": "وُلد الطفل في السويد أثناء فترة اللجوء. هل سأحصل على رقم هويتي تلقائيا؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Barn som folkbokförs får personnummer. Födelseanmälan från sjukhuset och föräldrars status avgör.",
+   "ar": "يحصل الأطفال المسجلون على رقم هوية. إعلان الولادة في المستشفى وتحديد الحالة الوالدية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång tid tar folkbokföringen? Jag behöver börja SFI och söka arbete.",
+   "ar": "كم من الوقت يستغرق تسجيل تسجيل الأسرة؟ أحتاج إلى بدء SFI والعثور على وظيفة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Handläggningen tar vanligtvis fyra till åtta veckor om handlingarna är kompletta: pass, tillstånd, hyreskontrakt.",
+   "ar": "عادة من أربعة إلى ثمانية أسابيع عندما تكتمل الوثائق: جواز السفر، الترخيص، عقد الإيجار."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min adress är anläggningsboende fortfarande. Kan jag folkbokföras där?",
+   "ar": "عنواني لا يزال مسكنًا لإعادة التوطين. هل يمكنني التسجيل هناك؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Folkbokföring sker på bostaden där du bor stadigvarande. Kommunen hjälper till med bosättning efter tillstånd.",
+   "ar": "يتم تسجيل الأسرة في الإقامة طويلة الأجل. بعد الموافقة، ستساعد البلدية في إعادة التوطين."
+  },
+  {
+   "speaker": "client",
+   "sv": "Personnumrets fyra sista siffror, ska jag skydda dem som lösenord?",
+   "ar": "هل يجب حماية الأرقام الأربعة الأخيرة من رقم الهوية مثل كلمة المرور؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Personnummer är offentlig uppgift i Sverige men ska hanteras försiktigt mot identitetsstöld. BankID är din nyckel.",
+   "ar": "أرقام الهوية هي معلومات عامة في السويد، ولكن يجب التعامل معها بحذر لمنع سرقة الهوية. BankID هو مفتاحك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om uppgifterna är fel, till exempel födelsedatum från hemlandet, hur rättas det?",
+   "ar": "إذا كانت المعلومات خاطئة، مثل تاريخ الميلاد في مسقط رأسك، فكيف يمكن تصحيحها؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kontakta Skatteverket med dokument som styrker rätt uppgift. Ändring av födelsetid kräver starka skäl.",
+   "ar": "اتصل بمكتب الضرائب مع الوثائق التي تثبت المعلومات الصحيحة. أنت بحاجة إلى سبب قوي لتغيير وقت ميلادك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Med personnummer känner jag att livet i Sverige börjar på riktigt.",
+   "ar": "شكرًا. إن الحصول على رقم هوية يبدو وكأن الحياة في السويد قد بدأت بالفعل."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har fått uppehållstillstånd och ska folkbokföras. Då får du personnummer från Skatteverket.",
+   "answer_start": 15.4,
+   "answer_lang": "ar",
+   "answer_text": "عندما تحصل على تصريح إقامة، يجب عليك تسجيل مكان إقامتك. سوف تحصل بعد ذلك على رقم هويتك من مكتب الضرائب.",
+   "end": 26.92
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 28.42,
+   "orig_lang": "ar",
+   "orig_text": "كان لدي رقم تنسيق عندما كنت في اللجوء. ما هو الفرق بين رقم الهوية؟",
+   "answer_start": 40.52,
+   "answer_lang": "sv",
+   "answer_text": "Jag har samordningsnummer sedan asyltiden. Vad är skillnaden mot personnummer?",
+   "end": 48.0
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 49.5,
+   "orig_lang": "sv",
+   "orig_text": "Samordningsnummer ges till personer som inte folkbokförs, för kontakt med myndigheter och arbete.",
+   "answer_start": 63.22,
+   "answer_lang": "ar",
+   "answer_text": "أرقام التنسيق تعطى لمن ليس لديه إقامة مسجلة وتستخدم للاتصال بالمؤسسات والعمل.",
+   "end": 71.19
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 72.69,
+   "orig_lang": "ar",
+   "orig_text": "باستخدام رقم الهوية يمكنني الحصول على BankID والحساب البنكي وبطاقة الهوية، أليس كذلك؟",
+   "answer_start": 86.57,
+   "answer_lang": "sv",
+   "answer_text": "Med personnummer kan jag få BankID, bankkonto och id-kort, eller hur?",
+   "end": 92.86
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 94.36,
+   "orig_lang": "sv",
+   "orig_text": "Ja, personnummer underlättar bank, vård, skola och myndighetskontakter. Id-kort ansöks hos Skatteverket.",
+   "answer_start": 114.17,
+   "answer_lang": "ar",
+   "answer_text": "نعم، أرقام الهوية تسهل الاتصال البنكي والطبي والمدرسي والمؤسسي. التقدم بطلب للحصول على بطاقة الهوية إلى مكتب الضرائب.",
+   "end": 126.65
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 128.15,
+   "orig_lang": "ar",
+   "orig_text": "وُلد الطفل في السويد أثناء فترة اللجوء. هل سأحصل على رقم هويتي تلقائيا؟",
+   "answer_start": 141.33,
+   "answer_lang": "sv",
+   "answer_text": "Barnen föddes i Sverige under asyltiden. Får de personnummer automatiskt?",
+   "end": 148.85
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 150.35,
+   "orig_lang": "sv",
+   "orig_text": "Barn som folkbokförs får personnummer. Födelseanmälan från sjukhuset och föräldrars status avgör.",
+   "answer_start": 167.9,
+   "answer_lang": "ar",
+   "answer_text": "يحصل الأطفال المسجلون على رقم هوية. إعلان الولادة في المستشفى وتحديد الحالة الوالدية.",
+   "end": 176.52
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 178.02,
+   "orig_lang": "ar",
+   "orig_text": "كم من الوقت يستغرق تسجيل تسجيل الأسرة؟ أحتاج إلى بدء SFI والعثور على وظيفة.",
+   "answer_start": 191.57,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid tar folkbokföringen? Jag behöver börja SFI och söka arbete.",
+   "end": 199.24
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 200.74,
+   "orig_lang": "sv",
+   "orig_text": "Handläggningen tar vanligtvis fyra till åtta veckor om handlingarna är kompletta: pass, tillstånd, hyreskontrakt.",
+   "answer_start": 216.85,
+   "answer_lang": "ar",
+   "answer_text": "عادة من أربعة إلى ثمانية أسابيع عندما تكتمل الوثائق: جواز السفر، الترخيص، عقد الإيجار.",
+   "end": 225.71
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 227.21,
+   "orig_lang": "ar",
+   "orig_text": "عنواني لا يزال مسكنًا لإعادة التوطين. هل يمكنني التسجيل هناك؟",
+   "answer_start": 238.99,
+   "answer_lang": "sv",
+   "answer_text": "Min adress är anläggningsboende fortfarande. Kan jag folkbokföras där?",
+   "end": 246.53
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 248.03,
+   "orig_lang": "sv",
+   "orig_text": "Folkbokföring sker på bostaden där du bor stadigvarande. Kommunen hjälper till med bosättning efter tillstånd.",
+   "answer_start": 264.98,
+   "answer_lang": "ar",
+   "answer_text": "يتم تسجيل الأسرة في الإقامة طويلة الأجل. بعد الموافقة، ستساعد البلدية في إعادة التوطين.",
+   "end": 274.27
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 275.77,
+   "orig_lang": "ar",
+   "orig_text": "هل يجب حماية الأرقام الأربعة الأخيرة من رقم الهوية مثل كلمة المرور؟",
+   "answer_start": 286.75,
+   "answer_lang": "sv",
+   "answer_text": "Personnumrets fyra sista siffror, ska jag skydda dem som lösenord?",
+   "end": 292.61
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 294.11,
+   "orig_lang": "sv",
+   "orig_text": "Personnummer är offentlig uppgift i Sverige men ska hanteras försiktigt mot identitetsstöld. BankID är din nyckel.",
+   "answer_start": 312.37,
+   "answer_lang": "ar",
+   "answer_text": "أرقام الهوية هي معلومات عامة في السويد، ولكن يجب التعامل معها بحذر لمنع سرقة الهوية. BankID هو مفتاحك.",
+   "end": 323.73
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 325.23,
+   "orig_lang": "ar",
+   "orig_text": "إذا كانت المعلومات خاطئة، مثل تاريخ الميلاد في مسقط رأسك، فكيف يمكن تصحيحها؟",
+   "answer_start": 338.46,
+   "answer_lang": "sv",
+   "answer_text": "Om uppgifterna är fel, till exempel födelsedatum från hemlandet, hur rättas det?",
+   "end": 345.25
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 346.75,
+   "orig_lang": "sv",
+   "orig_text": "Kontakta Skatteverket med dokument som styrker rätt uppgift. Ändring av födelsetid kräver starka skäl.",
+   "answer_start": 364.32,
+   "answer_lang": "ar",
+   "answer_text": "اتصل بمكتب الضرائب مع الوثائق التي تثبت المعلومات الصحيحة. أنت بحاجة إلى سبب قوي لتغيير وقت ميلادك.",
+   "end": 374.69
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 376.19,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. إن الحصول على رقم هوية يبدو وكأن الحياة في السويد قد بدأت بالفعل.",
+   "answer_start": 389.32,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Med personnummer känner jag att livet i Sverige börjar på riktigt.",
+   "end": 395.39
+  }
+ ],
+ "duration": 397.61
+}

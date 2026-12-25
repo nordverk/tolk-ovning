@@ -1,0 +1,291 @@
+{
+ "title": "家暴报警衔接 (Polisanmälan – våld i nära relation)",
+ "lang": "ar",
+ "stem": "tolk-soc-vald-02-polisanmalan-vald",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Vi ska till polisen för att anmäla misshandel och hot från din före detta partner.",
+   "ar": "ذهبنا إلى الشرطة للإبلاغ عن الاعتداءات والتهديدات من شريك سابق."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag är rädd att han ska hämnas om jag anmäler. Han sa att ingen tror på mig.",
+   "ar": "كنت أخشى أن ينتقم إذا أبلغت عن ذلك. قال لم يصدقني أحد."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Polisen gör en riskbedömning och kan besluta om kontaktförbud. Du får målsägandebiträde vid behov.",
+   "ar": "تجري الشرطة تقييماً للمخاطر وقد تقرر الاتصال بالحظر. تحصل على تمثيل الضحية عند الضرورة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Blåmärkena fotograferade sjukhuset i går. Journalen finns också.",
+   "ar": "أمس، التقط المستشفى صوراً للكدمات. السجلات الطبية متاحة أيضا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Rättsintyg och foton är viktig bevisning. Spara sms, hot och vittnen som hört bråken.",
+   "ar": "شهادات الطب الشرعي والصور الفوتوغرافية هي أدلة مهمة. حفظ الرسائل النصية والتهديدات والشهود الذين سمعوا المشاجرة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Förhöret hos polisen, får jag tolk och stödperson med mig?",
+   "ar": "في استجواب الشرطة، هل يمكنني إحضار مترجم فوري وموظفي الدعم؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, tolk bokas och stöd från brottsofferjouren kan följa med. Du berättar i din takt, pauser är okej.",
+   "ar": "نعم، يمكنك تحديد موعد مع مترجم فوري ويمكن أن يرافقك فريق دعم الضحايا. أنت تتحدث بالسرعة التي تناسبك ويمكنك التوقف مؤقتًا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Han har nyckel till lägenheten fortfarande. Jag sover hos väninna nu.",
+   "ar": "ولا يزال لديه مفاتيح الشقة. أنا نائم في منزل أحد الأصدقاء الآن."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Byt lås med hyresvärdens tillstånd och begär kontaktförbud som omfattar bostaden och arbetsplatsen.",
+   "ar": "تغيير الأقفال بإذن المالك، وطلب حظر الاتصال الذي يشمل مكان الإقامة ومكان العمل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnen var hemma när han slog mig. Ska de förhöras av polisen?",
+   "ar": "كان الطفل في المنزل عندما ضربني. فهل سيتم استجوابهم من قبل الشرطة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Barnförhör sker på Barnahus med specialutbildad polis, om det behövs för utredningen och barnets bästa.",
+   "ar": "وحيثما يتطلب التحقيق ومصالح الطفل الفضلى، يتم إجراء المقابلات مع الأطفال في دور الأطفال بواسطة ضباط شرطة مدربين."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer efter anmälan? Blir han gripen i dag?",
+   "ar": "ماذا يحدث بعد الإبلاغ؟ فهل سيتم القبض عليه اليوم؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Åklagaren beslutar om anhållande utifrån bevis och risk för fortsatt brott. Du informeras om beslut.",
+   "ar": "يقرر المدعون الاحتجاز بناءً على الأدلة وخطر ارتكاب المزيد من الجرائم. سيتم إبلاغك بالقرار."
+  },
+  {
+   "speaker": "client",
+   "sv": "Ekonomiskt är jag beroende av honom. Utan hans lön klarar jag inte hyran.",
+   "ar": "أنا أعتمد عليه ماليا. لا أستطيع دفع الإيجار بدون راتبه."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Socialtjänsten prövar ekonomiskt bistånd akut. Ingen ska behöva stanna i våld av ekonomiska skäl.",
+   "ar": "مراجعة الخدمات الاجتماعية للمساعدة المالية الطارئة. لا ينبغي لأحد أن يبقى في العنف لأسباب مالية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Okej, jag anmäler. Jag vill leva utan rädsla för mig och barnen.",
+   "ar": "حسنا، أنا التقرير. أريد أن أعيش دون خوف علي وعلى أطفالي."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vi ska till polisen för att anmäla misshandel och hot från din före detta partner.",
+   "answer_start": 10.81,
+   "answer_lang": "ar",
+   "answer_text": "ذهبنا إلى الشرطة للإبلاغ عن الاعتداءات والتهديدات من شريك سابق.",
+   "end": 16.72
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 18.22,
+   "orig_lang": "ar",
+   "orig_text": "كنت أخشى أن ينتقم إذا أبلغت عن ذلك. قال لم يصدقني أحد.",
+   "answer_start": 29.62,
+   "answer_lang": "sv",
+   "answer_text": "Jag är rädd att han ska hämnas om jag anmäler. Han sa att ingen tror på mig.",
+   "end": 36.6
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 38.1,
+   "orig_lang": "sv",
+   "orig_text": "Polisen gör en riskbedömning och kan besluta om kontaktförbud. Du får målsägandebiträde vid behov.",
+   "answer_start": 55.4,
+   "answer_lang": "ar",
+   "answer_text": "تجري الشرطة تقييماً للمخاطر وقد تقرر الاتصال بالحظر. تحصل على تمثيل الضحية عند الضرورة.",
+   "end": 64.28
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 65.78,
+   "orig_lang": "ar",
+   "orig_text": "أمس، التقط المستشفى صوراً للكدمات. السجلات الطبية متاحة أيضا.",
+   "answer_start": 79.01,
+   "answer_lang": "sv",
+   "answer_text": "Blåmärkena fotograferade sjukhuset i går. Journalen finns också.",
+   "end": 86.11
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 87.61,
+   "orig_lang": "sv",
+   "orig_text": "Rättsintyg och foton är viktig bevisning. Spara sms, hot och vittnen som hört bråken.",
+   "answer_start": 104.02,
+   "answer_lang": "ar",
+   "answer_text": "شهادات الطب الشرعي والصور الفوتوغرافية هي أدلة مهمة. حفظ الرسائل النصية والتهديدات والشهود الذين سمعوا المشاجرة.",
+   "end": 114.77
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 116.27,
+   "orig_lang": "ar",
+   "orig_text": "في استجواب الشرطة، هل يمكنني إحضار مترجم فوري وموظفي الدعم؟",
+   "answer_start": 126.74,
+   "answer_lang": "sv",
+   "answer_text": "Förhöret hos polisen, får jag tolk och stödperson med mig?",
+   "end": 131.81
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 133.31,
+   "orig_lang": "sv",
+   "orig_text": "Ja, tolk bokas och stöd från brottsofferjouren kan följa med. Du berättar i din takt, pauser är okej.",
+   "answer_start": 151.43,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يمكنك تحديد موعد مع مترجم فوري ويمكن أن يرافقك فريق دعم الضحايا. أنت تتحدث بالسرعة التي تناسبك ويمكنك التوقف مؤقتًا.",
+   "end": 164.87
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 166.37,
+   "orig_lang": "ar",
+   "orig_text": "ولا يزال لديه مفاتيح الشقة. أنا نائم في منزل أحد الأصدقاء الآن.",
+   "answer_start": 178.24,
+   "answer_lang": "sv",
+   "answer_text": "Han har nyckel till lägenheten fortfarande. Jag sover hos väninna nu.",
+   "end": 184.8
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 186.3,
+   "orig_lang": "sv",
+   "orig_text": "Byt lås med hyresvärdens tillstånd och begär kontaktförbud som omfattar bostaden och arbetsplatsen.",
+   "answer_start": 200.3,
+   "answer_lang": "ar",
+   "answer_text": "تغيير الأقفال بإذن المالك، وطلب حظر الاتصال الذي يشمل مكان الإقامة ومكان العمل.",
+   "end": 208.22
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 209.72,
+   "orig_lang": "ar",
+   "orig_text": "كان الطفل في المنزل عندما ضربني. فهل سيتم استجوابهم من قبل الشرطة؟",
+   "answer_start": 222.2,
+   "answer_lang": "sv",
+   "answer_text": "Barnen var hemma när han slog mig. Ska de förhöras av polisen?",
+   "end": 228.78
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 230.28,
+   "orig_lang": "sv",
+   "orig_text": "Barnförhör sker på Barnahus med specialutbildad polis, om det behövs för utredningen och barnets bästa.",
+   "answer_start": 244.43,
+   "answer_lang": "ar",
+   "answer_text": "وحيثما يتطلب التحقيق ومصالح الطفل الفضلى، يتم إجراء المقابلات مع الأطفال في دور الأطفال بواسطة ضباط شرطة مدربين.",
+   "end": 255.11
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 256.61,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يحدث بعد الإبلاغ؟ فهل سيتم القبض عليه اليوم؟",
+   "answer_start": 267.22,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer efter anmälan? Blir han gripen i dag?",
+   "end": 273.32
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 274.82,
+   "orig_lang": "sv",
+   "orig_text": "Åklagaren beslutar om anhållande utifrån bevis och risk för fortsatt brott. Du informeras om beslut.",
+   "answer_start": 292.15,
+   "answer_lang": "ar",
+   "answer_text": "يقرر المدعون الاحتجاز بناءً على الأدلة وخطر ارتكاب المزيد من الجرائم. سيتم إبلاغك بالقرار.",
+   "end": 301.65
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 303.15,
+   "orig_lang": "ar",
+   "orig_text": "أنا أعتمد عليه ماليا. لا أستطيع دفع الإيجار بدون راتبه.",
+   "answer_start": 314.41,
+   "answer_lang": "sv",
+   "answer_text": "Ekonomiskt är jag beroende av honom. Utan hans lön klarar jag inte hyran.",
+   "end": 321.61
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 323.11,
+   "orig_lang": "sv",
+   "orig_text": "Socialtjänsten prövar ekonomiskt bistånd akut. Ingen ska behöva stanna i våld av ekonomiska skäl.",
+   "answer_start": 340.35,
+   "answer_lang": "ar",
+   "answer_text": "مراجعة الخدمات الاجتماعية للمساعدة المالية الطارئة. لا ينبغي لأحد أن يبقى في العنف لأسباب مالية.",
+   "end": 349.9
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 351.4,
+   "orig_lang": "ar",
+   "orig_text": "حسنا، أنا التقرير. أريد أن أعيش دون خوف علي وعلى أطفالي.",
+   "answer_start": 363.27,
+   "answer_lang": "sv",
+   "answer_text": "Okej, jag anmäler. Jag vill leva utan rädsla för mig och barnen.",
+   "end": 370.45
+  }
+ ],
+ "duration": 372.68
+}

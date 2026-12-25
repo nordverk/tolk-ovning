@@ -1,0 +1,291 @@
+{
+ "title": "户籍登记 folkbokföring (Folkbokföring)",
+ "lang": "ar",
+ "stem": "tolk-soc-familj-04-folkbokforing",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du ska anmäla flytt till Skatteverket inom en vecka efter att du flyttat till ny adress.",
+   "ar": "أبلغ عن انتقالك إلى مكتب الضرائب في غضون أسبوع واحد بعد الانتقال إلى عنوانك الجديد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag flyttar från Malmö till Emmaboda för arbete. Ska jag anmäla även till arbetsgivare och bank?",
+   "ar": "انتقلت من مالمو إلى إيمابودا للعمل. هل أحتاج إلى إخطار صاحب العمل والبنك أيضًا؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Folkbokföringen uppdaterar många myndigheter automatiskt, men bank, försäkring och föreningar meddelar du själv.",
+   "ar": "يتم تحديث تسجيل الأسرة تلقائيًا من قبل العديد من المؤسسات، لكن البنوك وشركات التأمين والجمعيات تقوم بإخطارك بنفسك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min dotter flyttar med mig och ska byta skola. Hur anmäls barnets flytt?",
+   "ar": "أنا وابنتي ننتقل ونغير المدارس. كيف أعلن انتقال طفلي؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vårdnadshavare anmäler barnets flytt. Vid gemensam vårdnad ska båda godkänna om barnet flyttar.",
+   "ar": "يعلن الوصي أن الطفل يتحرك. عند تقاسم الحضانة، يجب أن يوافق الطرفان على انتقال الطفل."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag bor inneboende hos en vän först. Kan jag folkbokföra mig där?",
+   "ar": "سأبقى في منزل أحد الأصدقاء أولاً. هل يمكنني تسجيل تسجيل أسرتي هناك؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du ska folkbokföras där du regelmässigt tillbringar dygnsvilan. Inneboende skrivs med lägenhetsnummer.",
+   "ar": "يجب عليك التسجيل في مكان إقامتك المعتاد طوال الليل. أكتب رقم الشقة ."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag inte anmäler flytt i tid? Jag glömde förra gången.",
+   "ar": "ماذا يجب أن أفعل إذا لم أعلن عن انتقالي في الوقت المناسب؟ لقد نسيت آخر مرة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Felaktig folkbokföring kan påverka bidrag, skatt och rösträtt, och kan vara brottsligt vid uppsåt.",
+   "ar": "يمكن أن يؤثر التسجيل الخاطئ للأسر على الإعانات والضرائب وحقوق التصويت، وقد يشكل جريمة إذا تم ذلك عن عمد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Personbevis behöver jag till banken. Hur beställer jag det?",
+   "ar": "أحتاج إلى إثبات شخصي لتقديمه إلى البنك. كيف تطلب؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Personbevis beställs på Skatteverkets hemsida med BankID eller på servicekontor med legitimation.",
+   "ar": "يمكن طلب إثبات شخصي على موقع مكتب الضرائب باستخدام BankID أو في مكتب الخدمة باستخدام بطاقة الهوية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag gifter mig i sommar och byter efternamn. Anmäls det också till Skatteverket?",
+   "ar": "سأتزوج في الصيف وأغير اسم عائلتي. هل تقوم أيضًا بإبلاغ مكتب الضرائب بذلك؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Namnändring anmäls till Skatteverket. Nytt id-kort och pass behövs efter namnbytet.",
+   "ar": "الإبلاغ عن تغيير الاسم إلى مكتب الضرائب. مطلوب بطاقة هوية جديدة وجواز سفر جديد بعد تغيير الاسم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Särskild postadress vill jag ha eftersom jag reser mycket i arbetet.",
+   "ar": "بما أنني أسافر كثيرًا للعمل، أود الحصول على عنوان بريدي خاص."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Särskild postadress anmäls separat och gäller för myndighetspost. Folkbokföringsadressen ändras inte.",
+   "ar": "يتم الإعلان عن العناوين البريدية الخاصة بشكل منفصل وهي مناسبة للبريد الحكومي. يبقى عنوان تسجيل الأسرة دون تغيير."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag anmäler flytten i dag på nätet med BankID.",
+   "ar": "شكرًا. لقد استخدمت BankID الخاص بي للإعلان عن انتقالي عبر الإنترنت اليوم."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du ska anmäla flytt till Skatteverket inom en vecka efter att du flyttat till ny adress.",
+   "answer_start": 11.47,
+   "answer_lang": "ar",
+   "answer_text": "أبلغ عن انتقالك إلى مكتب الضرائب في غضون أسبوع واحد بعد الانتقال إلى عنوانك الجديد.",
+   "end": 19.07
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 20.57,
+   "orig_lang": "ar",
+   "orig_text": "انتقلت من مالمو إلى إيمابودا للعمل. هل أحتاج إلى إخطار صاحب العمل والبنك أيضًا؟",
+   "answer_start": 34.08,
+   "answer_lang": "sv",
+   "answer_text": "Jag flyttar från Malmö till Emmaboda för arbete. Ska jag anmäla även till arbetsgivare och bank?",
+   "end": 43.18
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 44.68,
+   "orig_lang": "sv",
+   "orig_text": "Folkbokföringen uppdaterar många myndigheter automatiskt, men bank, försäkring och föreningar meddelar du själv.",
+   "answer_start": 60.65,
+   "answer_lang": "ar",
+   "answer_text": "يتم تحديث تسجيل الأسرة تلقائيًا من قبل العديد من المؤسسات، لكن البنوك وشركات التأمين والجمعيات تقوم بإخطارك بنفسك.",
+   "end": 71.91
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 73.41,
+   "orig_lang": "ar",
+   "orig_text": "أنا وابنتي ننتقل ونغير المدارس. كيف أعلن انتقال طفلي؟",
+   "answer_start": 84.44,
+   "answer_lang": "sv",
+   "answer_text": "Min dotter flyttar med mig och ska byta skola. Hur anmäls barnets flytt?",
+   "end": 91.62
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 93.12,
+   "orig_lang": "sv",
+   "orig_text": "Vårdnadshavare anmäler barnets flytt. Vid gemensam vårdnad ska båda godkänna om barnet flyttar.",
+   "answer_start": 109.37,
+   "answer_lang": "ar",
+   "answer_text": "يعلن الوصي أن الطفل يتحرك. عند تقاسم الحضانة، يجب أن يوافق الطرفان على انتقال الطفل.",
+   "end": 118.37
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 119.87,
+   "orig_lang": "ar",
+   "orig_text": "سأبقى في منزل أحد الأصدقاء أولاً. هل يمكنني تسجيل تسجيل أسرتي هناك؟",
+   "answer_start": 132.82,
+   "answer_lang": "sv",
+   "answer_text": "Jag bor inneboende hos en vän först. Kan jag folkbokföra mig där?",
+   "end": 139.64
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 141.14,
+   "orig_lang": "sv",
+   "orig_text": "Du ska folkbokföras där du regelmässigt tillbringar dygnsvilan. Inneboende skrivs med lägenhetsnummer.",
+   "answer_start": 158.0,
+   "answer_lang": "ar",
+   "answer_text": "يجب عليك التسجيل في مكان إقامتك المعتاد طوال الليل. أكتب رقم الشقة .",
+   "end": 165.66
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 167.16,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يجب أن أفعل إذا لم أعلن عن انتقالي في الوقت المناسب؟ لقد نسيت آخر مرة.",
+   "answer_start": 181.23,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag inte anmäler flytt i tid? Jag glömde förra gången.",
+   "end": 187.86
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 189.36,
+   "orig_lang": "sv",
+   "orig_text": "Felaktig folkbokföring kan påverka bidrag, skatt och rösträtt, och kan vara brottsligt vid uppsåt.",
+   "answer_start": 203.92,
+   "answer_lang": "ar",
+   "answer_text": "يمكن أن يؤثر التسجيل الخاطئ للأسر على الإعانات والضرائب وحقوق التصويت، وقد يشكل جريمة إذا تم ذلك عن عمد.",
+   "end": 214.08
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 215.58,
+   "orig_lang": "ar",
+   "orig_text": "أحتاج إلى إثبات شخصي لتقديمه إلى البنك. كيف تطلب؟",
+   "answer_start": 226.37,
+   "answer_lang": "sv",
+   "answer_text": "Personbevis behöver jag till banken. Hur beställer jag det?",
+   "end": 232.38
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 233.88,
+   "orig_lang": "sv",
+   "orig_text": "Personbevis beställs på Skatteverkets hemsida med BankID eller på servicekontor med legitimation.",
+   "answer_start": 247.66,
+   "answer_lang": "ar",
+   "answer_text": "يمكن طلب إثبات شخصي على موقع مكتب الضرائب باستخدام BankID أو في مكتب الخدمة باستخدام بطاقة الهوية.",
+   "end": 257.04
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 258.54,
+   "orig_lang": "ar",
+   "orig_text": "سأتزوج في الصيف وأغير اسم عائلتي. هل تقوم أيضًا بإبلاغ مكتب الضرائب بذلك؟",
+   "answer_start": 272.66,
+   "answer_lang": "sv",
+   "answer_text": "Jag gifter mig i sommar och byter efternamn. Anmäls det också till Skatteverket?",
+   "end": 280.24
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 281.74,
+   "orig_lang": "sv",
+   "orig_text": "Namnändring anmäls till Skatteverket. Nytt id-kort och pass behövs efter namnbytet.",
+   "answer_start": 297.35,
+   "answer_lang": "ar",
+   "answer_text": "الإبلاغ عن تغيير الاسم إلى مكتب الضرائب. مطلوب بطاقة هوية جديدة وجواز سفر جديد بعد تغيير الاسم.",
+   "end": 307.58
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 309.08,
+   "orig_lang": "ar",
+   "orig_text": "بما أنني أسافر كثيرًا للعمل، أود الحصول على عنوان بريدي خاص.",
+   "answer_start": 319.41,
+   "answer_lang": "sv",
+   "answer_text": "Särskild postadress vill jag ha eftersom jag reser mycket i arbetet.",
+   "end": 324.62
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 326.12,
+   "orig_lang": "sv",
+   "orig_text": "Särskild postadress anmäls separat och gäller för myndighetspost. Folkbokföringsadressen ändras inte.",
+   "answer_start": 343.5,
+   "answer_lang": "ar",
+   "answer_text": "يتم الإعلان عن العناوين البريدية الخاصة بشكل منفصل وهي مناسبة للبريد الحكومي. يبقى عنوان تسجيل الأسرة دون تغيير.",
+   "end": 354.95
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 356.45,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. لقد استخدمت BankID الخاص بي للإعلان عن انتقالي عبر الإنترنت اليوم.",
+   "answer_start": 370.29,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag anmäler flytten i dag på nätet med BankID.",
+   "end": 376.27
+  }
+ ],
+ "duration": 378.48
+}

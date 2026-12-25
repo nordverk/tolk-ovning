@@ -1,0 +1,325 @@
+{
+ "title": "高中选择与升学指导 (Gymnasieval)",
+ "lang": "ar",
+ "stem": "tolk-soc-barn-13-gymnasieval",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till studie- och yrkesvägledningen. Du går i nian och ska välja gymnasieprogram senast 15 februari.",
+   "ar": "مرحبا بكم في التوجيه المهني. إذا كنت في الصف التاسع، فيجب عليك اختيار مشروع المدرسة الثانوية بحلول خمسة عشر فبراير على أبعد تقدير."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag gillar naturvetenskap och vill bli läkare, men betygen i svenska är bara C.",
+   "ar": "أحب العلوم الطبيعية وأريد أن أصبح طبيبة، لكن درجتي في اللغة السويدية هي C فقط."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Naturvetenskapsprogrammet kräver behörighet i svenska, engelska, matematik och NO-ämnen. Dina betyg räcker för behörighet.",
+   "ar": "يتطلب برنامج العلوم الطبيعية اجتياز مواد اللغة السويدية والإنجليزية والرياضيات والعلوم الطبيعية. درجاتك تكفي"
+  },
+  {
+   "speaker": "client",
+   "sv": "Mina föräldrar vill att jag väljer natur, men jag älskar också musik och teater.",
+   "ar": "أراد والداي أن أختار الطبيعة، لكني أحب الموسيقى والدراما أيضًا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Estetiska programmet ger också högskolebehörighet om du läser rätt kurser. Valet ska vara ditt, med föräldrarnas stöd.",
+   "ar": "يمنح برنامج التجميل أيضًا مؤهلات جامعية إذا اخترت الدورات المناسبة. يجب أن يكون الاختيار لك، بدعم من والديك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad är skillnaden mellan högskoleförberedande och yrkesprogram?",
+   "ar": "ما الفرق بين الإعداد الجامعي والبرامج المهنية؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Yrkesprogram leder till yrke och kan ge högskolebehörighet. Högskoleförberedande förbereder för vidare studier.",
+   "ar": "تؤدي البرامج المهنية إلى الحصول على وظائف وقد تمنح أيضًا مؤهلات جامعية. إعداد الكلية يؤهلك لمزيد من الدراسة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har hört om meritvärde och antagningspoäng. Hur räknas det?",
+   "ar": "سمعت عن المعدل التراكمي ونتائج القبول. كيف تحسب؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Meritvärdet är summan av 16 bästa betyg plus moderna språk. Antagningen sker via gymnasieantagningen i regionen.",
+   "ar": "نقطة التقدير هي مجموع أفضل الدرجات في ستة عشر مادة بالإضافة إلى اللغات الحديثة. يتم القبول من خلال نظام القبول بالمدارس الثانوية الإقليمية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag besöka skolor på öppet hus och prova en dag som elev för en dag?",
+   "ar": "هل يمكنني زيارة المدرسة في يوم مفتوح وأحاول أن أكون طالبًا ليوم واحد؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, öppet hus i november och januari. Vi bokar elev för en dag på två skolor du är nyfiken på.",
+   "ar": "نعم، الأيام المفتوحة في نوفمبر ويناير. نقوم بتحديد موعد ليوم تجريبي في المدرستين اللتين تهتم بهما."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om jag väljer fel, kan jag byta program efter ett år?",
+   "ar": "إذا اخترت الخطأ، هل يمكنني تغيير المشروع بعد سنة واحدة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Byte är möjligt i mån av plats, men du kan behöva läsa ikapp kurser. Därför är valet viktigt.",
+   "ar": "التغييرات ممكنة عندما تصبح المساحة متاحة، ولكن قد تكون هناك حاجة إلى دروس المكياج. لذلك الاختيار مهم."
+  },
+  {
+   "speaker": "client",
+   "sv": "Modersmål kinesiska kan ge meritpoäng, eller hur? Jag läser det nu.",
+   "ar": "يمكن للصينيين الأصليين أن يمنحوك درجات، أليس كذلك؟ أنا أقرأه الآن."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Moderna språk ger meritpoäng vid antagning till högskolan om du läser steg tre och fyra.",
+   "ar": "عندما يصل الطلاب إلى المستوى ثلاثة أو المستوى أربعة من اللغات الحديثة، سيتم منحهم نقاط التقدير للقبول في الجامعة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag väljer natur som förstahandsval och estet musik som andra. Det känns som mitt val.",
+   "ar": "اخترت الطبيعة كخياري الأول والموسيقى الجمالية كخياري الثاني. يبدو أن هذا هو خياري."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi fyller i ansökan tillsammans och föräldrarna får information på kinesiska om antagningen i juli.",
+   "ar": "لقد ملأنا الطلب معًا وتلقى الآباء معلومات باللغة الصينية حول القبول في شهر يوليو."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Nu förstår jag systemet bättre och är mindre stressad.",
+   "ar": "شكرًا. الآن أفهم النظام بشكل أفضل وأشعر بتوتر أقل."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till studie- och yrkesvägledningen. Du går i nian och ska välja gymnasieprogram senast 15 februari.",
+   "answer_start": 17.78,
+   "answer_lang": "ar",
+   "answer_text": "مرحبا بكم في التوجيه المهني. إذا كنت في الصف التاسع، فيجب عليك اختيار مشروع المدرسة الثانوية بحلول خمسة عشر فبراير على أبعد تقدير.",
+   "end": 30.48
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 31.98,
+   "orig_lang": "ar",
+   "orig_text": "أحب العلوم الطبيعية وأريد أن أصبح طبيبة، لكن درجتي في اللغة السويدية هي C فقط.",
+   "answer_start": 44.69,
+   "answer_lang": "sv",
+   "answer_text": "Jag gillar naturvetenskap och vill bli läkare, men betygen i svenska är bara C.",
+   "end": 51.01
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 52.51,
+   "orig_lang": "sv",
+   "orig_text": "Naturvetenskapsprogrammet kräver behörighet i svenska, engelska, matematik och NO-ämnen. Dina betyg räcker för behörighet.",
+   "answer_start": 73.25,
+   "answer_lang": "ar",
+   "answer_text": "يتطلب برنامج العلوم الطبيعية اجتياز مواد اللغة السويدية والإنجليزية والرياضيات والعلوم الطبيعية. درجاتك تكفي",
+   "end": 84.33
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 85.83,
+   "orig_lang": "ar",
+   "orig_text": "أراد والداي أن أختار الطبيعة، لكني أحب الموسيقى والدراما أيضًا.",
+   "answer_start": 95.97,
+   "answer_lang": "sv",
+   "answer_text": "Mina föräldrar vill att jag väljer natur, men jag älskar också musik och teater.",
+   "end": 102.17
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 103.67,
+   "orig_lang": "sv",
+   "orig_text": "Estetiska programmet ger också högskolebehörighet om du läser rätt kurser. Valet ska vara ditt, med föräldrarnas stöd.",
+   "answer_start": 121.88,
+   "answer_lang": "ar",
+   "answer_text": "يمنح برنامج التجميل أيضًا مؤهلات جامعية إذا اخترت الدورات المناسبة. يجب أن يكون الاختيار لك، بدعم من والديك.",
+   "end": 132.99
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 134.49,
+   "orig_lang": "ar",
+   "orig_text": "ما الفرق بين الإعداد الجامعي والبرامج المهنية؟",
+   "answer_start": 142.52,
+   "answer_lang": "sv",
+   "answer_text": "Vad är skillnaden mellan högskoleförberedande och yrkesprogram?",
+   "end": 148.07
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 149.57,
+   "orig_lang": "sv",
+   "orig_text": "Yrkesprogram leder till yrke och kan ge högskolebehörighet. Högskoleförberedande förbereder för vidare studier.",
+   "answer_start": 167.36,
+   "answer_lang": "ar",
+   "answer_text": "تؤدي البرامج المهنية إلى الحصول على وظائف وقد تمنح أيضًا مؤهلات جامعية. إعداد الكلية يؤهلك لمزيد من الدراسة.",
+   "end": 178.4
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 179.9,
+   "orig_lang": "ar",
+   "orig_text": "سمعت عن المعدل التراكمي ونتائج القبول. كيف تحسب؟",
+   "answer_start": 190.55,
+   "answer_lang": "sv",
+   "answer_text": "Jag har hört om meritvärde och antagningspoäng. Hur räknas det?",
+   "end": 197.18
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 198.68,
+   "orig_lang": "sv",
+   "orig_text": "Meritvärdet är summan av 16 bästa betyg plus moderna språk. Antagningen sker via gymnasieantagningen i regionen.",
+   "answer_start": 217.66,
+   "answer_lang": "ar",
+   "answer_text": "نقطة التقدير هي مجموع أفضل الدرجات في ستة عشر مادة بالإضافة إلى اللغات الحديثة. يتم القبول من خلال نظام القبول بالمدارس الثانوية الإقليمية.",
+   "end": 230.6
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 232.1,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني زيارة المدرسة في يوم مفتوح وأحاول أن أكون طالبًا ليوم واحد؟",
+   "answer_start": 243.22,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag besöka skolor på öppet hus och prova en dag som elev för en dag?",
+   "end": 248.76
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 250.26,
+   "orig_lang": "sv",
+   "orig_text": "Ja, öppet hus i november och januari. Vi bokar elev för en dag på två skolor du är nyfiken på.",
+   "answer_start": 267.6,
+   "answer_lang": "ar",
+   "answer_text": "نعم، الأيام المفتوحة في نوفمبر ويناير. نقوم بتحديد موعد ليوم تجريبي في المدرستين اللتين تهتم بهما.",
+   "end": 278.5
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 280.0,
+   "orig_lang": "ar",
+   "orig_text": "إذا اخترت الخطأ، هل يمكنني تغيير المشروع بعد سنة واحدة؟",
+   "answer_start": 289.48,
+   "answer_lang": "sv",
+   "answer_text": "Om jag väljer fel, kan jag byta program efter ett år?",
+   "end": 294.19
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 295.69,
+   "orig_lang": "sv",
+   "orig_text": "Byte är möjligt i mån av plats, men du kan behöva läsa ikapp kurser. Därför är valet viktigt.",
+   "answer_start": 312.47,
+   "answer_lang": "ar",
+   "answer_text": "التغييرات ممكنة عندما تصبح المساحة متاحة، ولكن قد تكون هناك حاجة إلى دروس المكياج. لذلك الاختيار مهم.",
+   "end": 323.68
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 325.18,
+   "orig_lang": "ar",
+   "orig_text": "يمكن للصينيين الأصليين أن يمنحوك درجات، أليس كذلك؟ أنا أقرأه الآن.",
+   "answer_start": 339.3,
+   "answer_lang": "sv",
+   "answer_text": "Modersmål kinesiska kan ge meritpoäng, eller hur? Jag läser det nu.",
+   "end": 346.48
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 347.98,
+   "orig_lang": "sv",
+   "orig_text": "Moderna språk ger meritpoäng vid antagning till högskolan om du läser steg tre och fyra.",
+   "answer_start": 360.82,
+   "answer_lang": "ar",
+   "answer_text": "عندما يصل الطلاب إلى المستوى ثلاثة أو المستوى أربعة من اللغات الحديثة، سيتم منحهم نقاط التقدير للقبول في الجامعة.",
+   "end": 370.97
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 372.47,
+   "orig_lang": "ar",
+   "orig_text": "اخترت الطبيعة كخياري الأول والموسيقى الجمالية كخياري الثاني. يبدو أن هذا هو خياري.",
+   "answer_start": 386.87,
+   "answer_lang": "sv",
+   "answer_text": "Jag väljer natur som förstahandsval och estet musik som andra. Det känns som mitt val.",
+   "end": 395.03
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 396.53,
+   "orig_lang": "sv",
+   "orig_text": "Vi fyller i ansökan tillsammans och föräldrarna får information på kinesiska om antagningen i juli.",
+   "answer_start": 410.31,
+   "answer_lang": "ar",
+   "answer_text": "لقد ملأنا الطلب معًا وتلقى الآباء معلومات باللغة الصينية حول القبول في شهر يوليو.",
+   "end": 417.68
+  },
+  {
+   "turn": 18,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 419.18,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. الآن أفهم النظام بشكل أفضل وأشعر بتوتر أقل.",
+   "answer_start": 430.39,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Nu förstår jag systemet bättre och är mindre stressad.",
+   "end": 436.57
+  }
+ ],
+ "duration": 438.89
+}

@@ -1,0 +1,291 @@
+{
+ "title": "暴力后住房安置 (Efter våld – bostad)",
+ "lang": "ar",
+ "stem": "tolk-soc-vald-06-eftervald-bostad",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har bott på skyddat boende i fyra månader. Nu planerar vi eget boende med säkerhet.",
+   "ar": "أنت تعيش في سكن محمي لمدة أربعة أشهر. خطط الآن لإحضار مكان آمن خاص بك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Förövaren vet min gamla adress och arbetsplats. Jag behöver flytta till annan kommun.",
+   "ar": "كان المعتدي يعرف عنواني القديم ومكان عملي. أحتاج إلى الانتقال إلى مدينة أخرى."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Kommunen kan hjälpa med förtur till bostad vid våld, i samarbete med allmännyttan och annan kommun.",
+   "ar": "يمكن للبلديات أن تشارك مع الإسكان العام وبلدية أخرى للمساعدة في إعطاء الأولوية للإسكان لضحايا العنف."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hyreskontrakt i eget namn vill jag ha. Tidigare stod allt på honom.",
+   "ar": "أريد تأجير العقد بإسمي. كل شيء كان باسمه."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Eget kontrakt ger självständighet. Ekonomiskt bistånd kan täcka hyra och deposition under övergången.",
+   "ar": "عقد نفسك على الاستقلال. يمكن أن تغطي المساعدة المالية الإيجار والودائع الأمنية خلال الفترة الانتقالية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Skyddad folkbokföring och sekretessmarkering, hur ansöker jag hos Skatteverket?",
+   "ar": "كيفية التقدم بطلب إلى مكتب الضرائب لتسجيل الأسرة المحمية وعلامات السرية؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Skyddade personuppgifter ansöks hos Skatteverket med underlag om hot. Fingerade personuppgifter beslutas av polisen vid allvarlig fara.",
+   "ar": "طلب معلومات شخصية محمية إلى مكتب الضرائب مع إرفاق مواد تهديد. في خطر شديد، تقرر الشرطة تلفيق المعلومات الشخصية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Barnens skola på nya orten måste hålla adressen hemlig. Hur informeras de?",
+   "ar": "يجب أن يبقى عنوان مدرسة الطفل في الموقع الجديد سرا. كيفية إخطارهم؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Skolan får sekretessinstruktioner. Hämtning sker bara av godkända personer med legitimation.",
+   "ar": "أعطيت المدرسة تعليمات السرية. يُسمح بالاستقبال والتوصيل فقط من قبل الأشخاص المعتمدين لإحضار بطاقات الهوية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kontaktförbudet gäller ett år till. Han har brutit det två gånger med sms.",
+   "ar": "لا يزال هناك عام واحد متبقي على حظر الاتصال. لقد انتهك الرسائل النصية مرتين."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Brott mot kontaktförbud anmäls till polisen varje gång. Dokumentation stärker skyddet och eventuell förlängning.",
+   "ar": "الإبلاغ عن كل خرق لحظر الاتصال إلى الشرطة. يسجل حماية معززة وإمكانية التمديد."
+  },
+  {
+   "speaker": "client",
+   "sv": "Möbler och husgeråd behöver jag. Jag lämnade allt i gamla lägenheten.",
+   "ar": "أحتاج الأثاث وأدوات المطبخ. تركت كل شيء في الشقة القديمة."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Bistånd till hemutrustning prövas. Second hand och välgörenhetsorganisationer kan komplettera.",
+   "ar": "مراجعة مساعدات تأثيث المنزل. يمكن تجديد المنظمات المستعملة والخيرية."
+  },
+  {
+   "speaker": "client",
+   "sv": "Stödperson från stödcentrum följer med första tiden i nya bostaden, eller hur?",
+   "ar": "يرافق موظفو دعم مركز الدعم في البداية السكن الجديد، أليس كذلك؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, eftervård med stödsamtal och praktisk hjälp ingår. Du ska inte stå ensam i uppbyggnaden.",
+   "ar": "نعم، يتم تضمين دردشة دعم المتابعة والمساعدة العملية. لا يجب أن تعيد البناء بمفردك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Ett eget hem utan rädsla är min dröm för barnen och mig.",
+   "ar": "شكرًا. إن المنزل الخالي من الخوف هو حلم لي ولأطفالي."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har bott på skyddat boende i fyra månader. Nu planerar vi eget boende med säkerhet.",
+   "answer_start": 14.98,
+   "answer_lang": "ar",
+   "answer_text": "أنت تعيش في سكن محمي لمدة أربعة أشهر. خطط الآن لإحضار مكان آمن خاص بك.",
+   "end": 23.47
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 24.97,
+   "orig_lang": "ar",
+   "orig_text": "كان المعتدي يعرف عنواني القديم ومكان عملي. أحتاج إلى الانتقال إلى مدينة أخرى.",
+   "answer_start": 38.67,
+   "answer_lang": "sv",
+   "answer_text": "Förövaren vet min gamla adress och arbetsplats. Jag behöver flytta till annan kommun.",
+   "end": 46.67
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 48.17,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen kan hjälpa med förtur till bostad vid våld, i samarbete med allmännyttan och annan kommun.",
+   "answer_start": 61.93,
+   "answer_lang": "ar",
+   "answer_text": "يمكن للبلديات أن تشارك مع الإسكان العام وبلدية أخرى للمساعدة في إعطاء الأولوية للإسكان لضحايا العنف.",
+   "end": 71.7
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 73.2,
+   "orig_lang": "ar",
+   "orig_text": "أريد تأجير العقد بإسمي. كل شيء كان باسمه.",
+   "answer_start": 82.5,
+   "answer_lang": "sv",
+   "answer_text": "Hyreskontrakt i eget namn vill jag ha. Tidigare stod allt på honom.",
+   "end": 89.59
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 91.09,
+   "orig_lang": "sv",
+   "orig_text": "Eget kontrakt ger självständighet. Ekonomiskt bistånd kan täcka hyra och deposition under övergången.",
+   "answer_start": 108.17,
+   "answer_lang": "ar",
+   "answer_text": "عقد نفسك على الاستقلال. يمكن أن تغطي المساعدة المالية الإيجار والودائع الأمنية خلال الفترة الانتقالية.",
+   "end": 118.11
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 119.61,
+   "orig_lang": "ar",
+   "orig_text": "كيفية التقدم بطلب إلى مكتب الضرائب لتسجيل الأسرة المحمية وعلامات السرية؟",
+   "answer_start": 131.2,
+   "answer_lang": "sv",
+   "answer_text": "Skyddad folkbokföring och sekretessmarkering, hur ansöker jag hos Skatteverket?",
+   "end": 138.0
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 139.5,
+   "orig_lang": "sv",
+   "orig_text": "Skyddade personuppgifter ansöks hos Skatteverket med underlag om hot. Fingerade personuppgifter beslutas av polisen vid allvarlig fara.",
+   "answer_start": 160.47,
+   "answer_lang": "ar",
+   "answer_text": "طلب معلومات شخصية محمية إلى مكتب الضرائب مع إرفاق مواد تهديد. في خطر شديد، تقرر الشرطة تلفيق المعلومات الشخصية.",
+   "end": 172.28
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 173.78,
+   "orig_lang": "ar",
+   "orig_text": "يجب أن يبقى عنوان مدرسة الطفل في الموقع الجديد سرا. كيفية إخطارهم؟",
+   "answer_start": 186.68,
+   "answer_lang": "sv",
+   "answer_text": "Barnens skola på nya orten måste hålla adressen hemlig. Hur informeras de?",
+   "end": 194.44
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 195.94,
+   "orig_lang": "sv",
+   "orig_text": "Skolan får sekretessinstruktioner. Hämtning sker bara av godkända personer med legitimation.",
+   "answer_start": 211.81,
+   "answer_lang": "ar",
+   "answer_text": "أعطيت المدرسة تعليمات السرية. يُسمح بالاستقبال والتوصيل فقط من قبل الأشخاص المعتمدين لإحضار بطاقات الهوية.",
+   "end": 222.25
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 223.75,
+   "orig_lang": "ar",
+   "orig_text": "لا يزال هناك عام واحد متبقي على حظر الاتصال. لقد انتهك الرسائل النصية مرتين.",
+   "answer_start": 238.52,
+   "answer_lang": "sv",
+   "answer_text": "Kontaktförbudet gäller ett år till. Han har brutit det två gånger med sms.",
+   "end": 246.45
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 247.95,
+   "orig_lang": "sv",
+   "orig_text": "Brott mot kontaktförbud anmäls till polisen varje gång. Dokumentation stärker skyddet och eventuell förlängning.",
+   "answer_start": 265.78,
+   "answer_lang": "ar",
+   "answer_text": "الإبلاغ عن كل خرق لحظر الاتصال إلى الشرطة. يسجل حماية معززة وإمكانية التمديد.",
+   "end": 274.57
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 276.07,
+   "orig_lang": "ar",
+   "orig_text": "أحتاج الأثاث وأدوات المطبخ. تركت كل شيء في الشقة القديمة.",
+   "answer_start": 287.85,
+   "answer_lang": "sv",
+   "answer_text": "Möbler och husgeråd behöver jag. Jag lämnade allt i gamla lägenheten.",
+   "end": 294.94
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 296.44,
+   "orig_lang": "sv",
+   "orig_text": "Bistånd till hemutrustning prövas. Second hand och välgörenhetsorganisationer kan komplettera.",
+   "answer_start": 312.82,
+   "answer_lang": "ar",
+   "answer_text": "مراجعة مساعدات تأثيث المنزل. يمكن تجديد المنظمات المستعملة والخيرية.",
+   "end": 320.69
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 322.19,
+   "orig_lang": "ar",
+   "orig_text": "يرافق موظفو دعم مركز الدعم في البداية السكن الجديد، أليس كذلك؟",
+   "answer_start": 333.22,
+   "answer_lang": "sv",
+   "answer_text": "Stödperson från stödcentrum följer med första tiden i nya bostaden, eller hur?",
+   "end": 339.89
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 341.39,
+   "orig_lang": "sv",
+   "orig_text": "Ja, eftervård med stödsamtal och praktisk hjälp ingår. Du ska inte stå ensam i uppbyggnaden.",
+   "answer_start": 358.07,
+   "answer_lang": "ar",
+   "answer_text": "نعم، يتم تضمين دردشة دعم المتابعة والمساعدة العملية. لا يجب أن تعيد البناء بمفردك.",
+   "end": 367.53
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 369.03,
+   "orig_lang": "ar",
+   "orig_text": "شكرًا. إن المنزل الخالي من الخوف هو حلم لي ولأطفالي.",
+   "answer_start": 379.92,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Ett eget hem utan rädsla är min dröm för barnen och mig.",
+   "end": 386.19
+  }
+ ],
+ "duration": 388.42
+}

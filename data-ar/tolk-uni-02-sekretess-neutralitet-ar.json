@@ -1,0 +1,223 @@
+{
+ "title": "通用02 保密与中立 (Sekretess och neutralitet)",
+ "lang": "ar",
+ "stem": "tolk-uni-02-sekretess-neutralitet",
+ "domain": "universal",
+ "group": "universal",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Innan vi börjar vill tolken presentera sig. Tolken har tystnadsplikt och får inte berätta för någon vad som sägs här.",
+   "ar": "قبل أن نبدأ، يود المترجم أن يقدم نفسه. يلتزم المترجم بواجب السرية ولا يجوز له أن يكشف لأي شخص آخر ما يقال هنا."
+  },
+  {
+   "speaker": "client",
+   "sv": "Gäller det även om jag berättar något känsligt om min familj eller min hälsa?",
+   "ar": "هل ينطبق هذا أيضًا إذا تحدثت عن أمور حساسة تتعلق بالعائلة أو الصحة؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja. Allt som sägs under samtalet omfattas av sekretess, även sådant som är känsligt eller privat.",
+   "ar": "نعم. كل ما يقال في المحادثة محمي بالسرية، بما في ذلك المحتوى الحساس أو الخاص."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kommer tolken att skriva ner något om mig och spara det efteråt?",
+   "ar": "هل سيقوم المترجم بتسجيل حالتي وحفظها بعد ذلك؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tolken kan göra korta anteckningar som stöd för minnet, men de förstörs efter uppdraget.",
+   "ar": "يمكن للمترجم تدوين ملاحظات موجزة لمساعدة الذاكرة، ولكن سيتم تدميرها بعد المهمة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tar tolken någons parti, eller hjälper tolken mig att förklara vad jag menar?",
+   "ar": "هل سيكون المترجم متحيزًا؟ أم ستساعدني في شرح ما أقصده؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tolken är neutral och opartisk. Tolken översätter allt som sägs, utan att lägga till egna åsikter eller råd.",
+   "ar": "يبقى المترجم محايدًا وغير متحيز. يقوم المترجم بترجمة كل ما يقال، دون إضافة تعليقاته أو اقتراحاته."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer om jag säger något som jag ångrar och inte vill ska översättas?",
+   "ar": "ماذا يحدث إذا قلت شيئًا ندمت عليه ولا أريد ترجمته؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Allt som sägs i rummet ska tolkas. Därför är det bra att tänka efter innan du svarar på svåra frågor.",
+   "ar": "كل ما قيل في الغرفة كان لا بد من ترجمته. لذا، قبل الإجابة على سؤال صعب، من الأفضل أن تفكر فيه."
+  },
+  {
+   "speaker": "client",
+   "sv": "Förstår tolken min dialekt? Jag kommer från norra Kina och talar mandarin.",
+   "ar": "هل يستطيع المترجم فهم لهجتي؟ أنا من شمال الصين وأتحدث لغة الماندرين."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Om något ord är oklart kommer tolken att fråga öppet, så att båda parter hör frågan och svaret.",
+   "ar": "إذا كانت هناك كلمة غير واضحة، فسيقوم المترجم بفتح السؤال حتى يتمكن الطرفان من سماع السؤال والجواب."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det känns tryggt. Då kan jag berätta öppet om min situation.",
+   "ar": "وهذا يجعلني أشعر بالراحة. ثم أستطيع أن أكون صادقا بشأن وضعي."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Innan vi börjar vill tolken presentera sig. Tolken har tystnadsplikt och får inte berätta för någon vad som sägs här.",
+   "answer_start": 17.04,
+   "answer_lang": "ar",
+   "answer_text": "قبل أن نبدأ، يود المترجم أن يقدم نفسه. يلتزم المترجم بواجب السرية ولا يجوز له أن يكشف لأي شخص آخر ما يقال هنا.",
+   "end": 28.84
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 30.34,
+   "orig_lang": "ar",
+   "orig_text": "هل ينطبق هذا أيضًا إذا تحدثت عن أمور حساسة تتعلق بالعائلة أو الصحة؟",
+   "answer_start": 41.37,
+   "answer_lang": "sv",
+   "answer_text": "Gäller det även om jag berättar något känsligt om min familj eller min hälsa?",
+   "end": 46.84
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 48.34,
+   "orig_lang": "sv",
+   "orig_text": "Ja. Allt som sägs under samtalet omfattas av sekretess, även sådant som är känsligt eller privat.",
+   "answer_start": 64.93,
+   "answer_lang": "ar",
+   "answer_text": "نعم. كل ما يقال في المحادثة محمي بالسرية، بما في ذلك المحتوى الحساس أو الخاص.",
+   "end": 73.36
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 74.86,
+   "orig_lang": "ar",
+   "orig_text": "هل سيقوم المترجم بتسجيل حالتي وحفظها بعد ذلك؟",
+   "answer_start": 83.13,
+   "answer_lang": "sv",
+   "answer_text": "Kommer tolken att skriva ner något om mig och spara det efteråt?",
+   "end": 88.03
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 89.53,
+   "orig_lang": "sv",
+   "orig_text": "Tolken kan göra korta anteckningar som stöd för minnet, men de förstörs efter uppdraget.",
+   "answer_start": 102.13,
+   "answer_lang": "ar",
+   "answer_text": "يمكن للمترجم تدوين ملاحظات موجزة لمساعدة الذاكرة، ولكن سيتم تدميرها بعد المهمة.",
+   "end": 110.92
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 112.42,
+   "orig_lang": "ar",
+   "orig_text": "هل سيكون المترجم متحيزًا؟ أم ستساعدني في شرح ما أقصده؟",
+   "answer_start": 123.35,
+   "answer_lang": "sv",
+   "answer_text": "Tar tolken någons parti, eller hjälper tolken mig att förklara vad jag menar?",
+   "end": 129.17
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 130.67,
+   "orig_lang": "sv",
+   "orig_text": "Tolken är neutral och opartisk. Tolken översätter allt som sägs, utan att lägga till egna åsikter eller råd.",
+   "answer_start": 149.27,
+   "answer_lang": "ar",
+   "answer_text": "يبقى المترجم محايدًا وغير متحيز. يقوم المترجم بترجمة كل ما يقال، دون إضافة تعليقاته أو اقتراحاته.",
+   "end": 160.55
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 162.05,
+   "orig_lang": "ar",
+   "orig_text": "ماذا يحدث إذا قلت شيئًا ندمت عليه ولا أريد ترجمته؟",
+   "answer_start": 170.5,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag säger något som jag ångrar och inte vill ska översättas?",
+   "end": 175.82
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 177.32,
+   "orig_lang": "sv",
+   "orig_text": "Allt som sägs i rummet ska tolkas. Därför är det bra att tänka efter innan du svarar på svåra frågor.",
+   "answer_start": 193.15,
+   "answer_lang": "ar",
+   "answer_text": "كل ما قيل في الغرفة كان لا بد من ترجمته. لذا، قبل الإجابة على سؤال صعب، من الأفضل أن تفكر فيه.",
+   "end": 203.47
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 204.97,
+   "orig_lang": "ar",
+   "orig_text": "هل يستطيع المترجم فهم لهجتي؟ أنا من شمال الصين وأتحدث لغة الماندرين.",
+   "answer_start": 217.64,
+   "answer_lang": "sv",
+   "answer_text": "Förstår tolken min dialekt? Jag kommer från norra Kina och talar mandarin.",
+   "end": 225.09
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 226.59,
+   "orig_lang": "sv",
+   "orig_text": "Om något ord är oklart kommer tolken att fråga öppet, så att båda parter hör frågan och svaret.",
+   "answer_start": 240.35,
+   "answer_lang": "ar",
+   "answer_text": "إذا كانت هناك كلمة غير واضحة، فسيقوم المترجم بفتح السؤال حتى يتمكن الطرفان من سماع السؤال والجواب.",
+   "end": 250.05
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 251.55,
+   "orig_lang": "ar",
+   "orig_text": "وهذا يجعلني أشعر بالراحة. ثم أستطيع أن أكون صادقا بشأن وضعي.",
+   "answer_start": 263.47,
+   "answer_lang": "sv",
+   "answer_text": "Det känns tryggt. Då kan jag berätta öppet om min situation.",
+   "end": 269.86
+  }
+ ],
+ "duration": 271.88
+}

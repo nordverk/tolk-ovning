@@ -1,0 +1,291 @@
+{
+ "title": "日间活动安排 (Daglig verksamhet)",
+ "lang": "ar",
+ "stem": "tolk-soc-lss-03-daglig-verksamhet",
+ "domain": "social",
+ "group": "social-extra",
+ "priority": null,
+ "voices": {
+  "doctor": "ar-SA-ZariyahNeural",
+  "soc": "ar-SA-ZariyahNeural",
+  "patient": "ar-SY-LaithNeural",
+  "client": "ar-SY-LaithNeural"
+ },
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Du har beviljats daglig verksamhet enligt LSS. I dag besöker vi verksamheten med café och snickeri.",
+   "ar": "لقد تمت الموافقة على مشاركتك في أنشطة يوم LSS. اليوم نزور مساحة للفعاليات بها مقهى وورشة نجارة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har intellektuell funktionsnedsättning och vill arbeta, men inte för många timmar. Jag blir trött.",
+   "ar": "لدي إعاقة ذهنية وأرغب في العمل، ولكن ليس لساعات طويلة. سوف أكون متعبا."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Daglig verksamhet anpassas efter förmåga. Du kan börja tre dagar i veckan, nio till fjorton.",
+   "ar": "يتم تعديل الأنشطة اليومية على أساس القدرة. يمكنك البدء بثلاثة أيام في الأسبوع، من الساعة تسعة إلى الساعة أربعة عشر."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag tycker om att baka och träffa människor. Kan jag arbeta i caféet?",
+   "ar": "أحب الخبز والاجتماع بالناس. هل يمكنني العمل في مقهى؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, vi gör en genomförandeplan med mål: baka, kassa med stöd och städning. Handledaren heter Sara.",
+   "ar": "نعم، نقوم بوضع خطة تنفيذ تتضمن أهدافًا تشمل الخبز والفحص والتنظيف مع الدعم. اسم المدربة سارة."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag lön? Min kompis får habiliteringsersättning, vad är det?",
+   "ar": "هل أحصل على أموال؟ صديقي لديه فوائد إعادة التأهيل، ما هذا؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Daglig verksamhet är inte anställning, men kommunen betalar habiliteringsersättning per dag du deltar.",
+   "ar": "البرامج النهارية ليست توظيفًا، لكن المدينة تدفع بدل إعادة تأهيل للأيام التي تحضرها."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur tar jag mig hit? Bussen är svår för mig, jag går vilse.",
+   "ar": "كيف وصلت إلى هنا؟ الحافلات صعبة بالنسبة لي، وأضيع."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan ansöka om färdtjänst eller träna bussresan med ledsagare tills du klarar den själv.",
+   "ar": "يمكنك طلب وسيلة نقل خاصة، أو التدرب على طريق الحافلة مع مرافق حتى تتمكن من القيام بذلك بنفسك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Mamma är orolig för mobbning. Finns det personal hela tiden?",
+   "ar": "أمي تقلق بشأن التنمر. هل الموظفون متواجدون دائمًا؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Personal finns på plats och vi har nolltolerans mot kränkningar. Du får en stödperson att prata med.",
+   "ar": "الموظفون موجودون ولا نتسامح مطلقًا مع الإهانات. سيكون لديك شخص داعم للتحدث معه."
+  },
+  {
+   "speaker": "client",
+   "sv": "Kan jag prova två veckor innan jag bestämmer mig?",
+   "ar": "هل يمكنني تجربته لمدة أسبوعين قبل اتخاذ القرار؟"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, provperiod ingår. Efteråt utvärderar vi tillsammans med din gode man om du vill.",
+   "ar": "نعم، بما في ذلك الفترة التجريبية. وسنقوم بعد ذلك بمراجعة هذا الأمر مع ولي أمرك، إذا كنت ترغب في ذلك."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill också lära mig läsa menyer och räkna pengar bättre.",
+   "ar": "أريد أيضًا أن أتعلم قراءة القوائم وحساب الأموال بشكل أفضل."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det skriver vi som utvecklingsmål. Målet kan på sikt vara praktik på en vanlig arbetsplats med stöd.",
+   "ar": "نكتب هذا كهدف التنمية. يمكن أن يكون الهدف طويل المدى هو التدريب المدعوم في مكان عمل عادي."
+  },
+  {
+   "speaker": "client",
+   "sv": "Bra. Jag börjar på måndag och tar med förkläde hemifrån.",
+   "ar": "نعم. لقد بدأت يوم الاثنين بإحضار مئزر من المنزل."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har beviljats daglig verksamhet enligt LSS. I dag besöker vi verksamheten med café och snickeri.",
+   "answer_start": 16.94,
+   "answer_lang": "ar",
+   "answer_text": "لقد تمت الموافقة على مشاركتك في أنشطة يوم LSS. اليوم نزور مساحة للفعاليات بها مقهى وورشة نجارة.",
+   "end": 27.69
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 29.19,
+   "orig_lang": "ar",
+   "orig_text": "لدي إعاقة ذهنية وأرغب في العمل، ولكن ليس لساعات طويلة. سوف أكون متعبا.",
+   "answer_start": 43.35,
+   "answer_lang": "sv",
+   "answer_text": "Jag har intellektuell funktionsnedsättning och vill arbeta, men inte för många timmar. Jag blir trött.",
+   "end": 52.01
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 53.51,
+   "orig_lang": "sv",
+   "orig_text": "Daglig verksamhet anpassas efter förmåga. Du kan börja tre dagar i veckan, nio till fjorton.",
+   "answer_start": 70.12,
+   "answer_lang": "ar",
+   "answer_text": "يتم تعديل الأنشطة اليومية على أساس القدرة. يمكنك البدء بثلاثة أيام في الأسبوع، من الساعة تسعة إلى الساعة أربعة عشر.",
+   "end": 81.5
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 83.0,
+   "orig_lang": "ar",
+   "orig_text": "أحب الخبز والاجتماع بالناس. هل يمكنني العمل في مقهى؟",
+   "answer_start": 93.79,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker om att baka och träffa människor. Kan jag arbeta i caféet?",
+   "end": 100.83
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 102.33,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vi gör en genomförandeplan med mål: baka, kassa med stöd och städning. Handledaren heter Sara.",
+   "answer_start": 120.51,
+   "answer_lang": "ar",
+   "answer_text": "نعم، نقوم بوضع خطة تنفيذ تتضمن أهدافًا تشمل الخبز والفحص والتنظيف مع الدعم. اسم المدربة سارة.",
+   "end": 131.1
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 132.6,
+   "orig_lang": "ar",
+   "orig_text": "هل أحصل على أموال؟ صديقي لديه فوائد إعادة التأهيل، ما هذا؟",
+   "answer_start": 144.47,
+   "answer_lang": "sv",
+   "answer_text": "Får jag lön? Min kompis får habiliteringsersättning, vad är det?",
+   "end": 151.22
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 152.72,
+   "orig_lang": "sv",
+   "orig_text": "Daglig verksamhet är inte anställning, men kommunen betalar habiliteringsersättning per dag du deltar.",
+   "answer_start": 167.19,
+   "answer_lang": "ar",
+   "answer_text": "البرامج النهارية ليست توظيفًا، لكن المدينة تدفع بدل إعادة تأهيل للأيام التي تحضرها.",
+   "end": 175.88
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 177.38,
+   "orig_lang": "ar",
+   "orig_text": "كيف وصلت إلى هنا؟ الحافلات صعبة بالنسبة لي، وأضيع.",
+   "answer_start": 188.36,
+   "answer_lang": "sv",
+   "answer_text": "Hur tar jag mig hit? Bussen är svår för mig, jag går vilse.",
+   "end": 195.32
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 196.82,
+   "orig_lang": "sv",
+   "orig_text": "Du kan ansöka om färdtjänst eller träna bussresan med ledsagare tills du klarar den själv.",
+   "answer_start": 209.2,
+   "answer_lang": "ar",
+   "answer_text": "يمكنك طلب وسيلة نقل خاصة، أو التدرب على طريق الحافلة مع مرافق حتى تتمكن من القيام بذلك بنفسك.",
+   "end": 218.72
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 220.22,
+   "orig_lang": "ar",
+   "orig_text": "أمي تقلق بشأن التنمر. هل الموظفون متواجدون دائمًا؟",
+   "answer_start": 231.15,
+   "answer_lang": "sv",
+   "answer_text": "Mamma är orolig för mobbning. Finns det personal hela tiden?",
+   "end": 237.98
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 239.48,
+   "orig_lang": "sv",
+   "orig_text": "Personal finns på plats och vi har nolltolerans mot kränkningar. Du får en stödperson att prata med.",
+   "answer_start": 255.64,
+   "answer_lang": "ar",
+   "answer_text": "الموظفون موجودون ولا نتسامح مطلقًا مع الإهانات. سيكون لديك شخص داعم للتحدث معه.",
+   "end": 265.0
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 266.5,
+   "orig_lang": "ar",
+   "orig_text": "هل يمكنني تجربته لمدة أسبوعين قبل اتخاذ القرار؟",
+   "answer_start": 275.0,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag prova två veckor innan jag bestämmer mig?",
+   "end": 279.04
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 280.54,
+   "orig_lang": "sv",
+   "orig_text": "Ja, provperiod ingår. Efteråt utvärderar vi tillsammans med din gode man om du vill.",
+   "answer_start": 296.55,
+   "answer_lang": "ar",
+   "answer_text": "نعم، بما في ذلك الفترة التجريبية. وسنقوم بعد ذلك بمراجعة هذا الأمر مع ولي أمرك، إذا كنت ترغب في ذلك.",
+   "end": 307.66
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 309.16,
+   "orig_lang": "ar",
+   "orig_text": "أريد أيضًا أن أتعلم قراءة القوائم وحساب الأموال بشكل أفضل.",
+   "answer_start": 318.97,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill också lära mig läsa menyer och räkna pengar bättre.",
+   "end": 323.53
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->ar",
+   "start": 325.03,
+   "orig_lang": "sv",
+   "orig_text": "Det skriver vi som utvecklingsmål. Målet kan på sikt vara praktik på en vanlig arbetsplats med stöd.",
+   "answer_start": 341.1,
+   "answer_lang": "ar",
+   "answer_text": "نكتب هذا كهدف التنمية. يمكن أن يكون الهدف طويل المدى هو التدريب المدعوم في مكان عمل عادي.",
+   "end": 350.41
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "ar->sv",
+   "start": 351.91,
+   "orig_lang": "ar",
+   "orig_text": "نعم. لقد بدأت يوم الاثنين بإحضار مئزر من المنزل.",
+   "answer_start": 362.52,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Jag börjar på måndag och tar med förkläde hemifrån.",
+   "end": 368.21
+  }
+ ],
+ "duration": 370.44
+}
