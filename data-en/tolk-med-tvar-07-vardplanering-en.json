@@ -1,0 +1,316 @@
+{
+ "title": "跨科：家属会议与 vårdplanering / SIP (Vårdplanering och SIP)",
+ "lang": "en",
+ "priority": 110,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Välkomna till vårdplaneringen inför utskrivningen. Här sitter läkare, sjuksköterska, fysioterapeut, biståndshandläggare från kommunen och din dotter.",
+   "en": "Welcome to care planning before discharge. Here are the doctor, nurse, physiotherapist, municipal care assessor and your daughter."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vill hem till min lägenhet, men benen är svaga efter höftoperationen och jag bor på andra våningen.",
+   "en": "I want to go home to my flat, but my legs are weak after hip surgery and I live on the second floor."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Fysioterapeuten bedömer att du klarar tio meter med rollator men inte trappor säkert ännu. Därför föreslår vi korttidsboende i två veckor med daglig träning.",
+   "en": "The physiotherapist assesses that you manage ten metres with a rollator but not stairs safely yet. Therefore we suggest short-term accommodation for two weeks with daily training."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min dotter arbetar och kan bara hjälpa på helgerna. Vem hjälper mig med dusch och mat hemma sedan?",
+   "en": "My daughter works and can only help at weekends. Who helps me with shower and food at home afterwards?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Biståndshandläggaren beviljar hemtjänst tre gånger om dagen: morgonhjälp med hygien, lunch och kvällsbesök, plus trygghetslarm och matdistribution.",
+   "en": "The care assessor grants home care three times a day: morning help with hygiene, lunch and evening visit, plus a safety alarm and meal delivery."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Medicinerna är många. Jag blandar ihop morgon- och kvällstabletterna.",
+   "en": "The medicines are many. I mix up morning and evening tablets."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Regionen ordnar dosdispensering, ApoDos, och hemsjukvården ger injektionen mot blodpropp i tio dagar till.",
+   "en": "The region arranges dose dispensing, ApoDos, and home healthcare gives the injection against blood clots for ten more days."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vem håller ihop allt så att inget faller mellan stolarna mellan sjukhuset och kommunen?",
+   "en": "Who holds everything together so nothing falls between the hospital and the municipality?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi upprättar en samordnad individuell plan, SIP, med fast vårdkontakt på vårdcentralen. Planen beskriver vem som gör vad och när uppföljningen sker.",
+   "en": "We establish a coordinated individual plan, SIP, with a fixed care contact at the health centre. The plan describes who does what and when follow-up happens."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Dottern vill veta om hon får information om min vård. Jag säger ja till det.",
+   "en": "My daughter wants to know if she gets information about my care. I say yes to that."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ditt samtycke dokumenteras i journalen. Hon blir kontaktperson och kallas till uppföljningsmötet om två veckor.",
+   "en": "Your consent is documented in the record. She becomes contact person and is invited to the follow-up meeting in two weeks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag behöver en duschstol och förhöjd toalettsits. Vem ordnar hjälpmedel?",
+   "en": "I need a shower chair and raised toilet seat. Who arranges aids?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Arbetsterapeuten beställer hjälpmedlen och de levereras hem innan du flyttar från korttidsboendet. Bostadsanpassning för handtag i badrummet ansöks hos kommunen.",
+   "en": "The occupational therapist orders the aids and they are delivered home before you move from short-term accommodation. Home adaptation for handles in the bathroom is applied for from the municipality."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer om jag blir sämre hemma på natten?",
+   "en": "What happens if I become worse at home at night?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tryck på trygghetslarmet så kommer hemtjänstens nattpatrull. Vid akut sjukdom ringer du 112, och fast vårdkontakt informeras nästa vardag.",
+   "en": "Press the safety alarm and home care's night patrol comes. With acute illness call one one two, and the fixed care contact is informed the next weekday."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag accepterar korttidsboendet om målet är att komma hem efter två veckor.",
+   "en": "I accept short-term accommodation if the goal is to come home after two weeks."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Målet skrivs in i SIP-planen: hemgång med hemtjänst och träning. Vi utvärderar tillsammans den fjortonde dagen och justerar insatserna efter ditt behov.",
+   "en": "The goal is written into the SIP plan: going home with home care and training. We evaluate together on the fourteenth day and adjust services to your needs."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack alla. Det känns tryggt att dottern och jag vet vem vi ska ringa.",
+   "en": "Thank you everyone. It feels reassuring that my daughter and I know who to call."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkomna till vårdplaneringen inför utskrivningen. Här sitter läkare, sjuksköterska, fysioterapeut, biståndshandläggare från kommunen och din dotter.",
+   "answer_start": 22.51,
+   "answer_lang": "en",
+   "answer_text": "Welcome to care planning before discharge. Here are the doctor, nurse, physiotherapist, municipal care assessor and your daughter.",
+   "end": 31.99
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 33.49,
+   "orig_lang": "en",
+   "orig_text": "I want to go home to my flat, but my legs are weak after hip surgery and I live on the second floor.",
+   "answer_start": 45.87,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill hem till min lägenhet, men benen är svaga efter höftoperationen och jag bor på andra våningen.",
+   "end": 53.09
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 54.59,
+   "orig_lang": "sv",
+   "orig_text": "Fysioterapeuten bedömer att du klarar tio meter med rollator men inte trappor säkert ännu. Därför föreslår vi korttidsboende i två veckor med daglig träning.",
+   "answer_start": 77.19,
+   "answer_lang": "en",
+   "answer_text": "The physiotherapist assesses that you manage ten metres with a rollator but not stairs safely yet. Therefore we suggest short-term accommodation for two weeks with daily training.",
+   "end": 89.19
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 90.69,
+   "orig_lang": "en",
+   "orig_text": "My daughter works and can only help at weekends. Who helps me with shower and food at home afterwards?",
+   "answer_start": 104.76,
+   "answer_lang": "sv",
+   "answer_text": "Min dotter arbetar och kan bara hjälpa på helgerna. Vem hjälper mig med dusch och mat hemma sedan?",
+   "end": 113.16
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 114.66,
+   "orig_lang": "sv",
+   "orig_text": "Biståndshandläggaren beviljar hemtjänst tre gånger om dagen: morgonhjälp med hygien, lunch och kvällsbesök, plus trygghetslarm och matdistribution.",
+   "answer_start": 133.91,
+   "answer_lang": "en",
+   "answer_text": "The care assessor grants home care three times a day: morning help with hygiene, lunch and evening visit, plus a safety alarm and meal delivery.",
+   "end": 143.59
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 145.09,
+   "orig_lang": "en",
+   "orig_text": "The medicines are many. I mix up morning and evening tablets.",
+   "answer_start": 155.32,
+   "answer_lang": "sv",
+   "answer_text": "Medicinerna är många. Jag blandar ihop morgon- och kvällstabletterna.",
+   "end": 162.52
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 164.02,
+   "orig_lang": "sv",
+   "orig_text": "Regionen ordnar dosdispensering, ApoDos, och hemsjukvården ger injektionen mot blodpropp i tio dagar till.",
+   "answer_start": 180.14,
+   "answer_lang": "en",
+   "answer_text": "The region arranges dose dispensing, ApoDos, and home healthcare gives the injection against blood clots for ten more days.",
+   "end": 188.66
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 190.16,
+   "orig_lang": "en",
+   "orig_text": "Who holds everything together so nothing falls between the hospital and the municipality?",
+   "answer_start": 201.0,
+   "answer_lang": "sv",
+   "answer_text": "Vem håller ihop allt så att inget faller mellan stolarna mellan sjukhuset och kommunen?",
+   "end": 207.08
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 208.58,
+   "orig_lang": "sv",
+   "orig_text": "Vi upprättar en samordnad individuell plan, SIP, med fast vårdkontakt på vårdcentralen. Planen beskriver vem som gör vad och när uppföljningen sker.",
+   "answer_start": 231.14,
+   "answer_lang": "en",
+   "answer_text": "We establish a coordinated individual plan, SIP, with a fixed care contact at the health centre. The plan describes who does what and when follow-up happens.",
+   "end": 242.37
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 243.87,
+   "orig_lang": "en",
+   "orig_text": "My daughter wants to know if she gets information about my care. I say yes to that.",
+   "answer_start": 256.4,
+   "answer_lang": "sv",
+   "answer_text": "Dottern vill veta om hon får information om min vård. Jag säger ja till det.",
+   "end": 263.38
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 264.88,
+   "orig_lang": "sv",
+   "orig_text": "Ditt samtycke dokumenteras i journalen. Hon blir kontaktperson och kallas till uppföljningsmötet om två veckor.",
+   "answer_start": 282.27,
+   "answer_lang": "en",
+   "answer_text": "Your consent is documented in the record. She becomes contact person and is invited to the follow-up meeting in two weeks.",
+   "end": 290.79
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 292.29,
+   "orig_lang": "en",
+   "orig_text": "I need a shower chair and raised toilet seat. Who arranges aids?",
+   "answer_start": 303.46,
+   "answer_lang": "sv",
+   "answer_text": "Jag behöver en duschstol och förhöjd toalettsits. Vem ordnar hjälpmedel?",
+   "end": 310.93
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 312.43,
+   "orig_lang": "sv",
+   "orig_text": "Arbetsterapeuten beställer hjälpmedlen och de levereras hem innan du flyttar från korttidsboendet. Bostadsanpassning för handtag i badrummet ansöks hos kommunen.",
+   "answer_start": 335.56,
+   "answer_lang": "en",
+   "answer_text": "The occupational therapist orders the aids and they are delivered home before you move from short-term accommodation. Home adaptation for handles in the bathroom is applied for from the municipality.",
+   "end": 347.94
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 349.44,
+   "orig_lang": "en",
+   "orig_text": "What happens if I become worse at home at night?",
+   "answer_start": 356.49,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag blir sämre hemma på natten?",
+   "end": 360.34
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 361.84,
+   "orig_lang": "sv",
+   "orig_text": "Tryck på trygghetslarmet så kommer hemtjänstens nattpatrull. Vid akut sjukdom ringer du 112, och fast vårdkontakt informeras nästa vardag.",
+   "answer_start": 383.23,
+   "answer_lang": "en",
+   "answer_text": "Press the safety alarm and home care's night patrol comes. With acute illness call one one two, and the fixed care contact is informed the next weekday.",
+   "end": 393.74
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 395.24,
+   "orig_lang": "en",
+   "orig_text": "I accept short-term accommodation if the goal is to come home after two weeks.",
+   "answer_start": 405.28,
+   "answer_lang": "sv",
+   "answer_text": "Jag accepterar korttidsboendet om målet är att komma hem efter två veckor.",
+   "end": 411.44
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 412.94,
+   "orig_lang": "sv",
+   "orig_text": "Målet skrivs in i SIP-planen: hemgång med hemtjänst och träning. Vi utvärderar tillsammans den fjortonde dagen och justerar insatserna efter ditt behov.",
+   "answer_start": 435.46,
+   "answer_lang": "en",
+   "answer_text": "The goal is written into the SIP plan: going home with home care and training. We evaluate together on the fourteenth day and adjust services to your needs.",
+   "end": 446.21
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 447.71,
+   "orig_lang": "en",
+   "orig_text": "Thank you everyone. It feels reassuring that my daughter and I know who to call.",
+   "answer_start": 459.25,
+   "answer_lang": "sv",
+   "answer_text": "Tack alla. Det känns tryggt att dottern och jag vet vem vi ska ringa.",
+   "end": 465.61
+  }
+ ],
+ "duration": 467.94
+}

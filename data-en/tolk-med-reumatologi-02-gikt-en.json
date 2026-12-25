@@ -1,0 +1,316 @@
+{
+ "title": "风湿科：痛风 (Reumatologi – gikt)",
+ "lang": "en",
+ "priority": 65,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du vaknade med kraftig smärta i stortåns grundled. Har du haft liknande anfall tidigare?",
+   "en": "You woke up with severe pain in the base joint of your big toe. Have you had similar attacks before?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, tre gånger på två år. Leden blir röd, varm och så öm att lakanet gör ont. Jag är 58 år och dricker öl på helgerna.",
+   "en": "Yes, three times in two years. The joint becomes red, warm and so tender that the sheet hurts. I am fifty-eight years old and drink beer at weekends."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Detta är klassisk podagra vid gikt. Urat är 540 mikromol per liter; målet vid behandling är under 360. Njurvärdet eGFR är 62.",
+   "en": "This is classic podagra in gout. Urate is five hundred forty micromoles per litre; the treatment target is below three hundred sixty. Kidney value eGFR is sixty-two."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad utlöser anfallen? Är det bara maten?",
+   "en": "What triggers the attacks? Is it only food?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Uratkristaller bildas vid hög uratnivå. Alkohol, särskilt öl, rött kött, skaldjur, övervikt och tiaziddiuretika ökar risken. Din blodtrycksmedicin kan bidra.",
+   "en": "Urate crystals form at high urate levels. Alcohol, especially beer, red meat, shellfish, overweight and thiazide diuretics increase the risk. Your blood pressure medicine may contribute."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad tar jag mot den akuta smärtan nu?",
+   "en": "What do I take for the acute pain now?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Naproxen 500 milligram två gånger dagligen i fem dagar med magskydd, om magen och njurarna tillåter. Alternativ är kolkicin eller kortison.",
+   "en": "Naproxen, five hundred milligrams twice daily for five days with stomach protection, if your stomach and kidneys allow. Alternatives are colchicine or cortisone."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag börja med allopurinol direkt?",
+   "en": "Should I start allopurinol straight away?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi kan börja under anfallet med antiinflammatoriskt skydd. Allopurinol 100 milligram dagligen, ökas var fjärde vecka tills urat är under 360.",
+   "en": "We can start during the attack with anti-inflammatory protection. Allopurinol, one hundred milligrams daily, increased every four weeks until urate is below three hundred sixty."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan anfallen bli värre i början av allopurinol?",
+   "en": "Can attacks become worse at the start of allopurinol?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, därför ger vi kolkicin 0,5 milligram dagligen i tre till sex månader som profylax. Sluta aldrig abrupt med allopurinol vid ett anfall.",
+   "en": "Yes, therefore we give colchicine, zero point five milligrams daily for three to six months as prophylaxis. Never stop allopurinol abruptly during an attack."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det finns knölar på armbågen också. Är det tofi?",
+   "en": "There are lumps on my elbow too. Are those tophi?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Troligen. Tofi visar långvarig uratbelastning och kan skada leder och njurar. Vi kontrollerar blodtryck, blodsocker och lipider eftersom metabol risk är vanlig.",
+   "en": "Probably. Tophi show long-term urate burden and can damage joints and kidneys. We check blood pressure, blood sugar and lipids because metabolic risk is common."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Måste jag sluta helt med öl och kött?",
+   "en": "Do I have to stop beer and meat completely?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Minska kraftigt, gå ned i vikt långsamt och drick vatten. Crashdieter och fasta kan utlösa anfall. Kost ensam sänker sällan urat tillräckligt.",
+   "en": "Reduce drastically, lose weight slowly and drink water. Crash diets and fasting can trigger attacks. Diet alone rarely lowers urate enough."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur ofta följer ni upp uratvärdet?",
+   "en": "How often do you follow up the urate value?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Var fjärde vecka under upptitrering, sedan var sjätte månad. Målet är inga anfall och att tofi krymper.",
+   "en": "Every four weeks during dose increase, then every six months. The goal is no attacks and tophi shrinking."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Bra, jag vill slippa de här nätterna med smärta.",
+   "en": "Good, I want to avoid these nights of pain."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du vaknade med kraftig smärta i stortåns grundled. Har du haft liknande anfall tidigare?",
+   "answer_start": 14.98,
+   "answer_lang": "en",
+   "answer_text": "You woke up with severe pain in the base joint of your big toe. Have you had similar attacks before?",
+   "end": 22.08
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 23.58,
+   "orig_lang": "en",
+   "orig_text": "Yes, three times in two years. The joint becomes red, warm and so tender that the sheet hurts. I am fifty-eight years old and drink beer at weekends.",
+   "answer_start": 45.75,
+   "answer_lang": "sv",
+   "answer_text": "Ja, tre gånger på två år. Leden blir röd, varm och så öm att lakanet gör ont. Jag är 58 år och dricker öl på helgerna.",
+   "end": 58.88
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 60.38,
+   "orig_lang": "sv",
+   "orig_text": "Detta är klassisk podagra vid gikt. Urat är 540 mikromol per liter; målet vid behandling är under 360. Njurvärdet eGFR är 62.",
+   "answer_start": 87.82,
+   "answer_lang": "en",
+   "answer_text": "This is classic podagra in gout. Urate is five hundred forty micromoles per litre; the treatment target is below three hundred sixty. Kidney value eGFR is sixty-two.",
+   "end": 101.14
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 102.64,
+   "orig_lang": "en",
+   "orig_text": "What triggers the attacks? Is it only food?",
+   "answer_start": 111.19,
+   "answer_lang": "sv",
+   "answer_text": "Vad utlöser anfallen? Är det bara maten?",
+   "end": 116.81
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 118.31,
+   "orig_lang": "sv",
+   "orig_text": "Uratkristaller bildas vid hög uratnivå. Alkohol, särskilt öl, rött kött, skaldjur, övervikt och tiaziddiuretika ökar risken. Din blodtrycksmedicin kan bidra.",
+   "answer_start": 147.62,
+   "answer_lang": "en",
+   "answer_text": "Urate crystals form at high urate levels. Alcohol, especially beer, red meat, shellfish, overweight and thiazide diuretics increase the risk. Your blood pressure medicine may contribute.",
+   "end": 162.4
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 163.9,
+   "orig_lang": "en",
+   "orig_text": "What do I take for the acute pain now?",
+   "answer_start": 170.33,
+   "answer_lang": "sv",
+   "answer_text": "Vad tar jag mot den akuta smärtan nu?",
+   "end": 174.03
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 175.53,
+   "orig_lang": "sv",
+   "orig_text": "Naproxen 500 milligram två gånger dagligen i fem dagar med magskydd, om magen och njurarna tillåter. Alternativ är kolkicin eller kortison.",
+   "answer_start": 197.44,
+   "answer_lang": "en",
+   "answer_text": "Naproxen, five hundred milligrams twice daily for five days with stomach protection, if your stomach and kidneys allow. Alternatives are colchicine or cortisone.",
+   "end": 208.89
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 210.39,
+   "orig_lang": "en",
+   "orig_text": "Should I start allopurinol straight away?",
+   "answer_start": 217.07,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag börja med allopurinol direkt?",
+   "end": 220.82
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 222.32,
+   "orig_lang": "sv",
+   "orig_text": "Vi kan börja under anfallet med antiinflammatoriskt skydd. Allopurinol 100 milligram dagligen, ökas var fjärde vecka tills urat är under 360.",
+   "answer_start": 245.54,
+   "answer_lang": "en",
+   "answer_text": "We can start during the attack with anti-inflammatory protection. Allopurinol, one hundred milligrams daily, increased every four weeks until urate is below three hundred sixty.",
+   "end": 257.83
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 259.33,
+   "orig_lang": "en",
+   "orig_text": "Can attacks become worse at the start of allopurinol?",
+   "answer_start": 266.61,
+   "answer_lang": "sv",
+   "answer_text": "Kan anfallen bli värre i början av allopurinol?",
+   "end": 271.42
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 272.92,
+   "orig_lang": "sv",
+   "orig_text": "Ja, därför ger vi kolkicin 0,5 milligram dagligen i tre till sex månader som profylax. Sluta aldrig abrupt med allopurinol vid ett anfall.",
+   "answer_start": 295.87,
+   "answer_lang": "en",
+   "answer_text": "Yes, therefore we give colchicine, zero point five milligrams daily for three to six months as prophylaxis. Never stop allopurinol abruptly during an attack.",
+   "end": 307.68
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 309.18,
+   "orig_lang": "en",
+   "orig_text": "There are lumps on my elbow too. Are those tophi?",
+   "answer_start": 318.34,
+   "answer_lang": "sv",
+   "answer_text": "Det finns knölar på armbågen också. Är det tofi?",
+   "end": 323.96
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 325.46,
+   "orig_lang": "sv",
+   "orig_text": "Troligen. Tofi visar långvarig uratbelastning och kan skada leder och njurar. Vi kontrollerar blodtryck, blodsocker och lipider eftersom metabol risk är vanlig.",
+   "answer_start": 352.01,
+   "answer_lang": "en",
+   "answer_text": "Probably. Tophi show long-term urate burden and can damage joints and kidneys. We check blood pressure, blood sugar and lipids because metabolic risk is common.",
+   "end": 364.27
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 365.77,
+   "orig_lang": "en",
+   "orig_text": "Do I have to stop beer and meat completely?",
+   "answer_start": 372.25,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag sluta helt med öl och kött?",
+   "end": 376.38
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 377.88,
+   "orig_lang": "sv",
+   "orig_text": "Minska kraftigt, gå ned i vikt långsamt och drick vatten. Crashdieter och fasta kan utlösa anfall. Kost ensam sänker sällan urat tillräckligt.",
+   "answer_start": 402.51,
+   "answer_lang": "en",
+   "answer_text": "Reduce drastically, lose weight slowly and drink water. Crash diets and fasting can trigger attacks. Diet alone rarely lowers urate enough.",
+   "end": 413.79
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 415.29,
+   "orig_lang": "en",
+   "orig_text": "How often do you follow up the urate value?",
+   "answer_start": 422.01,
+   "answer_lang": "sv",
+   "answer_text": "Hur ofta följer ni upp uratvärdet?",
+   "end": 426.02
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 427.52,
+   "orig_lang": "sv",
+   "orig_text": "Var fjärde vecka under upptitrering, sedan var sjätte månad. Målet är inga anfall och att tofi krymper.",
+   "answer_start": 444.66,
+   "answer_lang": "en",
+   "answer_text": "Every four weeks during dose increase, then every six months. The goal is no attacks and tophi shrinking.",
+   "end": 453.02
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 454.52,
+   "orig_lang": "en",
+   "orig_text": "Good, I want to avoid these nights of pain.",
+   "answer_start": 461.48,
+   "answer_lang": "sv",
+   "answer_text": "Bra, jag vill slippa de här nätterna med smärta.",
+   "end": 465.68
+  }
+ ],
+ "duration": 467.99
+}

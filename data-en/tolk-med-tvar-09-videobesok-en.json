@@ -1,0 +1,316 @@
+{
+ "title": "跨科：远程视频看诊 (Videobesök)",
+ "lang": "en",
+ "priority": 112,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej och välkommen till videobesöket. Hör du mig bra och ser du mig i bild? Du loggade in med BankID, ser jag.",
+   "en": "Hello and welcome to the video visit. Can you hear me well and see me in the picture? You logged in with BankID, I see."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, ljudet fungerar men bilden fryser ibland. Min son hjälpte mig med tekniken.",
+   "en": "Yes, the sound works but the picture freezes sometimes. My son helped me with the technology."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi provar ändå; om uppkopplingen bryts ringer jag upp dig på telefon. Är du ensam i rummet, eller vill du att sonen stannar?",
+   "en": "We will try anyway; if the connection breaks I will call you by telephone. Are you alone in the room, or do you want your son to stay?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Han får stanna, jag har gett mitt samtycke. Utslaget på armarna har kliat i två veckor.",
+   "en": "He may stay; I have given my consent. The rash on my arms has itched for two weeks."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Håll armen nära kameran i dagsljus så att jag ser utslaget. Det ser ut som eksem med torr, röd och fjällande hud i armvecken.",
+   "en": "Hold your arm close to the camera in daylight so I can see the rash. It looks like eczema with dry, red and scaly skin in the bends of the elbows."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har smörjt med mjukgörande kräm men det hjälper inte. På natten kliar det så jag vaknar.",
+   "en": "I have applied emollient cream but it does not help. At night it itches so I wake up."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag skriver e-recept på kortisonkräm, grupp två, att smörja tunt en gång om dagen i två veckor, plus fortsatt mjukgörande morgon och kväll.",
+   "en": "I will write an e-prescription for steroid cream, group two, to apply thinly once a day for two weeks, plus continued emollient morning and evening."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan du känna om huden är infekterad genom videon? Det vätskar lite på ena armen.",
+   "en": "Can you tell if the skin is infected through video? It oozes a little on one arm."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Video har begränsningar; jag kan inte känna värme eller ta prov. Vätska och gula skorpor kan tyda på bakterieinfektion, så jag bokar dig för fysiskt besök i morgon för odling.",
+   "en": "Video has limitations; I cannot feel warmth or take samples. Oozing and yellow crusts can suggest bacterial infection, so I will book you for a physical visit tomorrow for culture."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag sjukintyg? Jag arbetar med livsmedel och kliar mycket.",
+   "en": "Do I need a sick note? I work with food and itch a lot."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Med vätskande eksem på händer och armar ska du inte hantera livsmedel. Jag skriver sjukintyg för fem dagar och arbetsgivaren får det digitalt.",
+   "en": "With oozing eczema on hands and arms you should not handle food. I will write a sick note for five days and your employer gets it digitally."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Blodproverna från förra veckan, kan vi gå igenom dem nu?",
+   "en": "The blood tests from last week — can we go through them now?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, alla värden är normala utom D-vitamin som är lågt, trettioåtta. Jag rekommenderar tillskott på tjugo mikrogram om dagen under vintern.",
+   "en": "Yes, all values are normal except vitamin D, which is low, thirty-eight. I recommend a supplement of twenty micrograms a day during winter."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur betalar jag för videobesöket och receptet?",
+   "en": "How do I pay for the video visit and prescription?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Patientavgiften, tvåhundra kronor, faktureras eller dras via appen. Receptet hämtar du på valfritt apotek med legitimation; högkostnadsskyddet gäller.",
+   "en": "The patient fee, two hundred kronor, is invoiced or deducted via the app. You pick up the prescription at any pharmacy with identification; high-cost protection applies."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer om eksemet inte blir bättre på två veckor?",
+   "en": "What happens if the eczema does not improve in two weeks?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då remitterar jag dig till hudmottagningen för allergiutredning, epikutantest, och starkare behandling. Ring oss tidigare vid feber eller spridande rodnad.",
+   "en": "Then I refer you to the dermatology clinic for allergy investigation, patch testing, and stronger treatment. Call us earlier with fever or spreading redness."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, det var smidigt att slippa resa. Jag bokar fysiskt besök i morgon som du sa.",
+   "en": "Thank you, it was convenient not to travel. I will book a physical visit tomorrow as you said."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej och välkommen till videobesöket. Hör du mig bra och ser du mig i bild? Du loggade in med BankID, ser jag.",
+   "answer_start": 19.94,
+   "answer_lang": "en",
+   "answer_text": "Hello and welcome to the video visit. Can you hear me well and see me in the picture? You logged in with BankID, I see.",
+   "end": 29.51
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 31.01,
+   "orig_lang": "en",
+   "orig_text": "Yes, the sound works but the picture freezes sometimes. My son helped me with the technology.",
+   "answer_start": 44.71,
+   "answer_lang": "sv",
+   "answer_text": "Ja, ljudet fungerar men bilden fryser ibland. Min son hjälpte mig med tekniken.",
+   "end": 52.51
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 54.01,
+   "orig_lang": "sv",
+   "orig_text": "Vi provar ändå; om uppkopplingen bryts ringer jag upp dig på telefon. Är du ensam i rummet, eller vill du att sonen stannar?",
+   "answer_start": 72.89,
+   "answer_lang": "en",
+   "answer_text": "We will try anyway; if the connection breaks I will call you by telephone. Are you alone in the room, or do you want your son to stay?",
+   "end": 81.96
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 83.46,
+   "orig_lang": "en",
+   "orig_text": "He may stay; I have given my consent. The rash on my arms has itched for two weeks.",
+   "answer_start": 96.73,
+   "answer_lang": "sv",
+   "answer_text": "Han får stanna, jag har gett mitt samtycke. Utslaget på armarna har kliat i två veckor.",
+   "end": 104.66
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 106.16,
+   "orig_lang": "sv",
+   "orig_text": "Håll armen nära kameran i dagsljus så att jag ser utslaget. Det ser ut som eksem med torr, röd och fjällande hud i armvecken.",
+   "answer_start": 125.56,
+   "answer_lang": "en",
+   "answer_text": "Hold your arm close to the camera in daylight so I can see the rash. It looks like eczema with dry, red and scaly skin in the bends of the elbows.",
+   "end": 135.66
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 137.16,
+   "orig_lang": "en",
+   "orig_text": "I have applied emollient cream but it does not help. At night it itches so I wake up.",
+   "answer_start": 149.54,
+   "answer_lang": "sv",
+   "answer_text": "Jag har smörjt med mjukgörande kräm men det hjälper inte. På natten kliar det så jag vaknar.",
+   "end": 157.3
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 158.8,
+   "orig_lang": "sv",
+   "orig_text": "Jag skriver e-recept på kortisonkräm, grupp två, att smörja tunt en gång om dagen i två veckor, plus fortsatt mjukgörande morgon och kväll.",
+   "answer_start": 177.92,
+   "answer_lang": "en",
+   "answer_text": "I will write an e-prescription for steroid cream, group two, to apply thinly once a day for two weeks, plus continued emollient morning and evening.",
+   "end": 187.66
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 189.16,
+   "orig_lang": "en",
+   "orig_text": "Can you tell if the skin is infected through video? It oozes a little on one arm.",
+   "answer_start": 201.54,
+   "answer_lang": "sv",
+   "answer_text": "Kan du känna om huden är infekterad genom videon? Det vätskar lite på ena armen.",
+   "end": 209.35
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 210.85,
+   "orig_lang": "sv",
+   "orig_text": "Video har begränsningar; jag kan inte känna värme eller ta prov. Vätska och gula skorpor kan tyda på bakterieinfektion, så jag bokar dig för fysiskt besök i morgon för odling.",
+   "answer_start": 235.16,
+   "answer_lang": "en",
+   "answer_text": "Video has limitations; I cannot feel warmth or take samples. Oozing and yellow crusts can suggest bacterial infection, so I will book you for a physical visit tomorrow for culture.",
+   "end": 247.64
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 249.14,
+   "orig_lang": "en",
+   "orig_text": "Do I need a sick note? I work with food and itch a lot.",
+   "answer_start": 258.76,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag sjukintyg? Jag arbetar med livsmedel och kliar mycket.",
+   "end": 265.71
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 267.21,
+   "orig_lang": "sv",
+   "orig_text": "Med vätskande eksem på händer och armar ska du inte hantera livsmedel. Jag skriver sjukintyg för fem dagar och arbetsgivaren får det digitalt.",
+   "answer_start": 287.67,
+   "answer_lang": "en",
+   "answer_text": "With oozing eczema on hands and arms you should not handle food. I will write a sick note for five days and your employer gets it digitally.",
+   "end": 297.01
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 298.51,
+   "orig_lang": "en",
+   "orig_text": "The blood tests from last week — can we go through them now?",
+   "answer_start": 306.59,
+   "answer_lang": "sv",
+   "answer_text": "Blodproverna från förra veckan, kan vi gå igenom dem nu?",
+   "end": 311.51
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 313.01,
+   "orig_lang": "sv",
+   "orig_text": "Ja, alla värden är normala utom D-vitamin som är lågt, trettioåtta. Jag rekommenderar tillskott på tjugo mikrogram om dagen under vintern.",
+   "answer_start": 336.9,
+   "answer_lang": "en",
+   "answer_text": "Yes, all values are normal except vitamin D, which is low, thirty-eight. I recommend a supplement of twenty micrograms a day during winter.",
+   "end": 347.58
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 349.08,
+   "orig_lang": "en",
+   "orig_text": "How do I pay for the video visit and prescription?",
+   "answer_start": 356.5,
+   "answer_lang": "sv",
+   "answer_text": "Hur betalar jag för videobesöket och receptet?",
+   "end": 361.03
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 362.53,
+   "orig_lang": "sv",
+   "orig_text": "Patientavgiften, tvåhundra kronor, faktureras eller dras via appen. Receptet hämtar du på valfritt apotek med legitimation; högkostnadsskyddet gäller.",
+   "answer_start": 386.22,
+   "answer_lang": "en",
+   "answer_text": "The patient fee, two hundred kronor, is invoiced or deducted via the app. You pick up the prescription at any pharmacy with identification; high-cost protection applies.",
+   "end": 398.41
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 399.91,
+   "orig_lang": "en",
+   "orig_text": "What happens if the eczema does not improve in two weeks?",
+   "answer_start": 408.27,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om eksemet inte blir bättre på två veckor?",
+   "end": 412.98
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 414.48,
+   "orig_lang": "sv",
+   "orig_text": "Då remitterar jag dig till hudmottagningen för allergiutredning, epikutantest, och starkare behandling. Ring oss tidigare vid feber eller spridande rodnad.",
+   "answer_start": 436.58,
+   "answer_lang": "en",
+   "answer_text": "Then I refer you to the dermatology clinic for allergy investigation, patch testing, and stronger treatment. Call us earlier with fever or spreading redness.",
+   "end": 447.71
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 449.21,
+   "orig_lang": "en",
+   "orig_text": "Thank you, it was convenient not to travel. I will book a physical visit tomorrow as you said.",
+   "answer_start": 462.39,
+   "answer_lang": "sv",
+   "answer_text": "Tack, det var smidigt att slippa resa. Jag bokar fysiskt besök i morgon som du sa.",
+   "end": 470.34
+  }
+ ],
+ "duration": 472.65
+}

@@ -1,0 +1,316 @@
+{
+ "title": "耳科：听力下降与助听器 (Öron – hörselnedsättning och hörapparat)",
+ "lang": "en",
+ "priority": 75,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Audiogrammet visar bilateral sensorineural hörselnedsättning, i genomsnitt 55 decibel på talfrekvenserna. Trumhinnorna är normala.",
+   "en": "The audiogram shows bilateral sensorineural hearing loss, on average fifty-five decibels at speech frequencies. Your eardrums are normal."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är 70 år. Jag hör att folk pratar men förstår inte orden, särskilt på restaurang.",
+   "en": "I am seventy years old. I hear that people are talking but do not understand the words, especially in restaurants."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är typiskt vid åldersrelaterad nedsättning i diskanten. Taluppfattningen är 72 procent i tyst miljö men betydligt sämre i buller.",
+   "en": "That is typical with age-related loss in the high frequencies. Speech understanding is seventy-two percent in a quiet environment but considerably worse in noise."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag hörapparat på båda öronen?",
+   "en": "Do I need hearing aids in both ears?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, bilateral anpassning ger bättre riktningshörsel och talförståelse. Vi provar bakom-örat-apparater med individuell öroninsats.",
+   "en": "Yes, bilateral fitting gives better directional hearing and speech understanding. We will try behind-the-ear aids with individual earmoulds."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur lång är provperioden och vad kostar det?",
+   "en": "How long is the trial period and what does it cost?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du provar i tre månader med uppföljningar efter två och sex veckor. Egenavgiften beror på regionen; audionomen informerar skriftligt före beslut.",
+   "en": "You try them for three months with follow-ups after two and six weeks. The patient fee depends on the region; the audiologist will inform you in writing before you decide."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kommer ljudet att kännas onaturligt i början?",
+   "en": "Will the sound feel unnatural at first?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, hjärnan behöver fyra till åtta veckor att vänja sig. Börja hemma i tyst miljö, öka tiden gradvis till hela dagen.",
+   "en": "Yes, the brain needs four to eight weeks to get used to it. Start at home in a quiet environment and increase the time gradually to the whole day."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan hörapparaten hjälpa min tinnitus också?",
+   "en": "Can the hearing aid help my tinnitus too?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ofta ja, eftersom förstärkta omgivningsljud minskar kontrasten mot tinnitus. Vissa modeller har inbyggd ljudgenerator.",
+   "en": "Often yes, because amplified ambient sounds reduce the contrast with tinnitus. Some models have a built-in sound generator."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka kommunikationstips ska familjen få?",
+   "en": "What communication tips should my family get?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tala vända mot dig, en i taget, minska bakgrundsbuller och upprepa med andra ord i stället för att skrika. Textning på tv hjälper.",
+   "en": "Speak facing you, one at a time, reduce background noise and repeat in other words instead of shouting. Subtitles on television help."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag söka akut för hörseln?",
+   "en": "When should I seek emergency care for hearing?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid plötslig ensidig hörselnedsättning inom 72 timmar, yrsel, öronsmärta eller flytning ska du söka samma dag; kortison kan behöva startas snabbt.",
+   "en": "With sudden one-sided hearing loss within seventy-two hours, dizziness, ear pain or discharge you should seek care the same day; cortisone may need to be started quickly."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur sköter jag apparaterna?",
+   "en": "How do I care for the aids?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Rengör insatsen dagligen, byt vaxfilter varannan till var fjärde vecka och förvara torrt. Vaxpropp är en vanlig orsak till svagt ljud.",
+   "en": "Clean the mould daily, change the wax filter every two to four weeks and store them dry. Wax blockage is a common cause of weak sound."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vill prova. Barnbarnens röster är viktigast för mig.",
+   "en": "I want to try. My grandchildren's voices are most important to me."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Audiogrammet visar bilateral sensorineural hörselnedsättning, i genomsnitt 55 decibel på talfrekvenserna. Trumhinnorna är normala.",
+   "answer_start": 20.83,
+   "answer_lang": "en",
+   "answer_text": "The audiogram shows bilateral sensorineural hearing loss, on average fifty-five decibels at speech frequencies. Your eardrums are normal.",
+   "end": 31.05
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 32.55,
+   "orig_lang": "en",
+   "orig_text": "I am seventy years old. I hear that people are talking but do not understand the words, especially in restaurants.",
+   "answer_start": 48.49,
+   "answer_lang": "sv",
+   "answer_text": "Jag är 70 år. Jag hör att folk pratar men förstår inte orden, särskilt på restaurang.",
+   "end": 56.56
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 58.06,
+   "orig_lang": "sv",
+   "orig_text": "Det är typiskt vid åldersrelaterad nedsättning i diskanten. Taluppfattningen är 72 procent i tyst miljö men betydligt sämre i buller.",
+   "answer_start": 79.03,
+   "answer_lang": "en",
+   "answer_text": "That is typical with age-related loss in the high frequencies. Speech understanding is seventy-two percent in a quiet environment but considerably worse in noise.",
+   "end": 90.1
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 91.6,
+   "orig_lang": "en",
+   "orig_text": "Do I need hearing aids in both ears?",
+   "answer_start": 98.12,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag hörapparat på båda öronen?",
+   "end": 102.26
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 103.76,
+   "orig_lang": "sv",
+   "orig_text": "Ja, bilateral anpassning ger bättre riktningshörsel och talförståelse. Vi provar bakom-örat-apparater med individuell öroninsats.",
+   "answer_start": 124.7,
+   "answer_lang": "en",
+   "answer_text": "Yes, bilateral fitting gives better directional hearing and speech understanding. We will try behind-the-ear aids with individual earmoulds.",
+   "end": 134.8
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 136.3,
+   "orig_lang": "en",
+   "orig_text": "How long is the trial period and what does it cost?",
+   "answer_start": 143.68,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång är provperioden och vad kostar det?",
+   "end": 147.72
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 149.22,
+   "orig_lang": "sv",
+   "orig_text": "Du provar i tre månader med uppföljningar efter två och sex veckor. Egenavgiften beror på regionen; audionomen informerar skriftligt före beslut.",
+   "answer_start": 171.22,
+   "answer_lang": "en",
+   "answer_text": "You try them for three months with follow-ups after two and six weeks. The patient fee depends on the region; the audiologist will inform you in writing before you decide.",
+   "end": 182.38
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 183.88,
+   "orig_lang": "en",
+   "orig_text": "Will the sound feel unnatural at first?",
+   "answer_start": 190.65,
+   "answer_lang": "sv",
+   "answer_text": "Kommer ljudet att kännas onaturligt i början?",
+   "end": 194.88
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 196.38,
+   "orig_lang": "sv",
+   "orig_text": "Ja, hjärnan behöver fyra till åtta veckor att vänja sig. Börja hemma i tyst miljö, öka tiden gradvis till hela dagen.",
+   "answer_start": 216.23,
+   "answer_lang": "en",
+   "answer_text": "Yes, the brain needs four to eight weeks to get used to it. Start at home in a quiet environment and increase the time gradually to the whole day.",
+   "end": 226.31
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 227.81,
+   "orig_lang": "en",
+   "orig_text": "Can the hearing aid help my tinnitus too?",
+   "answer_start": 234.29,
+   "answer_lang": "sv",
+   "answer_text": "Kan hörapparaten hjälpa min tinnitus också?",
+   "end": 238.47
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 239.97,
+   "orig_lang": "sv",
+   "orig_text": "Ofta ja, eftersom förstärkta omgivningsljud minskar kontrasten mot tinnitus. Vissa modeller har inbyggd ljudgenerator.",
+   "answer_start": 259.54,
+   "answer_lang": "en",
+   "answer_text": "Often yes, because amplified ambient sounds reduce the contrast with tinnitus. Some models have a built-in sound generator.",
+   "end": 268.88
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 270.38,
+   "orig_lang": "en",
+   "orig_text": "What communication tips should my family get?",
+   "answer_start": 277.57,
+   "answer_lang": "sv",
+   "answer_text": "Vilka kommunikationstips ska familjen få?",
+   "end": 281.8
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 283.3,
+   "orig_lang": "sv",
+   "orig_text": "Tala vända mot dig, en i taget, minska bakgrundsbuller och upprepa med andra ord i stället för att skrika. Textning på tv hjälper.",
+   "answer_start": 303.15,
+   "answer_lang": "en",
+   "answer_text": "Speak facing you, one at a time, reduce background noise and repeat in other words instead of shouting. Subtitles on television help.",
+   "end": 313.16
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 314.66,
+   "orig_lang": "en",
+   "orig_text": "When should I seek emergency care for hearing?",
+   "answer_start": 321.48,
+   "answer_lang": "sv",
+   "answer_text": "När ska jag söka akut för hörseln?",
+   "end": 324.92
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 326.42,
+   "orig_lang": "sv",
+   "orig_text": "Vid plötslig ensidig hörselnedsättning inom 72 timmar, yrsel, öronsmärta eller flytning ska du söka samma dag; kortison kan behöva startas snabbt.",
+   "answer_start": 347.53,
+   "answer_lang": "en",
+   "answer_text": "With sudden one-sided hearing loss within seventy-two hours, dizziness, ear pain or discharge you should seek care the same day; cortisone may need to be started quickly.",
+   "end": 358.48
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 359.98,
+   "orig_lang": "en",
+   "orig_text": "How do I care for the aids?",
+   "answer_start": 365.98,
+   "answer_lang": "sv",
+   "answer_text": "Hur sköter jag apparaterna?",
+   "end": 369.2
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 370.7,
+   "orig_lang": "sv",
+   "orig_text": "Rengör insatsen dagligen, byt vaxfilter varannan till var fjärde vecka och förvara torrt. Vaxpropp är en vanlig orsak till svagt ljud.",
+   "answer_start": 391.02,
+   "answer_lang": "en",
+   "answer_text": "Clean the mould daily, change the wax filter every two to four weeks and store them dry. Wax blockage is a common cause of weak sound.",
+   "end": 400.67
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 402.17,
+   "orig_lang": "en",
+   "orig_text": "I want to try. My grandchildren's voices are most important to me.",
+   "answer_start": 413.2,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill prova. Barnbarnens röster är viktigast för mig.",
+   "end": 419.52
+  }
+ ],
+ "duration": 421.83
+}

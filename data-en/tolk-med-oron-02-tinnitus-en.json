@@ -1,0 +1,316 @@
+{
+ "title": "耳科：耳鸣 (Öron – tinnitus)",
+ "lang": "en",
+ "priority": 76,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du beskriver ett pipande ljud i båda öronen sedan ett år. Är det pulserande i takt med hjärtat eller konstant?",
+   "en": "You describe a whistling sound in both ears for a year. Is it pulsating in time with your heart or constant?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Konstant, värre i tystnad och på kvällen. Jag är 49 år och arbetade tidigare i bullrig verkstad.",
+   "en": "Constant, worse in silence and in the evening. I am forty-nine years old and previously worked in a noisy workshop."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Audiogrammet visar diskantnedsättning till 45 decibel vid fyra kilohertz. Tinnitus Handicap Inventory är 42 poäng, måttlig till svår påverkan.",
+   "en": "The audiogram shows high-frequency loss to forty-five decibels at four kilohertz. The Tinnitus Handicap Inventory is forty-two points, moderate to severe impact."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag magnetkameraundersökning av hjärnan?",
+   "en": "Do I need an MRI scan of the brain?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid ensidig, pulserande tinnitus eller asymmetrisk hörsel gör vi MR för att utesluta vestibulärt schwannom. Din är bilateral och symmetrisk, så MR är inte rutin.",
+   "en": "With one-sided, pulsating tinnitus or asymmetrical hearing we do MRI to rule out vestibular schwannoma. Yours is bilateral and symmetrical, so MRI is not routine."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det medicin som botar tinnitus?",
+   "en": "Is there medicine that cures tinnitus?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ingen medicin har bevisad botande effekt. Vi behandlar hörselnedsättning, sömn, ångest och undviker ototoxiska läkemedel i höga doser, till exempel acetylsalicylsyra.",
+   "en": "No medicine has proven curative effect. We treat hearing loss, sleep and anxiety, and avoid ototoxic medicines in high doses, for example acetylsalicylic acid."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad hjälper då i vardagen?",
+   "en": "What helps in everyday life, then?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ljudberikning: undvik total tystnad, använd lågt bakgrundsljud eller ljudgenerator på natten. Hörapparat kan minska tinnitusupplevelsen.",
+   "en": "Sound enrichment: avoid total silence, use low background sound or a sound generator at night. A hearing aid can reduce the tinnitus experience."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag sover dåligt och oroar mig hela tiden för ljudet.",
+   "en": "I sleep badly and worry about the sound all the time."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kognitiv beteendeterapi, KBT, har god evidens för att minska besvären, även om ljudet kvarstår. Vi remitterar till tinnitusrehabilitering i grupp eller individuellt.",
+   "en": "Cognitive behavioural therapy, CBT, has good evidence for reducing the trouble, even if the sound remains. We refer to tinnitus rehabilitation in a group or individually."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag använda öronproppar hela tiden?",
+   "en": "Should I use earplugs all the time?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, överanvändning i normal ljudmiljö kan öka ljudkänsligheten, hyperakusis. Använd hörselskydd vid buller över 85 decibel, till exempel vid maskiner och konserter.",
+   "en": "No, overuse in a normal sound environment can increase sound sensitivity, hyperacusis. Use hearing protection with noise over eighty-five decibels, for example with machines and concerts."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag söka igen akut?",
+   "en": "When should I seek emergency care again?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid plötslig hörselförlust, yrsel med illamående, neurologiska symtom eller pulserande tinnitus med synförändring söker du akut.",
+   "en": "With sudden hearing loss, dizziness with nausea, neurological symptoms or pulsating tinnitus with visual change, seek emergency care."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur följer vi upp behandlingen?",
+   "en": "How do we follow up the treatment?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ny THI-skattning efter tre och sex månader, hörselkontroll årligen och justering av hörapparat eller ljudgenerator vid behov.",
+   "en": "New THI rating after three and six months, hearing check yearly and adjustment of hearing aid or sound generator if needed."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag förstår att målet är att hjärnan ska sluta reagera på ljudet.",
+   "en": "I understand the goal is for the brain to stop reacting to the sound."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du beskriver ett pipande ljud i båda öronen sedan ett år. Är det pulserande i takt med hjärtat eller konstant?",
+   "answer_start": 17.5,
+   "answer_lang": "en",
+   "answer_text": "You describe a whistling sound in both ears for a year. Is it pulsating in time with your heart or constant?",
+   "end": 25.16
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 26.66,
+   "orig_lang": "en",
+   "orig_text": "Constant, worse in silence and in the evening. I am forty-nine years old and previously worked in a noisy workshop.",
+   "answer_start": 42.27,
+   "answer_lang": "sv",
+   "answer_text": "Konstant, värre i tystnad och på kvällen. Jag är 49 år och arbetade tidigare i bullrig verkstad.",
+   "end": 52.1
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 53.6,
+   "orig_lang": "sv",
+   "orig_text": "Audiogrammet visar diskantnedsättning till 45 decibel vid fyra kilohertz. Tinnitus Handicap Inventory är 42 poäng, måttlig till svår påverkan.",
+   "answer_start": 76.92,
+   "answer_lang": "en",
+   "answer_text": "The audiogram shows high-frequency loss to forty-five decibels at four kilohertz. The Tinnitus Handicap Inventory is forty-two points, moderate to severe impact.",
+   "end": 88.53
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 90.03,
+   "orig_lang": "en",
+   "orig_text": "Do I need an MRI scan of the brain?",
+   "answer_start": 96.46,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag magnetkameraundersökning av hjärnan?",
+   "end": 100.85
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 102.35,
+   "orig_lang": "sv",
+   "orig_text": "Vid ensidig, pulserande tinnitus eller asymmetrisk hörsel gör vi MR för att utesluta vestibulärt schwannom. Din är bilateral och symmetrisk, så MR är inte rutin.",
+   "answer_start": 127.74,
+   "answer_lang": "en",
+   "answer_text": "With one-sided, pulsating tinnitus or asymmetrical hearing we do MRI to rule out vestibular schwannoma. Yours is bilateral and symmetrical, so MRI is not routine.",
+   "end": 140.05
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 141.55,
+   "orig_lang": "en",
+   "orig_text": "Is there medicine that cures tinnitus?",
+   "answer_start": 147.81,
+   "answer_lang": "sv",
+   "answer_text": "Finns det medicin som botar tinnitus?",
+   "end": 151.94
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 153.44,
+   "orig_lang": "sv",
+   "orig_text": "Ingen medicin har bevisad botande effekt. Vi behandlar hörselnedsättning, sömn, ångest och undviker ototoxiska läkemedel i höga doser, till exempel acetylsalicylsyra.",
+   "answer_start": 180.51,
+   "answer_lang": "en",
+   "answer_text": "No medicine has proven curative effect. We treat hearing loss, sleep and anxiety, and avoid ototoxic medicines in high doses, for example acetylsalicylic acid.",
+   "end": 193.3
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 194.8,
+   "orig_lang": "en",
+   "orig_text": "What helps in everyday life, then?",
+   "answer_start": 201.18,
+   "answer_lang": "sv",
+   "answer_text": "Vad hjälper då i vardagen?",
+   "end": 204.35
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 205.85,
+   "orig_lang": "sv",
+   "orig_text": "Ljudberikning: undvik total tystnad, använd lågt bakgrundsljud eller ljudgenerator på natten. Hörapparat kan minska tinnitusupplevelsen.",
+   "answer_start": 228.24,
+   "answer_lang": "en",
+   "answer_text": "Sound enrichment: avoid total silence, use low background sound or a sound generator at night. A hearing aid can reduce the tinnitus experience.",
+   "end": 239.42
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 240.92,
+   "orig_lang": "en",
+   "orig_text": "I sleep badly and worry about the sound all the time.",
+   "answer_start": 248.81,
+   "answer_lang": "sv",
+   "answer_text": "Jag sover dåligt och oroar mig hela tiden för ljudet.",
+   "end": 253.73
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 255.23,
+   "orig_lang": "sv",
+   "orig_text": "Kognitiv beteendeterapi, KBT, har god evidens för att minska besvären, även om ljudet kvarstår. Vi remitterar till tinnitusrehabilitering i grupp eller individuellt.",
+   "answer_start": 281.41,
+   "answer_lang": "en",
+   "answer_text": "Cognitive behavioural therapy, CBT, has good evidence for reducing the trouble, even if the sound remains. We refer to tinnitus rehabilitation in a group or individually.",
+   "end": 294.11
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 295.61,
+   "orig_lang": "en",
+   "orig_text": "Should I use earplugs all the time?",
+   "answer_start": 301.82,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag använda öronproppar hela tiden?",
+   "end": 305.9
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 307.4,
+   "orig_lang": "sv",
+   "orig_text": "Nej, överanvändning i normal ljudmiljö kan öka ljudkänsligheten, hyperakusis. Använd hörselskydd vid buller över 85 decibel, till exempel vid maskiner och konserter.",
+   "answer_start": 333.72,
+   "answer_lang": "en",
+   "answer_text": "No, overuse in a normal sound environment can increase sound sensitivity, hyperacusis. Use hearing protection with noise over eighty-five decibels, for example with machines and concerts.",
+   "end": 347.38
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 348.88,
+   "orig_lang": "en",
+   "orig_text": "When should I seek emergency care again?",
+   "answer_start": 355.31,
+   "answer_lang": "sv",
+   "answer_text": "När ska jag söka igen akut?",
+   "end": 358.65
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 360.15,
+   "orig_lang": "sv",
+   "orig_text": "Vid plötslig hörselförlust, yrsel med illamående, neurologiska symtom eller pulserande tinnitus med synförändring söker du akut.",
+   "answer_start": 378.09,
+   "answer_lang": "en",
+   "answer_text": "With sudden hearing loss, dizziness with nausea, neurological symptoms or pulsating tinnitus with visual change, seek emergency care.",
+   "end": 387.78
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 389.28,
+   "orig_lang": "en",
+   "orig_text": "How do we follow up the treatment?",
+   "answer_start": 395.32,
+   "answer_lang": "sv",
+   "answer_text": "Hur följer vi upp behandlingen?",
+   "end": 398.76
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 400.26,
+   "orig_lang": "sv",
+   "orig_text": "Ny THI-skattning efter tre och sex månader, hörselkontroll årligen och justering av hörapparat eller ljudgenerator vid behov.",
+   "answer_start": 417.55,
+   "answer_lang": "en",
+   "answer_text": "New THI rating after three and six months, hearing check yearly and adjustment of hearing aid or sound generator if needed.",
+   "end": 425.79
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 427.29,
+   "orig_lang": "en",
+   "orig_text": "I understand the goal is for the brain to stop reacting to the sound.",
+   "answer_start": 436.12,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår att målet är att hjärnan ska sluta reagera på ljudet.",
+   "end": 441.21
+  }
+ ],
+ "duration": 443.53
+}

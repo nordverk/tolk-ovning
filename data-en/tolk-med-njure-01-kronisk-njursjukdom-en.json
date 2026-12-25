@@ -1,0 +1,316 @@
+{
+ "title": "肾内专科：慢性肾病 (Njurnmottagning – kronisk njursjukdom)",
+ "lang": "en",
+ "priority": 56,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Dina njurvärden har försämrats: kreatinin 168 och eGFR 34. Det motsvarar kronisk njursjukdom stadium 3b till 4.",
+   "en": "Your kidney values have deteriorated: creatinine one hundred sixty-eight and eGFR thirty-four. That corresponds to chronic kidney disease stage three B to four."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag märker ingenting förutom trötthet. Kan njurarna återhämta sig?",
+   "en": "I notice nothing except tiredness. Can the kidneys recover?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kronisk skada läker sällan helt, men progressionen kan bromsas. Albumin i urinen är 850 milligram per gram, vilket är kraftigt förhöjt.",
+   "en": "Chronic damage rarely heals completely, but progression can be slowed. Albumin in the urine is eight hundred fifty milligrams per gram, which is greatly raised."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Orsaken är väl min diabetes och högt blodtryck i tjugo år?",
+   "en": "The cause is probably my diabetes and high blood pressure for twenty years?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Troligen, men ultraljud visar små njurar utan avflödeshinder. Vi utesluter glomerulonefrit med immunprover och urinmikroskopi.",
+   "en": "Probably, but ultrasound shows small kidneys without outflow obstruction. We rule out glomerulonephritis with immune tests and urine microscopy."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Mitt blodtryck är 152 genom 88 trots tre mediciner. Vilket mål gäller?",
+   "en": "My blood pressure is one hundred fifty-two over eighty-eight despite three medicines. What target applies?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Under 130 genom 80 om du tål det. Losartan minskar proteinläckaget; dapagliflozin skyddar njure och hjärta även vid typ 2-diabetes.",
+   "en": "Below one hundred thirty over eighty if you tolerate it. Losartan reduces protein leakage; dapagliflozin protects kidney and heart even with type two diabetes."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kalium var 5,4. Måste jag sluta med bananer och apelsinjuice?",
+   "en": "Potassium was five point four. Do I have to stop bananas and orange juice?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Begränsa kaliumrika livsmedel och saltsubstitut med kaliumklorid. Vi kontrollerar kalium och kreatinin två veckor efter läkemedelsändringar.",
+   "en": "Limit potassium-rich foods and salt substitutes with potassium chloride. We check potassium and creatinine two weeks after medicine changes."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hemoglobinet är 104 och jag fryser ofta. Hänger det ihop?",
+   "en": "My haemoglobin is one hundred four and I often feel cold. Is that connected?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, njurarna bildar mindre erytropoetin. Järn intravenöst och vid behov EPO-sprutor höjer blodvärdet mot 100 till 115.",
+   "en": "Yes, the kidneys produce less erythropoietin. Intravenous iron and, if needed, EPO injections raise the blood count towards one hundred to one hundred fifteen."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Fosfat och PTH var höga. Ska jag ändra kosten?",
+   "en": "Phosphate and PTH were high. Should I change my diet?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Fosfat 1,62 och PTH 18 tyder på sekundär hyperparatyreoidism. Dietist hjälper med fosfat, salt under fem gram och protein cirka 0,8 gram per kilo.",
+   "en": "Phosphate one point six two and PTH eighteen suggest secondary hyperparathyroidism. A dietitian helps with phosphate, salt under five grams and protein about zero point eight grams per kilo."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka mediciner ska jag undvika? Jag tar ibuprofen mot ryggvärk.",
+   "en": "Which medicines should I avoid? I take ibuprofen for back pain."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Undvik NSAID helt, de kan försämra njurfunktionen akut. Paracetamol upp till tre gram per dygn är säkrare. Informera alltid om njursjukdomen före röntgen med kontrast.",
+   "en": "Avoid NSAIDs completely — they can worsen kidney function acutely. Paracetamol up to three grams per day is safer. Always inform about the kidney disease before X-rays with contrast."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När behövs dialys? Jag är rädd att hamna där snart.",
+   "en": "When is dialysis needed? I am afraid of ending up there soon."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Dialys planeras vanligen vid eGFR under 10 till 15 med symtom som illamående, vätskeöverskott eller högt kalium. Vi förbereder i god tid och diskuterar transplantation.",
+   "en": "Dialysis is usually planned with eGFR below ten to fifteen with symptoms such as nausea, fluid excess or high potassium. We prepare in good time and discuss transplantation."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då slutar jag med ibuprofen och för blodtrycksdagbok hemma i sju dagar.",
+   "en": "Then I will stop ibuprofen and keep a blood pressure diary at home for seven days."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Dina njurvärden har försämrats: kreatinin 168 och eGFR 34. Det motsvarar kronisk njursjukdom stadium 3b till 4.",
+   "answer_start": 22.7,
+   "answer_lang": "en",
+   "answer_text": "Your kidney values have deteriorated: creatinine one hundred sixty-eight and eGFR thirty-four. That corresponds to chronic kidney disease stage three B to four.",
+   "end": 34.22
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 35.72,
+   "orig_lang": "en",
+   "orig_text": "I notice nothing except tiredness. Can the kidneys recover?",
+   "answer_start": 46.0,
+   "answer_lang": "sv",
+   "answer_text": "Jag märker ingenting förutom trötthet. Kan njurarna återhämta sig?",
+   "end": 52.86
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 54.36,
+   "orig_lang": "sv",
+   "orig_text": "Kronisk skada läker sällan helt, men progressionen kan bromsas. Albumin i urinen är 850 milligram per gram, vilket är kraftigt förhöjt.",
+   "answer_start": 77.04,
+   "answer_lang": "en",
+   "answer_text": "Chronic damage rarely heals completely, but progression can be slowed. Albumin in the urine is eight hundred fifty milligrams per gram, which is greatly raised.",
+   "end": 88.03
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 89.53,
+   "orig_lang": "en",
+   "orig_text": "The cause is probably my diabetes and high blood pressure for twenty years?",
+   "answer_start": 99.95,
+   "answer_lang": "sv",
+   "answer_text": "Orsaken är väl min diabetes och högt blodtryck i tjugo år?",
+   "end": 105.43
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 106.93,
+   "orig_lang": "sv",
+   "orig_text": "Troligen, men ultraljud visar små njurar utan avflödeshinder. Vi utesluter glomerulonefrit med immunprover och urinmikroskopi.",
+   "answer_start": 128.56,
+   "answer_lang": "en",
+   "answer_text": "Probably, but ultrasound shows small kidneys without outflow obstruction. We rule out glomerulonephritis with immune tests and urine microscopy.",
+   "end": 139.02
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 140.52,
+   "orig_lang": "en",
+   "orig_text": "My blood pressure is one hundred fifty-two over eighty-eight despite three medicines. What target applies?",
+   "answer_start": 155.43,
+   "answer_lang": "sv",
+   "answer_text": "Mitt blodtryck är 152 genom 88 trots tre mediciner. Vilket mål gäller?",
+   "end": 164.72
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 166.22,
+   "orig_lang": "sv",
+   "orig_text": "Under 130 genom 80 om du tål det. Losartan minskar proteinläckaget; dapagliflozin skyddar njure och hjärta även vid typ 2-diabetes.",
+   "answer_start": 188.84,
+   "answer_lang": "en",
+   "answer_text": "Below one hundred thirty over eighty if you tolerate it. Losartan reduces protein leakage; dapagliflozin protects kidney and heart even with type two diabetes.",
+   "end": 200.58
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 202.08,
+   "orig_lang": "en",
+   "orig_text": "Potassium was five point four. Do I have to stop bananas and orange juice?",
+   "answer_start": 214.46,
+   "answer_lang": "sv",
+   "answer_text": "Kalium var 5,4. Måste jag sluta med bananer och apelsinjuice?",
+   "end": 222.01
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 223.51,
+   "orig_lang": "sv",
+   "orig_text": "Begränsa kaliumrika livsmedel och saltsubstitut med kaliumklorid. Vi kontrollerar kalium och kreatinin två veckor efter läkemedelsändringar.",
+   "answer_start": 244.35,
+   "answer_lang": "en",
+   "answer_text": "Limit potassium-rich foods and salt substitutes with potassium chloride. We check potassium and creatinine two weeks after medicine changes.",
+   "end": 254.64
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 256.14,
+   "orig_lang": "en",
+   "orig_text": "My haemoglobin is one hundred four and I often feel cold. Is that connected?",
+   "answer_start": 268.71,
+   "answer_lang": "sv",
+   "answer_text": "Hemoglobinet är 104 och jag fryser ofta. Hänger det ihop?",
+   "end": 275.86
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 277.36,
+   "orig_lang": "sv",
+   "orig_text": "Ja, njurarna bildar mindre erytropoetin. Järn intravenöst och vid behov EPO-sprutor höjer blodvärdet mot 100 till 115.",
+   "answer_start": 299.66,
+   "answer_lang": "en",
+   "answer_text": "Yes, the kidneys produce less erythropoietin. Intravenous iron and, if needed, EPO injections raise the blood count towards one hundred to one hundred fifteen.",
+   "end": 311.59
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 313.09,
+   "orig_lang": "en",
+   "orig_text": "Phosphate and PTH were high. Should I change my diet?",
+   "answer_start": 323.46,
+   "answer_lang": "sv",
+   "answer_text": "Fosfat och PTH var höga. Ska jag ändra kosten?",
+   "end": 329.97
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 331.47,
+   "orig_lang": "sv",
+   "orig_text": "Fosfat 1,62 och PTH 18 tyder på sekundär hyperparatyreoidism. Dietist hjälper med fosfat, salt under fem gram och protein cirka 0,8 gram per kilo.",
+   "answer_start": 358.06,
+   "answer_lang": "en",
+   "answer_text": "Phosphate one point six two and PTH eighteen suggest secondary hyperparathyroidism. A dietitian helps with phosphate, salt under five grams and protein about zero point eight grams per kilo.",
+   "end": 371.76
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 373.26,
+   "orig_lang": "en",
+   "orig_text": "Which medicines should I avoid? I take ibuprofen for back pain.",
+   "answer_start": 384.43,
+   "answer_lang": "sv",
+   "answer_text": "Vilka mediciner ska jag undvika? Jag tar ibuprofen mot ryggvärk.",
+   "end": 391.46
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 392.96,
+   "orig_lang": "sv",
+   "orig_text": "Undvik NSAID helt, de kan försämra njurfunktionen akut. Paracetamol upp till tre gram per dygn är säkrare. Informera alltid om njursjukdomen före röntgen med kontrast.",
+   "answer_start": 420.88,
+   "answer_lang": "en",
+   "answer_text": "Avoid NSAIDs completely — they can worsen kidney function acutely. Paracetamol up to three grams per day is safer. Always inform about the kidney disease before X-rays with contrast.",
+   "end": 435.08
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 436.58,
+   "orig_lang": "en",
+   "orig_text": "When is dialysis needed? I am afraid of ending up there soon.",
+   "answer_start": 447.19,
+   "answer_lang": "sv",
+   "answer_text": "När behövs dialys? Jag är rädd att hamna där snart.",
+   "end": 452.93
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 454.43,
+   "orig_lang": "sv",
+   "orig_text": "Dialys planeras vanligen vid eGFR under 10 till 15 med symtom som illamående, vätskeöverskott eller högt kalium. Vi förbereder i god tid och diskuterar transplantation.",
+   "answer_start": 480.0,
+   "answer_lang": "en",
+   "answer_text": "Dialysis is usually planned with eGFR below ten to fifteen with symptoms such as nausea, fluid excess or high potassium. We prepare in good time and discuss transplantation.",
+   "end": 492.6
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 494.1,
+   "orig_lang": "en",
+   "orig_text": "Then I will stop ibuprofen and keep a blood pressure diary at home for seven days.",
+   "answer_start": 505.03,
+   "answer_lang": "sv",
+   "answer_text": "Då slutar jag med ibuprofen och för blodtrycksdagbok hemma i sju dagar.",
+   "end": 511.07
+  }
+ ],
+ "duration": 513.4
+}

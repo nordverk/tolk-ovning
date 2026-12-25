@@ -1,0 +1,316 @@
+{
+ "title": "跨科：临终关怀 (Palliativ vård)",
+ "lang": "en",
+ "priority": 107,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Vi träffas för ett brytpunktssamtal. Sjukdomen går inte längre att bromsa, och fokus blir livskvalitet och symtomlindring.",
+   "en": "We meet for a turning-point conversation. The disease can no longer be slowed, and the focus becomes quality of life and symptom relief."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag förstår. Jag vill vara hemma med familjen, inte kopplad till maskiner på sjukhus.",
+   "en": "I understand. I want to be at home with my family, not connected to machines in hospital."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då planerar vi vård i hemmet med ASIH-teamet, som besöker dig dagligen och kan nås dygnet runt på telefon.",
+   "en": "Then we plan care at home with the ASIH team, which visits you daily and can be reached around the clock by telephone."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Smärtan kommer i vågor och jag blir andfådd av att bara gå till toaletten.",
+   "en": "The pain comes in waves and I become short of breath just walking to the toilet."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Morfin hjälper både mot smärta och andnöd. Vi kan ge det som pump under huden så att du slipper svälja tabletter.",
+   "en": "Morphine helps both pain and breathlessness. We can give it as a pump under the skin so you avoid swallowing tablets."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är rädd för att kvävas på slutet. Kan ni lova att jag inte lider?",
+   "en": "I am afraid of suffocating at the end. Can you promise I will not suffer?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi kan inte lova allt, men vi har läkemedel mot ångest, illamående och rosslig andning redo i hemmet. Målet är att du ska vara lugn och smärtfri.",
+   "en": "We cannot promise everything, but we have medicines against anxiety, nausea and rattling breathing ready at home. The goal is for you to be calm and pain-free."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag fortsätta med alla mina hjärtmediciner och blodprover?",
+   "en": "Should I continue all my heart medicines and blood tests?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi sätter ut läkemedel som inte längre hjälper eller ger biverkningar. Inga rutinprover eller blodtrycksmätningar som inte ändrar vården.",
+   "en": "We stop medicines that no longer help or cause side effects. No routine tests or blood pressure measurements that do not change care."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om hjärtat stannar, ska ni försöka återuppliva mig?",
+   "en": "If my heart stops, will you try to resuscitate me?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi har dokumenterat beslutet att inte göra hjärt-lungräddning, eftersom det inte skulle hjälpa vid din sjukdom och kan orsaka lidande. Beslutet är taget tillsammans med dig och familjen.",
+   "en": "We have documented the decision not to do cardiopulmonary resuscitation, because it would not help with your disease and can cause suffering. The decision was made together with you and your family."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Maten smakar ingenting och jag orkar bara några skedar soppa.",
+   "en": "Food tastes of nothing and I can only manage a few spoonfuls of soup."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ät det du njuter av i små portioner. Dropp och sondmat förlänger inte livet i detta skede och kan ge svullnad; munvård och fuktade läppar lindrar törst.",
+   "en": "Eat what you enjoy in small portions. Drips and tube feeding do not prolong life at this stage and can cause swelling; mouth care and moistened lips relieve thirst."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Mina barn vill vaka hos mig. Får de vara här hela tiden?",
+   "en": "My children want to keep vigil with me. Can they be here all the time?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, anhöriga får vara hos dig dygnet runt. Kommunen kan erbjuda vak och avlösning så att de också får sova.",
+   "en": "Yes, relatives may be with you around the clock. The municipality can offer vigil and respite so they can sleep too."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer när jag dör hemma? Vem ringer familjen?",
+   "en": "What happens when I die at home? Who does the family call?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Familjen ringer ASIH-teamet, inte 112. En läkare konstaterar dödsfallet och skriver dödsbeviset. Det finns ingen brådska att flytta kroppen.",
+   "en": "The family calls the ASIH team, not one one two. A doctor confirms the death and writes the death certificate. There is no hurry to move the body."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Det känns tryggt att veta planen och att jag får vara hemma.",
+   "en": "Thank you. It feels reassuring to know the plan and that I can be at home."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vi träffas för ett brytpunktssamtal. Sjukdomen går inte längre att bromsa, och fokus blir livskvalitet och symtomlindring.",
+   "answer_start": 18.72,
+   "answer_lang": "en",
+   "answer_text": "We meet for a turning-point conversation. The disease can no longer be slowed, and the focus becomes quality of life and symptom relief.",
+   "end": 28.22
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 29.72,
+   "orig_lang": "en",
+   "orig_text": "I understand. I want to be at home with my family, not connected to machines in hospital.",
+   "answer_start": 42.76,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår. Jag vill vara hemma med familjen, inte kopplad till maskiner på sjukhus.",
+   "end": 50.35
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 51.85,
+   "orig_lang": "sv",
+   "orig_text": "Då planerar vi vård i hemmet med ASIH-teamet, som besöker dig dagligen och kan nås dygnet runt på telefon.",
+   "answer_start": 66.23,
+   "answer_lang": "en",
+   "answer_text": "Then we plan care at home with the ASIH team, which visits you daily and can be reached around the clock by telephone.",
+   "end": 73.57
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 75.07,
+   "orig_lang": "en",
+   "orig_text": "The pain comes in waves and I become short of breath just walking to the toilet.",
+   "answer_start": 84.79,
+   "answer_lang": "sv",
+   "answer_text": "Smärtan kommer i vågor och jag blir andfådd av att bara gå till toaletten.",
+   "end": 90.46
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 91.96,
+   "orig_lang": "sv",
+   "orig_text": "Morfin hjälper både mot smärta och andnöd. Vi kan ge det som pump under huden så att du slipper svälja tabletter.",
+   "answer_start": 109.14,
+   "answer_lang": "en",
+   "answer_text": "Morphine helps both pain and breathlessness. We can give it as a pump under the skin so you avoid swallowing tablets.",
+   "end": 117.45
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 118.95,
+   "orig_lang": "en",
+   "orig_text": "I am afraid of suffocating at the end. Can you promise I will not suffer?",
+   "answer_start": 130.16,
+   "answer_lang": "sv",
+   "answer_text": "Jag är rädd för att kvävas på slutet. Kan ni lova att jag inte lider?",
+   "end": 136.61
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 138.11,
+   "orig_lang": "sv",
+   "orig_text": "Vi kan inte lova allt, men vi har läkemedel mot ångest, illamående och rosslig andning redo i hemmet. Målet är att du ska vara lugn och smärtfri.",
+   "answer_start": 160.02,
+   "answer_lang": "en",
+   "answer_text": "We cannot promise everything, but we have medicines against anxiety, nausea and rattling breathing ready at home. The goal is for you to be calm and pain-free.",
+   "end": 171.03
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 172.53,
+   "orig_lang": "en",
+   "orig_text": "Should I continue all my heart medicines and blood tests?",
+   "answer_start": 180.8,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag fortsätta med alla mina hjärtmediciner och blodprover?",
+   "end": 185.63
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 187.13,
+   "orig_lang": "sv",
+   "orig_text": "Vi sätter ut läkemedel som inte längre hjälper eller ger biverkningar. Inga rutinprover eller blodtrycksmätningar som inte ändrar vården.",
+   "answer_start": 206.84,
+   "answer_lang": "en",
+   "answer_text": "We stop medicines that no longer help or cause side effects. No routine tests or blood pressure measurements that do not change care.",
+   "end": 216.47
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 217.97,
+   "orig_lang": "en",
+   "orig_text": "If my heart stops, will you try to resuscitate me?",
+   "answer_start": 225.53,
+   "answer_lang": "sv",
+   "answer_text": "Om hjärtat stannar, ska ni försöka återuppliva mig?",
+   "end": 230.37
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 231.87,
+   "orig_lang": "sv",
+   "orig_text": "Vi har dokumenterat beslutet att inte göra hjärt-lungräddning, eftersom det inte skulle hjälpa vid din sjukdom och kan orsaka lidande. Beslutet är taget tillsammans med dig och familjen.",
+   "answer_start": 255.79,
+   "answer_lang": "en",
+   "answer_text": "We have documented the decision not to do cardiopulmonary resuscitation, because it would not help with your disease and can cause suffering. The decision was made together with you and your family.",
+   "end": 268.01
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 269.51,
+   "orig_lang": "en",
+   "orig_text": "Food tastes of nothing and I can only manage a few spoonfuls of soup.",
+   "answer_start": 278.76,
+   "answer_lang": "sv",
+   "answer_text": "Maten smakar ingenting och jag orkar bara några skedar soppa.",
+   "end": 283.76
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 285.26,
+   "orig_lang": "sv",
+   "orig_text": "Ät det du njuter av i små portioner. Dropp och sondmat förlänger inte livet i detta skede och kan ge svullnad; munvård och fuktade läppar lindrar törst.",
+   "answer_start": 307.87,
+   "answer_lang": "en",
+   "answer_text": "Eat what you enjoy in small portions. Drips and tube feeding do not prolong life at this stage and can cause swelling; mouth care and moistened lips relieve thirst.",
+   "end": 318.88
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 320.38,
+   "orig_lang": "en",
+   "orig_text": "My children want to keep vigil with me. Can they be here all the time?",
+   "answer_start": 331.17,
+   "answer_lang": "sv",
+   "answer_text": "Mina barn vill vaka hos mig. Får de vara här hela tiden?",
+   "end": 337.45
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 338.95,
+   "orig_lang": "sv",
+   "orig_text": "Ja, anhöriga får vara hos dig dygnet runt. Kommunen kan erbjuda vak och avlösning så att de också får sova.",
+   "answer_start": 356.6,
+   "answer_lang": "en",
+   "answer_text": "Yes, relatives may be with you around the clock. The municipality can offer vigil and respite so they can sleep too.",
+   "end": 365.19
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 366.69,
+   "orig_lang": "en",
+   "orig_text": "What happens when I die at home? Who does the family call?",
+   "answer_start": 376.78,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer när jag dör hemma? Vem ringer familjen?",
+   "end": 382.54
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 384.04,
+   "orig_lang": "sv",
+   "orig_text": "Familjen ringer ASIH-teamet, inte 112. En läkare konstaterar dödsfallet och skriver dödsbeviset. Det finns ingen brådska att flytta kroppen.",
+   "answer_start": 408.26,
+   "answer_lang": "en",
+   "answer_text": "The family calls the ASIH team, not one one two. A doctor confirms the death and writes the death certificate. There is no hurry to move the body.",
+   "end": 419.85
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 421.35,
+   "orig_lang": "en",
+   "orig_text": "Thank you. It feels reassuring to know the plan and that I can be at home.",
+   "answer_start": 432.47,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Det känns tryggt att veta planen och att jag får vara hemma.",
+   "end": 438.28
+  }
+ ],
+ "duration": 440.6
+}

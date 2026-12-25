@@ -1,0 +1,316 @@
+{
+ "title": "跨科：居家护理评估 (Hemsjukvård – bedömning)",
+ "lang": "en",
+ "priority": 111,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Jag är distriktssköterska från hemsjukvården och gör en första bedömning hemma hos dig. Hur har såret på benet varit?",
+   "en": "I am a district nurse from home healthcare and am doing a first assessment at your home. How has the wound on your leg been?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Bensåret har funnits i tre månader och vätskar mycket. Förbandet blir genomblött varje dag.",
+   "en": "The leg ulcer has existed for three months and oozes a lot. The dressing becomes soaked through every day."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är ett venöst bensår på grund av dålig blodcirkulation i venerna. Vi mäter såret, fyra gånger sex centimeter, och fotpulsen är kännbar.",
+   "en": "It is a venous leg ulcer due to poor blood circulation in the veins. We measure the wound, four by six centimetres, and the foot pulse is palpable."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kompressionsstrumporna gör ont och jag får inte på dem själv.",
+   "en": "The compression stockings hurt and I cannot put them on myself."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kompression är huvudbehandlingen för att minska svullnad och läka såret. Vi provar kompressionslinda som hemtjänsten byter, och du får en påtagare som hjälpmedel.",
+   "en": "Compression is the main treatment to reduce swelling and heal the wound. We try a compression bandage that home care changes, and you get a stocking aid."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har diabetes och tar insulin. Blodsockret var fjorton i morse.",
+   "en": "I have diabetes and take insulin. Blood sugar was fourteen this morning."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Högt blodsocker fördröjer sårläkning. Hemsjukvården kan ge insulinet morgon och kväll tills dosen är stabil, och vi kontrollerar fötterna för trycksår.",
+   "en": "High blood sugar delays wound healing. Home healthcare can give insulin morning and evening until the dose is stable, and we check your feet for pressure sores."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag äter lite eftersom maten smakar illa sedan jag började med nya medicinen.",
+   "en": "I eat little because food tastes bad since I started the new medicine."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi gör en nutritionsbedömning, MNA. Proteinrik mat och näringsdryck två gånger om dagen hjälper sårläkningen; dietisten kopplas in.",
+   "en": "We do a nutrition assessment, MNA. Protein-rich food and nutritional drinks twice a day help wound healing; the dietitian is involved."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur ofta kommer ni hem till mig? Jag vill inte ha folk här hela tiden.",
+   "en": "How often do you come to my home? I do not want people here all the time."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Till en början tre besök i veckan för såromläggning, måndag, onsdag och fredag förmiddag. När såret minskar trappar vi ner besöken.",
+   "en": "To begin with, three visits a week for wound dressing, Monday, Wednesday and Friday mornings. When the wound shrinks we taper visits."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad gör jag om såret börjar lukta illa eller jag får feber?",
+   "en": "What do I do if the wound starts to smell bad or I get fever?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då ringer du hemsjukvårdens nummer dygnet runt. Feber, ökad smärta och rodnad kan vara infektion som behöver antibiotika och läkarbedömning.",
+   "en": "Then call home healthcare's number around the clock. Fever, increased pain and redness can be infection needing antibiotics and doctor assessment."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har ramlat två gånger i köket. Mattan glider.",
+   "en": "I have fallen twice in the kitchen. The rug slides."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi gör en fallriskbedömning: ta bort lösa mattor, nattlampa i hallen och rollatorn inom räckhåll. Fysioterapeuten tränar balans med dig hemma.",
+   "en": "We do a fall-risk assessment: remove loose rugs, night light in the hall and rollator within reach. The physiotherapist trains balance with you at home."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Skrivs allt i journalen så att vårdcentralen ser det?",
+   "en": "Is everything written in the record so the health centre sees it?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, besöken dokumenteras och läkemedelslistan delas med din fasta vårdkontakt. Du kan läsa anteckningarna på 1177.",
+   "en": "Yes, visits are documented and the medication list shared with your fixed care contact. You can read the notes on eleven seventy-seven."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Okej, tre besök i veckan passar. Jag vill att såret läker så jag kan gå till affären igen.",
+   "en": "Okay, three visits a week suits me. I want the wound to heal so I can go to the shop again."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag är distriktssköterska från hemsjukvården och gör en första bedömning hemma hos dig. Hur har såret på benet varit?",
+   "answer_start": 17.27,
+   "answer_lang": "en",
+   "answer_text": "I am a district nurse from home healthcare and am doing a first assessment at your home. How has the wound on your leg been?",
+   "end": 25.5
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 27.0,
+   "orig_lang": "en",
+   "orig_text": "The leg ulcer has existed for three months and oozes a lot. The dressing becomes soaked through every day.",
+   "answer_start": 41.12,
+   "answer_lang": "sv",
+   "answer_text": "Bensåret har funnits i tre månader och vätskar mycket. Förbandet blir genomblött varje dag.",
+   "end": 49.88
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 51.38,
+   "orig_lang": "sv",
+   "orig_text": "Det är ett venöst bensår på grund av dålig blodcirkulation i venerna. Vi mäter såret, fyra gånger sex centimeter, och fotpulsen är kännbar.",
+   "answer_start": 73.07,
+   "answer_lang": "en",
+   "answer_text": "It is a venous leg ulcer due to poor blood circulation in the veins. We measure the wound, four by six centimetres, and the foot pulse is palpable.",
+   "end": 83.65
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 85.15,
+   "orig_lang": "en",
+   "orig_text": "The compression stockings hurt and I cannot put them on myself.",
+   "answer_start": 93.6,
+   "answer_lang": "sv",
+   "answer_text": "Kompressionsstrumporna gör ont och jag får inte på dem själv.",
+   "end": 98.41
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 99.91,
+   "orig_lang": "sv",
+   "orig_text": "Kompression är huvudbehandlingen för att minska svullnad och läka såret. Vi provar kompressionslinda som hemtjänsten byter, och du får en påtagare som hjälpmedel.",
+   "answer_start": 122.77,
+   "answer_lang": "en",
+   "answer_text": "Compression is the main treatment to reduce swelling and heal the wound. We try a compression bandage that home care changes, and you get a stocking aid.",
+   "end": 132.85
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 134.35,
+   "orig_lang": "en",
+   "orig_text": "I have diabetes and take insulin. Blood sugar was fourteen this morning.",
+   "answer_start": 146.31,
+   "answer_lang": "sv",
+   "answer_text": "Jag har diabetes och tar insulin. Blodsockret var fjorton i morse.",
+   "end": 153.59
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 155.09,
+   "orig_lang": "sv",
+   "orig_text": "Högt blodsocker fördröjer sårläkning. Hemsjukvården kan ge insulinet morgon och kväll tills dosen är stabil, och vi kontrollerar fötterna för trycksår.",
+   "answer_start": 176.97,
+   "answer_lang": "en",
+   "answer_text": "High blood sugar delays wound healing. Home healthcare can give insulin morning and evening until the dose is stable, and we check your feet for pressure sores.",
+   "end": 187.29
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 188.79,
+   "orig_lang": "en",
+   "orig_text": "I eat little because food tastes bad since I started the new medicine.",
+   "answer_start": 198.23,
+   "answer_lang": "sv",
+   "answer_text": "Jag äter lite eftersom maten smakar illa sedan jag började med nya medicinen.",
+   "end": 204.02
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 205.52,
+   "orig_lang": "sv",
+   "orig_text": "Vi gör en nutritionsbedömning, MNA. Proteinrik mat och näringsdryck två gånger om dagen hjälper sårläkningen; dietisten kopplas in.",
+   "answer_start": 226.59,
+   "answer_lang": "en",
+   "answer_text": "We do a nutrition assessment, MNA. Protein-rich food and nutritional drinks twice a day help wound healing; the dietitian is involved.",
+   "end": 236.93
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 238.43,
+   "orig_lang": "en",
+   "orig_text": "How often do you come to my home? I do not want people here all the time.",
+   "answer_start": 250.25,
+   "answer_lang": "sv",
+   "answer_text": "Hur ofta kommer ni hem till mig? Jag vill inte ha folk här hela tiden.",
+   "end": 256.62
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 258.12,
+   "orig_lang": "sv",
+   "orig_text": "Till en början tre besök i veckan för såromläggning, måndag, onsdag och fredag förmiddag. När såret minskar trappar vi ner besöken.",
+   "answer_start": 278.64,
+   "answer_lang": "en",
+   "answer_text": "To begin with, three visits a week for wound dressing, Monday, Wednesday and Friday mornings. When the wound shrinks we taper visits.",
+   "end": 288.72
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 290.22,
+   "orig_lang": "en",
+   "orig_text": "What do I do if the wound starts to smell bad or I get fever?",
+   "answer_start": 299.33,
+   "answer_lang": "sv",
+   "answer_text": "Vad gör jag om såret börjar lukta illa eller jag får feber?",
+   "end": 304.06
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 305.56,
+   "orig_lang": "sv",
+   "orig_text": "Då ringer du hemsjukvårdens nummer dygnet runt. Feber, ökad smärta och rodnad kan vara infektion som behöver antibiotika och läkarbedömning.",
+   "answer_start": 327.15,
+   "answer_lang": "en",
+   "answer_text": "Then call home healthcare's number around the clock. Fever, increased pain and redness can be infection needing antibiotics and doctor assessment.",
+   "end": 337.4
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 338.9,
+   "orig_lang": "en",
+   "orig_text": "I have fallen twice in the kitchen. The rug slides.",
+   "answer_start": 348.52,
+   "answer_lang": "sv",
+   "answer_text": "Jag har ramlat två gånger i köket. Mattan glider.",
+   "end": 354.31
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 355.81,
+   "orig_lang": "sv",
+   "orig_text": "Vi gör en fallriskbedömning: ta bort lösa mattor, nattlampa i hallen och rollatorn inom räckhåll. Fysioterapeuten tränar balans med dig hemma.",
+   "answer_start": 377.46,
+   "answer_lang": "en",
+   "answer_text": "We do a fall-risk assessment: remove loose rugs, night light in the hall and rollator within reach. The physiotherapist trains balance with you at home.",
+   "end": 388.26
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 389.76,
+   "orig_lang": "en",
+   "orig_text": "Is everything written in the record so the health centre sees it?",
+   "answer_start": 397.7,
+   "answer_lang": "sv",
+   "answer_text": "Skrivs allt i journalen så att vårdcentralen ser det?",
+   "end": 402.26
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 403.76,
+   "orig_lang": "sv",
+   "orig_text": "Ja, besöken dokumenteras och läkemedelslistan delas med din fasta vårdkontakt. Du kan läsa anteckningarna på 1177.",
+   "answer_start": 424.7,
+   "answer_lang": "en",
+   "answer_text": "Yes, visits are documented and the medication list shared with your fixed care contact. You can read the notes on eleven seventy-seven.",
+   "end": 434.06
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 435.56,
+   "orig_lang": "en",
+   "orig_text": "Okay, three visits a week suits me. I want the wound to heal so I can go to the shop again.",
+   "answer_start": 448.83,
+   "answer_lang": "sv",
+   "answer_text": "Okej, tre besök i veckan passar. Jag vill att såret läker så jag kan gå till affären igen.",
+   "end": 456.98
+  }
+ ],
+ "duration": 459.27
+}

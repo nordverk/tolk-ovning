@@ -1,0 +1,214 @@
+{
+ "title": "医疗通用01 身份核对与就诊原因 (Identitetskontroll och besöksorsak)",
+ "lang": "en",
+ "priority": -50,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Hej och välkommen. Innan vi börjar kontrollerar jag din identitet. Kan du säga ditt namn och personnummer?",
+   "en": "Hello and welcome. Before we begin, I'll check your identity. Can you tell me your name and personal identity number?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag heter Li Wei, personnummer åttiofem noll tre fjorton, fem sex sju åtta.",
+   "en": "My name is Li Wei, personal identity number eighty-five zero three fourteen, five six seven eight."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tack. Stämmer adressen och telefonnumret i journalen fortfarande, eller har du flyttat?",
+   "en": "Thank you. Are the address and phone number in your medical record still correct, or have you moved?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag flyttade förra månaden. Den nya adressen står på lappen jag gav till receptionen.",
+   "en": "I moved last month. The new address is on the note I gave to reception."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Bra, vi uppdaterar det. Vad är den viktigaste anledningen till att du söker vård i dag?",
+   "en": "Good, we'll update that. What is the most important reason you're seeking care today?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har haft ont i magen i tre dagar och feber på kvällarna. Jag är orolig att det är något allvarligt.",
+   "en": "I've had stomach pain for three days and a fever in the evenings. I'm worried it might be something serious."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi ska undersöka det noggrant. Vem är din närmaste anhörig om vi behöver kontakta någon?",
+   "en": "We'll examine it carefully. Who is your closest relative if we need to contact someone?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min fru är närmast anhörig. Hennes nummer finns i min telefon, jag kan visa det.",
+   "en": "My wife is my closest relative. Her number is in my phone, I can show you."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag noterar också i journalen att du behöver tolk på mandarin vid framtida besök.",
+   "en": "I'll also note in your record that you need an interpreter in Mandarin for future visits."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, det underlättar. Ibland förstår jag vardagssvenska, men medicinska ord är svåra.",
+   "en": "Thank you, that will help. Sometimes I understand everyday Swedish, but medical words are difficult."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är helt okej. Säg till om något är oklart under undersökningen, så förklarar jag igen.",
+   "en": "That's completely fine. Tell me if anything is unclear during the examination and I'll explain again."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Okej. Jag har också med mig listan på mina mediciner, som ni bad om i kallelsen.",
+   "en": "Okay. I've also brought the list of my medicines, as you asked for in the appointment letter."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej och välkommen. Innan vi börjar kontrollerar jag din identitet. Kan du säga ditt namn och personnummer?",
+   "answer_start": 18.67,
+   "answer_lang": "en",
+   "answer_text": "Hello and welcome. Before we begin, I'll check your identity. Can you tell me your name and personal identity number?",
+   "end": 27.89
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 29.39,
+   "orig_lang": "en",
+   "orig_text": "My name is Li Wei, personal identity number eighty-five zero three fourteen, five six seven eight.",
+   "answer_start": 43.27,
+   "answer_lang": "sv",
+   "answer_text": "Jag heter Li Wei, personnummer åttiofem noll tre fjorton, fem sex sju åtta.",
+   "end": 50.89
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 52.39,
+   "orig_lang": "sv",
+   "orig_text": "Tack. Stämmer adressen och telefonnumret i journalen fortfarande, eller har du flyttat?",
+   "answer_start": 67.18,
+   "answer_lang": "en",
+   "answer_text": "Thank you. Are the address and phone number in your medical record still correct, or have you moved?",
+   "end": 74.35
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 75.85,
+   "orig_lang": "en",
+   "orig_text": "I moved last month. The new address is on the note I gave to reception.",
+   "answer_start": 87.02,
+   "answer_lang": "sv",
+   "answer_text": "Jag flyttade förra månaden. Den nya adressen står på lappen jag gav till receptionen.",
+   "end": 94.65
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 96.15,
+   "orig_lang": "sv",
+   "orig_text": "Bra, vi uppdaterar det. Vad är den viktigaste anledningen till att du söker vård i dag?",
+   "answer_start": 110.49,
+   "answer_lang": "en",
+   "answer_text": "Good, we'll update that. What is the most important reason you're seeking care today?",
+   "end": 117.02
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 118.52,
+   "orig_lang": "en",
+   "orig_text": "I've had stomach pain for three days and a fever in the evenings. I'm worried it might be something serious.",
+   "answer_start": 133.06,
+   "answer_lang": "sv",
+   "answer_text": "Jag har haft ont i magen i tre dagar och feber på kvällarna. Jag är orolig att det är något allvarligt.",
+   "end": 141.66
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 143.16,
+   "orig_lang": "sv",
+   "orig_text": "Vi ska undersöka det noggrant. Vem är din närmaste anhörig om vi behöver kontakta någon?",
+   "answer_start": 157.95,
+   "answer_lang": "en",
+   "answer_text": "We'll examine it carefully. Who is your closest relative if we need to contact someone?",
+   "end": 164.41
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 165.91,
+   "orig_lang": "en",
+   "orig_text": "My wife is my closest relative. Her number is in my phone, I can show you.",
+   "answer_start": 178.34,
+   "answer_lang": "sv",
+   "answer_text": "Min fru är närmast anhörig. Hennes nummer finns i min telefon, jag kan visa det.",
+   "end": 186.0
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 187.5,
+   "orig_lang": "sv",
+   "orig_text": "Jag noterar också i journalen att du behöver tolk på mandarin vid framtida besök.",
+   "answer_start": 199.35,
+   "answer_lang": "en",
+   "answer_text": "I'll also note in your record that you need an interpreter in Mandarin for future visits.",
+   "end": 204.92
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 206.42,
+   "orig_lang": "en",
+   "orig_text": "Thank you, that will help. Sometimes I understand everyday Swedish, but medical words are difficult.",
+   "answer_start": 220.72,
+   "answer_lang": "sv",
+   "answer_text": "Tack, det underlättar. Ibland förstår jag vardagssvenska, men medicinska ord är svåra.",
+   "end": 229.76
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 231.26,
+   "orig_lang": "sv",
+   "orig_text": "Det är helt okej. Säg till om något är oklart under undersökningen, så förklarar jag igen.",
+   "answer_start": 246.2,
+   "answer_lang": "en",
+   "answer_text": "That's completely fine. Tell me if anything is unclear during the examination and I'll explain again.",
+   "end": 253.78
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 255.28,
+   "orig_lang": "en",
+   "orig_text": "Okay. I've also brought the list of my medicines, as you asked for in the appointment letter.",
+   "answer_start": 267.81,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Jag har också med mig listan på mina mediciner, som ni bad om i kallelsen.",
+   "end": 274.94
+  }
+ ],
+ "duration": 277.0
+}

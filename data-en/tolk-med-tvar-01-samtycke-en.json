@@ -1,0 +1,316 @@
+{
+ "title": "跨科：手术知情同意与风险 (Samtycke – operation och risker)",
+ "lang": "en",
+ "priority": 104,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Innan vi bokar galloperationen ska vi gå igenom nytta, risker och alternativ, så att du kan ge ett informerat samtycke.",
+   "en": "Before we book gallbladder surgery we will go through benefits, risks and alternatives, so you can give informed consent."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har haft tre gallstensanfall med smärta under höger revben och illamående. Jag vill slippa dem.",
+   "en": "I have had three gallstone attacks with pain under my right ribs and nausea. I want to be rid of them."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Operationen, laparoskopisk kolecystektomi, tar bort gallblåsan genom fyra små hål. De flesta åker hem samma dag eller dagen efter.",
+   "en": "The operation, laparoscopic cholecystectomy, removes the gallbladder through four small holes. Most people go home the same day or the day after."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka risker finns det? Jag vill veta även de ovanliga.",
+   "en": "What risks are there? I want to know even the uncommon ones."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vanliga risker är blödning, infektion i såren och galläckage. En allvarlig men ovanlig risk, ungefär tre på tusen, är skada på gallgången som kan kräva större operation.",
+   "en": "Common risks are bleeding, wound infection and bile leakage. A serious but uncommon risk, about three in a thousand, is damage to the bile duct which may require bigger surgery."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan operationen behöva göras öppen i stället för titthål?",
+   "en": "Can the operation need to be done open instead of keyhole?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, hos ungefär fem procent konverterar vi till öppen operation om inflammationen är svår eller anatomin oklar. Det ger längre återhämtning, fyra till sex veckor.",
+   "en": "Yes, in about five percent we convert to open surgery if inflammation is severe or anatomy unclear. That gives longer recovery, four to six weeks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det alternativ till operation? Kan stenarna lösas upp med medicin?",
+   "en": "Are there alternatives to surgery? Can stones be dissolved with medicine?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Läkemedel fungerar dåligt för de flesta gallstenar. Alternativet är att avvakta med fettsnål kost, men risken för nya anfall, inflammation och gulsot kvarstår.",
+   "en": "Medicine works poorly for most gallstones. The alternative is to wait with a low-fat diet, but the risk of new attacks, inflammation and jaundice remains."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tar blodförtunnande och har diabetes. Ökar det riskerna för mig?",
+   "en": "I take blood thinners and have diabetes. Does that increase risks for me?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, något. Vi pausar blodförtunnande enligt plan, ger antibiotikaprofylax och kontrollerar blodsockret noggrant under vårdtiden.",
+   "en": "Yes, somewhat. We pause blood thinners according to plan, give antibiotic prophylaxis and check blood sugar carefully during the stay."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Måste jag bestämma mig i dag? Jag vill prata med min familj först.",
+   "en": "Do I have to decide today? I want to talk to my family first."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, du har rätt till betänketid. Du får skriftlig information på ditt språk och kan ringa oss med frågor innan du skriver under.",
+   "en": "No, you have the right to time to think. You get written information in your language and can call us with questions before you sign."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om jag ångrar mig på operationsdagen, kan jag säga nej då?",
+   "en": "If I change my mind on the day of surgery, can I say no then?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, samtycket kan återkallas när som helst före narkosen. Ingen operation görs mot din vilja.",
+   "en": "Yes, consent can be withdrawn at any time before anaesthesia. No operation is done against your will."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vem opererar och hur erfaren är kirurgen?",
+   "en": "Who operates and how experienced is the surgeon?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "En specialist i kirurgi med över femhundra sådana operationer. En läkare under utbildning kan assistera under handledning, vilket vi dokumenterar i journalen.",
+   "en": "A specialist in surgery with over five hundred such operations. A doctor in training may assist under supervision, which we document in the record."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då skriver jag under efter att ha läst hemma. Tack för att ni inte pressade mig.",
+   "en": "Then I will sign after reading at home. Thank you for not pressuring me."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Innan vi bokar galloperationen ska vi gå igenom nytta, risker och alternativ, så att du kan ge ett informerat samtycke.",
+   "answer_start": 15.3,
+   "answer_lang": "en",
+   "answer_text": "Before we book gallbladder surgery we will go through benefits, risks and alternatives, so you can give informed consent.",
+   "end": 23.2
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 24.7,
+   "orig_lang": "en",
+   "orig_text": "I have had three gallstone attacks with pain under my right ribs and nausea. I want to be rid of them.",
+   "answer_start": 38.44,
+   "answer_lang": "sv",
+   "answer_text": "Jag har haft tre gallstensanfall med smärta under höger revben och illamående. Jag vill slippa dem.",
+   "end": 47.06
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 48.56,
+   "orig_lang": "sv",
+   "orig_text": "Operationen, laparoskopisk kolecystektomi, tar bort gallblåsan genom fyra små hål. De flesta åker hem samma dag eller dagen efter.",
+   "answer_start": 70.62,
+   "answer_lang": "en",
+   "answer_text": "The operation, laparoscopic cholecystectomy, removes the gallbladder through four small holes. Most people go home the same day or the day after.",
+   "end": 81.51
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 83.01,
+   "orig_lang": "en",
+   "orig_text": "What risks are there? I want to know even the uncommon ones.",
+   "answer_start": 92.68,
+   "answer_lang": "sv",
+   "answer_text": "Vilka risker finns det? Jag vill veta även de ovanliga.",
+   "end": 98.92
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 100.42,
+   "orig_lang": "sv",
+   "orig_text": "Vanliga risker är blödning, infektion i såren och galläckage. En allvarlig men ovanlig risk, ungefär tre på tusen, är skada på gallgången som kan kräva större operation.",
+   "answer_start": 124.92,
+   "answer_lang": "en",
+   "answer_text": "Common risks are bleeding, wound infection and bile leakage. A serious but uncommon risk, about three in a thousand, is damage to the bile duct which may require bigger surgery.",
+   "end": 137.25
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 138.75,
+   "orig_lang": "en",
+   "orig_text": "Can the operation need to be done open instead of keyhole?",
+   "answer_start": 146.45,
+   "answer_lang": "sv",
+   "answer_text": "Kan operationen behöva göras öppen i stället för titthål?",
+   "end": 151.48
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 152.98,
+   "orig_lang": "sv",
+   "orig_text": "Ja, hos ungefär fem procent konverterar vi till öppen operation om inflammationen är svår eller anatomin oklar. Det ger längre återhämtning, fyra till sex veckor.",
+   "answer_start": 177.23,
+   "answer_lang": "en",
+   "answer_text": "Yes, in about five percent we convert to open surgery if inflammation is severe or anatomy unclear. That gives longer recovery, four to six weeks.",
+   "end": 188.42
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 189.92,
+   "orig_lang": "en",
+   "orig_text": "Are there alternatives to surgery? Can stones be dissolved with medicine?",
+   "answer_start": 200.81,
+   "answer_lang": "sv",
+   "answer_text": "Finns det alternativ till operation? Kan stenarna lösas upp med medicin?",
+   "end": 208.23
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 209.73,
+   "orig_lang": "sv",
+   "orig_text": "Läkemedel fungerar dåligt för de flesta gallstenar. Alternativet är att avvakta med fettsnål kost, men risken för nya anfall, inflammation och gulsot kvarstår.",
+   "answer_start": 233.52,
+   "answer_lang": "en",
+   "answer_text": "Medicine works poorly for most gallstones. The alternative is to wait with a low-fat diet, but the risk of new attacks, inflammation and jaundice remains.",
+   "end": 244.84
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 246.34,
+   "orig_lang": "en",
+   "orig_text": "I take blood thinners and have diabetes. Does that increase risks for me?",
+   "answer_start": 258.21,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar blodförtunnande och har diabetes. Ökar det riskerna för mig?",
+   "end": 265.1
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 266.6,
+   "orig_lang": "sv",
+   "orig_text": "Ja, något. Vi pausar blodförtunnande enligt plan, ger antibiotikaprofylax och kontrollerar blodsockret noggrant under vårdtiden.",
+   "answer_start": 287.68,
+   "answer_lang": "en",
+   "answer_text": "Yes, somewhat. We pause blood thinners according to plan, give antibiotic prophylaxis and check blood sugar carefully during the stay.",
+   "end": 297.56
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 299.06,
+   "orig_lang": "en",
+   "orig_text": "Do I have to decide today? I want to talk to my family first.",
+   "answer_start": 309.81,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag bestämma mig i dag? Jag vill prata med min familj först.",
+   "end": 316.17
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 317.67,
+   "orig_lang": "sv",
+   "orig_text": "Nej, du har rätt till betänketid. Du får skriftlig information på ditt språk och kan ringa oss med frågor innan du skriver under.",
+   "answer_start": 337.07,
+   "answer_lang": "en",
+   "answer_text": "No, you have the right to time to think. You get written information in your language and can call us with questions before you sign.",
+   "end": 346.02
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 347.52,
+   "orig_lang": "en",
+   "orig_text": "If I change my mind on the day of surgery, can I say no then?",
+   "answer_start": 356.44,
+   "answer_lang": "sv",
+   "answer_text": "Om jag ångrar mig på operationsdagen, kan jag säga nej då?",
+   "end": 361.29
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 362.79,
+   "orig_lang": "sv",
+   "orig_text": "Ja, samtycket kan återkallas när som helst före narkosen. Ingen operation görs mot din vilja.",
+   "answer_start": 379.47,
+   "answer_lang": "en",
+   "answer_text": "Yes, consent can be withdrawn at any time before anaesthesia. No operation is done against your will.",
+   "end": 387.55
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 389.05,
+   "orig_lang": "en",
+   "orig_text": "Who operates and how experienced is the surgeon?",
+   "answer_start": 396.05,
+   "answer_lang": "sv",
+   "answer_text": "Vem opererar och hur erfaren är kirurgen?",
+   "end": 400.52
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 402.02,
+   "orig_lang": "sv",
+   "orig_text": "En specialist i kirurgi med över femhundra sådana operationer. En läkare under utbildning kan assistera under handledning, vilket vi dokumenterar i journalen.",
+   "answer_start": 425.01,
+   "answer_lang": "en",
+   "answer_text": "A specialist in surgery with over five hundred such operations. A doctor in training may assist under supervision, which we document in the record.",
+   "end": 435.52
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 437.02,
+   "orig_lang": "en",
+   "orig_text": "Then I will sign after reading at home. Thank you for not pressuring me.",
+   "answer_start": 448.0,
+   "answer_lang": "sv",
+   "answer_text": "Då skriver jag under efter att ha läst hemma. Tack för att ni inte pressade mig.",
+   "end": 454.7
+  }
+ ],
+ "duration": 457.04
+}

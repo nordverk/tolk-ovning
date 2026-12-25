@@ -1,0 +1,299 @@
+{
+ "title": "庇护调查面谈 (Asylutredning)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till asylutredningen. Jag är handläggare och här sitter ditt offentliga biträde. Tolken har tystnadsplikt.",
+   "en": "Welcome to the asylum investigation. I'm the case officer, and this is your public counsel. The interpreter is bound by confidentiality."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Jag är nervös, men jag ska försöka berätta allt i rätt ordning.",
+   "en": "Thank you. I'm nervous, but I'll try to tell everything in order."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Berätta med egna ord varför du lämnade ditt hemland och varför du inte kan återvända.",
+   "en": "Please tell me in your own words why you left your home country and why you can't return."
+  },
+  {
+   "speaker": "client",
+   "sv": "Polisen grep mig efter en demonstration i maj förra året. Jag satt häktad i elva dagar utan rättegång.",
+   "en": "Last May the police arrested me after a demonstration. I was detained for eleven days without trial."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vad hände under häktningen? Blev du utsatt för våld eller hot?",
+   "en": "What happened during detention? Were you subjected to violence or threats?"
+  },
+  {
+   "speaker": "client",
+   "sv": "De slog mig med batong och sa att jag skulle försvinna om jag fortsatte med politiken. Jag har ärr på ryggen.",
+   "en": "They beat me with batons and said if I continued with politics they'd make me disappear. I have scars on my back."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Efter frigivningen, vad gjorde du då? Flyttade du eller fortsatte du bo hemma?",
+   "en": "What did you do after being released? Did you move or keep living at home?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag gömde mig hos min kusin i en annan stad i tre månader. Polisen kom hem till mina föräldrar två gånger och frågade efter mig.",
+   "en": "I hid at my cousin's in another town for three months. The police came to my parents' home twice looking for me."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Har du några bevis, till exempel kallelse till förhör, läkarintyg eller bilder från demonstrationen?",
+   "en": "Do you have any evidence, such as a summons, medical certificate or photos from the demonstration?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Min syster har skickat bilder på kallelsen. Läkaren vågade inte skriva något intyg, men jag kan visa ärren.",
+   "en": "My sister sent a photo of the summons. The doctor didn't dare issue a certificate, but I can show the scars."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi kan vid behov begära en rättsmedicinsk undersökning för att dokumentera skadorna. Biträdet kan hjälpa dig med det.",
+   "en": "If necessary, we can request a forensic medical examination to document the injuries. Your counsel can help you arrange it."
+  },
+  {
+   "speaker": "client",
+   "sv": "Skulle myndigheterna i ditt hemland kunna skydda dig om du anmälde hoten?",
+   "en": "If you report the threats, can the authorities in your home country protect you?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Nej, det är ju polisen själv som hotar mig. Jag har ingenstans att vända mig.",
+   "en": "No, the police themselves are threatening me. I have nowhere to turn."
+  },
+  {
+   "speaker": "client",
+   "sv": "Finns det någon del av landet där du skulle kunna bo säkert, till exempel en storstad långt från hemorten?",
+   "en": "Is there anywhere in the country you could live safely, such as a big city far from home?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Polisen har mitt namn i sina register i hela landet. Jag skulle hittas var jag än registrerade mig.",
+   "en": "The police have my name in the national register system. Wherever I register, I'll be found."
+  },
+  {
+   "speaker": "client",
+   "sv": "Finns det något mer du vill tillägga innan vi avslutar? Du får läsa igenom protokollet med biträdet efteråt.",
+   "en": "Is there anything you'd like to add before we finish? Afterwards you can review the record together with your counsel."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Jag vill bara säga att jag berättat sanningen. Jag ber om skydd så att jag kan leva utan rädsla.",
+   "en": "I just want to say I'm telling the truth. I ask for protection so I can live without fear."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till asylutredningen. Jag är handläggare och här sitter ditt offentliga biträde. Tolken har tystnadsplikt.",
+   "answer_start": 20.17,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the asylum investigation. I'm the case officer, and this is your public counsel. The interpreter is bound by confidentiality.",
+   "end": 30.78
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 32.28,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I'm nervous, but I'll try to tell everything in order.",
+   "answer_start": 42.61,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag är nervös, men jag ska försöka berätta allt i rätt ordning.",
+   "end": 49.02
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 50.52,
+   "orig_lang": "sv",
+   "orig_text": "Berätta med egna ord varför du lämnade ditt hemland och varför du inte kan återvända.",
+   "answer_start": 62.1,
+   "answer_lang": "en",
+   "answer_text": "Please tell me in your own words why you left your home country and why you can't return.",
+   "end": 67.47
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 68.97,
+   "orig_lang": "en",
+   "orig_text": "Last May the police arrested me after a demonstration. I was detained for eleven days without trial.",
+   "answer_start": 83.37,
+   "answer_lang": "sv",
+   "answer_text": "Polisen grep mig efter en demonstration i maj förra året. Jag satt häktad i elva dagar utan rättegång.",
+   "end": 92.73
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 94.23,
+   "orig_lang": "sv",
+   "orig_text": "Vad hände under häktningen? Blev du utsatt för våld eller hot?",
+   "answer_start": 106.56,
+   "answer_lang": "en",
+   "answer_text": "What happened during detention? Were you subjected to violence or threats?",
+   "end": 112.49
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 113.99,
+   "orig_lang": "en",
+   "orig_text": "They beat me with batons and said if I continued with politics they'd make me disappear. I have scars on my back.",
+   "answer_start": 128.95,
+   "answer_lang": "sv",
+   "answer_text": "De slog mig med batong och sa att jag skulle försvinna om jag fortsatte med politiken. Jag har ärr på ryggen.",
+   "end": 137.02
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 138.52,
+   "orig_lang": "sv",
+   "orig_text": "Efter frigivningen, vad gjorde du då? Flyttade du eller fortsatte du bo hemma?",
+   "answer_start": 152.1,
+   "answer_lang": "en",
+   "answer_text": "What did you do after being released? Did you move or keep living at home?",
+   "end": 157.79
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 159.29,
+   "orig_lang": "en",
+   "orig_text": "I hid at my cousin's in another town for three months. The police came to my parents' home twice looking for me.",
+   "answer_start": 173.78,
+   "answer_lang": "sv",
+   "answer_text": "Jag gömde mig hos min kusin i en annan stad i tre månader. Polisen kom hem till mina föräldrar två gånger och frågade efter mig.",
+   "end": 184.01
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 185.51,
+   "orig_lang": "sv",
+   "orig_text": "Har du några bevis, till exempel kallelse till förhör, läkarintyg eller bilder från demonstrationen?",
+   "answer_start": 199.93,
+   "answer_lang": "en",
+   "answer_text": "Do you have any evidence, such as a summons, medical certificate or photos from the demonstration?",
+   "end": 206.87
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 208.37,
+   "orig_lang": "en",
+   "orig_text": "My sister sent a photo of the summons. The doctor didn't dare issue a certificate, but I can show the scars.",
+   "answer_start": 223.14,
+   "answer_lang": "sv",
+   "answer_text": "Min syster har skickat bilder på kallelsen. Läkaren vågade inte skriva något intyg, men jag kan visa ärren.",
+   "end": 232.31
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 233.81,
+   "orig_lang": "sv",
+   "orig_text": "Vi kan vid behov begära en rättsmedicinsk undersökning för att dokumentera skadorna. Biträdet kan hjälpa dig med det.",
+   "answer_start": 250.86,
+   "answer_lang": "en",
+   "answer_text": "If necessary, we can request a forensic medical examination to document the injuries. Your counsel can help you arrange it.",
+   "end": 259.79
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 261.29,
+   "orig_lang": "en",
+   "orig_text": "If you report the threats, can the authorities in your home country protect you?",
+   "answer_start": 271.05,
+   "answer_lang": "sv",
+   "answer_text": "Skulle myndigheterna i ditt hemland kunna skydda dig om du anmälde hoten?",
+   "end": 276.61
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 278.11,
+   "orig_lang": "sv",
+   "orig_text": "Nej, det är ju polisen själv som hotar mig. Jag har ingenstans att vända mig.",
+   "answer_start": 291.78,
+   "answer_lang": "en",
+   "answer_text": "No, the police themselves are threatening me. I have nowhere to turn.",
+   "end": 297.62
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 299.12,
+   "orig_lang": "en",
+   "orig_text": "Is there anywhere in the country you could live safely, such as a big city far from home?",
+   "answer_start": 309.73,
+   "answer_lang": "sv",
+   "answer_text": "Finns det någon del av landet där du skulle kunna bo säkert, till exempel en storstad långt från hemorten?",
+   "end": 317.12
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 318.62,
+   "orig_lang": "sv",
+   "orig_text": "Polisen har mitt namn i sina register i hela landet. Jag skulle hittas var jag än registrerade mig.",
+   "answer_start": 334.46,
+   "answer_lang": "en",
+   "answer_text": "The police have my name in the national register system. Wherever I register, I'll be found.",
+   "end": 341.37
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 342.87,
+   "orig_lang": "en",
+   "orig_text": "Is there anything you'd like to add before we finish? Afterwards you can review the record together with your counsel.",
+   "answer_start": 357.13,
+   "answer_lang": "sv",
+   "answer_text": "Finns det något mer du vill tillägga innan vi avslutar? Du får läsa igenom protokollet med biträdet efteråt.",
+   "end": 366.01
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 367.51,
+   "orig_lang": "sv",
+   "orig_text": "Jag vill bara säga att jag berättat sanningen. Jag ber om skydd så att jag kan leva utan rädsla.",
+   "answer_start": 382.37,
+   "answer_lang": "en",
+   "answer_text": "I just want to say I'm telling the truth. I ask for protection so I can live without fear.",
+   "end": 389.04
+  }
+ ],
+ "duration": 391.3
+}

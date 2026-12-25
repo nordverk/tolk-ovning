@@ -1,0 +1,316 @@
+{
+ "title": "跨科：出院用药指导 (Utskrivning – läkemedelsinformation)",
+ "lang": "en",
+ "priority": 106,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du skrivs ut i dag efter fem dagar med hjärtsvikt. Vi går igenom läkemedelslistan noga, eftersom flera doser har ändrats.",
+   "en": "You are discharged today after five days with heart failure. We will go through the medication list carefully, since several doses have changed."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har fått så många nya tabletter. Vilka ska jag ta på morgonen?",
+   "en": "I have got so many new tablets. Which should I take in the morning?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "På morgonen: furosemid fyrtio milligram, metoprolol femtio milligram och dapagliflozin tio milligram. På kvällen tar du spironolakton tjugofem milligram.",
+   "en": "In the morning: furosemide, forty milligrams, metoprolol, fifty milligrams, and dapagliflozin, ten milligrams. In the evening you take spironolactone, twenty-five milligrams."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Den gamla blodtryckstabletten enalapril, ska jag fortsätta med den?",
+   "en": "The old blood pressure tablet enalapril — should I continue with it?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, den är utsatt och ersatt av sakubitril-valsartan, Entresto, två gånger om dagen. Ta inte båda, det kan ge farligt lågt blodtryck.",
+   "en": "No, it is stopped and replaced by sacubitril-valsartan, Entresto, twice a day. Do not take both; it can cause dangerously low blood pressure."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur vet jag om hjärtsvikten blir sämre hemma?",
+   "en": "How do I know if heart failure gets worse at home?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Väg dig varje morgon efter toalettbesök. Går du upp två kilo på tre dagar eller blir andfådd i vila ska du ringa hjärtsviktsmottagningen samma dag.",
+   "en": "Weigh yourself every morning after going to the toilet. If you gain two kilos in three days or become short of breath at rest, call the heart failure clinic the same day."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag dricka som vanligt? Jag älskar te.",
+   "en": "Can I drink as usual? I love tea."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Begränsa vätskan till en och en halv liter per dygn och salta sparsamt. Te räknas in i vätskemängden.",
+   "en": "Limit fluid to one and a half litres per day and salt sparingly. Tea counts in the fluid amount."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag bor ensam och är rädd att blanda ihop tabletterna.",
+   "en": "I live alone and am afraid of mixing up the tablets."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Apoteket levererar dospåsar, ApoDos, från nästa vecka. Tills dess har distriktssköterskan fyllt en dosett för sju dagar.",
+   "en": "The pharmacy delivers dose sachets, ApoDos, from next week. Until then the district nurse has filled a pill organiser for seven days."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Recepten, finns de på apoteket redan?",
+   "en": "The prescriptions — are they at the pharmacy already?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, e-recepten är skickade och gäller i ett år. Hämta ut inom tre dagar så att du inte blir utan, och ta med legitimation.",
+   "en": "Yes, the e-prescriptions are sent and valid for one year. Pick them up within three days so you do not run out, and bring identification."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska prover tas och vem följer upp mig?",
+   "en": "When should tests be taken and who follows me up?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blodprover på vårdcentralen om en vecka: njurfunktion, kalium och blodvärde. Återbesök här om fyra veckor med ultraljud av hjärtat om tre månader.",
+   "en": "Blood tests at the health centre in a week: kidney function, potassium and blood count. Follow-up here in four weeks, with ultrasound of the heart in three months."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag promenera och arbeta i trädgården?",
+   "en": "Can I walk and work in the garden?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, dagliga promenader är bra, börja med tio minuter och öka långsamt. Undvik tunga lyft den första veckan.",
+   "en": "Yes, daily walks are good — start with ten minutes and increase slowly. Avoid heavy lifting for the first week."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Jag har listan på kylskåpet och vågen bredvid sängen nu.",
+   "en": "Thank you. I have the list on the fridge and the scales beside the bed now."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du skrivs ut i dag efter fem dagar med hjärtsvikt. Vi går igenom läkemedelslistan noga, eftersom flera doser har ändrats.",
+   "answer_start": 19.47,
+   "answer_lang": "en",
+   "answer_text": "You are discharged today after five days with heart failure. We will go through the medication list carefully, since several doses have changed.",
+   "end": 29.38
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 30.88,
+   "orig_lang": "en",
+   "orig_text": "I have got so many new tablets. Which should I take in the morning?",
+   "answer_start": 41.58,
+   "answer_lang": "sv",
+   "answer_text": "Jag har fått så många nya tabletter. Vilka ska jag ta på morgonen?",
+   "end": 48.02
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 49.52,
+   "orig_lang": "sv",
+   "orig_text": "På morgonen: furosemid fyrtio milligram, metoprolol femtio milligram och dapagliflozin tio milligram. På kvällen tar du spironolakton tjugofem milligram.",
+   "answer_start": 72.69,
+   "answer_lang": "en",
+   "answer_text": "In the morning: furosemide, forty milligrams, metoprolol, fifty milligrams, and dapagliflozin, ten milligrams. In the evening you take spironolactone, twenty-five milligrams.",
+   "end": 86.56
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 88.06,
+   "orig_lang": "en",
+   "orig_text": "The old blood pressure tablet enalapril — should I continue with it?",
+   "answer_start": 97.03,
+   "answer_lang": "sv",
+   "answer_text": "Den gamla blodtryckstabletten enalapril, ska jag fortsätta med den?",
+   "end": 102.63
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 104.13,
+   "orig_lang": "sv",
+   "orig_text": "Nej, den är utsatt och ersatt av sakubitril-valsartan, Entresto, två gånger om dagen. Ta inte båda, det kan ge farligt lågt blodtryck.",
+   "answer_start": 126.93,
+   "answer_lang": "en",
+   "answer_text": "No, it is stopped and replaced by sacubitril-valsartan, Entresto, twice a day. Do not take both; it can cause dangerously low blood pressure.",
+   "end": 138.16
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 139.66,
+   "orig_lang": "en",
+   "orig_text": "How do I know if heart failure gets worse at home?",
+   "answer_start": 147.41,
+   "answer_lang": "sv",
+   "answer_text": "Hur vet jag om hjärtsvikten blir sämre hemma?",
+   "end": 151.37
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 152.87,
+   "orig_lang": "sv",
+   "orig_text": "Väg dig varje morgon efter toalettbesök. Går du upp två kilo på tre dagar eller blir andfådd i vila ska du ringa hjärtsviktsmottagningen samma dag.",
+   "answer_start": 173.81,
+   "answer_lang": "en",
+   "answer_text": "Weigh yourself every morning after going to the toilet. If you gain two kilos in three days or become short of breath at rest, call the heart failure clinic the same day.",
+   "end": 185.07
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 186.57,
+   "orig_lang": "en",
+   "orig_text": "Can I drink as usual? I love tea.",
+   "answer_start": 194.46,
+   "answer_lang": "sv",
+   "answer_text": "Får jag dricka som vanligt? Jag älskar te.",
+   "end": 199.89
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 201.39,
+   "orig_lang": "sv",
+   "orig_text": "Begränsa vätskan till en och en halv liter per dygn och salta sparsamt. Te räknas in i vätskemängden.",
+   "answer_start": 217.83,
+   "answer_lang": "en",
+   "answer_text": "Limit fluid to one and a half litres per day and salt sparingly. Tea counts in the fluid amount.",
+   "end": 225.39
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 226.89,
+   "orig_lang": "en",
+   "orig_text": "I live alone and am afraid of mixing up the tablets.",
+   "answer_start": 234.55,
+   "answer_lang": "sv",
+   "answer_text": "Jag bor ensam och är rädd att blanda ihop tabletterna.",
+   "end": 239.11
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 240.61,
+   "orig_lang": "sv",
+   "orig_text": "Apoteket levererar dospåsar, ApoDos, från nästa vecka. Tills dess har distriktssköterskan fyllt en dosett för sju dagar.",
+   "answer_start": 260.99,
+   "answer_lang": "en",
+   "answer_text": "The pharmacy delivers dose sachets, ApoDos, from next week. Until then the district nurse has filled a pill organiser for seven days.",
+   "end": 271.07
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 272.57,
+   "orig_lang": "en",
+   "orig_text": "The prescriptions — are they at the pharmacy already?",
+   "answer_start": 280.09,
+   "answer_lang": "sv",
+   "answer_text": "Recepten, finns de på apoteket redan?",
+   "end": 284.56
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 286.06,
+   "orig_lang": "sv",
+   "orig_text": "Ja, e-recepten är skickade och gäller i ett år. Hämta ut inom tre dagar så att du inte blir utan, och ta med legitimation.",
+   "answer_start": 306.01,
+   "answer_lang": "en",
+   "answer_text": "Yes, the e-prescriptions are sent and valid for one year. Pick them up within three days so you do not run out, and bring identification.",
+   "end": 316.16
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 317.66,
+   "orig_lang": "en",
+   "orig_text": "When should tests be taken and who follows me up?",
+   "answer_start": 324.62,
+   "answer_lang": "sv",
+   "answer_text": "När ska prover tas och vem följer upp mig?",
+   "end": 328.49
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 329.99,
+   "orig_lang": "sv",
+   "orig_text": "Blodprover på vårdcentralen om en vecka: njurfunktion, kalium och blodvärde. Återbesök här om fyra veckor med ultraljud av hjärtat om tre månader.",
+   "answer_start": 352.74,
+   "answer_lang": "en",
+   "answer_text": "Blood tests at the health centre in a week: kidney function, potassium and blood count. Follow-up here in four weeks, with ultrasound of the heart in three months.",
+   "end": 364.58
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 366.08,
+   "orig_lang": "en",
+   "orig_text": "Can I walk and work in the garden?",
+   "answer_start": 372.12,
+   "answer_lang": "sv",
+   "answer_text": "Får jag promenera och arbeta i trädgården?",
+   "end": 376.48
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 377.98,
+   "orig_lang": "sv",
+   "orig_text": "Ja, dagliga promenader är bra, börja med tio minuter och öka långsamt. Undvik tunga lyft den första veckan.",
+   "answer_start": 395.96,
+   "answer_lang": "en",
+   "answer_text": "Yes, daily walks are good — start with ten minutes and increase slowly. Avoid heavy lifting for the first week.",
+   "end": 404.53
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 406.03,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I have the list on the fridge and the scales beside the bed now.",
+   "answer_start": 417.2,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag har listan på kylskåpet och vågen bredvid sängen nu.",
+   "end": 423.3
+  }
+ ],
+ "duration": 425.6
+}

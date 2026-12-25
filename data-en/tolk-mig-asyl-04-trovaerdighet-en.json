@@ -1,0 +1,282 @@
+{
+ "title": "可信度评估 (Trovärdighetsbedömning)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Vi behöver reda ut några oklarheter. Vid ansökan sa du att du greps i maj, men i dag sa du juni. Vilket stämmer?",
+   "en": "We need to clarify some unclear points. When applying you said you were arrested in May, today you say June. Which is correct?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Förlåt, jag blandade ihop månaderna. Det var den 18 maj, dagen efter demonstrationen. Jag har svårt med datum när jag är stressad.",
+   "en": "Sorry, I mixed up the months. It was 18 May, the day after the demonstration. When I'm nervous it's hard to remember dates."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är viktigt att du säger till om du inte minns, i stället för att gissa. Berätta mer om häktet, hur såg cellen ut?",
+   "en": "If you don't remember, it's important to say so rather than guess. Tell me about the detention centre, what was the cell like?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Cellen var liten, kanske tre gånger två meter. Det fanns en brits, ingen madrass, och en hink i hörnet. Ljuset var tänt hela natten.",
+   "en": "The cell was small, about three metres by two. There was a wooden bench, no mattress, and a bucket in the corner. The light was on all night."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Hur många förhör hölls och vad frågade de om?",
+   "en": "How many times were you interrogated, and what did they ask?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Fyra förhör. De ville ha namn på andra aktivister och frågade vem som tryckt flygbladen.",
+   "en": "Four times. They wanted names of other activists and asked who printed the leaflets."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du sa tidigare att du reste ut med eget pass, men nu säger du att smugglaren hade passet. Förklara skillnaden.",
+   "en": "You previously said you left the country on your own passport, now you say the passport is with the smuggler. Please explain this difference."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag reste ut på mitt eget pass vid gränsen till grannlandet. Sedan tog smugglaren passet i Turkiet och jag fick ett falskt pass till Europa.",
+   "en": "I used my own passport at the border to the neighbouring country. Later the smuggler took the passport in Turkey, and I was given a false passport for Europe."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Varför berättade du inte om det falska passet vid ansökan?",
+   "en": "Why didn't you mention the false passport when applying?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag var rädd att det skulle vara ett brott i Sverige. Biträdet har förklarat att jag ska berätta allt.",
+   "en": "I was afraid it's a crime in Sweden. My counsel explained I should tell everything."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Att använda falska handlingar för att fly kan påverka bedömningen, men det avgörande är om dina skyddsskäl är trovärdiga.",
+   "en": "Using false documents to flee can affect the assessment, but what matters is whether your grounds for protection are credible."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag förstår. Finns det något mer ni tycker är oklart i min berättelse?",
+   "en": "I understand. Is there anything else in my account you find unclear?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Din resa tog enligt dig sex veckor, men stämplarna visar tre månader. Var var du under mellantiden?",
+   "en": "You said the journey took six weeks, but the stamps show three months. Where were you in between?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Vi väntade i ett hus utanför Istanbul i fem veckor. Smugglaren sa att vi måste vänta på rätt tillfälle.",
+   "en": "We waited five weeks in a house outside Istanbul. The smuggler said we had to wait for the right moment."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Tack, det förklarar tidslinjen. Om du kommer på fler detaljer kan biträdet skicka in en komplettering inom två veckor.",
+   "en": "Thank you, that explains the timeline. If you remember more details, your counsel can submit supplementary material within two weeks."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag ska skriva ner allt jag minns hemma och gå igenom det med biträdet.",
+   "en": "I'll write down everything I remember and go through it with my counsel."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vi behöver reda ut några oklarheter. Vid ansökan sa du att du greps i maj, men i dag sa du juni. Vilket stämmer?",
+   "answer_start": 20.55,
+   "answer_lang": "en",
+   "answer_text": "We need to clarify some unclear points. When applying you said you were arrested in May, today you say June. Which is correct?",
+   "end": 30.34
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 31.84,
+   "orig_lang": "en",
+   "orig_text": "Sorry, I mixed up the months. It was 18 May, the day after the demonstration. When I'm nervous it's hard to remember dates.",
+   "answer_start": 51.81,
+   "answer_lang": "sv",
+   "answer_text": "Förlåt, jag blandade ihop månaderna. Det var den 18 maj, dagen efter demonstrationen. Jag har svårt med datum när jag är stressad.",
+   "end": 64.73
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 66.23,
+   "orig_lang": "sv",
+   "orig_text": "Det är viktigt att du säger till om du inte minns, i stället för att gissa. Berätta mer om häktet, hur såg cellen ut?",
+   "answer_start": 83.5,
+   "answer_lang": "en",
+   "answer_text": "If you don't remember, it's important to say so rather than guess. Tell me about the detention centre, what was the cell like?",
+   "end": 92.53
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 94.03,
+   "orig_lang": "en",
+   "orig_text": "The cell was small, about three metres by two. There was a wooden bench, no mattress, and a bucket in the corner. The light was on all night.",
+   "answer_start": 114.28,
+   "answer_lang": "sv",
+   "answer_text": "Cellen var liten, kanske tre gånger två meter. Det fanns en brits, ingen madrass, och en hink i hörnet. Ljuset var tänt hela natten.",
+   "end": 126.57
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 128.07,
+   "orig_lang": "sv",
+   "orig_text": "Hur många förhör hölls och vad frågade de om?",
+   "answer_start": 135.76,
+   "answer_lang": "en",
+   "answer_text": "How many times were you interrogated, and what did they ask?",
+   "end": 140.15
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 141.65,
+   "orig_lang": "en",
+   "orig_text": "Four times. They wanted names of other activists and asked who printed the leaflets.",
+   "answer_start": 154.41,
+   "answer_lang": "sv",
+   "answer_text": "Fyra förhör. De ville ha namn på andra aktivister och frågade vem som tryckt flygbladen.",
+   "end": 162.43
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 163.93,
+   "orig_lang": "sv",
+   "orig_text": "Du sa tidigare att du reste ut med eget pass, men nu säger du att smugglaren hade passet. Förklara skillnaden.",
+   "answer_start": 181.26,
+   "answer_lang": "en",
+   "answer_text": "You previously said you left the country on your own passport, now you say the passport is with the smuggler. Please explain this difference.",
+   "end": 190.33
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 191.83,
+   "orig_lang": "en",
+   "orig_text": "I used my own passport at the border to the neighbouring country. Later the smuggler took the passport in Turkey, and I was given a false passport for Europe.",
+   "answer_start": 211.0,
+   "answer_lang": "sv",
+   "answer_text": "Jag reste ut på mitt eget pass vid gränsen till grannlandet. Sedan tog smugglaren passet i Turkiet och jag fick ett falskt pass till Europa.",
+   "end": 221.73
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 223.23,
+   "orig_lang": "sv",
+   "orig_text": "Varför berättade du inte om det falska passet vid ansökan?",
+   "answer_start": 232.56,
+   "answer_lang": "en",
+   "answer_text": "Why didn't you mention the false passport when applying?",
+   "end": 236.42
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 237.92,
+   "orig_lang": "en",
+   "orig_text": "I was afraid it's a crime in Sweden. My counsel explained I should tell everything.",
+   "answer_start": 249.93,
+   "answer_lang": "sv",
+   "answer_text": "Jag var rädd att det skulle vara ett brott i Sverige. Biträdet har förklarat att jag ska berätta allt.",
+   "end": 258.02
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 259.52,
+   "orig_lang": "sv",
+   "orig_text": "Att använda falska handlingar för att fly kan påverka bedömningen, men det avgörande är om dina skyddsskäl är trovärdiga.",
+   "answer_start": 274.84,
+   "answer_lang": "en",
+   "answer_text": "Using false documents to flee can affect the assessment, but what matters is whether your grounds for protection are credible.",
+   "end": 282.66
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 284.16,
+   "orig_lang": "en",
+   "orig_text": "I understand. Is there anything else in my account you find unclear?",
+   "answer_start": 295.05,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår. Finns det något mer ni tycker är oklart i min berättelse?",
+   "end": 301.61
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 303.11,
+   "orig_lang": "sv",
+   "orig_text": "Din resa tog enligt dig sex veckor, men stämplarna visar tre månader. Var var du under mellantiden?",
+   "answer_start": 320.15,
+   "answer_lang": "en",
+   "answer_text": "You said the journey took six weeks, but the stamps show three months. Where were you in between?",
+   "end": 327.33
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 328.83,
+   "orig_lang": "en",
+   "orig_text": "We waited five weeks in a house outside Istanbul. The smuggler said we had to wait for the right moment.",
+   "answer_start": 343.18,
+   "answer_lang": "sv",
+   "answer_text": "Vi väntade i ett hus utanför Istanbul i fem veckor. Smugglaren sa att vi måste vänta på rätt tillfälle.",
+   "end": 352.2
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 353.7,
+   "orig_lang": "sv",
+   "orig_text": "Tack, det förklarar tidslinjen. Om du kommer på fler detaljer kan biträdet skicka in en komplettering inom två veckor.",
+   "answer_start": 372.07,
+   "answer_lang": "en",
+   "answer_text": "Thank you, that explains the timeline. If you remember more details, your counsel can submit supplementary material within two weeks.",
+   "end": 381.84
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 383.34,
+   "orig_lang": "en",
+   "orig_text": "I'll write down everything I remember and go through it with my counsel.",
+   "answer_start": 391.93,
+   "answer_lang": "sv",
+   "answer_text": "Jag ska skriva ner allt jag minns hemma och gå igenom det med biträdet.",
+   "end": 397.13
+  }
+ ],
+ "duration": 399.36
+}

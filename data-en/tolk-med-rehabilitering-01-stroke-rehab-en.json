@@ -1,0 +1,316 @@
+{
+ "title": "康复医学：中风后康复 (Rehabilitering – efter stroke)",
+ "lang": "en",
+ "priority": 96,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Det har gått tre månader sedan din ischemiska stroke. Hur fungerar höger arm och ben nu?",
+   "en": "It has been three months since your ischaemic stroke. How do your right arm and leg work now?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Benet bär mig med käpp inomhus, men handen är svag och jag tappar koppar. Talet blir trött på eftermiddagen.",
+   "en": "My leg carries me with a cane indoors, but my hand is weak and I drop cups. Speech gets tired in the afternoon."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är vanligt med hjärntrötthet efter stroke. Vi sätter mål tillsammans: gå femtio meter utomhus och knäppa knappar självständigt inom åtta veckor.",
+   "en": "Brain fatigue after stroke is common. We set goals together: walk fifty metres outdoors and button buttons independently within eight weeks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tränar med fysioterapeuten tre gånger i veckan och med arbetsterapeuten två gånger. Logopeden hjälper mig med orden.",
+   "en": "I train with the physiotherapist three times a week and the occupational therapist twice. The speech therapist helps me with words."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Din afasi har förbättrats, men du har spasticitet i handleden. Botulinumtoxin kan minska stelheten så att träningen blir lättare.",
+   "en": "Your aphasia has improved, but you have spasticity in your wrist. Botulinum toxin can reduce stiffness so training becomes easier."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Gör injektionen ont, och hur länge sitter effekten i?",
+   "en": "Does the injection hurt, and how long does the effect last?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det sticker till lite. Effekten kommer efter en till två veckor och varar ungefär tre månader.",
+   "en": "It stings a little. The effect comes after one to two weeks and lasts about three months."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag sätter ofta i halsen när jag dricker vatten snabbt. Är det farligt?",
+   "en": "I often choke when I drink water quickly. Is that dangerous?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Sväljningssvårigheter kan ge lunginflammation. Logopeden gör en sväljbedömning och vi provar förtjockad dryck om det behövs.",
+   "en": "Swallowing difficulties can cause pneumonia. The speech therapist does a swallowing assessment and we try thickened drinks if needed."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tar klopidogrel och atorvastatin. Blodtrycket var hundratrettioåtta över åttiofyra i morse.",
+   "en": "I take clopidogrel and atorvastatin. Blood pressure was one hundred thirty-eight over eighty-four this morning."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Bra, sekundärpreventionen är viktig: blodtryck under hundratrettio över åttio, kolesterol lågt och rökstopp. Har du slutat röka helt?",
+   "en": "Good, secondary prevention is important: blood pressure below one hundred thirty over eighty, low cholesterol and stopping smoking. Have you stopped smoking completely?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, sedan stroken. Men jag känner mig nedstämd och saknar att köra bil till sommarstugan.",
+   "en": "Yes, since the stroke. But I feel low and miss driving to the summer cottage."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Körförbudet gäller tills en trafikmedicinsk bedömning visar att syn, reaktion och uppmärksamhet räcker. Nedstämdhet efter stroke är vanligt och behandlingsbar.",
+   "en": "The driving ban applies until a traffic-medicine assessment shows vision, reaction and attention are sufficient. Low mood after stroke is common and treatable."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min fru hjälper mig med allt hemma och är helt slut. Finns det stöd för henne?",
+   "en": "My wife helps me with everything at home and is completely exhausted. Is there support for her?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, anhörigstöd via kommunen, avlösning några timmar i veckan och en samtalsgrupp för anhöriga. Ingen ska bära allt ensam.",
+   "en": "Yes, relative support via the municipality, respite a few hours a week and a conversation group for relatives. No one should carry everything alone."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad är realistiskt? Kommer handen att bli som förut?",
+   "en": "What is realistic? Will my hand become as before?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Mest återhämtning sker första halvåret, men förbättring kan fortsätta i åratal med träning. Vi mäter funktionen var sjätte vecka och justerar planen.",
+   "en": "Most recovery happens in the first six months, but improvement can continue for years with training. We measure function every six weeks and adjust the plan."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då fortsätter jag träna varje dag, även om det går långsamt.",
+   "en": "Then I will keep training every day, even if it goes slowly."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Det har gått tre månader sedan din ischemiska stroke. Hur fungerar höger arm och ben nu?",
+   "answer_start": 14.27,
+   "answer_lang": "en",
+   "answer_text": "It has been three months since your ischaemic stroke. How do your right arm and leg work now?",
+   "end": 21.04
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 22.54,
+   "orig_lang": "en",
+   "orig_text": "My leg carries me with a cane indoors, but my hand is weak and I drop cups. Speech gets tired in the afternoon.",
+   "answer_start": 38.76,
+   "answer_lang": "sv",
+   "answer_text": "Benet bär mig med käpp inomhus, men handen är svag och jag tappar koppar. Talet blir trött på eftermiddagen.",
+   "end": 48.46
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 49.96,
+   "orig_lang": "sv",
+   "orig_text": "Det är vanligt med hjärntrötthet efter stroke. Vi sätter mål tillsammans: gå femtio meter utomhus och knäppa knappar självständigt inom åtta veckor.",
+   "answer_start": 70.66,
+   "answer_lang": "en",
+   "answer_text": "Brain fatigue after stroke is common. We set goals together: walk fifty metres outdoors and button buttons independently within eight weeks.",
+   "end": 80.76
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 82.26,
+   "orig_lang": "en",
+   "orig_text": "I train with the physiotherapist three times a week and the occupational therapist twice. The speech therapist helps me with words.",
+   "answer_start": 99.32,
+   "answer_lang": "sv",
+   "answer_text": "Jag tränar med fysioterapeuten tre gånger i veckan och med arbetsterapeuten två gånger. Logopeden hjälper mig med orden.",
+   "end": 109.08
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 110.58,
+   "orig_lang": "sv",
+   "orig_text": "Din afasi har förbättrats, men du har spasticitet i handleden. Botulinumtoxin kan minska stelheten så att träningen blir lättare.",
+   "answer_start": 131.09,
+   "answer_lang": "en",
+   "answer_text": "Your aphasia has improved, but you have spasticity in your wrist. Botulinum toxin can reduce stiffness so training becomes easier.",
+   "end": 140.61
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 142.11,
+   "orig_lang": "en",
+   "orig_text": "Does the injection hurt, and how long does the effect last?",
+   "answer_start": 150.56,
+   "answer_lang": "sv",
+   "answer_text": "Gör injektionen ont, och hur länge sitter effekten i?",
+   "end": 155.35
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 156.85,
+   "orig_lang": "sv",
+   "orig_text": "Det sticker till lite. Effekten kommer efter en till två veckor och varar ungefär tre månader.",
+   "answer_start": 171.89,
+   "answer_lang": "en",
+   "answer_text": "It stings a little. The effect comes after one to two weeks and lasts about three months.",
+   "end": 178.92
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 180.42,
+   "orig_lang": "en",
+   "orig_text": "I often choke when I drink water quickly. Is that dangerous?",
+   "answer_start": 190.61,
+   "answer_lang": "sv",
+   "answer_text": "Jag sätter ofta i halsen när jag dricker vatten snabbt. Är det farligt?",
+   "end": 197.15
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 198.65,
+   "orig_lang": "sv",
+   "orig_text": "Sväljningssvårigheter kan ge lunginflammation. Logopeden gör en sväljbedömning och vi provar förtjockad dryck om det behövs.",
+   "answer_start": 217.37,
+   "answer_lang": "en",
+   "answer_text": "Swallowing difficulties can cause pneumonia. The speech therapist does a swallowing assessment and we try thickened drinks if needed.",
+   "end": 226.29
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 227.79,
+   "orig_lang": "en",
+   "orig_text": "I take clopidogrel and atorvastatin. Blood pressure was one hundred thirty-eight over eighty-four this morning.",
+   "answer_start": 242.42,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar klopidogrel och atorvastatin. Blodtrycket var hundratrettioåtta över åttiofyra i morse.",
+   "end": 251.57
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 253.07,
+   "orig_lang": "sv",
+   "orig_text": "Bra, sekundärpreventionen är viktig: blodtryck under hundratrettio över åttio, kolesterol lågt och rökstopp. Har du slutat röka helt?",
+   "answer_start": 274.98,
+   "answer_lang": "en",
+   "answer_text": "Good, secondary prevention is important: blood pressure below one hundred thirty over eighty, low cholesterol and stopping smoking. Have you stopped smoking completely?",
+   "end": 286.69
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 288.19,
+   "orig_lang": "en",
+   "orig_text": "Yes, since the stroke. But I feel low and miss driving to the summer cottage.",
+   "answer_start": 300.29,
+   "answer_lang": "sv",
+   "answer_text": "Ja, sedan stroken. Men jag känner mig nedstämd och saknar att köra bil till sommarstugan.",
+   "end": 308.53
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 310.03,
+   "orig_lang": "sv",
+   "orig_text": "Körförbudet gäller tills en trafikmedicinsk bedömning visar att syn, reaktion och uppmärksamhet räcker. Nedstämdhet efter stroke är vanligt och behandlingsbar.",
+   "answer_start": 333.78,
+   "answer_lang": "en",
+   "answer_text": "The driving ban applies until a traffic-medicine assessment shows vision, reaction and attention are sufficient. Low mood after stroke is common and treatable.",
+   "end": 344.63
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 346.13,
+   "orig_lang": "en",
+   "orig_text": "My wife helps me with everything at home and is completely exhausted. Is there support for her?",
+   "answer_start": 359.08,
+   "answer_lang": "sv",
+   "answer_text": "Min fru hjälper mig med allt hemma och är helt slut. Finns det stöd för henne?",
+   "end": 366.38
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 367.88,
+   "orig_lang": "sv",
+   "orig_text": "Ja, anhörigstöd via kommunen, avlösning några timmar i veckan och en samtalsgrupp för anhöriga. Ingen ska bära allt ensam.",
+   "answer_start": 387.97,
+   "answer_lang": "en",
+   "answer_text": "Yes, relative support via the municipality, respite a few hours a week and a conversation group for relatives. No one should carry everything alone.",
+   "end": 398.7
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 400.2,
+   "orig_lang": "en",
+   "orig_text": "What is realistic? Will my hand become as before?",
+   "answer_start": 409.4,
+   "answer_lang": "sv",
+   "answer_text": "Vad är realistiskt? Kommer handen att bli som förut?",
+   "end": 415.5
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 417.0,
+   "orig_lang": "sv",
+   "orig_text": "Mest återhämtning sker första halvåret, men förbättring kan fortsätta i åratal med träning. Vi mäter funktionen var sjätte vecka och justerar planen.",
+   "answer_start": 439.15,
+   "answer_lang": "en",
+   "answer_text": "Most recovery happens in the first six months, but improvement can continue for years with training. We measure function every six weeks and adjust the plan.",
+   "end": 450.09
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 451.59,
+   "orig_lang": "en",
+   "orig_text": "Then I will keep training every day, even if it goes slowly.",
+   "answer_start": 460.09,
+   "answer_lang": "sv",
+   "answer_text": "Då fortsätter jag träna varje dag, även om det går långsamt.",
+   "end": 465.4
+  }
+ ],
+ "duration": 467.73
+}

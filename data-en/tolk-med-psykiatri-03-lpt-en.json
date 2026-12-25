@@ -1,0 +1,316 @@
+{
+ "title": "精神科：强制医疗LPT (Psykiatri – tvångsvård enligt LPT)",
+ "lang": "en",
+ "priority": 90,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Jag är chefsöverläkare och ska förklara beslutet om tvångsvård enligt lagen om psykiatrisk tvångsvård, LPT. Tolken översätter allt.",
+   "en": "I am the chief consultant and will explain the decision on compulsory care under the law on compulsory psychiatric care, LPT. The interpreter translates everything."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Varför hålls jag kvar mot min vilja? Jag vill skrivas ut i dag och gå hem.",
+   "en": "Why am I being kept against my will? I want to be discharged today and go home."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vårdintyget beskriver allvarlig psykisk störning med maniska symtom: du har inte sovit på sex dygn, spenderat åttiotusen kronor och hotat personal. Du motsätter dig vård och vårdbehovet kan inte tillgodoses på annat sätt.",
+   "en": "The care certificate describes a serious mental disorder with manic symptoms: you have not slept for six days, spent eighty thousand kronor and threatened staff. You oppose care and the need for care cannot be met in another way."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag mår bättre än någonsin och behöver ingen medicin. Vem bestämmer hur länge jag stannar?",
+   "en": "I feel better than ever and need no medicine. Who decides how long I stay?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag har ansökt hos förvaltningsrätten inom fyra dagar från inläggningen. Rätten beslutar om tvångsvård i högst fyra veckor i första omgången.",
+   "en": "I have applied to the administrative court within four days of admission. The court decides on compulsory care for at most four weeks in the first round."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag överklaga och få en advokat? Jag vill att domstolen hör min version.",
+   "en": "Can I appeal and get a lawyer? I want the court to hear my version."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, du har rätt till offentligt biträde, en advokat som betalas av staten, och muntlig förhandling. Du kan också överklaga varje beslut till kammarrätten.",
+   "en": "Yes, you have the right to public counsel, a lawyer paid by the state, and an oral hearing. You can also appeal each decision to the administrative court of appeal."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad är en stödperson? Min syster bor i Kina och kan inte komma.",
+   "en": "What is a support person? My sister lives in China and cannot come."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "En stödperson är en frivillig person utanför vården som kan besöka dig och hjälpa till med praktiska frågor. Vi anmäler till patientnämnden om du vill.",
+   "en": "A support person is a volunteer outside healthcare who can visit you and help with practical matters. We will notify the patient board if you wish."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan ni ge mig spruta mot min vilja om jag vägrar tabletter?",
+   "en": "Can you give me an injection against my will if I refuse tablets?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tvångsmedicinering får bara ges om det är nödvändigt och proportionerligt, efter att vi försökt motivera dig. Beslutet dokumenteras och du informeras om rätten att överklaga.",
+   "en": "Compulsory medication may only be given if it is necessary and proportionate, after we have tried to motivate you. The decision is documented and you are informed of the right to appeal."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vill gå ut på promenad och ringa min syster. Är det förbjudet?",
+   "en": "I want to go out for a walk and call my sister. Is that forbidden?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Permission utanför avdelningen beslutas av mig utifrån riskbedömning. Telefonsamtal till systern kan vi ordna i dag med tolk, och promenad med personal i morgon om natten varit lugn.",
+   "en": "Leave outside the ward is decided by me based on risk assessment. A telephone call to your sister we can arrange today with an interpreter, and a walk with staff tomorrow if the night has been calm."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När skrivs jag ut? Jag har ett jobb och hyran ska betalas den tjugofemte.",
+   "en": "When will I be discharged? I have a job and rent must be paid on the twenty-fifth."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Så snart kriterierna inte längre är uppfyllda ska tvångsvården upphöra, även före fyra veckor. Kuratorn hjälper till med hyra och kontakt med arbetsgivaren, utan att lämna diagnosdetaljer.",
+   "en": "As soon as the criteria are no longer met, compulsory care should cease, even before four weeks. The social worker helps with rent and contact with your employer, without giving diagnosis details."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om jag accepterar medicin frivilligt, kan vården bli frivillig i stället?",
+   "en": "If I accept medicine voluntarily, can care become voluntary instead?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, målet är alltid frivillig vård enligt hälso- och sjukvårdslagen. Om du samarbetar och symtomen förbättras kan vi omvandla vården och planera uppföljning i öppenvård.",
+   "en": "Yes, the goal is always voluntary care under the Health and Medical Services Act. If you cooperate and symptoms improve we can convert care and plan outpatient follow-up."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då vill jag ha advokatens telefonnummer skriftligt och prata med stödpersonen innan förhandlingen.",
+   "en": "Then I want the lawyer's telephone number in writing and to talk to the support person before the hearing."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag är chefsöverläkare och ska förklara beslutet om tvångsvård enligt lagen om psykiatrisk tvångsvård, LPT. Tolken översätter allt.",
+   "answer_start": 21.01,
+   "answer_lang": "en",
+   "answer_text": "I am the chief consultant and will explain the decision on compulsory care under the law on compulsory psychiatric care, LPT. The interpreter translates everything.",
+   "end": 32.49
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 33.99,
+   "orig_lang": "en",
+   "orig_text": "Why am I being kept against my will? I want to be discharged today and go home.",
+   "answer_start": 46.42,
+   "answer_lang": "sv",
+   "answer_text": "Varför hålls jag kvar mot min vilja? Jag vill skrivas ut i dag och gå hem.",
+   "end": 53.98
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 55.48,
+   "orig_lang": "sv",
+   "orig_text": "Vårdintyget beskriver allvarlig psykisk störning med maniska symtom: du har inte sovit på sex dygn, spenderat åttiotusen kronor och hotat personal. Du motsätter dig vård och vårdbehovet kan inte tillgodoses på annat sätt.",
+   "answer_start": 85.36,
+   "answer_lang": "en",
+   "answer_text": "The care certificate describes a serious mental disorder with manic symptoms: you have not slept for six days, spent eighty thousand kronor and threatened staff. You oppose care and the need for care cannot be met in another way.",
+   "end": 100.12
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 101.62,
+   "orig_lang": "en",
+   "orig_text": "I feel better than ever and need no medicine. Who decides how long I stay?",
+   "answer_start": 113.49,
+   "answer_lang": "sv",
+   "answer_text": "Jag mår bättre än någonsin och behöver ingen medicin. Vem bestämmer hur länge jag stannar?",
+   "end": 121.32
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 122.82,
+   "orig_lang": "sv",
+   "orig_text": "Jag har ansökt hos förvaltningsrätten inom fyra dagar från inläggningen. Rätten beslutar om tvångsvård i högst fyra veckor i första omgången.",
+   "answer_start": 143.33,
+   "answer_lang": "en",
+   "answer_text": "I have applied to the administrative court within four days of admission. The court decides on compulsory care for at most four weeks in the first round.",
+   "end": 153.24
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 154.74,
+   "orig_lang": "en",
+   "orig_text": "Can I appeal and get a lawyer? I want the court to hear my version.",
+   "answer_start": 165.11,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag överklaga och få en advokat? Jag vill att domstolen hör min version.",
+   "end": 172.51
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 174.01,
+   "orig_lang": "sv",
+   "orig_text": "Ja, du har rätt till offentligt biträde, en advokat som betalas av staten, och muntlig förhandling. Du kan också överklaga varje beslut till kammarrätten.",
+   "answer_start": 196.34,
+   "answer_lang": "en",
+   "answer_text": "Yes, you have the right to public counsel, a lawyer paid by the state, and an oral hearing. You can also appeal each decision to the administrative court of appeal.",
+   "end": 207.55
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 209.05,
+   "orig_lang": "en",
+   "orig_text": "What is a support person? My sister lives in China and cannot come.",
+   "answer_start": 220.08,
+   "answer_lang": "sv",
+   "answer_text": "Vad är en stödperson? Min syster bor i Kina och kan inte komma.",
+   "end": 226.4
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 227.9,
+   "orig_lang": "sv",
+   "orig_text": "En stödperson är en frivillig person utanför vården som kan besöka dig och hjälpa till med praktiska frågor. Vi anmäler till patientnämnden om du vill.",
+   "answer_start": 248.73,
+   "answer_lang": "en",
+   "answer_text": "A support person is a volunteer outside healthcare who can visit you and help with practical matters. We will notify the patient board if you wish.",
+   "end": 258.35
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 259.85,
+   "orig_lang": "en",
+   "orig_text": "Can you give me an injection against my will if I refuse tablets?",
+   "answer_start": 268.35,
+   "answer_lang": "sv",
+   "answer_text": "Kan ni ge mig spruta mot min vilja om jag vägrar tabletter?",
+   "end": 273.25
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 274.75,
+   "orig_lang": "sv",
+   "orig_text": "Tvångsmedicinering får bara ges om det är nödvändigt och proportionerligt, efter att vi försökt motivera dig. Beslutet dokumenteras och du informeras om rätten att överklaga.",
+   "answer_start": 299.1,
+   "answer_lang": "en",
+   "answer_text": "Compulsory medication may only be given if it is necessary and proportionate, after we have tried to motivate you. The decision is documented and you are informed of the right to appeal.",
+   "end": 310.95
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 312.45,
+   "orig_lang": "en",
+   "orig_text": "I want to go out for a walk and call my sister. Is that forbidden?",
+   "answer_start": 322.68,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill gå ut på promenad och ringa min syster. Är det förbjudet?",
+   "end": 329.12
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 330.62,
+   "orig_lang": "sv",
+   "orig_text": "Permission utanför avdelningen beslutas av mig utifrån riskbedömning. Telefonsamtal till systern kan vi ordna i dag med tolk, och promenad med personal i morgon om natten varit lugn.",
+   "answer_start": 355.52,
+   "answer_lang": "en",
+   "answer_text": "Leave outside the ward is decided by me based on risk assessment. A telephone call to your sister we can arrange today with an interpreter, and a walk with staff tomorrow if the night has been calm.",
+   "end": 368.15
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 369.65,
+   "orig_lang": "en",
+   "orig_text": "When will I be discharged? I have a job and rent must be paid on the twenty-fifth.",
+   "answer_start": 381.89,
+   "answer_lang": "sv",
+   "answer_text": "När skrivs jag ut? Jag har ett jobb och hyran ska betalas den tjugofemte.",
+   "end": 389.23
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 390.73,
+   "orig_lang": "sv",
+   "orig_text": "Så snart kriterierna inte längre är uppfyllda ska tvångsvården upphöra, även före fyra veckor. Kuratorn hjälper till med hyra och kontakt med arbetsgivaren, utan att lämna diagnosdetaljer.",
+   "answer_start": 415.82,
+   "answer_lang": "en",
+   "answer_text": "As soon as the criteria are no longer met, compulsory care should cease, even before four weeks. The social worker helps with rent and contact with your employer, without giving diagnosis details.",
+   "end": 429.18
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 430.68,
+   "orig_lang": "en",
+   "orig_text": "If I accept medicine voluntarily, can care become voluntary instead?",
+   "answer_start": 440.4,
+   "answer_lang": "sv",
+   "answer_text": "Om jag accepterar medicin frivilligt, kan vården bli frivillig i stället?",
+   "end": 446.43
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 447.93,
+   "orig_lang": "sv",
+   "orig_text": "Ja, målet är alltid frivillig vård enligt hälso- och sjukvårdslagen. Om du samarbetar och symtomen förbättras kan vi omvandla vården och planera uppföljning i öppenvård.",
+   "answer_start": 472.09,
+   "answer_lang": "en",
+   "answer_text": "Yes, the goal is always voluntary care under the Health and Medical Services Act. If you cooperate and symptoms improve we can convert care and plan outpatient follow-up.",
+   "end": 483.61
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 485.11,
+   "orig_lang": "en",
+   "orig_text": "Then I want the lawyer's telephone number in writing and to talk to the support person before the hearing.",
+   "answer_start": 496.65,
+   "answer_lang": "sv",
+   "answer_text": "Då vill jag ha advokatens telefonnummer skriftligt och prata med stödpersonen innan förhandlingen.",
+   "end": 503.4
+  }
+ ],
+ "duration": 505.73
+}

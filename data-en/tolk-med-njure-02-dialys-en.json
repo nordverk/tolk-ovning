@@ -1,0 +1,316 @@
+{
+ "title": "肾内专科：透析治疗 (Njurnmottagning – dialysbehandling)",
+ "lang": "en",
+ "priority": 57,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Din eGFR är nu 9 och du har illamående, klåda och vätska i lungorna. Det är dags att planera dialysstart.",
+   "en": "Your eGFR is now nine and you have nausea, itching and fluid in your lungs. It is time to plan starting dialysis."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag trodde jag kunde vänta. Kalium var 6,1 i går och jag är andfådd när jag ligger ner.",
+   "en": "I thought I could wait. Potassium was six point one yesterday and I am short of breath when I lie down."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Högt kalium och vätskeöverskott är farliga. Vi lägger in dig, ger vätskedrivande och förbereder akut hemodialys om värdena inte sjunker.",
+   "en": "High potassium and fluid excess are dangerous. We will admit you, give diuretics and prepare emergency haemodialysis if the values do not fall."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka dialysformer finns? Jag bor nittio kilometer från sjukhuset.",
+   "en": "What forms of dialysis are there? I live ninety kilometres from the hospital."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hemodialys på sjukhus tre gånger i veckan, fyra timmar per gång, eller peritonealdialys hemma varje natt med maskin. Hemhemodialys är också möjligt efter utbildning.",
+   "en": "Haemodialysis at hospital three times a week, four hours each time, or peritoneal dialysis at home every night with a machine. Home haemodialysis is also possible after training."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag arbetar deltid och vill helst sköta det hemma. Hur fungerar bukdialys?",
+   "en": "I work part time and would prefer to manage it at home. How does peritoneal dialysis work?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "En kateter opereras in i bukhålan. Dialysvätska, två liter per byte, drar ut slaggprodukter och vätska via bukhinnan under åtta till tio timmar på natten.",
+   "en": "A catheter is operated into the abdominal cavity. Dialysis fluid, two litres per exchange, draws out waste products and fluid via the peritoneum during eight to ten hours at night."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad är största risken med katetern i magen?",
+   "en": "What is the biggest risk with the catheter in the abdomen?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Peritonit, bukhinneinflammation, med grumlig vätska och buksmärta. Noggrann handhygien och steril teknik är avgörande; vid misstanke ringer du direkt.",
+   "en": "Peritonitis, inflammation of the peritoneum, with cloudy fluid and abdominal pain. Careful hand hygiene and sterile technique are crucial; if you suspect it, call straight away."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om jag väljer bloddialys, vad är en fistel?",
+   "en": "If I choose blood dialysis, what is a fistula?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "En kirurg kopplar en artär till en ven i armen. Fisteln mognar på sex till åtta veckor och sticks med två nålar vid varje behandling.",
+   "en": "A surgeon connects an artery to a vein in the arm. The fistula matures in six to eight weeks and is needled with two needles at each treatment."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur mycket får jag dricka och äta mellan dialyserna?",
+   "en": "How much may I drink and eat between dialyses?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vätska cirka en liter per dygn plus urinmängden. Begränsa salt, kalium och fosfat; dietisten räknar proteinbehovet, cirka 1,2 gram per kilo vid dialys.",
+   "en": "Fluid about one litre per day plus your urine volume. Limit salt, potassium and phosphate; the dietitian calculates your protein need, about one point two grams per kilo on dialysis."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min torrvikt sägs vara 72 kilo. Vad betyder det?",
+   "en": "My dry weight is said to be seventy-two kilos. What does that mean?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är vikten utan överskottsvätska. Går du upp mer än två kilo mellan behandlingar blir ultrafiltrationen tyngre och blodtrycket kan falla.",
+   "en": "It is the weight without excess fluid. If you gain more than two kilos between treatments, ultrafiltration becomes harder and blood pressure can fall."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag fortfarande bli transplanterad? Jag är femtiosex år.",
+   "en": "Can I still be transplanted? I am fifty-six years old."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, utredning pågår: hjärta, kärl, infektioner och vävnadstypning. Levande donator, till exempel din syster, kan förkorta väntan betydligt.",
+   "en": "Yes, assessment is under way: heart, vessels, infections and tissue typing. A living donor, for example your sister, can shorten the wait considerably."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då väljer jag att träffa dialyssjuksköterskan för att se båda alternativen i praktiken.",
+   "en": "Then I choose to meet the dialysis nurse to see both alternatives in practice."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Din eGFR är nu 9 och du har illamående, klåda och vätska i lungorna. Det är dags att planera dialysstart.",
+   "answer_start": 18.77,
+   "answer_lang": "en",
+   "answer_text": "Your eGFR is now nine and you have nausea, itching and fluid in your lungs. It is time to plan starting dialysis.",
+   "end": 27.84
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 29.34,
+   "orig_lang": "en",
+   "orig_text": "I thought I could wait. Potassium was six point one yesterday and I am short of breath when I lie down.",
+   "answer_start": 43.74,
+   "answer_lang": "sv",
+   "answer_text": "Jag trodde jag kunde vänta. Kalium var 6,1 i går och jag är andfådd när jag ligger ner.",
+   "end": 51.54
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 53.04,
+   "orig_lang": "sv",
+   "orig_text": "Högt kalium och vätskeöverskott är farliga. Vi lägger in dig, ger vätskedrivande och förbereder akut hemodialys om värdena inte sjunker.",
+   "answer_start": 73.89,
+   "answer_lang": "en",
+   "answer_text": "High potassium and fluid excess are dangerous. We will admit you, give diuretics and prepare emergency haemodialysis if the values do not fall.",
+   "end": 84.57
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 86.07,
+   "orig_lang": "en",
+   "orig_text": "What forms of dialysis are there? I live ninety kilometres from the hospital.",
+   "answer_start": 97.99,
+   "answer_lang": "sv",
+   "answer_text": "Vilka dialysformer finns? Jag bor nittio kilometer från sjukhuset.",
+   "end": 105.46
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 106.96,
+   "orig_lang": "sv",
+   "orig_text": "Hemodialys på sjukhus tre gånger i veckan, fyra timmar per gång, eller peritonealdialys hemma varje natt med maskin. Hemhemodialys är också möjligt efter utbildning.",
+   "answer_start": 131.16,
+   "answer_lang": "en",
+   "answer_text": "Haemodialysis at hospital three times a week, four hours each time, or peritoneal dialysis at home every night with a machine. Home haemodialysis is also possible after training.",
+   "end": 143.91
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 145.41,
+   "orig_lang": "en",
+   "orig_text": "I work part time and would prefer to manage it at home. How does peritoneal dialysis work?",
+   "answer_start": 159.11,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetar deltid och vill helst sköta det hemma. Hur fungerar bukdialys?",
+   "end": 166.43
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 167.93,
+   "orig_lang": "sv",
+   "orig_text": "En kateter opereras in i bukhålan. Dialysvätska, två liter per byte, drar ut slaggprodukter och vätska via bukhinnan under åtta till tio timmar på natten.",
+   "answer_start": 191.72,
+   "answer_lang": "en",
+   "answer_text": "A catheter is operated into the abdominal cavity. Dialysis fluid, two litres per exchange, draws out waste products and fluid via the peritoneum during eight to ten hours at night.",
+   "end": 204.32
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 205.82,
+   "orig_lang": "en",
+   "orig_text": "What is the biggest risk with the catheter in the abdomen?",
+   "answer_start": 213.06,
+   "answer_lang": "sv",
+   "answer_text": "Vad är största risken med katetern i magen?",
+   "end": 217.0
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 218.5,
+   "orig_lang": "sv",
+   "orig_text": "Peritonit, bukhinneinflammation, med grumlig vätska och buksmärta. Noggrann handhygien och steril teknik är avgörande; vid misstanke ringer du direkt.",
+   "answer_start": 241.82,
+   "answer_lang": "en",
+   "answer_text": "Peritonitis, inflammation of the peritoneum, with cloudy fluid and abdominal pain. Careful hand hygiene and sterile technique are crucial; if you suspect it, call straight away.",
+   "end": 254.56
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 256.06,
+   "orig_lang": "en",
+   "orig_text": "If I choose blood dialysis, what is a fistula?",
+   "answer_start": 263.76,
+   "answer_lang": "sv",
+   "answer_text": "Om jag väljer bloddialys, vad är en fistel?",
+   "end": 267.91
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 269.41,
+   "orig_lang": "sv",
+   "orig_text": "En kirurg kopplar en artär till en ven i armen. Fisteln mognar på sex till åtta veckor och sticks med två nålar vid varje behandling.",
+   "answer_start": 288.88,
+   "answer_lang": "en",
+   "answer_text": "A surgeon connects an artery to a vein in the arm. The fistula matures in six to eight weeks and is needled with two needles at each treatment.",
+   "end": 298.57
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 300.07,
+   "orig_lang": "en",
+   "orig_text": "How much may I drink and eat between dialyses?",
+   "answer_start": 307.68,
+   "answer_lang": "sv",
+   "answer_text": "Hur mycket får jag dricka och äta mellan dialyserna?",
+   "end": 312.1
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 313.6,
+   "orig_lang": "sv",
+   "orig_text": "Vätska cirka en liter per dygn plus urinmängden. Begränsa salt, kalium och fosfat; dietisten räknar proteinbehovet, cirka 1,2 gram per kilo vid dialys.",
+   "answer_start": 338.84,
+   "answer_lang": "en",
+   "answer_text": "Fluid about one litre per day plus your urine volume. Limit salt, potassium and phosphate; the dietitian calculates your protein need, about one point two grams per kilo on dialysis.",
+   "end": 352.3
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 353.8,
+   "orig_lang": "en",
+   "orig_text": "My dry weight is said to be seventy-two kilos. What does that mean?",
+   "answer_start": 364.83,
+   "answer_lang": "sv",
+   "answer_text": "Min torrvikt sägs vara 72 kilo. Vad betyder det?",
+   "end": 370.91
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 372.41,
+   "orig_lang": "sv",
+   "orig_text": "Det är vikten utan överskottsvätska. Går du upp mer än två kilo mellan behandlingar blir ultrafiltrationen tyngre och blodtrycket kan falla.",
+   "answer_start": 392.26,
+   "answer_lang": "en",
+   "answer_text": "It is the weight without excess fluid. If you gain more than two kilos between treatments, ultrafiltration becomes harder and blood pressure can fall.",
+   "end": 402.46
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 403.96,
+   "orig_lang": "en",
+   "orig_text": "Can I still be transplanted? I am fifty-six years old.",
+   "answer_start": 414.33,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag fortfarande bli transplanterad? Jag är femtiosex år.",
+   "end": 421.13
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 422.63,
+   "orig_lang": "sv",
+   "orig_text": "Ja, utredning pågår: hjärta, kärl, infektioner och vävnadstypning. Levande donator, till exempel din syster, kan förkorta väntan betydligt.",
+   "answer_start": 447.53,
+   "answer_lang": "en",
+   "answer_text": "Yes, assessment is under way: heart, vessels, infections and tissue typing. A living donor, for example your sister, can shorten the wait considerably.",
+   "end": 459.46
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 460.96,
+   "orig_lang": "en",
+   "orig_text": "Then I choose to meet the dialysis nurse to see both alternatives in practice.",
+   "answer_start": 471.1,
+   "answer_lang": "sv",
+   "answer_text": "Då väljer jag att träffa dialyssjuksköterskan för att se båda alternativen i praktiken.",
+   "end": 477.36
+  }
+ ],
+ "duration": 479.68
+}

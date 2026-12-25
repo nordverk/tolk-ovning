@@ -1,0 +1,316 @@
+{
+ "title": "眼科：青光眼 (Ögon – glaukom)",
+ "lang": "en",
+ "priority": 74,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du har öppenvinkelglaukom. Ögontrycket är 28 millimeter kvicksilver på höger öga och synfältet visar en bågformad defekt.",
+   "en": "You have open-angle glaucoma. The eye pressure is twenty-eight millimetres of mercury in your right eye and the visual field shows an arcuate defect."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är 67 år och märker inget själv. Hur kan synnerven vara skadad?",
+   "en": "I am sixty-seven years old and notice nothing myself. How can the optic nerve be damaged?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Glaukom skadar synnervsfibrer långsamt och smärtfritt. OCT visar tunn retinal nervfiberlager, 62 mikrometer, och ökad exkavation av papillen.",
+   "en": "Glaucoma damages optic nerve fibres slowly and painlessly. OCT shows a thin retinal nerve fibre layer, sixty-two micrometres, and increased cupping of the disc."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan förlorad syn komma tillbaka med droppar?",
+   "en": "Can lost vision come back with drops?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, behandlingen sänker trycket för att bromsa fortsatt skada. Måltrycket är under 18, minst 30 procents sänkning från utgångsvärdet.",
+   "en": "No, treatment lowers the pressure to slow further damage. The target pressure is below eighteen, at least a thirty percent reduction from the starting value."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka droppar börjar jag med?",
+   "en": "Which drops do I start with?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Latanoprost en droppe på kvällen i båda ögonen. Det kan ge röda ögon, längre ögonfransar och mörkare iris över tid.",
+   "en": "Latanoprost, one drop in the evening in both eyes. It can cause red eyes, longer eyelashes and a darker iris over time."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har astma. Är betablockerande droppar farliga för mig?",
+   "en": "I have asthma. Are beta-blocker drops dangerous for me?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Timolol kan förvärra astma och sänka pulsen, så vi undviker det i första hand. Tryck på tårkanalen en minut efter droppen minskar systemisk upptagning.",
+   "en": "Timolol can worsen asthma and lower the pulse, so we avoid it in the first instance. Pressing on the tear duct for a minute after the drop reduces systemic absorption."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det laserbehandling?",
+   "en": "Is there laser treatment?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Selektiv lasertrabekuloplastik, SLT, kan sänka trycket med cirka 20 procent och vara alternativ eller tillägg. Effekten avtar ofta efter några år.",
+   "en": "Selective laser trabeculoplasty, SLT, can lower pressure by about twenty percent and be an alternative or addition. The effect often fades after a few years."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När behövs operation?",
+   "en": "When is surgery needed?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om synfältet försämras trots droppar och laser övervägs trabekulektomi eller dränageimplantat. Operation sänker trycket mer men har risk för infektion och för lågt tryck.",
+   "en": "If the visual field deteriorates despite drops and laser, trabeculectomy or a drainage implant is considered. Surgery lowers pressure more but has risks of infection and pressure that is too low."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur ofta ska jag kontrolleras?",
+   "en": "How often should I be checked?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tryckkontroll om fyra veckor, synfält och OCT var sjätte till tolfte månad. Ta med dropplistan och berätta ärligt om du missar doser.",
+   "en": "Pressure check in four weeks, visual field and OCT every six to twelve months. Bring your drop list and tell us honestly if you miss doses."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag ska använda dropparna varje kväll, även om jag inte känner någon skillnad.",
+   "en": "I will use the drops every evening, even if I feel no difference."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Precis, följsamhet är avgörande eftersom sjukdomen är symtomfri tills skadan är avancerad.",
+   "en": "Exactly — adherence is crucial because the disease is symptom-free until the damage is advanced."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, jag sätter droppen bredvid tandborsten.",
+   "en": "Thank you, I will put the drops beside my toothbrush."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har öppenvinkelglaukom. Ögontrycket är 28 millimeter kvicksilver på höger öga och synfältet visar en bågformad defekt.",
+   "answer_start": 19.94,
+   "answer_lang": "en",
+   "answer_text": "You have open-angle glaucoma. The eye pressure is twenty-eight millimetres of mercury in your right eye and the visual field shows an arcuate defect.",
+   "end": 29.87
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 31.37,
+   "orig_lang": "en",
+   "orig_text": "I am sixty-seven years old and notice nothing myself. How can the optic nerve be damaged?",
+   "answer_start": 45.11,
+   "answer_lang": "sv",
+   "answer_text": "Jag är 67 år och märker inget själv. Hur kan synnerven vara skadad?",
+   "end": 52.43
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 53.93,
+   "orig_lang": "sv",
+   "orig_text": "Glaukom skadar synnervsfibrer långsamt och smärtfritt. OCT visar tunn retinal nervfiberlager, 62 mikrometer, och ökad exkavation av papillen.",
+   "answer_start": 78.43,
+   "answer_lang": "en",
+   "answer_text": "Glaucoma damages optic nerve fibres slowly and painlessly. OCT shows a thin retinal nerve fibre layer, sixty-two micrometres, and increased cupping of the disc.",
+   "end": 90.67
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 92.17,
+   "orig_lang": "en",
+   "orig_text": "Can lost vision come back with drops?",
+   "answer_start": 98.41,
+   "answer_lang": "sv",
+   "answer_text": "Kan förlorad syn komma tillbaka med droppar?",
+   "end": 102.52
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 104.02,
+   "orig_lang": "sv",
+   "orig_text": "Nej, behandlingen sänker trycket för att bromsa fortsatt skada. Måltrycket är under 18, minst 30 procents sänkning från utgångsvärdet.",
+   "answer_start": 125.56,
+   "answer_lang": "en",
+   "answer_text": "No, treatment lowers the pressure to slow further damage. The target pressure is below eighteen, at least a thirty percent reduction from the starting value.",
+   "end": 136.43
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 137.93,
+   "orig_lang": "en",
+   "orig_text": "Which drops do I start with?",
+   "answer_start": 143.88,
+   "answer_lang": "sv",
+   "answer_text": "Vilka droppar börjar jag med?",
+   "end": 146.93
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 148.43,
+   "orig_lang": "sv",
+   "orig_text": "Latanoprost en droppe på kvällen i båda ögonen. Det kan ge röda ögon, längre ögonfransar och mörkare iris över tid.",
+   "answer_start": 167.68,
+   "answer_lang": "en",
+   "answer_text": "Latanoprost, one drop in the evening in both eyes. It can cause red eyes, longer eyelashes and a darker iris over time.",
+   "end": 177.52
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 179.02,
+   "orig_lang": "en",
+   "orig_text": "I have asthma. Are beta-blocker drops dangerous for me?",
+   "answer_start": 188.6,
+   "answer_lang": "sv",
+   "answer_text": "Jag har astma. Är betablockerande droppar farliga för mig?",
+   "end": 194.79
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 196.29,
+   "orig_lang": "sv",
+   "orig_text": "Timolol kan förvärra astma och sänka pulsen, så vi undviker det i första hand. Tryck på tårkanalen en minut efter droppen minskar systemisk upptagning.",
+   "answer_start": 218.22,
+   "answer_lang": "en",
+   "answer_text": "Timolol can worsen asthma and lower the pulse, so we avoid it in the first instance. Pressing on the tear duct for a minute after the drop reduces systemic absorption.",
+   "end": 229.86
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 231.36,
+   "orig_lang": "en",
+   "orig_text": "Is there laser treatment?",
+   "answer_start": 237.02,
+   "answer_lang": "sv",
+   "answer_text": "Finns det laserbehandling?",
+   "end": 240.14
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 241.64,
+   "orig_lang": "sv",
+   "orig_text": "Selektiv lasertrabekuloplastik, SLT, kan sänka trycket med cirka 20 procent och vara alternativ eller tillägg. Effekten avtar ofta efter några år.",
+   "answer_start": 265.34,
+   "answer_lang": "en",
+   "answer_text": "Selective laser trabeculoplasty, SLT, can lower pressure by about twenty percent and be an alternative or addition. The effect often fades after a few years.",
+   "end": 277.2
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 278.7,
+   "orig_lang": "en",
+   "orig_text": "When is surgery needed?",
+   "answer_start": 284.43,
+   "answer_lang": "sv",
+   "answer_text": "När behövs operation?",
+   "end": 287.43
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 288.93,
+   "orig_lang": "sv",
+   "orig_text": "Om synfältet försämras trots droppar och laser övervägs trabekulektomi eller dränageimplantat. Operation sänker trycket mer men har risk för infektion och för lågt tryck.",
+   "answer_start": 313.24,
+   "answer_lang": "en",
+   "answer_text": "If the visual field deteriorates despite drops and laser, trabeculectomy or a drainage implant is considered. Surgery lowers pressure more but has risks of infection and pressure that is too low.",
+   "end": 326.46
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 327.96,
+   "orig_lang": "en",
+   "orig_text": "How often should I be checked?",
+   "answer_start": 333.81,
+   "answer_lang": "sv",
+   "answer_text": "Hur ofta ska jag kontrolleras?",
+   "end": 337.17
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 338.67,
+   "orig_lang": "sv",
+   "orig_text": "Tryckkontroll om fyra veckor, synfält och OCT var sjätte till tolfte månad. Ta med dropplistan och berätta ärligt om du missar doser.",
+   "answer_start": 359.28,
+   "answer_lang": "en",
+   "answer_text": "Pressure check in four weeks, visual field and OCT every six to twelve months. Bring your drop list and tell us honestly if you miss doses.",
+   "end": 369.53
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 371.03,
+   "orig_lang": "en",
+   "orig_text": "I will use the drops every evening, even if I feel no difference.",
+   "answer_start": 380.14,
+   "answer_lang": "sv",
+   "answer_text": "Jag ska använda dropparna varje kväll, även om jag inte känner någon skillnad.",
+   "end": 385.96
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 387.46,
+   "orig_lang": "sv",
+   "orig_text": "Precis, följsamhet är avgörande eftersom sjukdomen är symtomfri tills skadan är avancerad.",
+   "answer_start": 402.29,
+   "answer_lang": "en",
+   "answer_text": "Exactly — adherence is crucial because the disease is symptom-free until the damage is advanced.",
+   "end": 409.04
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 410.54,
+   "orig_lang": "en",
+   "orig_text": "Thank you, I will put the drops beside my toothbrush.",
+   "answer_start": 418.53,
+   "answer_lang": "sv",
+   "answer_text": "Tack, jag sätter droppen bredvid tandborsten.",
+   "end": 422.8
+  }
+ ],
+ "duration": 425.12
+}

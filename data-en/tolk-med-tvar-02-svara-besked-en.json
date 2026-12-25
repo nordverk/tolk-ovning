@@ -1,0 +1,316 @@
+{
+ "title": "跨科：告知坏消息 (Svåra besked)",
+ "lang": "en",
+ "priority": 105,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Tack för att ni kom båda två. Röntgen och vävnadsprovet är klara, och jag har ett svårt besked att lämna.",
+   "en": "Thank you for both coming. The imaging and tissue sample are ready, and I have difficult news to give."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är det cancer? Säg det rakt ut, doktorn, jag vill veta sanningen.",
+   "en": "Is it cancer? Say it straight, doctor — I want to know the truth."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja. Provet visar bukspottkörtelcancer, och röntgen visar spridning till levern med flera metastaser.",
+   "en": "Yes. The sample shows pancreatic cancer, and imaging shows spread to the liver with several metastases."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Men jag har bara gått ner i vikt och haft ont i ryggen i två månader. Går det att operera bort?",
+   "en": "But I have only lost weight and had back pain for two months. Can it be operated out?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "När cancern spridit sig till levern kan operation inte bota. Behandlingen riktas i stället mot att bromsa sjukdomen och lindra symtom.",
+   "en": "When cancer has spread to the liver, surgery cannot cure it. Treatment is instead directed at slowing the disease and relieving symptoms."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur lång tid har jag kvar? Jag behöver planera för familjen.",
+   "en": "How long do I have left? I need to plan for my family."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det varierar mycket mellan individer. Utan behandling handlar det ofta om månader; med cellgifter kan en del leva längre, ibland över ett år. Jag kan inte lova en exakt tid.",
+   "en": "It varies greatly between individuals. Without treatment it is often a matter of months; with chemotherapy some can live longer, sometimes over a year. I cannot promise an exact time."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Cellgifter låter skrämmande. Blir jag väldigt sjuk av dem?",
+   "en": "Chemotherapy sounds frightening. Will I become very ill from it?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Palliativ kemoterapi ges i lägre doser med målet livskvalitet. Illamående, trötthet och infektionsrisk förekommer, och vi kan pausa eller avsluta om nackdelarna överväger.",
+   "en": "Palliative chemotherapy is given in lower doses with the goal of quality of life. Nausea, tiredness and infection risk occur, and we can pause or stop if disadvantages outweigh benefits."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det kliniska studier eller en andra bedömning jag kan få?",
+   "en": "Are there clinical trials or a second assessment I can get?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, du har rätt till en andra bedömning, second opinion. Vi kan också kontrollera om det finns en studie som passar din tumörtyp.",
+   "en": "Yes, you have the right to a second opinion. We can also check whether there is a study that suits your tumour type."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Smärtan i ryggen är värst på natten. Jag sover nästan ingenting.",
+   "en": "The pain in my back is worst at night. I sleep almost nothing."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi sätter in långtidsverkande morfin och en snabbverkande dos vid genombrottssmärta. Kontaktsjuksköterskan ringer dig varje vecka och justerar dosen.",
+   "en": "We will start long-acting morphine and a fast-acting dose for breakthrough pain. The contact nurse calls you every week and adjusts the dose."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min fru gråter. Finns det någon hon kan prata med?",
+   "en": "My wife is crying. Is there someone she can talk to?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kuratorn och det palliativa teamet stöttar er båda. Ni får också skriftlig information och ett direktnummer att ringa dygnet runt.",
+   "en": "The social worker and palliative team support you both. You also get written information and a direct number to call around the clock."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vill vara hemma så mycket som möjligt, inte på sjukhus.",
+   "en": "I want to be at home as much as possible, not in hospital."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det ska vi planera för med hemsjukvård och ASIH, avancerad sjukvård i hemmet. Vi tar en dag i taget och du bestämmer vad som är viktigt.",
+   "en": "We will plan for that with home healthcare and ASIH, advanced healthcare at home. We take one day at a time and you decide what is important."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack för att ni var ärlig. Jag behöver tid att smälta detta med familjen.",
+   "en": "Thank you for being honest. I need time to digest this with my family."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Tack för att ni kom båda två. Röntgen och vävnadsprovet är klara, och jag har ett svårt besked att lämna.",
+   "answer_start": 16.05,
+   "answer_lang": "en",
+   "answer_text": "Thank you for both coming. The imaging and tissue sample are ready, and I have difficult news to give.",
+   "end": 23.49
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 24.99,
+   "orig_lang": "en",
+   "orig_text": "Is it cancer? Say it straight, doctor — I want to know the truth.",
+   "answer_start": 35.97,
+   "answer_lang": "sv",
+   "answer_text": "Är det cancer? Säg det rakt ut, doktorn, jag vill veta sanningen.",
+   "end": 42.55
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 44.05,
+   "orig_lang": "sv",
+   "orig_text": "Ja. Provet visar bukspottkörtelcancer, och röntgen visar spridning till levern med flera metastaser.",
+   "answer_start": 60.26,
+   "answer_lang": "en",
+   "answer_text": "Yes. The sample shows pancreatic cancer, and imaging shows spread to the liver with several metastases.",
+   "end": 68.46
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 69.96,
+   "orig_lang": "en",
+   "orig_text": "But I have only lost weight and had back pain for two months. Can it be operated out?",
+   "answer_start": 82.25,
+   "answer_lang": "sv",
+   "answer_text": "Men jag har bara gått ner i vikt och haft ont i ryggen i två månader. Går det att operera bort?",
+   "end": 90.07
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 91.57,
+   "orig_lang": "sv",
+   "orig_text": "När cancern spridit sig till levern kan operation inte bota. Behandlingen riktas i stället mot att bromsa sjukdomen och lindra symtom.",
+   "answer_start": 111.3,
+   "answer_lang": "en",
+   "answer_text": "When cancer has spread to the liver, surgery cannot cure it. Treatment is instead directed at slowing the disease and relieving symptoms.",
+   "end": 120.95
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 122.45,
+   "orig_lang": "en",
+   "orig_text": "How long do I have left? I need to plan for my family.",
+   "answer_start": 132.17,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid har jag kvar? Jag behöver planera för familjen.",
+   "end": 138.3
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 139.8,
+   "orig_lang": "sv",
+   "orig_text": "Det varierar mycket mellan individer. Utan behandling handlar det ofta om månader; med cellgifter kan en del leva längre, ibland över ett år. Jag kan inte lova en exakt tid.",
+   "answer_start": 167.04,
+   "answer_lang": "en",
+   "answer_text": "It varies greatly between individuals. Without treatment it is often a matter of months; with chemotherapy some can live longer, sometimes over a year. I cannot promise an exact time.",
+   "end": 180.93
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 182.43,
+   "orig_lang": "en",
+   "orig_text": "Chemotherapy sounds frightening. Will I become very ill from it?",
+   "answer_start": 192.94,
+   "answer_lang": "sv",
+   "answer_text": "Cellgifter låter skrämmande. Blir jag väldigt sjuk av dem?",
+   "end": 199.28
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 200.78,
+   "orig_lang": "sv",
+   "orig_text": "Palliativ kemoterapi ges i lägre doser med målet livskvalitet. Illamående, trötthet och infektionsrisk förekommer, och vi kan pausa eller avsluta om nackdelarna överväger.",
+   "answer_start": 227.09,
+   "answer_lang": "en",
+   "answer_text": "Palliative chemotherapy is given in lower doses with the goal of quality of life. Nausea, tiredness and infection risk occur, and we can pause or stop if disadvantages outweigh benefits.",
+   "end": 240.39
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 241.89,
+   "orig_lang": "en",
+   "orig_text": "Are there clinical trials or a second assessment I can get?",
+   "answer_start": 250.06,
+   "answer_lang": "sv",
+   "answer_text": "Finns det kliniska studier eller en andra bedömning jag kan få?",
+   "end": 255.01
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 256.51,
+   "orig_lang": "sv",
+   "orig_text": "Ja, du har rätt till en andra bedömning, second opinion. Vi kan också kontrollera om det finns en studie som passar din tumörtyp.",
+   "answer_start": 275.61,
+   "answer_lang": "en",
+   "answer_text": "Yes, you have the right to a second opinion. We can also check whether there is a study that suits your tumour type.",
+   "end": 283.65
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 285.15,
+   "orig_lang": "en",
+   "orig_text": "The pain in my back is worst at night. I sleep almost nothing.",
+   "answer_start": 296.04,
+   "answer_lang": "sv",
+   "answer_text": "Smärtan i ryggen är värst på natten. Jag sover nästan ingenting.",
+   "end": 302.95
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 304.45,
+   "orig_lang": "sv",
+   "orig_text": "Vi sätter in långtidsverkande morfin och en snabbverkande dos vid genombrottssmärta. Kontaktsjuksköterskan ringer dig varje vecka och justerar dosen.",
+   "answer_start": 324.97,
+   "answer_lang": "en",
+   "answer_text": "We will start long-acting morphine and a fast-acting dose for breakthrough pain. The contact nurse calls you every week and adjusts the dose.",
+   "end": 334.31
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 335.81,
+   "orig_lang": "en",
+   "orig_text": "My wife is crying. Is there someone she can talk to?",
+   "answer_start": 345.25,
+   "answer_lang": "sv",
+   "answer_text": "Min fru gråter. Finns det någon hon kan prata med?",
+   "end": 350.94
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 352.44,
+   "orig_lang": "sv",
+   "orig_text": "Kuratorn och det palliativa teamet stöttar er båda. Ni får också skriftlig information och ett direktnummer att ringa dygnet runt.",
+   "answer_start": 371.13,
+   "answer_lang": "en",
+   "answer_text": "The social worker and palliative team support you both. You also get written information and a direct number to call around the clock.",
+   "end": 380.3
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 381.8,
+   "orig_lang": "en",
+   "orig_text": "I want to be at home as much as possible, not in hospital.",
+   "answer_start": 389.83,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill vara hemma så mycket som möjligt, inte på sjukhus.",
+   "end": 394.78
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 396.28,
+   "orig_lang": "sv",
+   "orig_text": "Det ska vi planera för med hemsjukvård och ASIH, avancerad sjukvård i hemmet. Vi tar en dag i taget och du bestämmer vad som är viktigt.",
+   "answer_start": 416.55,
+   "answer_lang": "en",
+   "answer_text": "We will plan for that with home healthcare and ASIH, advanced healthcare at home. We take one day at a time and you decide what is important.",
+   "end": 426.13
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 427.63,
+   "orig_lang": "en",
+   "orig_text": "Thank you for being honest. I need time to digest this with my family.",
+   "answer_start": 438.52,
+   "answer_lang": "sv",
+   "answer_text": "Tack för att ni var ärlig. Jag behöver tid att smälta detta med familjen.",
+   "end": 444.93
+  }
+ ],
+ "duration": 447.27
+}

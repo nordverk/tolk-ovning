@@ -1,0 +1,316 @@
+{
+ "title": "神经专科：癫痫 (Neurologmottagning – epilepsi)",
+ "lang": "en",
+ "priority": 58,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du remitteras efter två krampanfall med medvetslöshet. Beskriv det senaste anfallet så noggrant du kan.",
+   "en": "You are referred after two seizures with loss of consciousness. Describe the latest seizure as precisely as you can."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min fru säger att jag föll, blev stel och skakade i armar och ben i ungefär två minuter. Efteråt var jag förvirrad i en halvtimme och hade bitit mig i tungan.",
+   "en": "My wife says I fell, became stiff and shook in my arms and legs for about two minutes. Afterwards I was confused for half an hour and had bitten my tongue."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hade du förvarning, som konstig lukt, déjà vu eller ryckningar? Sov du dåligt eller drack alkohol kvällen före?",
+   "en": "Did you have a warning, such as a strange smell, déjà vu or twitching? Did you sleep badly or drink alcohol the evening before?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ingen förvarning. Jag hade arbetat nattskift och sovit bara tre timmar. Första anfallet var för fyra månader sedan.",
+   "en": "No warning. I had worked a night shift and slept only three hours. The first seizure was four months ago."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "EEG visar epileptiform aktivitet över vänster tinninglob och magnetkamera en liten ärrbildning. Det talar för fokal epilepsi med sekundär generalisering.",
+   "en": "EEG shows epileptiform activity over the left temporal lobe and MRI a small scar. That suggests focal epilepsy with secondary generalisation."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag medicin varje dag, eller kan jag vänta och se?",
+   "en": "Do I need medicine every day, or can I wait and see?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Efter två oprovocerade anfall är återfallsrisken över 60 procent. Vi börjar levetiracetam 500 milligram två gånger dagligen och trappar upp vid behov.",
+   "en": "After two unprovoked seizures the risk of recurrence is over sixty percent. We will start levetiracetam, five hundred milligrams twice daily, and increase if needed."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka biverkningar ska jag vara uppmärksam på? Jag blir lätt irriterad.",
+   "en": "Which side effects should I watch out for? I become irritable easily."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Trötthet, yrsel och irritabilitet förekommer hos cirka tio procent. Kontakta oss vid humörförändring; sluta aldrig tvärt eftersom det kan utlösa anfall.",
+   "en": "Tiredness, dizziness and irritability occur in about ten percent. Contact us with mood changes; never stop abruptly, because that can trigger seizures."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag köra bil? Jag är taxichaufför och familjen är beroende av min inkomst.",
+   "en": "Can I drive? I am a taxi driver and my family depends on my income."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid epilepsi gäller körförbud minst tolv månader efter senaste anfall för vanlig bil, längre för yrkesmässig trafik. Vi måste anmäla till Transportstyrelsen.",
+   "en": "With epilepsy there is a driving ban for at least twelve months after the latest seizure for an ordinary car, longer for professional traffic. We must report to the Swedish Transport Agency."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det är ett hårt besked. Vad ska min fru göra om jag får ett anfall hemma?",
+   "en": "That is hard news. What should my wife do if I have a seizure at home?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Skydda huvudet, lossa åtsittande kläder, lägg inget i munnen och ta tiden. Ring 112 om anfallet varar över fem minuter eller upprepas.",
+   "en": "Protect the head, loosen tight clothing, put nothing in the mouth and time it. Call one one two if the seizure lasts over five minutes or is repeated."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag undvika bad, höjder och alkohol helt?",
+   "en": "Should I avoid baths, heights and alcohol completely?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Duscha hellre än bada ensam, undvik arbete på höjd och begränsa alkohol starkt. Regelbunden sömn sju till åtta timmar minskar risken.",
+   "en": "Shower rather than bathe alone, avoid work at height and limit alcohol strongly. Regular sleep of seven to eight hours reduces the risk."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur följs behandlingen upp och när kan medicin sättas ut?",
+   "en": "How is treatment followed up and when can medicine be stopped?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Anfallsdagbok, blodprov och återbesök om tre månader. Utsättning övervägs tidigast efter två anfallsfria år och sker långsamt.",
+   "en": "Seizure diary, blood tests and follow-up in three months. Stopping is considered at the earliest after two seizure-free years and is done slowly."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag förstår körförbudet, även om det är svårt. Jag börjar medicin i kväll.",
+   "en": "I understand the driving ban, even though it is difficult. I will start the medicine tonight."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du remitteras efter två krampanfall med medvetslöshet. Beskriv det senaste anfallet så noggrant du kan.",
+   "answer_start": 17.04,
+   "answer_lang": "en",
+   "answer_text": "You are referred after two seizures with loss of consciousness. Describe the latest seizure as precisely as you can.",
+   "end": 25.15
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 26.65,
+   "orig_lang": "en",
+   "orig_text": "My wife says I fell, became stiff and shook in my arms and legs for about two minutes. Afterwards I was confused for half an hour and had bitten my tongue.",
+   "answer_start": 46.29,
+   "answer_lang": "sv",
+   "answer_text": "Min fru säger att jag föll, blev stel och skakade i armar och ben i ungefär två minuter. Efteråt var jag förvirrad i en halvtimme och hade bitit mig i tungan.",
+   "end": 58.37
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 59.87,
+   "orig_lang": "sv",
+   "orig_text": "Hade du förvarning, som konstig lukt, déjà vu eller ryckningar? Sov du dåligt eller drack alkohol kvällen före?",
+   "answer_start": 78.45,
+   "answer_lang": "en",
+   "answer_text": "Did you have a warning, such as a strange smell, déjà vu or twitching? Did you sleep badly or drink alcohol the evening before?",
+   "end": 87.81
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 89.31,
+   "orig_lang": "en",
+   "orig_text": "No warning. I had worked a night shift and slept only three hours. The first seizure was four months ago.",
+   "answer_start": 105.81,
+   "answer_lang": "sv",
+   "answer_text": "Ingen förvarning. Jag hade arbetat nattskift och sovit bara tre timmar. Första anfallet var för fyra månader sedan.",
+   "end": 116.77
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 118.27,
+   "orig_lang": "sv",
+   "orig_text": "EEG visar epileptiform aktivitet över vänster tinninglob och magnetkamera en liten ärrbildning. Det talar för fokal epilepsi med sekundär generalisering.",
+   "answer_start": 141.58,
+   "answer_lang": "en",
+   "answer_text": "EEG shows epileptiform activity over the left temporal lobe and MRI a small scar. That suggests focal epilepsy with secondary generalisation.",
+   "end": 152.5
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 154.0,
+   "orig_lang": "en",
+   "orig_text": "Do I need medicine every day, or can I wait and see?",
+   "answer_start": 162.22,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag medicin varje dag, eller kan jag vänta och se?",
+   "end": 167.07
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 168.57,
+   "orig_lang": "sv",
+   "orig_text": "Efter två oprovocerade anfall är återfallsrisken över 60 procent. Vi börjar levetiracetam 500 milligram två gånger dagligen och trappar upp vid behov.",
+   "answer_start": 192.13,
+   "answer_lang": "en",
+   "answer_text": "After two unprovoked seizures the risk of recurrence is over sixty percent. We will start levetiracetam, five hundred milligrams twice daily, and increase if needed.",
+   "end": 203.74
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 205.24,
+   "orig_lang": "en",
+   "orig_text": "Which side effects should I watch out for? I become irritable easily.",
+   "answer_start": 215.94,
+   "answer_lang": "sv",
+   "answer_text": "Vilka biverkningar ska jag vara uppmärksam på? Jag blir lätt irriterad.",
+   "end": 222.93
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 224.43,
+   "orig_lang": "sv",
+   "orig_text": "Trötthet, yrsel och irritabilitet förekommer hos cirka tio procent. Kontakta oss vid humörförändring; sluta aldrig tvärt eftersom det kan utlösa anfall.",
+   "answer_start": 247.93,
+   "answer_lang": "en",
+   "answer_text": "Tiredness, dizziness and irritability occur in about ten percent. Contact us with mood changes; never stop abruptly, because that can trigger seizures.",
+   "end": 259.19
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 260.69,
+   "orig_lang": "en",
+   "orig_text": "Can I drive? I am a taxi driver and my family depends on my income.",
+   "answer_start": 272.56,
+   "answer_lang": "sv",
+   "answer_text": "Får jag köra bil? Jag är taxichaufför och familjen är beroende av min inkomst.",
+   "end": 279.95
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 281.45,
+   "orig_lang": "sv",
+   "orig_text": "Vid epilepsi gäller körförbud minst tolv månader efter senaste anfall för vanlig bil, längre för yrkesmässig trafik. Vi måste anmäla till Transportstyrelsen.",
+   "answer_start": 304.78,
+   "answer_lang": "en",
+   "answer_text": "With epilepsy there is a driving ban for at least twelve months after the latest seizure for an ordinary car, longer for professional traffic. We must report to the Swedish Transport Agency.",
+   "end": 317.4
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 318.9,
+   "orig_lang": "en",
+   "orig_text": "That is hard news. What should my wife do if I have a seizure at home?",
+   "answer_start": 330.49,
+   "answer_lang": "sv",
+   "answer_text": "Det är ett hårt besked. Vad ska min fru göra om jag får ett anfall hemma?",
+   "end": 337.12
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 338.62,
+   "orig_lang": "sv",
+   "orig_text": "Skydda huvudet, lossa åtsittande kläder, lägg inget i munnen och ta tiden. Ring 112 om anfallet varar över fem minuter eller upprepas.",
+   "answer_start": 360.76,
+   "answer_lang": "en",
+   "answer_text": "Protect the head, loosen tight clothing, put nothing in the mouth and time it. Call one one two if the seizure lasts over five minutes or is repeated.",
+   "end": 371.32
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 372.82,
+   "orig_lang": "en",
+   "orig_text": "Should I avoid baths, heights and alcohol completely?",
+   "answer_start": 380.85,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag undvika bad, höjder och alkohol helt?",
+   "end": 385.89
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 387.39,
+   "orig_lang": "sv",
+   "orig_text": "Duscha hellre än bada ensam, undvik arbete på höjd och begränsa alkohol starkt. Regelbunden sömn sju till åtta timmar minskar risken.",
+   "answer_start": 408.7,
+   "answer_lang": "en",
+   "answer_text": "Shower rather than bathe alone, avoid work at height and limit alcohol strongly. Regular sleep of seven to eight hours reduces the risk.",
+   "end": 418.33
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 419.83,
+   "orig_lang": "en",
+   "orig_text": "How is treatment followed up and when can medicine be stopped?",
+   "answer_start": 427.86,
+   "answer_lang": "sv",
+   "answer_text": "Hur följs behandlingen upp och när kan medicin sättas ut?",
+   "end": 432.91
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 434.41,
+   "orig_lang": "sv",
+   "orig_text": "Anfallsdagbok, blodprov och återbesök om tre månader. Utsättning övervägs tidigast efter två anfallsfria år och sker långsamt.",
+   "answer_start": 456.08,
+   "answer_lang": "en",
+   "answer_text": "Seizure diary, blood tests and follow-up in three months. Stopping is considered at the earliest after two seizure-free years and is done slowly.",
+   "end": 466.71
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 468.21,
+   "orig_lang": "en",
+   "orig_text": "I understand the driving ban, even though it is difficult. I will start the medicine tonight.",
+   "answer_start": 481.3,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår körförbudet, även om det är svårt. Jag börjar medicin i kväll.",
+   "end": 488.72
+  }
+ ],
+ "duration": 491.06
+}

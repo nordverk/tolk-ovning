@@ -1,0 +1,316 @@
+{
+ "title": "神经专科：痴呆评估 (Minnesmottagning – demensutredning)",
+ "lang": "en",
+ "priority": 60,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Välkommen till minnesmottagningen. Du och din dotter beskriver minnesproblem; kan ni ge konkreta exempel?",
+   "en": "Welcome to the memory clinic. You and your daughter describe memory problems; can you give concrete examples?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag glömmer namn och var jag lagt nycklarna. Ibland upprepar jag samma fråga tre gånger på en timme.",
+   "en": "I forget names and where I put my keys. Sometimes I repeat the same question three times in an hour."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Dottern berättar att du gått vilse en gång på väg hem och haft svårt att betala räkningar. När började det?",
+   "en": "Your daughter says you got lost once on the way home and have had difficulty paying bills. When did it start?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Smygande under två år. Jag klarar matlagning, men nya recept och bankärenden på datorn går inte längre.",
+   "en": "Gradually over two years. I manage cooking, but new recipes and banking on the computer no longer work."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kognitiva testet MoCA gav 19 av 30, med svagheter i närminne och visuospatial förmåga. Klocktestet var också avvikande.",
+   "en": "The cognitive test MoCA gave nineteen out of thirty, with weaknesses in short-term memory and visuospatial ability. The clock test was also abnormal."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Betyder det Alzheimers sjukdom? Min syster fick diagnosen vid sjuttiofem.",
+   "en": "Does that mean Alzheimer's disease? My sister was diagnosed at seventy-five."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det kan vara det, men vi måste utesluta depression, B12-brist, sköldkörtelsjukdom och läkemedelsbiverkningar först.",
+   "en": "It may be, but we must rule out depression, B twelve deficiency, thyroid disease and medicine side effects first."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka undersökningar görs nu? Jag är rädd för ryggvätskeprov.",
+   "en": "Which examinations are done now? I am afraid of a lumbar puncture."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blodprover, magnetkamera av hjärnan och neuropsykologisk utredning. Vid osäkerhet kan likvorprov mäta beta-amyloid och tau, eller amyloid-PET göras.",
+   "en": "Blood tests, MRI of the brain and neuropsychological assessment. With uncertainty, a spinal fluid test can measure beta-amyloid and tau, or amyloid PET can be done."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det medicin som botar eller bromsar?",
+   "en": "Is there medicine that cures or slows it?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Donepezil 5 milligram till natten kan förbättra symtom hos vissa, höjs till 10 milligram efter fyra veckor. Det botar inte sjukdomen.",
+   "en": "Donepezil, five milligrams at night, can improve symptoms in some people, increased to ten milligrams after four weeks. It does not cure the disease."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka biverkningar har den? Min puls är redan låg, 52.",
+   "en": "What side effects does it have? My pulse is already low, fifty-two."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Illamående, diarré, mardrömmar och långsam puls förekommer. Vi tar EKG före start och kontrollerar pulsen efter en månad.",
+   "en": "Nausea, diarrhoea, nightmares and slow pulse occur. We do an ECG before starting and check the pulse after a month."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag fortsätta köra bil och bo ensam?",
+   "en": "Can I continue driving and living alone?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Körförmågan måste utredas särskilt; tills vidare avråder vi bilkörning. Hemtjänst, dosett och spisvakt kan öka tryggheten hemma.",
+   "en": "Driving ability must be assessed separately; for now we advise against driving. Home care, a pill organiser and a stove guard can increase safety at home."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När får vi slutgiltigt besked och vårdplan?",
+   "en": "When do we get a final answer and care plan?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid återbesök om sex veckor sammanfattar vi utredningen, sätter diagnos om kriterierna uppfylls och planerar uppföljning var sjätte månad.",
+   "en": "At a follow-up in six weeks we summarise the assessment, make a diagnosis if the criteria are met and plan follow-up every six months."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Det känns skönt att få en förklaring, även om jag är orolig.",
+   "en": "Thank you. It feels good to get an explanation, even though I am worried."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till minnesmottagningen. Du och din dotter beskriver minnesproblem; kan ni ge konkreta exempel?",
+   "answer_start": 16.71,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the memory clinic. You and your daughter describe memory problems; can you give concrete examples?",
+   "end": 24.84
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 26.34,
+   "orig_lang": "en",
+   "orig_text": "I forget names and where I put my keys. Sometimes I repeat the same question three times in an hour.",
+   "answer_start": 41.11,
+   "answer_lang": "sv",
+   "answer_text": "Jag glömmer namn och var jag lagt nycklarna. Ibland upprepar jag samma fråga tre gånger på en timme.",
+   "end": 49.2
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 50.7,
+   "orig_lang": "sv",
+   "orig_text": "Dottern berättar att du gått vilse en gång på väg hem och haft svårt att betala räkningar. När började det?",
+   "answer_start": 66.86,
+   "answer_lang": "en",
+   "answer_text": "Your daughter says you got lost once on the way home and have had difficulty paying bills. When did it start?",
+   "end": 74.28
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 75.78,
+   "orig_lang": "en",
+   "orig_text": "Gradually over two years. I manage cooking, but new recipes and banking on the computer no longer work.",
+   "answer_start": 91.25,
+   "answer_lang": "sv",
+   "answer_text": "Smygande under två år. Jag klarar matlagning, men nya recept och bankärenden på datorn går inte längre.",
+   "end": 100.91
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 102.41,
+   "orig_lang": "sv",
+   "orig_text": "Kognitiva testet MoCA gav 19 av 30, med svagheter i närminne och visuospatial förmåga. Klocktestet var också avvikande.",
+   "answer_start": 122.97,
+   "answer_lang": "en",
+   "answer_text": "The cognitive test MoCA gave nineteen out of thirty, with weaknesses in short-term memory and visuospatial ability. The clock test was also abnormal.",
+   "end": 133.92
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 135.42,
+   "orig_lang": "en",
+   "orig_text": "Does that mean Alzheimer's disease? My sister was diagnosed at seventy-five.",
+   "answer_start": 148.13,
+   "answer_lang": "sv",
+   "answer_text": "Betyder det Alzheimers sjukdom? Min syster fick diagnosen vid sjuttiofem.",
+   "end": 155.69
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 157.19,
+   "orig_lang": "sv",
+   "orig_text": "Det kan vara det, men vi måste utesluta depression, B12-brist, sköldkörtelsjukdom och läkemedelsbiverkningar först.",
+   "answer_start": 174.25,
+   "answer_lang": "en",
+   "answer_text": "It may be, but we must rule out depression, B twelve deficiency, thyroid disease and medicine side effects first.",
+   "end": 182.84
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 184.34,
+   "orig_lang": "en",
+   "orig_text": "Which examinations are done now? I am afraid of a lumbar puncture.",
+   "answer_start": 195.37,
+   "answer_lang": "sv",
+   "answer_text": "Vilka undersökningar görs nu? Jag är rädd för ryggvätskeprov.",
+   "end": 202.02
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 203.52,
+   "orig_lang": "sv",
+   "orig_text": "Blodprover, magnetkamera av hjärnan och neuropsykologisk utredning. Vid osäkerhet kan likvorprov mäta beta-amyloid och tau, eller amyloid-PET göras.",
+   "answer_start": 228.9,
+   "answer_lang": "en",
+   "answer_text": "Blood tests, MRI of the brain and neuropsychological assessment. With uncertainty, a spinal fluid test can measure beta-amyloid and tau, or amyloid PET can be done.",
+   "end": 241.14
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 242.64,
+   "orig_lang": "en",
+   "orig_text": "Is there medicine that cures or slows it?",
+   "answer_start": 249.16,
+   "answer_lang": "sv",
+   "answer_text": "Finns det medicin som botar eller bromsar?",
+   "end": 253.64
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 255.14,
+   "orig_lang": "sv",
+   "orig_text": "Donepezil 5 milligram till natten kan förbättra symtom hos vissa, höjs till 10 milligram efter fyra veckor. Det botar inte sjukdomen.",
+   "answer_start": 275.37,
+   "answer_lang": "en",
+   "answer_text": "Donepezil, five milligrams at night, can improve symptoms in some people, increased to ten milligrams after four weeks. It does not cure the disease.",
+   "end": 286.17
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 287.67,
+   "orig_lang": "en",
+   "orig_text": "What side effects does it have? My pulse is already low, fifty-two.",
+   "answer_start": 299.26,
+   "answer_lang": "sv",
+   "answer_text": "Vilka biverkningar har den? Min puls är redan låg, 52.",
+   "end": 306.39
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 307.89,
+   "orig_lang": "sv",
+   "orig_text": "Illamående, diarré, mardrömmar och långsam puls förekommer. Vi tar EKG före start och kontrollerar pulsen efter en månad.",
+   "answer_start": 329.06,
+   "answer_lang": "en",
+   "answer_text": "Nausea, diarrhoea, nightmares and slow pulse occur. We do an ECG before starting and check the pulse after a month.",
+   "end": 338.59
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 340.09,
+   "orig_lang": "en",
+   "orig_text": "Can I continue driving and living alone?",
+   "answer_start": 346.52,
+   "answer_lang": "sv",
+   "answer_text": "Får jag fortsätta köra bil och bo ensam?",
+   "end": 350.48
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 351.98,
+   "orig_lang": "sv",
+   "orig_text": "Körförmågan måste utredas särskilt; tills vidare avråder vi bilkörning. Hemtjänst, dosett och spisvakt kan öka tryggheten hemma.",
+   "answer_start": 372.92,
+   "answer_lang": "en",
+   "answer_text": "Driving ability must be assessed separately; for now we advise against driving. Home care, a pill organiser and a stove guard can increase safety at home.",
+   "end": 384.01
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 385.51,
+   "orig_lang": "en",
+   "orig_text": "When do we get a final answer and care plan?",
+   "answer_start": 392.51,
+   "answer_lang": "sv",
+   "answer_text": "När får vi slutgiltigt besked och vårdplan?",
+   "end": 396.81
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 398.31,
+   "orig_lang": "sv",
+   "orig_text": "Vid återbesök om sex veckor sammanfattar vi utredningen, sätter diagnos om kriterierna uppfylls och planerar uppföljning var sjätte månad.",
+   "answer_start": 416.34,
+   "answer_lang": "en",
+   "answer_text": "At a follow-up in six weeks we summarise the assessment, make a diagnosis if the criteria are met and plan follow-up every six months.",
+   "end": 425.32
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 426.82,
+   "orig_lang": "en",
+   "orig_text": "Thank you. It feels good to get an explanation, even though I am worried.",
+   "answer_start": 437.99,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Det känns skönt att få en förklaring, även om jag är orolig.",
+   "end": 444.4
+  }
+ ],
+ "duration": 446.71
+}

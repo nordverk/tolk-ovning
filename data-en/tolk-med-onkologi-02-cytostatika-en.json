@@ -1,0 +1,316 @@
+{
+ "title": "肿瘤科：化疗 (Onkologi – cytostatikabehandling)",
+ "lang": "en",
+ "priority": 92,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "I dag går vi igenom cytostatikabehandlingen efter operationen. Planen är sex cykler var tredje vecka, först EC och sedan docetaxel.",
+   "en": "Today we go through chemotherapy after surgery. The plan is six cycles every three weeks, first EC and then docetaxel."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Varför behövs cellgifter när tumören redan är bortopererad och marginalerna var fria?",
+   "en": "Why is chemotherapy needed when the tumour has already been operated out and the margins were clear?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Behandlingen är adjuvant, den minskar risken för återfall från mikroskopiska celler som inte syns på röntgen. Din återfallsrisk utan cytostatika uppskattas till tjugofem procent på tio år.",
+   "en": "Treatment is adjuvant; it reduces the risk of relapse from microscopic cells not seen on imaging. Your relapse risk without chemotherapy is estimated at twenty-five percent over ten years."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka biverkningar är vanligast, och kommer jag att kräkas i flera dagar?",
+   "en": "Which side effects are most common, and will I vomit for several days?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Illamående, trötthet, håravfall efter två till tre veckor och sänkta vita blodkroppar. Vi ger förebyggande medel mot illamående: ondansetron, kortison och aprepitant.",
+   "en": "Nausea, tiredness, hair loss after two to three weeks and lowered white blood cells. We give preventive anti-nausea medicines: ondansetron, cortisone and aprepitant."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag ringa akuten under behandlingen? Jag bor ensam med min tonåring.",
+   "en": "When should I call emergency care during treatment? I live alone with my teenager."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ring direkt vid feber över trettioåtta grader, frossa, hosta eller sår som inte läker. Neutropen feber kan vara livshotande och kräver antibiotika inom en timme.",
+   "en": "Call straight away with fever over thirty-eight degrees, shivering, cough or wounds that do not heal. Neutropenic fever can be life-threatening and requires antibiotics within an hour."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kontrollerar ni blodprov före varje behandling? Mina vita blodkroppar var låga förra gången.",
+   "en": "Do you check blood tests before each treatment? My white blood cells were low last time."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, blodstatus, lever- och njurvärden dagen före. Om neutrofila är under ett komma fem skjuter vi upp eller sänker dosen med tjugo procent.",
+   "en": "Yes, blood status, liver and kidney values the day before. If neutrophils are below one point five we postpone or lower the dose by twenty percent."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Docetaxel gav min vän domningar i fingrarna. Är nervskador permanenta?",
+   "en": "Docetaxel gave my friend numbness in her fingers. Is nerve damage permanent?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Perifer neuropati kan kvarstå månader, ibland längre. Berätta tidigt om stickningar så kan vi justera dosen innan skadan blir bestående.",
+   "en": "Peripheral neuropathy can persist for months, sometimes longer. Tell us early about tingling so we can adjust the dose before damage becomes permanent."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag arbeta deltid mellan cyklerna, och får jag träna?",
+   "en": "Can I work part time between cycles, and can I exercise?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Många arbetar femtio procent vecka två och tre i cykeln. Daglig promenad trettio minuter minskar trötthet, undvik bara folksamlingar när immunförsvaret är som lägst dag sju till fjorton.",
+   "en": "Many people work fifty percent in weeks two and three of the cycle. A daily walk of thirty minutes reduces tiredness; just avoid crowds when the immune system is lowest on days seven to fourteen."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag peruk, och betalar regionen den? Håret betyder mycket för mig.",
+   "en": "Do I need a wig, and does the region pay for it? Hair means a lot to me."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du får rekvisition för peruk upp till ett visst belopp och kan prova före håravfallet. Kylmössa kan minska håravfall vid vissa regimer, vi diskuterar om det passar dig.",
+   "en": "You get a voucher for a wig up to a certain amount and can try it before hair loss. A cold cap can reduce hair loss with some regimens; we will discuss whether it suits you."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag ta kosttillskott och kinesiska örtmediciner samtidigt?",
+   "en": "Can I take supplements and Chinese herbal medicines at the same time?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Berätta alltid vad du tar, vissa örter påverkar leverns nedbrytning av cytostatika. Undvik grapefrukt och högdos antioxidanter under behandlingen.",
+   "en": "Always tell us what you take — some herbs affect the liver's breakdown of chemotherapy. Avoid grapefruit and high-dose antioxidants during treatment."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då kommer jag på torsdag klockan nio för första cykeln och tar med febertermometer hem.",
+   "en": "Then I will come on Thursday at nine o'clock for the first cycle and take a fever thermometer home."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I dag går vi igenom cytostatikabehandlingen efter operationen. Planen är sex cykler var tredje vecka, först EC och sedan docetaxel.",
+   "answer_start": 20.83,
+   "answer_lang": "en",
+   "answer_text": "Today we go through chemotherapy after surgery. The plan is six cycles every three weeks, first EC and then docetaxel.",
+   "end": 30.4
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 31.9,
+   "orig_lang": "en",
+   "orig_text": "Why is chemotherapy needed when the tumour has already been operated out and the margins were clear?",
+   "answer_start": 43.82,
+   "answer_lang": "sv",
+   "answer_text": "Varför behövs cellgifter när tumören redan är bortopererad och marginalerna var fria?",
+   "end": 50.64
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 52.14,
+   "orig_lang": "sv",
+   "orig_text": "Behandlingen är adjuvant, den minskar risken för återfall från mikroskopiska celler som inte syns på röntgen. Din återfallsrisk utan cytostatika uppskattas till tjugofem procent på tio år.",
+   "answer_start": 79.62,
+   "answer_lang": "en",
+   "answer_text": "Treatment is adjuvant; it reduces the risk of relapse from microscopic cells not seen on imaging. Your relapse risk without chemotherapy is estimated at twenty-five percent over ten years.",
+   "end": 92.66
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 94.16,
+   "orig_lang": "en",
+   "orig_text": "Which side effects are most common, and will I vomit for several days?",
+   "answer_start": 103.46,
+   "answer_lang": "sv",
+   "answer_text": "Vilka biverkningar är vanligast, och kommer jag att kräkas i flera dagar?",
+   "end": 109.58
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 111.08,
+   "orig_lang": "sv",
+   "orig_text": "Illamående, trötthet, håravfall efter två till tre veckor och sänkta vita blodkroppar. Vi ger förebyggande medel mot illamående: ondansetron, kortison och aprepitant.",
+   "answer_start": 137.26,
+   "answer_lang": "en",
+   "answer_text": "Nausea, tiredness, hair loss after two to three weeks and lowered white blood cells. We give preventive anti-nausea medicines: ondansetron, cortisone and aprepitant.",
+   "end": 149.67
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 151.17,
+   "orig_lang": "en",
+   "orig_text": "When should I call emergency care during treatment? I live alone with my teenager.",
+   "answer_start": 163.65,
+   "answer_lang": "sv",
+   "answer_text": "När ska jag ringa akuten under behandlingen? Jag bor ensam med min tonåring.",
+   "end": 170.81
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 172.31,
+   "orig_lang": "sv",
+   "orig_text": "Ring direkt vid feber över trettioåtta grader, frossa, hosta eller sår som inte läker. Neutropen feber kan vara livshotande och kräver antibiotika inom en timme.",
+   "answer_start": 196.74,
+   "answer_lang": "en",
+   "answer_text": "Call straight away with fever over thirty-eight degrees, shivering, cough or wounds that do not heal. Neutropenic fever can be life-threatening and requires antibiotics within an hour.",
+   "end": 209.25
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 210.75,
+   "orig_lang": "en",
+   "orig_text": "Do you check blood tests before each treatment? My white blood cells were low last time.",
+   "answer_start": 223.88,
+   "answer_lang": "sv",
+   "answer_text": "Kontrollerar ni blodprov före varje behandling? Mina vita blodkroppar var låga förra gången.",
+   "end": 232.17
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 233.67,
+   "orig_lang": "sv",
+   "orig_text": "Ja, blodstatus, lever- och njurvärden dagen före. Om neutrofila är under ett komma fem skjuter vi upp eller sänker dosen med tjugo procent.",
+   "answer_start": 255.87,
+   "answer_lang": "en",
+   "answer_text": "Yes, blood status, liver and kidney values the day before. If neutrophils are below one point five we postpone or lower the dose by twenty percent.",
+   "end": 267.06
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 268.56,
+   "orig_lang": "en",
+   "orig_text": "Docetaxel gave my friend numbness in her fingers. Is nerve damage permanent?",
+   "answer_start": 280.76,
+   "answer_lang": "sv",
+   "answer_text": "Docetaxel gav min vän domningar i fingrarna. Är nervskador permanenta?",
+   "end": 288.21
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 289.71,
+   "orig_lang": "sv",
+   "orig_text": "Perifer neuropati kan kvarstå månader, ibland längre. Berätta tidigt om stickningar så kan vi justera dosen innan skadan blir bestående.",
+   "answer_start": 310.82,
+   "answer_lang": "en",
+   "answer_text": "Peripheral neuropathy can persist for months, sometimes longer. Tell us early about tingling so we can adjust the dose before damage becomes permanent.",
+   "end": 321.47
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 322.97,
+   "orig_lang": "en",
+   "orig_text": "Can I work part time between cycles, and can I exercise?",
+   "answer_start": 331.75,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag arbeta deltid mellan cyklerna, och får jag träna?",
+   "end": 336.75
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 338.25,
+   "orig_lang": "sv",
+   "orig_text": "Många arbetar femtio procent vecka två och tre i cykeln. Daglig promenad trettio minuter minskar trötthet, undvik bara folksamlingar när immunförsvaret är som lägst dag sju till fjorton.",
+   "answer_start": 364.56,
+   "answer_lang": "en",
+   "answer_text": "Many people work fifty percent in weeks two and three of the cycle. A daily walk of thirty minutes reduces tiredness; just avoid crowds when the immune system is lowest on days seven to fourteen.",
+   "end": 378.24
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 379.74,
+   "orig_lang": "en",
+   "orig_text": "Do I need a wig, and does the region pay for it? Hair means a lot to me.",
+   "answer_start": 391.0,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag peruk, och betalar regionen den? Håret betyder mycket för mig.",
+   "end": 398.47
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 399.97,
+   "orig_lang": "sv",
+   "orig_text": "Du får rekvisition för peruk upp till ett visst belopp och kan prova före håravfallet. Kylmössa kan minska håravfall vid vissa regimer, vi diskuterar om det passar dig.",
+   "answer_start": 423.71,
+   "answer_lang": "en",
+   "answer_text": "You get a voucher for a wig up to a certain amount and can try it before hair loss. A cold cap can reduce hair loss with some regimens; we will discuss whether it suits you.",
+   "end": 435.03
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 436.53,
+   "orig_lang": "en",
+   "orig_text": "Can I take supplements and Chinese herbal medicines at the same time?",
+   "answer_start": 445.59,
+   "answer_lang": "sv",
+   "answer_text": "Får jag ta kosttillskott och kinesiska örtmediciner samtidigt?",
+   "end": 450.97
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 452.47,
+   "orig_lang": "sv",
+   "orig_text": "Berätta alltid vad du tar, vissa örter påverkar leverns nedbrytning av cytostatika. Undvik grapefrukt och högdos antioxidanter under behandlingen.",
+   "answer_start": 474.85,
+   "answer_lang": "en",
+   "answer_text": "Always tell us what you take — some herbs affect the liver's breakdown of chemotherapy. Avoid grapefruit and high-dose antioxidants during treatment.",
+   "end": 485.46
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 486.96,
+   "orig_lang": "en",
+   "orig_text": "Then I will come on Thursday at nine o'clock for the first cycle and take a fever thermometer home.",
+   "answer_start": 498.55,
+   "answer_lang": "sv",
+   "answer_text": "Då kommer jag på torsdag klockan nio för första cykeln och tar med febertermometer hem.",
+   "end": 504.7
+  }
+ ],
+ "duration": 507.02
+}

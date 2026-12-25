@@ -1,0 +1,316 @@
+{
+ "title": "消化专科：肠镜与息肉 (Mag-tarmmottagning – koloskopi och polyper)",
+ "lang": "en",
+ "priority": 52,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Avföringsprovet visade blod och du har ändrade avföringsvanor. Berätta mer om symtomen.",
+   "en": "The stool sample showed blood and you have changed bowel habits. Tell me more about the symptoms."
+  },
+  {
+   "speaker": "patient",
+   "sv": "I tre månader har jag haft lös avföring fyra gånger om dagen, ibland med rött blod. Jag har gått ner fem kilo.",
+   "en": "For three months I have had loose stools four times a day, sometimes with red blood. I have lost five kilos."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hemoglobinet är 112 och ferritin 12, alltså järnbristanemi. Koloskopi behövs för att undersöka tjocktarmen.",
+   "en": "Your haemoglobin is one hundred twelve and ferritin twelve, that is, iron-deficiency anaemia. A colonoscopy is needed to examine the large intestine."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur förbereder jag mig? Jag har hört att laxermedlet är jobbigt.",
+   "en": "How do I prepare? I have heard the laxative is tough."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Två dagar före: flytande kost utan fibrer. Kvällen före och morgonen samma dag dricker du totalt fyra liter tarmrengöringsmedel enligt schema.",
+   "en": "Two days before: liquid diet without fibre. The evening before and the morning of the same day you drink a total of four litres of bowel-cleansing solution according to the schedule."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tar järntabletter och insulin. Ska jag sluta med dem?",
+   "en": "I take iron tablets and insulin. Should I stop them?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Sluta järn fem dagar före eftersom det färgar tarmen svart. Insulindosen halveras under fastan; diabetesmottagningen ger individuellt schema.",
+   "en": "Stop iron five days before because it colours the bowel black. The insulin dose is halved during fasting; the diabetes clinic gives an individual schedule."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Gör koloskopin ont? Hur lång tid tar den?",
+   "en": "Does the colonoscopy hurt? How long does it take?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Undersökningen tar tjugo till fyrtio minuter. Du får lugnande och smärtstillande intravenöst, och koldioxid används för att minska uppblåsthet.",
+   "en": "The examination takes twenty to forty minutes. You get sedative and pain relief intravenously, and carbon dioxide is used to reduce bloating."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer om ni hittar polyper?",
+   "en": "What happens if you find polyps?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Små polyper, under tio millimeter, tas bort direkt med snara och skickas för mikroskopi. Större polyper kan kräva ny tid med specialist.",
+   "en": "Small polyps, under ten millimetres, are removed straight away with a snare and sent for microscopy. Larger polyps may require a new appointment with a specialist."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Betyder polyp cancer? Min bror opererades för tjocktarmscancer vid sextiotre.",
+   "en": "Does a polyp mean cancer? My brother was operated on for colon cancer at sixty-three."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "De flesta polyper är godartade adenom, men vissa utvecklas till cancer under flera år. Därför är borttagande och uppföljning viktiga.",
+   "en": "Most polyps are benign adenomas, but some develop into cancer over several years. That is why removal and follow-up are important."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur ofta ska jag kontrolleras efteråt?",
+   "en": "How often should I be checked afterwards?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid ett till två små adenom oftast om tio år, vid tre till fyra eller höggradig dysplasi om tre år. Svaret styr intervallet.",
+   "en": "With one to two small adenomas usually in ten years; with three to four or high-grade dysplasia in three years. The result determines the interval."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka risker finns efter polypborttagning?",
+   "en": "What risks are there after polyp removal?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blödning kan komma upp till fjorton dagar efteråt. Undvik tunga lyft och NSAID i en vecka. Vid kraftig blödning eller buksmärta sök akut.",
+   "en": "Bleeding can occur up to fourteen days afterwards. Avoid heavy lifting and NSAIDs for a week. With heavy bleeding or abdominal pain, seek emergency care."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag ordnar ledigt dagen före och skjuts hem efter undersökningen.",
+   "en": "I will arrange time off the day before and a lift home after the examination."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Avföringsprovet visade blod och du har ändrade avföringsvanor. Berätta mer om symtomen.",
+   "answer_start": 14.93,
+   "answer_lang": "en",
+   "answer_text": "The stool sample showed blood and you have changed bowel habits. Tell me more about the symptoms.",
+   "end": 22.03
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 23.53,
+   "orig_lang": "en",
+   "orig_text": "For three months I have had loose stools four times a day, sometimes with red blood. I have lost five kilos.",
+   "answer_start": 39.19,
+   "answer_lang": "sv",
+   "answer_text": "I tre månader har jag haft lös avföring fyra gånger om dagen, ibland med rött blod. Jag har gått ner fem kilo.",
+   "end": 48.93
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 50.43,
+   "orig_lang": "sv",
+   "orig_text": "Hemoglobinet är 112 och ferritin 12, alltså järnbristanemi. Koloskopi behövs för att undersöka tjocktarmen.",
+   "answer_start": 69.32,
+   "answer_lang": "en",
+   "answer_text": "Your haemoglobin is one hundred twelve and ferritin twelve, that is, iron-deficiency anaemia. A colonoscopy is needed to examine the large intestine.",
+   "end": 80.5
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 82.0,
+   "orig_lang": "en",
+   "orig_text": "How do I prepare? I have heard the laxative is tough.",
+   "answer_start": 91.62,
+   "answer_lang": "sv",
+   "answer_text": "Hur förbereder jag mig? Jag har hört att laxermedlet är jobbigt.",
+   "end": 98.02
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 99.52,
+   "orig_lang": "sv",
+   "orig_text": "Två dagar före: flytande kost utan fibrer. Kvällen före och morgonen samma dag dricker du totalt fyra liter tarmrengöringsmedel enligt schema.",
+   "answer_start": 121.15,
+   "answer_lang": "en",
+   "answer_text": "Two days before: liquid diet without fibre. The evening before and the morning of the same day you drink a total of four litres of bowel-cleansing solution according to the schedule.",
+   "end": 132.93
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 134.43,
+   "orig_lang": "en",
+   "orig_text": "I take iron tablets and insulin. Should I stop them?",
+   "answer_start": 143.68,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar järntabletter och insulin. Ska jag sluta med dem?",
+   "end": 149.99
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 151.49,
+   "orig_lang": "sv",
+   "orig_text": "Sluta järn fem dagar före eftersom det färgar tarmen svart. Insulindosen halveras under fastan; diabetesmottagningen ger individuellt schema.",
+   "answer_start": 173.37,
+   "answer_lang": "en",
+   "answer_text": "Stop iron five days before because it colours the bowel black. The insulin dose is halved during fasting; the diabetes clinic gives an individual schedule.",
+   "end": 184.6
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 186.1,
+   "orig_lang": "en",
+   "orig_text": "Does the colonoscopy hurt? How long does it take?",
+   "answer_start": 195.26,
+   "answer_lang": "sv",
+   "answer_text": "Gör koloskopin ont? Hur lång tid tar den?",
+   "end": 201.34
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 202.84,
+   "orig_lang": "sv",
+   "orig_text": "Undersökningen tar tjugo till fyrtio minuter. Du får lugnande och smärtstillande intravenöst, och koldioxid används för att minska uppblåsthet.",
+   "answer_start": 224.0,
+   "answer_lang": "en",
+   "answer_text": "The examination takes twenty to forty minutes. You get sedative and pain relief intravenously, and carbon dioxide is used to reduce bloating.",
+   "end": 234.41
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 235.91,
+   "orig_lang": "en",
+   "orig_text": "What happens if you find polyps?",
+   "answer_start": 242.12,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om ni hittar polyper?",
+   "end": 245.49
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 246.99,
+   "orig_lang": "sv",
+   "orig_text": "Små polyper, under tio millimeter, tas bort direkt med snara och skickas för mikroskopi. Större polyper kan kräva ny tid med specialist.",
+   "answer_start": 268.52,
+   "answer_lang": "en",
+   "answer_text": "Small polyps, under ten millimetres, are removed straight away with a snare and sent for microscopy. Larger polyps may require a new appointment with a specialist.",
+   "end": 279.99
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 281.49,
+   "orig_lang": "en",
+   "orig_text": "Does a polyp mean cancer? My brother was operated on for colon cancer at sixty-three.",
+   "answer_start": 294.39,
+   "answer_lang": "sv",
+   "answer_text": "Betyder polyp cancer? Min bror opererades för tjocktarmscancer vid sextiotre.",
+   "end": 302.58
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 304.08,
+   "orig_lang": "sv",
+   "orig_text": "De flesta polyper är godartade adenom, men vissa utvecklas till cancer under flera år. Därför är borttagande och uppföljning viktiga.",
+   "answer_start": 324.87,
+   "answer_lang": "en",
+   "answer_text": "Most polyps are benign adenomas, but some develop into cancer over several years. That is why removal and follow-up are important.",
+   "end": 334.56
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 336.06,
+   "orig_lang": "en",
+   "orig_text": "How often should I be checked afterwards?",
+   "answer_start": 342.44,
+   "answer_lang": "sv",
+   "answer_text": "Hur ofta ska jag kontrolleras efteråt?",
+   "end": 346.38
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 347.88,
+   "orig_lang": "sv",
+   "orig_text": "Vid ett till två små adenom oftast om tio år, vid tre till fyra eller höggradig dysplasi om tre år. Svaret styr intervallet.",
+   "answer_start": 369.0,
+   "answer_lang": "en",
+   "answer_text": "With one to two small adenomas usually in ten years; with three to four or high-grade dysplasia in three years. The result determines the interval.",
+   "end": 379.61
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 381.11,
+   "orig_lang": "en",
+   "orig_text": "What risks are there after polyp removal?",
+   "answer_start": 387.61,
+   "answer_lang": "sv",
+   "answer_text": "Vilka risker finns efter polypborttagning?",
+   "end": 391.75
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 393.25,
+   "orig_lang": "sv",
+   "orig_text": "Blödning kan komma upp till fjorton dagar efteråt. Undvik tunga lyft och NSAID i en vecka. Vid kraftig blödning eller buksmärta sök akut.",
+   "answer_start": 417.26,
+   "answer_lang": "en",
+   "answer_text": "Bleeding can occur up to fourteen days afterwards. Avoid heavy lifting and NSAIDs for a week. With heavy bleeding or abdominal pain, seek emergency care.",
+   "end": 429.52
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 431.02,
+   "orig_lang": "en",
+   "orig_text": "I will arrange time off the day before and a lift home after the examination.",
+   "answer_start": 440.69,
+   "answer_lang": "sv",
+   "answer_text": "Jag ordnar ledigt dagen före och skjuts hem efter undersökningen.",
+   "end": 445.9
+  }
+ ],
+ "duration": 448.24
+}

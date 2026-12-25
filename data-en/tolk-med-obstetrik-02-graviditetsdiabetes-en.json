@@ -1,0 +1,316 @@
+{
+ "title": "产科：妊娠糖尿病 (Obstetrik – graviditetsdiabetes)",
+ "lang": "en",
+ "priority": 83,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Sockerbelastningen i vecka tjugoåtta visade fastevärde fem komma åtta och nio komma fyra efter två timmar. Det uppfyller kriterierna för graviditetsdiabetes.",
+   "en": "The glucose tolerance test in week twenty-eight showed a fasting value of five point eight and nine point four after two hours. That meets the criteria for gestational diabetes."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har aldrig haft diabetes. Har jag skadat barnet genom att äta för mycket ris och frukt?",
+   "en": "I have never had diabetes. Have I harmed the baby by eating too much rice and fruit?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, det är hormonerna från moderkakan som gör kroppen mindre känslig för insulin. Det är vanligt, ungefär en av tjugo gravida drabbas.",
+   "en": "No, it is the hormones from the placenta that make the body less sensitive to insulin. It is common — about one in twenty pregnant women is affected."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka risker finns för barnet om blodsockret ligger högt resten av graviditeten?",
+   "en": "What risks are there for the baby if blood sugar is high for the rest of the pregnancy?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Barnet kan växa för fort, särskilt buken, vilket ökar risken för svår förlossning. Efter födseln kan barnet få lågt blodsocker de första timmarna.",
+   "en": "The baby can grow too fast, especially the abdomen, which increases the risk of a difficult birth. After birth the baby can get low blood sugar in the first hours."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur ofta ska jag mäta blodsockret hemma, och vilka värden ska jag sikta på?",
+   "en": "How often should I measure blood sugar at home, and what values should I aim for?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Mät fyra gånger dagligen: fastande på morgonen och två timmar efter frukost, lunch och middag. Målet är under fem komma tre fastande och under sju komma åtta efter måltid.",
+   "en": "Measure four times daily: fasting in the morning and two hours after breakfast, lunch and dinner. The goal is below five point three fasting and below seven point eight after meals."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag sluta helt med ris, nudlar och potatis? Det är vår basmat hemma.",
+   "en": "Should I stop rice, noodles and potatoes completely? That is our staple food at home."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, minska portionen till ungefär en deciliter kokt ris, välj fullkorn och fyll halva tallriken med grönsaker. Dietisten ger dig en plan på torsdag.",
+   "en": "No, reduce the portion to about one decilitre of cooked rice, choose whole grains and fill half the plate with vegetables. The dietitian will give you a plan on Thursday."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hjälper promenader efter maten, eller måste jag börja med insulin direkt?",
+   "en": "Do walks after food help, or do I have to start insulin straight away?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Trettio minuters promenad efter måltid sänker värdet tydligt. Om mer än tre värden per vecka ligger över målet trots kost, diskuterar vi metformin eller insulin.",
+   "en": "A thirty-minute walk after a meal lowers the value clearly. If more than three values a week are above target despite diet, we discuss metformin or insulin."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är rädd för sprutor. Är metformintabletter säkra för barnet?",
+   "en": "I am afraid of injections. Are metformin tablets safe for the baby?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Metformin används ofta och anses säkert, men ungefär en tredjedel behöver ändå insulin tillägg. Vi följer tillväxten med ultraljud var fjärde vecka.",
+   "en": "Metformin is often used and considered safe, but about a third still need insulin in addition. We follow growth with ultrasound every four weeks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kommer förlossningen att sättas i gång tidigare på grund av diabetesen?",
+   "en": "Will labour be induced earlier because of the diabetes?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om värdena är bra och tillväxten normal planerar vi förlossning senast i vecka fyrtio. Vid insulinbehandling eller stort barn ofta vecka trettioåtta till trettionio.",
+   "en": "If values are good and growth normal we plan birth by week forty at the latest. With insulin treatment or a large baby, often week thirty-eight to thirty-nine."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Försvinner diabetesen efter förlossningen, eller får jag typ två diabetes senare?",
+   "en": "Does the diabetes disappear after delivery, or will I get type two diabetes later?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Oftast normaliseras sockret direkt efteråt, men risken för typ två diabetes är ungefär femtio procent inom tio år. Därför kontrollerar vi sockerbelastning efter tre månader och sedan årligen.",
+   "en": "Usually the sugar normalises straight afterwards, but the risk of type two diabetes is about fifty percent within ten years. Therefore we check glucose tolerance after three months and then yearly."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då börjar jag mäta i morgon och skriver upp maten i appen. Tack för tydliga mål.",
+   "en": "Then I will start measuring tomorrow and write down food in the app. Thank you for clear targets."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Sockerbelastningen i vecka tjugoåtta visade fastevärde fem komma åtta och nio komma fyra efter två timmar. Det uppfyller kriterierna för graviditetsdiabetes.",
+   "answer_start": 22.32,
+   "answer_lang": "en",
+   "answer_text": "The glucose tolerance test in week twenty-eight showed a fasting value of five point eight and nine point four after two hours. That meets the criteria for gestational diabetes.",
+   "end": 34.54
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 36.04,
+   "orig_lang": "en",
+   "orig_text": "I have never had diabetes. Have I harmed the baby by eating too much rice and fruit?",
+   "answer_start": 49.36,
+   "answer_lang": "sv",
+   "answer_text": "Jag har aldrig haft diabetes. Har jag skadat barnet genom att äta för mycket ris och frukt?",
+   "end": 57.31
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 58.81,
+   "orig_lang": "sv",
+   "orig_text": "Nej, det är hormonerna från moderkakan som gör kroppen mindre känslig för insulin. Det är vanligt, ungefär en av tjugo gravida drabbas.",
+   "answer_start": 79.74,
+   "answer_lang": "en",
+   "answer_text": "No, it is the hormones from the placenta that make the body less sensitive to insulin. It is common — about one in twenty pregnant women is affected.",
+   "end": 90.2
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 91.7,
+   "orig_lang": "en",
+   "orig_text": "What risks are there for the baby if blood sugar is high for the rest of the pregnancy?",
+   "answer_start": 101.51,
+   "answer_lang": "sv",
+   "answer_text": "Vilka risker finns för barnet om blodsockret ligger högt resten av graviditeten?",
+   "end": 107.75
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 109.25,
+   "orig_lang": "sv",
+   "orig_text": "Barnet kan växa för fort, särskilt buken, vilket ökar risken för svår förlossning. Efter födseln kan barnet få lågt blodsocker de första timmarna.",
+   "answer_start": 130.8,
+   "answer_lang": "en",
+   "answer_text": "The baby can grow too fast, especially the abdomen, which increases the risk of a difficult birth. After birth the baby can get low blood sugar in the first hours.",
+   "end": 142.37
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 143.87,
+   "orig_lang": "en",
+   "orig_text": "How often should I measure blood sugar at home, and what values should I aim for?",
+   "answer_start": 154.29,
+   "answer_lang": "sv",
+   "answer_text": "Hur ofta ska jag mäta blodsockret hemma, och vilka värden ska jag sikta på?",
+   "end": 159.89
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 161.39,
+   "orig_lang": "sv",
+   "orig_text": "Mät fyra gånger dagligen: fastande på morgonen och två timmar efter frukost, lunch och middag. Målet är under fem komma tre fastande och under sju komma åtta efter måltid.",
+   "answer_start": 186.29,
+   "answer_lang": "en",
+   "answer_text": "Measure four times daily: fasting in the morning and two hours after breakfast, lunch and dinner. The goal is below five point three fasting and below seven point eight after meals.",
+   "end": 198.92
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 200.42,
+   "orig_lang": "en",
+   "orig_text": "Should I stop rice, noodles and potatoes completely? That is our staple food at home.",
+   "answer_start": 213.88,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag sluta helt med ris, nudlar och potatis? Det är vår basmat hemma.",
+   "end": 221.5
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 223.0,
+   "orig_lang": "sv",
+   "orig_text": "Nej, minska portionen till ungefär en deciliter kokt ris, välj fullkorn och fyll halva tallriken med grönsaker. Dietisten ger dig en plan på torsdag.",
+   "answer_start": 245.41,
+   "answer_lang": "en",
+   "answer_text": "No, reduce the portion to about one decilitre of cooked rice, choose whole grains and fill half the plate with vegetables. The dietitian will give you a plan on Thursday.",
+   "end": 257.03
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 258.53,
+   "orig_lang": "en",
+   "orig_text": "Do walks after food help, or do I have to start insulin straight away?",
+   "answer_start": 268.72,
+   "answer_lang": "sv",
+   "answer_text": "Hjälper promenader efter maten, eller måste jag börja med insulin direkt?",
+   "end": 274.44
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 275.94,
+   "orig_lang": "sv",
+   "orig_text": "Trettio minuters promenad efter måltid sänker värdet tydligt. Om mer än tre värden per vecka ligger över målet trots kost, diskuterar vi metformin eller insulin.",
+   "answer_start": 300.28,
+   "answer_lang": "en",
+   "answer_text": "A thirty-minute walk after a meal lowers the value clearly. If more than three values a week are above target despite diet, we discuss metformin or insulin.",
+   "end": 311.27
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 312.77,
+   "orig_lang": "en",
+   "orig_text": "I am afraid of injections. Are metformin tablets safe for the baby?",
+   "answer_start": 324.13,
+   "answer_lang": "sv",
+   "answer_text": "Jag är rädd för sprutor. Är metformintabletter säkra för barnet?",
+   "end": 331.29
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 332.79,
+   "orig_lang": "sv",
+   "orig_text": "Metformin används ofta och anses säkert, men ungefär en tredjedel behöver ändå insulin tillägg. Vi följer tillväxten med ultraljud var fjärde vecka.",
+   "answer_start": 355.35,
+   "answer_lang": "en",
+   "answer_text": "Metformin is often used and considered safe, but about a third still need insulin in addition. We follow growth with ultrasound every four weeks.",
+   "end": 365.72
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 367.22,
+   "orig_lang": "en",
+   "orig_text": "Will labour be induced earlier because of the diabetes?",
+   "answer_start": 375.3,
+   "answer_lang": "sv",
+   "answer_text": "Kommer förlossningen att sättas i gång tidigare på grund av diabetesen?",
+   "end": 380.75
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 382.25,
+   "orig_lang": "sv",
+   "orig_text": "Om värdena är bra och tillväxten normal planerar vi förlossning senast i vecka fyrtio. Vid insulinbehandling eller stort barn ofta vecka trettioåtta till trettionio.",
+   "answer_start": 405.48,
+   "answer_lang": "en",
+   "answer_text": "If values are good and growth normal we plan birth by week forty at the latest. With insulin treatment or a large baby, often week thirty-eight to thirty-nine.",
+   "end": 416.35
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 417.85,
+   "orig_lang": "en",
+   "orig_text": "Does the diabetes disappear after delivery, or will I get type two diabetes later?",
+   "answer_start": 429.44,
+   "answer_lang": "sv",
+   "answer_text": "Försvinner diabetesen efter förlossningen, eller får jag typ två diabetes senare?",
+   "end": 436.19
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 437.69,
+   "orig_lang": "sv",
+   "orig_text": "Oftast normaliseras sockret direkt efteråt, men risken för typ två diabetes är ungefär femtio procent inom tio år. Därför kontrollerar vi sockerbelastning efter tre månader och sedan årligen.",
+   "answer_start": 465.36,
+   "answer_lang": "en",
+   "answer_text": "Usually the sugar normalises straight afterwards, but the risk of type two diabetes is about fifty percent within ten years. Therefore we check glucose tolerance after three months and then yearly.",
+   "end": 478.56
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 480.06,
+   "orig_lang": "en",
+   "orig_text": "Then I will start measuring tomorrow and write down food in the app. Thank you for clear targets.",
+   "answer_start": 493.38,
+   "answer_lang": "sv",
+   "answer_text": "Då börjar jag mäta i morgon och skriver upp maten i appen. Tack för tydliga mål.",
+   "end": 500.68
+  }
+ ],
+ "duration": 503.0
+}

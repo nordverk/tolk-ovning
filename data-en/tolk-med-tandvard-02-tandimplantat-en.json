@@ -1,0 +1,316 @@
+{
+ "title": "牙科：种植牙 (Tandvård – tandimplantat)",
+ "lang": "en",
+ "priority": 99,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du saknar en kindtand i underkäken sedan två år. Vi ska prata om implantat som ersättning.",
+   "en": "You have been missing a molar in your lower jaw for two years. We will talk about an implant as a replacement."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har svårt att tugga på den sidan och tanden bredvid har börjat luta. Vad är ett implantat egentligen?",
+   "en": "I have difficulty chewing on that side and the neighbouring tooth has started to tilt. What is an implant really?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är en titanskruv som opereras in i käkbenet och växer fast, så kallad osseointegration. Ovanpå fästs en krona som ser ut som en egen tand.",
+   "en": "It is a titanium screw operated into the jawbone that grows fast, so-called osseointegration. On top a crown is attached that looks like your own tooth."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Räcker mitt ben till, eller behövs bentransplantation?",
+   "en": "Is my bone sufficient, or is bone grafting needed?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Den tredimensionella röntgen, CBCT, visar tillräcklig benhöjd, elva millimeter, och god bredd. Ingen sinuslyftning eller transplantation behövs här.",
+   "en": "The three-dimensional X-ray, CBCT, shows sufficient bone height, eleven millimetres, and good width. No sinus lift or grafting is needed here."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har diabetes med HbA1c femtiofyra och röker fem cigaretter om dagen. Spelar det roll?",
+   "en": "I have diabetes with HbA1c fifty-four and smoke five cigarettes a day. Does that matter?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, rökning och dåligt reglerad diabetes ökar risken för infektion och att implantatet lossnar. Vi vill att du slutar röka minst fyra veckor före och efter operationen.",
+   "en": "Yes, smoking and poorly controlled diabetes increase the risk of infection and the implant loosening. We want you to stop smoking at least four weeks before and after surgery."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur går operationen till och gör det ont?",
+   "en": "How is the operation done and does it hurt?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Under lokalbedövning öppnar vi tandköttet, borrar ett hål i benet och sätter implantatet. Ingreppet tar ungefär fyrtiofem minuter och du går hem samma dag.",
+   "en": "Under local anaesthetic we open the gum, drill a hole in the bone and place the implant. The procedure takes about forty-five minutes and you go home the same day."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När får jag den färdiga tanden?",
+   "en": "When do I get the finished tooth?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Benet behöver läka i tre månader. Sedan tar vi avtryck och skruvar fast kronan. Under tiden får du en tillfällig lösning så att du kan tugga försiktigt.",
+   "en": "The bone needs to heal for three months. Then we take an impression and screw on the crown. Meanwhile you get a temporary solution so you can chew carefully."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad kostar allt tillsammans?",
+   "en": "What does everything cost together?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Implantat, distans och krona kostar ungefär tjugofem tusen kronor före tandvårdsstödet. Du får en skriftlig beräkning och kan dela upp betalningen.",
+   "en": "Implant, abutment and crown cost about twenty-five thousand kronor before dental care support. You get a written estimate and can split the payment."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur länge håller ett implantat och vad kan gå fel?",
+   "en": "How long does an implant last and what can go wrong?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Med god munhygien håller de flesta i decennier. Risken är periimplantit, inflammation runt implantatet, särskilt vid rökning och tandlossningssjukdom.",
+   "en": "With good oral hygiene most last for decades. The risk is peri-implantitis, inflammation around the implant, especially with smoking and gum disease."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur sköter jag det hemma efter operationen?",
+   "en": "How do I care for it at home after surgery?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Skölj med klorhexidin två gånger om dagen i en vecka, ät mjuk mat och borsta försiktigt. Svullnad och blåmärke i tre till fyra dagar är normalt.",
+   "en": "Rinse with chlorhexidine twice a day for a week, eat soft food and brush gently. Swelling and bruising for three to four days is normal."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag ska sluta röka först och sedan boka operationen. Tack för tydlig information.",
+   "en": "I will stop smoking first and then book the operation. Thank you for clear information."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du saknar en kindtand i underkäken sedan två år. Vi ska prata om implantat som ersättning.",
+   "answer_start": 16.38,
+   "answer_lang": "en",
+   "answer_text": "You have been missing a molar in your lower jaw for two years. We will talk about an implant as a replacement.",
+   "end": 23.89
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 25.39,
+   "orig_lang": "en",
+   "orig_text": "I have difficulty chewing on that side and the neighbouring tooth has started to tilt. What is an implant really?",
+   "answer_start": 39.55,
+   "answer_lang": "sv",
+   "answer_text": "Jag har svårt att tugga på den sidan och tanden bredvid har börjat luta. Vad är ett implantat egentligen?",
+   "end": 48.26
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 49.76,
+   "orig_lang": "sv",
+   "orig_text": "Det är en titanskruv som opereras in i käkbenet och växer fast, så kallad osseointegration. Ovanpå fästs en krona som ser ut som en egen tand.",
+   "answer_start": 72.13,
+   "answer_lang": "en",
+   "answer_text": "It is a titanium screw operated into the jawbone that grows fast, so-called osseointegration. On top a crown is attached that looks like your own tooth.",
+   "end": 82.98
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 84.48,
+   "orig_lang": "en",
+   "orig_text": "Is my bone sufficient, or is bone grafting needed?",
+   "answer_start": 92.47,
+   "answer_lang": "sv",
+   "answer_text": "Räcker mitt ben till, eller behövs bentransplantation?",
+   "end": 97.85
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 99.35,
+   "orig_lang": "sv",
+   "orig_text": "Den tredimensionella röntgen, CBCT, visar tillräcklig benhöjd, elva millimeter, och god bredd. Ingen sinuslyftning eller transplantation behövs här.",
+   "answer_start": 123.37,
+   "answer_lang": "en",
+   "answer_text": "The three-dimensional X-ray, CBCT, shows sufficient bone height, eleven millimetres, and good width. No sinus lift or grafting is needed here.",
+   "end": 134.96
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 136.46,
+   "orig_lang": "en",
+   "orig_text": "I have diabetes with HbA1c fifty-four and smoke five cigarettes a day. Does that matter?",
+   "answer_start": 151.18,
+   "answer_lang": "sv",
+   "answer_text": "Jag har diabetes med HbA1c femtiofyra och röker fem cigaretter om dagen. Spelar det roll?",
+   "end": 159.83
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 161.33,
+   "orig_lang": "sv",
+   "orig_text": "Ja, rökning och dåligt reglerad diabetes ökar risken för infektion och att implantatet lossnar. Vi vill att du slutar röka minst fyra veckor före och efter operationen.",
+   "answer_start": 185.36,
+   "answer_lang": "en",
+   "answer_text": "Yes, smoking and poorly controlled diabetes increase the risk of infection and the implant loosening. We want you to stop smoking at least four weeks before and after surgery.",
+   "end": 197.26
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 198.76,
+   "orig_lang": "en",
+   "orig_text": "How is the operation done and does it hurt?",
+   "answer_start": 205.48,
+   "answer_lang": "sv",
+   "answer_text": "Hur går operationen till och gör det ont?",
+   "end": 209.42
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 210.92,
+   "orig_lang": "sv",
+   "orig_text": "Under lokalbedövning öppnar vi tandköttet, borrar ett hål i benet och sätter implantatet. Ingreppet tar ungefär fyrtiofem minuter och du går hem samma dag.",
+   "answer_start": 233.3,
+   "answer_lang": "en",
+   "answer_text": "Under local anaesthetic we open the gum, drill a hole in the bone and place the implant. The procedure takes about forty-five minutes and you go home the same day.",
+   "end": 244.49
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 245.99,
+   "orig_lang": "en",
+   "orig_text": "When do I get the finished tooth?",
+   "answer_start": 252.13,
+   "answer_lang": "sv",
+   "answer_text": "När får jag den färdiga tanden?",
+   "end": 255.16
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 256.66,
+   "orig_lang": "sv",
+   "orig_text": "Benet behöver läka i tre månader. Sedan tar vi avtryck och skruvar fast kronan. Under tiden får du en tillfällig lösning så att du kan tugga försiktigt.",
+   "answer_start": 280.68,
+   "answer_lang": "en",
+   "answer_text": "The bone needs to heal for three months. Then we take an impression and screw on the crown. Meanwhile you get a temporary solution so you can chew carefully.",
+   "end": 291.52
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 293.02,
+   "orig_lang": "en",
+   "orig_text": "What does everything cost together?",
+   "answer_start": 298.85,
+   "answer_lang": "sv",
+   "answer_text": "Vad kostar allt tillsammans?",
+   "end": 302.19
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 303.69,
+   "orig_lang": "sv",
+   "orig_text": "Implantat, distans och krona kostar ungefär tjugofem tusen kronor före tandvårdsstödet. Du får en skriftlig beräkning och kan dela upp betalningen.",
+   "answer_start": 325.93,
+   "answer_lang": "en",
+   "answer_text": "Implant, abutment and crown cost about twenty-five thousand kronor before dental care support. You get a written estimate and can split the payment.",
+   "end": 336.23
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 337.73,
+   "orig_lang": "en",
+   "orig_text": "How long does an implant last and what can go wrong?",
+   "answer_start": 345.11,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge håller ett implantat och vad kan gå fel?",
+   "end": 349.29
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 350.79,
+   "orig_lang": "sv",
+   "orig_text": "Med god munhygien håller de flesta i decennier. Risken är periimplantit, inflammation runt implantatet, särskilt vid rökning och tandlossningssjukdom.",
+   "answer_start": 374.11,
+   "answer_lang": "en",
+   "answer_text": "With good oral hygiene most last for decades. The risk is peri-implantitis, inflammation around the implant, especially with smoking and gum disease.",
+   "end": 385.22
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 386.72,
+   "orig_lang": "en",
+   "orig_text": "How do I care for it at home after surgery?",
+   "answer_start": 393.58,
+   "answer_lang": "sv",
+   "answer_text": "Hur sköter jag det hemma efter operationen?",
+   "end": 397.48
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 398.98,
+   "orig_lang": "sv",
+   "orig_text": "Skölj med klorhexidin två gånger om dagen i en vecka, ät mjuk mat och borsta försiktigt. Svullnad och blåmärke i tre till fyra dagar är normalt.",
+   "answer_start": 421.44,
+   "answer_lang": "en",
+   "answer_text": "Rinse with chlorhexidine twice a day for a week, eat soft food and brush gently. Swelling and bruising for three to four days is normal.",
+   "end": 431.11
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 432.61,
+   "orig_lang": "en",
+   "orig_text": "I will stop smoking first and then book the operation. Thank you for clear information.",
+   "answer_start": 445.09,
+   "answer_lang": "sv",
+   "answer_text": "Jag ska sluta röka först och sedan boka operationen. Tack för tydlig information.",
+   "end": 452.78
+  }
+ ],
+ "duration": 455.1
+}

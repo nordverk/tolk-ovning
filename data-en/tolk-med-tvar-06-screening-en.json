@@ -1,0 +1,316 @@
+{
+ "title": "跨科：乳腺X光筛查 (Screening – mammografi)",
+ "lang": "en",
+ "priority": 109,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du har fått kallelse till mammografiscreening. Alla kvinnor mellan fyrtio och sjuttiofyra år kallas var artonde till tjugofjärde månad i Sverige.",
+   "en": "You have received an invitation to mammography screening. All women between forty and seventy-four years are invited every eighteen to twenty-four months in Sweden."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag känner ingen knöl och mår bra. Varför ska jag undersökas ändå?",
+   "en": "I feel no lump and feel well. Why should I be examined anyway?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Screening hittar bröstcancer tidigt, innan den känns, när behandlingen oftast är skonsammare och prognosen bättre.",
+   "en": "Screening finds breast cancer early, before it can be felt, when treatment is usually gentler and prognosis better."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Gör det ont? Jag har hört att bröstet kläms hårt mellan plattor.",
+   "en": "Does it hurt? I have heard the breast is squeezed hard between plates."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Bröstet komprimeras några sekunder per bild, fyra bilder totalt. Det kan kännas obehagligt men går snabbt; säg till om smärtan blir för stark.",
+   "en": "The breast is compressed for a few seconds per image, four images in total. It can feel uncomfortable but goes quickly; tell us if pain becomes too strong."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är strålningen farlig? Jag är orolig för att få cancer av undersökningen.",
+   "en": "Is the radiation dangerous? I worry about getting cancer from the examination."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Stråldosen är låg, ungefär noll komma fyra millisievert, jämförbart med några månaders bakgrundsstrålning. Nyttan överväger klart risken.",
+   "en": "The radiation dose is low, about zero point four millisieverts, comparable to a few months of background radiation. The benefit clearly outweighs the risk."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har bröstimplantat sedan 2015. Kan jag ändå göra mammografi?",
+   "en": "I have breast implants since twenty fifteen. Can I still have mammography?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, men meddela personalen. Vi använder särskild teknik och fler bilder så att implantatet inte skymmer vävnaden.",
+   "en": "Yes, but tell the staff. We use special technique and more images so the implant does not obscure the tissue."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När får jag svar och hur?",
+   "en": "When do I get the result and how?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Svaret kommer med brev inom två till tre veckor och syns på 1177. De flesta får beskedet att allt ser normalt ut.",
+   "en": "The result comes by letter within two to three weeks and is visible on eleven seventy-seven. Most people get the message that everything looks normal."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer om ni hittar något avvikande? Betyder det cancer?",
+   "en": "What happens if you find something abnormal? Does it mean cancer?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ungefär tre av hundra återkallas för kompletterande bilder eller ultraljud. De flesta återkallade har ingen cancer; det kan vara tät vävnad eller en godartad förändring.",
+   "en": "About three in a hundred are recalled for supplementary images or ultrasound. Most recalled have no cancer; it can be dense tissue or a benign change."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om det behövs provtagning, hur går det till?",
+   "en": "If sampling is needed, how is it done?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Med lokalbedövning tas en tunn nålbiopsi, mellannålsbiopsi, under ultraljuds- eller röntgenvägledning. Svaret kommer inom en till två veckor.",
+   "en": "With local anaesthetic a thin needle biopsy, core needle biopsy, is taken under ultrasound or X-ray guidance. The result comes within one to two weeks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har mens nästa vecka och brösten ömmar. Ska jag boka om?",
+   "en": "I have my period next week and my breasts are tender. Should I rebook?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det går bra att undersöka ändå, men om ömheten är stor kan du boka om till veckan efter mensen utan att förlora din plats i programmet.",
+   "en": "It is fine to examine anyway, but if tenderness is great you can rebook to the week after your period without losing your place in the programme."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, då kommer jag på torsdag klockan tio som det står i kallelsen.",
+   "en": "Thank you, then I will come on Thursday at ten o'clock as stated in the invitation."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har fått kallelse till mammografiscreening. Alla kvinnor mellan fyrtio och sjuttiofyra år kallas var artonde till tjugofjärde månad i Sverige.",
+   "answer_start": 19.94,
+   "answer_lang": "en",
+   "answer_text": "You have received an invitation to mammography screening. All women between forty and seventy-four years are invited every eighteen to twenty-four months in Sweden.",
+   "end": 30.64
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 32.14,
+   "orig_lang": "en",
+   "orig_text": "I feel no lump and feel well. Why should I be examined anyway?",
+   "answer_start": 43.12,
+   "answer_lang": "sv",
+   "answer_text": "Jag känner ingen knöl och mår bra. Varför ska jag undersökas ändå?",
+   "end": 49.94
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 51.44,
+   "orig_lang": "sv",
+   "orig_text": "Screening hittar bröstcancer tidigt, innan den känns, när behandlingen oftast är skonsammare och prognosen bättre.",
+   "answer_start": 67.18,
+   "answer_lang": "en",
+   "answer_text": "Screening finds breast cancer early, before it can be felt, when treatment is usually gentler and prognosis better.",
+   "end": 75.12
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 76.62,
+   "orig_lang": "en",
+   "orig_text": "Does it hurt? I have heard the breast is squeezed hard between plates.",
+   "answer_start": 87.46,
+   "answer_lang": "sv",
+   "answer_text": "Gör det ont? Jag har hört att bröstet kläms hårt mellan plattor.",
+   "end": 93.99
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 95.49,
+   "orig_lang": "sv",
+   "orig_text": "Bröstet komprimeras några sekunder per bild, fyra bilder totalt. Det kan kännas obehagligt men går snabbt; säg till om smärtan blir för stark.",
+   "answer_start": 116.85,
+   "answer_lang": "en",
+   "answer_text": "The breast is compressed for a few seconds per image, four images in total. It can feel uncomfortable but goes quickly; tell us if pain becomes too strong.",
+   "end": 127.81
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 129.31,
+   "orig_lang": "en",
+   "orig_text": "Is the radiation dangerous? I worry about getting cancer from the examination.",
+   "answer_start": 141.6,
+   "answer_lang": "sv",
+   "answer_text": "Är strålningen farlig? Jag är orolig för att få cancer av undersökningen.",
+   "end": 148.64
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 150.14,
+   "orig_lang": "sv",
+   "orig_text": "Stråldosen är låg, ungefär noll komma fyra millisievert, jämförbart med några månaders bakgrundsstrålning. Nyttan överväger klart risken.",
+   "answer_start": 172.05,
+   "answer_lang": "en",
+   "answer_text": "The radiation dose is low, about zero point four millisieverts, comparable to a few months of background radiation. The benefit clearly outweighs the risk.",
+   "end": 183.11
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 184.61,
+   "orig_lang": "en",
+   "orig_text": "I have breast implants since twenty fifteen. Can I still have mammography?",
+   "answer_start": 195.87,
+   "answer_lang": "sv",
+   "answer_text": "Jag har bröstimplantat sedan 2015. Kan jag ändå göra mammografi?",
+   "end": 203.34
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 204.84,
+   "orig_lang": "sv",
+   "orig_text": "Ja, men meddela personalen. Vi använder särskild teknik och fler bilder så att implantatet inte skymmer vävnaden.",
+   "answer_start": 223.47,
+   "answer_lang": "en",
+   "answer_text": "Yes, but tell the staff. We use special technique and more images so the implant does not obscure the tissue.",
+   "end": 231.83
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 233.33,
+   "orig_lang": "en",
+   "orig_text": "When do I get the result and how?",
+   "answer_start": 239.47,
+   "answer_lang": "sv",
+   "answer_text": "När får jag svar och hur?",
+   "end": 242.67
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 244.17,
+   "orig_lang": "sv",
+   "orig_text": "Svaret kommer med brev inom två till tre veckor och syns på 1177. De flesta får beskedet att allt ser normalt ut.",
+   "answer_start": 263.74,
+   "answer_lang": "en",
+   "answer_text": "The result comes by letter within two to three weeks and is visible on eleven seventy-seven. Most people get the message that everything looks normal.",
+   "end": 273.48
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 274.98,
+   "orig_lang": "en",
+   "orig_text": "What happens if you find something abnormal? Does it mean cancer?",
+   "answer_start": 285.26,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om ni hittar något avvikande? Betyder det cancer?",
+   "end": 291.82
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 293.32,
+   "orig_lang": "sv",
+   "orig_text": "Ungefär tre av hundra återkallas för kompletterande bilder eller ultraljud. De flesta återkallade har ingen cancer; det kan vara tät vävnad eller en godartad förändring.",
+   "answer_start": 317.61,
+   "answer_lang": "en",
+   "answer_text": "About three in a hundred are recalled for supplementary images or ultrasound. Most recalled have no cancer; it can be dense tissue or a benign change.",
+   "end": 328.25
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 329.75,
+   "orig_lang": "en",
+   "orig_text": "If sampling is needed, how is it done?",
+   "answer_start": 336.52,
+   "answer_lang": "sv",
+   "answer_text": "Om det behövs provtagning, hur går det till?",
+   "end": 340.41
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 341.91,
+   "orig_lang": "sv",
+   "orig_text": "Med lokalbedövning tas en tunn nålbiopsi, mellannålsbiopsi, under ultraljuds- eller röntgenvägledning. Svaret kommer inom en till två veckor.",
+   "answer_start": 364.34,
+   "answer_lang": "en",
+   "answer_text": "With local anaesthetic a thin needle biopsy, core needle biopsy, is taken under ultrasound or X-ray guidance. The result comes within one to two weeks.",
+   "end": 376.03
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 377.53,
+   "orig_lang": "en",
+   "orig_text": "I have my period next week and my breasts are tender. Should I rebook?",
+   "answer_start": 388.74,
+   "answer_lang": "sv",
+   "answer_text": "Jag har mens nästa vecka och brösten ömmar. Ska jag boka om?",
+   "end": 395.26
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 396.76,
+   "orig_lang": "sv",
+   "orig_text": "Det går bra att undersöka ändå, men om ömheten är stor kan du boka om till veckan efter mensen utan att förlora din plats i programmet.",
+   "answer_start": 413.52,
+   "answer_lang": "en",
+   "answer_text": "It is fine to examine anyway, but if tenderness is great you can rebook to the week after your period without losing your place in the programme.",
+   "end": 422.09
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 423.59,
+   "orig_lang": "en",
+   "orig_text": "Thank you, then I will come on Thursday at ten o'clock as stated in the invitation.",
+   "answer_start": 433.92,
+   "answer_lang": "sv",
+   "answer_text": "Tack, då kommer jag på torsdag klockan tio som det står i kallelsen.",
+   "end": 439.28
+  }
+ ],
+ "duration": 441.61
+}

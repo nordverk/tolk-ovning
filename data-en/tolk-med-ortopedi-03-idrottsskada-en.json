@@ -1,0 +1,282 @@
+{
+ "title": "骨科：运动损伤与半月板撕裂 (Ortopedi – idrottsskada och meniskskada)",
+ "lang": "en",
+ "priority": 63,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du är 28 år och skadade knäet under fotboll. Berätta exakt vad som hände.",
+   "en": "You are twenty-eight years old and injured your knee during football. Tell me exactly what happened."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vred knäet med foten fast i gräset. Det svullnade inom två timmar och nu låser det sig ibland.",
+   "en": "I twisted my knee with my foot fixed in the grass. It swelled within two hours and now it locks sometimes."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "McMurrays test är positivt medialt och du saknar tio grader extension. Det talar för en meniskskada med mekanisk låsning.",
+   "en": "McMurray's test is positive medially and you lack ten degrees of extension. That suggests a meniscus injury with mechanical locking."
+  },
+  {
+   "speaker": "patient",
+   "sv": "MR-undersökningen visade något om bucket-handle. Vad betyder det?",
+   "en": "The MRI showed something about bucket-handle. What does that mean?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Den mediala menisken har en längsgående ruptur där en del slagit om in i leden. Främre korsbandet är helt, vilket är positivt.",
+   "en": "The medial meniscus has a longitudinal tear where part has flipped into the joint. The anterior cruciate ligament is intact, which is positive."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Måste menisken tas bort helt? Jag vill fortsätta spela på elitnivå.",
+   "en": "Does the meniscus have to be removed completely? I want to keep playing at elite level."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi försöker alltid suturera, alltså sy fast menisken, särskilt hos unga. Partiell resektion ökar risken för artros på sikt.",
+   "en": "We always try to suture, that is, stitch the meniscus, especially in young people. Partial resection increases the risk of osteoarthritis in the long term."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur går artroskopin till?",
+   "en": "How is arthroscopy done?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Genom två små snitt på fem millimeter går vi in med kamera. Ingreppet tar 45 till 60 minuter i narkos eller spinalanestesi.",
+   "en": "Through two small incisions of five millimetres we go in with a camera. The procedure takes forty-five to sixty minutes under general or spinal anaesthesia."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur länge blir jag borta från fotbollen om ni syr menisken?",
+   "en": "How long will I be away from football if you stitch the meniscus?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kryckor och begränsad flexion till 90 grader i sex veckor. Återgång till kontaktidrott tidigast efter fyra till sex månader, efter styrke- och hopptester.",
+   "en": "Crutches and limited flexion to ninety degrees for six weeks. Return to contact sports at the earliest after four to six months, after strength and jump tests."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer om suturen inte läker?",
+   "en": "What happens if the suture does not heal?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Cirka 80 till 90 procent läker. Vid kvarstående låsning kan en ny artroskopi med begränsad resektion behövas.",
+   "en": "About eighty to ninety percent heal. With persistent locking, a new arthroscopy with limited resection may be needed."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska jag träna innan operationen?",
+   "en": "Should I train before the operation?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, quadricepsträning och rörlighet utan smärta förbättrar rehabiliteringen. Undvik vridningar och djupa knäböj tills vi opererar om tre veckor.",
+   "en": "Yes, quadriceps training and mobility without pain improve rehabilitation. Avoid twisting and deep squats until we operate in three weeks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Bra, då följer jag sjukgymnastens program varje dag.",
+   "en": "Good, then I will follow the physiotherapist's programme every day."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du är 28 år och skadade knäet under fotboll. Berätta exakt vad som hände.",
+   "answer_start": 14.32,
+   "answer_lang": "en",
+   "answer_text": "You are twenty-eight years old and injured your knee during football. Tell me exactly what happened.",
+   "end": 21.26
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 22.76,
+   "orig_lang": "en",
+   "orig_text": "I twisted my knee with my foot fixed in the grass. It swelled within two hours and now it locks sometimes.",
+   "answer_start": 37.77,
+   "answer_lang": "sv",
+   "answer_text": "Jag vred knäet med foten fast i gräset. Det svullnade inom två timmar och nu låser det sig ibland.",
+   "end": 46.78
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 48.28,
+   "orig_lang": "sv",
+   "orig_text": "McMurrays test är positivt medialt och du saknar tio grader extension. Det talar för en meniskskada med mekanisk låsning.",
+   "answer_start": 68.08,
+   "answer_lang": "en",
+   "answer_text": "McMurray's test is positive medially and you lack ten degrees of extension. That suggests a meniscus injury with mechanical locking.",
+   "end": 77.39
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 78.89,
+   "orig_lang": "en",
+   "orig_text": "The MRI showed something about bucket-handle. What does that mean?",
+   "answer_start": 89.31,
+   "answer_lang": "sv",
+   "answer_text": "MR-undersökningen visade något om bucket-handle. Vad betyder det?",
+   "end": 96.1
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 97.6,
+   "orig_lang": "sv",
+   "orig_text": "Den mediala menisken har en längsgående ruptur där en del slagit om in i leden. Främre korsbandet är helt, vilket är positivt.",
+   "answer_start": 117.89,
+   "answer_lang": "en",
+   "answer_text": "The medial meniscus has a longitudinal tear where part has flipped into the joint. The anterior cruciate ligament is intact, which is positive.",
+   "end": 128.11
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 129.61,
+   "orig_lang": "en",
+   "orig_text": "Does the meniscus have to be removed completely? I want to keep playing at elite level.",
+   "answer_start": 141.2,
+   "answer_lang": "sv",
+   "answer_text": "Måste menisken tas bort helt? Jag vill fortsätta spela på elitnivå.",
+   "end": 148.17
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 149.67,
+   "orig_lang": "sv",
+   "orig_text": "Vi försöker alltid suturera, alltså sy fast menisken, särskilt hos unga. Partiell resektion ökar risken för artros på sikt.",
+   "answer_start": 169.98,
+   "answer_lang": "en",
+   "answer_text": "We always try to suture, that is, stitch the meniscus, especially in young people. Partial resection increases the risk of osteoarthritis in the long term.",
+   "end": 181.5
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 183.0,
+   "orig_lang": "en",
+   "orig_text": "How is arthroscopy done?",
+   "answer_start": 188.9,
+   "answer_lang": "sv",
+   "answer_text": "Hur går artroskopin till?",
+   "end": 192.19
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 193.69,
+   "orig_lang": "sv",
+   "orig_text": "Genom två små snitt på fem millimeter går vi in med kamera. Ingreppet tar 45 till 60 minuter i narkos eller spinalanestesi.",
+   "answer_start": 213.97,
+   "answer_lang": "en",
+   "answer_text": "Through two small incisions of five millimetres we go in with a camera. The procedure takes forty-five to sixty minutes under general or spinal anaesthesia.",
+   "end": 224.75
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 226.25,
+   "orig_lang": "en",
+   "orig_text": "How long will I be away from football if you stitch the meniscus?",
+   "answer_start": 234.56,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge blir jag borta från fotbollen om ni syr menisken?",
+   "end": 239.26
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 240.76,
+   "orig_lang": "sv",
+   "orig_text": "Kryckor och begränsad flexion till 90 grader i sex veckor. Återgång till kontaktidrott tidigast efter fyra till sex månader, efter styrke- och hopptester.",
+   "answer_start": 263.69,
+   "answer_lang": "en",
+   "answer_text": "Crutches and limited flexion to ninety degrees for six weeks. Return to contact sports at the earliest after four to six months, after strength and jump tests.",
+   "end": 275.52
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 277.02,
+   "orig_lang": "en",
+   "orig_text": "What happens if the suture does not heal?",
+   "answer_start": 283.5,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om suturen inte läker?",
+   "end": 287.35
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 288.85,
+   "orig_lang": "sv",
+   "orig_text": "Cirka 80 till 90 procent läker. Vid kvarstående låsning kan en ny artroskopi med begränsad resektion behövas.",
+   "answer_start": 307.62,
+   "answer_lang": "en",
+   "answer_text": "About eighty to ninety percent heal. With persistent locking, a new arthroscopy with limited resection may be needed.",
+   "end": 316.11
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 317.61,
+   "orig_lang": "en",
+   "orig_text": "Should I train before the operation?",
+   "answer_start": 323.8,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag träna innan operationen?",
+   "end": 327.33
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 328.83,
+   "orig_lang": "sv",
+   "orig_text": "Ja, quadricepsträning och rörlighet utan smärta förbättrar rehabiliteringen. Undvik vridningar och djupa knäböj tills vi opererar om tre veckor.",
+   "answer_start": 351.36,
+   "answer_lang": "en",
+   "answer_text": "Yes, quadriceps training and mobility without pain improve rehabilitation. Avoid twisting and deep squats until we operate in three weeks.",
+   "end": 361.65
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 363.15,
+   "orig_lang": "en",
+   "orig_text": "Good, then I will follow the physiotherapist's programme every day.",
+   "answer_start": 372.17,
+   "answer_lang": "sv",
+   "answer_text": "Bra, då följer jag sjukgymnastens program varje dag.",
+   "end": 377.19
+  }
+ ],
+ "duration": 379.42
+}

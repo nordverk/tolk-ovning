@@ -1,0 +1,282 @@
+{
+ "title": "骨科：膝关节置换 (Ortopedi – knäprotesoperation)",
+ "lang": "en",
+ "priority": 62,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du har uttalad gonartros i höger knä. Beskriv smärtan och hur den påverkar vardagen.",
+   "en": "You have pronounced osteoarthritis in your right knee. Describe the pain and how it affects everyday life."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är 72 år, kan inte gå i trappor och smärtan är sju av tio även i vila. Knäet känns instabilt.",
+   "en": "I am seventy-two years old, cannot walk on stairs and the pain is seven out of ten even at rest. The knee feels unstable."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Undersökningen visar varusfelställning på tolv grader och kraftigt nedsatt rörlighet. Röntgen bekräftar ben-mot-ben-artros i mediala kompartmentet.",
+   "en": "The examination shows a varus deformity of twelve degrees and greatly reduced mobility. The X-ray confirms bone-on-bone osteoarthritis in the medial compartment."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Räcker det inte med en halvprotes, alltså unikondylär protes?",
+   "en": "Is a half prosthesis, that is, a unicompartmental prosthesis, not enough?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Eftersom artrosen även finns under knäskålen och korsbandet är försvagat rekommenderar jag total knäprotes. Den håller hos cirka 90 procent efter 15 till 20 år.",
+   "en": "Since the osteoarthritis is also under the kneecap and the cruciate ligament is weakened, I recommend a total knee replacement. It lasts in about ninety percent after fifteen to twenty years."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur hanterar ni smärtan efter operationen?",
+   "en": "How do you manage pain after the operation?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Spinalanestesi, lokalbedövning i knäet och regelbundet paracetamol. Vid behov ger vi kortvarigt oxikodon fem milligram, men vi undviker långvariga opioider.",
+   "en": "Spinal anaesthesia, local anaesthetic in the knee and regular paracetamol. If needed we give oxycodone, five milligrams, for a short time, but we avoid long-term opioids."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När ska jag kunna böja knäet ordentligt igen?",
+   "en": "When should I be able to bend the knee properly again?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Målet är 90 graders flexion inom två veckor och 110 till 120 grader efter tre månader. Daglig sjukgymnastik är avgörande.",
+   "en": "The goal is ninety degrees of flexion within two weeks and one hundred ten to one hundred twenty degrees after three months. Daily physiotherapy is crucial."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Såret ser svullet ut redan nu av artrosen. Hur vet jag om det blir infekterat?",
+   "en": "The wound already looks swollen from the osteoarthritis. How do I know if it becomes infected?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kontakta oss vid feber över 38,5 grader, ökande rodnad, vätska från såret eller plötslig vadsmärta. Agrafferna tas efter 14 dagar.",
+   "en": "Contact us with fever over thirty-eight point five degrees, increasing redness, fluid from the wound or sudden calf pain. The staples are removed after fourteen days."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När kan jag köra bil och arbeta i trädgården igen?",
+   "en": "When can I drive and work in the garden again?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Bil efter ungefär sex veckor när du kan bromsa säkert. Undvik tunga lyft och knästående de första tre månaderna.",
+   "en": "Driving after about six weeks when you can brake safely. Avoid heavy lifting and kneeling for the first three months."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag blodförtunnande sprutor hemma?",
+   "en": "Do I need blood-thinning injections at home?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, dalteparin 5 000 enheter under huden en gång dagligen i 14 dagar, plus tidig mobilisering för att förebygga trombos.",
+   "en": "Yes, dalteparin, five thousand units under the skin once daily for fourteen days, plus early mobilisation to prevent thrombosis."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det klarar jag. Jag vill verkligen kunna promenera med barnbarnen igen.",
+   "en": "I can manage that. I really want to be able to walk with my grandchildren again."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har uttalad gonartros i höger knä. Beskriv smärtan och hur den påverkar vardagen.",
+   "answer_start": 15.12,
+   "answer_lang": "en",
+   "answer_text": "You have pronounced osteoarthritis in your right knee. Describe the pain and how it affects everyday life.",
+   "end": 22.8
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 24.3,
+   "orig_lang": "en",
+   "orig_text": "I am seventy-two years old, cannot walk on stairs and the pain is seven out of ten even at rest. The knee feels unstable.",
+   "answer_start": 41.65,
+   "answer_lang": "sv",
+   "answer_text": "Jag är 72 år, kan inte gå i trappor och smärtan är sju av tio även i vila. Knäet känns instabilt.",
+   "end": 51.42
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 52.92,
+   "orig_lang": "sv",
+   "orig_text": "Undersökningen visar varusfelställning på tolv grader och kraftigt nedsatt rörlighet. Röntgen bekräftar ben-mot-ben-artros i mediala kompartmentet.",
+   "answer_start": 74.84,
+   "answer_lang": "en",
+   "answer_text": "The examination shows a varus deformity of twelve degrees and greatly reduced mobility. The X-ray confirms bone-on-bone osteoarthritis in the medial compartment.",
+   "end": 86.57
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 88.07,
+   "orig_lang": "en",
+   "orig_text": "Is a half prosthesis, that is, a unicompartmental prosthesis, not enough?",
+   "answer_start": 99.28,
+   "answer_lang": "sv",
+   "answer_text": "Räcker det inte med en halvprotes, alltså unikondylär protes?",
+   "end": 104.76
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 106.26,
+   "orig_lang": "sv",
+   "orig_text": "Eftersom artrosen även finns under knäskålen och korsbandet är försvagat rekommenderar jag total knäprotes. Den håller hos cirka 90 procent efter 15 till 20 år.",
+   "answer_start": 130.53,
+   "answer_lang": "en",
+   "answer_text": "Since the osteoarthritis is also under the kneecap and the cruciate ligament is weakened, I recommend a total knee replacement. It lasts in about ninety percent after fifteen to twenty years.",
+   "end": 143.58
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 145.08,
+   "orig_lang": "en",
+   "orig_text": "How do you manage pain after the operation?",
+   "answer_start": 151.8,
+   "answer_lang": "sv",
+   "answer_text": "Hur hanterar ni smärtan efter operationen?",
+   "end": 155.9
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 157.4,
+   "orig_lang": "sv",
+   "orig_text": "Spinalanestesi, lokalbedövning i knäet och regelbundet paracetamol. Vid behov ger vi kortvarigt oxikodon fem milligram, men vi undviker långvariga opioider.",
+   "answer_start": 182.65,
+   "answer_lang": "en",
+   "answer_text": "Spinal anaesthesia, local anaesthetic in the knee and regular paracetamol. If needed we give oxycodone, five milligrams, for a short time, but we avoid long-term opioids.",
+   "end": 195.64
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 197.14,
+   "orig_lang": "en",
+   "orig_text": "When should I be able to bend the knee properly again?",
+   "answer_start": 204.33,
+   "answer_lang": "sv",
+   "answer_text": "När ska jag kunna böja knäet ordentligt igen?",
+   "end": 208.29
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 209.79,
+   "orig_lang": "sv",
+   "orig_text": "Målet är 90 graders flexion inom två veckor och 110 till 120 grader efter tre månader. Daglig sjukgymnastik är avgörande.",
+   "answer_start": 231.99,
+   "answer_lang": "en",
+   "answer_text": "The goal is ninety degrees of flexion within two weeks and one hundred ten to one hundred twenty degrees after three months. Daily physiotherapy is crucial.",
+   "end": 243.23
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 244.73,
+   "orig_lang": "en",
+   "orig_text": "The wound already looks swollen from the osteoarthritis. How do I know if it becomes infected?",
+   "answer_start": 258.66,
+   "answer_lang": "sv",
+   "answer_text": "Såret ser svullet ut redan nu av artrosen. Hur vet jag om det blir infekterat?",
+   "end": 266.61
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 268.11,
+   "orig_lang": "sv",
+   "orig_text": "Kontakta oss vid feber över 38,5 grader, ökande rodnad, vätska från såret eller plötslig vadsmärta. Agrafferna tas efter 14 dagar.",
+   "answer_start": 291.0,
+   "answer_lang": "en",
+   "answer_text": "Contact us with fever over thirty-eight point five degrees, increasing redness, fluid from the wound or sudden calf pain. The staples are removed after fourteen days.",
+   "end": 302.91
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 304.41,
+   "orig_lang": "en",
+   "orig_text": "When can I drive and work in the garden again?",
+   "answer_start": 311.46,
+   "answer_lang": "sv",
+   "answer_text": "När kan jag köra bil och arbeta i trädgården igen?",
+   "end": 316.05
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 317.55,
+   "orig_lang": "sv",
+   "orig_text": "Bil efter ungefär sex veckor när du kan bromsa säkert. Undvik tunga lyft och knästående de första tre månaderna.",
+   "answer_start": 335.25,
+   "answer_lang": "en",
+   "answer_text": "Driving after about six weeks when you can brake safely. Avoid heavy lifting and kneeling for the first three months.",
+   "end": 343.65
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 345.15,
+   "orig_lang": "en",
+   "orig_text": "Do I need blood-thinning injections at home?",
+   "answer_start": 351.83,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag blodförtunnande sprutor hemma?",
+   "end": 355.72
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 357.22,
+   "orig_lang": "sv",
+   "orig_text": "Ja, dalteparin 5 000 enheter under huden en gång dagligen i 14 dagar, plus tidig mobilisering för att förebygga trombos.",
+   "answer_start": 375.35,
+   "answer_lang": "en",
+   "answer_text": "Yes, dalteparin, five thousand units under the skin once daily for fourteen days, plus early mobilisation to prevent thrombosis.",
+   "end": 385.04
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 386.54,
+   "orig_lang": "en",
+   "orig_text": "I can manage that. I really want to be able to walk with my grandchildren again.",
+   "answer_start": 398.46,
+   "answer_lang": "sv",
+   "answer_text": "Det klarar jag. Jag vill verkligen kunna promenera med barnbarnen igen.",
+   "end": 404.83
+  }
+ ],
+ "duration": 407.05
+}

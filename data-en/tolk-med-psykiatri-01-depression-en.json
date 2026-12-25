@@ -1,0 +1,316 @@
+{
+ "title": "精神科：重度抑郁 (Psykiatri – svår depression)",
+ "lang": "en",
+ "priority": 88,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du sökte för nedstämdhet sedan tre månader. Beskriv sömn, aptit och ork i vardagen.",
+   "en": "You have come in with low mood for three months. Describe sleep, appetite and energy in everyday life."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vaknar klockan fyra varje morgon, har gått ner sex kilo och orkar inte duscha eller svara på meddelanden.",
+   "en": "I wake up at four every morning, have lost six kilos and cannot manage to shower or answer messages."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "På skattningsskalan PHQ-9 fick du tjugotvå poäng, vilket motsvarar svår depression. Har du tappat intresset för saker du brukade tycka om?",
+   "en": "On the PHQ-nine rating scale you scored twenty-two points, which corresponds to severe depression. Have you lost interest in things you used to enjoy?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, jag spelade fotboll och träffade vänner varje vecka. Nu känns allt meningslöst och jag gråter nästan dagligen.",
+   "en": "Yes, I played football and met friends every week. Now everything feels meaningless and I cry almost daily."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag måste fråga direkt: har du tankar på att skada dig själv eller att inte vilja leva?",
+   "en": "I must ask directly: do you have thoughts of harming yourself or not wanting to live?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ibland tänker jag att familjen skulle ha det bättre utan mig, men jag har ingen plan och skulle aldrig göra det mot mina barn.",
+   "en": "Sometimes I think my family would be better off without me, but I have no plan and would never do that to my children."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tack för att du berättar. Vi gör en krisplan tillsammans: varningstecken, personer att ringa och att söka akut vid impulsiva tankar, via 112 eller psykiatriska akutmottagningen.",
+   "en": "Thank you for telling me. We will make a crisis plan together: warning signs, people to call, and seeking emergency care with impulsive thoughts, via one one two or the psychiatric emergency department."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag läggas in på sjukhus, eller kan jag behandlas hemma?",
+   "en": "Do I need to be admitted to hospital, or can I be treated at home?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Eftersom du inte har plan eller avsikt och har stöd hemma kan vi börja öppenvård med tät uppföljning om en vecka, först per telefon om tre dagar.",
+   "en": "Since you have no plan or intent and have support at home, we can start outpatient care with close follow-up in a week, first by telephone in three days."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilken medicin rekommenderar du, och hur snabbt verkar den?",
+   "en": "Which medicine do you recommend, and how quickly does it work?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Sertralin femtio milligram på morgonen är ett förstahandsval. Effekt ses efter två till fyra veckor, full effekt efter sex till åtta veckor.",
+   "en": "Sertraline, fifty milligrams in the morning, is a first choice. Effect is seen after two to four weeks, full effect after six to eight weeks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har hört att antidepressiva kan öka ångest och självmordstankar i början. Stämmer det?",
+   "en": "I have heard antidepressants can increase anxiety and suicidal thoughts at first. Is that true?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Första veckan kan oro och illamående öka tillfälligt. Därför följer vi upp tätt och du ska höra av dig direkt om tankarna blir starkare eller du får en plan.",
+   "en": "In the first week anxiety and nausea can increase temporarily. Therefore we follow up closely and you should contact us straight away if thoughts become stronger or you get a plan."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Räcker medicin, eller behöver jag samtalsterapi också?",
+   "en": "Is medicine enough, or do I need talking therapy too?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kombinationen är bäst vid svår depression. Jag remitterar till KBT med fokus på beteendeaktivering, och vi diskuterar sjukskrivning på femtio procent i fyra veckor.",
+   "en": "The combination is best with severe depression. I will refer you to CBT with a focus on behavioural activation, and we will discuss a sick note at fifty percent for four weeks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag dricker tre öl varje kväll för att kunna somna. Är det ett problem?",
+   "en": "I drink three beers every evening to be able to sleep. Is that a problem?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Alkohol försämrar sömn och depression och samverkar med medicinen. Vi sätter mål att trappa ner till noll under de första fyra veckorna och erbjuder stöd om det är svårt.",
+   "en": "Alcohol worsens sleep and depression and interacts with the medicine. We set a goal to taper to zero during the first four weeks and offer support if it is difficult."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då börjar jag med sertralin i morgon, ringer min syster i kväll och kommer tillbaka om en vecka.",
+   "en": "Then I will start sertraline tomorrow, call my sister tonight and come back in a week."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du sökte för nedstämdhet sedan tre månader. Beskriv sömn, aptit och ork i vardagen.",
+   "answer_start": 16.05,
+   "answer_lang": "en",
+   "answer_text": "You have come in with low mood for three months. Describe sleep, appetite and energy in everyday life.",
+   "end": 23.64
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 25.14,
+   "orig_lang": "en",
+   "orig_text": "I wake up at four every morning, have lost six kilos and cannot manage to shower or answer messages.",
+   "answer_start": 37.71,
+   "answer_lang": "sv",
+   "answer_text": "Jag vaknar klockan fyra varje morgon, har gått ner sex kilo och orkar inte duscha eller svara på meddelanden.",
+   "end": 45.3
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 46.8,
+   "orig_lang": "sv",
+   "orig_text": "På skattningsskalan PHQ-9 fick du tjugotvå poäng, vilket motsvarar svår depression. Har du tappat intresset för saker du brukade tycka om?",
+   "answer_start": 68.2,
+   "answer_lang": "en",
+   "answer_text": "On the PHQ-nine rating scale you scored twenty-two points, which corresponds to severe depression. Have you lost interest in things you used to enjoy?",
+   "end": 78.37
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 79.87,
+   "orig_lang": "en",
+   "orig_text": "Yes, I played football and met friends every week. Now everything feels meaningless and I cry almost daily.",
+   "answer_start": 94.78,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag spelade fotboll och träffade vänner varje vecka. Nu känns allt meningslöst och jag gråter nästan dagligen.",
+   "end": 104.26
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 105.76,
+   "orig_lang": "sv",
+   "orig_text": "Jag måste fråga direkt: har du tankar på att skada dig själv eller att inte vilja leva?",
+   "answer_start": 117.29,
+   "answer_lang": "en",
+   "answer_text": "I must ask directly: do you have thoughts of harming yourself or not wanting to live?",
+   "end": 123.03
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 124.53,
+   "orig_lang": "en",
+   "orig_text": "Sometimes I think my family would be better off without me, but I have no plan and would never do that to my children.",
+   "answer_start": 138.04,
+   "answer_lang": "sv",
+   "answer_text": "Ibland tänker jag att familjen skulle ha det bättre utan mig, men jag har ingen plan och skulle aldrig göra det mot mina barn.",
+   "end": 145.6
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 147.1,
+   "orig_lang": "sv",
+   "orig_text": "Tack för att du berättar. Vi gör en krisplan tillsammans: varningstecken, personer att ringa och att söka akut vid impulsiva tankar, via 112 eller psykiatriska akutmottagningen.",
+   "answer_start": 173.14,
+   "answer_lang": "en",
+   "answer_text": "Thank you for telling me. We will make a crisis plan together: warning signs, people to call, and seeking emergency care with impulsive thoughts, via one one two or the psychiatric emergency department.",
+   "end": 187.11
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 188.61,
+   "orig_lang": "en",
+   "orig_text": "Do I need to be admitted to hospital, or can I be treated at home?",
+   "answer_start": 197.67,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag läggas in på sjukhus, eller kan jag behandlas hemma?",
+   "end": 202.86
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 204.36,
+   "orig_lang": "sv",
+   "orig_text": "Eftersom du inte har plan eller avsikt och har stöd hemma kan vi börja öppenvård med tät uppföljning om en vecka, först per telefon om tre dagar.",
+   "answer_start": 222.34,
+   "answer_lang": "en",
+   "answer_text": "Since you have no plan or intent and have support at home, we can start outpatient care with close follow-up in a week, first by telephone in three days.",
+   "end": 232.32
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 233.82,
+   "orig_lang": "en",
+   "orig_text": "Which medicine do you recommend, and how quickly does it work?",
+   "answer_start": 242.27,
+   "answer_lang": "sv",
+   "answer_text": "Vilken medicin rekommenderar du, och hur snabbt verkar den?",
+   "end": 247.59
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 249.09,
+   "orig_lang": "sv",
+   "orig_text": "Sertralin femtio milligram på morgonen är ett förstahandsval. Effekt ses efter två till fyra veckor, full effekt efter sex till åtta veckor.",
+   "answer_start": 269.83,
+   "answer_lang": "en",
+   "answer_text": "Sertraline, fifty milligrams in the morning, is a first choice. Effect is seen after two to four weeks, full effect after six to eight weeks.",
+   "end": 280.51
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 282.01,
+   "orig_lang": "en",
+   "orig_text": "I have heard antidepressants can increase anxiety and suicidal thoughts at first. Is that true?",
+   "answer_start": 296.13,
+   "answer_lang": "sv",
+   "answer_text": "Jag har hört att antidepressiva kan öka ångest och självmordstankar i början. Stämmer det?",
+   "end": 304.1
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 305.6,
+   "orig_lang": "sv",
+   "orig_text": "Första veckan kan oro och illamående öka tillfälligt. Därför följer vi upp tätt och du ska höra av dig direkt om tankarna blir starkare eller du får en plan.",
+   "answer_start": 327.28,
+   "answer_lang": "en",
+   "answer_text": "In the first week anxiety and nausea can increase temporarily. Therefore we follow up closely and you should contact us straight away if thoughts become stronger or you get a plan.",
+   "end": 338.78
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 340.28,
+   "orig_lang": "en",
+   "orig_text": "Is medicine enough, or do I need talking therapy too?",
+   "answer_start": 348.64,
+   "answer_lang": "sv",
+   "answer_text": "Räcker medicin, eller behöver jag samtalsterapi också?",
+   "end": 353.82
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 355.32,
+   "orig_lang": "sv",
+   "orig_text": "Kombinationen är bäst vid svår depression. Jag remitterar till KBT med fokus på beteendeaktivering, och vi diskuterar sjukskrivning på femtio procent i fyra veckor.",
+   "answer_start": 379.4,
+   "answer_lang": "en",
+   "answer_text": "The combination is best with severe depression. I will refer you to CBT with a focus on behavioural activation, and we will discuss a sick note at fifty percent for four weeks.",
+   "end": 391.64
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 393.14,
+   "orig_lang": "en",
+   "orig_text": "I drink three beers every evening to be able to sleep. Is that a problem?",
+   "answer_start": 404.31,
+   "answer_lang": "sv",
+   "answer_text": "Jag dricker tre öl varje kväll för att kunna somna. Är det ett problem?",
+   "end": 410.75
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 412.25,
+   "orig_lang": "sv",
+   "orig_text": "Alkohol försämrar sömn och depression och samverkar med medicinen. Vi sätter mål att trappa ner till noll under de första fyra veckorna och erbjuder stöd om det är svårt.",
+   "answer_start": 434.86,
+   "answer_lang": "en",
+   "answer_text": "Alcohol worsens sleep and depression and interacts with the medicine. We set a goal to taper to zero during the first four weeks and offer support if it is difficult.",
+   "end": 445.78
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 447.28,
+   "orig_lang": "en",
+   "orig_text": "Then I will start sertraline tomorrow, call my sister tonight and come back in a week.",
+   "answer_start": 458.17,
+   "answer_lang": "sv",
+   "answer_text": "Då börjar jag med sertralin i morgon, ringer min syster i kväll och kommer tillbaka om en vecka.",
+   "end": 464.83
+  }
+ ],
+ "duration": 467.16
+}

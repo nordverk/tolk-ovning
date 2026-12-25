@@ -1,0 +1,316 @@
+{
+ "title": "放射科：MRI检查结果告知 (Röntgen – MR-resultat)",
+ "lang": "en",
+ "priority": 102,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Magnetröntgen av hjärnan som gjordes för din yrsel är klar. Vill du att din man stannar kvar under samtalet?",
+   "en": "The MRI scan of the brain done for your dizziness is ready. Would you like your husband to stay during the conversation?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, han får gärna vara med. Hittade ni en tumör? Jag har varit så orolig.",
+   "en": "Yes, he is welcome to be present. Did you find a tumour? I have been so worried."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Undersökningen visar en förändring på hjärnhinnan, arton millimeter stor, som mest sannolikt är ett meningiom. Det är oftast en godartad tumör.",
+   "en": "The examination shows a change on the meninges, eighteen millimetres in size, which is most likely a meningioma. It is usually a benign tumour."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Godartad betyder att det inte är cancer? Kan den ändå vara farlig?",
+   "en": "Benign means it is not cancer? Can it still be dangerous?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Meningiom växer långsamt och sprider sig inte som cancer. Men om den trycker på hjärnan kan den ge huvudvärk, kramper eller synpåverkan.",
+   "en": "Meningiomas grow slowly and do not spread like cancer. But if it presses on the brain it can cause headache, seizures or visual effects."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min yrsel då, beror den på tumören?",
+   "en": "My dizziness, then — is it due to the tumour?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Placeringen talar emot det. Yrseln beror troligen på kristallsjuka i innerörat, vilket öronläkaren kan behandla med lägesmanövrar.",
+   "en": "The location argues against that. The dizziness is probably due to benign positional vertigo in the inner ear, which the ear doctor can treat with positional manoeuvres."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag opereras direkt?",
+   "en": "Do I need surgery straight away?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej. Vi skickar remiss till neurokirurgen för bedömning. Vanligast vid små meningiom utan symtom är aktiv uppföljning med ny magnetröntgen om sex månader.",
+   "en": "No. We send a referral to the neurosurgeon for assessment. Most common with small meningiomas without symptoms is active follow-up with a new MRI in six months."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag fick kontrastmedel i armen. Var det farligt för njurarna?",
+   "en": "I got contrast agent in my arm. Was it dangerous for the kidneys?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Gadoliniumkontrast är säkert för de flesta; vi kontrollerade njurfunktionen före, eGFR var sjuttioåtta. Drick extra vatten i dag.",
+   "en": "Gadolinium contrast is safe for most people; we checked kidney function before, eGFR was seventy-eight. Drink extra water today."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har en pacemaker sedan 2019. Var det okej att göra magnetröntgen?",
+   "en": "I have had a pacemaker since twenty nineteen. Was it okay to do MRI?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Din pacemaker är MR-villkorlig och undersökningen gjordes med kardiologens godkännande och övervakning. Det gick bra.",
+   "en": "Your pacemaker is MR-conditional and the examination was done with the cardiologist's approval and monitoring. It went well."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag köra bil och arbeta som vanligt?",
+   "en": "Can I drive and work as usual?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du har inte haft kramper, så inget körförbud just nu. Sök akut vid plötslig svaghet, talsvårigheter eller krampanfall.",
+   "en": "You have not had seizures, so no driving ban right now. Seek emergency care with sudden weakness, speech difficulties or a seizure."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur vet vi om den växer?",
+   "en": "How do we know if it grows?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi jämför storleken millimeter för millimeter vid nästa undersökning. Växer den snabbt eller ger symtom diskuterar vi operation eller strålbehandling.",
+   "en": "We compare the size millimetre by millimetre at the next examination. If it grows quickly or causes symptoms we discuss surgery or radiotherapy."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack för att ni förklarade lugnt. Sex månader känns långt, men jag förstår planen.",
+   "en": "Thank you for explaining calmly. Six months feels long, but I understand the plan."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Magnetröntgen av hjärnan som gjordes för din yrsel är klar. Vill du att din man stannar kvar under samtalet?",
+   "answer_start": 16.71,
+   "answer_lang": "en",
+   "answer_text": "The MRI scan of the brain done for your dizziness is ready. Would you like your husband to stay during the conversation?",
+   "end": 24.72
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 26.22,
+   "orig_lang": "en",
+   "orig_text": "Yes, he is welcome to be present. Did you find a tumour? I have been so worried.",
+   "answer_start": 40.29,
+   "answer_lang": "sv",
+   "answer_text": "Ja, han får gärna vara med. Hittade ni en tumör? Jag har varit så orolig.",
+   "end": 49.1
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 50.6,
+   "orig_lang": "sv",
+   "orig_text": "Undersökningen visar en förändring på hjärnhinnan, arton millimeter stor, som mest sannolikt är ett meningiom. Det är oftast en godartad tumör.",
+   "answer_start": 71.68,
+   "answer_lang": "en",
+   "answer_text": "The examination shows a change on the meninges, eighteen millimetres in size, which is most likely a meningioma. It is usually a benign tumour.",
+   "end": 82.4
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 83.9,
+   "orig_lang": "en",
+   "orig_text": "Benign means it is not cancer? Can it still be dangerous?",
+   "answer_start": 94.04,
+   "answer_lang": "sv",
+   "answer_text": "Godartad betyder att det inte är cancer? Kan den ändå vara farlig?",
+   "end": 100.86
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 102.36,
+   "orig_lang": "sv",
+   "orig_text": "Meningiom växer långsamt och sprider sig inte som cancer. Men om den trycker på hjärnan kan den ge huvudvärk, kramper eller synpåverkan.",
+   "answer_start": 123.34,
+   "answer_lang": "en",
+   "answer_text": "Meningiomas grow slowly and do not spread like cancer. But if it presses on the brain it can cause headache, seizures or visual effects.",
+   "end": 133.01
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 134.51,
+   "orig_lang": "en",
+   "orig_text": "My dizziness, then — is it due to the tumour?",
+   "answer_start": 141.7,
+   "answer_lang": "sv",
+   "answer_text": "Min yrsel då, beror den på tumören?",
+   "end": 145.93
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 147.43,
+   "orig_lang": "sv",
+   "orig_text": "Placeringen talar emot det. Yrseln beror troligen på kristallsjuka i innerörat, vilket öronläkaren kan behandla med lägesmanövrar.",
+   "answer_start": 167.94,
+   "answer_lang": "en",
+   "answer_text": "The location argues against that. The dizziness is probably due to benign positional vertigo in the inner ear, which the ear doctor can treat with positional manoeuvres.",
+   "end": 178.93
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 180.43,
+   "orig_lang": "en",
+   "orig_text": "Do I need surgery straight away?",
+   "answer_start": 186.74,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag opereras direkt?",
+   "end": 190.2
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 191.7,
+   "orig_lang": "sv",
+   "orig_text": "Nej. Vi skickar remiss till neurokirurgen för bedömning. Vanligast vid små meningiom utan symtom är aktiv uppföljning med ny magnetröntgen om sex månader.",
+   "answer_start": 216.98,
+   "answer_lang": "en",
+   "answer_text": "No. We send a referral to the neurosurgeon for assessment. Most common with small meningiomas without symptoms is active follow-up with a new MRI in six months.",
+   "end": 229.22
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 230.72,
+   "orig_lang": "en",
+   "orig_text": "I got contrast agent in my arm. Was it dangerous for the kidneys?",
+   "answer_start": 242.08,
+   "answer_lang": "sv",
+   "answer_text": "Jag fick kontrastmedel i armen. Var det farligt för njurarna?",
+   "end": 248.42
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 249.92,
+   "orig_lang": "sv",
+   "orig_text": "Gadoliniumkontrast är säkert för de flesta; vi kontrollerade njurfunktionen före, eGFR var sjuttioåtta. Drick extra vatten i dag.",
+   "answer_start": 270.48,
+   "answer_lang": "en",
+   "answer_text": "Gadolinium contrast is safe for most people; we checked kidney function before, eGFR was seventy-eight. Drink extra water today.",
+   "end": 280.82
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 282.32,
+   "orig_lang": "en",
+   "orig_text": "I have had a pacemaker since twenty nineteen. Was it okay to do MRI?",
+   "answer_start": 293.86,
+   "answer_lang": "sv",
+   "answer_text": "Jag har en pacemaker sedan 2019. Var det okej att göra magnetröntgen?",
+   "end": 301.4
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 302.9,
+   "orig_lang": "sv",
+   "orig_text": "Din pacemaker är MR-villkorlig och undersökningen gjordes med kardiologens godkännande och övervakning. Det gick bra.",
+   "answer_start": 321.3,
+   "answer_lang": "en",
+   "answer_text": "Your pacemaker is MR-conditional and the examination was done with the cardiologist's approval and monitoring. It went well.",
+   "end": 330.14
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 331.64,
+   "orig_lang": "en",
+   "orig_text": "Can I drive and work as usual?",
+   "answer_start": 337.68,
+   "answer_lang": "sv",
+   "answer_text": "Får jag köra bil och arbeta som vanligt?",
+   "end": 341.77
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 343.27,
+   "orig_lang": "sv",
+   "orig_text": "Du har inte haft kramper, så inget körförbud just nu. Sök akut vid plötslig svaghet, talsvårigheter eller krampanfall.",
+   "answer_start": 362.85,
+   "answer_lang": "en",
+   "answer_text": "You have not had seizures, so no driving ban right now. Seek emergency care with sudden weakness, speech difficulties or a seizure.",
+   "end": 372.96
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 374.46,
+   "orig_lang": "en",
+   "orig_text": "How do we know if it grows?",
+   "answer_start": 380.43,
+   "answer_lang": "sv",
+   "answer_text": "Hur vet vi om den växer?",
+   "end": 383.53
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 385.03,
+   "orig_lang": "sv",
+   "orig_text": "Vi jämför storleken millimeter för millimeter vid nästa undersökning. Växer den snabbt eller ger symtom diskuterar vi operation eller strålbehandling.",
+   "answer_start": 407.04,
+   "answer_lang": "en",
+   "answer_text": "We compare the size millimetre by millimetre at the next examination. If it grows quickly or causes symptoms we discuss surgery or radiotherapy.",
+   "end": 417.57
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 419.07,
+   "orig_lang": "en",
+   "orig_text": "Thank you for explaining calmly. Six months feels long, but I understand the plan.",
+   "answer_start": 431.55,
+   "answer_lang": "sv",
+   "answer_text": "Tack för att ni förklarade lugnt. Sex månader känns långt, men jag förstår planen.",
+   "end": 439.42
+  }
+ ],
+ "duration": 441.75
+}

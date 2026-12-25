@@ -1,0 +1,316 @@
+{
+ "title": "泌尿科：前列腺癌 (Urologi – prostatacancer)",
+ "lang": "en",
+ "priority": 77,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Välkommen till urologmottagningen. Vi ska gå igenom provsvaren från magnetkameran och biopsierna. Vill du att vi börjar med det viktigaste?",
+   "en": "Welcome to the urology clinic. We will go through the results from the MRI and the biopsies. Would you like us to start with the most important thing?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, tack. Jag har varit väldigt orolig sedan PSA-provet visade tolv. Betyder det att jag har cancer?",
+   "en": "Yes, please. I have been very worried since the PSA test showed twelve. Does it mean I have cancer?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Biopsierna visar tyvärr prostatacancer. Av tolv vävnadsprov var fem positiva, med Gleason-poäng fyra plus tre, alltså sju.",
+   "en": "The biopsies unfortunately show prostate cancer. Of twelve tissue samples, five were positive, with a Gleason score of four plus three, that is, seven."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är sju mycket? Och har cancern spridit sig till skelettet eller lymfkörtlarna?",
+   "en": "Is seven a lot? And has the cancer spread to the skeleton or lymph nodes?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Gleason sju är medelhög risk. Magnetkameran visar en tumör på arton millimeter i höger lob, stadium T2b, utan tecken på spridning utanför kapseln.",
+   "en": "Gleason seven is intermediate risk. The MRI shows a tumour of eighteen millimetres in the right lobe, stage T2b, without signs of spread outside the capsule."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är sextioåtta år och i övrigt frisk. Kan ni operera bort prostatan helt?",
+   "en": "I am sixty-eight years old and otherwise healthy. Can you operate out the prostate completely?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, radikal prostatektomi med robot är ett alternativ. Vi tar även bort närliggande lymfkörtlar för att kontrollera spridning.",
+   "en": "Yes, radical prostatectomy with a robot is an alternative. We also remove nearby lymph nodes to check for spread."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka är riskerna? Jag har hört om urinläckage och problem med erektionen efteråt.",
+   "en": "What are the risks? I have heard about urine leakage and problems with erection afterwards."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ungefär en av tio har kvarstående läckage efter ett år och behöver skydd. Erektionen påverkas ofta, men vi försöker spara nerverna på vänster sida.",
+   "en": "About one in ten has persistent leakage after a year and needs protection. Erection is often affected, but we try to spare the nerves on the left side."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det strålbehandling i stället? Jag vill helst undvika en stor operation.",
+   "en": "Is there radiotherapy instead? I would rather avoid a big operation."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Extern strålbehandling i tjugo behandlingar under fyra veckor, kombinerat med sex månaders hormonbehandling, ger likvärdig botchans i din riskgrupp.",
+   "en": "External radiotherapy in twenty treatments over four weeks, combined with six months of hormone treatment, gives an equivalent chance of cure in your risk group."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad händer om jag bara väntar och kontrollerar PSA var tredje månad?",
+   "en": "What happens if I just wait and check PSA every three months?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Aktiv övervakning rekommenderar vi främst vid Gleason sex och lågt PSA. Med Gleason fyra plus tre är risken för spridning för hög för att vänta.",
+   "en": "We recommend active surveillance mainly with Gleason six and low PSA. With Gleason four plus three, the risk of spread is too high to wait."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur stor är chansen att jag blir botad om jag väljer operation inom sex veckor?",
+   "en": "How big is the chance I will be cured if I choose surgery within six weeks?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid lokaliserad sjukdom lever över nittio procent efter tio år. Efter operationen följer vi PSA, som ska bli omätbart, under noll komma ett.",
+   "en": "With localised disease, over ninety percent live after ten years. After the operation we follow PSA, which should become undetectable, below zero point one."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om PSA stiger igen efter operationen, vad gör ni då?",
+   "en": "If PSA rises again after the operation, what do you do then?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Då diskuterar vi kompletterande strålbehandling mot prostataområdet, helst tidigt när PSA passerar noll komma två.",
+   "en": "Then we discuss supplementary radiotherapy to the prostate area, preferably early when PSA passes zero point two."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag behöver prata med min fru och tänka några dagar. Kan jag få informationen skriftligt och ett nytt samtal på torsdag?",
+   "en": "I need to talk to my wife and think for a few days. Can I get the information in writing and a new conversation on Thursday?"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till urologmottagningen. Vi ska gå igenom provsvaren från magnetkameran och biopsierna. Vill du att vi börjar med det viktigaste?",
+   "answer_start": 22.32,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the urology clinic. We will go through the results from the MRI and the biopsies. Would you like us to start with the most important thing?",
+   "end": 32.84
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 34.34,
+   "orig_lang": "en",
+   "orig_text": "Yes, please. I have been very worried since the PSA test showed twelve. Does it mean I have cancer?",
+   "answer_start": 50.75,
+   "answer_lang": "sv",
+   "answer_text": "Ja, tack. Jag har varit väldigt orolig sedan PSA-provet visade tolv. Betyder det att jag har cancer?",
+   "end": 61.17
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 62.67,
+   "orig_lang": "sv",
+   "orig_text": "Biopsierna visar tyvärr prostatacancer. Av tolv vävnadsprov var fem positiva, med Gleason-poäng fyra plus tre, alltså sju.",
+   "answer_start": 83.32,
+   "answer_lang": "en",
+   "answer_text": "The biopsies unfortunately show prostate cancer. Of twelve tissue samples, five were positive, with a Gleason score of four plus three, that is, seven.",
+   "end": 95.01
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 96.51,
+   "orig_lang": "en",
+   "orig_text": "Is seven a lot? And has the cancer spread to the skeleton or lymph nodes?",
+   "answer_start": 107.91,
+   "answer_lang": "sv",
+   "answer_text": "Är sju mycket? Och har cancern spridit sig till skelettet eller lymfkörtlarna?",
+   "end": 114.99
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 116.49,
+   "orig_lang": "sv",
+   "orig_text": "Gleason sju är medelhög risk. Magnetkameran visar en tumör på arton millimeter i höger lob, stadium T2b, utan tecken på spridning utanför kapseln.",
+   "answer_start": 140.57,
+   "answer_lang": "en",
+   "answer_text": "Gleason seven is intermediate risk. The MRI shows a tumour of eighteen millimetres in the right lobe, stage T2b, without signs of spread outside the capsule.",
+   "end": 152.23
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 153.73,
+   "orig_lang": "en",
+   "orig_text": "I am sixty-eight years old and otherwise healthy. Can you operate out the prostate completely?",
+   "answer_start": 166.4,
+   "answer_lang": "sv",
+   "answer_text": "Jag är sextioåtta år och i övrigt frisk. Kan ni operera bort prostatan helt?",
+   "end": 174.09
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 175.59,
+   "orig_lang": "sv",
+   "orig_text": "Ja, radikal prostatektomi med robot är ett alternativ. Vi tar även bort närliggande lymfkörtlar för att kontrollera spridning.",
+   "answer_start": 194.92,
+   "answer_lang": "en",
+   "answer_text": "Yes, radical prostatectomy with a robot is an alternative. We also remove nearby lymph nodes to check for spread.",
+   "end": 203.46
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 204.96,
+   "orig_lang": "en",
+   "orig_text": "What are the risks? I have heard about urine leakage and problems with erection afterwards.",
+   "answer_start": 217.67,
+   "answer_lang": "sv",
+   "answer_text": "Vilka är riskerna? Jag har hört om urinläckage och problem med erektionen efteråt.",
+   "end": 225.3
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 226.8,
+   "orig_lang": "sv",
+   "orig_text": "Ungefär en av tio har kvarstående läckage efter ett år och behöver skydd. Erektionen påverkas ofta, men vi försöker spara nerverna på vänster sida.",
+   "answer_start": 249.01,
+   "answer_lang": "en",
+   "answer_text": "About one in ten has persistent leakage after a year and needs protection. Erection is often affected, but we try to spare the nerves on the left side.",
+   "end": 259.66
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 261.16,
+   "orig_lang": "en",
+   "orig_text": "Is there radiotherapy instead? I would rather avoid a big operation.",
+   "answer_start": 272.33,
+   "answer_lang": "sv",
+   "answer_text": "Finns det strålbehandling i stället? Jag vill helst undvika en stor operation.",
+   "end": 279.96
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 281.46,
+   "orig_lang": "sv",
+   "orig_text": "Extern strålbehandling i tjugo behandlingar under fyra veckor, kombinerat med sex månaders hormonbehandling, ger likvärdig botchans i din riskgrupp.",
+   "answer_start": 300.48,
+   "answer_lang": "en",
+   "answer_text": "External radiotherapy in twenty treatments over four weeks, combined with six months of hormone treatment, gives an equivalent chance of cure in your risk group.",
+   "end": 310.85
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 312.35,
+   "orig_lang": "en",
+   "orig_text": "What happens if I just wait and check PSA every three months?",
+   "answer_start": 321.04,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer om jag bara väntar och kontrollerar PSA var tredje månad?",
+   "end": 326.76
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 328.26,
+   "orig_lang": "sv",
+   "orig_text": "Aktiv övervakning rekommenderar vi främst vid Gleason sex och lågt PSA. Med Gleason fyra plus tre är risken för spridning för hög för att vänta.",
+   "answer_start": 350.26,
+   "answer_lang": "en",
+   "answer_text": "We recommend active surveillance mainly with Gleason six and low PSA. With Gleason four plus three, the risk of spread is too high to wait.",
+   "end": 360.6
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 362.1,
+   "orig_lang": "en",
+   "orig_text": "How big is the chance I will be cured if I choose surgery within six weeks?",
+   "answer_start": 372.05,
+   "answer_lang": "sv",
+   "answer_text": "Hur stor är chansen att jag blir botad om jag väljer operation inom sex veckor?",
+   "end": 378.1
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 379.6,
+   "orig_lang": "sv",
+   "orig_text": "Vid lokaliserad sjukdom lever över nittio procent efter tio år. Efter operationen följer vi PSA, som ska bli omätbart, under noll komma ett.",
+   "answer_start": 402.59,
+   "answer_lang": "en",
+   "answer_text": "With localised disease, over ninety percent live after ten years. After the operation we follow PSA, which should become undetectable, below zero point one.",
+   "end": 414.47
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 415.97,
+   "orig_lang": "en",
+   "orig_text": "If PSA rises again after the operation, what do you do then?",
+   "answer_start": 425.08,
+   "answer_lang": "sv",
+   "answer_text": "Om PSA stiger igen efter operationen, vad gör ni då?",
+   "end": 430.1
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 431.6,
+   "orig_lang": "sv",
+   "orig_text": "Då diskuterar vi kompletterande strålbehandling mot prostataområdet, helst tidigt när PSA passerar noll komma två.",
+   "answer_start": 447.99,
+   "answer_lang": "en",
+   "answer_text": "Then we discuss supplementary radiotherapy to the prostate area, preferably early when PSA passes zero point two.",
+   "end": 456.3
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 457.8,
+   "orig_lang": "en",
+   "orig_text": "I need to talk to my wife and think for a few days. Can I get the information in writing and a new conversation on Thursday?",
+   "answer_start": 474.3,
+   "answer_lang": "sv",
+   "answer_text": "Jag behöver prata med min fru och tänka några dagar. Kan jag få informationen skriftligt och ett nytt samtal på torsdag?",
+   "end": 483.27
+  }
+ ],
+ "duration": 485.6
+}

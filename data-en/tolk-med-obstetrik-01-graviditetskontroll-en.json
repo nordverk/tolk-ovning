@@ -1,0 +1,316 @@
+{
+ "title": "产科：产检 (Obstetrik – graviditetskontroll)",
+ "lang": "en",
+ "priority": 82,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Välkommen till barnmorskemottagningen. Du är i vecka tjugoåtta plus tre dagar. Hur mår du och hur rör sig barnet?",
+   "en": "Welcome to the midwife clinic. You are at week twenty-eight plus three days. How are you and how is the baby moving?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag mår bra, men blir trött i ryggen. Barnet sparkar mest på kvällen, kanske tjugo gånger på en timme.",
+   "en": "I feel well, but my back gets tired. The baby kicks most in the evening, maybe twenty times in an hour."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blodtrycket är etthundratjugoåtta över åttiotvå och urinen visar ingen äggvita. Symfys-fundusmåttet är tjugosju centimeter, vilket följer kurvan.",
+   "en": "Your blood pressure is one hundred twenty-eight over eighty-two and your urine shows no protein. The symphysis-fundus measurement is twenty-seven centimetres, which follows the curve."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vid ultraljudet i vecka tjugo sa de att moderkakan låg lågt. Har den flyttat sig?",
+   "en": "At the ultrasound in week twenty they said the placenta was low. Has it moved?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kontrollultraljudet förra veckan visade att moderkakan nu ligger tre centimeter från modermunnen, så vaginal förlossning bör gå bra.",
+   "en": "The check ultrasound last week showed the placenta is now three centimetres from the cervix, so vaginal birth should be fine."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Mitt hemoglobin var etthundratio. Ska jag fortsätta med järntabletter varannan dag?",
+   "en": "My haemoglobin was one hundred ten. Should I continue iron tablets every other day?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, fortsätt. Du är Rh-negativ, så i dag ger vi anti-D-spruta för att skydda framtida graviditeter om barnet är Rh-positivt.",
+   "en": "Yes, continue. You are Rh-negative, so today we give an anti-D injection to protect future pregnancies if the baby is Rh-positive."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag vaccin mot kikhosta och influensa under graviditeten?",
+   "en": "Do I need vaccines against whooping cough and influenza during pregnancy?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, kikhostevaccin rekommenderas efter vecka sexton och influensavaccin under säsong. Det skyddar det nyfödda barnet de första månaderna.",
+   "en": "Yes, whooping cough vaccine is recommended after week sixteen and influenza vaccine in season. It protects the newborn baby in the first months."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag arbetar som undersköterska och lyfter patienter. När bör jag söka graviditetspenning?",
+   "en": "I work as an assistant nurse and lift patients. When should I apply for pregnancy benefit?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Om arbetet är tungt och inte kan anpassas kan du ansöka från vecka trettiofem, tidigare vid risker. Vi skriver ett intyg om belastningen.",
+   "en": "If the work is heavy and cannot be adapted you can apply from week thirty-five, earlier with risks. We will write a certificate about the strain."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka symtom ska få mig att ringa förlossningen direkt, även på natten?",
+   "en": "Which symptoms should make me call the delivery ward straight away, even at night?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ring vid blödning, vattenavgång, regelbundna värkar före vecka trettiosju, svår huvudvärk eller om barnet rör sig mycket mindre än vanligt.",
+   "en": "Call with bleeding, waters breaking, regular contractions before week thirty-seven, severe headache, or if the baby moves much less than usual."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min partner vill vara med vid förlossningen men talar lite svenska. Kan vi få tolk då?",
+   "en": "My partner wants to be present at the birth but speaks little Swedish. Can we get an interpreter then?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi skriver in tolkbehovet i journalen och förlossningsplanen. Vid akuta situationer använder vi telefontolk dygnet runt.",
+   "en": "We write the interpreter need in the record and birth plan. In acute situations we use telephone interpreters around the clock."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När är nästa kontroll, och gör ni fler ultraljud om allt är normalt?",
+   "en": "When is the next check, and do you do more ultrasounds if everything is normal?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nästa besök är om tre veckor, i vecka trettioett. Extra ultraljud görs bara vid tillväxtavvikelse eller andra medicinska skäl.",
+   "en": "The next visit is in three weeks, at week thirty-one. Extra ultrasound is only done with growth deviation or other medical reasons."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, då bokar jag vaccination och tar med förlossningsbrevet nästa gång.",
+   "en": "Thank you, then I will book vaccination and bring the birth letter next time."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till barnmorskemottagningen. Du är i vecka tjugoåtta plus tre dagar. Hur mår du och hur rör sig barnet?",
+   "answer_start": 20.45,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the midwife clinic. You are at week twenty-eight plus three days. How are you and how is the baby moving?",
+   "end": 29.48
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 30.98,
+   "orig_lang": "en",
+   "orig_text": "I feel well, but my back gets tired. The baby kicks most in the evening, maybe twenty times in an hour.",
+   "answer_start": 46.08,
+   "answer_lang": "sv",
+   "answer_text": "Jag mår bra, men blir trött i ryggen. Barnet sparkar mest på kvällen, kanske tjugo gånger på en timme.",
+   "end": 55.08
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 56.58,
+   "orig_lang": "sv",
+   "orig_text": "Blodtrycket är etthundratjugoåtta över åttiotvå och urinen visar ingen äggvita. Symfys-fundusmåttet är tjugosju centimeter, vilket följer kurvan.",
+   "answer_start": 79.39,
+   "answer_lang": "en",
+   "answer_text": "Your blood pressure is one hundred twenty-eight over eighty-two and your urine shows no protein. The symphysis-fundus measurement is twenty-seven centimetres, which follows the curve.",
+   "end": 91.42
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 92.92,
+   "orig_lang": "en",
+   "orig_text": "At the ultrasound in week twenty they said the placenta was low. Has it moved?",
+   "answer_start": 104.79,
+   "answer_lang": "sv",
+   "answer_text": "Vid ultraljudet i vecka tjugo sa de att moderkakan låg lågt. Har den flyttat sig?",
+   "end": 112.71
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 114.21,
+   "orig_lang": "sv",
+   "orig_text": "Kontrollultraljudet förra veckan visade att moderkakan nu ligger tre centimeter från modermunnen, så vaginal förlossning bör gå bra.",
+   "answer_start": 130.56,
+   "answer_lang": "en",
+   "answer_text": "The check ultrasound last week showed the placenta is now three centimetres from the cervix, so vaginal birth should be fine.",
+   "end": 138.87
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 140.37,
+   "orig_lang": "en",
+   "orig_text": "My haemoglobin was one hundred ten. Should I continue iron tablets every other day?",
+   "answer_start": 153.41,
+   "answer_lang": "sv",
+   "answer_text": "Mitt hemoglobin var etthundratio. Ska jag fortsätta med järntabletter varannan dag?",
+   "end": 161.38
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 162.88,
+   "orig_lang": "sv",
+   "orig_text": "Ja, fortsätt. Du är Rh-negativ, så i dag ger vi anti-D-spruta för att skydda framtida graviditeter om barnet är Rh-positivt.",
+   "answer_start": 185.97,
+   "answer_lang": "en",
+   "answer_text": "Yes, continue. You are Rh-negative, so today we give an anti-D injection to protect future pregnancies if the baby is Rh-positive.",
+   "end": 196.48
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 197.98,
+   "orig_lang": "en",
+   "orig_text": "Do I need vaccines against whooping cough and influenza during pregnancy?",
+   "answer_start": 207.65,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag vaccin mot kikhosta och influensa under graviditeten?",
+   "end": 213.42
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 214.92,
+   "orig_lang": "sv",
+   "orig_text": "Ja, kikhostevaccin rekommenderas efter vecka sexton och influensavaccin under säsong. Det skyddar det nyfödda barnet de första månaderna.",
+   "answer_start": 235.84,
+   "answer_lang": "en",
+   "answer_text": "Yes, whooping cough vaccine is recommended after week sixteen and influenza vaccine in season. It protects the newborn baby in the first months.",
+   "end": 246.47
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 247.97,
+   "orig_lang": "en",
+   "orig_text": "I work as an assistant nurse and lift patients. When should I apply for pregnancy benefit?",
+   "answer_start": 260.96,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetar som undersköterska och lyfter patienter. När bör jag söka graviditetspenning?",
+   "end": 269.35
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 270.85,
+   "orig_lang": "sv",
+   "orig_text": "Om arbetet är tungt och inte kan anpassas kan du ansöka från vecka trettiofem, tidigare vid risker. Vi skriver ett intyg om belastningen.",
+   "answer_start": 291.74,
+   "answer_lang": "en",
+   "answer_text": "If the work is heavy and cannot be adapted you can apply from week thirty-five, earlier with risks. We will write a certificate about the strain.",
+   "end": 301.05
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 302.55,
+   "orig_lang": "en",
+   "orig_text": "Which symptoms should make me call the delivery ward straight away, even at night?",
+   "answer_start": 312.55,
+   "answer_lang": "sv",
+   "answer_text": "Vilka symtom ska få mig att ringa förlossningen direkt, även på natten?",
+   "end": 318.09
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 319.59,
+   "orig_lang": "sv",
+   "orig_text": "Ring vid blödning, vattenavgång, regelbundna värkar före vecka trettiosju, svår huvudvärk eller om barnet rör sig mycket mindre än vanligt.",
+   "answer_start": 338.57,
+   "answer_lang": "en",
+   "answer_text": "Call with bleeding, waters breaking, regular contractions before week thirty-seven, severe headache, or if the baby moves much less than usual.",
+   "end": 348.41
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 349.91,
+   "orig_lang": "en",
+   "orig_text": "My partner wants to be present at the birth but speaks little Swedish. Can we get an interpreter then?",
+   "answer_start": 363.42,
+   "answer_lang": "sv",
+   "answer_text": "Min partner vill vara med vid förlossningen men talar lite svenska. Kan vi få tolk då?",
+   "end": 370.98
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 372.48,
+   "orig_lang": "sv",
+   "orig_text": "Vi skriver in tolkbehovet i journalen och förlossningsplanen. Vid akuta situationer använder vi telefontolk dygnet runt.",
+   "answer_start": 392.02,
+   "answer_lang": "en",
+   "answer_text": "We write the interpreter need in the record and birth plan. In acute situations we use telephone interpreters around the clock.",
+   "end": 400.75
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 402.25,
+   "orig_lang": "en",
+   "orig_text": "When is the next check, and do you do more ultrasounds if everything is normal?",
+   "answer_start": 412.06,
+   "answer_lang": "sv",
+   "answer_text": "När är nästa kontroll, och gör ni fler ultraljud om allt är normalt?",
+   "end": 417.59
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 419.09,
+   "orig_lang": "sv",
+   "orig_text": "Nästa besök är om tre veckor, i vecka trettioett. Extra ultraljud görs bara vid tillväxtavvikelse eller andra medicinska skäl.",
+   "answer_start": 438.7,
+   "answer_lang": "en",
+   "answer_text": "The next visit is in three weeks, at week thirty-one. Extra ultrasound is only done with growth deviation or other medical reasons.",
+   "end": 448.64
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 450.14,
+   "orig_lang": "en",
+   "orig_text": "Thank you, then I will book vaccination and bring the birth letter next time.",
+   "answer_start": 460.0,
+   "answer_lang": "sv",
+   "answer_text": "Tack, då bokar jag vaccination och tar med förlossningsbrevet nästa gång.",
+   "end": 465.74
+  }
+ ],
+ "duration": 468.05
+}

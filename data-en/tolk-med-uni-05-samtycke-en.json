@@ -1,0 +1,231 @@
+{
+ "title": "医疗通用05 知情同意与检查说明 (Informerat samtycke)",
+ "lang": "en",
+ "priority": -46,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Jag föreslår en undersökning med kamera i magsäcken, en gastroskopi. Jag ska förklara hur det går till.",
+   "en": "I suggest an examination with a camera in the stomach, a gastroscopy. I'll explain how it works."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Gör det ont? Jag är nervös för slangar och för att inte kunna andas ordentligt.",
+   "en": "Does it hurt? I'm nervous about tubes and about not being able to breathe properly."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du får bedövning i svalget och lugnande medicin. De flesta känner obehag, men sällan stark smärta.",
+   "en": "You'll get anaesthetic in your throat and sedative medicine. Most people feel discomfort, but rarely strong pain."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka risker finns det? Kan något gå fel under undersökningen?",
+   "en": "What risks are there? Can something go wrong during the examination?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Riskerna är små: blödning, infektion eller i sällsynta fall en skada på magsäcksväggen.",
+   "en": "The risks are small: bleeding, infection or, in rare cases, damage to the stomach wall."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det något alternativ, till exempel röntgen eller blodprov i stället?",
+   "en": "Is there any alternative, for example an X-ray or blood tests instead?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blodprov kan ge ledtrådar, men bara kameran visar slemhinnan direkt och låter oss ta vävnadsprov.",
+   "en": "Blood tests can give clues, but only the camera shows the lining directly and lets us take tissue samples."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Måste jag göra det? Vad händer om jag säger nej eller vill vänta?",
+   "en": "Do I have to do it? What happens if I say no or want to wait?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du har alltid rätt att säga nej. Då diskuterar vi andra alternativ och vad det innebär för diagnosen.",
+   "en": "You always have the right to say no. Then we'll discuss other alternatives and what it means for the diagnosis."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vill tänka på det och prata med min fru först. Kan jag få informationen skriftligt?",
+   "en": "I want to think about it and talk to my wife first. Can I get the information in writing?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Självklart. Du får broschyren på kinesiska, och vi bokar en ny tid för frågor med tolk.",
+   "en": "Of course. You'll get the brochure in Chinese, and we'll book a new appointment for questions with an interpreter."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Om jag bestämmer mig för undersökningen, hur ska jag förbereda mig hemma?",
+   "en": "Thank you. If I decide to have the examination, how should I prepare at home?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du ska vara fastande från midnatt, och någon bör följa dig hem efter den lugnande medicinen.",
+   "en": "You must fast from midnight, and someone should accompany you home after the sedative medicine."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag föreslår en undersökning med kamera i magsäcken, en gastroskopi. Jag ska förklara hur det går till.",
+   "answer_start": 16.29,
+   "answer_lang": "en",
+   "answer_text": "I suggest an examination with a camera in the stomach, a gastroscopy. I'll explain how it works.",
+   "end": 23.92
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 25.42,
+   "orig_lang": "en",
+   "orig_text": "Does it hurt? I'm nervous about tubes and about not being able to breathe properly.",
+   "answer_start": 37.34,
+   "answer_lang": "sv",
+   "answer_text": "Gör det ont? Jag är nervös för slangar och för att inte kunna andas ordentligt.",
+   "end": 44.67
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 46.17,
+   "orig_lang": "sv",
+   "orig_text": "Du får bedövning i svalget och lugnande medicin. De flesta känner obehag, men sällan stark smärta.",
+   "answer_start": 63.07,
+   "answer_lang": "en",
+   "answer_text": "You'll get anaesthetic in your throat and sedative medicine. Most people feel discomfort, but rarely strong pain.",
+   "end": 71.49
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 72.99,
+   "orig_lang": "en",
+   "orig_text": "What risks are there? Can something go wrong during the examination?",
+   "answer_start": 83.32,
+   "answer_lang": "sv",
+   "answer_text": "Vilka risker finns det? Kan något gå fel under undersökningen?",
+   "end": 89.73
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 91.23,
+   "orig_lang": "sv",
+   "orig_text": "Riskerna är små: blödning, infektion eller i sällsynta fall en skada på magsäcksväggen.",
+   "answer_start": 105.1,
+   "answer_lang": "en",
+   "answer_text": "The risks are small: bleeding, infection or, in rare cases, damage to the stomach wall.",
+   "end": 111.99
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 113.49,
+   "orig_lang": "en",
+   "orig_text": "Is there any alternative, for example an X-ray or blood tests instead?",
+   "answer_start": 123.25,
+   "answer_lang": "sv",
+   "answer_text": "Finns det något alternativ, till exempel röntgen eller blodprov i stället?",
+   "end": 129.24
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 130.74,
+   "orig_lang": "sv",
+   "orig_text": "Blodprov kan ge ledtrådar, men bara kameran visar slemhinnan direkt och låter oss ta vävnadsprov.",
+   "answer_start": 144.89,
+   "answer_lang": "en",
+   "answer_text": "Blood tests can give clues, but only the camera shows the lining directly and lets us take tissue samples.",
+   "end": 152.4
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 153.9,
+   "orig_lang": "en",
+   "orig_text": "Do I have to do it? What happens if I say no or want to wait?",
+   "answer_start": 164.41,
+   "answer_lang": "sv",
+   "answer_text": "Måste jag göra det? Vad händer om jag säger nej eller vill vänta?",
+   "end": 170.78
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 172.28,
+   "orig_lang": "sv",
+   "orig_text": "Du har alltid rätt att säga nej. Då diskuterar vi andra alternativ och vad det innebär för diagnosen.",
+   "answer_start": 187.91,
+   "answer_lang": "en",
+   "answer_text": "You always have the right to say no. Then we'll discuss other alternatives and what it means for the diagnosis.",
+   "end": 195.66
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 197.16,
+   "orig_lang": "en",
+   "orig_text": "I want to think about it and talk to my wife first. Can I get the information in writing?",
+   "answer_start": 209.73,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill tänka på det och prata med min fru först. Kan jag få informationen skriftligt?",
+   "end": 217.25
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 218.75,
+   "orig_lang": "sv",
+   "orig_text": "Självklart. Du får broschyren på kinesiska, och vi bokar en ny tid för frågor med tolk.",
+   "answer_start": 234.29,
+   "answer_lang": "en",
+   "answer_text": "Of course. You'll get the brochure in Chinese, and we'll book a new appointment for questions with an interpreter.",
+   "end": 241.9
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 243.4,
+   "orig_lang": "en",
+   "orig_text": "Thank you. If I decide to have the examination, how should I prepare at home?",
+   "answer_start": 255.36,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Om jag bestämmer mig för undersökningen, hur ska jag förbereda mig hemma?",
+   "end": 262.07
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 263.57,
+   "orig_lang": "sv",
+   "orig_text": "Du ska vara fastande från midnatt, och någon bör följa dig hem efter den lugnande medicinen.",
+   "answer_start": 276.27,
+   "answer_lang": "en",
+   "answer_text": "You must fast from midnight, and someone should accompany you home after the sedative medicine.",
+   "end": 282.24
+  }
+ ],
+ "duration": 284.33
+}

@@ -1,0 +1,316 @@
+{
+ "title": "肿瘤科：乳腺癌告知 (Onkologi – bröstcancerbesked)",
+ "lang": "en",
+ "priority": 91,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Tack för att din man är med. Vi har svaret från vävnadsprovet på knutan i vänster bröst. Är du redo att höra beskedet?",
+   "en": "Thank you for your husband being present. We have the result from the tissue sample of the lump in your left breast. Are you ready to hear the news?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, jag har anat det värsta sedan mammografin. Är det cancer?",
+   "en": "Yes, I have suspected the worst since the mammogram. Is it cancer?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, det är bröstcancer, invasiv duktal cancer, arton millimeter. Den är hormonkänslig, östrogenreceptor positiv, och HER2-negativ.",
+   "en": "Yes, it is breast cancer, invasive ductal cancer, eighteen millimetres. It is hormone-sensitive, oestrogen-receptor positive, and HER2-negative."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Har den spridit sig? Jag är fyrtiofem år och har barn på åtta och elva år hemma.",
+   "en": "Has it spread? I am forty-five years old and have children aged eight and eleven at home."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ultraljud av armhålan visar inga misstänkta lymfkörtlar. Vid operationen tar vi portvaktskörteln för att kontrollera spridning mikroskopiskt.",
+   "en": "Ultrasound of the armpit shows no suspicious lymph nodes. At surgery we take the sentinel node to check spread microscopically."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Måste hela bröstet tas bort, eller kan ni spara det?",
+   "en": "Does the whole breast have to be removed, or can you save it?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tumören är arton millimeter och bröstet tillräckligt stort, så bröstbevarande operation med efterföljande strålbehandling i femton behandlingar är standard.",
+   "en": "The tumour is eighteen millimetres and the breast large enough, so breast-conserving surgery with subsequent radiotherapy in fifteen treatments is standard."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag cytostatika, cellgifter? Jag är rädd för att tappa håret och bli sjukskriven länge.",
+   "en": "Do I need chemotherapy? I am afraid of losing my hair and being signed off sick for a long time."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det beror på portvaktskörteln och tumörens tillväxtindex, Ki-67, som är tjugo procent. Multidisciplinära teamet rekommenderar efter operationen, men hormonbehandling i fem till tio år är säker.",
+   "en": "That depends on the sentinel node and the tumour's growth index, Ki-sixty-seven, which is twenty percent. The multidisciplinary team recommends after surgery, but hormone treatment for five to ten years is certain."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad är prognosen? Kommer jag att överleva för att se barnen växa upp?",
+   "en": "What is the prognosis? Will I survive to see my children grow up?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid tidig hormonkänslig bröstcancer utan spridning är tioårsöverlevnaden över nittio procent. Vi gör allt för att bota, men ingen kan ge garantier.",
+   "en": "With early hormone-sensitive breast cancer without spread, ten-year survival is over ninety percent. We do everything to cure, but no one can give guarantees."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur snabbt blir operationen, och vad händer om marginalerna inte är fria?",
+   "en": "How quickly is the surgery, and what happens if the margins are not clear?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Operation inom tre veckor. Om cancerceller finns i kanten kan vi behöva operera igen eller i sällsynta fall ta hela bröstet.",
+   "en": "Surgery within three weeks. If cancer cells are in the edge we may need to operate again or, in rare cases, remove the whole breast."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska mina döttrar testas för ärftlighet? Min mamma fick bröstcancer vid femtio år.",
+   "en": "Should my daughters be tested for heredity? My mother got breast cancer at fifty years old."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi remitterar dig till genetisk rådgivning för BRCA-testning utifrån familjehistorien. Döttrarna testas först i vuxen ålder om en mutation hittas.",
+   "en": "We will refer you to genetic counselling for BRCA testing based on family history. Daughters are tested first in adulthood if a mutation is found."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vem kan jag ringa på natten när ångesten kommer? Jag sover knappt.",
+   "en": "Who can I call at night when anxiety comes? I hardly sleep."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du får en kontaktsjuksköterska med direktnummer vardagar åtta till sexton, och kuratorstöd. Vid akut ångest kan du ringa 1177 eller psykiatriska akuten.",
+   "en": "You get a contact nurse with a direct number on weekdays from eight to sixteen, and social worker support. With acute anxiety you can call one one seven seven or psychiatric emergency care."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack för att ni berättade rakt. Jag vill ha planen skriftligt och tid för operation så snart som möjligt.",
+   "en": "Thank you for telling me straight. I want the plan in writing and an operation appointment as soon as possible."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Tack för att din man är med. Vi har svaret från vävnadsprovet på knutan i vänster bröst. Är du redo att höra beskedet?",
+   "answer_start": 20.17,
+   "answer_lang": "en",
+   "answer_text": "Thank you for your husband being present. We have the result from the tissue sample of the lump in your left breast. Are you ready to hear the news?",
+   "end": 30.25
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 31.75,
+   "orig_lang": "en",
+   "orig_text": "Yes, I have suspected the worst since the mammogram. Is it cancer?",
+   "answer_start": 42.59,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag har anat det värsta sedan mammografin. Är det cancer?",
+   "end": 49.01
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 50.51,
+   "orig_lang": "sv",
+   "orig_text": "Ja, det är bröstcancer, invasiv duktal cancer, arton millimeter. Den är hormonkänslig, östrogenreceptor positiv, och HER2-negativ.",
+   "answer_start": 74.75,
+   "answer_lang": "en",
+   "answer_text": "Yes, it is breast cancer, invasive ductal cancer, eighteen millimetres. It is hormone-sensitive, oestrogen-receptor positive, and HER2-negative.",
+   "end": 86.41
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 87.91,
+   "orig_lang": "en",
+   "orig_text": "Has it spread? I am forty-five years old and have children aged eight and eleven at home.",
+   "answer_start": 100.67,
+   "answer_lang": "sv",
+   "answer_text": "Har den spridit sig? Jag är fyrtiofem år och har barn på åtta och elva år hemma.",
+   "end": 108.43
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 109.93,
+   "orig_lang": "sv",
+   "orig_text": "Ultraljud av armhålan visar inga misstänkta lymfkörtlar. Vid operationen tar vi portvaktskörteln för att kontrollera spridning mikroskopiskt.",
+   "answer_start": 130.57,
+   "answer_lang": "en",
+   "answer_text": "Ultrasound of the armpit shows no suspicious lymph nodes. At surgery we take the sentinel node to check spread microscopically.",
+   "end": 139.77
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 141.27,
+   "orig_lang": "en",
+   "orig_text": "Does the whole breast have to be removed, or can you save it?",
+   "answer_start": 149.44,
+   "answer_lang": "sv",
+   "answer_text": "Måste hela bröstet tas bort, eller kan ni spara det?",
+   "end": 154.22
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 155.72,
+   "orig_lang": "sv",
+   "orig_text": "Tumören är arton millimeter och bröstet tillräckligt stort, så bröstbevarande operation med efterföljande strålbehandling i femton behandlingar är standard.",
+   "answer_start": 174.97,
+   "answer_lang": "en",
+   "answer_text": "The tumour is eighteen millimetres and the breast large enough, so breast-conserving surgery with subsequent radiotherapy in fifteen treatments is standard.",
+   "end": 184.86
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 186.36,
+   "orig_lang": "en",
+   "orig_text": "Do I need chemotherapy? I am afraid of losing my hair and being signed off sick for a long time.",
+   "answer_start": 200.29,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag cytostatika, cellgifter? Jag är rädd för att tappa håret och bli sjukskriven länge.",
+   "end": 209.24
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 210.74,
+   "orig_lang": "sv",
+   "orig_text": "Det beror på portvaktskörteln och tumörens tillväxtindex, Ki-67, som är tjugo procent. Multidisciplinära teamet rekommenderar efter operationen, men hormonbehandling i fem till tio år är säker.",
+   "answer_start": 239.83,
+   "answer_lang": "en",
+   "answer_text": "That depends on the sentinel node and the tumour's growth index, Ki-sixty-seven, which is twenty percent. The multidisciplinary team recommends after surgery, but hormone treatment for five to ten years is certain.",
+   "end": 254.13
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 255.63,
+   "orig_lang": "en",
+   "orig_text": "What is the prognosis? Will I survive to see my children grow up?",
+   "answer_start": 266.47,
+   "answer_lang": "sv",
+   "answer_text": "Vad är prognosen? Kommer jag att överleva för att se barnen växa upp?",
+   "end": 273.02
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 274.52,
+   "orig_lang": "sv",
+   "orig_text": "Vid tidig hormonkänslig bröstcancer utan spridning är tioårsöverlevnaden över nittio procent. Vi gör allt för att bota, men ingen kan ge garantier.",
+   "answer_start": 297.15,
+   "answer_lang": "en",
+   "answer_text": "With early hormone-sensitive breast cancer without spread, ten-year survival is over ninety percent. We do everything to cure, but no one can give guarantees.",
+   "end": 308.55
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 310.05,
+   "orig_lang": "en",
+   "orig_text": "How quickly is the surgery, and what happens if the margins are not clear?",
+   "answer_start": 319.72,
+   "answer_lang": "sv",
+   "answer_text": "Hur snabbt blir operationen, och vad händer om marginalerna inte är fria?",
+   "end": 325.63
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 327.13,
+   "orig_lang": "sv",
+   "orig_text": "Operation inom tre veckor. Om cancerceller finns i kanten kan vi behöva operera igen eller i sällsynta fall ta hela bröstet.",
+   "answer_start": 346.19,
+   "answer_lang": "en",
+   "answer_text": "Surgery within three weeks. If cancer cells are in the edge we may need to operate again or, in rare cases, remove the whole breast.",
+   "end": 356.1
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 357.6,
+   "orig_lang": "en",
+   "orig_text": "Should my daughters be tested for heredity? My mother got breast cancer at fifty years old.",
+   "answer_start": 370.97,
+   "answer_lang": "sv",
+   "answer_text": "Ska mina döttrar testas för ärftlighet? Min mamma fick bröstcancer vid femtio år.",
+   "end": 378.87
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 380.37,
+   "orig_lang": "sv",
+   "orig_text": "Vi remitterar dig till genetisk rådgivning för BRCA-testning utifrån familjehistorien. Döttrarna testas först i vuxen ålder om en mutation hittas.",
+   "answer_start": 402.71,
+   "answer_lang": "en",
+   "answer_text": "We will refer you to genetic counselling for BRCA testing based on family history. Daughters are tested first in adulthood if a mutation is found.",
+   "end": 413.24
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 414.74,
+   "orig_lang": "en",
+   "orig_text": "Who can I call at night when anxiety comes? I hardly sleep.",
+   "answer_start": 425.49,
+   "answer_lang": "sv",
+   "answer_text": "Vem kan jag ringa på natten när ångesten kommer? Jag sover knappt.",
+   "end": 432.03
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 433.53,
+   "orig_lang": "sv",
+   "orig_text": "Du får en kontaktsjuksköterska med direktnummer vardagar åtta till sexton, och kuratorstöd. Vid akut ångest kan du ringa 1177 eller psykiatriska akuten.",
+   "answer_start": 457.07,
+   "answer_lang": "en",
+   "answer_text": "You get a contact nurse with a direct number on weekdays from eight to sixteen, and social worker support. With acute anxiety you can call one one seven seven or psychiatric emergency care.",
+   "end": 470.24
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 471.74,
+   "orig_lang": "en",
+   "orig_text": "Thank you for telling me straight. I want the plan in writing and an operation appointment as soon as possible.",
+   "answer_start": 485.58,
+   "answer_lang": "sv",
+   "answer_text": "Tack för att ni berättade rakt. Jag vill ha planen skriftligt och tid för operation så snart som möjligt.",
+   "end": 493.86
+  }
+ ],
+ "duration": 496.18
+}

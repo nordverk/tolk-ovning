@@ -1,0 +1,316 @@
+{
+ "title": "牙科：牙痛与根管治疗 (Tandvård – tandvärk och rotbehandling)",
+ "lang": "en",
+ "priority": 98,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Välkommen till tandläkarmottagningen. Vilken tand gör ont och sedan när?",
+   "en": "Welcome to the dental clinic. Which tooth hurts and since when?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Nedre högra kindtanden har värkt i fyra dagar. Det dunkar på natten och jag vaknar av smärtan.",
+   "en": "My lower right molar has ached for four days. It throbs at night and I wake up from the pain."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Gör det ont av kallt, varmt eller när du biter ihop?",
+   "en": "Does it hurt from cold, hot or when you bite together?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Varmt kaffe gör det värre och det ömmar när jag tuggar på den sidan. Kallt lindrar lite.",
+   "en": "Hot coffee makes it worse and it is tender when I chew on that side. Cold relieves it a little."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Jag knackar försiktigt på tanden och tar en röntgenbild. Rotspetsen ser inflammerad ut och pulpan, tandnerven, är troligen död.",
+   "en": "I will tap gently on the tooth and take an X-ray image. The root tip looks inflamed and the pulp, the tooth nerve, is probably dead."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Betyder det att tanden måste dras ut? Jag vill helst behålla den.",
+   "en": "Does that mean the tooth must be pulled out? I would prefer to keep it."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi kan göra en rotbehandling: under bedövning rensar vi rotkanalerna, desinficerar och fyller dem. Tanden har tre rötter, så det tar två besök.",
+   "en": "We can do root canal treatment: under anaesthetic we clean the root canals, disinfect and fill them. The tooth has three roots, so it takes two visits."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är rädd för bedövningssprutan. Förra gången gjorde det mycket ont.",
+   "en": "I am afraid of the anaesthetic injection. Last time it hurt a lot."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi lägger först bedövningssalva på tandköttet och sprutar långsamt. Säg till med handen om du vill pausa.",
+   "en": "We first put anaesthetic ointment on the gum and inject slowly. Signal with your hand if you want a pause."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag antibiotika mot infektionen? Kinden känns lite svullen.",
+   "en": "Do I need antibiotics for the infection? My cheek feels a little swollen."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Svullnaden är liten och du har ingen feber. Grundbehandlingen är att ta bort infektionskällan i tanden; antibiotika ges vid spridning, feber eller nedsatt immunförsvar.",
+   "en": "The swelling is small and you have no fever. The basic treatment is to remove the source of infection in the tooth; antibiotics are given with spread, fever or weakened immune system."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad kostar rotbehandlingen? Jag har hört att tandvård är dyrt i Sverige.",
+   "en": "What does root canal treatment cost? I have heard dental care is expensive in Sweden."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Referenspriset är ungefär sex tusen femhundra kronor. Högkostnadsskyddet för tandvård ersätter en del över tre tusen kronor, och du får en kostnadsberäkning innan vi börjar.",
+   "en": "The reference price is about six thousand five hundred kronor. The high-cost protection for dental care reimburses part over three thousand kronor, and you get a cost estimate before we start."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kommer det att göra ont efteråt? Jag arbetar i morgon.",
+   "en": "Will it hurt afterwards? I work tomorrow."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ömhet i två till tre dagar är normalt. Ta paracetamol och ibuprofen enligt anvisning, och tugga på andra sidan tills den slutgiltiga fyllningen är gjord.",
+   "en": "Tenderness for two to three days is normal. Take paracetamol and ibuprofen as instructed, and chew on the other side until the final filling is done."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver tanden en krona sedan?",
+   "en": "Does the tooth need a crown afterwards?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, rotbehandlade kindtänder blir sköra. En krona skyddar mot sprickor och vi planerar den efter tre månader när infektionen läkt.",
+   "en": "Yes, root-treated molars become fragile. A crown protects against cracks and we plan it after three months when the infection has healed."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Okej, vi kör. Men långsamt med sprutan, tack.",
+   "en": "Okay, let us do it. But slowly with the injection, please."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till tandläkarmottagningen. Vilken tand gör ont och sedan när?",
+   "answer_start": 13.34,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the dental clinic. Which tooth hurts and since when?",
+   "end": 18.76
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 20.26,
+   "orig_lang": "en",
+   "orig_text": "My lower right molar has ached for four days. It throbs at night and I wake up from the pain.",
+   "answer_start": 33.91,
+   "answer_lang": "sv",
+   "answer_text": "Nedre högra kindtanden har värkt i fyra dagar. Det dunkar på natten och jag vaknar av smärtan.",
+   "end": 42.61
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 44.11,
+   "orig_lang": "sv",
+   "orig_text": "Gör det ont av kallt, varmt eller när du biter ihop?",
+   "answer_start": 53.47,
+   "answer_lang": "en",
+   "answer_text": "Does it hurt from cold, hot or when you bite together?",
+   "end": 57.5
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 59.0,
+   "orig_lang": "en",
+   "orig_text": "Hot coffee makes it worse and it is tender when I chew on that side. Cold relieves it a little.",
+   "answer_start": 72.23,
+   "answer_lang": "sv",
+   "answer_text": "Varmt kaffe gör det värre och det ömmar när jag tuggar på den sidan. Kallt lindrar lite.",
+   "end": 79.92
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 81.42,
+   "orig_lang": "sv",
+   "orig_text": "Jag knackar försiktigt på tanden och tar en röntgenbild. Rotspetsen ser inflammerad ut och pulpan, tandnerven, är troligen död.",
+   "answer_start": 101.31,
+   "answer_lang": "en",
+   "answer_text": "I will tap gently on the tooth and take an X-ray image. The root tip looks inflamed and the pulp, the tooth nerve, is probably dead.",
+   "end": 110.72
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 112.22,
+   "orig_lang": "en",
+   "orig_text": "Does that mean the tooth must be pulled out? I would prefer to keep it.",
+   "answer_start": 122.45,
+   "answer_lang": "sv",
+   "answer_text": "Betyder det att tanden måste dras ut? Jag vill helst behålla den.",
+   "end": 129.01
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 130.51,
+   "orig_lang": "sv",
+   "orig_text": "Vi kan göra en rotbehandling: under bedövning rensar vi rotkanalerna, desinficerar och fyller dem. Tanden har tre rötter, så det tar två besök.",
+   "answer_start": 152.04,
+   "answer_lang": "en",
+   "answer_text": "We can do root canal treatment: under anaesthetic we clean the root canals, disinfect and fill them. The tooth has three roots, so it takes two visits.",
+   "end": 163.2
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 164.7,
+   "orig_lang": "en",
+   "orig_text": "I am afraid of the anaesthetic injection. Last time it hurt a lot.",
+   "answer_start": 175.73,
+   "answer_lang": "sv",
+   "answer_text": "Jag är rädd för bedövningssprutan. Förra gången gjorde det mycket ont.",
+   "end": 182.59
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 184.09,
+   "orig_lang": "sv",
+   "orig_text": "Vi lägger först bedövningssalva på tandköttet och sprutar långsamt. Säg till med handen om du vill pausa.",
+   "answer_start": 201.01,
+   "answer_lang": "en",
+   "answer_text": "We first put anaesthetic ointment on the gum and inject slowly. Signal with your hand if you want a pause.",
+   "end": 208.69
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 210.19,
+   "orig_lang": "en",
+   "orig_text": "Do I need antibiotics for the infection? My cheek feels a little swollen.",
+   "answer_start": 221.73,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag antibiotika mot infektionen? Kinden känns lite svullen.",
+   "end": 228.74
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 230.24,
+   "orig_lang": "sv",
+   "orig_text": "Svullnaden är liten och du har ingen feber. Grundbehandlingen är att ta bort infektionskällan i tanden; antibiotika ges vid spridning, feber eller nedsatt immunförsvar.",
+   "answer_start": 254.17,
+   "answer_lang": "en",
+   "answer_text": "The swelling is small and you have no fever. The basic treatment is to remove the source of infection in the tooth; antibiotics are given with spread, fever or weakened immune system.",
+   "end": 266.51
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 268.01,
+   "orig_lang": "en",
+   "orig_text": "What does root canal treatment cost? I have heard dental care is expensive in Sweden.",
+   "answer_start": 280.86,
+   "answer_lang": "sv",
+   "answer_text": "Vad kostar rotbehandlingen? Jag har hört att tandvård är dyrt i Sverige.",
+   "end": 287.89
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 289.39,
+   "orig_lang": "sv",
+   "orig_text": "Referenspriset är ungefär sex tusen femhundra kronor. Högkostnadsskyddet för tandvård ersätter en del över tre tusen kronor, och du får en kostnadsberäkning innan vi börjar.",
+   "answer_start": 313.89,
+   "answer_lang": "en",
+   "answer_text": "The reference price is about six thousand five hundred kronor. The high-cost protection for dental care reimburses part over three thousand kronor, and you get a cost estimate before we start.",
+   "end": 326.47
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 327.97,
+   "orig_lang": "en",
+   "orig_text": "Will it hurt afterwards? I work tomorrow.",
+   "answer_start": 336.14,
+   "answer_lang": "sv",
+   "answer_text": "Kommer det att göra ont efteråt? Jag arbetar i morgon.",
+   "end": 342.33
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 343.83,
+   "orig_lang": "sv",
+   "orig_text": "Ömhet i två till tre dagar är normalt. Ta paracetamol och ibuprofen enligt anvisning, och tugga på andra sidan tills den slutgiltiga fyllningen är gjord.",
+   "answer_start": 366.55,
+   "answer_lang": "en",
+   "answer_text": "Tenderness for two to three days is normal. Take paracetamol and ibuprofen as instructed, and chew on the other side until the final filling is done.",
+   "end": 377.11
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 378.61,
+   "orig_lang": "en",
+   "orig_text": "Does the tooth need a crown afterwards?",
+   "answer_start": 384.97,
+   "answer_lang": "sv",
+   "answer_text": "Behöver tanden en krona sedan?",
+   "end": 388.51
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 390.01,
+   "orig_lang": "sv",
+   "orig_text": "Ja, rotbehandlade kindtänder blir sköra. En krona skyddar mot sprickor och vi planerar den efter tre månader när infektionen läkt.",
+   "answer_start": 409.8,
+   "answer_lang": "en",
+   "answer_text": "Yes, root-treated molars become fragile. A crown protects against cracks and we plan it after three months when the infection has healed.",
+   "end": 419.5
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 421.0,
+   "orig_lang": "en",
+   "orig_text": "Okay, let us do it. But slowly with the injection, please.",
+   "answer_start": 431.7,
+   "answer_lang": "sv",
+   "answer_text": "Okej, vi kör. Men långsamt med sprutan, tack.",
+   "end": 438.26
+  }
+ ],
+ "duration": 440.59
+}

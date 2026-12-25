@@ -1,0 +1,299 @@
+{
+ "title": "跨科：疫苗接种 (Vaccination)",
+ "lang": "en",
+ "priority": 108,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du är sjuttiofem år och tillhör riskgruppen, så influensa-, covid- och pneumokockvaccin rekommenderas och är gratis för dig.",
+   "en": "You are seventy-five years old and belong to a risk group, so influenza, COVID and pneumococcal vaccines are recommended and free for you."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag ta alla tre samma dag? Blir jag sjuk av vaccinerna?",
+   "en": "Can I take all three the same day? Will the vaccines make me ill?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Influensa och covid kan ges samtidigt i olika armar. Pneumokockvaccinet ges vid samma besök eller senare. Du kan få öm arm och lätt feber i ett till två dagar, men inte själva sjukdomen.",
+   "en": "Influenza and COVID can be given at the same time in different arms. The pneumococcal vaccine is given at the same visit or later. You may get a sore arm and slight fever for one to two days, but not the disease itself."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är allergisk mot ägg. Är influensavaccinet farligt för mig?",
+   "en": "I am allergic to eggs. Is the influenza vaccine dangerous for me?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid svår äggallergi med andningspåverkan vaccinerar vi på sjukhus med observation i trettio minuter. Din reaktion var bara nässelutslag, så det går bra här med femton minuters väntan efteråt.",
+   "en": "With severe egg allergy with breathing effects we vaccinate in hospital with observation for thirty minutes. Your reaction was only hives, so it is fine here with a fifteen-minute wait afterwards."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag hade influensa förra året trots vaccin. Varför ska jag ta det igen?",
+   "en": "I had influenza last year despite the vaccine. Why should I take it again?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vaccinet skyddar inte hundra procent, men minskar risken för svår sjukdom, sjukhusvård och död, särskilt hos äldre med hjärt- och lungsjukdom. Viruset ändras varje år, därför ny dos årligen.",
+   "en": "The vaccine does not protect one hundred percent, but reduces the risk of severe disease, hospital care and death, especially in older people with heart and lung disease. The virus changes every year, therefore a new dose yearly."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur är det med RS-virus och bältros? Min granne tog sådana vaccin.",
+   "en": "What about RSV and shingles? My neighbour took such vaccines."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "RS-vaccin rekommenderas från sjuttiofem år och kan diskuteras. Bältrosvaccin, Shingrix, ges i två doser men bekostas själv, ungefär två tusen kronor per dos.",
+   "en": "RSV vaccine is recommended from seventy-five years and can be discussed. Shingles vaccine, Shingrix, is given in two doses but paid for yourself, about two thousand kronor per dose."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tar blodförtunnande apixaban. Blöder det mycket av sprutan?",
+   "en": "I take the blood thinner apixaban. Will the injection bleed a lot?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vaccinet ges i överarmsmuskeln med tunn nål. Tryck med kompress i två minuter; ett litet blåmärke kan komma men är ofarligt.",
+   "en": "The vaccine is given in the upper arm muscle with a thin needle. Press with a compress for two minutes; a small bruise may come but is harmless."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Registreras vaccinationen någonstans? Jag reser ofta till Kina.",
+   "en": "Is the vaccination registered anywhere? I travel often to China."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, i det nationella vaccinationsregistret, NVR, och i din journal på 1177. Du kan skriva ut ett intyg därifrån vid behov.",
+   "en": "Yes, in the national vaccination register, NVR, and in your record on eleven seventy-seven. You can print a certificate from there if needed."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När börjar skyddet verka? Barnbarnen kommer på besök om en vecka.",
+   "en": "When does protection start working? The grandchildren are visiting in a week."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Skyddet byggs upp på ungefär två veckor. Tvätta händerna och undvik nära kontakt med förkylda personer tills dess.",
+   "en": "Protection builds up over about two weeks. Wash your hands and avoid close contact with people with colds until then."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då tar jag influensa och covid i dag och bokar pneumokock nästa vecka.",
+   "en": "Then I will take influenza and COVID today and book pneumococcal next week."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Bra plan. Sitt kvar femton minuter efteråt och säg till om du känner yrsel, klåda eller andningssvårigheter.",
+   "en": "Good plan. Stay seated for fifteen minutes afterwards and tell us if you feel dizzy, itchy or have breathing difficulties."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du är sjuttiofem år och tillhör riskgruppen, så influensa-, covid- och pneumokockvaccin rekommenderas och är gratis för dig.",
+   "answer_start": 16.38,
+   "answer_lang": "en",
+   "answer_text": "You are seventy-five years old and belong to a risk group, so influenza, COVID and pneumococcal vaccines are recommended and free for you.",
+   "end": 25.62
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 27.12,
+   "orig_lang": "en",
+   "orig_text": "Can I take all three the same day? Will the vaccines make me ill?",
+   "answer_start": 37.82,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag ta alla tre samma dag? Blir jag sjuk av vaccinerna?",
+   "end": 44.12
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 45.62,
+   "orig_lang": "sv",
+   "orig_text": "Influensa och covid kan ges samtidigt i olika armar. Pneumokockvaccinet ges vid samma besök eller senare. Du kan få öm arm och lätt feber i ett till två dagar, men inte själva sjukdomen.",
+   "answer_start": 75.38,
+   "answer_lang": "en",
+   "answer_text": "Influenza and COVID can be given at the same time in different arms. The pneumococcal vaccine is given at the same visit or later. You may get a sore arm and slight fever for one to two days, but not the disease itself.",
+   "end": 90.67
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 92.17,
+   "orig_lang": "en",
+   "orig_text": "I am allergic to eggs. Is the influenza vaccine dangerous for me?",
+   "answer_start": 103.48,
+   "answer_lang": "sv",
+   "answer_text": "Jag är allergisk mot ägg. Är influensavaccinet farligt för mig?",
+   "end": 110.5
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 112.0,
+   "orig_lang": "sv",
+   "orig_text": "Vid svår äggallergi med andningspåverkan vaccinerar vi på sjukhus med observation i trettio minuter. Din reaktion var bara nässelutslag, så det går bra här med femton minuters väntan efteråt.",
+   "answer_start": 138.25,
+   "answer_lang": "en",
+   "answer_text": "With severe egg allergy with breathing effects we vaccinate in hospital with observation for thirty minutes. Your reaction was only hives, so it is fine here with a fifteen-minute wait afterwards.",
+   "end": 151.02
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 152.52,
+   "orig_lang": "en",
+   "orig_text": "I had influenza last year despite the vaccine. Why should I take it again?",
+   "answer_start": 164.48,
+   "answer_lang": "sv",
+   "answer_text": "Jag hade influensa förra året trots vaccin. Varför ska jag ta det igen?",
+   "end": 171.36
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 172.86,
+   "orig_lang": "sv",
+   "orig_text": "Vaccinet skyddar inte hundra procent, men minskar risken för svår sjukdom, sjukhusvård och död, särskilt hos äldre med hjärt- och lungsjukdom. Viruset ändras varje år, därför ny dos årligen.",
+   "answer_start": 200.39,
+   "answer_lang": "en",
+   "answer_text": "The vaccine does not protect one hundred percent, but reduces the risk of severe disease, hospital care and death, especially in older people with heart and lung disease. The virus changes every year, therefore a new dose yearly.",
+   "end": 215.96
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 217.46,
+   "orig_lang": "en",
+   "orig_text": "What about RSV and shingles? My neighbour took such vaccines.",
+   "answer_start": 228.67,
+   "answer_lang": "sv",
+   "answer_text": "Hur är det med RS-virus och bältros? Min granne tog sådana vaccin.",
+   "end": 235.79
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 237.29,
+   "orig_lang": "sv",
+   "orig_text": "RS-vaccin rekommenderas från sjuttiofem år och kan diskuteras. Bältrosvaccin, Shingrix, ges i två doser men bekostas själv, ungefär två tusen kronor per dos.",
+   "answer_start": 262.85,
+   "answer_lang": "en",
+   "answer_text": "RSV vaccine is recommended from seventy-five years and can be discussed. Shingles vaccine, Shingrix, is given in two doses but paid for yourself, about two thousand kronor per dose.",
+   "end": 275.98
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 277.48,
+   "orig_lang": "en",
+   "orig_text": "I take the blood thinner apixaban. Will the injection bleed a lot?",
+   "answer_start": 288.13,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar blodförtunnande apixaban. Blöder det mycket av sprutan?",
+   "end": 295.15
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 296.65,
+   "orig_lang": "sv",
+   "orig_text": "Vaccinet ges i överarmsmuskeln med tunn nål. Tryck med kompress i två minuter; ett litet blåmärke kan komma men är ofarligt.",
+   "answer_start": 316.79,
+   "answer_lang": "en",
+   "answer_text": "The vaccine is given in the upper arm muscle with a thin needle. Press with a compress for two minutes; a small bruise may come but is harmless.",
+   "end": 326.56
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 328.06,
+   "orig_lang": "en",
+   "orig_text": "Is the vaccination registered anywhere? I travel often to China.",
+   "answer_start": 338.76,
+   "answer_lang": "sv",
+   "answer_text": "Registreras vaccinationen någonstans? Jag reser ofta till Kina.",
+   "end": 345.92
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 347.42,
+   "orig_lang": "sv",
+   "orig_text": "Ja, i det nationella vaccinationsregistret, NVR, och i din journal på 1177. Du kan skriva ut ett intyg därifrån vid behov.",
+   "answer_start": 369.7,
+   "answer_lang": "en",
+   "answer_text": "Yes, in the national vaccination register, NVR, and in your record on eleven seventy-seven. You can print a certificate from there if needed.",
+   "end": 379.88
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 381.38,
+   "orig_lang": "en",
+   "orig_text": "When does protection start working? The grandchildren are visiting in a week.",
+   "answer_start": 392.88,
+   "answer_lang": "sv",
+   "answer_text": "När börjar skyddet verka? Barnbarnen kommer på besök om en vecka.",
+   "end": 399.56
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 401.06,
+   "orig_lang": "sv",
+   "orig_text": "Skyddet byggs upp på ungefär två veckor. Tvätta händerna och undvik nära kontakt med förkylda personer tills dess.",
+   "answer_start": 418.47,
+   "answer_lang": "en",
+   "answer_text": "Protection builds up over about two weeks. Wash your hands and avoid close contact with people with colds until then.",
+   "end": 426.83
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 428.33,
+   "orig_lang": "en",
+   "orig_text": "Then I will take influenza and COVID today and book pneumococcal next week.",
+   "answer_start": 438.52,
+   "answer_lang": "sv",
+   "answer_text": "Då tar jag influensa och covid i dag och bokar pneumokock nästa vecka.",
+   "end": 444.31
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 445.81,
+   "orig_lang": "sv",
+   "orig_text": "Bra plan. Sitt kvar femton minuter efteråt och säg till om du känner yrsel, klåda eller andningssvårigheter.",
+   "answer_start": 462.9,
+   "answer_lang": "en",
+   "answer_text": "Good plan. Stay seated for fifteen minutes afterwards and tell us if you feel dizzy, itchy or have breathing difficulties.",
+   "end": 471.61
+  }
+ ],
+ "duration": 473.86
+}

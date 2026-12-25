@@ -1,0 +1,282 @@
+{
+ "title": "骨科：髋关节置换术前评估 (Ortopedi – inför höftprotesoperation)",
+ "lang": "en",
+ "priority": 61,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Välkommen till ortopedmottagningen. Du är 68 år och remitterad för svår höftartros. Hur långt kan du gå innan smärtan stoppar dig?",
+   "en": "Welcome to the orthopaedic clinic. You are sixty-eight years old and referred for severe hip osteoarthritis. How far can you walk before the pain stops you?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ungefär 200 meter med käpp. Smärtan i ljumsken är åtta av tio på nätterna och jag vaknar flera gånger.",
+   "en": "About two hundred metres with a cane. The pain in my groin is eight out of ten at night and I wake up several times."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Röntgen visar ben-mot-ben-kontakt och stora osteofyter, alltså artros grad fyra. Smärtstillande och sjukgymnastik har inte räckt, så en total höftprotes är rimlig.",
+   "en": "The X-ray shows bone-on-bone contact and large osteophytes, that is, grade four osteoarthritis. Pain relief and physiotherapy have not been enough, so a total hip replacement is reasonable."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur går operationen till och hur länge tar den? Jag är orolig för narkosen.",
+   "en": "How is the operation done and how long does it take? I am worried about the anaesthesia."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi ersätter ledhuvudet och ledskålen med metall- och plastkomponenter. Operationen tar cirka 90 minuter, oftast i ryggbedövning, spinalanestesi, med lugnande medel.",
+   "en": "We replace the femoral head and the socket with metal and plastic components. The operation takes about ninety minutes, usually with spinal anaesthesia and a sedative."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka risker finns det? Min granne fick protesen ur led.",
+   "en": "What risks are there? My neighbour's prosthesis dislocated."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Luxation sker hos en till två procent, djup infektion hos under en procent. Benlängdsskillnad, blodpropp och nervskada är ovanliga men möjliga.",
+   "en": "Dislocation occurs in one to two percent, deep infection in under one percent. Leg-length difference, blood clots and nerve damage are uncommon but possible."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag sluta med mina blodtrycksmediciner eller blodförtunnande?",
+   "en": "Do I need to stop my blood pressure medicines or blood thinners?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Fortsätt med de flesta mediciner, men pausa ibuprofen tre dagar före. Vi ger antibiotikaprofylax och tranexamsyra för att minska blödningen.",
+   "en": "Continue with most medicines, but pause ibuprofen for three days before. We give antibiotic prophylaxis and tranexamic acid to reduce bleeding."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur länge blir jag kvar på sjukhuset och när kan jag gå?",
+   "en": "How long will I stay in hospital and when can I walk?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "De flesta går upp samma dag med gåbord och åker hem efter två till tre dagar. Kryckor behövs oftast i sex veckor.",
+   "en": "Most people get up the same day with a walking frame and go home after two to three days. Crutches are usually needed for six weeks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag böja höften hur mycket som helst efteråt?",
+   "en": "Can I bend my hip as much as I like afterwards?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Undvik att böja höften mer än 90 grader, korsa benen eller vrida benet inåt de första tre månaderna. Sjukgymnasten lär dig säkra rörelser.",
+   "en": "Avoid bending the hip more than ninety degrees, crossing your legs or twisting the leg inwards for the first three months. The physiotherapist will teach you safe movements."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag röker tio cigaretter om dagen. Spelar det någon roll?",
+   "en": "I smoke ten cigarettes a day. Does that matter?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, rökning ökar infektionsrisken betydligt. Sluta minst fyra veckor före och efter operationen. Vi kontrollerar också hemoglobin, EKG och tandstatus.",
+   "en": "Yes, smoking considerably increases the risk of infection. Stop at least four weeks before and after the operation. We also check haemoglobin, ECG and dental status."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då slutar jag i dag. När får jag operationsdatumet?",
+   "en": "Then I will stop today. When will I get the operation date?"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till ortopedmottagningen. Du är 68 år och remitterad för svår höftartros. Hur långt kan du gå innan smärtan stoppar dig?",
+   "answer_start": 22.93,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the orthopaedic clinic. You are sixty-eight years old and referred for severe hip osteoarthritis. How far can you walk before the pain stops you?",
+   "end": 34.24
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 35.74,
+   "orig_lang": "en",
+   "orig_text": "About two hundred metres with a cane. The pain in my groin is eight out of ten at night and I wake up several times.",
+   "answer_start": 51.31,
+   "answer_lang": "sv",
+   "answer_text": "Ungefär 200 meter med käpp. Smärtan i ljumsken är åtta av tio på nätterna och jag vaknar flera gånger.",
+   "end": 60.6
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 62.1,
+   "orig_lang": "sv",
+   "orig_text": "Röntgen visar ben-mot-ben-kontakt och stora osteofyter, alltså artros grad fyra. Smärtstillande och sjukgymnastik har inte räckt, så en total höftprotes är rimlig.",
+   "answer_start": 86.78,
+   "answer_lang": "en",
+   "answer_text": "The X-ray shows bone-on-bone contact and large osteophytes, that is, grade four osteoarthritis. Pain relief and physiotherapy have not been enough, so a total hip replacement is reasonable.",
+   "end": 100.44
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 101.94,
+   "orig_lang": "en",
+   "orig_text": "How is the operation done and how long does it take? I am worried about the anaesthesia.",
+   "answer_start": 114.65,
+   "answer_lang": "sv",
+   "answer_text": "Hur går operationen till och hur länge tar den? Jag är orolig för narkosen.",
+   "end": 121.95
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 123.45,
+   "orig_lang": "sv",
+   "orig_text": "Vi ersätter ledhuvudet och ledskålen med metall- och plastkomponenter. Operationen tar cirka 90 minuter, oftast i ryggbedövning, spinalanestesi, med lugnande medel.",
+   "answer_start": 148.17,
+   "answer_lang": "en",
+   "answer_text": "We replace the femoral head and the socket with metal and plastic components. The operation takes about ninety minutes, usually with spinal anaesthesia and a sedative.",
+   "end": 159.6
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 161.1,
+   "orig_lang": "en",
+   "orig_text": "What risks are there? My neighbour's prosthesis dislocated.",
+   "answer_start": 171.05,
+   "answer_lang": "sv",
+   "answer_text": "Vilka risker finns det? Min granne fick protesen ur led.",
+   "end": 177.15
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 178.65,
+   "orig_lang": "sv",
+   "orig_text": "Luxation sker hos en till två procent, djup infektion hos under en procent. Benlängdsskillnad, blodpropp och nervskada är ovanliga men möjliga.",
+   "answer_start": 200.8,
+   "answer_lang": "en",
+   "answer_text": "Dislocation occurs in one to two percent, deep infection in under one percent. Leg-length difference, blood clots and nerve damage are uncommon but possible.",
+   "end": 212.13
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 213.63,
+   "orig_lang": "en",
+   "orig_text": "Do I need to stop my blood pressure medicines or blood thinners?",
+   "answer_start": 222.13,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag sluta med mina blodtrycksmediciner eller blodförtunnande?",
+   "end": 227.56
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 229.06,
+   "orig_lang": "sv",
+   "orig_text": "Fortsätt med de flesta mediciner, men pausa ibuprofen tre dagar före. Vi ger antibiotikaprofylax och tranexamsyra för att minska blödningen.",
+   "answer_start": 251.16,
+   "answer_lang": "en",
+   "answer_text": "Continue with most medicines, but pause ibuprofen for three days before. We give antibiotic prophylaxis and tranexamic acid to reduce bleeding.",
+   "end": 262.05
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 263.55,
+   "orig_lang": "en",
+   "orig_text": "How long will I stay in hospital and when can I walk?",
+   "answer_start": 271.21,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge blir jag kvar på sjukhuset och när kan jag gå?",
+   "end": 275.56
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 277.06,
+   "orig_lang": "sv",
+   "orig_text": "De flesta går upp samma dag med gåbord och åker hem efter två till tre dagar. Kryckor behövs oftast i sex veckor.",
+   "answer_start": 294.57,
+   "answer_lang": "en",
+   "answer_text": "Most people get up the same day with a walking frame and go home after two to three days. Crutches are usually needed for six weeks.",
+   "end": 304.22
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 305.72,
+   "orig_lang": "en",
+   "orig_text": "Can I bend my hip as much as I like afterwards?",
+   "answer_start": 312.96,
+   "answer_lang": "sv",
+   "answer_text": "Får jag böja höften hur mycket som helst efteråt?",
+   "end": 317.21
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 318.71,
+   "orig_lang": "sv",
+   "orig_text": "Undvik att böja höften mer än 90 grader, korsa benen eller vrida benet inåt de första tre månaderna. Sjukgymnasten lär dig säkra rörelser.",
+   "answer_start": 339.97,
+   "answer_lang": "en",
+   "answer_text": "Avoid bending the hip more than ninety degrees, crossing your legs or twisting the leg inwards for the first three months. The physiotherapist will teach you safe movements.",
+   "end": 351.47
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 352.97,
+   "orig_lang": "en",
+   "orig_text": "I smoke ten cigarettes a day. Does that matter?",
+   "answer_start": 361.84,
+   "answer_lang": "sv",
+   "answer_text": "Jag röker tio cigaretter om dagen. Spelar det någon roll?",
+   "end": 368.1
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 369.6,
+   "orig_lang": "sv",
+   "orig_text": "Ja, rökning ökar infektionsrisken betydligt. Sluta minst fyra veckor före och efter operationen. Vi kontrollerar också hemoglobin, EKG och tandstatus.",
+   "answer_start": 397.12,
+   "answer_lang": "en",
+   "answer_text": "Yes, smoking considerably increases the risk of infection. Stop at least four weeks before and after the operation. We also check haemoglobin, ECG and dental status.",
+   "end": 410.56
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 412.06,
+   "orig_lang": "en",
+   "orig_text": "Then I will stop today. When will I get the operation date?",
+   "answer_start": 421.92,
+   "answer_lang": "sv",
+   "answer_text": "Då slutar jag i dag. När får jag operationsdatumet?",
+   "end": 428.1
+  }
+ ],
+ "duration": 430.32
+}

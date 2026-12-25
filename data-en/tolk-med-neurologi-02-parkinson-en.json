@@ -1,0 +1,316 @@
+{
+ "title": "神经专科：帕金森病 (Neurologmottagning – Parkinsons sjukdom)",
+ "lang": "en",
+ "priority": 59,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du har haft skakningar i höger hand i ett år. Är skakningen värst i vila eller när du använder handen?",
+   "en": "You have had tremor in your right hand for a year. Is the tremor worst at rest or when you use your hand?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "I vila, som om jag rullar piller mellan fingrarna. När jag dricker kaffe blir det bättre, men knappar tar lång tid.",
+   "en": "At rest, as if I am rolling pills between my fingers. When I drink coffee it gets better, but buttons take a long time."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Undersökningen visar vilotremor, rigiditet i höger arm och långsamma rörelser, bradykinesi. Gången är småstegig med nedsatt armsving.",
+   "en": "The examination shows resting tremor, rigidity in the right arm and slow movements, bradykinesia. Your gait is small-stepped with reduced arm swing."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Är det Parkinson? Min far hade det och blev dement på slutet.",
+   "en": "Is it Parkinson's? My father had it and became demented at the end."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Mönstret talar starkt för Parkinsons sjukdom. DatScan kan bekräfta dopaminbrist, men diagnosen är främst klinisk.",
+   "en": "The pattern strongly suggests Parkinson's disease. A DaTscan can confirm dopamine deficiency, but the diagnosis is mainly clinical."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har också tappat luktsinnet, är förstoppad och skriker i sömnen. Hör det ihop?",
+   "en": "I have also lost my sense of smell, am constipated and shout in my sleep. Is that connected?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, luktnedsättning, förstoppning och REM-sömnstörning kan föregå motoriska symtom med flera år. Depression och trötthet är också vanliga.",
+   "en": "Yes, reduced smell, constipation and REM sleep disturbance can precede motor symptoms by several years. Depression and tiredness are also common."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilken medicin hjälper bäst? Jag är sextioåtta år och arbetar fortfarande deltid.",
+   "en": "Which medicine helps best? I am sixty-eight years old and still work part time."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Levodopa med karbidopa 100 milligram tre gånger dagligen är mest effektivt. Vi trappar upp under fyra veckor och bedömer effekten.",
+   "en": "Levodopa with carbidopa, one hundred milligrams three times daily, is most effective. We increase over four weeks and assess the effect."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har hört att levodopa slutar verka efter några år. Ska jag spara den?",
+   "en": "I have heard levodopa stops working after a few years. Should I save it?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, att skjuta upp ger sämre livskvalitet utan att spara effekt. Senare kan dosen delas upp eller tillägg ges vid wearing-off.",
+   "en": "No, postponing gives poorer quality of life without saving effect. Later the dose can be divided or additions given for wearing-off."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur ska jag ta tabletterna i förhållande till mat?",
+   "en": "How should I take the tablets in relation to food?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ta dem trettio minuter före eller en timme efter proteinrik mat, eftersom protein försämrar upptaget. Illamående i början kan lindras med liten måltid.",
+   "en": "Take them thirty minutes before or one hour after protein-rich food, because protein impairs absorption. Nausea at first can be eased with a small meal."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag faller ibland när jag vänder mig i köket. Hur kan jag minska risken?",
+   "en": "I sometimes fall when I turn in the kitchen. How can I reduce the risk?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Fysioterapi med gång- och balansträning, ta bort mattor, använd käpp vid behov och res dig långsamt eftersom blodtrycket kan sjunka.",
+   "en": "Physiotherapy with gait and balance training, remove rugs, use a cane if needed and get up slowly because blood pressure can fall."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det operationer om medicinen inte räcker?",
+   "en": "Are there operations if the medicine is not enough?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Djup hjärnstimulering, DBS, kan övervägas vid svåra motoriska fluktuationer trots optimerad medicin, efter omfattande utredning.",
+   "en": "Deep brain stimulation, DBS, can be considered with severe motor fluctuations despite optimised medicine, after extensive assessment."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då börjar jag levodopa i morgon och bokar fysioterapi.",
+   "en": "Then I will start levodopa tomorrow and book physiotherapy."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har haft skakningar i höger hand i ett år. Är skakningen värst i vila eller när du använder handen?",
+   "answer_start": 16.15,
+   "answer_lang": "en",
+   "answer_text": "You have had tremor in your right hand for a year. Is the tremor worst at rest or when you use your hand?",
+   "end": 23.25
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 24.75,
+   "orig_lang": "en",
+   "orig_text": "At rest, as if I am rolling pills between my fingers. When I drink coffee it gets better, but buttons take a long time.",
+   "answer_start": 41.25,
+   "answer_lang": "sv",
+   "answer_text": "I vila, som om jag rullar piller mellan fingrarna. När jag dricker kaffe blir det bättre, men knappar tar lång tid.",
+   "end": 50.84
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 52.34,
+   "orig_lang": "sv",
+   "orig_text": "Undersökningen visar vilotremor, rigiditet i höger arm och långsamma rörelser, bradykinesi. Gången är småstegig med nedsatt armsving.",
+   "answer_start": 74.44,
+   "answer_lang": "en",
+   "answer_text": "The examination shows resting tremor, rigidity in the right arm and slow movements, bradykinesia. Your gait is small-stepped with reduced arm swing.",
+   "end": 85.12
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 86.62,
+   "orig_lang": "en",
+   "orig_text": "Is it Parkinson's? My father had it and became demented at the end.",
+   "answer_start": 97.37,
+   "answer_lang": "sv",
+   "answer_text": "Är det Parkinson? Min far hade det och blev dement på slutet.",
+   "end": 103.93
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 105.43,
+   "orig_lang": "sv",
+   "orig_text": "Mönstret talar starkt för Parkinsons sjukdom. DatScan kan bekräfta dopaminbrist, men diagnosen är främst klinisk.",
+   "answer_start": 124.76,
+   "answer_lang": "en",
+   "answer_text": "The pattern strongly suggests Parkinson's disease. A DaTscan can confirm dopamine deficiency, but the diagnosis is mainly clinical.",
+   "end": 134.99
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 136.49,
+   "orig_lang": "en",
+   "orig_text": "I have also lost my sense of smell, am constipated and shout in my sleep. Is that connected?",
+   "answer_start": 150.28,
+   "answer_lang": "sv",
+   "answer_text": "Jag har också tappat luktsinnet, är förstoppad och skriker i sömnen. Hör det ihop?",
+   "end": 157.77
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 159.27,
+   "orig_lang": "sv",
+   "orig_text": "Ja, luktnedsättning, förstoppning och REM-sömnstörning kan föregå motoriska symtom med flera år. Depression och trötthet är också vanliga.",
+   "answer_start": 181.09,
+   "answer_lang": "en",
+   "answer_text": "Yes, reduced smell, constipation and REM sleep disturbance can precede motor symptoms by several years. Depression and tiredness are also common.",
+   "end": 192.01
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 193.51,
+   "orig_lang": "en",
+   "orig_text": "Which medicine helps best? I am sixty-eight years old and still work part time.",
+   "answer_start": 206.18,
+   "answer_lang": "sv",
+   "answer_text": "Vilken medicin hjälper bäst? Jag är sextioåtta år och arbetar fortfarande deltid.",
+   "end": 214.82
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 216.32,
+   "orig_lang": "sv",
+   "orig_text": "Levodopa med karbidopa 100 milligram tre gånger dagligen är mest effektivt. Vi trappar upp under fyra veckor och bedömer effekten.",
+   "answer_start": 236.89,
+   "answer_lang": "en",
+   "answer_text": "Levodopa with carbidopa, one hundred milligrams three times daily, is most effective. We increase over four weeks and assess the effect.",
+   "end": 246.99
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 248.49,
+   "orig_lang": "en",
+   "orig_text": "I have heard levodopa stops working after a few years. Should I save it?",
+   "answer_start": 260.08,
+   "answer_lang": "sv",
+   "answer_text": "Jag har hört att levodopa slutar verka efter några år. Ska jag spara den?",
+   "end": 267.28
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 268.78,
+   "orig_lang": "sv",
+   "orig_text": "Nej, att skjuta upp ger sämre livskvalitet utan att spara effekt. Senare kan dosen delas upp eller tillägg ges vid wearing-off.",
+   "answer_start": 289.25,
+   "answer_lang": "en",
+   "answer_text": "No, postponing gives poorer quality of life without saving effect. Later the dose can be divided or additions given for wearing-off.",
+   "end": 299.0
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 300.5,
+   "orig_lang": "en",
+   "orig_text": "How should I take the tablets in relation to food?",
+   "answer_start": 307.78,
+   "answer_lang": "sv",
+   "answer_text": "Hur ska jag ta tabletterna i förhållande till mat?",
+   "end": 312.16
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 313.66,
+   "orig_lang": "sv",
+   "orig_text": "Ta dem trettio minuter före eller en timme efter proteinrik mat, eftersom protein försämrar upptaget. Illamående i början kan lindras med liten måltid.",
+   "answer_start": 336.19,
+   "answer_lang": "en",
+   "answer_text": "Take them thirty minutes before or one hour after protein-rich food, because protein impairs absorption. Nausea at first can be eased with a small meal.",
+   "end": 346.89
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 348.39,
+   "orig_lang": "en",
+   "orig_text": "I sometimes fall when I turn in the kitchen. How can I reduce the risk?",
+   "answer_start": 359.84,
+   "answer_lang": "sv",
+   "answer_text": "Jag faller ibland när jag vänder mig i köket. Hur kan jag minska risken?",
+   "end": 366.88
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 368.38,
+   "orig_lang": "sv",
+   "orig_text": "Fysioterapi med gång- och balansträning, ta bort mattor, använd käpp vid behov och res dig långsamt eftersom blodtrycket kan sjunka.",
+   "answer_start": 386.59,
+   "answer_lang": "en",
+   "answer_text": "Physiotherapy with gait and balance training, remove rugs, use a cane if needed and get up slowly because blood pressure can fall.",
+   "end": 395.4
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 396.9,
+   "orig_lang": "en",
+   "orig_text": "Are there operations if the medicine is not enough?",
+   "answer_start": 404.09,
+   "answer_lang": "sv",
+   "answer_text": "Finns det operationer om medicinen inte räcker?",
+   "end": 408.39
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 409.89,
+   "orig_lang": "sv",
+   "orig_text": "Djup hjärnstimulering, DBS, kan övervägas vid svåra motoriska fluktuationer trots optimerad medicin, efter omfattande utredning.",
+   "answer_start": 429.23,
+   "answer_lang": "en",
+   "answer_text": "Deep brain stimulation, DBS, can be considered with severe motor fluctuations despite optimised medicine, after extensive assessment.",
+   "end": 439.29
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 440.79,
+   "orig_lang": "en",
+   "orig_text": "Then I will start levodopa tomorrow and book physiotherapy.",
+   "answer_start": 448.96,
+   "answer_lang": "sv",
+   "answer_text": "Då börjar jag levodopa i morgon och bokar fysioterapi.",
+   "end": 454.02
+  }
+ ],
+ "duration": 456.33
+}

@@ -1,0 +1,316 @@
+{
+ "title": "肿瘤科：癌症随访 (Onkologi – canceruppföljning)",
+ "lang": "en",
+ "priority": 93,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Det är två år sedan operationen för tjocktarmscancer stadium tre. Dagens datortomografi visar inga tecken på återfall.",
+   "en": "It is two years since surgery for stage three colon cancer. Today's CT scan shows no signs of relapse."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilken lättnad. CEA-värdet var tre komma två förra månaden, är det normalt?",
+   "en": "What a relief. The CEA value was three point two last month — is that normal?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, under fem anses normalt hos icke-rökare. Vi följer CEA var sjätte månad de första tre åren, sedan årligen till fem år.",
+   "en": "Yes, below five is considered normal in non-smokers. We follow CEA every six months for the first three years, then yearly until five years."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka symtom ska få mig att söka tidigare än nästa kontroll om sex månader?",
+   "en": "Which symptoms should make me seek care earlier than the next check in six months?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blod i avföringen, ihållande buksmärta, ofrivillig viktnedgång över fem kilo, ny hosta eller gulsot. Ring kontaktsjuksköterskan direkt.",
+   "en": "Blood in the stool, persistent abdominal pain, involuntary weight loss over five kilos, new cough or jaundice. Call the contact nurse straight away."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Koloskopin förra året visade två polyper som togs bort. När ska nästa göras?",
+   "en": "Colonoscopy last year showed two polyps that were removed. When should the next be done?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nästa koloskopi om tre år om inga högriskpolyper, sedan var femte år. Vi skickar kallelse och tarmförberedelse i god tid.",
+   "en": "Next colonoscopy in three years if no high-risk polyps, then every five years. We send the invitation and bowel preparation in good time."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är fortfarande trött och har domningar i fötterna efter oxaliplatin. Blir det bättre?",
+   "en": "I am still tired and have numbness in my feet after oxaliplatin. Will it get better?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Cancerrelaterad trötthet och neuropati förbättras ofta under första två åren men kan kvarstå. Fysisk aktivitet, hundrafemtio minuter per vecka, är den behandling med bäst bevis.",
+   "en": "Cancer-related tiredness and neuropathy often improve during the first two years but can persist. Physical activity, one hundred fifty minutes per week, is the treatment with the best evidence."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan jag sluta med blodförtunnande nu? Jag fick en propp i benet under cytostatikan.",
+   "en": "Can I stop the blood thinner now? I got a clot in my leg during chemotherapy."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Du har behandlats i tolv månader och cancern är borta, så vi kan avsluta apixaban efter samråd med koagulationsmottagningen. Fortsätt röra på dig vid långa resor.",
+   "en": "You have been treated for twelve months and the cancer is gone, so we can stop apixaban after consultation with the coagulation clinic. Keep moving on long journeys."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vill återgå till heltid på jobbet men orkar bara sjuttiofem procent. Vad rekommenderar du?",
+   "en": "I want to return to full time at work but can only manage seventy-five percent. What do you recommend?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi förlänger sjukskrivningen på tjugofem procent i tre månader med upptrappning, och kopplar in företagshälsovården för anpassade arbetsuppgifter.",
+   "en": "We extend the sick note at twenty-five percent for three months with gradual increase, and involve occupational health for adapted tasks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur stor är risken för återfall nu efter två år utan tecken på sjukdom?",
+   "en": "How big is the risk of relapse now after two years without signs of disease?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Risken är högst de första tre åren och minskar sedan. Efter fem år utan återfall betraktar vi de flesta som botade, även om sena återfall förekommer.",
+   "en": "The risk is highest in the first three years and then decreases. After five years without relapse we consider most people cured, even though late relapses occur."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska mina syskon göra koloskopi tidigare eftersom jag fick cancer vid femtiotvå års ålder?",
+   "en": "Should my siblings have colonoscopy earlier since I got cancer at fifty-two years old?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, förstagradssläktingar rekommenderas koloskopi från fyrtio års ålder eller tio år före din diagnosålder, det som kommer först.",
+   "en": "Yes, first-degree relatives are recommended colonoscopy from forty years of age or ten years before your diagnosis age, whichever comes first."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack, då ses vi om sex månader och jag fortsätter med promenader och styrketräning två gånger i veckan.",
+   "en": "Thank you, then we will meet in six months and I will continue walks and strength training twice a week."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Det är två år sedan operationen för tjocktarmscancer stadium tre. Dagens datortomografi visar inga tecken på återfall.",
+   "answer_start": 18.72,
+   "answer_lang": "en",
+   "answer_text": "It is two years since surgery for stage three colon cancer. Today's CT scan shows no signs of relapse.",
+   "end": 27.1
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 28.6,
+   "orig_lang": "en",
+   "orig_text": "What a relief. The CEA value was three point two last month — is that normal?",
+   "answer_start": 41.31,
+   "answer_lang": "sv",
+   "answer_text": "Vilken lättnad. CEA-värdet var tre komma två förra månaden, är det normalt?",
+   "end": 49.24
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 50.74,
+   "orig_lang": "sv",
+   "orig_text": "Ja, under fem anses normalt hos icke-rökare. Vi följer CEA var sjätte månad de första tre åren, sedan årligen till fem år.",
+   "answer_start": 71.94,
+   "answer_lang": "en",
+   "answer_text": "Yes, below five is considered normal in non-smokers. We follow CEA every six months for the first three years, then yearly until five years.",
+   "end": 82.98
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 84.48,
+   "orig_lang": "en",
+   "orig_text": "Which symptoms should make me seek care earlier than the next check in six months?",
+   "answer_start": 93.96,
+   "answer_lang": "sv",
+   "answer_text": "Vilka symtom ska få mig att söka tidigare än nästa kontroll om sex månader?",
+   "end": 100.19
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 101.69,
+   "orig_lang": "sv",
+   "orig_text": "Blod i avföringen, ihållande buksmärta, ofrivillig viktnedgång över fem kilo, ny hosta eller gulsot. Ring kontaktsjuksköterskan direkt.",
+   "answer_start": 125.06,
+   "answer_lang": "en",
+   "answer_text": "Blood in the stool, persistent abdominal pain, involuntary weight loss over five kilos, new cough or jaundice. Call the contact nurse straight away.",
+   "end": 136.14
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 137.64,
+   "orig_lang": "en",
+   "orig_text": "Colonoscopy last year showed two polyps that were removed. When should the next be done?",
+   "answer_start": 150.35,
+   "answer_lang": "sv",
+   "answer_text": "Koloskopin förra året visade två polyper som togs bort. När ska nästa göras?",
+   "end": 158.11
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 159.61,
+   "orig_lang": "sv",
+   "orig_text": "Nästa koloskopi om tre år om inga högriskpolyper, sedan var femte år. Vi skickar kallelse och tarmförberedelse i god tid.",
+   "answer_start": 179.64,
+   "answer_lang": "en",
+   "answer_text": "Next colonoscopy in three years if no high-risk polyps, then every five years. We send the invitation and bowel preparation in good time.",
+   "end": 190.06
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 191.56,
+   "orig_lang": "en",
+   "orig_text": "I am still tired and have numbness in my feet after oxaliplatin. Will it get better?",
+   "answer_start": 203.94,
+   "answer_lang": "sv",
+   "answer_text": "Jag är fortfarande trött och har domningar i fötterna efter oxaliplatin. Blir det bättre?",
+   "end": 211.78
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 213.28,
+   "orig_lang": "sv",
+   "orig_text": "Cancerrelaterad trötthet och neuropati förbättras ofta under första två åren men kan kvarstå. Fysisk aktivitet, hundrafemtio minuter per vecka, är den behandling med bäst bevis.",
+   "answer_start": 239.5,
+   "answer_lang": "en",
+   "answer_text": "Cancer-related tiredness and neuropathy often improve during the first two years but can persist. Physical activity, one hundred fifty minutes per week, is the treatment with the best evidence.",
+   "end": 252.72
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 254.22,
+   "orig_lang": "en",
+   "orig_text": "Can I stop the blood thinner now? I got a clot in my leg during chemotherapy.",
+   "answer_start": 266.09,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag sluta med blodförtunnande nu? Jag fick en propp i benet under cytostatikan.",
+   "end": 273.92
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 275.42,
+   "orig_lang": "sv",
+   "orig_text": "Du har behandlats i tolv månader och cancern är borta, så vi kan avsluta apixaban efter samråd med koagulationsmottagningen. Fortsätt röra på dig vid långa resor.",
+   "answer_start": 298.55,
+   "answer_lang": "en",
+   "answer_text": "You have been treated for twelve months and the cancer is gone, so we can stop apixaban after consultation with the coagulation clinic. Keep moving on long journeys.",
+   "end": 309.85
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 311.35,
+   "orig_lang": "en",
+   "orig_text": "I want to return to full time at work but can only manage seventy-five percent. What do you recommend?",
+   "answer_start": 324.9,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill återgå till heltid på jobbet men orkar bara sjuttiofem procent. Vad rekommenderar du?",
+   "end": 333.22
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 334.72,
+   "orig_lang": "sv",
+   "orig_text": "Vi förlänger sjukskrivningen på tjugofem procent i tre månader med upptrappning, och kopplar in företagshälsovården för anpassade arbetsuppgifter.",
+   "answer_start": 352.37,
+   "answer_lang": "en",
+   "answer_text": "We extend the sick note at twenty-five percent for three months with gradual increase, and involve occupational health for adapted tasks.",
+   "end": 361.23
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 362.73,
+   "orig_lang": "en",
+   "orig_text": "How big is the risk of relapse now after two years without signs of disease?",
+   "answer_start": 373.48,
+   "answer_lang": "sv",
+   "answer_text": "Hur stor är risken för återfall nu efter två år utan tecken på sjukdom?",
+   "end": 379.63
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 381.13,
+   "orig_lang": "sv",
+   "orig_text": "Risken är högst de första tre åren och minskar sedan. Efter fem år utan återfall betraktar vi de flesta som botade, även om sena återfall förekommer.",
+   "answer_start": 403.37,
+   "answer_lang": "en",
+   "answer_text": "The risk is highest in the first three years and then decreases. After five years without relapse we consider most people cured, even though late relapses occur.",
+   "end": 414.46
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 415.96,
+   "orig_lang": "en",
+   "orig_text": "Should my siblings have colonoscopy earlier since I got cancer at fifty-two years old?",
+   "answer_start": 427.22,
+   "answer_lang": "sv",
+   "answer_text": "Ska mina syskon göra koloskopi tidigare eftersom jag fick cancer vid femtiotvå års ålder?",
+   "end": 433.75
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 435.25,
+   "orig_lang": "sv",
+   "orig_text": "Ja, förstagradssläktingar rekommenderas koloskopi från fyrtio års ålder eller tio år före din diagnosålder, det som kommer först.",
+   "answer_start": 453.24,
+   "answer_lang": "en",
+   "answer_text": "Yes, first-degree relatives are recommended colonoscopy from forty years of age or ten years before your diagnosis age, whichever comes first.",
+   "end": 463.05
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 464.55,
+   "orig_lang": "en",
+   "orig_text": "Thank you, then we will meet in six months and I will continue walks and strength training twice a week.",
+   "answer_start": 476.84,
+   "answer_lang": "sv",
+   "answer_text": "Tack, då ses vi om sex månader och jag fortsätter med promenader och styrketräning två gånger i veckan.",
+   "end": 484.09
+  }
+ ],
+ "duration": 486.41
+}

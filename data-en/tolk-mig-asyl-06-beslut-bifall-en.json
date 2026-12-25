@@ -1,0 +1,299 @@
+{
+ "title": "批准决定 (Beslut om bifall)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Jag har goda nyheter. Migrationsverket har beviljat dig uppehållstillstånd som flykting i tre år.",
+   "en": "I have good news. The Migration Agency has granted you a three-year residence permit as a refugee."
+  },
+  {
+   "speaker": "client",
+   "sv": "Är det sant? Tack så mycket! Betyder det att jag får stanna i Sverige nu?",
+   "en": "Really? Thank you so much! Does that mean I can stay in Sweden now?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja. Du får ett uppehållstillståndskort, UT-kort, som du ska hämta här om cirka två veckor.",
+   "en": "Yes. You'll receive a residence permit card, a UT card, to collect here in about two weeks."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad ska jag göra först? Jag bor fortfarande på anläggningen.",
+   "en": "What should I do first? I still live in the accommodation centre."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du ska folkbokföra dig hos Skatteverket för att få personnummer. Sedan anvisas du till en kommun för bosättning.",
+   "en": "You register in the population register at the Tax Agency to get a personal identity number. Then you'll be allocated to a municipality for settlement."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag arbeta och studera med det här tillståndet?",
+   "en": "Can I work and study with this permit?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, du får arbeta utan särskilt arbetstillstånd. Du ska också skrivas in hos Arbetsförmedlingen för etableringsprogrammet.",
+   "en": "Yes, you can work without a special work permit. You should also register with the employment service for the establishment programme."
+  },
+  {
+   "speaker": "client",
+   "sv": "Min fru och dotter är kvar i hemlandet. Hur ansöker de om att komma hit?",
+   "en": "My wife and daughter are still in our home country. How do they apply to come here?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "De ansöker om uppehållstillstånd på grund av anknytning till dig. Som flykting kan du vara undantagen från försörjningskravet om ansökan görs inom tre månader.",
+   "en": "They apply for residence based on family ties to you. As a refugee, you can be exempt from the maintenance requirement if they apply within three months."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tre månader är kort tid. Var ansöker de, på ambassaden?",
+   "en": "Three months is short. Where do they apply, at the embassy?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ansökan görs elektroniskt och de besöker sedan en svensk ambassad för intervju och biometri. Börja förbereda handlingar direkt.",
+   "en": "The application is submitted online, then they go to the Swedish embassy for an interview and biometrics. Start preparing documents immediately."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad händer efter tre år när tillståndet går ut?",
+   "en": "What happens when the permit expires after three years?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan ansöka om förlängning eller permanent uppehållstillstånd. För permanent krävs bland annat att du kan försörja dig och har levt skötsamt.",
+   "en": "You can apply for extension or permanent residence. Permanent residence requires, among other things, self-sufficiency and good conduct."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag resa till andra länder med mitt pass från hemlandet?",
+   "en": "Can I travel to other countries on my home country passport?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Som flykting kan du ansöka om resedokument. Du får inte resa till hemlandet, då kan skyddsstatusen omprövas.",
+   "en": "As a refugee you can apply for a travel document. You must not return to your home country, or your protection status may be reviewed."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag förstår. Jag ska anmäla mig hos Skatteverket i morgon och ringa min fru i kväll.",
+   "en": "I understand. Tomorrow I'll register at the Tax Agency, and tonight I'll call my wife."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Grattis igen. Läs beslutet noga med tolk om något är oklart, och spara alla papper.",
+   "en": "Congratulations again. If anything is unclear, read the decision carefully with an interpreter's help and keep all documents."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag har goda nyheter. Migrationsverket har beviljat dig uppehållstillstånd som flykting i tre år.",
+   "answer_start": 15.58,
+   "answer_lang": "en",
+   "answer_text": "I have good news. The Migration Agency has granted you a three-year residence permit as a refugee.",
+   "end": 23.05
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 24.55,
+   "orig_lang": "en",
+   "orig_text": "Really? Thank you so much! Does that mean I can stay in Sweden now?",
+   "answer_start": 37.4,
+   "answer_lang": "sv",
+   "answer_text": "Är det sant? Tack så mycket! Betyder det att jag får stanna i Sverige nu?",
+   "end": 45.18
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 46.68,
+   "orig_lang": "sv",
+   "orig_text": "Ja. Du får ett uppehållstillståndskort, UT-kort, som du ska hämta här om cirka två veckor.",
+   "answer_start": 62.14,
+   "answer_lang": "en",
+   "answer_text": "Yes. You'll receive a residence permit card, a UT card, to collect here in about two weeks.",
+   "end": 69.82
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 71.32,
+   "orig_lang": "en",
+   "orig_text": "What should I do first? I still live in the accommodation centre.",
+   "answer_start": 81.74,
+   "answer_lang": "sv",
+   "answer_text": "Vad ska jag göra först? Jag bor fortfarande på anläggningen.",
+   "end": 87.7
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 89.2,
+   "orig_lang": "sv",
+   "orig_text": "Du ska folkbokföra dig hos Skatteverket för att få personnummer. Sedan anvisas du till en kommun för bosättning.",
+   "answer_start": 106.57,
+   "answer_lang": "en",
+   "answer_text": "You register in the population register at the Tax Agency to get a personal identity number. Then you'll be allocated to a municipality for settlement.",
+   "end": 117.06
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 118.56,
+   "orig_lang": "en",
+   "orig_text": "Can I work and study with this permit?",
+   "answer_start": 124.7,
+   "answer_lang": "sv",
+   "answer_text": "Får jag arbeta och studera med det här tillståndet?",
+   "end": 129.15
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 130.65,
+   "orig_lang": "sv",
+   "orig_text": "Ja, du får arbeta utan särskilt arbetstillstånd. Du ska också skrivas in hos Arbetsförmedlingen för etableringsprogrammet.",
+   "answer_start": 150.12,
+   "answer_lang": "en",
+   "answer_text": "Yes, you can work without a special work permit. You should also register with the employment service for the establishment programme.",
+   "end": 159.26
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 160.76,
+   "orig_lang": "en",
+   "orig_text": "My wife and daughter are still in our home country. How do they apply to come here?",
+   "answer_start": 173.05,
+   "answer_lang": "sv",
+   "answer_text": "Min fru och dotter är kvar i hemlandet. Hur ansöker de om att komma hit?",
+   "end": 180.71
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 182.21,
+   "orig_lang": "sv",
+   "orig_text": "De ansöker om uppehållstillstånd på grund av anknytning till dig. Som flykting kan du vara undantagen från försörjningskravet om ansökan görs inom tre månader.",
+   "answer_start": 204.59,
+   "answer_lang": "en",
+   "answer_text": "They apply for residence based on family ties to you. As a refugee, you can be exempt from the maintenance requirement if they apply within three months.",
+   "end": 214.96
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 216.46,
+   "orig_lang": "en",
+   "orig_text": "Three months is short. Where do they apply, at the embassy?",
+   "answer_start": 226.5,
+   "answer_lang": "sv",
+   "answer_text": "Tre månader är kort tid. Var ansöker de, på ambassaden?",
+   "end": 233.35
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 234.85,
+   "orig_lang": "sv",
+   "orig_text": "Ansökan görs elektroniskt och de besöker sedan en svensk ambassad för intervju och biometri. Börja förbereda handlingar direkt.",
+   "answer_start": 254.81,
+   "answer_lang": "en",
+   "answer_text": "The application is submitted online, then they go to the Swedish embassy for an interview and biometrics. Start preparing documents immediately.",
+   "end": 265.13
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 266.63,
+   "orig_lang": "en",
+   "orig_text": "What happens when the permit expires after three years?",
+   "answer_start": 275.04,
+   "answer_lang": "sv",
+   "answer_text": "Vad händer efter tre år när tillståndet går ut?",
+   "end": 279.58
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 281.08,
+   "orig_lang": "sv",
+   "orig_text": "Du kan ansöka om förlängning eller permanent uppehållstillstånd. För permanent krävs bland annat att du kan försörja dig och har levt skötsamt.",
+   "answer_start": 301.26,
+   "answer_lang": "en",
+   "answer_text": "You can apply for extension or permanent residence. Permanent residence requires, among other things, self-sufficiency and good conduct.",
+   "end": 311.25
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 312.75,
+   "orig_lang": "en",
+   "orig_text": "Can I travel to other countries on my home country passport?",
+   "answer_start": 320.83,
+   "answer_lang": "sv",
+   "answer_text": "Får jag resa till andra länder med mitt pass från hemlandet?",
+   "end": 325.56
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 327.06,
+   "orig_lang": "sv",
+   "orig_text": "Som flykting kan du ansöka om resedokument. Du får inte resa till hemlandet, då kan skyddsstatusen omprövas.",
+   "answer_start": 345.19,
+   "answer_lang": "en",
+   "answer_text": "As a refugee you can apply for a travel document. You must not return to your home country, or your protection status may be reviewed.",
+   "end": 354.43
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 355.93,
+   "orig_lang": "en",
+   "orig_text": "I understand. Tomorrow I'll register at the Tax Agency, and tonight I'll call my wife.",
+   "answer_start": 369.44,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår. Jag ska anmäla mig hos Skatteverket i morgon och ringa min fru i kväll.",
+   "end": 376.67
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 378.17,
+   "orig_lang": "sv",
+   "orig_text": "Grattis igen. Läs beslutet noga med tolk om något är oklart, och spara alla papper.",
+   "answer_start": 393.2,
+   "answer_lang": "en",
+   "answer_text": "Congratulations again. If anything is unclear, read the decision carefully with an interpreter's help and keep all documents.",
+   "end": 402.3
+  }
+ ],
+ "duration": 404.56
+}

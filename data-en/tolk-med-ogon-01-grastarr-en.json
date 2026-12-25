@@ -1,0 +1,316 @@
+{
+ "title": "眼科：白内障手术 (Ögon – gråstarrsoperation)",
+ "lang": "en",
+ "priority": 73,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du har gråstarr, katarakt, på höger öga. Synskärpan är 0,3 med bästa glasögon och du bländas vid bilkörning på natten.",
+   "en": "You have a cataract in your right eye. Visual acuity is zero point three with the best glasses and you are dazzled when driving at night."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är 74 år. Färgerna ser gulaktiga ut och jag behöver starkare ljus för att läsa.",
+   "en": "I am seventy-four years old. Colours look yellowish and I need stronger light to read."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Linsen är grumlig. Operation är enda effektiva behandlingen; ögondroppar kan inte lösa upp katarakten.",
+   "en": "The lens is cloudy. Surgery is the only effective treatment; eye drops cannot dissolve the cataract."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur går operationen till?",
+   "en": "How is the operation done?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Med bedövningsdroppar görs ett snitt på 2,2 millimeter. Ultraljud, fakoemulsifikation, sönderdelar linsen och en konstgjord lins, IOL, sätts in. Det tar 15 till 20 minuter.",
+   "en": "With anaesthetic drops an incision of two point two millimetres is made. Ultrasound, phacoemulsification, breaks up the lens and an artificial lens, an IOL, is inserted. It takes fifteen to twenty minutes."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilken lins får jag? Kan jag slippa glasögon helt?",
+   "en": "Which lens do I get? Can I avoid glasses completely?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Standard är monofokal lins för avstånd; läsglasögon behövs oftast. Biometri mäter ögat för att beräkna linsstyrkan. Multifokal lins kan ge halo och passar inte alla.",
+   "en": "The standard is a monofocal lens for distance; reading glasses are usually needed. Biometry measures the eye to calculate lens power. A multifocal lens can cause halos and does not suit everyone."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka risker finns?",
+   "en": "What risks are there?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Infektion i ögat, endoftalmit, hos cirka en av tusen, kapselruptur, näthinneavlossning och kvarvarande brytningsfel. Allvarlig synförlust är ovanlig.",
+   "en": "Infection in the eye, endophthalmitis, in about one in a thousand, capsule rupture, retinal detachment and residual refractive error. Serious vision loss is uncommon."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad ska jag göra före operationen?",
+   "en": "What should I do before the operation?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ta vanliga mediciner om inget annat sagts. Vi kontrollerar om du använder tamsulosin, eftersom det kan göra pupillen instabil. Ät lätt frukost om du inte ska sövas.",
+   "en": "Take your usual medicines unless told otherwise. We check whether you use tamsulosin, because it can make the pupil unstable. Eat a light breakfast if you are not having general anaesthesia."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur sköter jag ögat efteråt?",
+   "en": "How do I care for the eye afterwards?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Antibiotika- och kortisondroppar enligt schema i tre veckor. Gnugga inte ögat, undvik smink och bastu en vecka. Använd ögonskydd på natten första veckan.",
+   "en": "Antibiotic and steroid drops according to schedule for three weeks. Do not rub the eye; avoid make-up and sauna for a week. Use an eye shield at night for the first week."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När kan jag köra bil och få nya glasögon?",
+   "en": "When can I drive and get new glasses?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Kör när synen uppfyller kravet, binokulärt minst 0,5, ofta efter några dagar. Nya glasögon efter fyra till sex veckor när ögat stabiliserats.",
+   "en": "Drive when your vision meets the requirement, binocularly at least zero point five, often after a few days. New glasses after four to six weeks when the eye has stabilised."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det vänstra ögat har också lite gråstarr. Opereras båda samtidigt?",
+   "en": "My left eye also has a little cataract. Are both operated on at the same time?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vanligen ett öga i taget med några veckors mellanrum. Vi bedömer vänster öga när höger läkt och synen kontrollerats.",
+   "en": "Usually one eye at a time a few weeks apart. We assess the left eye when the right has healed and vision has been checked."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Bra. Jag ser fram emot att läsa tidningen igen.",
+   "en": "Good. I look forward to reading the newspaper again."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har gråstarr, katarakt, på höger öga. Synskärpan är 0,3 med bästa glasögon och du bländas vid bilkörning på natten.",
+   "answer_start": 21.06,
+   "answer_lang": "en",
+   "answer_text": "You have a cataract in your right eye. Visual acuity is zero point three with the best glasses and you are dazzled when driving at night.",
+   "end": 30.25
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 31.75,
+   "orig_lang": "en",
+   "orig_text": "I am seventy-four years old. Colours look yellowish and I need stronger light to read.",
+   "answer_start": 44.42,
+   "answer_lang": "sv",
+   "answer_text": "Jag är 74 år. Färgerna ser gulaktiga ut och jag behöver starkare ljus för att läsa.",
+   "end": 52.96
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 54.46,
+   "orig_lang": "sv",
+   "orig_text": "Linsen är grumlig. Operation är enda effektiva behandlingen; ögondroppar kan inte lösa upp katarakten.",
+   "answer_start": 71.66,
+   "answer_lang": "en",
+   "answer_text": "The lens is cloudy. Surgery is the only effective treatment; eye drops cannot dissolve the cataract.",
+   "end": 79.39
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 80.89,
+   "orig_lang": "en",
+   "orig_text": "How is the operation done?",
+   "answer_start": 86.79,
+   "answer_lang": "sv",
+   "answer_text": "Hur går operationen till?",
+   "end": 89.96
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 91.46,
+   "orig_lang": "sv",
+   "orig_text": "Med bedövningsdroppar görs ett snitt på 2,2 millimeter. Ultraljud, fakoemulsifikation, sönderdelar linsen och en konstgjord lins, IOL, sätts in. Det tar 15 till 20 minuter.",
+   "answer_start": 123.21,
+   "answer_lang": "en",
+   "answer_text": "With anaesthetic drops an incision of two point two millimetres is made. Ultrasound, phacoemulsification, breaks up the lens and an artificial lens, an IOL, is inserted. It takes fifteen to twenty minutes.",
+   "end": 138.9
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 140.4,
+   "orig_lang": "en",
+   "orig_text": "Which lens do I get? Can I avoid glasses completely?",
+   "answer_start": 150.12,
+   "answer_lang": "sv",
+   "answer_text": "Vilken lins får jag? Kan jag slippa glasögon helt?",
+   "end": 156.22
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 157.72,
+   "orig_lang": "sv",
+   "orig_text": "Standard är monofokal lins för avstånd; läsglasögon behövs oftast. Biometri mäter ögat för att beräkna linsstyrkan. Multifokal lins kan ge halo och passar inte alla.",
+   "answer_start": 186.28,
+   "answer_lang": "en",
+   "answer_text": "The standard is a monofocal lens for distance; reading glasses are usually needed. Biometry measures the eye to calculate lens power. A multifocal lens can cause halos and does not suit everyone.",
+   "end": 200.58
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 202.08,
+   "orig_lang": "en",
+   "orig_text": "What risks are there?",
+   "answer_start": 207.45,
+   "answer_lang": "sv",
+   "answer_text": "Vilka risker finns?",
+   "end": 210.24
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 211.74,
+   "orig_lang": "sv",
+   "orig_text": "Infektion i ögat, endoftalmit, hos cirka en av tusen, kapselruptur, näthinneavlossning och kvarvarande brytningsfel. Allvarlig synförlust är ovanlig.",
+   "answer_start": 236.51,
+   "answer_lang": "en",
+   "answer_text": "Infection in the eye, endophthalmitis, in about one in a thousand, capsule rupture, retinal detachment and residual refractive error. Serious vision loss is uncommon.",
+   "end": 249.08
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 250.58,
+   "orig_lang": "en",
+   "orig_text": "What should I do before the operation?",
+   "answer_start": 256.82,
+   "answer_lang": "sv",
+   "answer_text": "Vad ska jag göra före operationen?",
+   "end": 260.01
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 261.51,
+   "orig_lang": "sv",
+   "orig_text": "Ta vanliga mediciner om inget annat sagts. Vi kontrollerar om du använder tamsulosin, eftersom det kan göra pupillen instabil. Ät lätt frukost om du inte ska sövas.",
+   "answer_start": 287.79,
+   "answer_lang": "en",
+   "answer_text": "Take your usual medicines unless told otherwise. We check whether you use tamsulosin, because it can make the pupil unstable. Eat a light breakfast if you are not having general anaesthesia.",
+   "end": 301.23
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 302.73,
+   "orig_lang": "en",
+   "orig_text": "How do I care for the eye afterwards?",
+   "answer_start": 309.16,
+   "answer_lang": "sv",
+   "answer_text": "Hur sköter jag ögat efteråt?",
+   "end": 312.74
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 314.24,
+   "orig_lang": "sv",
+   "orig_text": "Antibiotika- och kortisondroppar enligt schema i tre veckor. Gnugga inte ögat, undvik smink och bastu en vecka. Använd ögonskydd på natten första veckan.",
+   "answer_start": 339.52,
+   "answer_lang": "en",
+   "answer_text": "Antibiotic and steroid drops according to schedule for three weeks. Do not rub the eye; avoid make-up and sauna for a week. Use an eye shield at night for the first week.",
+   "end": 352.15
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 353.65,
+   "orig_lang": "en",
+   "orig_text": "When can I drive and get new glasses?",
+   "answer_start": 360.28,
+   "answer_lang": "sv",
+   "answer_text": "När kan jag köra bil och få nya glasögon?",
+   "end": 364.41
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 365.91,
+   "orig_lang": "sv",
+   "orig_text": "Kör när synen uppfyller kravet, binokulärt minst 0,5, ofta efter några dagar. Nya glasögon efter fyra till sex veckor när ögat stabiliserats.",
+   "answer_start": 389.7,
+   "answer_lang": "en",
+   "answer_text": "Drive when your vision meets the requirement, binocularly at least zero point five, often after a few days. New glasses after four to six weeks when the eye has stabilised.",
+   "end": 401.84
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 403.34,
+   "orig_lang": "en",
+   "orig_text": "My left eye also has a little cataract. Are both operated on at the same time?",
+   "answer_start": 415.72,
+   "answer_lang": "sv",
+   "answer_text": "Det vänstra ögat har också lite gråstarr. Opereras båda samtidigt?",
+   "end": 422.96
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 424.46,
+   "orig_lang": "sv",
+   "orig_text": "Vanligen ett öga i taget med några veckors mellanrum. Vi bedömer vänster öga när höger läkt och synen kontrollerats.",
+   "answer_start": 443.33,
+   "answer_lang": "en",
+   "answer_text": "Usually one eye at a time a few weeks apart. We assess the left eye when the right has healed and vision has been checked.",
+   "end": 451.37
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 452.87,
+   "orig_lang": "en",
+   "orig_text": "Good. I look forward to reading the newspaper again.",
+   "answer_start": 461.93,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Jag ser fram emot att läsa tidningen igen.",
+   "end": 467.24
+  }
+ ],
+ "duration": 469.57
+}

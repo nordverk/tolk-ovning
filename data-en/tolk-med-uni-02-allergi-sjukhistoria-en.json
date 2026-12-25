@@ -1,0 +1,214 @@
+{
+ "title": "医疗通用02 过敏与既往病史 (Allergi och sjukhistoria)",
+ "lang": "en",
+ "priority": -49,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Är du allergisk mot någon medicin, till exempel penicillin eller smärtstillande tabletter?",
+   "en": "Are you allergic to any medicine, for example penicillin or painkilling tablets?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, jag får utslag och klåda av penicillin. Det hände när jag var barn i Kina.",
+   "en": "Yes, I get a rash and itching from penicillin. That happened when I was a child in China."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det noterar jag tydligt i journalen. Reagerar du på kontrastmedel, latex eller någon mat?",
+   "en": "I'll note that clearly in your record. Do you react to contrast dye, latex or any food?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tål inte skaldjur, läpparna svullnar. Latex och kontrast har jag aldrig provat.",
+   "en": "I can't eat shellfish, my lips swell up. Latex and contrast dye I've never tried."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du några kroniska sjukdomar, som diabetes, astma, högt blodtryck eller hjärtsjukdom?",
+   "en": "Do you have any chronic illnesses, such as diabetes, asthma, high blood pressure or heart disease?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har högt blodtryck sedan fem år och lite förhöjt blodsocker, men ingen diabetes ännu.",
+   "en": "I've had high blood pressure for five years and slightly raised blood sugar, but no diabetes yet."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du opererats någon gång eller legat på sjukhus för något allvarligt?",
+   "en": "Have you ever had surgery or been in hospital for anything serious?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag opererade blindtarmen för tio år sedan. Annars har jag aldrig legat på sjukhus.",
+   "en": "I had my appendix removed ten years ago. Otherwise I've never been in hospital."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Finns det sjukdomar i familjen, till exempel hjärtinfarkt, stroke eller cancer hos föräldrarna?",
+   "en": "Are there illnesses in the family, for example heart attack, stroke or cancer in your parents?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min far dog i hjärtinfarkt vid sextio års ålder. Min mor har diabetes typ två.",
+   "en": "My father died of a heart attack at the age of sixty. My mother has type two diabetes."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Röker du eller dricker alkohol regelbundet? Det påverkar både diagnos och behandling.",
+   "en": "Do you smoke or drink alcohol regularly? It affects both diagnosis and treatment."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag slutade röka för tre år sedan. Alkohol dricker jag sällan, kanske ett glas vid högtider.",
+   "en": "I stopped smoking three years ago. I rarely drink alcohol, maybe a glass at celebrations."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Är du allergisk mot någon medicin, till exempel penicillin eller smärtstillande tabletter?",
+   "answer_start": 12.59,
+   "answer_lang": "en",
+   "answer_text": "Are you allergic to any medicine, for example penicillin or painkilling tablets?",
+   "end": 18.23
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 19.73,
+   "orig_lang": "en",
+   "orig_text": "Yes, I get a rash and itching from penicillin. That happened when I was a child in China.",
+   "answer_start": 32.58,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag får utslag och klåda av penicillin. Det hände när jag var barn i Kina.",
+   "end": 40.48
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 41.98,
+   "orig_lang": "sv",
+   "orig_text": "Det noterar jag tydligt i journalen. Reagerar du på kontrastmedel, latex eller någon mat?",
+   "answer_start": 58.19,
+   "answer_lang": "en",
+   "answer_text": "I'll note that clearly in your record. Do you react to contrast dye, latex or any food?",
+   "end": 65.51
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 67.01,
+   "orig_lang": "en",
+   "orig_text": "I can't eat shellfish, my lips swell up. Latex and contrast dye I've never tried.",
+   "answer_start": 80.56,
+   "answer_lang": "sv",
+   "answer_text": "Jag tål inte skaldjur, läpparna svullnar. Latex och kontrast har jag aldrig provat.",
+   "end": 88.95
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 90.45,
+   "orig_lang": "sv",
+   "orig_text": "Har du några kroniska sjukdomar, som diabetes, astma, högt blodtryck eller hjärtsjukdom?",
+   "answer_start": 105.06,
+   "answer_lang": "en",
+   "answer_text": "Do you have any chronic illnesses, such as diabetes, asthma, high blood pressure or heart disease?",
+   "end": 112.12
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 113.62,
+   "orig_lang": "en",
+   "orig_text": "I've had high blood pressure for five years and slightly raised blood sugar, but no diabetes yet.",
+   "answer_start": 126.66,
+   "answer_lang": "sv",
+   "answer_text": "Jag har högt blodtryck sedan fem år och lite förhöjt blodsocker, men ingen diabetes ännu.",
+   "end": 133.82
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 135.32,
+   "orig_lang": "sv",
+   "orig_text": "Har du opererats någon gång eller legat på sjukhus för något allvarligt?",
+   "answer_start": 146.04,
+   "answer_lang": "en",
+   "answer_text": "Have you ever had surgery or been in hospital for anything serious?",
+   "end": 150.63
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 152.13,
+   "orig_lang": "en",
+   "orig_text": "I had my appendix removed ten years ago. Otherwise I've never been in hospital.",
+   "answer_start": 164.28,
+   "answer_lang": "sv",
+   "answer_text": "Jag opererade blindtarmen för tio år sedan. Annars har jag aldrig legat på sjukhus.",
+   "end": 172.15
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 173.65,
+   "orig_lang": "sv",
+   "orig_text": "Finns det sjukdomar i familjen, till exempel hjärtinfarkt, stroke eller cancer hos föräldrarna?",
+   "answer_start": 186.82,
+   "answer_lang": "en",
+   "answer_text": "Are there illnesses in the family, for example heart attack, stroke or cancer in your parents?",
+   "end": 193.33
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 194.83,
+   "orig_lang": "en",
+   "orig_text": "My father died of a heart attack at the age of sixty. My mother has type two diabetes.",
+   "answer_start": 208.43,
+   "answer_lang": "sv",
+   "answer_text": "Min far dog i hjärtinfarkt vid sextio års ålder. Min mor har diabetes typ två.",
+   "end": 216.33
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 217.83,
+   "orig_lang": "sv",
+   "orig_text": "Röker du eller dricker alkohol regelbundet? Det påverkar både diagnos och behandling.",
+   "answer_start": 233.24,
+   "answer_lang": "en",
+   "answer_text": "Do you smoke or drink alcohol regularly? It affects both diagnosis and treatment.",
+   "end": 239.94
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 241.44,
+   "orig_lang": "en",
+   "orig_text": "I stopped smoking three years ago. I rarely drink alcohol, maybe a glass at celebrations.",
+   "answer_start": 255.42,
+   "answer_lang": "sv",
+   "answer_text": "Jag slutade röka för tre år sedan. Alkohol dricker jag sällan, kanske ett glas vid högtider.",
+   "end": 264.08
+  }
+ ],
+ "duration": 266.12
+}

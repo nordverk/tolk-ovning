@@ -1,0 +1,214 @@
+{
+ "title": "医疗通用03 用药清单核对 (Läkemedelslista)",
+ "lang": "en",
+ "priority": -48,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Nu går vi igenom dina mediciner en i taget. Vilken blodtrycksmedicin tar du och i vilken dos?",
+   "en": "Now we'll go through your medicines one at a time. Which blood pressure medicine do you take, and in what dose?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tar amlodipin fem milligram på morgonen och enalapril tio milligram på kvällen.",
+   "en": "I take amlodipine five milligrams in the morning and enalapril ten milligrams in the evening."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Tar du medicinerna varje dag, eller händer det att du glömmer eller hoppar över ibland?",
+   "en": "Do you take your medicines every day, or do you sometimes forget or skip them?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "För det mesta varje dag, men när jag jobbar nattpass blir det ibland oregelbundet.",
+   "en": "Mostly every day, but when I work night shifts it sometimes becomes irregular."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Använder du receptfria läkemedel, vitaminer eller naturläkemedel från apoteket eller nätet?",
+   "en": "Do you use over-the-counter medicines, vitamins or herbal remedies from the pharmacy or online?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tar ibuprofen ibland mot ryggvärk och ett kinesiskt örtte på kvällarna.",
+   "en": "I sometimes take ibuprofen for back pain, and a Chinese herbal tea in the evenings."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är viktigt att du berättar om allt, även örtte, eftersom det kan påverka andra mediciner.",
+   "en": "It's important that you tell us about everything, including herbal tea, because it can affect other medicines."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag visste inte det. Ska jag sluta med teet medan jag tar de här medicinerna?",
+   "en": "I didn't know that. Should I stop the tea while I'm taking these medicines?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi kontrollerar det innan du går hem. Har du fått biverkningar, som hosta, yrsel eller svullna fötter?",
+   "en": "We'll check that before you go home. Have you had side effects, such as coughing, dizziness or swollen feet?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag hostar lite på nätterna sedan jag började med kvällstabletten. Kan det hänga ihop?",
+   "en": "I cough a little at night since I started the evening tablet. Could that be connected?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det kan det göra. Vi skriver ut en uppdaterad läkemedelslista som du alltid ska ha med dig.",
+   "en": "It could be. We'll print an updated medication list that you should always carry with you."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Tack. Jag fotograferar listan med telefonen också, så har jag den alltid tillgänglig.",
+   "en": "Thank you. I'll photograph the list with my phone too, so I always have it available."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Nu går vi igenom dina mediciner en i taget. Vilken blodtrycksmedicin tar du och i vilken dos?",
+   "answer_start": 16.43,
+   "answer_lang": "en",
+   "answer_text": "Now we'll go through your medicines one at a time. Which blood pressure medicine do you take, and in what dose?",
+   "end": 23.89
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 25.39,
+   "orig_lang": "en",
+   "orig_text": "I take amlodipine five milligrams in the morning and enalapril ten milligrams in the evening.",
+   "answer_start": 36.98,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar amlodipin fem milligram på morgonen och enalapril tio milligram på kvällen.",
+   "end": 43.39
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 44.89,
+   "orig_lang": "sv",
+   "orig_text": "Tar du medicinerna varje dag, eller händer det att du glömmer eller hoppar över ibland?",
+   "answer_start": 56.56,
+   "answer_lang": "en",
+   "answer_text": "Do you take your medicines every day, or do you sometimes forget or skip them?",
+   "end": 61.77
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 63.27,
+   "orig_lang": "en",
+   "orig_text": "Mostly every day, but when I work night shifts it sometimes becomes irregular.",
+   "answer_start": 73.6,
+   "answer_lang": "sv",
+   "answer_text": "För det mesta varje dag, men när jag jobbar nattpass blir det ibland oregelbundet.",
+   "end": 79.7
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 81.2,
+   "orig_lang": "sv",
+   "orig_text": "Använder du receptfria läkemedel, vitaminer eller naturläkemedel från apoteket eller nätet?",
+   "answer_start": 95.44,
+   "answer_lang": "en",
+   "answer_text": "Do you use over-the-counter medicines, vitamins or herbal remedies from the pharmacy or online?",
+   "end": 101.94
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 103.44,
+   "orig_lang": "en",
+   "orig_text": "I sometimes take ibuprofen for back pain, and a Chinese herbal tea in the evenings.",
+   "answer_start": 115.03,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar ibuprofen ibland mot ryggvärk och ett kinesiskt örtte på kvällarna.",
+   "end": 121.3
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 122.8,
+   "orig_lang": "sv",
+   "orig_text": "Det är viktigt att du berättar om allt, även örtte, eftersom det kan påverka andra mediciner.",
+   "answer_start": 135.58,
+   "answer_lang": "en",
+   "answer_text": "It's important that you tell us about everything, including herbal tea, because it can affect other medicines.",
+   "end": 142.66
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 144.16,
+   "orig_lang": "en",
+   "orig_text": "I didn't know that. Should I stop the tea while I'm taking these medicines?",
+   "answer_start": 155.28,
+   "answer_lang": "sv",
+   "answer_text": "Jag visste inte det. Ska jag sluta med teet medan jag tar de här medicinerna?",
+   "end": 162.13
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 163.63,
+   "orig_lang": "sv",
+   "orig_text": "Vi kontrollerar det innan du går hem. Har du fått biverkningar, som hosta, yrsel eller svullna fötter?",
+   "answer_start": 180.81,
+   "answer_lang": "en",
+   "answer_text": "We'll check that before you go home. Have you had side effects, such as coughing, dizziness or swollen feet?",
+   "end": 188.94
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 190.44,
+   "orig_lang": "en",
+   "orig_text": "I cough a little at night since I started the evening tablet. Could that be connected?",
+   "answer_start": 202.26,
+   "answer_lang": "sv",
+   "answer_text": "Jag hostar lite på nätterna sedan jag började med kvällstabletten. Kan det hänga ihop?",
+   "end": 209.06
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 210.56,
+   "orig_lang": "sv",
+   "orig_text": "Det kan det göra. Vi skriver ut en uppdaterad läkemedelslista som du alltid ska ha med dig.",
+   "answer_start": 225.23,
+   "answer_lang": "en",
+   "answer_text": "It could be. We'll print an updated medication list that you should always carry with you.",
+   "end": 231.74
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 233.24,
+   "orig_lang": "en",
+   "orig_text": "Thank you. I'll photograph the list with my phone too, so I always have it available.",
+   "answer_start": 246.14,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Jag fotograferar listan med telefonen också, så har jag den alltid tillgänglig.",
+   "end": 253.63
+  }
+ ],
+ "duration": 255.69
+}

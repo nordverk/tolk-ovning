@@ -1,0 +1,214 @@
+{
+ "title": "医疗通用04 疼痛评估 (Smärtbedömning)",
+ "lang": "en",
+ "priority": -47,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Var sitter smärtan exakt? Peka gärna med ett finger på det ställe där det gör mest ont.",
+   "en": "Where exactly is the pain? Please point with one finger to the place where it hurts most."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Här, mitt i magen ovanför naveln. Ibland strålar det ut mot ryggen.",
+   "en": "Here, in the middle of my stomach above the navel. Sometimes it radiates towards my back."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hur stark är smärtan på en skala från noll till tio, där tio är värsta tänkbara smärta?",
+   "en": "How strong is the pain on a scale from zero to ten, where ten is the worst pain imaginable?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Just nu är det sex, men i natt var det åtta och jag kunde knappt sova.",
+   "en": "Right now it's six, but last night it was eight and I could hardly sleep."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hur känns smärtan: är den skarp, brännande, molande eller kommer den i vågor?",
+   "en": "How does the pain feel: is it sharp, burning, aching, or does it come in waves?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Den är molande hela tiden, men ibland hugger det till skarpt när jag rör mig.",
+   "en": "It aches all the time, but sometimes it stabs sharply when I move."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "När började det, och har smärtan blivit bättre, sämre eller varit likadan sedan dess?",
+   "en": "When did it start, and has the pain got better, worse or stayed the same since then?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det började i måndags efter middagen och har blivit långsamt värre varje dag.",
+   "en": "It started on Monday after dinner and has slowly got worse every day."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blir det bättre eller sämre av mat, vila, rörelse eller när du går på toaletten?",
+   "en": "Does it get better or worse with food, rest, movement or when you go to the toilet?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det blir värre efter mat, särskilt fet mat. Värme på magen hjälper lite grann.",
+   "en": "It gets worse after food, especially fatty food. Warmth on my stomach helps a little."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Har du tagit något mot smärtan hemma, och hjälpte det i så fall?",
+   "en": "Have you taken anything for the pain at home, and did it help?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tog paracetamol i går kväll. Det hjälpte en timme, sedan kom smärtan tillbaka.",
+   "en": "I took paracetamol last night. It helped for an hour, then the pain came back."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Var sitter smärtan exakt? Peka gärna med ett finger på det ställe där det gör mest ont.",
+   "answer_start": 14.23,
+   "answer_lang": "en",
+   "answer_text": "Where exactly is the pain? Please point with one finger to the place where it hurts most.",
+   "end": 21.04
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 22.54,
+   "orig_lang": "en",
+   "orig_text": "Here, in the middle of my stomach above the navel. Sometimes it radiates towards my back.",
+   "answer_start": 36.0,
+   "answer_lang": "sv",
+   "answer_text": "Här, mitt i magen ovanför naveln. Ibland strålar det ut mot ryggen.",
+   "end": 43.59
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 45.09,
+   "orig_lang": "sv",
+   "orig_text": "Hur stark är smärtan på en skala från noll till tio, där tio är värsta tänkbara smärta?",
+   "answer_start": 57.83,
+   "answer_lang": "en",
+   "answer_text": "How strong is the pain on a scale from zero to ten, where ten is the worst pain imaginable?",
+   "end": 64.28
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 65.78,
+   "orig_lang": "en",
+   "orig_text": "Right now it's six, but last night it was eight and I could hardly sleep.",
+   "answer_start": 75.12,
+   "answer_lang": "sv",
+   "answer_text": "Just nu är det sex, men i natt var det åtta och jag kunde knappt sova.",
+   "end": 80.5
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 82.0,
+   "orig_lang": "sv",
+   "orig_text": "Hur känns smärtan: är den skarp, brännande, molande eller kommer den i vågor?",
+   "answer_start": 94.7,
+   "answer_lang": "en",
+   "answer_text": "How does the pain feel: is it sharp, burning, aching, or does it come in waves?",
+   "end": 100.89
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 102.39,
+   "orig_lang": "en",
+   "orig_text": "It aches all the time, but sometimes it stabs sharply when I move.",
+   "answer_start": 111.5,
+   "answer_lang": "sv",
+   "answer_text": "Den är molande hela tiden, men ibland hugger det till skarpt när jag rör mig.",
+   "end": 117.29
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 118.79,
+   "orig_lang": "sv",
+   "orig_text": "När började det, och har smärtan blivit bättre, sämre eller varit likadan sedan dess?",
+   "answer_start": 131.53,
+   "answer_lang": "en",
+   "answer_text": "When did it start, and has the pain got better, worse or stayed the same since then?",
+   "end": 137.46
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 138.96,
+   "orig_lang": "en",
+   "orig_text": "It started on Monday after dinner and has slowly got worse every day.",
+   "answer_start": 148.16,
+   "answer_lang": "sv",
+   "answer_text": "Det började i måndags efter middagen och har blivit långsamt värre varje dag.",
+   "end": 153.94
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 155.44,
+   "orig_lang": "sv",
+   "orig_text": "Blir det bättre eller sämre av mat, vila, rörelse eller när du går på toaletten?",
+   "answer_start": 168.34,
+   "answer_lang": "en",
+   "answer_text": "Does it get better or worse with food, rest, movement or when you go to the toilet?",
+   "end": 173.98
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 175.48,
+   "orig_lang": "en",
+   "orig_text": "It gets worse after food, especially fatty food. Warmth on my stomach helps a little.",
+   "answer_start": 189.18,
+   "answer_lang": "sv",
+   "answer_text": "Det blir värre efter mat, särskilt fet mat. Värme på magen hjälper lite grann.",
+   "end": 197.03
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 198.53,
+   "orig_lang": "sv",
+   "orig_text": "Har du tagit något mot smärtan hemma, och hjälpte det i så fall?",
+   "answer_start": 207.86,
+   "answer_lang": "en",
+   "answer_text": "Have you taken anything for the pain at home, and did it help?",
+   "end": 212.08
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 213.58,
+   "orig_lang": "en",
+   "orig_text": "I took paracetamol last night. It helped for an hour, then the pain came back.",
+   "answer_start": 226.2,
+   "answer_lang": "sv",
+   "answer_text": "Jag tog paracetamol i går kväll. Det hjälpte en timme, sedan kom smärtan tillbaka.",
+   "end": 234.24
+  }
+ ],
+ "duration": 236.3
+}

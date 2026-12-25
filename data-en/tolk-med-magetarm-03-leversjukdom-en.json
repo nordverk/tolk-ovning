@@ -1,0 +1,316 @@
+{
+ "title": "消化专科：肝炎与肝硬化 (Mag-tarmmottagning – hepatit och levercirros)",
+ "lang": "en",
+ "priority": 53,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Proverna visar förhöjda levervärden: ALAT 186, ASAT 142 och bilirubin 38. Du har också testat positivt för hepatit B.",
+   "en": "The tests show raised liver values: ALT one hundred eighty-six, AST one hundred forty-two and bilirubin thirty-eight. You have also tested positive for hepatitis B."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag visste inte att jag hade hepatit. Jag är trött och ögonen ser gula ut, men jag har ingen smärta.",
+   "en": "I did not know I had hepatitis. I am tired and my eyes look yellow, but I have no pain."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hepatit B kan vara kronisk utan symtom i många år. Vi mäter virusmängden HBV-DNA, HBeAg och gör ultraljud med elastografi.",
+   "en": "Hepatitis B can be chronic without symptoms for many years. We measure the viral load, HBV DNA, HBeAg, and do ultrasound with elastography."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Elastografin visade 14 kilopascal. Vad betyder det?",
+   "en": "The elastography showed fourteen kilopascals. What does that mean?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Över 12,5 talar för levercirros, alltså ärrbildning. Trombocyterna är 98 och albumin 31, vilket stödjer avancerad sjukdom.",
+   "en": "Over twelve point five suggests liver cirrhosis, that is, scarring. Platelets are ninety-eight and albumin thirty-one, which supports advanced disease."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Har jag fått cirros av alkohol? Jag dricker tre till fyra öl varje helg.",
+   "en": "Did I get cirrhosis from alcohol? I drink three to four beers every weekend."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Både virus och alkohol kan bidra. Vid cirros krävs total avhållsamhet från alkohol, annars försämras levern snabbt.",
+   "en": "Both virus and alcohol can contribute. With cirrhosis, total abstinence from alcohol is required, otherwise the liver deteriorates quickly."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Finns det medicin mot hepatit B? Kan levern bli normal igen?",
+   "en": "Is there medicine against hepatitis B? Can the liver become normal again?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Entekavir 0,5 milligram dagligen hämmar viruset effektivt men botar sällan helt. Ärrvävnad kan delvis gå tillbaka om orsaken behandlas.",
+   "en": "Entecavir, zero point five milligrams daily, suppresses the virus effectively but rarely cures it completely. Scar tissue can partly regress if the cause is treated."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Min mage har blivit större och benen svullnar. Är det vätska?",
+   "en": "My abdomen has become bigger and my legs swell. Is it fluid?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, ultraljudet visar ascites. Vi sätter in spironolakton 100 milligram och furosemid 40 milligram, och begränsar saltet till under fem gram per dygn.",
+   "en": "Yes, the ultrasound shows ascites. We will start spironolactone, one hundred milligrams, and furosemide, forty milligrams, and limit salt to under five grams per day."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har kräkts blod en gång förra året. Kan det hända igen?",
+   "en": "I vomited blood once last year. Can that happen again?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Risken är åderbråck i matstrupen. Gastroskopi ska göras; vid stora varicer ges betablockerare eller gummibandsligering.",
+   "en": "The risk is varicose veins in the oesophagus. A gastroscopy should be done; with large varices, beta blockers or rubber-band ligation are given."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ska min fru och barn testas och vaccineras?",
+   "en": "Should my wife and children be tested and vaccinated?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, hushållskontakter testas för hepatit B och vaccineras om de saknar skydd. Använd kondom tills partnern är immun.",
+   "en": "Yes, household contacts are tested for hepatitis B and vaccinated if they lack protection. Use condoms until your partner is immune."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur ofta kontrolleras jag för levercancer?",
+   "en": "How often am I checked for liver cancer?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ultraljud var sjätte månad och alfafetoprotein. Undvik NSAID och paracetamol över två gram per dygn utan att fråga oss.",
+   "en": "Ultrasound every six months and alpha-fetoprotein. Avoid NSAIDs and paracetamol over two grams per day without asking us."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag slutar med alkohol helt och tar entekavir varje morgon på fastande mage.",
+   "en": "I will stop alcohol completely and take entecavir every morning on an empty stomach."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Proverna visar förhöjda levervärden: ALAT 186, ASAT 142 och bilirubin 38. Du har också testat positivt för hepatit B.",
+   "answer_start": 23.73,
+   "answer_lang": "en",
+   "answer_text": "The tests show raised liver values: ALT one hundred eighty-six, AST one hundred forty-two and bilirubin thirty-eight. You have also tested positive for hepatitis B.",
+   "end": 36.42
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 37.92,
+   "orig_lang": "en",
+   "orig_text": "I did not know I had hepatitis. I am tired and my eyes look yellow, but I have no pain.",
+   "answer_start": 51.94,
+   "answer_lang": "sv",
+   "answer_text": "Jag visste inte att jag hade hepatit. Jag är trött och ögonen ser gula ut, men jag har ingen smärta.",
+   "end": 60.27
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 61.77,
+   "orig_lang": "sv",
+   "orig_text": "Hepatit B kan vara kronisk utan symtom i många år. Vi mäter virusmängden HBV-DNA, HBeAg och gör ultraljud med elastografi.",
+   "answer_start": 84.25,
+   "answer_lang": "en",
+   "answer_text": "Hepatitis B can be chronic without symptoms for many years. We measure the viral load, HBV DNA, HBeAg, and do ultrasound with elastography.",
+   "end": 96.13
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 97.63,
+   "orig_lang": "en",
+   "orig_text": "The elastography showed fourteen kilopascals. What does that mean?",
+   "answer_start": 108.7,
+   "answer_lang": "sv",
+   "answer_text": "Elastografin visade 14 kilopascal. Vad betyder det?",
+   "end": 115.24
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 116.74,
+   "orig_lang": "sv",
+   "orig_text": "Över 12,5 talar för levercirros, alltså ärrbildning. Trombocyterna är 98 och albumin 31, vilket stödjer avancerad sjukdom.",
+   "answer_start": 139.41,
+   "answer_lang": "en",
+   "answer_text": "Over twelve point five suggests liver cirrhosis, that is, scarring. Platelets are ninety-eight and albumin thirty-one, which supports advanced disease.",
+   "end": 150.74
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 152.24,
+   "orig_lang": "en",
+   "orig_text": "Did I get cirrhosis from alcohol? I drink three to four beers every weekend.",
+   "answer_start": 164.3,
+   "answer_lang": "sv",
+   "answer_text": "Har jag fått cirros av alkohol? Jag dricker tre till fyra öl varje helg.",
+   "end": 171.77
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 173.27,
+   "orig_lang": "sv",
+   "orig_text": "Både virus och alkohol kan bidra. Vid cirros krävs total avhållsamhet från alkohol, annars försämras levern snabbt.",
+   "answer_start": 193.07,
+   "answer_lang": "en",
+   "answer_text": "Both virus and alcohol can contribute. With cirrhosis, total abstinence from alcohol is required, otherwise the liver deteriorates quickly.",
+   "end": 203.56
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 205.06,
+   "orig_lang": "en",
+   "orig_text": "Is there medicine against hepatitis B? Can the liver become normal again?",
+   "answer_start": 216.42,
+   "answer_lang": "sv",
+   "answer_text": "Finns det medicin mot hepatit B? Kan levern bli normal igen?",
+   "end": 223.33
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 224.83,
+   "orig_lang": "sv",
+   "orig_text": "Entekavir 0,5 milligram dagligen hämmar viruset effektivt men botar sällan helt. Ärrvävnad kan delvis gå tillbaka om orsaken behandlas.",
+   "answer_start": 247.55,
+   "answer_lang": "en",
+   "answer_text": "Entecavir, zero point five milligrams daily, suppresses the virus effectively but rarely cures it completely. Scar tissue can partly regress if the cause is treated.",
+   "end": 259.46
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 260.96,
+   "orig_lang": "en",
+   "orig_text": "My abdomen has become bigger and my legs swell. Is it fluid?",
+   "answer_start": 271.29,
+   "answer_lang": "sv",
+   "answer_text": "Min mage har blivit större och benen svullnar. Är det vätska?",
+   "end": 277.65
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 279.15,
+   "orig_lang": "sv",
+   "orig_text": "Ja, ultraljudet visar ascites. Vi sätter in spironolakton 100 milligram och furosemid 40 milligram, och begränsar saltet till under fem gram per dygn.",
+   "answer_start": 302.8,
+   "answer_lang": "en",
+   "answer_text": "Yes, the ultrasound shows ascites. We will start spironolactone, one hundred milligrams, and furosemide, forty milligrams, and limit salt to under five grams per day.",
+   "end": 315.96
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 317.46,
+   "orig_lang": "en",
+   "orig_text": "I vomited blood once last year. Can that happen again?",
+   "answer_start": 327.22,
+   "answer_lang": "sv",
+   "answer_text": "Jag har kräkts blod en gång förra året. Kan det hända igen?",
+   "end": 333.59
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 335.09,
+   "orig_lang": "sv",
+   "orig_text": "Risken är åderbråck i matstrupen. Gastroskopi ska göras; vid stora varicer ges betablockerare eller gummibandsligering.",
+   "answer_start": 355.09,
+   "answer_lang": "en",
+   "answer_text": "The risk is varicose veins in the oesophagus. A gastroscopy should be done; with large varices, beta blockers or rubber-band ligation are given.",
+   "end": 365.53
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 367.03,
+   "orig_lang": "en",
+   "orig_text": "Should my wife and children be tested and vaccinated?",
+   "answer_start": 374.69,
+   "answer_lang": "sv",
+   "answer_text": "Ska min fru och barn testas och vaccineras?",
+   "end": 379.14
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 380.64,
+   "orig_lang": "sv",
+   "orig_text": "Ja, hushållskontakter testas för hepatit B och vaccineras om de saknar skydd. Använd kondom tills partnern är immun.",
+   "answer_start": 400.76,
+   "answer_lang": "en",
+   "answer_text": "Yes, household contacts are tested for hepatitis B and vaccinated if they lack protection. Use condoms until your partner is immune.",
+   "end": 410.36
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 411.86,
+   "orig_lang": "en",
+   "orig_text": "How often am I checked for liver cancer?",
+   "answer_start": 418.31,
+   "answer_lang": "sv",
+   "answer_text": "Hur ofta kontrolleras jag för levercancer?",
+   "end": 422.54
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 424.04,
+   "orig_lang": "sv",
+   "orig_text": "Ultraljud var sjätte månad och alfafetoprotein. Undvik NSAID och paracetamol över två gram per dygn utan att fråga oss.",
+   "answer_start": 444.36,
+   "answer_lang": "en",
+   "answer_text": "Ultrasound every six months and alpha-fetoprotein. Avoid NSAIDs and paracetamol over two grams per day without asking us.",
+   "end": 454.3
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 455.8,
+   "orig_lang": "en",
+   "orig_text": "I will stop alcohol completely and take entecavir every morning on an empty stomach.",
+   "answer_start": 466.36,
+   "answer_lang": "sv",
+   "answer_text": "Jag slutar med alkohol helt och tar entekavir varje morgon på fastande mage.",
+   "end": 472.65
+  }
+ ],
+ "duration": 474.96
+}

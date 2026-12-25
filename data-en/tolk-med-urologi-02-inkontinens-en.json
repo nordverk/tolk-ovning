@@ -1,0 +1,316 @@
+{
+ "title": "泌尿科：尿失禁 (Urologi – urininkontinens)",
+ "lang": "en",
+ "priority": 78,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Berätta om urinläckaget. När sker det, och hur många skydd använder du per dag?",
+   "en": "Tell me about the urine leakage. When does it happen, and how many pads do you use per day?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag läcker när jag hostar, nyser eller lyfter tungt. Det blir fyra till fem skydd om dagen sedan förlossningen för två år sedan.",
+   "en": "I leak when I cough, sneeze or lift heavy things. It is four to five pads a day since the delivery two years ago."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Hinner du känna trängningar innan, eller kommer läckaget helt utan förvarning vid ansträngning?",
+   "en": "Do you feel urgency beforehand, or does the leakage come completely without warning on exertion?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vid ansträngning kommer det direkt. På natten vaknar jag en gång, men då hinner jag till toaletten.",
+   "en": "On exertion it comes straight away. At night I wake up once, but then I make it to the toilet."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det låter som ansträngningsinkontinens. Har du fyllt i blåsdagboken under tre dygn som vi bad om?",
+   "en": "That sounds like stress incontinence. Have you filled in the bladder diary for three days as we asked?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Ja, jag kissar sju gånger per dag, cirka tvåhundrafemtio milliliter varje gång, och dricker ungefär en och en halv liter.",
+   "en": "Yes, I urinate seven times a day, about two hundred fifty millilitres each time, and drink about one and a half litres."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Urinodlingen var negativ, så ingen infektion. Jag undersöker bäckenbotten och om det finns framfall. Slappna av så gott det går.",
+   "en": "The urine culture was negative, so no infection. I will examine the pelvic floor and whether there is prolapse. Relax as well as you can."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan knipövningar verkligen hjälpa, eller måste jag opereras direkt?",
+   "en": "Can pelvic floor exercises really help, or do I have to have surgery straight away?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Först prövar vi bäckenbottenträning med fysioterapeut i tre månader, tre gånger tio knip dagligen. Många blir betydligt bättre.",
+   "en": "First we try pelvic floor training with a physiotherapist for three months, three times ten squeezes daily. Many people improve considerably."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har provat själv i sex veckor utan effekt. Finns det mediciner mot läckage vid hosta?",
+   "en": "I have tried on my own for six weeks without effect. Are there medicines for leakage when coughing?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Medicin hjälper främst vid trängningsinkontinens, till exempel mirabegron tjugofem milligram. Vid ren ansträngningsinkontinens är operation mest effektiv.",
+   "en": "Medicine helps mainly with urge incontinence, for example mirabegron, twenty-five milligrams. With pure stress incontinence, surgery is most effective."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad innebär operationen? Jag har läst om nätband och komplikationer.",
+   "en": "What does the operation involve? I have read about mesh tape and complications."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi lägger ett litet syntetiskt band under urinröret, en TVT-operation, som tar cirka trettio minuter i lokalbedövning. Över nittio procent blir torra eller mycket bättre.",
+   "en": "We place a small synthetic tape under the urethra, a TVT operation, which takes about thirty minutes under local anaesthetic. Over ninety percent become dry or much better."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka risker finns det, och hur länge måste jag vara sjukskriven?",
+   "en": "What risks are there, and how long do I need to be signed off sick?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Risker är svårighet att tömma blåsan, infektion och att bandet skaver. Du ska undvika tunga lyft över fem kilo i fyra veckor.",
+   "en": "Risks are difficulty emptying the bladder, infection and the tape rubbing. You should avoid heavy lifting over five kilos for four weeks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag planerar ett barn till om ett år. Ska jag vänta med operationen tills efter graviditeten?",
+   "en": "I am planning another child in a year. Should I wait with the operation until after pregnancy?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, det är klokt. En ny graviditet och förlossning kan försämra resultatet, så vi fortsätter träningen och ses igen efteråt.",
+   "en": "Yes, that is wise. A new pregnancy and delivery can worsen the result, so we continue training and meet again afterwards."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då börjar jag hos fysioterapeuten nästa vecka. Kan jag få remiss och recept på skydd under tiden?",
+   "en": "Then I will start with the physiotherapist next week. Can I get a referral and a prescription for pads in the meantime?"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Berätta om urinläckaget. När sker det, och hur många skydd använder du per dag?",
+   "answer_start": 13.71,
+   "answer_lang": "en",
+   "answer_text": "Tell me about the urine leakage. When does it happen, and how many pads do you use per day?",
+   "end": 20.62
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 22.12,
+   "orig_lang": "en",
+   "orig_text": "I leak when I cough, sneeze or lift heavy things. It is four to five pads a day since the delivery two years ago.",
+   "answer_start": 38.06,
+   "answer_lang": "sv",
+   "answer_text": "Jag läcker när jag hostar, nyser eller lyfter tungt. Det blir fyra till fem skydd om dagen sedan förlossningen för två år sedan.",
+   "end": 48.38
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 49.88,
+   "orig_lang": "sv",
+   "orig_text": "Hinner du känna trängningar innan, eller kommer läckaget helt utan förvarning vid ansträngning?",
+   "answer_start": 63.1,
+   "answer_lang": "en",
+   "answer_text": "Do you feel urgency beforehand, or does the leakage come completely without warning on exertion?",
+   "end": 69.58
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 71.08,
+   "orig_lang": "en",
+   "orig_text": "On exertion it comes straight away. At night I wake up once, but then I make it to the toilet.",
+   "answer_start": 84.45,
+   "answer_lang": "sv",
+   "answer_text": "Vid ansträngning kommer det direkt. På natten vaknar jag en gång, men då hinner jag till toaletten.",
+   "end": 92.62
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 94.12,
+   "orig_lang": "sv",
+   "orig_text": "Det låter som ansträngningsinkontinens. Har du fyllt i blåsdagboken under tre dygn som vi bad om?",
+   "answer_start": 110.45,
+   "answer_lang": "en",
+   "answer_text": "That sounds like stress incontinence. Have you filled in the bladder diary for three days as we asked?",
+   "end": 118.11
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 119.61,
+   "orig_lang": "en",
+   "orig_text": "Yes, I urinate seven times a day, about two hundred fifty millilitres each time, and drink about one and a half litres.",
+   "answer_start": 135.41,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag kissar sju gånger per dag, cirka tvåhundrafemtio milliliter varje gång, och dricker ungefär en och en halv liter.",
+   "end": 143.81
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 145.31,
+   "orig_lang": "sv",
+   "orig_text": "Urinodlingen var negativ, så ingen infektion. Jag undersöker bäckenbotten och om det finns framfall. Slappna av så gott det går.",
+   "answer_start": 166.86,
+   "answer_lang": "en",
+   "answer_text": "The urine culture was negative, so no infection. I will examine the pelvic floor and whether there is prolapse. Relax as well as you can.",
+   "end": 177.61
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 179.11,
+   "orig_lang": "en",
+   "orig_text": "Can pelvic floor exercises really help, or do I have to have surgery straight away?",
+   "answer_start": 190.47,
+   "answer_lang": "sv",
+   "answer_text": "Kan knipövningar verkligen hjälpa, eller måste jag opereras direkt?",
+   "end": 196.14
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 197.64,
+   "orig_lang": "sv",
+   "orig_text": "Först prövar vi bäckenbottenträning med fysioterapeut i tre månader, tre gånger tio knip dagligen. Många blir betydligt bättre.",
+   "answer_start": 217.82,
+   "answer_lang": "en",
+   "answer_text": "First we try pelvic floor training with a physiotherapist for three months, three times ten squeezes daily. Many people improve considerably.",
+   "end": 228.36
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 229.86,
+   "orig_lang": "en",
+   "orig_text": "I have tried on my own for six weeks without effect. Are there medicines for leakage when coughing?",
+   "answer_start": 243.23,
+   "answer_lang": "sv",
+   "answer_text": "Jag har provat själv i sex veckor utan effekt. Finns det mediciner mot läckage vid hosta?",
+   "end": 251.61
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 253.11,
+   "orig_lang": "sv",
+   "orig_text": "Medicin hjälper främst vid trängningsinkontinens, till exempel mirabegron tjugofem milligram. Vid ren ansträngningsinkontinens är operation mest effektiv.",
+   "answer_start": 276.52,
+   "answer_lang": "en",
+   "answer_text": "Medicine helps mainly with urge incontinence, for example mirabegron, twenty-five milligrams. With pure stress incontinence, surgery is most effective.",
+   "end": 287.68
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 289.18,
+   "orig_lang": "en",
+   "orig_text": "What does the operation involve? I have read about mesh tape and complications.",
+   "answer_start": 301.0,
+   "answer_lang": "sv",
+   "answer_text": "Vad innebär operationen? Jag har läst om nätband och komplikationer.",
+   "end": 308.14
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 309.64,
+   "orig_lang": "sv",
+   "orig_text": "Vi lägger ett litet syntetiskt band under urinröret, en TVT-operation, som tar cirka trettio minuter i lokalbedövning. Över nittio procent blir torra eller mycket bättre.",
+   "answer_start": 333.71,
+   "answer_lang": "en",
+   "answer_text": "We place a small synthetic tape under the urethra, a TVT operation, which takes about thirty minutes under local anaesthetic. Over ninety percent become dry or much better.",
+   "end": 346.53
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 348.03,
+   "orig_lang": "en",
+   "orig_text": "What risks are there, and how long do I need to be signed off sick?",
+   "answer_start": 356.86,
+   "answer_lang": "sv",
+   "answer_text": "Vilka risker finns det, och hur länge måste jag vara sjukskriven?",
+   "end": 361.81
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 363.31,
+   "orig_lang": "sv",
+   "orig_text": "Risker är svårighet att tömma blåsan, infektion och att bandet skaver. Du ska undvika tunga lyft över fem kilo i fyra veckor.",
+   "answer_start": 383.49,
+   "answer_lang": "en",
+   "answer_text": "Risks are difficulty emptying the bladder, infection and the tape rubbing. You should avoid heavy lifting over five kilos for four weeks.",
+   "end": 393.28
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 394.78,
+   "orig_lang": "en",
+   "orig_text": "I am planning another child in a year. Should I wait with the operation until after pregnancy?",
+   "answer_start": 407.68,
+   "answer_lang": "sv",
+   "answer_text": "Jag planerar ett barn till om ett år. Ska jag vänta med operationen tills efter graviditeten?",
+   "end": 415.67
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 417.17,
+   "orig_lang": "sv",
+   "orig_text": "Ja, det är klokt. En ny graviditet och förlossning kan försämra resultatet, så vi fortsätter träningen och ses igen efteråt.",
+   "answer_start": 436.24,
+   "answer_lang": "en",
+   "answer_text": "Yes, that is wise. A new pregnancy and delivery can worsen the result, so we continue training and meet again afterwards.",
+   "end": 445.63
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 447.13,
+   "orig_lang": "en",
+   "orig_text": "Then I will start with the physiotherapist next week. Can I get a referral and a prescription for pads in the meantime?",
+   "answer_start": 462.18,
+   "answer_lang": "sv",
+   "answer_text": "Då börjar jag hos fysioterapeuten nästa vecka. Kan jag få remiss och recept på skydd under tiden?",
+   "end": 470.52
+  }
+ ],
+ "duration": 472.83
+}

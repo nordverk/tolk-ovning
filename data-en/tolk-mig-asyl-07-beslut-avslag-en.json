@@ -1,0 +1,299 @@
+{
+ "title": "拒绝决定与驱逐 (Beslut om avslag och utvisning)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Tyvärr har Migrationsverket avslagit din asylansökan och beslutat att du ska utvisas till ditt hemland.",
+   "en": "Unfortunately, the Migration Agency has refused your asylum application and decided to expel you to your home country."
+  },
+  {
+   "speaker": "client",
+   "sv": "Varför? Jag berättade ju om hoten och häktningen. Tror ni inte på mig?",
+   "en": "Why? I described threats and detention. Don't you believe me?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Verket bedömer att din berättelse innehåller motsägelser och att du inte gjort sannolikt att du riskerar förföljelse.",
+   "en": "The Migration Agency considers your account contains contradictions and that you haven't shown it probable that you're at risk of persecution."
+  },
+  {
+   "speaker": "client",
+   "sv": "Det känns orättvist. Vad kan jag göra nu? Måste jag lämna Sverige direkt?",
+   "en": "That feels unfair. What can I do now? Must I leave Sweden immediately?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du har rätt att överklaga till migrationsdomstolen inom tre veckor. Ditt offentliga biträde hjälper dig.",
+   "en": "You have the right to appeal to the migration court within three weeks. Your public counsel will help you."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag stanna i Sverige medan domstolen prövar överklagandet?",
+   "en": "Can I stay in Sweden while the court examines the appeal?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, utvisningen får normalt inte verkställas förrän beslutet vunnit laga kraft, det vill säga när överklagandet avgjorts.",
+   "en": "Yes, expulsion normally may not be enforced before the decision becomes legally binding, that is, after the appeal is decided."
+  },
+  {
+   "speaker": "client",
+   "sv": "Behåller jag mitt boende och dagersättning under tiden?",
+   "en": "Can I keep my housing and daily allowance in the meantime?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, så länge ärendet pågår har du rätt till boende och dagersättning enligt LMA.",
+   "en": "Yes, as long as the case is ongoing, you're entitled to housing and daily allowance under LMA."
+  },
+  {
+   "speaker": "client",
+   "sv": "Vad ska vi skriva i överklagandet? Jag har inga nya bevis.",
+   "en": "What do we write in the appeal? I have no new evidence."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi bemöter verkets trovärdighetsbedömning punkt för punkt och kan begära muntlig förhandling i domstolen.",
+   "en": "We'll rebut the Migration Agency's credibility assessment point by point, and can request an oral hearing at the court."
+  },
+  {
+   "speaker": "client",
+   "sv": "Hur lång tid tar det i domstolen?",
+   "en": "How long does the court take?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ofta flera månader. Under tiden är det viktigt att du håller kontakt med biträdet och hämtar din post.",
+   "en": "Usually a few months. In the meantime it's important to stay in contact with your counsel and collect your post."
+  },
+  {
+   "speaker": "client",
+   "sv": "Om domstolen också säger nej, finns det någon mer instans?",
+   "en": "If the court also refuses, is there a higher instance?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kan ansöka om prövningstillstånd hos Migrationsöverdomstolen, men det beviljas bara i prejudikatfall och är mycket ovanligt.",
+   "en": "You can apply for leave to appeal to the Migration Court of Appeal, but it's only granted in precedent cases, very rarely."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag vill överklaga. Kan vi börja i dag så att vi inte missar tiden?",
+   "en": "I want to appeal. Can we start today so we don't miss the deadline?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Absolut. Skriv under delgivningskvittot här, så räknas treveckorsfristen från i dag.",
+   "en": "Of course. Please sign the acknowledgement of service here, the three-week period runs from today."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Tyvärr har Migrationsverket avslagit din asylansökan och beslutat att du ska utvisas till ditt hemland.",
+   "answer_start": 14.6,
+   "answer_lang": "en",
+   "answer_text": "Unfortunately, the Migration Agency has refused your asylum application and decided to expel you to your home country.",
+   "end": 22.79
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 24.29,
+   "orig_lang": "en",
+   "orig_text": "Why? I described threats and detention. Don't you believe me?",
+   "answer_start": 36.49,
+   "answer_lang": "sv",
+   "answer_text": "Varför? Jag berättade ju om hoten och häktningen. Tror ni inte på mig?",
+   "end": 44.65
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 46.15,
+   "orig_lang": "sv",
+   "orig_text": "Verket bedömer att din berättelse innehåller motsägelser och att du inte gjort sannolikt att du riskerar förföljelse.",
+   "answer_start": 60.3,
+   "answer_lang": "en",
+   "answer_text": "The Migration Agency considers your account contains contradictions and that you haven't shown it probable that you're at risk of persecution.",
+   "end": 68.73
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 70.23,
+   "orig_lang": "en",
+   "orig_text": "That feels unfair. What can I do now? Must I leave Sweden immediately?",
+   "answer_start": 83.64,
+   "answer_lang": "sv",
+   "answer_text": "Det känns orättvist. Vad kan jag göra nu? Måste jag lämna Sverige direkt?",
+   "end": 91.88
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 93.38,
+   "orig_lang": "sv",
+   "orig_text": "Du har rätt att överklaga till migrationsdomstolen inom tre veckor. Ditt offentliga biträde hjälper dig.",
+   "answer_start": 109.92,
+   "answer_lang": "en",
+   "answer_text": "You have the right to appeal to the migration court within three weeks. Your public counsel will help you.",
+   "end": 117.36
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 118.86,
+   "orig_lang": "en",
+   "orig_text": "Can I stay in Sweden while the court examines the appeal?",
+   "answer_start": 126.75,
+   "answer_lang": "sv",
+   "answer_text": "Får jag stanna i Sverige medan domstolen prövar överklagandet?",
+   "end": 131.93
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 133.43,
+   "orig_lang": "sv",
+   "orig_text": "Ja, utvisningen får normalt inte verkställas förrän beslutet vunnit laga kraft, det vill säga när överklagandet avgjorts.",
+   "answer_start": 150.35,
+   "answer_lang": "en",
+   "answer_text": "Yes, expulsion normally may not be enforced before the decision becomes legally binding, that is, after the appeal is decided.",
+   "end": 159.42
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 160.92,
+   "orig_lang": "en",
+   "orig_text": "Can I keep my housing and daily allowance in the meantime?",
+   "answer_start": 168.72,
+   "answer_lang": "sv",
+   "answer_text": "Behåller jag mitt boende och dagersättning under tiden?",
+   "end": 173.36
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 174.86,
+   "orig_lang": "sv",
+   "orig_text": "Ja, så länge ärendet pågår har du rätt till boende och dagersättning enligt LMA.",
+   "answer_start": 187.69,
+   "answer_lang": "en",
+   "answer_text": "Yes, as long as the case is ongoing, you're entitled to housing and daily allowance under LMA.",
+   "end": 194.5
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 196.0,
+   "orig_lang": "en",
+   "orig_text": "What do we write in the appeal? I have no new evidence.",
+   "answer_start": 205.67,
+   "answer_lang": "sv",
+   "answer_text": "Vad ska vi skriva i överklagandet? Jag har inga nya bevis.",
+   "end": 212.47
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 213.97,
+   "orig_lang": "sv",
+   "orig_text": "Vi bemöter verkets trovärdighetsbedömning punkt för punkt och kan begära muntlig förhandling i domstolen.",
+   "answer_start": 227.45,
+   "answer_lang": "en",
+   "answer_text": "We'll rebut the Migration Agency's credibility assessment point by point, and can request an oral hearing at the court.",
+   "end": 235.18
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 236.68,
+   "orig_lang": "en",
+   "orig_text": "How long does the court take?",
+   "answer_start": 242.46,
+   "answer_lang": "sv",
+   "answer_text": "Hur lång tid tar det i domstolen?",
+   "end": 245.97
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 247.47,
+   "orig_lang": "sv",
+   "orig_text": "Ofta flera månader. Under tiden är det viktigt att du håller kontakt med biträdet och hämtar din post.",
+   "answer_start": 263.25,
+   "answer_lang": "en",
+   "answer_text": "Usually a few months. In the meantime it's important to stay in contact with your counsel and collect your post.",
+   "end": 271.17
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 272.67,
+   "orig_lang": "en",
+   "orig_text": "If the court also refuses, is there a higher instance?",
+   "answer_start": 280.89,
+   "answer_lang": "sv",
+   "answer_text": "Om domstolen också säger nej, finns det någon mer instans?",
+   "end": 286.22
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 287.72,
+   "orig_lang": "sv",
+   "orig_text": "Du kan ansöka om prövningstillstånd hos Migrationsöverdomstolen, men det beviljas bara i prejudikatfall och är mycket ovanligt.",
+   "answer_start": 304.77,
+   "answer_lang": "en",
+   "answer_text": "You can apply for leave to appeal to the Migration Court of Appeal, but it's only granted in precedent cases, very rarely.",
+   "end": 312.69
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 314.19,
+   "orig_lang": "en",
+   "orig_text": "I want to appeal. Can we start today so we don't miss the deadline?",
+   "answer_start": 324.75,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill överklaga. Kan vi börja i dag så att vi inte missar tiden?",
+   "end": 331.33
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 332.83,
+   "orig_lang": "sv",
+   "orig_text": "Absolut. Skriv under delgivningskvittot här, så räknas treveckorsfristen från i dag.",
+   "answer_start": 348.85,
+   "answer_lang": "en",
+   "answer_text": "Of course. Please sign the acknowledgement of service here, the three-week period runs from today.",
+   "end": 356.07
+  }
+ ],
+ "duration": 358.36
+}

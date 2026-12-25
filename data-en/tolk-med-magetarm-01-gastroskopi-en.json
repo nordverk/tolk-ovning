@@ -1,0 +1,316 @@
+{
+ "title": "消化专科：胃镜检查 (Mag-tarmmottagning – gastroskopi)",
+ "lang": "en",
+ "priority": 51,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du har haft övre magsmärta och sura uppstötningar i sex månader. Har du gått ner i vikt eller haft svårt att svälja?",
+   "en": "You have had upper stomach pain and acid regurgitation for six months. Have you lost weight or had difficulty swallowing?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag har gått ner tre kilo eftersom maten känns som den fastnar bakom bröstbenet, särskilt bröd och kött.",
+   "en": "I have lost three kilos because food feels as if it sticks behind my breastbone, especially bread and meat."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är alarmsymtom, så vi gör gastroskopi inom två veckor. Blodvärdet är 128 och järnet lågt, vilket kan tyda på långsam blödning.",
+   "en": "Those are alarm symptoms, so we will do a gastroscopy within two weeks. Your haemoglobin is one hundred twenty-eight and iron low, which can suggest slow bleeding."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur går undersökningen till? Jag är rädd för att kvävas.",
+   "en": "How is the examination done? I am afraid of choking."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "En tunn slang med kamera, cirka nio millimeter, förs via munnen ner i matstrupe, mage och tolvfingertarm. Det tar fem till tio minuter och luftvägen förblir fri.",
+   "en": "A thin tube with a camera, about nine millimetres, is passed via the mouth down into the oesophagus, stomach and duodenum. It takes five to ten minutes and the airway remains free."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag lugnande medicin? Jag tar blodförtunnande apixaban.",
+   "en": "Can I have sedative medicine? I take the blood thinner apixaban."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, midazolam 2,5 milligram intravenöst och bedövningsspray i svalget. Apixaban pausas normalt ett dygn före biopsier; vi ger skriftliga instruktioner.",
+   "en": "Yes, midazolam, two point five milligrams intravenously, and anaesthetic spray in the throat. Apixaban is normally paused for one day before biopsies; we will give written instructions."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hur länge måste jag fasta? Jag har diabetes och tar metformin.",
+   "en": "How long do I have to fast? I have diabetes and take metformin."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ingen mat sex timmar före och ingen dryck två timmar före. Ta inte metformin på undersökningsmorgonen och kontrollera blodsockret.",
+   "en": "No food for six hours before and no drink for two hours before. Do not take metformin on the morning of the examination and check your blood sugar."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad letar ni efter? Kan det vara cancer?",
+   "en": "What are you looking for? Could it be cancer?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi letar efter inflammation, magsår, refluxskador, förträngning och tumör. Vävnadsprover tas för Helicobacter pylori och mikroskopi.",
+   "en": "We look for inflammation, stomach ulcer, reflux damage, narrowing and tumour. Tissue samples are taken for Helicobacter pylori and microscopy."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om ni hittar ett sår, vad händer då?",
+   "en": "If you find an ulcer, what happens then?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid bakterier ges antibiotika i sju till fjorton dagar plus syrahämmande omeprazol 20 milligram två gånger dagligen. Kontrollgastroskopi efter åtta veckor vid magsår.",
+   "en": "With bacteria, antibiotics are given for seven to fourteen days plus acid-suppressing omeprazole, twenty milligrams twice daily. A check gastroscopy after eight weeks for stomach ulcer."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Får jag köra bil hem efter lugnande?",
+   "en": "Can I drive home after the sedative?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nej, inte på 24 timmar. Ta med en anhörig eller åk taxi. Halsen kan vara öm ett dygn och rapningar är vanliga.",
+   "en": "No, not for twenty-four hours. Bring a relative or take a taxi. Your throat can be sore for a day and burping is common."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka komplikationer finns, och när får jag svar på proverna?",
+   "en": "What complications are there, and when do I get the sample results?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Blödning eller perforation är ovanligt, under en på tusen. Proverna besvaras inom tio till fjorton dagar och vi ringer dig.",
+   "en": "Bleeding or perforation is uncommon, under one in a thousand. The samples are answered within ten to fourteen days and we will call you."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då fastar jag från klockan två på natten och ordnar skjuts hem.",
+   "en": "Then I will fast from two o'clock at night and arrange a lift home."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har haft övre magsmärta och sura uppstötningar i sex månader. Har du gått ner i vikt eller haft svårt att svälja?",
+   "answer_start": 17.08,
+   "answer_lang": "en",
+   "answer_text": "You have had upper stomach pain and acid regurgitation for six months. Have you lost weight or had difficulty swallowing?",
+   "end": 25.39
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 26.89,
+   "orig_lang": "en",
+   "orig_text": "I have lost three kilos because food feels as if it sticks behind my breastbone, especially bread and meat.",
+   "answer_start": 40.21,
+   "answer_lang": "sv",
+   "answer_text": "Jag har gått ner tre kilo eftersom maten känns som den fastnar bakom bröstbenet, särskilt bröd och kött.",
+   "end": 48.19
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 49.69,
+   "orig_lang": "sv",
+   "orig_text": "Det är alarmsymtom, så vi gör gastroskopi inom två veckor. Blodvärdet är 128 och järnet lågt, vilket kan tyda på långsam blödning.",
+   "answer_start": 72.81,
+   "answer_lang": "en",
+   "answer_text": "Those are alarm symptoms, so we will do a gastroscopy within two weeks. Your haemoglobin is one hundred twenty-eight and iron low, which can suggest slow bleeding.",
+   "end": 84.33
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 85.83,
+   "orig_lang": "en",
+   "orig_text": "How is the examination done? I am afraid of choking.",
+   "answer_start": 95.97,
+   "answer_lang": "sv",
+   "answer_text": "Hur går undersökningen till? Jag är rädd för att kvävas.",
+   "end": 102.07
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 103.57,
+   "orig_lang": "sv",
+   "orig_text": "En tunn slang med kamera, cirka nio millimeter, förs via munnen ner i matstrupe, mage och tolvfingertarm. Det tar fem till tio minuter och luftvägen förblir fri.",
+   "answer_start": 127.73,
+   "answer_lang": "en",
+   "answer_text": "A thin tube with a camera, about nine millimetres, is passed via the mouth down into the oesophagus, stomach and duodenum. It takes five to ten minutes and the airway remains free.",
+   "end": 140.6
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 142.1,
+   "orig_lang": "en",
+   "orig_text": "Can I have sedative medicine? I take the blood thinner apixaban.",
+   "answer_start": 152.47,
+   "answer_lang": "sv",
+   "answer_text": "Får jag lugnande medicin? Jag tar blodförtunnande apixaban.",
+   "end": 159.27
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 160.77,
+   "orig_lang": "sv",
+   "orig_text": "Ja, midazolam 2,5 milligram intravenöst och bedövningsspray i svalget. Apixaban pausas normalt ett dygn före biopsier; vi ger skriftliga instruktioner.",
+   "answer_start": 185.91,
+   "answer_lang": "en",
+   "answer_text": "Yes, midazolam, two point five milligrams intravenously, and anaesthetic spray in the throat. Apixaban is normally paused for one day before biopsies; we will give written instructions.",
+   "end": 199.73
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 201.23,
+   "orig_lang": "en",
+   "orig_text": "How long do I have to fast? I have diabetes and take metformin.",
+   "answer_start": 212.26,
+   "answer_lang": "sv",
+   "answer_text": "Hur länge måste jag fasta? Jag har diabetes och tar metformin.",
+   "end": 218.81
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 220.31,
+   "orig_lang": "sv",
+   "orig_text": "Ingen mat sex timmar före och ingen dryck två timmar före. Ta inte metformin på undersökningsmorgonen och kontrollera blodsockret.",
+   "answer_start": 239.71,
+   "answer_lang": "en",
+   "answer_text": "No food for six hours before and no drink for two hours before. Do not take metformin on the morning of the examination and check your blood sugar.",
+   "end": 249.86
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 251.36,
+   "orig_lang": "en",
+   "orig_text": "What are you looking for? Could it be cancer?",
+   "answer_start": 259.35,
+   "answer_lang": "sv",
+   "answer_text": "Vad letar ni efter? Kan det vara cancer?",
+   "end": 264.42
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 265.92,
+   "orig_lang": "sv",
+   "orig_text": "Vi letar efter inflammation, magsår, refluxskador, förträngning och tumör. Vävnadsprover tas för Helicobacter pylori och mikroskopi.",
+   "answer_start": 289.14,
+   "answer_lang": "en",
+   "answer_text": "We look for inflammation, stomach ulcer, reflux damage, narrowing and tumour. Tissue samples are taken for Helicobacter pylori and microscopy.",
+   "end": 300.16
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 301.66,
+   "orig_lang": "en",
+   "orig_text": "If you find an ulcer, what happens then?",
+   "answer_start": 308.21,
+   "answer_lang": "sv",
+   "answer_text": "Om ni hittar ett sår, vad händer då?",
+   "end": 311.57
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 313.07,
+   "orig_lang": "sv",
+   "orig_text": "Vid bakterier ges antibiotika i sju till fjorton dagar plus syrahämmande omeprazol 20 milligram två gånger dagligen. Kontrollgastroskopi efter åtta veckor vid magsår.",
+   "answer_start": 337.38,
+   "answer_lang": "en",
+   "answer_text": "With bacteria, antibiotics are given for seven to fourteen days plus acid-suppressing omeprazole, twenty milligrams twice daily. A check gastroscopy after eight weeks for stomach ulcer.",
+   "end": 350.2
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 351.7,
+   "orig_lang": "en",
+   "orig_text": "Can I drive home after the sedative?",
+   "answer_start": 357.91,
+   "answer_lang": "sv",
+   "answer_text": "Får jag köra bil hem efter lugnande?",
+   "end": 361.65
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 363.15,
+   "orig_lang": "sv",
+   "orig_text": "Nej, inte på 24 timmar. Ta med en anhörig eller åk taxi. Halsen kan vara öm ett dygn och rapningar är vanliga.",
+   "answer_start": 385.36,
+   "answer_lang": "en",
+   "answer_text": "No, not for twenty-four hours. Bring a relative or take a taxi. Your throat can be sore for a day and burping is common.",
+   "end": 395.11
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 396.61,
+   "orig_lang": "en",
+   "orig_text": "What complications are there, and when do I get the sample results?",
+   "answer_start": 405.81,
+   "answer_lang": "sv",
+   "answer_text": "Vilka komplikationer finns, och när får jag svar på proverna?",
+   "end": 410.71
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 412.21,
+   "orig_lang": "sv",
+   "orig_text": "Blödning eller perforation är ovanligt, under en på tusen. Proverna besvaras inom tio till fjorton dagar och vi ringer dig.",
+   "answer_start": 431.74,
+   "answer_lang": "en",
+   "answer_text": "Bleeding or perforation is uncommon, under one in a thousand. The samples are answered within ten to fourteen days and we will call you.",
+   "end": 441.58
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 443.08,
+   "orig_lang": "en",
+   "orig_text": "Then I will fast from two o'clock at night and arrange a lift home.",
+   "answer_start": 451.63,
+   "answer_lang": "sv",
+   "answer_text": "Då fastar jag från klockan två på natten och ordnar skjuts hem.",
+   "end": 456.53
+  }
+ ],
+ "duration": 458.83
+}

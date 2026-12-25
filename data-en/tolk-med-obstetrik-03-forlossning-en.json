@@ -1,0 +1,316 @@
+{
+ "title": "产科：分娩计划 (Obstetrik – förlossningsplan)",
+ "lang": "en",
+ "priority": 84,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du är i vecka trettionio. I dag går vi igenom förlossningsplanen, smärtlindring och vad som händer om förlossningen drar ut på tiden.",
+   "en": "You are at week thirty-nine. Today we go through the birth plan, pain relief and what happens if labour drags on."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vill helst föda vaginalt och undvika kejsarsnitt om det inte är nödvändigt. Min man ska vara med hela tiden.",
+   "en": "I would prefer to give birth vaginally and avoid caesarean section if it is not necessary. My husband will be present the whole time."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det skriver vi in. När värkarna kommer var femte minut i en timme, eller vattnet går, ringer ni förlossningen på numret i journalen.",
+   "en": "We will write that in. When contractions come every five minutes for an hour, or your waters break, call the delivery ward on the number in your record."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilken smärtlindring kan jag få? Jag är rädd för epiduralnålen i ryggen.",
+   "en": "What pain relief can I get? I am afraid of the epidural needle in my back."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Alternativ är lustgas, bad, akupunktur, morfinliknande läkemedel och epidural. Epidural ger bäst lindring men kan förlänga utdrivningsskedet med ungefär en timme.",
+   "en": "Alternatives are nitrous oxide, bath, acupuncture, morphine-like medicines and epidural. Epidural gives the best relief but can prolong the pushing stage by about an hour."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om jag väljer epidural, kan jag ändå gå upp och röra mig?",
+   "en": "If I choose epidural, can I still get up and move?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Benstyrkan påverkas ofta, så de flesta stannar i sängen eller sitter på en pall. Vi övervakar barnet med CTG kontinuerligt då.",
+   "en": "Leg strength is often affected, so most people stay in bed or sit on a stool. We monitor the baby with CTG continuously then."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad betyder det om barnets hjärtljud går ner under värkarna?",
+   "en": "What does it mean if the baby's heart rate goes down during contractions?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Korta nedgångar är vanliga. Om mönstret tyder på syrebrist tar vi ett blodprov från barnets skalp eller påskyndar förlossningen.",
+   "en": "Short dips are common. If the pattern suggests oxygen deficiency we take a blood sample from the baby's scalp or speed up the birth."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När använder ni sugklocka, och är det farligt för barnet?",
+   "en": "When do you use a vacuum extractor, and is it dangerous for the baby?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Sugklocka används om utdrivningen pågår över två timmar eller barnet behöver komma ut snabbt. Det kan ge en svullnad på huvudet som går tillbaka på några dagar.",
+   "en": "A vacuum extractor is used if pushing lasts over two hours or the baby needs to come out quickly. It can cause a swelling on the head that goes back in a few days."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag vill inte bli klippt i mellangården om det går att undvika. Hur förebygger ni bristningar?",
+   "en": "I do not want an episiotomy if it can be avoided. How do you prevent tears?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi klipper bara vid medicinsk indikation. Varma kompresser och långsamt framfödande minskar risken för svåra bristningar av grad tre och fyra.",
+   "en": "We only cut with a medical indication. Warm compresses and slow delivery reduce the risk of severe tears of grade three and four."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan barnet ligga hud mot hud direkt, och får min man klippa navelsträngen?",
+   "en": "Can the baby lie skin-to-skin straight away, and can my husband cut the umbilical cord?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, om barnet mår bra läggs det på ditt bröst direkt och vi väntar minst en minut innan navelsträngen klampas. Din man får gärna klippa.",
+   "en": "Yes, if the baby is well it is placed on your chest straight away and we wait at least a minute before the cord is clamped. Your husband is welcome to cut it."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Om det blir akut kejsarsnitt, får jag vara vaken med ryggbedövning?",
+   "en": "If there is an emergency caesarean, can I be awake with spinal anaesthesia?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "I de flesta fall ja, med spinalbedövning. Bara vid mycket bråttom eller om bedövningen inte fungerar söver vi dig helt.",
+   "en": "In most cases yes, with spinal anaesthesia. Only with great urgency or if the anaesthesia does not work do we put you fully to sleep."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Det känns tryggt. Skriv in att jag vill ha tolk vid viktiga beslut, även mitt i natten.",
+   "en": "It feels reassuring. Write in that I want an interpreter for important decisions, even in the middle of the night."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du är i vecka trettionio. I dag går vi igenom förlossningsplanen, smärtlindring och vad som händer om förlossningen drar ut på tiden.",
+   "answer_start": 19.47,
+   "answer_lang": "en",
+   "answer_text": "You are at week thirty-nine. Today we go through the birth plan, pain relief and what happens if labour drags on.",
+   "end": 27.8
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 29.3,
+   "orig_lang": "en",
+   "orig_text": "I would prefer to give birth vaginally and avoid caesarean section if it is not necessary. My husband will be present the whole time.",
+   "answer_start": 46.41,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill helst föda vaginalt och undvika kejsarsnitt om det inte är nödvändigt. Min man ska vara med hela tiden.",
+   "end": 55.54
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 57.04,
+   "orig_lang": "sv",
+   "orig_text": "Det skriver vi in. När värkarna kommer var femte minut i en timme, eller vattnet går, ringer ni förlossningen på numret i journalen.",
+   "answer_start": 76.37,
+   "answer_lang": "en",
+   "answer_text": "We will write that in. When contractions come every five minutes for an hour, or your waters break, call the delivery ward on the number in your record.",
+   "end": 86.35
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 87.85,
+   "orig_lang": "en",
+   "orig_text": "What pain relief can I get? I am afraid of the epidural needle in my back.",
+   "answer_start": 99.95,
+   "answer_lang": "sv",
+   "answer_text": "Vilken smärtlindring kan jag få? Jag är rädd för epiduralnålen i ryggen.",
+   "end": 106.99
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 108.49,
+   "orig_lang": "sv",
+   "orig_text": "Alternativ är lustgas, bad, akupunktur, morfinliknande läkemedel och epidural. Epidural ger bäst lindring men kan förlänga utdrivningsskedet med ungefär en timme.",
+   "answer_start": 134.3,
+   "answer_lang": "en",
+   "answer_text": "Alternatives are nitrous oxide, bath, acupuncture, morphine-like medicines and epidural. Epidural gives the best relief but can prolong the pushing stage by about an hour.",
+   "end": 146.8
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 148.3,
+   "orig_lang": "en",
+   "orig_text": "If I choose epidural, can I still get up and move?",
+   "answer_start": 156.15,
+   "answer_lang": "sv",
+   "answer_text": "Om jag väljer epidural, kan jag ändå gå upp och röra mig?",
+   "end": 161.33
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 162.83,
+   "orig_lang": "sv",
+   "orig_text": "Benstyrkan påverkas ofta, så de flesta stannar i sängen eller sitter på en pall. Vi övervakar barnet med CTG kontinuerligt då.",
+   "answer_start": 182.56,
+   "answer_lang": "en",
+   "answer_text": "Leg strength is often affected, so most people stay in bed or sit on a stool. We monitor the baby with CTG continuously then.",
+   "end": 192.42
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 193.92,
+   "orig_lang": "en",
+   "orig_text": "What does it mean if the baby's heart rate goes down during contractions?",
+   "answer_start": 203.12,
+   "answer_lang": "sv",
+   "answer_text": "Vad betyder det om barnets hjärtljud går ner under värkarna?",
+   "end": 208.14
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 209.64,
+   "orig_lang": "sv",
+   "orig_text": "Korta nedgångar är vanliga. Om mönstret tyder på syrebrist tar vi ett blodprov från barnets skalp eller påskyndar förlossningen.",
+   "answer_start": 228.23,
+   "answer_lang": "en",
+   "answer_text": "Short dips are common. If the pattern suggests oxygen deficiency we take a blood sample from the baby's scalp or speed up the birth.",
+   "end": 237.78
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 239.28,
+   "orig_lang": "en",
+   "orig_text": "When do you use a vacuum extractor, and is it dangerous for the baby?",
+   "answer_start": 248.76,
+   "answer_lang": "sv",
+   "answer_text": "När använder ni sugklocka, och är det farligt för barnet?",
+   "end": 253.53
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 255.03,
+   "orig_lang": "sv",
+   "orig_text": "Sugklocka används om utdrivningen pågår över två timmar eller barnet behöver komma ut snabbt. Det kan ge en svullnad på huvudet som går tillbaka på några dagar.",
+   "answer_start": 276.75,
+   "answer_lang": "en",
+   "answer_text": "A vacuum extractor is used if pushing lasts over two hours or the baby needs to come out quickly. It can cause a swelling on the head that goes back in a few days.",
+   "end": 287.6
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 289.1,
+   "orig_lang": "en",
+   "orig_text": "I do not want an episiotomy if it can be avoided. How do you prevent tears?",
+   "answer_start": 301.2,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill inte bli klippt i mellangården om det går att undvika. Hur förebygger ni bristningar?",
+   "end": 309.11
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 310.61,
+   "orig_lang": "sv",
+   "orig_text": "Vi klipper bara vid medicinsk indikation. Varma kompresser och långsamt framfödande minskar risken för svåra bristningar av grad tre och fyra.",
+   "answer_start": 331.68,
+   "answer_lang": "en",
+   "answer_text": "We only cut with a medical indication. Warm compresses and slow delivery reduce the risk of severe tears of grade three and four.",
+   "end": 340.99
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 342.49,
+   "orig_lang": "en",
+   "orig_text": "Can the baby lie skin-to-skin straight away, and can my husband cut the umbilical cord?",
+   "answer_start": 353.66,
+   "answer_lang": "sv",
+   "answer_text": "Kan barnet ligga hud mot hud direkt, och får min man klippa navelsträngen?",
+   "end": 359.45
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 360.95,
+   "orig_lang": "sv",
+   "orig_text": "Ja, om barnet mår bra läggs det på ditt bröst direkt och vi väntar minst en minut innan navelsträngen klampas. Din man får gärna klippa.",
+   "answer_start": 380.29,
+   "answer_lang": "en",
+   "answer_text": "Yes, if the baby is well it is placed on your chest straight away and we wait at least a minute before the cord is clamped. Your husband is welcome to cut it.",
+   "end": 390.7
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 392.2,
+   "orig_lang": "en",
+   "orig_text": "If there is an emergency caesarean, can I be awake with spinal anaesthesia?",
+   "answer_start": 402.2,
+   "answer_lang": "sv",
+   "answer_text": "Om det blir akut kejsarsnitt, får jag vara vaken med ryggbedövning?",
+   "end": 407.73
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 409.23,
+   "orig_lang": "sv",
+   "orig_text": "I de flesta fall ja, med spinalbedövning. Bara vid mycket bråttom eller om bedövningen inte fungerar söver vi dig helt.",
+   "answer_start": 427.44,
+   "answer_lang": "en",
+   "answer_text": "In most cases yes, with spinal anaesthesia. Only with great urgency or if the anaesthesia does not work do we put you fully to sleep.",
+   "end": 437.25
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 438.75,
+   "orig_lang": "en",
+   "orig_text": "It feels reassuring. Write in that I want an interpreter for important decisions, even in the middle of the night.",
+   "answer_start": 453.8,
+   "answer_lang": "sv",
+   "answer_text": "Det känns tryggt. Skriv in att jag vill ha tolk vid viktiga beslut, även mitt i natten.",
+   "end": 461.39
+  }
+ ],
+ "duration": 463.72
+}

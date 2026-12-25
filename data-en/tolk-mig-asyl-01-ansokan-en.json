@@ -1,0 +1,299 @@
+{
+ "title": "提交庇护申请 (Ansökan om asyl)",
+ "lang": "en",
+ "priority": 999,
+ "turns": [
+  {
+   "speaker": "soc",
+   "sv": "Välkommen till Migrationsverket. Du har sagt att du vill ansöka om asyl i Sverige, stämmer det?",
+   "en": "Welcome to the Swedish Migration Agency. You have said you want to apply for asylum in Sweden, is that correct?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Ja, jag kom till Sverige i går och jag vågar inte åka tillbaka till mitt hemland.",
+   "en": "Yes, I arrived in Sweden yesterday and I don't dare return to my home country."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Då registrerar vi din ansökan i dag. Först behöver jag ditt fullständiga namn, födelsedatum och medborgarskap.",
+   "en": "Then we'll register your application today. First I need your full name, date of birth and citizenship."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag heter Li Wei, född den 14 mars 1992. Jag har inget pass, det tog smugglaren.",
+   "en": "My name is Li Wei, born on 14 March 1992. I don't have a passport, the smuggler took it."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Det är viktigt att du berättar sanningen om din identitet. Har du någon annan handling, till exempel id-kort eller körkort?",
+   "en": "It's very important that you tell the truth about your identity. Do you have any other documents, such as an ID card or driving licence?"
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag har bara en kopia av mitt id-kort i telefonen. Originalet ligger kvar hemma hos min mamma.",
+   "en": "I only have a copy of my ID card on my phone. The original is at my mother's home."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Vi tar dina fingeravtryck och ett foto. Fingeravtrycken kontrolleras i Eurodac för att se om du sökt asyl i ett annat EU-land.",
+   "en": "We'll take your fingerprints and a photo. The fingerprints are checked in the Eurodac system to see whether you've applied for asylum in another EU country."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag reste genom Tyskland men jag sökte aldrig asyl där. Jag stannade bara två nätter.",
+   "en": "I passed through Germany but never applied for asylum there. I only stayed two nights."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du får ett LMA-kort som visar att du är asylsökande. Kortet ska du alltid ha med dig och visa vid kontakt med myndigheter.",
+   "en": "You'll receive an LMA card proving you're an asylum seeker. Carry this card with you and show it when dealing with authorities."
+  },
+  {
+   "speaker": "client",
+   "sv": "Får jag arbeta medan jag väntar på beslut? Jag vill försörja mig själv.",
+   "en": "Can I work while waiting for the decision? I want to support myself."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Om du lämnat in pass eller andra identitetshandlingar kan du få undantag från kravet på arbetstillstånd, så kallat AT-UND. Utan handlingar är det svårare.",
+   "en": "If you submit a passport or other identity documents, you can get an exemption from the work permit requirement, known as AT-UND. Without documents it's more difficult."
+  },
+  {
+   "speaker": "client",
+   "sv": "Var ska jag bo? Jag känner ingen i Sverige och har nästan inga pengar kvar.",
+   "en": "Where will I live? I don't know anyone in Sweden, and my money has almost run out."
+  },
+  {
+   "speaker": "soc",
+   "sv": "Migrationsverket erbjuder tillfälligt boende på en anläggning. Du kan också ordna eget boende, men då får du ingen hyresersättning.",
+   "en": "The Migration Agency offers temporary accommodation. You can also arrange your own housing, but then there's no rent subsidy."
+  },
+  {
+   "speaker": "client",
+   "sv": "Jag tar gärna boendet ni erbjuder. När får jag berätta varför jag flytt?",
+   "en": "I'd like to accept the housing you offer. When can I tell you why I fled?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Du kommer att kallas till en asylutredning inom några veckor. Då får du berätta utförligt om dina skäl, med tolk och offentligt biträde.",
+   "en": "Within a few weeks you'll be summoned to an asylum investigation. Then you can describe your grounds in detail with an interpreter and public counsel present."
+  },
+  {
+   "speaker": "client",
+   "sv": "Tack. Ska jag ta med kopian av id-kortet och andra papper till utredningen?",
+   "en": "Thank you. Should I bring the copy of my ID card and other documents to the investigation?"
+  },
+  {
+   "speaker": "soc",
+   "sv": "Ja, ta med allt som kan styrka din identitet och dina skäl. Om din adress eller ditt telefonnummer ändras måste du genast meddela oss.",
+   "en": "Yes, bring everything that can prove your identity and grounds. If your address or phone number changes, you must notify us immediately."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till Migrationsverket. Du har sagt att du vill ansöka om asyl i Sverige, stämmer det?",
+   "answer_start": 15.87,
+   "answer_lang": "en",
+   "answer_text": "Welcome to the Swedish Migration Agency. You have said you want to apply for asylum in Sweden, is that correct?",
+   "end": 24.0
+  },
+  {
+   "turn": 2,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 25.5,
+   "orig_lang": "en",
+   "orig_text": "Yes, I arrived in Sweden yesterday and I don't dare return to my home country.",
+   "answer_start": 36.15,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag kom till Sverige i går och jag vågar inte åka tillbaka till mitt hemland.",
+   "end": 41.85
+  },
+  {
+   "turn": 3,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 43.35,
+   "orig_lang": "sv",
+   "orig_text": "Då registrerar vi din ansökan i dag. Först behöver jag ditt fullständiga namn, födelsedatum och medborgarskap.",
+   "answer_start": 60.92,
+   "answer_lang": "en",
+   "answer_text": "Then we'll register your application today. First I need your full name, date of birth and citizenship.",
+   "end": 68.48
+  },
+  {
+   "turn": 4,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 69.98,
+   "orig_lang": "en",
+   "orig_text": "My name is Li Wei, born on 14 March 1992. I don't have a passport, the smuggler took it.",
+   "answer_start": 86.58,
+   "answer_lang": "sv",
+   "answer_text": "Jag heter Li Wei, född den 14 mars 1992. Jag har inget pass, det tog smugglaren.",
+   "end": 95.61
+  },
+  {
+   "turn": 5,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 97.11,
+   "orig_lang": "sv",
+   "orig_text": "Det är viktigt att du berättar sanningen om din identitet. Har du någon annan handling, till exempel id-kort eller körkort?",
+   "answer_start": 115.74,
+   "answer_lang": "en",
+   "answer_text": "It's very important that you tell the truth about your identity. Do you have any other documents, such as an ID card or driving licence?",
+   "end": 125.37
+  },
+  {
+   "turn": 6,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 126.87,
+   "orig_lang": "en",
+   "orig_text": "I only have a copy of my ID card on my phone. The original is at my mother's home.",
+   "answer_start": 140.1,
+   "answer_lang": "sv",
+   "answer_text": "Jag har bara en kopia av mitt id-kort i telefonen. Originalet ligger kvar hemma hos min mamma.",
+   "end": 148.34
+  },
+  {
+   "turn": 7,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 149.84,
+   "orig_lang": "sv",
+   "orig_text": "Vi tar dina fingeravtryck och ett foto. Fingeravtrycken kontrolleras i Eurodac för att se om du sökt asyl i ett annat EU-land.",
+   "answer_start": 169.27,
+   "answer_lang": "en",
+   "answer_text": "We'll take your fingerprints and a photo. The fingerprints are checked in the Eurodac system to see whether you've applied for asylum in another EU country.",
+   "end": 179.18
+  },
+  {
+   "turn": 8,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 180.68,
+   "orig_lang": "en",
+   "orig_text": "I passed through Germany but never applied for asylum there. I only stayed two nights.",
+   "answer_start": 193.35,
+   "answer_lang": "sv",
+   "answer_text": "Jag reste genom Tyskland men jag sökte aldrig asyl där. Jag stannade bara två nätter.",
+   "end": 200.98
+  },
+  {
+   "turn": 9,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 202.48,
+   "orig_lang": "sv",
+   "orig_text": "Du får ett LMA-kort som visar att du är asylsökande. Kortet ska du alltid ha med dig och visa vid kontakt med myndigheter.",
+   "answer_start": 220.71,
+   "answer_lang": "en",
+   "answer_text": "You'll receive an LMA card proving you're an asylum seeker. Carry this card with you and show it when dealing with authorities.",
+   "end": 229.33
+  },
+  {
+   "turn": 10,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 230.83,
+   "orig_lang": "en",
+   "orig_text": "Can I work while waiting for the decision? I want to support myself.",
+   "answer_start": 241.58,
+   "answer_lang": "sv",
+   "answer_text": "Får jag arbeta medan jag väntar på beslut? Jag vill försörja mig själv.",
+   "end": 248.45
+  },
+  {
+   "turn": 11,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 249.95,
+   "orig_lang": "sv",
+   "orig_text": "Om du lämnat in pass eller andra identitetshandlingar kan du få undantag från kravet på arbetstillstånd, så kallat AT-UND. Utan handlingar är det svårare.",
+   "answer_start": 271.77,
+   "answer_lang": "en",
+   "answer_text": "If you submit a passport or other identity documents, you can get an exemption from the work permit requirement, known as AT-UND. Without documents it's more difficult.",
+   "end": 283.79
+  },
+  {
+   "turn": 12,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 285.29,
+   "orig_lang": "en",
+   "orig_text": "Where will I live? I don't know anyone in Sweden, and my money has almost run out.",
+   "answer_start": 297.49,
+   "answer_lang": "sv",
+   "answer_text": "Var ska jag bo? Jag känner ingen i Sverige och har nästan inga pengar kvar.",
+   "end": 304.17
+  },
+  {
+   "turn": 13,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 305.67,
+   "orig_lang": "sv",
+   "orig_text": "Migrationsverket erbjuder tillfälligt boende på en anläggning. Du kan också ordna eget boende, men då får du ingen hyresersättning.",
+   "answer_start": 324.86,
+   "answer_lang": "en",
+   "answer_text": "The Migration Agency offers temporary accommodation. You can also arrange your own housing, but then there's no rent subsidy.",
+   "end": 333.77
+  },
+  {
+   "turn": 14,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 335.27,
+   "orig_lang": "en",
+   "orig_text": "I'd like to accept the housing you offer. When can I tell you why I fled?",
+   "answer_start": 346.39,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar gärna boendet ni erbjuder. När får jag berätta varför jag flytt?",
+   "end": 353.31
+  },
+  {
+   "turn": 15,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 354.81,
+   "orig_lang": "sv",
+   "orig_text": "Du kommer att kallas till en asylutredning inom några veckor. Då får du berätta utförligt om dina skäl, med tolk och offentligt biträde.",
+   "answer_start": 374.56,
+   "answer_lang": "en",
+   "answer_text": "Within a few weeks you'll be summoned to an asylum investigation. Then you can describe your grounds in detail with an interpreter and public counsel present.",
+   "end": 384.64
+  },
+  {
+   "turn": 16,
+   "speaker": "client",
+   "direction": "en->sv",
+   "start": 386.14,
+   "orig_lang": "en",
+   "orig_text": "Thank you. Should I bring the copy of my ID card and other documents to the investigation?",
+   "answer_start": 398.9,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Ska jag ta med kopian av id-kortet och andra papper till utredningen?",
+   "end": 405.58
+  },
+  {
+   "turn": 17,
+   "speaker": "soc",
+   "direction": "sv->en",
+   "start": 407.08,
+   "orig_lang": "sv",
+   "orig_text": "Ja, ta med allt som kan styrka din identitet och dina skäl. Om din adress eller ditt telefonnummer ändras måste du genast meddela oss.",
+   "answer_start": 427.16,
+   "answer_lang": "en",
+   "answer_text": "Yes, bring everything that can prove your identity and grounds. If your address or phone number changes, you must notify us immediately.",
+   "end": 436.93
+  }
+ ],
+ "duration": 439.19
+}

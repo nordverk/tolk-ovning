@@ -1,0 +1,316 @@
+{
+ "title": "康复医学：长期疼痛康复 (Rehabilitering – långvarig smärta)",
+ "lang": "en",
+ "priority": 97,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du har haft ländryggssmärta i fyra år efter diskbråcket. Hur påverkar smärtan vardagen nu?",
+   "en": "You have had lower back pain for four years after the slipped disc. How does the pain affect everyday life now?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Smärtan är sex av tio de flesta dagar. Jag undviker att lyfta, sitta länge och träffa vänner eftersom jag är rädd att det ska bli värre.",
+   "en": "The pain is six out of ten most days. I avoid lifting, sitting for long and meeting friends because I am afraid it will get worse."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Rädsla för rörelse, så kallad kinesiofobi, gör ofta smärtan mer långvarig. Magnetröntgen visar inga nya skador och ingen nervpåverkan.",
+   "en": "Fear of movement, so-called kinesiophobia, often makes pain more long-lasting. MRI shows no new damage and no nerve involvement."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag tar tramadol hundra milligram tre gånger om dagen, men effekten har blivit sämre.",
+   "en": "I take tramadol, one hundred milligrams three times a day, but the effect has become worse."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vid långvarig smärta ger opioider ofta tolerans och biverkningar utan bättre funktion. Vi trappar ner långsamt, tio procent varannan vecka, med stöd.",
+   "en": "With long-term pain, opioids often give tolerance and side effects without better function. We taper slowly, ten percent every two weeks, with support."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag är rädd för abstinens och för att smärtan ska explodera.",
+   "en": "I am afraid of withdrawal and of the pain exploding."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Nedtrappningen är långsam och vi följer upp varje vecka. Du får en plan för svåra dagar med värme, promenad och avslappning i stället för extra tabletter.",
+   "en": "The taper is slow and we follow up every week. You get a plan for difficult days with heat, walks and relaxation instead of extra tablets."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad innebär multimodal rehabilitering som ni föreslår?",
+   "en": "What does multimodal rehabilitation, which you suggest, involve?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är ett teamprogram i åtta veckor: fysioterapi med gradvis träning, KBT för smärthantering, arbetsterapeut och läkare. Målet är funktion, inte nödvändigtvis noll smärta.",
+   "en": "It is a team programme for eight weeks: physiotherapy with gradual training, CBT for pain management, occupational therapist and doctor. The goal is function, not necessarily zero pain."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag arbetar halvtid som lagerarbetare och är sjukskriven resten. Chefen vill veta när jag kan öka.",
+   "en": "I work half time as a warehouse worker and am signed off sick for the rest. My manager wants to know when I can increase."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Vi gör en arbetsförmågebedömning och pratar med arbetsgivaren om anpassningar: lyfthjälpmedel, variation och pauser var trettionde minut.",
+   "en": "We do a work capacity assessment and talk to your employer about adjustments: lifting aids, variation and breaks every thirty minutes."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Sömnen är dålig. Jag vaknar fyra gånger per natt och är trött på dagen.",
+   "en": "Sleep is poor. I wake up four times a night and am tired during the day."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Sömn, stress och smärta förstärker varandra. Vi arbetar med sömnhygien och pacing, att dela upp aktiviteter i lagom doser.",
+   "en": "Sleep, stress and pain reinforce each other. We work with sleep hygiene and pacing, dividing activities into suitable doses."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Hjälper TENS-apparaten som grannen lånade ut?",
+   "en": "Does the TENS device my neighbour lent me help?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "TENS kan lindra tillfälligt för vissa och är ofarlig att prova tjugo minuter åt gången. Se det som ett komplement, inte en ersättning för träning.",
+   "en": "TENS can relieve temporarily for some people and is harmless to try twenty minutes at a time. See it as a complement, not a replacement for training."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag för smärtdagbok i mobilen. Ska jag fortsätta?",
+   "en": "I keep a pain diary on my phone. Should I continue?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, men registrera också vad du klarat av, inte bara smärtnivån. Framsteg syns ofta först i funktionen.",
+   "en": "Yes, but also register what you have managed, not only the pain level. Progress often shows first in function."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Okej, jag provar programmet. Jag vill kunna leka med barnbarnen igen.",
+   "en": "Okay, I will try the programme. I want to be able to play with my grandchildren again."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du har haft ländryggssmärta i fyra år efter diskbråcket. Hur påverkar smärtan vardagen nu?",
+   "answer_start": 15.82,
+   "answer_lang": "en",
+   "answer_text": "You have had lower back pain for four years after the slipped disc. How does the pain affect everyday life now?",
+   "end": 23.62
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 25.12,
+   "orig_lang": "en",
+   "orig_text": "The pain is six out of ten most days. I avoid lifting, sitting for long and meeting friends because I am afraid it will get worse.",
+   "answer_start": 42.61,
+   "answer_lang": "sv",
+   "answer_text": "Smärtan är sex av tio de flesta dagar. Jag undviker att lyfta, sitta länge och träffa vänner eftersom jag är rädd att det ska bli värre.",
+   "end": 53.39
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 54.89,
+   "orig_lang": "sv",
+   "orig_text": "Rädsla för rörelse, så kallad kinesiofobi, gör ofta smärtan mer långvarig. Magnetröntgen visar inga nya skador och ingen nervpåverkan.",
+   "answer_start": 76.43,
+   "answer_lang": "en",
+   "answer_text": "Fear of movement, so-called kinesiophobia, often makes pain more long-lasting. MRI shows no new damage and no nerve involvement.",
+   "end": 86.53
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 88.03,
+   "orig_lang": "en",
+   "orig_text": "I take tramadol, one hundred milligrams three times a day, but the effect has become worse.",
+   "answer_start": 100.04,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar tramadol hundra milligram tre gånger om dagen, men effekten har blivit sämre.",
+   "end": 106.62
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 108.12,
+   "orig_lang": "sv",
+   "orig_text": "Vid långvarig smärta ger opioider ofta tolerans och biverkningar utan bättre funktion. Vi trappar ner långsamt, tio procent varannan vecka, med stöd.",
+   "answer_start": 130.74,
+   "answer_lang": "en",
+   "answer_text": "With long-term pain, opioids often give tolerance and side effects without better function. We taper slowly, ten percent every two weeks, with support.",
+   "end": 141.87
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 143.37,
+   "orig_lang": "en",
+   "orig_text": "I am afraid of withdrawal and of the pain exploding.",
+   "answer_start": 151.07,
+   "answer_lang": "sv",
+   "answer_text": "Jag är rädd för abstinens och för att smärtan ska explodera.",
+   "end": 155.96
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 157.46,
+   "orig_lang": "sv",
+   "orig_text": "Nedtrappningen är långsam och vi följer upp varje vecka. Du får en plan för svåra dagar med värme, promenad och avslappning i stället för extra tabletter.",
+   "answer_start": 179.18,
+   "answer_lang": "en",
+   "answer_text": "The taper is slow and we follow up every week. You get a plan for difficult days with heat, walks and relaxation instead of extra tablets.",
+   "end": 189.02
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 190.52,
+   "orig_lang": "en",
+   "orig_text": "What does multimodal rehabilitation, which you suggest, involve?",
+   "answer_start": 200.0,
+   "answer_lang": "sv",
+   "answer_text": "Vad innebär multimodal rehabilitering som ni föreslår?",
+   "end": 204.94
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 206.44,
+   "orig_lang": "sv",
+   "orig_text": "Det är ett teamprogram i åtta veckor: fysioterapi med gradvis träning, KBT för smärthantering, arbetsterapeut och läkare. Målet är funktion, inte nödvändigtvis noll smärta.",
+   "answer_start": 232.93,
+   "answer_lang": "en",
+   "answer_text": "It is a team programme for eight weeks: physiotherapy with gradual training, CBT for pain management, occupational therapist and doctor. The goal is function, not necessarily zero pain.",
+   "end": 246.63
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 248.13,
+   "orig_lang": "en",
+   "orig_text": "I work half time as a warehouse worker and am signed off sick for the rest. My manager wants to know when I can increase.",
+   "answer_start": 263.93,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetar halvtid som lagerarbetare och är sjukskriven resten. Chefen vill veta när jag kan öka.",
+   "end": 272.98
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 274.48,
+   "orig_lang": "sv",
+   "orig_text": "Vi gör en arbetsförmågebedömning och pratar med arbetsgivaren om anpassningar: lyfthjälpmedel, variation och pauser var trettionde minut.",
+   "answer_start": 292.65,
+   "answer_lang": "en",
+   "answer_text": "We do a work capacity assessment and talk to your employer about adjustments: lifting aids, variation and breaks every thirty minutes.",
+   "end": 301.94
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 303.44,
+   "orig_lang": "en",
+   "orig_text": "Sleep is poor. I wake up four times a night and am tired during the day.",
+   "answer_start": 315.31,
+   "answer_lang": "sv",
+   "answer_text": "Sömnen är dålig. Jag vaknar fyra gånger per natt och är trött på dagen.",
+   "end": 322.47
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 323.97,
+   "orig_lang": "sv",
+   "orig_text": "Sömn, stress och smärta förstärker varandra. Vi arbetar med sömnhygien och pacing, att dela upp aktiviteter i lagom doser.",
+   "answer_start": 344.43,
+   "answer_lang": "en",
+   "answer_text": "Sleep, stress and pain reinforce each other. We work with sleep hygiene and pacing, dividing activities into suitable doses.",
+   "end": 354.43
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 355.93,
+   "orig_lang": "en",
+   "orig_text": "Does the TENS device my neighbour lent me help?",
+   "answer_start": 362.7,
+   "answer_lang": "sv",
+   "answer_text": "Hjälper TENS-apparaten som grannen lånade ut?",
+   "end": 367.14
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 368.64,
+   "orig_lang": "sv",
+   "orig_text": "TENS kan lindra tillfälligt för vissa och är ofarlig att prova tjugo minuter åt gången. Se det som ett komplement, inte en ersättning för träning.",
+   "answer_start": 389.16,
+   "answer_lang": "en",
+   "answer_text": "TENS can relieve temporarily for some people and is harmless to try twenty minutes at a time. See it as a complement, not a replacement for training.",
+   "end": 399.29
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 400.79,
+   "orig_lang": "en",
+   "orig_text": "I keep a pain diary on my phone. Should I continue?",
+   "answer_start": 410.46,
+   "answer_lang": "sv",
+   "answer_text": "Jag för smärtdagbok i mobilen. Ska jag fortsätta?",
+   "end": 416.28
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 417.78,
+   "orig_lang": "sv",
+   "orig_text": "Ja, men registrera också vad du klarat av, inte bara smärtnivån. Framsteg syns ofta först i funktionen.",
+   "answer_start": 435.84,
+   "answer_lang": "en",
+   "answer_text": "Yes, but also register what you have managed, not only the pain level. Progress often shows first in function.",
+   "end": 444.6
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 446.1,
+   "orig_lang": "en",
+   "orig_text": "Okay, I will try the programme. I want to be able to play with my grandchildren again.",
+   "answer_start": 458.86,
+   "answer_lang": "sv",
+   "answer_text": "Okej, jag provar programmet. Jag vill kunna leka med barnbarnen igen.",
+   "end": 465.78
+  }
+ ],
+ "duration": 468.11
+}

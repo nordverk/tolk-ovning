@@ -1,0 +1,316 @@
+{
+ "title": "风湿科：类风湿关节炎 (Reumatologi – reumatoid artrit)",
+ "lang": "en",
+ "priority": 64,
+ "turns": [
+  {
+   "speaker": "doctor",
+   "sv": "Du är 45 år och har haft ledsmärta i fyra månader. Hur länge är du stel på morgonen?",
+   "en": "You are forty-five years old and have had joint pain for four months. How long are you stiff in the morning?"
+  },
+  {
+   "speaker": "patient",
+   "sv": "Över en timme. Fingrarnas grund- och mellanleder svullnar på båda händerna och jag tappar saker.",
+   "en": "Over an hour. The knuckle and middle joints of my fingers swell on both hands and I drop things."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är typiskt för reumatoid artrit. Anti-CCP är starkt positiv, CRP 48 och sänkan 55. Röntgen visar ännu inga erosioner.",
+   "en": "That is typical of rheumatoid arthritis. Anti-CCP is strongly positive, CRP forty-eight and sedimentation rate fifty-five. The X-ray shows no erosions yet."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vad betyder DAS28 som sjuksköterskan nämnde?",
+   "en": "What does DAS28 mean, which the nurse mentioned?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Det är ett aktivitetsmått utifrån 28 leder, CRP och din skattning. Ditt värde 5,2 betyder hög sjukdomsaktivitet; målet är under 2,6, remission.",
+   "en": "It is an activity measure based on twenty-eight joints, CRP and your rating. Your value of five point two means high disease activity; the goal is below two point six, remission."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilken behandling börjar vi med? Jag är rädd för starka mediciner.",
+   "en": "Which treatment do we start with? I am afraid of strong medicines."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Metotrexat 15 milligram en gång i veckan, med folsyra dagen efter, plus prednisolon 10 milligram som brygga som trappas ned på åtta veckor.",
+   "en": "Methotrexate, fifteen milligrams once a week, with folic acid the day after, plus prednisolone, ten milligrams, as a bridge tapered over eight weeks."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Vilka biverkningar och kontroller krävs?",
+   "en": "What side effects and checks are required?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Illamående, leverpåverkan och sänkta blodvärden kan förekomma. Vi tar blodprover varannan vecka i början, sedan var tredje månad. Undvik alkohol och graviditet under behandlingen.",
+   "en": "Nausea, liver effects and lowered blood counts can occur. We take blood tests every two weeks at first, then every three months. Avoid alcohol and pregnancy during treatment."
+  },
+  {
+   "speaker": "patient",
+   "sv": "När märker jag effekt?",
+   "en": "When will I notice an effect?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Metotrexat verkar efter sex till tolv veckor. Om DAS28 inte sjunkit tillräckligt efter tre till sex månader lägger vi till ett biologiskt läkemedel, till exempel en TNF-hämmare.",
+   "en": "Methotrexate works after six to twelve weeks. If DAS28 has not fallen enough after three to six months we add a biological medicine, for example a TNF inhibitor."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Behöver jag vaccineras?",
+   "en": "Do I need to be vaccinated?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, influensa årligen samt pneumokock- och covidvaccin. Levande vacciner undviks vid immunsuppression. Vi kontrollerar också blodtryck, lipider och bentäthet.",
+   "en": "Yes, influenza yearly as well as pneumococcal and COVID vaccines. Live vaccines are avoided with immunosuppression. We also check blood pressure, lipids and bone density."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Kan sjukdomen skada lungor eller ögon också?",
+   "en": "Can the disease damage lungs or eyes too?"
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Ja, interstitiell lungsjukdom, torra ögon och ökad hjärt-kärlrisk förekommer. Sök vid ny andfåddhet, hosta eller ögonsmärta.",
+   "en": "Yes, interstitial lung disease, dry eyes and increased cardiovascular risk occur. Seek care with new shortness of breath, cough or eye pain."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Jag förstår. Målet är alltså att stoppa ledskadorna tidigt.",
+   "en": "I understand. The goal is to stop joint damage early."
+  },
+  {
+   "speaker": "doctor",
+   "sv": "Precis. Tidig och tät uppföljning, treat-to-target, ger bäst chans till remission och bevarad funktion.",
+   "en": "Exactly. Early and close follow-up, treat-to-target, gives the best chance of remission and preserved function."
+  },
+  {
+   "speaker": "patient",
+   "sv": "Då börjar jag på måndag och skriver upp symtomen varje vecka.",
+   "en": "Then I will start on Monday and write down my symptoms every week."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Du är 45 år och har haft ledsmärta i fyra månader. Hur länge är du stel på morgonen?",
+   "answer_start": 15.49,
+   "answer_lang": "en",
+   "answer_text": "You are forty-five years old and have had joint pain for four months. How long are you stiff in the morning?",
+   "end": 22.6
+  },
+  {
+   "turn": 2,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 24.1,
+   "orig_lang": "en",
+   "orig_text": "Over an hour. The knuckle and middle joints of my fingers swell on both hands and I drop things.",
+   "answer_start": 37.84,
+   "answer_lang": "sv",
+   "answer_text": "Över en timme. Fingrarnas grund- och mellanleder svullnar på båda händerna och jag tappar saker.",
+   "end": 46.36
+  },
+  {
+   "turn": 3,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 47.86,
+   "orig_lang": "sv",
+   "orig_text": "Det är typiskt för reumatoid artrit. Anti-CCP är starkt positiv, CRP 48 och sänkan 55. Röntgen visar ännu inga erosioner.",
+   "answer_start": 73.9,
+   "answer_lang": "en",
+   "answer_text": "That is typical of rheumatoid arthritis. Anti-CCP is strongly positive, CRP forty-eight and sedimentation rate fifty-five. The X-ray shows no erosions yet.",
+   "end": 87.15
+  },
+  {
+   "turn": 4,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 88.65,
+   "orig_lang": "en",
+   "orig_text": "What does DAS28 mean, which the nurse mentioned?",
+   "answer_start": 97.06,
+   "answer_lang": "sv",
+   "answer_text": "Vad betyder DAS28 som sjuksköterskan nämnde?",
+   "end": 102.15
+  },
+  {
+   "turn": 5,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 103.65,
+   "orig_lang": "sv",
+   "orig_text": "Det är ett aktivitetsmått utifrån 28 leder, CRP och din skattning. Ditt värde 5,2 betyder hög sjukdomsaktivitet; målet är under 2,6, remission.",
+   "answer_start": 129.92,
+   "answer_lang": "en",
+   "answer_text": "It is an activity measure based on twenty-eight joints, CRP and your rating. Your value of five point two means high disease activity; the goal is below two point six, remission.",
+   "end": 142.93
+  },
+  {
+   "turn": 6,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 144.43,
+   "orig_lang": "en",
+   "orig_text": "Which treatment do we start with? I am afraid of strong medicines.",
+   "answer_start": 155.36,
+   "answer_lang": "sv",
+   "answer_text": "Vilken behandling börjar vi med? Jag är rädd för starka mediciner.",
+   "end": 161.97
+  },
+  {
+   "turn": 7,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 163.47,
+   "orig_lang": "sv",
+   "orig_text": "Metotrexat 15 milligram en gång i veckan, med folsyra dagen efter, plus prednisolon 10 milligram som brygga som trappas ned på åtta veckor.",
+   "answer_start": 183.1,
+   "answer_lang": "en",
+   "answer_text": "Methotrexate, fifteen milligrams once a week, with folic acid the day after, plus prednisolone, ten milligrams, as a bridge tapered over eight weeks.",
+   "end": 193.85
+  },
+  {
+   "turn": 8,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 195.35,
+   "orig_lang": "en",
+   "orig_text": "What side effects and checks are required?",
+   "answer_start": 201.93,
+   "answer_lang": "sv",
+   "answer_text": "Vilka biverkningar och kontroller krävs?",
+   "end": 206.09
+  },
+  {
+   "turn": 9,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 207.59,
+   "orig_lang": "sv",
+   "orig_text": "Illamående, leverpåverkan och sänkta blodvärden kan förekomma. Vi tar blodprover varannan vecka i början, sedan var tredje månad. Undvik alkohol och graviditet under behandlingen.",
+   "answer_start": 236.14,
+   "answer_lang": "en",
+   "answer_text": "Nausea, liver effects and lowered blood counts can occur. We take blood tests every two weeks at first, then every three months. Avoid alcohol and pregnancy during treatment.",
+   "end": 249.61
+  },
+  {
+   "turn": 10,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 251.11,
+   "orig_lang": "en",
+   "orig_text": "When will I notice an effect?",
+   "answer_start": 257.03,
+   "answer_lang": "sv",
+   "answer_text": "När märker jag effekt?",
+   "end": 260.0
+  },
+  {
+   "turn": 11,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 261.5,
+   "orig_lang": "sv",
+   "orig_text": "Metotrexat verkar efter sex till tolv veckor. Om DAS28 inte sjunkit tillräckligt efter tre till sex månader lägger vi till ett biologiskt läkemedel, till exempel en TNF-hämmare.",
+   "answer_start": 288.23,
+   "answer_lang": "en",
+   "answer_text": "Methotrexate works after six to twelve weeks. If DAS28 has not fallen enough after three to six months we add a biological medicine, for example a TNF inhibitor.",
+   "end": 300.95
+  },
+  {
+   "turn": 12,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 302.45,
+   "orig_lang": "en",
+   "orig_text": "Do I need to be vaccinated?",
+   "answer_start": 308.4,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag vaccineras?",
+   "end": 311.36
+  },
+  {
+   "turn": 13,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 312.86,
+   "orig_lang": "sv",
+   "orig_text": "Ja, influensa årligen samt pneumokock- och covidvaccin. Levande vacciner undviks vid immunsuppression. Vi kontrollerar också blodtryck, lipider och bentäthet.",
+   "answer_start": 339.91,
+   "answer_lang": "en",
+   "answer_text": "Yes, influenza yearly as well as pneumococcal and COVID vaccines. Live vaccines are avoided with immunosuppression. We also check blood pressure, lipids and bone density.",
+   "end": 353.38
+  },
+  {
+   "turn": 14,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 354.88,
+   "orig_lang": "en",
+   "orig_text": "Can the disease damage lungs or eyes too?",
+   "answer_start": 361.65,
+   "answer_lang": "sv",
+   "answer_text": "Kan sjukdomen skada lungor eller ögon också?",
+   "end": 365.9
+  },
+  {
+   "turn": 15,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 367.4,
+   "orig_lang": "sv",
+   "orig_text": "Ja, interstitiell lungsjukdom, torra ögon och ökad hjärt-kärlrisk förekommer. Sök vid ny andfåddhet, hosta eller ögonsmärta.",
+   "answer_start": 388.9,
+   "answer_lang": "en",
+   "answer_text": "Yes, interstitial lung disease, dry eyes and increased cardiovascular risk occur. Seek care with new shortness of breath, cough or eye pain.",
+   "end": 399.82
+  },
+  {
+   "turn": 16,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 401.32,
+   "orig_lang": "en",
+   "orig_text": "I understand. The goal is to stop joint damage early.",
+   "answer_start": 411.32,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår. Målet är alltså att stoppa ledskadorna tidigt.",
+   "end": 417.66
+  },
+  {
+   "turn": 17,
+   "speaker": "doctor",
+   "direction": "sv->en",
+   "start": 419.16,
+   "orig_lang": "sv",
+   "orig_text": "Precis. Tidig och tät uppföljning, treat-to-target, ger bäst chans till remission och bevarad funktion.",
+   "answer_start": 436.63,
+   "answer_lang": "en",
+   "answer_text": "Exactly. Early and close follow-up, treat-to-target, gives the best chance of remission and preserved function.",
+   "end": 445.12
+  },
+  {
+   "turn": 18,
+   "speaker": "patient",
+   "direction": "en->sv",
+   "start": 446.62,
+   "orig_lang": "en",
+   "orig_text": "Then I will start on Monday and write down my symptoms every week.",
+   "answer_start": 455.4,
+   "answer_lang": "sv",
+   "answer_text": "Då börjar jag på måndag och skriver upp symtomen varje vecka.",
+   "end": 460.18
+  }
+ ],
+ "duration": 462.49
+}
