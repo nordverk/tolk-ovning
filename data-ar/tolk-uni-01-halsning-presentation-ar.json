@@ -19,8 +19,8 @@
   },
   {
    "speaker": "client",
-   "sv": "Hej, tack så mycket. Jag heter Li Wei. Det är första gången jag är här, så jag är lite nervös.",
-   "ar": "مرحبا، شكرا جزيلا لك. اسمي لي وي. هذه هي المرة الأولى لي هنا لذا فأنا متوتر قليلاً."
+   "sv": "Hej, tack så mycket. Jag heter Sam. Det är första gången jag är här, så jag är lite nervös.",
+   "ar": "مرحبا، شكرا جزيلا لك. اسمي سام. هذه هي المرة الأولى لي هنا لذا فأنا متوتر قليلاً."
   },
   {
    "speaker": "soc",
@@ -92,132 +92,132 @@
    "direction": "ar->sv",
    "start": 32.62,
    "orig_lang": "ar",
-   "orig_text": "مرحبا، شكرا جزيلا لك. اسمي لي وي. هذه هي المرة الأولى لي هنا لذا فأنا متوتر قليلاً.",
+   "orig_text": "مرحبا، شكرا جزيلا لك. اسمي سام. هذه هي المرة الأولى لي هنا لذا فأنا متوتر قليلاً.",
    "answer_start": 50.15,
    "answer_lang": "sv",
-   "answer_text": "Hej, tack så mycket. Jag heter Li Wei. Det är första gången jag är här, så jag är lite nervös.",
-   "end": 59.56
+   "answer_text": "Hej, tack så mycket. Jag heter Sam. Det är första gången jag är här, så jag är lite nervös.",
+   "end": 59.37
   },
   {
    "turn": 3,
    "speaker": "soc",
    "direction": "sv->ar",
-   "start": 61.06,
+   "start": 60.94,
    "orig_lang": "sv",
    "orig_text": "Det är helt förståeligt. Vi har bokat en timme, och syftet i dag är att gå igenom din situation och nästa steg.",
-   "answer_start": 78.11,
+   "answer_start": 77.98,
    "answer_lang": "ar",
    "answer_text": "وهذا أمر مفهوم تماما. لقد حددنا موعدًا لمدة ساعة. الغرض من اليوم هو فهم وضعك والخطوات التالية.",
-   "end": 89.34
+   "end": 89.22
   },
   {
    "turn": 4,
    "speaker": "client",
    "direction": "ar->sv",
-   "start": 90.84,
+   "start": 90.72,
    "orig_lang": "ar",
    "orig_text": "هل أحتاج إلى إظهار الهوية أولاً؟ لقد أحضرت أيضًا المستندات المذكورة في الإشعار.",
-   "answer_start": 104.58,
+   "answer_start": 104.45,
    "answer_lang": "sv",
    "answer_text": "Ska jag visa min legitimation först? Jag har också tagit med de papper som stod i kallelsen.",
-   "end": 112.41
+   "end": 112.28
   },
   {
    "turn": 5,
    "speaker": "soc",
    "direction": "sv->ar",
-   "start": 113.91,
+   "start": 113.78,
    "orig_lang": "sv",
    "orig_text": "Ja, tack. Lägg gärna legitimationen och handlingarna här på bordet, så tittar vi på dem tillsammans.",
-   "answer_start": 130.02,
+   "answer_start": 129.9,
    "answer_lang": "ar",
    "answer_text": "حسنا، شكرا. يرجى وضع الشهادات والوثائق على الطاولة وسننظر فيها معًا.",
-   "end": 138.11
+   "end": 137.99
   },
   {
    "turn": 6,
    "speaker": "client",
    "direction": "ar->sv",
-   "start": 139.61,
+   "start": 139.49,
    "orig_lang": "ar",
    "orig_text": "عذرًا، كيف تنطق اسمك الأخير؟ أريد أن أقول ذلك بشكل صحيح قدر الإمكان.",
-   "answer_start": 153.63,
+   "answer_start": 153.5,
    "answer_lang": "sv",
    "answer_text": "Ursäkta, hur uttalas ditt efternamn? Jag vill gärna säga det rätt.",
-   "end": 160.73
+   "end": 160.6
   },
   {
    "turn": 7,
    "speaker": "soc",
    "direction": "sv->ar",
-   "start": 162.23,
+   "start": 162.1,
    "orig_lang": "sv",
    "orig_text": "Lindberg, med betoning på första stavelsen. Och jag ska försöka uttala ditt namn rätt också.",
-   "answer_start": 177.84,
+   "answer_start": 177.72,
    "answer_lang": "ar",
    "answer_text": "ليندبرج، شدد على المقطع الأول. سأحاول أيضًا الحصول على اسمك الصحيح.",
-   "end": 185.52
+   "end": 185.4
   },
   {
    "turn": 8,
    "speaker": "client",
    "direction": "ar->sv",
-   "start": 187.02,
+   "start": 186.9,
    "orig_lang": "ar",
    "orig_text": "شكرًا. إذا كان هناك شيء في المحادثة لا أفهمه، هل يمكنني المقاطعة وطرح سؤال؟",
-   "answer_start": 200.57,
+   "answer_start": 200.44,
    "answer_lang": "sv",
    "answer_text": "Tack. Om jag inte förstår något under samtalet, får jag avbryta och fråga då?",
-   "end": 207.74
+   "end": 207.62
   },
   {
    "turn": 9,
    "speaker": "soc",
    "direction": "sv->ar",
-   "start": 209.24,
+   "start": 209.12,
    "orig_lang": "sv",
    "orig_text": "Självklart. Det är viktigt att du förstår allt innan vi går vidare eller fattar några beslut.",
-   "answer_start": 223.85,
+   "answer_start": 223.72,
    "answer_lang": "ar",
    "answer_text": "بالتأكيد. من المهم جدًا أن تفهم كل شيء قبل المضي قدمًا أو اتخاذ أي قرارات.",
-   "end": 232.08
+   "end": 231.96
   },
   {
    "turn": 10,
    "speaker": "client",
    "direction": "ar->sv",
-   "start": 233.58,
+   "start": 233.46,
    "orig_lang": "ar",
    "orig_text": "نعم. لقد كتبت بعض الأسئلة التي آمل أن يكون لدينا الوقت للحديث عنها اليوم.",
-   "answer_start": 247.37,
+   "answer_start": 247.25,
    "answer_lang": "sv",
    "answer_text": "Bra. Jag har skrivit ner några frågor som jag hoppas vi hinner ta upp i dag.",
-   "end": 253.35
+   "end": 253.22
   },
   {
    "turn": 11,
    "speaker": "soc",
    "direction": "sv->ar",
-   "start": 254.85,
+   "start": 254.72,
    "orig_lang": "sv",
    "orig_text": "Det låter bra. Vi börjar med det viktigaste, och i slutet kontrollerar vi att alla dina frågor har fått svar.",
-   "answer_start": 271.76,
+   "answer_start": 271.63,
    "answer_lang": "ar",
    "answer_text": "جيد جدًا. دعنا نتحدث عن أهم الأشياء أولاً ونتأكد من الإجابة على جميع أسئلتك في النهاية.",
-   "end": 281.29
+   "end": 281.17
   },
   {
    "turn": 12,
    "speaker": "client",
    "direction": "ar->sv",
-   "start": 282.79,
+   "start": 282.67,
    "orig_lang": "ar",
    "orig_text": "حسنًا، إذن أنا جاهز. شكرًا لك على تحديد موعد مع مترجم يتحدث لغتي.",
-   "answer_start": 296.53,
+   "answer_start": 296.4,
    "answer_lang": "sv",
    "answer_text": "Okej, då är jag redo. Tack för att ni bokade en tolk som talar mitt språk.",
-   "end": 303.78
+   "end": 303.65
   }
  ],
- "duration": 305.84
+ "duration": 305.78
 }

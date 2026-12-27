@@ -36,7 +36,7 @@ let sentencePausedAt=-1,extendTimer=null,extendUntil=0,rafId=null,lastTickTurn=-
 const store={get(k,d){try{const v=JSON.parse(localStorage.getItem(CFG.key+k));return v??d}catch(e){return d}},set(k,v){try{localStorage.setItem(CFG.key+k,JSON.stringify(v))}catch(e){}}};
 let practiced=new Set(store.get('practiced',[]));
 waitFactor=store.get('wait',1);autoSkip=store.get('autoskip',false);sentenceMode=store.get('sentence',false);subMode=store.get('sub',2);cross=store.get('cross',false);let sfiLevel=store.get('level','sfi-d');
-let autoNext=store.get('autonext',false),bgMode=store.get('bgmode','background');if(bgMode!=='autostop')bgMode='background';
+let autoNext=store.get('autonext',false),autoMark=store.get('automark',false)===true,bgMode=store.get('bgmode','background');if(bgMode!=='autostop')bgMode='background';
 let autoNextTimer=null,autoNextGen=0,chimeAudio=null;
 let RW=null,rwView=null,rwItem=null;const levelLetter=()=>sfiLevel==='sfi-c'?'C':'D';
 const fmt=s=>{s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
@@ -45,7 +45,7 @@ const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u03
 const SPEEDS=[1,1.1,1.25,1.5,0.75];let speedIdx=Math.max(0,SPEEDS.indexOf(store.get('speed',1)));const speed=()=>SPEEDS[speedIdx];
 const syncSpeed=()=>{['#speed','#minispeed'].forEach(sel=>{const b=$(sel);if(b){b.textContent=speed()+'×';b.setAttribute('aria-label',T('播放速度 ','Speed ')+speed()+'×'+T('，点击切换',', tap to change'));b.title=T('播放速度，点击切换','Playback speed, tap to change')}})};
 const TAG_LABELS=window.TAG_LABELS||{};
-const tagLabel=t=>{if(LANG==='ar')return /[\u0600-\u06ff]/.test(t)&&!/[\u4e00-\u9fff]/.test(t)?t:null;if(LANG==='en')return /[\u4e00-\u9fff]/.test(t)?null:t;const l=TAG_LABELS[t];if(l)return l.split(' (')[0];return /[\u4e00-\u9fff]/.test(t)?t:null};
+const tagLabel=t=>{if(LANG==='ar')return /[\u0600-\u06ff]/.test(t)&&!/[\u4e00-\u9fff]/.test(t)?t:null;if(LANG==='en')return /[\u4e00-\u9fff]/.test(t)||!/^[A-ZÅÄÖ0-9]/.test(t)?null:t;const l=TAG_LABELS[t];if(l)return l.split(' (')[0];return /[\u4e00-\u9fff]/.test(t)?t:null};
 const displayTags=e=>{const seen=new Set(),out=[];for(const t of e.tags||[]){const l=tagLabel(t);if(l&&!seen.has(l)){seen.add(l);out.push([t,l])}}return out};
 
 function termIn(hay,term){if(!term)return false;if(term.length<=3&&/^[a-z0-9]+$/.test(term))return new RegExp('(^|[^a-z0-9])'+term+'([^a-z0-9]|$)').test(hay);return hay.includes(term)}
@@ -57,14 +57,14 @@ function applyStatic(){
   const S=LANG==='ar'?{title:'تدريب الترجمة الشفوية السويدية · Kontakttolk',
     sub:'عام / اجتماعي / طبي / هجرة / قانوني — استمع، ترجم، ثم استمع إلى الترجمة المرجعية',
     clear:'✕ مسح',back:'← الفئات',cont:'▶ متابعة التدريب',play:'▶ تشغيل',b10:'−10 ث',f10:'+10 ث',
-    prev:'◀ السابق',next:'التالي ▶',skip:'تخطي انتظار هذه الجملة',wm:'الانتظار −',wp:'الانتظار +',
+    prev:'◀ السابق',next:'التالي ▶',skip:'تخطي الانتظار',wm:'الانتظار −',wp:'الانتظار +',
     nextep:'الحلقة التالية',
     filter:'<option value="all">الكل</option><option value="todo">لم يُنجز</option><option value="done">أُنجز</option>',
     foot:'حوارات محاكاة للتدريب فقط؛ المحتوى الطبي/القانوني ليس نصيحة مهنية. الترجمة العربية آلية وبانتظار مراجعة ناطق أصلي.'}
   :{title:'Swedish Interpreting Practice · Kontakttolk',
     sub:'General / Social / Medical / Migration / Legal — listen, interpret, then hear the reference',
     clear:'✕ Clear',back:'← Categories',cont:'▶ Continue',play:'▶ Play',b10:'−10s',f10:'+10s',
-    prev:'◀ Previous',next:'Next ▶',skip:'Skip this wait',wm:'Wait −',wp:'Wait +',
+    prev:'◀ Previous',next:'Next ▶',skip:'Skip wait',wm:'Wait −',wp:'Wait +',
     nextep:'Next episode',
     filter:'<option value="all">All</option><option value="todo">Not done</option><option value="done">Done</option>',
     foot:'Simulated dialogues for practice only; medical/legal content is not professional advice.'};
@@ -84,8 +84,8 @@ async function init(){applyStatic();bindPlayer();syncToggles();
   practiced=new Set([...practiced].filter(id=>EPS.some(e=>e.id===id)));store.set('practiced',[...practiced]);
   const MODE_ALIAS={dialogue:'情景问答 情景 对话 问答 dialogue',shadowing:'跟读 shadowing',retelling:'复述 retelling',dictation:'听写 dictation'};
   const synEntries=(SYN||[]).map(x=>({all:[x.tag,x.zh,...(x.zh||'').split(/[/、]/),...(x.aliases||[])].map(norm).filter(Boolean),zhParts:(x.zh||'').split(/[/、]/).map(norm).filter(Boolean)}));
-  EPS.forEach(e=>{
-    const base=norm([e.id,e.title,e.title_sv,e.group,e.domain,e.domain_zh,e.mode,MODE_ALIAS[e.mode]||'',(e.tags||[]).join(' ')+' '+(e.tags||[]).map(t=>TAG_LABELS[t]||'').join(' ')].join(' '));
+  EPS.forEach((e,i)=>{e._idx=i;
+    const base=norm([e.id,e.title,e.title_sv,e.group,e.domain,e.domain_zh,e.mode,MODE_ALIAS[e.mode]||'',(e.tags||[]).join(' ')+' '+(e.search_tags||[]).join(' ')+' '+(e.tags||[]).map(t=>TAG_LABELS[t]||'').join(' ')].join(' '));
     const zhTokens=[e.group,e.domain_zh,...(e.tags||[])].filter(t=>t&&/[\u4e00-\u9fff]/.test(t)&&t.length>=2);
     const extra=[];
     for(const en of synEntries){
@@ -133,7 +133,64 @@ function syncSearchPlaceholder(){
   const key=(view==='home'||!SEARCH_PLACEHOLDERS[domain])?'all':domain;
   $('#search').placeholder=SEARCH_PLACEHOLDERS[key];
 }
-function domains(){return [...new Map(EPS.map(e=>[e.domain,e.domain_zh])).entries()]}
+/* Logical list order (2026-12-27): pinned universal first, then domain
+   (social before medical/migration/legal), then group in GROUP_ORDER
+   (基础练习 core7 heads social), then episode by priority and catalogue
+   order. Catalogue order inside a group is the authored numeric/title
+   sequence (一..七, 01, 02, …) in zh/en/ar alike; title localeCompare
+   scrambled Chinese numerals (一七三二五六四) and differed per language,
+   so it is never a sort key. GROUP_ORDER rows are
+   [domain, zh group, en group, ar group]; the same group name in
+   different domains (住房/Housing, 儿童家庭…) ranks per domain.
+   Unknown future groups fall to the end of their domain. */
+const GROUP_ORDER=[["universal","通用开场","General opening","بداية عامة"],["universal","通用结尾","General closing","نهاية عامة"],
+["social","基础练习","Basic practice","تدريب أساسي"],["social","住房","Housing","السكن"],["social","经济家庭","Finances & family","الاقتصاد والأسرة"],
+["social","成瘾","Addiction","الإدمان"],["social","治疗康复","Treatment & rehabilitation","العلاج والتأهيل"],
+["social","tvang","Compulsory measures","الإجراءات القسرية"],["social","安全退出团伙","Safe exit from gangs","الخروج الآمن من العصابات"],
+["social","通用技能","General skills","مهارات عامة"],["social","儿童家庭","Children & family","الأطفال والأسرة"],
+["social","养老","Elderly care","رعاية المسنين"],["social","残疾支持LSS","Disability support (LSS)","دعم ذوي الإعاقة LSS"],
+["social","就业","Employment","العمل"],["social","心理健康","Mental health","الصحة النفسية"],["social","家庭暴力","Domestic violence","العنف الأسري"],
+["social","aktenskap-skilsmassa","Marriage & divorce","الزواج والطلاق"],
+["social","bouppteckning-arv","Estate inventory & inheritance","حصر الإرث والميراث"],["social","testamente","Wills","الوصية"],
+["social","folkbokforing","Population registration","تسجيل السكان"],["social","personnummer","Personal identity number","الرقم الشخصي"],
+["social","korkort","Driving licence","رخصة القيادة"],["social","hyreskontrakt","Rental contracts","عقد الإيجار"],
+["social","konsumentklagomal","Consumer complaints","شكاوى المستهلك"],
+["social","skuldsanering-kronofogden","Debt restructuring (Kronofogden)","تسوية الديون"],["social","deklaration","Tax returns","الإقرار الضريبي"],
+["social","bank-id","BankID","الهوية البنكية"],["social","diskriminering-do","Discrimination (DO)","التمييز"],
+["medical","医疗通用","General medical","طبي عام"],["medical","社区门诊","Health centre","المركز الصحي"],["medical","急诊","Emergency","الطوارئ"],
+["medical","心脏科","Cardiology","أمراض القلب"],["medical","呼吸科","Respiratory","أمراض الجهاز التنفسي"],
+["medical","消化科","Gastroenterology","أمراض الجهاز الهضمي"],["medical","内分泌","Endocrinology","الغدد الصماء"],
+["medical","肾内科","Nephrology","أمراض الكلى"],["medical","神经科","Neurology","الأعصاب"],["medical","骨科","Orthopaedics","العظام"],
+["medical","reumatologi","Rheumatology","الروماتيزم"],["medical","血液科","Haematology","أمراض الدم"],
+["medical","感染科","Infectious diseases","الأمراض المعدية"],["medical","皮肤科","Dermatology","الأمراض الجلدية"],
+["medical","眼科","Ophthalmology","طب العيون"],["medical","耳鼻喉","ENT","الأنف والأذن والحنجرة"],["medical","泌尿科","Urology","المسالك البولية"],
+["medical","妇科","Gynaecology","أمراض النساء"],["medical","产科","Obstetrics","التوليد"],["medical","儿科","Paediatrics","طب الأطفال"],
+["medical","精神科","Psychiatry","الطب النفسي"],["medical","肿瘤科","Oncology","الأورام"],["medical","老年科","Geriatrics","طب المسنين"],
+["medical","康复科","Rehabilitation","التأهيل"],["medical","牙科","Dental","طب الأسنان"],["medical","麻醉","Anaesthesia","التخدير"],
+["medical","影像","Imaging","التصوير الطبي"],["medical","检验","Laboratory","المختبر"],["medical","跨科室","Cross-department","بين الأقسام"],
+["medical","补充","Additional","إضافي"],["migration","庇护","Asylum","اللجوء"],["migration","居留许可","Residence permits","تصريح الإقامة"],
+["migration","anlaggningsboende","Reception accommodation","سكن الاستقبال"],
+["migration","kommunplacering","Municipal placement","التوزيع على البلديات"],["migration","etableringsplan","Establishment plan","خطة الاستقرار"],
+["migration","sfi","Swedish for Immigrants (SFI)","تعليم السويدية SFI"],["migration","samhallsorientering","Civic orientation","التوجيه المجتمعي"],
+["migration","bosattning","Settlement","الاستيطان"],["migration","ensamkommande-boende","Unaccompanied minors' housing","سكن القاصرين غير المصحوبين"],
+["migration","god-man","Legal guardian (god man)","الوصي"],["migration","学校教育","School & education","المدرسة والتعليم"],
+["migration","halsoundersokning","Health examinations","الفحص الصحي"],["migration","flyktingsjukvard","Refugee healthcare","رعاية اللاجئين الصحية"],
+["migration","ekonomi-etablering","Finances & establishment","الاقتصاد والاستقرار"],["migration","jobbmatchning","Job matching","مطابقة الوظائف"],
+["migration","validering","Validation of qualifications","معادلة المؤهلات"],["migration","bostad","Housing","السكن"],
+["migration","日常法律","Everyday law","القانون اليومي"],["migration","atervandring","Return migration","العودة"],
+["migration","stodorganisationer","Support organisations","منظمات الدعم"],["migration","融入","Integration","الاندماج"],
+["migration","medborgarskapsceremoni","Citizenship ceremony","حفل الجنسية"],["migration","儿童家庭","Children & family","الأطفال والأسرة"],
+["legal","警察","Police","الشرطة"],["legal","检察官","Prosecutors","الادعاء العام"],["legal","法庭","Courts","المحكمة"],
+["legal","儿童家庭","Children & family","الأطفال والأسرة"],["legal","日常法律","Everyday law","القانون اليومي"],["sfi-c","情景问答","情景问答","情景问答"],
+["sfi-c","跟读","跟读","跟读"],["sfi-c","复述","复述","复述"],["sfi-c","听写","听写","听写"],["sfi-d","情景问答","情景问答","情景问答"],["sfi-d","跟读","跟读","跟读"],
+["sfi-d","复述","复述","复述"],["sfi-d","听写","听写","听写"]];
+const GROUP_RANK=new Map(),GROUP_NAME_RANK=new Map();
+GROUP_ORDER.forEach((r,i)=>{for(let k=1;k<4;k++){GROUP_RANK.set(r[0]+'|'+r[k],i);if(!GROUP_NAME_RANK.has(r[k]))GROUP_NAME_RANK.set(r[k],i)}});
+const DOMAIN_ORDER=['universal','social','medical','migration','legal','sfi-c','sfi-d'];
+const domainRank=d=>{const i=DOMAIN_ORDER.indexOf(d);return i<0?DOMAIN_ORDER.length:i};
+const groupRank=e=>GROUP_RANK.get(e.domain+'|'+e.group)??9999;
+const epOrder=(a,b)=>(a.priority??999)-(b.priority??999)||(a._idx??0)-(b._idx??0);
+function domains(){return [...new Map(EPS.map(e=>[e.domain,e.domain_zh])).entries()].sort((a,b)=>domainRank(a[0])-domainRank(b[0]))}
 function inDomain(e){
   if(domain==='all')return true;
   if(e.domain===domain)return true;
@@ -148,7 +205,7 @@ function buildToolbar(){
     return `<button data-d="${d}" class="${domain===d?'on':''}">${esc(z)} ${n.filter(e=>practiced.has(e.id)).length}/${n.length}</button>`}).join('');
   document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{domain=b.dataset.d;group='all';deptTag='';view='list';expandedGroup=null;shownByGroup={};buildToolbar();render()});
   // department / group grid panel (no horizontal scroll)
-  const gs=[...new Map(EPS.filter(inDomain).map(e=>[e.group,EPS.filter(x=>inDomain(x)&&x.group===e.group).length])).entries()];
+  const gs=[...new Map(EPS.filter(inDomain).map(e=>[e.group,EPS.filter(x=>inDomain(x)&&x.group===e.group).length])).entries()].sort((a,b)=>(GROUP_NAME_RANK.get(a[0])??9999)-(GROUP_NAME_RANK.get(b[0])??9999));
   $('#deptbtn').textContent=(CFG.groupLabel||'类别')+' '+gs.length+' ▾';
   $('#deptpanel').innerHTML=`<button class="chip ${group==='all'?'on':''}" data-g="all">${T('全部','All')}</button>`+
     gs.map(([g,n])=>`<button class="chip ${group===g?'on':''}" data-g="${esc(g)}">${esc(tagLabel(g)||g)} ${n}</button>`).join('');
@@ -165,7 +222,7 @@ function queryTerms(){
   }
   return [...terms].filter(t=>t.length>=2||/[\u4e00-\u9fff]/.test(t));
 }
-const STOD_GROUPS=['基础练习','住房','经济家庭','成瘾','治疗康复','tvang','安全退出团伙'];
+const STOD_GROUPS=['基础练习','住房','经济家庭','成瘾','治疗康复','tvang','安全退出团伙','Basic practice','Housing','Finances & family','Addiction','Treatment & rehabilitation','Compulsory measures','Safe exit from gangs','تدريب أساسي','السكن','الاقتصاد والأسرة','الإدمان','العلاج والتأهيل','الإجراءات القسرية','الخروج الآمن من العصابات'];
 const isStodQuery=()=>['stod och utredning','stod och utredningsenhet','stod- och utredningsenhet'].includes(query);
 function matches(e,terms){
   if(!terms)return true;
@@ -181,16 +238,26 @@ function visible(ignorePracticedFilter){
     else if(!inDomain(e))return false;
     if(group!=='all'&&e.group!==group)return false;
     if(!ignorePracticedFilter&&filter!=='all'&&(filter==='done')!==practiced.has(e.id))return false;
-    if(deptTag&&!norm((e.tags||[]).join(' ')+' '+(e.tags||[]).map(t=>TAG_LABELS[t]||'').join(' ')+' '+e.group).includes(norm(deptTag)))return false;
+    if(deptTag&&!norm((e.tags||[]).join(' ')+' '+(e.search_tags||[]).join(' ')+' '+(e.tags||[]).map(t=>TAG_LABELS[t]||'').join(' ')+' '+e.group).includes(norm(deptTag)))return false;
     if(isStodQuery())return e.domain==='social'&&STOD_GROUPS.includes(e.group);
     return matches(e,terms);
-  }).sort((a,b)=>{if(isStodQuery()){const ga=STOD_GROUPS.indexOf(a.group),gb=STOD_GROUPS.indexOf(b.group);if(ga!==gb)return ga-gb;return (a.priority??999)-(b.priority??999)||a.title.localeCompare(b.title)}
-    const ua=a.domain==='universal'?0:1,ub=b.domain==='universal'?0:1;
-    if(domain!=='universal'&&ua!==ub)return ua-ub;
-    const da=domains().findIndex(d=>d[0]===a.domain),db=domains().findIndex(d=>d[0]===b.domain);
-    if(domain==='all'&&da!==db)return da-db;
-    return (a.priority??999)-(b.priority??999)||a.title.localeCompare(b.title);
+  }).sort((a,b)=>{
+    if(isStodQuery()){const ga=STOD_GROUPS.indexOf(a.group),gb=STOD_GROUPS.indexOf(b.group);if(ga!==gb)return ga-gb;return epOrder(a,b)}
+    return domainRank(a.domain)-domainRank(b.domain)||groupRank(a)-groupRank(b)||epOrder(a,b);
   });
+}
+/* The order episodes are actually seen in: render() regroups the flat
+   visible() list into accordion sections (first-appearance group
+   order), so next/prev/auto-next must walk this grouped order, not
+   flat visible(), or they jump between sections out of sequence. */
+function groupedOrder(list){
+  const groups=[],byKey=new Map();
+  for(const e of list){
+    const label=groupLabelFor(e);
+    if(!byKey.has(label)){const g={key:label,eps:[]};byKey.set(label,g);groups.push(g)}
+    byKey.get(label).eps.push(e);
+  }
+  return groups;
 }
 function renderAll(){buildToolbar();render()}
 const doneIn=eps=>eps.filter(e=>practiced.has(e.id)).length;
@@ -267,7 +334,7 @@ function ensurePlayerChrome(){
   if($('#miniplayer'))return;
   const holder=document.createElement('div');holder.id='playerholder';holder.style.display='none';document.body.appendChild(holder);
   const mini=document.createElement('div');mini.id='miniplayer';mini.style.display='none';
-  mini.innerHTML=`<div class="minirow1"><div id="minititle"></div><button id="minispeed" aria-label="${T('播放速度，点击切换','Playback speed, tap to change','سرعة التشغيل، انقر للتبديل')}">1×</button></div><div class="minirow2"><button id="miniprevep">${T('上一集','Prev ep.','الحلقة السابقة')}</button><button id="miniprev">${T('上一句','Prev','السابق')}</button><button id="mini2play" aria-label="${T('播放/暂停','Play/Pause','تشغيل/إيقاف مؤقت')}">▶</button><button id="mininext">${T('下一句','Next','التالي')}</button><button id="minineptep">${T('下一集','Next ep.','الحلقة التالية')}</button><button id="minireturn">${T('回到位置','Back','العودة')}</button></div>`;
+  mini.innerHTML=`<div class="minirow1"><div id="minititle"></div><button id="minispeed" aria-label="${T('播放速度，点击切换','Playback speed, tap to change','سرعة التشغيل، انقر للتبديل')}">1×</button></div><div class="minirow2"><button id="miniprevep">${T('上一集','Prev ep.','الحلقة السابقة')}</button><button id="miniprev">${T('上一句','Prev','السابق')}</button><button id="mini2play" aria-label="${T('播放/暂停','Play/Pause','تشغيل/إيقاف مؤقت')}">▶</button><button id="mininext">${T('下一句','Next','التالي')}</button><button id="minineptep">${T('下一集','Next ep.','الحلقة التالية')}</button><button id="minireturn">${T('回原位','Back','العودة')}</button></div>`;
   document.body.appendChild(mini);
   $('#mini2play').onclick=()=>{if(!cur)return;cancelAutoNext();audio.paused?audio.play().catch(()=>{}):audio.pause()};
   $('#miniprev').onclick=()=>prevSentence();
@@ -281,9 +348,8 @@ function updateMini(){
   const mini=$('#miniplayer');if(!mini)return;
   const show=playerOpen&&!!cur&&!playerInView;
   mini.style.display=show?'flex':'none';
-  if(show){$('#minititle').textContent=cur.title;syncSpeed();
-    const pe=$('#miniprevep'),ne=$('#minineptep');
-    if(pe)pe.disabled=!prevEpisode();if(ne)ne.disabled=!nextEpisode();}
+  if(cur){syncEpisodeBounds();syncSentenceBounds()}
+  if(show){$('#minititle').textContent=cur.title;syncSpeed()}
 }
 function detachPlayer(){
   ensurePlayerChrome();
@@ -387,12 +453,7 @@ function render(){
   if(!(domain==='all'&&!narrowed))countText+=T(` · 总已练 ${doneIn(EPS)}/${EPS.length}`,` · Total done ${doneIn(EPS)}/${EPS.length}`,` · المجموع المنجز ${doneIn(EPS)}/${EPS.length}`);
   $('#count').textContent=countText+(hint?' '+hint:'');
   // group into accordion sections, only one expanded, paginated inside
-  const groups=[];const byKey=new Map();
-  for(const e of list){
-    const label=groupLabelFor(e);
-    if(!byKey.has(label)){const g={key:label,eps:[]};byKey.set(label,g);groups.push(g)}
-    byKey.get(label).eps.push(e);
-  }
+  const groups=groupedOrder(list);
   if(expandedGroup!==null&&!groups.some(g=>g.key===expandedGroup))expandedGroup=null;
   $('#list').innerHTML=groups.map(g=>{
     const open=g.key===expandedGroup,d=doneIn(g.eps);
@@ -435,7 +496,7 @@ async function openEp(ep,resume){
   if(!ep)return;
   // dropdown behaviour: clicking the open episode again collapses it
   if(playerOpen&&cur&&cur.id===ep.id&&!resume){closePlayer();render();return}
-  cancelAutoNext();cur=ep;playerOpen=true;store.set('last',ep.id);sentencePausedAt=-1;lastTickTurn=-1;skipArmedFor=-1;clearExtend();
+  cancelAutoNext();cur=ep;playerOpen=true;store.set('last',ep.id);sentencePausedAt=-1;lastTickTurn=-1;skipArmedFor=-1;clearExtend();tl=[];syncSentenceBounds();
   if(view!=='list'||!ensureExpanded(ep)){
     query='';deptTag='';filter='all';group='all';view='list';domain=ep.domain;
     const si=$('#search');if(si)si.value='';
@@ -447,7 +508,7 @@ async function openEp(ep,resume){
   syncToggles();syncDone();render();
   requestAnimationFrame(()=>{const el=document.querySelector(`[data-ep="${ep.id}"]`);if(el&&(resume||el.getBoundingClientRect().bottom>innerHeight))el.scrollIntoView({behavior:'smooth',block:'start'})});
   try{const du=new URL(dataUrl(ep),new URL(CFG.catalog,location.href));const r=await fetch(du);if(!r.ok)throw new Error(r.status);const d=await r.json();tl=(d.timeline||d.turns||[]).filter(x=>isFinite(x.start)&&isFinite(x.answer_start)&&isFinite(x.end))}catch(e){tl=[];$('#sub').textContent=T('字幕加载失败，音频仍可播放。','Subtitles failed to load; audio still plays.')}
-  fitSubHeight();
+  fitSubHeight();syncSentenceBounds();
   audio.onerror=()=>{$('#sub').textContent=T('音频加载失败，请检查网络后重试。','Audio failed to load. Check your connection and retry.')};
   audio.src=ep.audio;audio.playbackRate=speed();
   const pos=resume?store.get('pos:'+ep.id,0):0;
@@ -473,12 +534,28 @@ function fitSubHeight(){const sub=$('#sub');if(!sub)return;
   sub.style.height=Math.min(Math.max(max,64),cap)+'px'}
 addEventListener('resize',()=>{if(playerOpen&&tl.length)fitSubHeight()});
 function turnAt(t){return tl.findIndex(x=>t>=x.start&&t<x.end)}
-function clearExtend(){if(extendTimer){clearInterval(extendTimer);extendTimer=null}extendUntil=0}
+function clearExtend(){if(extendTimer){clearInterval(extendTimer);extendTimer=null}extendUntil=0;syncSkipBtn(null)}
 /* Player settings (2026-12-27 redesign): auto-next with chime, background
    mode (auto-stop vs background + Media Session), replay translation. */
 function cancelAutoNext(){autoNextGen++;if(autoNextTimer){clearTimeout(autoNextTimer);autoNextTimer=null}if(chimeAudio){try{chimeAudio.pause()}catch(e){}}}
-function nextEpisode(){if(!cur)return null;const list=visible();const i=list.indexOf(cur);return list[i+1]||EPS[EPS.indexOf(cur)+1]||null}
-function prevEpisode(){if(!cur)return null;const list=visible();const i=list.indexOf(cur);return (i>0?list[i-1]:null)||EPS[EPS.indexOf(cur)-1]||null}
+/* Next/prev (button, mini player, auto-next) follow the visible
+   search/filter/group list order exactly. No catalogue-order fallback
+   at the ends (stop instead of jumping outside the list) and no
+   list[0] jump when cur is filtered out: scan the grouped order
+   ignoring only the done/todo filter, so auto-mark under 未练 still
+   advances to the next visible episode after cur. If cur is outside
+   the current search/domain/group entirely there is no adjacent
+   episode in this list (null; mini button disabled). */
+function adjacentEpisode(dir){
+  if(!cur)return null;
+  const order=groupedOrder(visible(true)).flatMap(g=>g.eps);
+  const inList=new Set(visible().map(e=>e.id));
+  const i=order.indexOf(cur);if(i<0)return null;
+  for(let j=i+dir;j>=0&&j<order.length;j+=dir)if(inList.has(order[j].id))return order[j];
+  return null;
+}
+function nextEpisode(){return adjacentEpisode(1)}
+function prevEpisode(){return adjacentEpisode(-1)}
 function chimeFallback(){ // only if assets/chime.mp3 cannot load
   try{const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;const ctx=chimeFallback.ctx||(chimeFallback.ctx=new AC());if(ctx.resume)ctx.resume();
   [[1318.51,0],[1760,0.32]].forEach(([f,off])=>{const o=ctx.createOscillator(),g=ctx.createGain(),t=ctx.currentTime+off;o.frequency.value=f;o.type='sine';g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(0.22,t+0.02);g.gain.exponentialRampToValueAtTime(0.0001,t+0.7);o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+0.75)})}catch(e){}
@@ -495,8 +572,8 @@ function playChime(done){
   }catch(e){fail()}
 }
 function onEpisodeEnded(){
-  if(!cur)return;
-  practiced.add(cur.id);store.set('practiced',[...practiced]);syncDone();buildToolbar();render();
+  if(!cur)return;syncSkipBtn(null);syncSentenceBounds();
+  if(autoMark){practiced.add(cur.id);store.set('practiced',[...practiced]);syncDone();buildToolbar();render()}
   if(!autoNext||!playerOpen)return;
   const nxt=nextEpisode(),endedId=cur.id,gen=autoNextGen; // nxt null at last episode: chime, then stop (no wrap)
   playChime(()=>{
@@ -533,17 +610,18 @@ function syncMediaSession(){
   }catch(e){}
 }
 function syncSettings(){
-  const an=$('#autonext'),bg=$('#bgmode');if(!an||!bg)return;
-  an.checked=autoNext;bg.value=bgMode;
+  const an=$('#autonext'),am=$('#automark'),bg=$('#bgmode');
+  if(an)an.checked=autoNext;if(am)am.checked=autoMark;if(bg)bg.value=bgMode;
   const set=(id,t)=>{const e=$(id);if(e)e.textContent=t};
   set('#settingssummary',T('⚙ 设置','⚙ Settings','⚙ الإعدادات'));
+  set('#automarklabel',T('播完自动标记完成','Mark episode done when it finishes','وضع علامة إنجاز عند انتهاء الحلقة'));
   set('#autonextlabel',T('播完自动下一集（提示音后间隔2秒）','Auto-play next episode (chime, then 2s gap)','تشغيل الحلقة التالية تلقائيًا (تنبيه ثم ثانيتان)'));
   set('#bgmodelabel',T('切到后台时','When app goes to background','عند الانتقال إلى الخلفية'));
   const o1=$('#bgmode option[value="background"]'),o2=$('#bgmode option[value="autostop"]');
   if(o1)o1.textContent=T('继续播放（锁屏/通知栏控制）','Keep playing (lock-screen controls)','الاستمرار في التشغيل (أدوات شاشة القفل)');
   if(o2)o2.textContent=T('自动暂停','Pause automatically','إيقاف مؤقت تلقائيًا');
   set('#replay',T('重播译文','Replay translation','إعادة الترجمة'));
-  set('#skip',T('跳过本句等待','Skip this wait','تخطي انتظار هذه الجملة'));
+  syncSkipBtn(null);
 }
 function bindPlayer(){
   ensurePlayerChrome();
@@ -560,9 +638,10 @@ function bindPlayer(){
   $('#next').onclick=nextSentence;
   $('#skip').onclick=skipWait;
   $('#nextep').onclick=()=>{const nxt=nextEpisode();if(nxt)openEp(nxt)};
-  $('#replay').onclick=replayAnswer;
-  $('#autonext').onchange=e=>{autoNext=e.target.checked;store.set('autonext',autoNext);if(!autoNext)cancelAutoNext()};
-  $('#bgmode').onchange=e=>{bgMode=e.target.value==='autostop'?'autostop':'background';store.set('bgmode',bgMode);syncMediaSession()};
+  const replayBtn=$('#replay');if(replayBtn)replayBtn.onclick=replayAnswer;
+  const anEl=$('#autonext');if(anEl)anEl.onchange=e=>{autoNext=e.target.checked;store.set('autonext',autoNext);if(!autoNext)cancelAutoNext()};
+  const amEl=$('#automark');if(amEl)amEl.onchange=e=>{autoMark=e.target.checked;store.set('automark',autoMark)};
+  const bgEl=$('#bgmode');if(bgEl)bgEl.onchange=e=>{bgMode=e.target.value==='autostop'?'autostop':'background';store.set('bgmode',bgMode);syncMediaSession()};
   syncSettings();
   $('#done').onclick=()=>{if(!cur)return;practiced.has(cur.id)?practiced.delete(cur.id):practiced.add(cur.id);store.set('practiced',[...practiced]);syncDone();buildToolbar();render()};
   $('#subbtn').onclick=()=>{subMode=(subMode+1)%3;store.set('sub',subMode);syncToggles();fitSubHeight();tick(true)};
@@ -593,37 +672,81 @@ function syncToggles(){
   ['#wminus','#wplus'].forEach(sel=>{const b=$(sel);if(b){b.disabled=autoSkip;b.style.opacity=autoSkip?'.35':'';b.style.pointerEvents=autoSkip?'none':''}});const wl=$('#waitlabel');if(wl)wl.style.opacity=autoSkip?'.35':'';
 }
 function inWait(){const i=turnAt(audio.currentTime);return i>=0&&audio.currentTime>=origEnd(tl[i])&&audio.currentTime<tl[i].answer_start}
+/* Skip-wait (Xi 2026-12-27): always visible; grey/disabled outside a
+   wait, active during a wait with label 跳过等待Ns using the same
+   ceil(left) as the subtitle countdown — including the waitFactor>1
+   extended pause, where the extend interval drives both. */
+function syncSkipBtn(left){
+  const b=$('#skip');if(!b)return;
+  const active=left!=null&&isFinite(left);
+  const label=T('跳过等待','Skip wait ','تخطي الانتظار ')+(active?Math.max(0,Math.ceil(left))+'s':'');
+  if(b.textContent!==label)b.textContent=label;
+  b.disabled=!active;b.style.visibility='visible';
+  b.classList.toggle('skip-on',active);
+}
 function skipWait(){
-  const i=turnAt(audio.currentTime);
+  const i=turnAt(audio.currentTime),wasExtend=!!extendTimer;
   cancelAutoNext();clearExtend();
-  if(i>=0&&audio.currentTime<tl[i].answer_start){audio.currentTime=tl[i].answer_start;audio.playbackRate=speed();audio.play();tick(true)}
+  if(i>=0&&(audio.currentTime<tl[i].answer_start||wasExtend)){audio.currentTime=tl[i].answer_start;audio.playbackRate=speed();audio.play();tick(true)}
+}
+/* Sentence/episode bounds (Xi 2026-12-27): prev-sentence grey/disabled
+   at the first sentence, next at the last, in the inline player and
+   the floating mini player alike; mini prev/next-episode (and inline
+   next-episode) grey at the ends of the visible list. A button is
+   disabled exactly when pressing it would do nothing: the target
+   helpers below drive both the disabled state and the handlers
+   (incl. media-session prev/next). No timeline (subtitle load failed)
+   keeps prev/next enabled as +-15s seek. */
+function curTurnIdx(){
+  if(sentencePausedAt>=0)return sentencePausedAt;
+  const t=audio.currentTime,i=turnAt(t);
+  if(i>=0)return i;
+  let k=-1;for(let j=0;j<tl.length;j++)if(tl[j].start<=t)k=j;
+  return k; // gap/ended: last started turn; -1 before the first
+}
+function prevTargetIdx(){
+  if(!tl.length)return -1;
+  if(audio.currentTime>=tl[tl.length-1].end)return tl.length-1; // ended: replay last, not jump to first
+  return curTurnIdx()-1; // direct previous sentence, one tap (Xi 2026-12-27)
+}
+function nextTargetIdx(){
+  if(!tl.length)return -1;
+  const j=curTurnIdx()+1;return j<tl.length?j:-1;
+}
+function syncSentenceBounds(){
+  const has=!!cur&&tl.length>0;
+  const set=(sel,off)=>{const b=$(sel);if(b&&b.disabled!==off)b.disabled=off};
+  set('#prev',has&&prevTargetIdx()<0);set('#miniprev',has&&prevTargetIdx()<0);
+  set('#next',has&&nextTargetIdx()<0);set('#mininext',has&&nextTargetIdx()<0);
+}
+function syncEpisodeBounds(){
+  if(!cur)return;
+  const set=(sel,off)=>{const b=$(sel);if(b&&b.disabled!==off)b.disabled=off};
+  const nxt=nextEpisode();
+  set('#miniprevep',!prevEpisode());set('#minineptep',!nxt);set('#nextep',!nxt);
 }
 function prevSentence(){
   if(!tl.length){seekTo(audio.currentTime-15);return}
+  const j=prevTargetIdx();if(j<0)return;
   cancelAutoNext();clearExtend();sentencePausedAt=-1;
-  const t=audio.currentTime;let i=turnAt(t);
-  if(i<0)i=tl.findIndex(x=>x.start>t)-1;
-  const j=i-1; // direct previous sentence, one tap (Xi 2026-12-27)
-  if(tl[Math.max(0,j)]){audio.currentTime=tl[Math.max(0,j)].start;audio.playbackRate=speed();audio.play();tick(true)}
+  audio.currentTime=tl[j].start;audio.playbackRate=speed();audio.play();tick(true);
 }
 function nextSentence(){
   if(!tl.length){seekTo(audio.currentTime+15);return}
-  cancelAutoNext();clearExtend();
-  if(sentencePausedAt>=0){const j=sentencePausedAt+1;sentencePausedAt=-1;if(tl[j]){audio.currentTime=tl[j].start;audio.play();tick(true)}return}
-  const i=turnAt(audio.currentTime);
-  const j=i>=0?i+1:tl.findIndex(x=>x.start>audio.currentTime);
-  if(tl[j]){audio.currentTime=tl[j].start;audio.playbackRate=speed();audio.play();tick(true)}
+  const j=nextTargetIdx();if(j<0)return;
+  cancelAutoNext();clearExtend();sentencePausedAt=-1;
+  audio.currentTime=tl[j].start;audio.playbackRate=speed();audio.play();tick(true);
 }
 function startRaf(){if(rafId)return;const loop=()=>{tick();rafId=(!audio.paused||extendTimer)?requestAnimationFrame(loop):null};rafId=requestAnimationFrame(loop)}
 function tick(force){
   if(!cur)return;
+  syncSentenceBounds();
   const t=audio.currentTime,d=audio.duration||cur.duration||1;
   if(document.activeElement!==$('#seek'))$('#seek').value=Math.round(t/d*1000);
   $('#time').textContent=fmt(t)+' / '+fmt(d);
   if(Math.floor(t)%5===0&&t>0)store.set('pos:'+cur.id,t);
   const i=turnAt(t),sub=$('#sub');
-  $('#skip').style.visibility=(i>=0&&t>=origEnd(tl[i])&&t<tl[i].answer_start&&!extendTimer)?'visible':'hidden';
-  if(i<0){if(force||lastTickTurn!==-2){sub.innerHTML=subMode?'':T('（字幕关）','(Subtitles off)');lastTickTurn=-2}return}
+  if(i<0){syncSkipBtn(null);if(force||lastTickTurn!==-2){sub.innerHTML=subMode?'':T('（字幕关）','(Subtitles off)');lastTickTurn=-2}return}
   const x=tl[i],oe=origEnd(x),waitDur=Math.max(0.1,x.answer_start-oe);
   // auto-skip once per turn
   if(t>=oe&&t<x.answer_start&&autoSkip&&skipArmedFor!==i){skipArmedFor=i;skipWait();return}
@@ -637,22 +760,22 @@ function tick(force){
     wlOn();extendTimer=setInterval(()=>{
       const left=(extendUntil-Date.now())/1000;
       if(left<=0){clearExtend();audio.currentTime=x.answer_start;audio.playbackRate=speed();audio.play()}
-      else sub.innerHTML=subtitle(x,'wait',left);
+      else{syncSkipBtn(left);sub.innerHTML=subtitle(x,'wait',left)}
     },150);
-    sub.innerHTML=subtitle(x,'wait',extra);return;
+    syncSkipBtn(extra);sub.innerHTML=subtitle(x,'wait',extra);return;
   }
   if(extendTimer)return;
   // sentence mode: pause at end of answer
   if(sentenceMode&&tl[i+1]&&t>=x.end-0.2&&sentencePausedAt!==i&&!audio.paused){
-    sentencePausedAt=i;audio.pause();
+    syncSkipBtn(null);sentencePausedAt=i;audio.pause();
     sub.innerHTML=subtitle(x,'answer')+'<div class="wait">'+T('逐句模式：点「下一句」继续','Sentence mode: tap Next to continue')+'</div>';return;
   }
-  if(sentencePausedAt===i&&audio.paused)return;
-  if(t<oe)sub.innerHTML=subtitle(x,'orig');
+  if(sentencePausedAt===i&&audio.paused){syncSkipBtn(null);return}
+  if(t<oe){syncSkipBtn(null);sub.innerHTML=subtitle(x,'orig')}
   else if(t<x.answer_start){
     const left=waitFactor<1?(x.answer_start-t)*waitFactor:(x.answer_start-t)+(waitFactor-1)*waitDur;
-    sub.innerHTML=subtitle(x,'wait',Math.max(0,left));
-  }else sub.innerHTML=subtitle(x,'answer');
+    syncSkipBtn(Math.max(0,left));sub.innerHTML=subtitle(x,'wait',Math.max(0,left));
+  }else{syncSkipBtn(null);sub.innerHTML=subtitle(x,'answer')}
 }
 function subtitle(x,phase,left){
   if(!subMode)return T('（字幕关）','(Subtitles off)');
@@ -832,38 +955,157 @@ document.addEventListener('click',e=>{
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeVocab()});
 /* vocab: click Swedish word -> auto meaning (local dict -> MyMemory free API, cached) -> confirm -> save */
-function wrapW(h){return h.replace(/[A-Za-zÅÄÖåäöÉé]{3,}/g,m=>`<span class="w" data-w="${m}">${m}</span>`)}
-let dictLoaded=false;
-function loadDict(){if(dictLoaded||window.TOLK_DICT)return Promise.resolve();dictLoaded=true;
- return new Promise(r=>{const sc=document.createElement('script');sc.src='assets/dict.js';sc.onload=r;sc.onerror=r;document.head.appendChild(sc)})}
+/* wrapW input is esc()'d HTML: leave tags (<br>) and entities (&quot; &amp; &lt; &gt;) untouched — wrapping the word inside an entity breaks it, so it renders literally in subtitles. */
+function wrapW(h){return h.split(/(<[^>]+>|&(?:#\d+|#x[0-9a-fA-F]+|[a-zA-Z][a-zA-Z0-9]+);)/g).map(part=>/^(?:<[^>]+>|&(?:#\d+|#x[0-9a-fA-F]+|[a-zA-Z][a-zA-Z0-9]+);)$/.test(part)?part:part.replace(/[A-Za-zÅÄÖåäöÉé]{3,}/g,m=>`<span class="w" data-w="${m}">${m}</span>`)).join('')}
+/* Dictionary: assets/dict.js generated by tools/build_dict.py
+   {sv:[zh,en,ar,lemma,src]} from terminology + SFI glossaries + tag labels
+   + subtitle alignment mining (src='mine' = approximate, marked in UI).
+   Lookup: exact -> reverse-morphology lemma candidates -> compound head.
+   Fallback: Google Translate gtx (dt=t+dt=bd) -> dict-chrome-ex -> MyMemory,
+   each with timeout and r.ok check (429 returns HTML, which used to break
+   r.json() silently); plus an open-in-Google-Translate link as escape hatch. */
+let dictLoading=null;
+function loadDict(){if(window.TOLK_DICT)return Promise.resolve(true);if(dictLoading)return dictLoading;
+ dictLoading=(async()=>{for(const src of ['assets/dict.js?v=20261227-dict3','../assets/dict.js?v=20261227-dict3']){
+   const ok=await new Promise(r=>{const sc=document.createElement('script');sc.src=src;
+     sc.onload=()=>r(!!window.TOLK_DICT);sc.onerror=()=>r(false);document.head.appendChild(sc)});
+   if(ok)return true}
+  dictLoading=null;return false})();
+ return dictLoading}
+const VOCAB_IRR={är:'vara',var:'vara',varit:'vara',har:'ha',hade:'ha',haft:'ha',går:'gå',gick:'gå',gått:'gå',
+ gör:'göra',gjorde:'göra',gjort:'göra',ser:'se',såg:'se',sett:'se',får:'få',fick:'få',fått:'få',
+ kan:'kunna',kunde:'kunna',kunnat:'kunna',vill:'vilja',ville:'vilja',velat:'vilja',kommer:'komma',kom:'komma',
+ kommit:'komma',blir:'bli',blev:'bli',blivit:'bli',tar:'ta',tog:'ta',tagit:'ta',ger:'ge',gav:'ge',gett:'ge',
+ säger:'säga',sade:'säga',sagt:'säga',vet:'veta',visste:'veta',män:'man',männen:'man',böcker:'bok',boken:'bok',
+ fötter:'fot',städer:'stad',länder:'land',händer:'hand',tänder:'tand',nätter:'natt',döttrar:'dotter',
+ söner:'son',bröder:'bror',fäder:'far',mödrar:'mor',bättre:'bra',bäst:'bra',bästa:'bra',mer:'mycket',
+ mest:'mycket',större:'stor',störst:'stor',stora:'stor',mindre:'liten',minst:'liten',lilla:'liten',
+ små:'liten',unga:'ung',gamla:'gammal',nya:'ny',andra:'annan',första:'först',röda:'röd',gula:'gul',
+ vita:'vit',svarta:'svart'};
+function lemmaCandidates(w){const out=[],seen=new Set();const add=c=>{if(c&&c!==w&&c.length>=2&&!seen.has(c)){seen.add(c);out.push(c)}};
+ if(VOCAB_IRR[w])add(VOCAB_IRR[w]);
+ const rules=[['arna',b=>[b+'e',b+'a',b]],['erna',b=>[b+'e',b,b+'a']],['orna',b=>[b+'a',b+'o']],
+  ['ande',b=>[b+'a',w]],['ende',b=>[b,b+'a']],['aren',b=>[b+'e',b]],['heten',b=>[b+'het']],
+  ['heter',b=>[b+'het']],['ade',b=>[b+'a']],['dde',b=>[b]],['de',b=>[b+'a']],['te',b=>[b+'a']],
+  ['it',b=>[b+'a']],['at',b=>[b+'a']],['ar',b=>[b+'a',b]],['er',b=>[b+'a',b,b+'e']],
+  ['or',b=>[b+'a']],['en',b=>[b,b+'e',b+'a']],['et',b=>[b,b+'e',b.slice(0,-1)+'e'+b.slice(-1)]],
+  ['na',b=>[b,b+'a']],['ast',b=>[b]],['n',b=>[b]],['t',b=>[b,b+'a']],['s',b=>[b+'as',b,b+'a']]];
+ for(const[suf,fn]of rules)if(w.endsWith(suf)&&w.length-suf.length>=2)fn(w.slice(0,-suf.length)).forEach(add);
+ if(w.endsWith('a')&&/(sk|ig|lig|bar|sam|et)$/.test(w.slice(0,-1)))add(w.slice(0,-1));
+ return out}
 function dictLookup(w){const d=window.TOLK_DICT||{};w=w.toLowerCase();
- if(d[w])return d[w];
- for(const suf of ['arna','erna','orna','ande','arne','aren','heten','heten','ar','er','or','en','et','na','n','t','a','e','s']){const b=w.slice(0,-suf.length);if(b.length>2&&d[b])return d[b];if(b.length>2&&d[b+'a'])return d[b+'a'];if(b.length>2&&d[b+'e'])return d[b+'e']}
+ if(d[w])return{key:w,entry:d[w],lemma:d[w][3]||w,via:'exact'};
+ for(const c of lemmaCandidates(w))if(d[c])return{key:c,entry:d[c],lemma:d[c][3]||c,via:'lemma'};
+ if(w.length>=7)for(let i=3;i<w.length-3;i++){const head=w.slice(i);
+   if(d[head]&&!head.includes(' '))return{key:head,entry:d[head],lemma:d[head][3]||head,via:'compound',prefix:w.slice(0,i)};
+   for(const c of lemmaCandidates(head))if(d[c])return{key:c,entry:d[c],lemma:d[c][3]||c,via:'compound',prefix:w.slice(0,i)}}
  return null}
+let formsIndex=null;
+function attestedForms(lemma){const d=window.TOLK_DICT||{};
+ if(!formsIndex){formsIndex={};for(const k in d){const l=d[k][3];if(l)(formsIndex[l]=formsIndex[l]||[]).push(k)}}
+ return formsIndex[lemma]||[]}
+const FORMS_IRR={vara:['är','var','varit'],ha:['har','hade','haft'],gå:['går','gick','gått'],
+ göra:['gör','gjorde','gjort'],se:['ser','såg','sett'],få:['får','fick','fått'],kunna:['kan','kunde','kunnat'],
+ vilja:['vill','ville','velat'],komma:['kommer','kom','kommit'],bli:['blir','blev','blivit'],ta:['tar','tog','tagit'],
+ ge:['ger','gav','gett'],säga:['säger','sade','sagt'],veta:['vet','visste'],man:['mannen','män','männen'],
+ bok:['boken','böcker','böckerna'],barn:['barnet','barn','barnen'],hand:['handen','händer','händerna'],
+ stad:['staden','städer','städerna'],land:['landet','länder','länderna'],bra:['bättre','bäst'],
+ liten:['lilla','små','mindre','minst'],stor:['stort','stora','större','störst'],ny:['nytt','nya'],
+ gammal:['gammalt','gamla','äldre','äldst'],mycket:['mer','mest'],ung:['ungt','unga','yngre','yngst']};
+function vocabForms(lemma,entry){if(!lemma||lemma.includes(' '))return'';
+ const att=attestedForms(lemma);const out=[lemma];
+ const push=f=>{if(f&&!out.includes(f))out.push(f)};
+ (FORMS_IRR[lemma]||[]).forEach(push);att.forEach(push);
+ const en=(entry&&entry[1])||'';const pos=(entry&&entry[5])||'';
+ const stem=lemma.endsWith('a')?lemma.slice(0,-1):lemma;
+ const hasPres=att.some(f=>f===stem+'ar'||f===stem+'er'||f===lemma+'r');
+ const hasPast=att.some(f=>/(ade|dde|de|te)$/.test(f));
+ const hasSup=att.some(f=>/(at|it|tt)$/.test(f)||f===stem+'t');
+ if(!FORMS_IRR[lemma]&&(pos==='v'||en.startsWith('to '))){
+   const group1=/(era|iera)$/.test(lemma)||att.includes(stem+'ar')||
+     (!hasPres&&/(ta|da|ra|la|na|ma|ga)$/.test(lemma)&&!/(söka|försöka|röka|tycka|tänka|stänga|känna|använda|bestämma|glömma|börja)$/.test(lemma));
+   if(group1){if(!hasPres)push(stem+'ar');if(!hasPast)push(stem+'ade');if(!hasSup)push(stem+'at')}
+   else if(lemma.endsWith('a')){if(!hasPres)push(stem+'er');
+     if(!hasPast)push(stem+(/[kpstx]$/.test(stem)?'te':'de'));if(!hasSup)push(stem+'t')}
+   else{if(!hasPres)push(lemma+'r');if(!hasPast)push(lemma+'dde');if(!hasSup)push(lemma+'tt')}}
+ else if(!FORMS_IRR[lemma]&&/(ing|else)$/.test(lemma)){push(lemma+'en');push(lemma+'ar');push(lemma+'arna')}
+ else if(!FORMS_IRR[lemma]&&/(het|tion|sion|tet)$/.test(lemma)){push(lemma+'en');push(lemma+'er');push(lemma+'erna')}
+ else if(!FORMS_IRR[lemma]&&pos==='n'&&lemma.endsWith('a')){
+   push(lemma+'n');push(stem+'or');push(stem+'orna')}
+ else if(!FORMS_IRR[lemma]&&/(ig|lig|isk|bar|sam|sk)$/.test(lemma)){push(lemma+'t');push(lemma+'a')}
+ return out.slice(0,7).join(' · ')}
+window.__vocabForms=(lemma,entry)=>vocabForms(lemma,entry);
+async function fetchJSON(url,ms){const ctl=new AbortController();const t=setTimeout(()=>ctl.abort(),ms||6000);
+ try{const r=await fetch(url,{signal:ctl.signal});if(!r.ok)throw new Error(r.status);return await r.json()}
+ finally{clearTimeout(t)}}
+async function googleMeaning(w,tl){
+ for(const client of['gtx','dict-chrome-ex']){
+  try{const j=await fetchJSON('https://translate.googleapis.com/translate_a/single?client='+client+
+      '&sl=sv&tl='+tl+'&dt=t&dt=bd&q='+encodeURIComponent(w));
+   const t=((j[0]||[]).map(x=>x[0]).join('')||'').trim();
+   if(t&&t.toLowerCase()!==w.toLowerCase())return t;
+   const alt=j[1]&&j[1][0]&&j[1][0][1]&&j[1][0][1][0]; /* dictionary alternatives */
+   if(alt&&alt.toLowerCase()!==w.toLowerCase())return alt;
+  }catch(e){/* 429/offline: try next client, then MyMemory */}}
+ try{const j=await fetchJSON('https://api.mymemory.translated.net/get?q='+encodeURIComponent(w)+
+    '&langpair=sv|'+tl);
+  const t=((j.responseData&&j.responseData.translatedText)||'').trim();
+  if(t&&t.toLowerCase()!==w.toLowerCase()&&!/INVALID|QUERY LENGTH|NO QUERY/i.test(t))return t;
+ }catch(e){}
+ return ''}
 async function autoMeaning(w){
- const local=dictLookup(w);const en=document.documentElement.lang==='en';const ar=document.documentElement.lang==='ar';
- if(local&&!ar&&(en?local[1]:local[0]))return en?local[1]:local[0];
- const cache=JSON.parse(localStorage.getItem('vocabCache')||'{}');const key=w.toLowerCase()+(ar?'|ar':en?'|en':'|zh');
- if(cache[key])return cache[key];
- try{const r=await fetch('https://translate.googleapis.com/translate_a/single?client=gtx&sl=sv&tl='+(ar?'ar':en?'en':'zh-CN')+'&dt=t&q='+encodeURIComponent(w));
-  const j=await r.json();const t=((j[0]||[]).map(x=>x[0]).join('')||'').trim();
-  if(t&&t.toLowerCase()!==w.toLowerCase()){cache[key]=t;localStorage.setItem('vocabCache',JSON.stringify(cache));return t}}catch(e){}
- return local?(local[0]||local[1]||''):'';
-}
+ const en=document.documentElement.lang==='en';const ar=document.documentElement.lang==='ar';
+ const li=ar?2:en?1:0;const tl=ar?'ar':en?'en':'zh-CN';
+ const local=dictLookup(w);
+ const lemma=local?local.lemma:w.toLowerCase();
+ const forms=vocabForms(lemma,(window.TOLK_DICT||{})[lemma]||(local&&local.entry));
+ if(local&&local.entry[li])return{mean:local.entry[li],lemma,forms,src:local.via==='compound'?'compound':(local.entry[4]||'term'),prefix:local.prefix||''};
+ const cache=JSON.parse(localStorage.getItem('vocabCache')||'{}');
+ const key=w.toLowerCase()+(ar?'|ar':en?'|en':'|zh');
+ if(cache[key])return{mean:cache[key],lemma,forms,src:'google',prefix:''};
+ const t=await googleMeaning(w,tl);
+ if(t){cache[key]=t;try{localStorage.setItem('vocabCache',JSON.stringify(cache))}catch(e){}
+  return{mean:t,lemma,forms,src:'google',prefix:''}}
+ if(local&&(local.entry[0]||local.entry[1]||local.entry[2]))
+  return{mean:local.entry[0]||local.entry[1]||local.entry[2],lemma,forms,src:local.entry[4]||'term',prefix:''};
+ return{mean:'',lemma,forms,src:'',prefix:''}}
 document.addEventListener('click',async e=>{
- const el=e.target.closest&&e.target.closest('#sub .w');if(!el)return;
+ const el=e.target.closest&&e.target.closest('#sub .w,.rwbox .w');if(!el)return;
  const w=el.dataset.w;await loadDict();
  let pop=document.getElementById('vocabpop');if(pop)pop.remove();
  pop=document.createElement('div');pop.id='vocabpop';
- pop.innerHTML=vocabCloseBtn()+`<b style="font-size:19px">${esc(w)}</b><div id="vmean" style="color:#666;margin-top:4px">${T('查询中…','Looking up…','جارٍ البحث…')}</div><input id="vinput" placeholder="${T('意思（自动填写，可修改）','Meaning (auto-filled, editable)','المعنى (يُملأ تلقائيًا، قابل للتعديل)')}"><button class="add" id="vadd">${T('加入生词本','Add to word list','أضف إلى قائمة الكلمات')}</button><button id="vclose">${T('关闭','Close','إغلاق')}</button>`;
+ const en=document.documentElement.lang==='en';const ar=document.documentElement.lang==='ar';
+ const tl=ar?'ar':en?'en':'zh-CN';
+ const glink='https://translate.google.com/?sl=sv&tl='+tl+'&text='+encodeURIComponent(w)+'&op=translate';
+ pop.innerHTML=vocabCloseBtn()+`<b style="font-size:19px">${esc(w)}</b><span id="vlemma" style="color:#14532d;margin-left:8px"></span><div id="vforms" style="color:#555;font-size:13px;margin-top:2px"></div><div id="vmean" style="color:#666;margin-top:4px">${T('查询中…','Looking up…','جارٍ البحث…')}</div><input id="vinput" placeholder="${T('意思（自动填写，可修改）','Meaning (auto-filled, editable)','المعنى (يُملأ تلقائيًا، قابل للتعديل)')}"><button class="add" id="vadd">${T('加入生词本','Add to word list','أضف إلى قائمة الكلمات')}</button><button id="vclose">${T('关闭','Close','إغلاق')}</button> <a href="${glink}" target="_blank" rel="noopener" style="font-size:13px">Google 翻译 ↗</a>`;
  document.body.appendChild(pop);
  pop.querySelector('#vclose').onclick=()=>pop.remove();
- const mean=await autoMeaning(w);
- const inp=pop.querySelector('#vinput');if(inp){inp.value=mean;pop.querySelector('#vmean').textContent=mean?T('自动释义，确认后加入：','Auto meaning, confirm to add:','معنى تلقائي، أكّد للإضافة:'):T('未查到，请手动填写：','Not found, type it in:','غير موجود، اكتبه يدويًا:')}
+ const res=await autoMeaning(w);
+ if(!document.body.contains(pop))return;
+ const inp=pop.querySelector('#vinput');
+ const srcNote={term:T('术语表释义，确认后加入：','Terminology gloss, confirm to add:','من المصطلحات، أكّد للإضافة:'),
+  gloss:T('教材词汇表释义，确认后加入：','Textbook glossary, confirm to add:','من الكتاب، أكّد للإضافة:'),
+  tag:T('主题词表释义，确认后加入：','Topic glossary, confirm to add:','من قائمة المواضيع، أكّد للإضافة:'),
+  mine:T('字幕对齐推测释义（可能不准），请确认后加入：','Guessed from subtitle alignment (may be off), please confirm:','مخمّن من الترجمة النصية، يرجى التأكد:'),
+  compound:T(`复合词 ${res.prefix}+${res.lemma}，释义为后半部分，请确认：`,`Compound ${res.prefix}+${res.lemma}; gloss is for the head, please confirm:`,`كلمة مركبة ${res.prefix}+${res.lemma}`),
+  google:T('Google 翻译，确认后加入：','Google Translate, confirm to add:','ترجمة Google، أكّد للإضافة:')}[res.src];
+ if(res.lemma&&res.lemma!==w.toLowerCase())
+   pop.querySelector('#vlemma').textContent=T('原型 ','Lemma ','الأصل ')+res.lemma;
+ if(res.forms)pop.querySelector('#vforms').textContent=T('变形：','Forms: ','الصيغ: ')+res.forms;
+ if(inp){inp.value=res.mean;
+  pop.querySelector('#vmean').textContent=res.mean?(srcNote||T('自动释义，确认后加入：','Auto meaning, confirm to add:','معنى تلقائي، أكّد للإضافة:'))
+   :T('未查到，请手动填写，或点 Google 翻译 ↗','Not found — type it in, or open Google Translate ↗','غير موجود، اكتبه يدويًا أو افتح Google ↗')}
  pop.querySelector('#vadd').onclick=()=>{const v=JSON.parse(localStorage.getItem('vocab')||'[]');
-  if(!v.find(x=>x.w.toLowerCase()===w.toLowerCase()))v.push({w,m:inp.value.trim(),t:Date.now(),stage:0,due:Date.now()});
-  localStorage.setItem('vocab',JSON.stringify(v));pop.innerHTML=vocabCloseBtn()+`<b>${esc(w)}</b> 已加入生词本 ✓ <button onclick="document.getElementById('vocabpop').remove()">关闭</button>`;updVocabBtn()};
+  const saveW=res.lemma||w;
+  if(!v.find(x=>x.w.toLowerCase()===saveW.toLowerCase()))
+   v.push({w:saveW,f:saveW!==w?w:'',forms:res.forms||'',m:inp.value.trim(),t:Date.now(),stage:0,due:Date.now()});
+  localStorage.setItem('vocab',JSON.stringify(v));
+  pop.innerHTML=vocabCloseBtn()+`<b>${esc(saveW)}</b> ${T('已加入生词本 ✓','Saved ✓','تم الحفظ ✓')} <button onclick="document.getElementById('vocabpop').remove()">${T('关闭','Close','إغلاق')}</button>`;updVocabBtn()};
 });
+function vocabEntryForms(x){return x.forms||(window.TOLK_DICT?vocabForms(x.w,(window.TOLK_DICT||{})[String(x.w).toLowerCase()]):'')}
+let vocabDictTried=false;
+function ensureVocabDict(rerender){if(window.TOLK_DICT||vocabDictTried)return;vocabDictTried=true;
+ loadDict().then(ok=>{if(ok)rerender()})}
 /* Vocab flashcards with spaced repetition, same scheme as SFI web/space:
    intervals 1/3/7/14/30/60 days, forgot -> retry in 10 minutes.
    Storage stays localStorage 'vocab' [{w,m,t,stage,due}]; older entries
@@ -874,13 +1116,14 @@ const vocabAll=()=>{try{return JSON.parse(localStorage.getItem('vocab')||'[]')}c
 const vocabSave=v=>{try{localStorage.setItem('vocab',JSON.stringify(v))}catch(e){}updVocabBtn()};
 const vocabDue=v=>v.filter(x=>(x.due||0)<=Date.now());
 function openVocabPanel(){
+ ensureVocabDict(()=>{if(document.getElementById('vocabpop'))openVocabPanel()});
  let pop=document.getElementById('vocabpop');if(pop)pop.remove();
  pop=document.createElement('div');pop.id='vocabpop';pop.className='vocabpanel';
  const v=vocabAll(),due=vocabDue(v),card=due[0];
  pop.innerHTML=vocabCloseBtn()+`<b>${T('生词本 · 闪卡复习','Word list · Flashcards','الكلمات · بطاقات المراجعة')} (${v.length})</b>
   <div class="meta">${T(`待复习 ${due.length} 个（间隔 1/3/7/14/30/60 天）`,`${due.length} due (intervals 1/3/7/14/30/60 days)`,`${due.length} للمراجعة`)}</div>
   ${card?`<div class="flashcard" id="flashcard" role="button" tabindex="0" title="${T('点翻面','Tap to flip','انقر للقلب')}">
-      <div class="fcword">${esc(card.w)}</div><div class="fcmean" id="fcmean" style="display:none">${esc(card.m||T('（无释义）','(no meaning)','(بدون معنى)'))}</div>
+      <div class="fcword">${esc(card.w)}${card.f?` <span class="meta">(${esc(card.f)})</span>`:''}</div><div class="fcmean" id="fcmean" style="display:none">${esc(card.m||T('（无释义）','(no meaning)','(بدون معنى)'))}${vocabEntryForms(card)?`<div class="meta">${T('变形：','Forms: ','الصيغ: ')}${esc(vocabEntryForms(card))}</div>`:''}</div>
       <div class="meta" id="fchint">${T('点卡片看释义','Tap card to see meaning','انقر لعرض المعنى')} · ${Math.min((card.stage||0)+1,6)}/6</div></div>
     <p class="btnrow"><button id="fcforgot">${T('忘记了','Forgot','نسيت')}</button>
     <button class="add" id="fcknew">${T('记住了 ✓','Knew it ✓','تذكّرت ✓')}</button></p>`
@@ -890,7 +1133,7 @@ function openVocabPanel(){
   <input id="vnewm" placeholder="${T('意思','Meaning','المعنى')}" style="flex:1">
   <button class="add" id="vaddnew">${T('添加','Add','أضف')}</button></p>
   <h3>${T('全部生词','All words','كل الكلمات')} (${v.length})</h3>
-  <div class="vocablist">${v.map((x,i)=>`<div class="vocabrow"><b>${esc(x.w)}</b>
+  <div class="vocablist">${v.map((x,i)=>`<div class="vocabrow"><b>${esc(x.w)}</b>${x.f?`<span class="meta">(${esc(x.f)})</span>`:''}${vocabEntryForms(x)?`<span class="meta">${esc(vocabEntryForms(x))}</span>`:''}
     <input data-vedit="${i}" value="${esc(x.m||'')}" aria-label="${T('释义','Meaning','المعنى')}">
     <span class="meta">${(x.due||0)<=Date.now()?T('待复习','Due','للمراجعة'):T('下次 ','Next ','التالي ')+new Date(x.due).toLocaleDateString()}</span>
     <button data-vsave="${i}">${T('保存','Save','حفظ')}</button><button data-vdel="${i}">${T('删除','Delete','حذف')}</button></div>`).join('')||`<p class="meta">${T('暂无','None','لا شيء')}</p>`}</div>
@@ -910,7 +1153,8 @@ function openVocabPanel(){
  pop.querySelector('#vaddnew').onclick=()=>{
    const w=pop.querySelector('#vneww').value.trim(),m=pop.querySelector('#vnewm').value.trim();
    if(!w)return;const all=vocabAll();
-   if(!all.find(y=>y.w.toLowerCase()===w.toLowerCase()))all.push({w,m,t:Date.now(),stage:0,due:Date.now()});
+   const lk=window.TOLK_DICT?dictLookup(w):null;const saveW=lk?lk.lemma:w;
+   if(!all.find(y=>y.w.toLowerCase()===saveW.toLowerCase()))all.push({w:saveW,f:saveW!==w?w:'',forms:lk?vocabForms(lk.lemma,lk.entry):'',m:m||(lk?lk.entry[0]||lk.entry[1]||'':''),t:Date.now(),stage:0,due:Date.now()});
    vocabSave(all);openVocabPanel()};
  pop.querySelectorAll('[data-vsave]').forEach(b=>b.onclick=()=>{
    const all=vocabAll(),i=+b.dataset.vsave;
@@ -920,7 +1164,8 @@ function openVocabPanel(){
 }
 function updVocabBtn(){let b=document.getElementById('vocabbtn');const v=vocabAll(),due=vocabDue(v).length;
  if(!b){b=document.createElement('button');b.id='vocabbtn';document.body.appendChild(b);b.onclick=openVocabPanel}
- b.textContent=T('生词本 ','Words ','الكلمات ')+v.length+(due?T(` · ${due} 待复习`,` · ${due} due`,` · ${due}`):'')}
+ b.innerHTML=T('生词本 ','Words ','الكلمات ')+`<span class="vocabdue${due?'':' vocabdue0'}">${due}</span>/${v.length}`;
+ b.setAttribute('aria-label',T(`生词本：${due} 待复习，共 ${v.length} 个`,`Words: ${due} due, ${v.length} total`,`الكلمات: ${due} للمراجعة، المجموع ${v.length}`));b.title=b.getAttribute('aria-label')}
 updVocabBtn();
 
 init();

@@ -61,7 +61,7 @@ function ensureBox(){
 function loadData(){
   if(data)return Promise.resolve(data);
   if(!dataPromise){
-    dataPromise=fetch('terminology.json?v=20261227-batch1').then(function(r){
+    dataPromise=fetch('terminology.json?v=20261227-vocab3').then(function(r){
       if(!r.ok)throw new Error(r.status);return r.json();
     }).then(function(d){data=d;return d}).catch(function(e){dataPromise=null;throw e});
   }
@@ -82,7 +82,7 @@ var TRIVIAL=new Set(["hand", "tala", "ord", "höra", "ljud", "öra", "namn", "bi
 function addVocab(t){toggleVocab(t,true)}
 function toggleVocab(t,onlyAdd){
   var v=vocabList();var ix=v.findIndex(function(x){return x.w&&x.w.toLowerCase()===t[0].toLowerCase()});
-  if(ix>=0){if(!onlyAdd)v.splice(ix,1)}else v.push({w:t[0],m:meaning(t),t:Date.now(),stage:0,due:Date.now()});
+  if(ix>=0){if(!onlyAdd)v.splice(ix,1)}else v.push({w:t[0],m:meaning(t),forms:(window.__vocabForms?window.__vocabForms(t[0],[t[1],t[2]]):''),t:Date.now(),stage:0,due:Date.now()});
   try{localStorage.setItem('vocab',JSON.stringify(v))}catch(e){}
   if(typeof window.updVocabBtn==='function')window.updVocabBtn();
   return ix<0;
