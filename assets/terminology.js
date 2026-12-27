@@ -14,8 +14,8 @@ if(CFG.kind!=='tolk')return;
 var lang=(new URLSearchParams(location.search).get('lang'))||localStorage.getItem('tolk:lang')||'zh';
 if(['zh','en','ar'].indexOf(lang)<0)lang='zh';
 var L={
- zh:{title:'术语表',loading:'术语加载中…',fail:'术语加载失败，请检查网络后重新打开本集。',add:'＋生词',added:'已加入 ✓',addAll:'全部加入生词本',hint:'点术语加入生词本',terms:'个术语'},
- en:{title:'Terminology',loading:'Loading terminology…',fail:'Terminology failed to load. Check your connection and reopen this episode.',add:'+ Vocab',added:'Saved ✓',addAll:'Add all to vocab',hint:'Tap a term to save it',terms:'terms'},
+ zh:{title:'术语表',loading:'术语加载中…',fail:'术语加载失败，请检查网络后重新打开本集。',add:'＋生词',added:'已加入 ✓',addAll:'全部加入生词本',hint:'点术语加入/取消生词本',terms:'个术语'},
+ en:{title:'Terminology',loading:'Loading terminology…',fail:'Terminology failed to load. Check your connection and reopen this episode.',add:'+ Vocab',added:'Saved ✓',addAll:'Add all to vocab',hint:'Tap a term to save/remove',terms:'terms'},
  ar:{title:'المصطلحات',loading:'جارٍ تحميل المصطلحات…',fail:'تعذّر تحميل المصطلحات. تحقق من الاتصال وأعد فتح الحلقة.',add:'+ مفردات',added:'تم الحفظ ✓',addAll:'إضافة الكل إلى المفردات',hint:'انقر على المصطلح لحفظه',terms:'مصطلحًا'}
 }[lang];
 var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
@@ -61,7 +61,7 @@ function ensureBox(){
 function loadData(){
   if(data)return Promise.resolve(data);
   if(!dataPromise){
-    dataPromise=fetch('terminology.json?v=20261225-term1').then(function(r){
+    dataPromise=fetch('terminology.json?v=20261227-batch1').then(function(r){
       if(!r.ok)throw new Error(r.status);return r.json();
     }).then(function(d){data=d;return d}).catch(function(e){dataPromise=null;throw e});
   }
@@ -78,13 +78,14 @@ function loadTitles(){
 }
 function vocabList(){try{return JSON.parse(localStorage.getItem('vocab')||'[]')}catch(e){return[]}}
 function inVocab(sv){return vocabList().some(function(x){return x.w&&x.w.toLowerCase()===sv.toLowerCase()})}
-function addVocab(t){
-  var v=vocabList();
-  if(!v.some(function(x){return x.w&&x.w.toLowerCase()===t[0].toLowerCase()})){
-    v.push({w:t[0],m:meaning(t),t:Date.now()});
-    try{localStorage.setItem('vocab',JSON.stringify(v))}catch(e){}
-  }
+var TRIVIAL=new Set(["hand", "tala", "ord", "höra", "ljud", "öra", "namn", "bild", "möte", "mat", "höja", "mål", "plan", "barn", "lön", "vård", "stöd", "oro", "elev", "hyra", "resa", "ben", "ont", "näsa", "fot", "hud", "led", "arm", "öga", "blod", "puls", "hals", "vikt", "make", "arv", "do", "förstå", "ursäkt", "tolk", "risk", "sömn", "rygg", "mage", "våld", "hot", "dom"]);
+function addVocab(t){toggleVocab(t,true)}
+function toggleVocab(t,onlyAdd){
+  var v=vocabList();var ix=v.findIndex(function(x){return x.w&&x.w.toLowerCase()===t[0].toLowerCase()});
+  if(ix>=0){if(!onlyAdd)v.splice(ix,1)}else v.push({w:t[0],m:meaning(t),t:Date.now(),stage:0,due:Date.now()});
+  try{localStorage.setItem('vocab',JSON.stringify(v))}catch(e){}
   if(typeof window.updVocabBtn==='function')window.updVocabBtn();
+  return ix<0;
 }
 function renderTerms(){
   if(!ensureBox()||!currentId)return;
@@ -92,7 +93,7 @@ function renderTerms(){
   body.innerHTML='<p style="color:#666;margin:6px 2px">'+esc(L.loading)+'</p>';
   loadData().then(function(d){
     if(id!==currentId)return;
-    var terms=d[id]||[];
+    var terms=(d[id]||[]).filter(function(t){return !TRIVIAL.has(String(t[0]).toLowerCase())});
     summaryCount.textContent='· '+terms.length+' '+L.terms;
     if(!terms.length){body.innerHTML='';return}
     body.innerHTML=terms.map(function(t,i){
@@ -105,13 +106,13 @@ function renderTerms(){
     }).join('')+'<button id="termall">'+esc(L.addAll)+' ('+terms.length+')</button>';
     var mark=function(i){
       var b=body.querySelector('[data-add="'+i+'"]');
-      if(b){b.textContent=L.added;b.classList.add('done')}
+      if(b){var done=inVocab(terms[i][0]);b.textContent=done?L.added:L.add;b.classList.toggle('done',done)}
     };
     body.querySelectorAll('[data-add]').forEach(function(b){
-      b.onclick=function(){var i=+b.dataset.add;addVocab(terms[i]);mark(i)};
+      b.onclick=function(){var i=+b.dataset.add;toggleVocab(terms[i]);mark(i)};
     });
     body.querySelectorAll('[data-term]').forEach(function(el){
-      var go=function(){var i=+el.dataset.term;addVocab(terms[i]);mark(i)};
+      var go=function(){var i=+el.dataset.term;toggleVocab(terms[i]);mark(i)};
       el.onclick=go;
       el.onkeydown=function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();go()}};
     });
