@@ -15,7 +15,7 @@
   {
    "speaker": "soc",
    "sv": "Hej, jag är din gode man. Överförmyndaren har utsett mig att hjälpa dig tills du fyller arton år.",
-   "ar": "مرحبًا، أنا محامي الوصاية الخاص بك. لقد تم تعييني من قبل هيئة الإشراف على الوصاية لمساعدتك حتى تبلغ الثامنة عشرة."
+   "ar": "مرحبًا، أنا محامية الوصاية الخاص بك. لقد تم تعييني من قبل هيئة الإشراف على الوصاية لمساعدتك حتى تبلغ الثامنة عشرة."
   },
   {
    "speaker": "client",
@@ -103,189 +103,189 @@
    "orig_text": "Hej, jag är din gode man. Överförmyndaren har utsett mig att hjälpa dig tills du fyller arton år.",
    "answer_start": 15.58,
    "answer_lang": "ar",
-   "answer_text": "مرحبًا، أنا محامي الوصاية الخاص بك. لقد تم تعييني من قبل هيئة الإشراف على الوصاية لمساعدتك حتى تبلغ الثامنة عشرة.",
-   "end": 27.18
+   "answer_text": "مرحبًا، أنا محامية الوصاية الخاص بك. لقد تم تعييني من قبل هيئة الإشراف على الوصاية لمساعدتك حتى تبلغ الثامنة عشرة.",
+   "end": 27.34
   },
   {
    "turn": 2,
    "speaker": "client",
    "direction": "ar->sv",
-   "start": 28.68,
+   "start": 28.84,
    "orig_lang": "ar",
    "orig_text": "هل أنت والدي الجديد؟ هل تقرر أين أعيش؟",
-   "answer_start": 37.93,
+   "answer_start": 38.09,
    "answer_lang": "sv",
    "answer_text": "Är du min nya förälder? Bestämmer du var jag ska bo?",
-   "end": 43.57
+   "end": 43.73
   },
   {
    "turn": 3,
    "speaker": "soc",
    "direction": "sv->ar",
-   "start": 45.07,
+   "start": 45.23,
    "orig_lang": "sv",
    "orig_text": "Nej, jag är inte förälder eller vårdnadshavare. Jag företräder dig gentemot myndigheter och ser till att du får stöd.",
-   "answer_start": 62.78,
+   "answer_start": 62.94,
    "answer_lang": "ar",
    "answer_text": "لا، أنا لست أحد الوالدين أو الوصي. أنا أمثلك في التعاملات مع الجهات الحكومية لضمان حصولك على الدعم.",
-   "end": 73.08
+   "end": 73.24
   },
   {
    "turn": 4,
    "speaker": "client",
    "direction": "ar->sv",
-   "start": 74.58,
+   "start": 74.74,
    "orig_lang": "ar",
    "orig_text": "ما الذي يمكنك مساعدتي به تحديدًا؟",
-   "answer_start": 81.21,
+   "answer_start": 81.37,
    "answer_lang": "sv",
    "answer_text": "Vad hjälper du mig med konkret?",
-   "end": 84.31
+   "end": 84.47
   },
   {
    "turn": 5,
    "speaker": "soc",
    "direction": "sv->ar",
-   "start": 85.81,
+   "start": 85.97,
    "orig_lang": "sv",
    "orig_text": "Jag följer med till Migrationsverket, skolan och läkaren, hjälper till med ansökningar och sköter din ekonomi.",
-   "answer_start": 100.89,
+   "answer_start": 101.05,
    "answer_lang": "ar",
    "answer_text": "أرافقك إلى مكاتب الهجرة والمدارس والأطباء وأساعدك في تقديم الطلبات وإدارة شؤونك المالية.",
-   "end": 109.32
+   "end": 109.48
   },
   {
    "turn": 6,
    "speaker": "client",
    "direction": "ar->sv",
-   "start": 110.82,
+   "start": 110.98,
    "orig_lang": "ar",
    "orig_text": "هل يمكنني اتخاذ قراراتي المالية بنفسي؟ أريد شراء دراجة.",
-   "answer_start": 122.13,
+   "answer_start": 122.29,
    "answer_lang": "sv",
    "answer_text": "Får jag bestämma själv över mina pengar? Jag vill köpa en cykel.",
-   "end": 128.52
+   "end": 128.68
   },
   {
    "turn": 7,
    "speaker": "soc",
    "direction": "sv->ar",
-   "start": 130.02,
+   "start": 130.18,
    "orig_lang": "sv",
    "orig_text": "Vi planerar inköpen tillsammans. Större köp behöver överförmyndarens tillstånd, men vardagspengar bestämmer vi gemensamt.",
-   "answer_start": 149.73,
+   "answer_start": 149.89,
    "answer_lang": "ar",
    "answer_text": "نحن نخطط للتسوق معًا. المشتريات الكبيرة تحتاج إلى إذن من جهة الإشراف، ونقرر معًا المصاريف اليومية.",
-   "end": 160.46
+   "end": 160.62
   },
   {
    "turn": 8,
    "speaker": "client",
    "direction": "ar->sv",
-   "start": 161.96,
+   "start": 162.12,
    "orig_lang": "ar",
    "orig_text": "كم مرة نرى بعضنا البعض؟ أعتقد أنه يمكنني الاتصال بك إذا حدث شيء ما.",
-   "answer_start": 174.02,
+   "answer_start": 174.18,
    "answer_lang": "sv",
    "answer_text": "Hur ofta träffas vi? Jag vill kunna ringa dig om något händer.",
-   "end": 180.36
+   "end": 180.52
   },
   {
    "turn": 9,
    "speaker": "soc",
    "direction": "sv->ar",
-   "start": 181.86,
+   "start": 182.02,
    "orig_lang": "sv",
    "orig_text": "Vi träffas minst en gång i månaden och oftare i början. Du får mitt telefonnummer och kan ringa dagtid.",
-   "answer_start": 198.53,
+   "answer_start": 198.69,
    "answer_lang": "ar",
    "answer_text": "كنا نلتقي مرة واحدة على الأقل في الشهر، وبشكل أكثر تكرارًا في الأيام الأولى. يمكنك الحصول على رقم هاتفي للاتصال خلال النهار.",
-   "end": 210.75
+   "end": 210.91
   },
   {
    "turn": 10,
    "speaker": "client",
    "direction": "ar->sv",
-   "start": 212.25,
+   "start": 212.41,
    "orig_lang": "ar",
    "orig_text": "ماذا يحدث لوكيل الوصاية إذا جاء الوالدان إلى السويد؟",
-   "answer_start": 220.89,
+   "answer_start": 221.05,
    "answer_lang": "sv",
    "answer_text": "Vad händer med godmanskapet om mina föräldrar kommer till Sverige?",
-   "end": 225.93
+   "end": 226.09
   },
   {
    "turn": 11,
    "speaker": "soc",
    "direction": "sv->ar",
-   "start": 227.43,
+   "start": 227.59,
    "orig_lang": "sv",
    "orig_text": "Då upphör godmanskapet och föräldrarna tar över ansvaret som vårdnadshavare.",
-   "answer_start": 238.82,
+   "answer_start": 238.98,
    "answer_lang": "ar",
    "answer_text": "وفي ذلك الوقت تنتهي وكالة الحضانة ويتولى الوالدان مسؤوليات الحضانة.",
-   "end": 245.25
+   "end": 245.41
   },
   {
    "turn": 12,
    "speaker": "client",
    "direction": "ar->sv",
-   "start": 246.75,
+   "start": 246.91,
    "orig_lang": "ar",
    "orig_text": "هل يمكن استبدالي إذا لم أكن راضيًا عنك كمحامي الوصاية الخاص بي؟",
-   "answer_start": 256.47,
+   "answer_start": 256.63,
    "answer_lang": "sv",
    "answer_text": "Om jag inte är nöjd med dig som god man, kan jag byta?",
-   "end": 260.82
+   "end": 260.98
   },
   {
    "turn": 13,
    "speaker": "soc",
    "direction": "sv->ar",
-   "start": 262.32,
+   "start": 262.48,
    "orig_lang": "sv",
    "orig_text": "Ja, du kan prata med överförmyndaren eller socialtjänsten. Det är viktigt att du känner förtroende för din gode man.",
-   "answer_start": 280.07,
+   "answer_start": 280.23,
    "answer_lang": "ar",
    "answer_text": "نعم، يمكنك التحدث إلى هيئة الإشراف على الوصاية أو الخدمات الاجتماعية. من المهم أن تثق بمحامي الوصاية الخاص بك.",
-   "end": 290.89
+   "end": 291.05
   },
   {
    "turn": 14,
    "speaker": "client",
    "direction": "ar->sv",
-   "start": 292.39,
+   "start": 292.55,
    "orig_lang": "ar",
    "orig_text": "شكرًا. هل يمكنك مرافقتي إلى تحقيق اللجوء الأسبوع المقبل؟",
-   "answer_start": 303.7,
+   "answer_start": 303.86,
    "answer_lang": "sv",
    "answer_text": "Tack. Kan du följa med mig till asylutredningen nästa vecka?",
-   "end": 309.66
+   "end": 309.82
   },
   {
    "turn": 15,
    "speaker": "soc",
    "direction": "sv->ar",
-   "start": 311.16,
+   "start": 311.32,
    "orig_lang": "sv",
    "orig_text": "Självklart, jag och ditt offentliga biträde är med. Vi förbereder oss tillsammans dagen innan.",
-   "answer_start": 327.26,
+   "answer_start": 327.42,
    "answer_lang": "ar",
    "answer_text": "بالطبع، كنت هناك، كما كان محاميك العام. نحن نستعد معًا في اليوم السابق.",
-   "end": 335.38
+   "end": 335.54
   },
   {
    "turn": 16,
    "speaker": "client",
    "direction": "ar->sv",
-   "start": 336.88,
+   "start": 337.04,
    "orig_lang": "ar",
    "orig_text": "إذن سأتصل بك غدًا وسنقوم بإعداد التحقيق معًا.",
-   "answer_start": 344.82,
+   "answer_start": 344.98,
    "answer_lang": "sv",
    "answer_text": "Då ringer jag dig i morgon så att vi kan förbereda utredningen tillsammans.",
-   "end": 350.13
+   "end": 350.29
   }
  ],
- "duration": 352.35
+ "duration": 352.53
 }
