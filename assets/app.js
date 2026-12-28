@@ -642,16 +642,15 @@ function syncReplayLabel(){
   if(b.textContent!==t)b.textContent=t;
 }
 function syncSettings(){
-  const an=$('#autonext'),am=$('#automark'),bg=$('#bgmode');
-  if(an)an.value=autoNextMode;if(am)am.checked=autoMark;if(bg)bg.value=bgMode;
+  const an=document.querySelectorAll('input[name="autonext"]'),am=$('#automark'),bg=$('#bgmode');
+  an.forEach(r=>r.checked=r.value===autoNextMode);if(am)am.checked=autoMark;if(bg)bg.value=bgMode;
   const set=(id,t)=>{const e=$(id);if(e)e.textContent=t};
   set('#settingssummary',T('⚙ 设置','⚙ Settings','⚙ الإعدادات'));
   set('#automarklabel',T('播完自动标记完成','Mark episode done when it finishes','وضع علامة إنجاز عند انتهاء الحلقة'));
   set('#autonextlabel',T('播完后（提示音后间隔2秒）','When episode ends (chime, then 2s gap)','عند انتهاء الحلقة (تنبيه ثم ثانيتان)'));
-  const anOff=$('#autonext option[value="off"]'),anNext=$('#autonext option[value="next"]'),anTodo=$('#autonext option[value="todo"]');
-  if(anOff)anOff.textContent=T('不跳转','Don’t advance','لا تنتقل');
-  if(anNext)anNext.textContent=T('自动下一集','Auto next episode','الحلقة التالية تلقائيًا');
-  if(anTodo)anTodo.textContent=T('自动跳未完成','Auto next unfinished','التالي غير المنجز تلقائيًا');
+  set('#autonextofflabel',T('不自动跳转','Don’t advance automatically','لا تنتقل تلقائيًا'));
+  set('#autonextnextlabel',T('自动跳转下一集','Automatically go to the next episode','الانتقال تلقائيًا إلى الحلقة التالية'));
+  set('#autonexttodolabel',T('自动跳转下一集未完成','Automatically go to the next unfinished episode','الانتقال تلقائيًا إلى الحلقة التالية غير المنجزة'));
   set('#bgmodelabel',T('切到后台时','When app goes to background','عند الانتقال إلى الخلفية'));
   const o1=$('#bgmode option[value="background"]'),o2=$('#bgmode option[value="autostop"]');
   if(o1)o1.textContent=T('继续播放（锁屏/通知栏控制）','Keep playing (lock-screen controls)','الاستمرار في التشغيل (أدوات شاشة القفل)');
@@ -676,7 +675,7 @@ function bindPlayer(){
   $('#nextep').onclick=()=>{const nxt=nextEpisode();if(nxt)openEp(nxt)};
   const replayBtn=$('#replay');if(replayBtn)replayBtn.onclick=replayAnswer;
   const replayOrigBtn=$('#replayorig');if(replayOrigBtn)replayOrigBtn.onclick=replayOriginal;
-  const anEl=$('#autonext');if(anEl)anEl.onchange=e=>{autoNextMode=['next','todo'].includes(e.target.value)?e.target.value:'off';store.set('autonextmode',autoNextMode);store.set('autonext',autoNextMode!=='off');if(autoNextMode==='off')cancelAutoNext()};
+  document.querySelectorAll('input[name="autonext"]').forEach(r=>r.onchange=e=>{if(!e.target.checked)return;autoNextMode=['next','todo'].includes(e.target.value)?e.target.value:'off';store.set('autonextmode',autoNextMode);store.set('autonext',autoNextMode!=='off');if(autoNextMode==='off')cancelAutoNext()});
   const amEl=$('#automark');if(amEl)amEl.onchange=e=>{autoMark=e.target.checked;store.set('automark',autoMark)};
   const bgEl=$('#bgmode');if(bgEl)bgEl.onchange=e=>{bgMode=e.target.value==='autostop'?'autostop':'background';store.set('bgmode',bgMode);syncMediaSession()};
   syncSettings();
