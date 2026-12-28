@@ -262,3 +262,13 @@ html[dir=rtl] #vocabpop .vocabx{right:auto;left:6px}
 #prev:disabled,#next:disabled,#nextep:disabled{opacity:.38;cursor:not-allowed;background:#e5e7eb;color:#6b7280;border-color:#d1d5db}
 .minirow2 button:disabled{cursor:not-allowed}
 @media(prefers-color-scheme:dark){#prev:disabled,#next:disabled,#nextep:disabled{background:#374151;color:#9ca3af;border-color:#4b5563}}
+
+/*20261228-floatfix: floating vocab/top buttons sit above the mini
+   player (height measured into --minih), never under it or each other;
+   mode row now 5 buttons incl. replay-original.*/
+.controls.moderow{grid-template-columns:repeat(5,1fr)}
+@media(min-width:720px){.controls.moderow{grid-template-columns:repeat(5,1fr)}}
+#vocabbtn{bottom:calc(var(--minih,0px) + 14px + env(safe-area-inset-bottom));z-index:21}
+#topbtn{bottom:calc(var(--minih,0px) + 66px + env(safe-area-inset-bottom));z-index:21}
+body.mini-on{padding-bottom:calc(var(--minih,0px) + 120px)}
+#updated{color:#888;font-size:12px;margin:4px 0 18px}

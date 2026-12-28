@@ -348,6 +348,7 @@ function updateMini(){
   const mini=$('#miniplayer');if(!mini)return;
   const show=playerOpen&&!!cur&&!playerInView;
   mini.style.display=show?'flex':'none';
+  document.documentElement.style.setProperty('--minih',(show?mini.offsetHeight:0)+'px');document.body.classList.toggle('mini-on',show);
   if(cur){syncEpisodeBounds();syncSentenceBounds()}
   if(show){$('#minititle').textContent=cur.title;syncSpeed()}
 }
@@ -411,7 +412,7 @@ function dataUrl(ep){
   // buttons look dead). The same JSON is shipped same-origin; use that.
   const m=u.match(/\/(data-en|data-ar|data)\/([^/]+\.json)$/);
   if(CFG.kind==='tolk'&&/^https?:\/\//.test(u)&&m)
-    return (m[1]==='data'?'data/tolk/':m[1]+'/')+m[2];
+    return (m[1]==='data'?'data-zh/':m[1]+'/')+m[2];
   return u;
 }
 function render(){
@@ -589,6 +590,14 @@ function replayAnswer(){ // seek to current turn's answer_start and play the tra
   sentencePausedAt=-1;skipArmedFor=-1;
   audio.currentTime=tl[i].answer_start;audio.playbackRate=speed();audio.play().catch(()=>{});tick(true);
 }
+function replayOriginal(){ // seek to current turn's start and play the original
+  if(!cur||!tl.length)return;
+  cancelAutoNext();clearExtend();
+  let i=sentencePausedAt>=0?sentencePausedAt:turnAt(audio.currentTime);
+  if(i<0){i=0;for(let j=0;j<tl.length;j++)if(tl[j].start<=audio.currentTime)i=j}
+  sentencePausedAt=-1;skipArmedFor=-1;
+  audio.currentTime=tl[i].start;audio.playbackRate=speed();audio.play().catch(()=>{});tick(true);
+}
 function syncMediaSession(){
   if(!('mediaSession' in navigator))return;
   try{
@@ -620,7 +629,7 @@ function syncSettings(){
   const o1=$('#bgmode option[value="background"]'),o2=$('#bgmode option[value="autostop"]');
   if(o1)o1.textContent=T('继续播放（锁屏/通知栏控制）','Keep playing (lock-screen controls)','الاستمرار في التشغيل (أدوات شاشة القفل)');
   if(o2)o2.textContent=T('自动暂停','Pause automatically','إيقاف مؤقت تلقائيًا');
-  set('#replay',T('重播译文','Replay translation','إعادة الترجمة'));
+  set('#replayorig',T('重播原文','Replay original','إعادة الأصل'));set('#replay',T('重播译文','Replay translation','إعادة الترجمة'));
   syncSkipBtn(null);
 }
 function bindPlayer(){
@@ -639,10 +648,12 @@ function bindPlayer(){
   $('#skip').onclick=skipWait;
   $('#nextep').onclick=()=>{const nxt=nextEpisode();if(nxt)openEp(nxt)};
   const replayBtn=$('#replay');if(replayBtn)replayBtn.onclick=replayAnswer;
+  const replayOrigBtn=$('#replayorig');if(replayOrigBtn)replayOrigBtn.onclick=replayOriginal;
   const anEl=$('#autonext');if(anEl)anEl.onchange=e=>{autoNext=e.target.checked;store.set('autonext',autoNext);if(!autoNext)cancelAutoNext()};
   const amEl=$('#automark');if(amEl)amEl.onchange=e=>{autoMark=e.target.checked;store.set('automark',autoMark)};
   const bgEl=$('#bgmode');if(bgEl)bgEl.onchange=e=>{bgMode=e.target.value==='autostop'?'autostop':'background';store.set('bgmode',bgMode);syncMediaSession()};
   syncSettings();
+  const upd=$('#updated');if(upd&&CFG.updated)upd.textContent=T('最后更新：','Last updated: ','آخر تحديث: ')+CFG.updated;
   $('#done').onclick=()=>{if(!cur)return;practiced.has(cur.id)?practiced.delete(cur.id):practiced.add(cur.id);store.set('practiced',[...practiced]);syncDone();buildToolbar();render()};
   $('#subbtn').onclick=()=>{subMode=(subMode+1)%3;store.set('sub',subMode);syncToggles();fitSubHeight();tick(true)};
   $('#autoskip').onclick=()=>{autoSkip=!autoSkip;store.set('autoskip',autoSkip);store.set('sentence',sentenceMode);syncToggles()};
