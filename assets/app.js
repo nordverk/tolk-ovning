@@ -146,44 +146,29 @@ function syncSearchPlaceholder(){
 const GROUP_ORDER=[["universal","通用开场","General opening","بداية عامة"],["universal","通用结尾","General closing","نهاية عامة"],
 ["social","综合对话练习1","Integrated dialogue 1","حوار شامل ١"],["social","住房","Housing","السكن"],["social","经济家庭","Finances & family","الاقتصاد والأسرة"],
 ["social","成瘾","Addiction","الإدمان"],["social","治疗康复","Treatment & rehabilitation","العلاج والتأهيل"],
-["social","tvang","Compulsory measures","الإجراءات القسرية"],["social","安全退出团伙","Safe exit from gangs","الخروج الآمن من العصابات"],
+["social","强制措施","Compulsory measures","الإجراءات القسرية"],["social","安全退出团伙","Safe exit from gangs","الخروج الآمن من العصابات"],
 ["social","通用技能","General skills","مهارات عامة"],["social","儿童家庭","Children & family","الأطفال والأسرة"],
 ["social","养老","Elderly care","رعاية المسنين"],["social","残疾支持LSS","Disability support (LSS)","دعم ذوي الإعاقة LSS"],
-["social","就业","Employment","العمل"],["social","心理健康","Mental health","الصحة النفسية"],["social","家庭暴力","Domestic violence","العنف الأسري"],
-["social","aktenskap-skilsmassa","Marriage & divorce","الزواج والطلاق"],
-["social","bouppteckning-arv","Estate inventory & inheritance","حصر الإرث والميراث"],["social","testamente","Wills","الوصية"],
-["social","folkbokforing","Population registration","تسجيل السكان"],["social","personnummer","Personal identity number","الرقم الشخصي"],
-["social","korkort","Driving licence","رخصة القيادة"],["social","hyreskontrakt","Rental contracts","عقد الإيجار"],
-["social","konsumentklagomal","Consumer complaints","شكاوى المستهلك"],
-["social","skuldsanering-kronofogden","Debt restructuring (Kronofogden)","تسوية الديون"],["social","deklaration","Tax returns","الإقرار الضريبي"],
-["social","bank-id","BankID","الهوية البنكية"],["social","diskriminering-do","Discrimination (DO)","التمييز"],
+["social","就业与社会保险","Employment & social insurance","العمل والتأمين الاجتماعي"],["social","心理健康","Mental health","الصحة النفسية"],
+["social","家庭暴力","Domestic violence","العنف الأسري"],["social","家庭与日常","Family & everyday life","الأسرة والحياة اليومية"],
 ["medical","医疗通用","General medical","طبي عام"],["medical","社区门诊","Health centre","المركز الصحي"],["medical","急诊","Emergency","الطوارئ"],
 ["medical","心脏科","Cardiology","أمراض القلب"],["medical","呼吸科","Respiratory","أمراض الجهاز التنفسي"],
 ["medical","消化科","Gastroenterology","أمراض الجهاز الهضمي"],["medical","内分泌","Endocrinology","الغدد الصماء"],
 ["medical","肾内科","Nephrology","أمراض الكلى"],["medical","神经科","Neurology","الأعصاب"],["medical","骨科","Orthopaedics","العظام"],
-["medical","reumatologi","Rheumatology","الروماتيزم"],["medical","血液科","Haematology","أمراض الدم"],
+["medical","风湿科","Rheumatology","الروماتيزم"],["medical","血液科","Haematology","أمراض الدم"],
 ["medical","感染科","Infectious diseases","الأمراض المعدية"],["medical","皮肤科","Dermatology","الأمراض الجلدية"],
 ["medical","眼科","Ophthalmology","طب العيون"],["medical","耳鼻喉","ENT","الأنف والأذن والحنجرة"],["medical","泌尿科","Urology","المسالك البولية"],
 ["medical","妇科","Gynaecology","أمراض النساء"],["medical","产科","Obstetrics","التوليد"],["medical","儿科","Paediatrics","طب الأطفال"],
-["medical","精神科","Psychiatry","الطب النفسي"],["medical","肿瘤科","Oncology","الأورام"],["medical","老年科","Geriatrics","طب المسنين"],
-["medical","康复科","Rehabilitation","التأهيل"],["medical","牙科","Dental","طب الأسنان"],["medical","麻醉","Anaesthesia","التخدير"],
-["medical","影像","Imaging","التصوير الطبي"],["medical","检验","Laboratory","المختبر"],["medical","跨科室","Cross-department","بين الأقسام"],
-["medical","补充","Additional","إضافي"],["migration","庇护","Asylum","اللجوء"],["migration","居留许可","Residence permits","تصريح الإقامة"],
-["migration","anlaggningsboende","Reception accommodation","سكن الاستقبال"],
-["migration","kommunplacering","Municipal placement","التوزيع على البلديات"],["migration","etableringsplan","Establishment plan","خطة الاستقرار"],
-["migration","sfi","Swedish for Immigrants (SFI)","تعليم السويدية SFI"],["migration","samhallsorientering","Civic orientation","التوجيه المجتمعي"],
-["migration","bosattning","Settlement","الاستيطان"],["migration","ensamkommande-boende","Unaccompanied minors' housing","سكن القاصرين غير المصحوبين"],
-["migration","god-man","Legal guardian (god man)","الوصي"],["migration","学校教育","School & education","المدرسة والتعليم"],
-["migration","halsoundersokning","Health examinations","الفحص الصحي"],["migration","flyktingsjukvard","Refugee healthcare","رعاية اللاجئين الصحية"],
-["migration","ekonomi-etablering","Finances & establishment","الاقتصاد والاستقرار"],["migration","jobbmatchning","Job matching","مطابقة الوظائف"],
-["migration","validering","Validation of qualifications","معادلة المؤهلات"],["migration","bostad","Housing","السكن"],
-["migration","日常法律","Everyday law","القانون اليومي"],["migration","atervandring","Return migration","العودة"],
-["migration","stodorganisationer","Support organisations","منظمات الدعم"],["migration","融入","Integration","الاندماج"],
-["migration","medborgarskapsceremoni","Citizenship ceremony","حفل الجنسية"],["migration","儿童家庭","Children & family","الأطفال والأسرة"],
-["legal","警察","Police","الشرطة"],["legal","检察官","Prosecutors","الادعاء العام"],["legal","法庭","Courts","المحكمة"],
-["legal","儿童家庭","Children & family","الأطفال والأسرة"],["legal","日常法律","Everyday law","القانون اليومي"],["sfi-c","情景问答","情景问答","情景问答"],
-["sfi-c","跟读","跟读","跟读"],["sfi-c","复述","复述","复述"],["sfi-c","听写","听写","听写"],["sfi-d","情景问答","情景问答","情景问答"],["sfi-d","跟读","跟读","跟读"],
-["sfi-d","复述","复述","复述"],["sfi-d","听写","听写","听写"]];
+["medical","青少年门诊","Youth clinic","عيادة الشباب"],["medical","精神科","Psychiatry","الطب النفسي"],["medical","肿瘤科","Oncology","الأورام"],
+["medical","老年科","Geriatrics","طب المسنين"],["medical","康复科","Rehabilitation","التأهيل"],["medical","牙科","Dental","طب الأسنان"],
+["medical","麻醉","Anaesthesia","التخدير"],["medical","影像","Imaging","التصوير الطبي"],["medical","检验","Laboratory","المختبر"],
+["medical","跨科室","Cross-department","بين الأقسام"],
+["migration","庇护","Asylum","اللجوء"],["migration","居留许可","Residence permits","تصريح الإقامة"],
+["migration","接待与融入","Reception & integration","الاستقبال والاندماج"],
+["legal","警察","Police","الشرطة"],["legal","检察官与刑事执行","Prosecutors & corrections","الادعاء العام وتنفيذ العقوبات"],
+["legal","法庭","Courts","المحكمة"],["legal","日常法律","Everyday law","القانون اليومي"],
+["sfi-c","情景问答","情景问答","情景问答"],["sfi-c","跟读","跟读","跟读"],["sfi-c","复述","复述","复述"],["sfi-c","听写","听写","听写"],
+["sfi-d","情景问答","情景问答","情景问答"],["sfi-d","跟读","跟读","跟读"],["sfi-d","复述","复述","复述"],["sfi-d","听写","听写","听写"]];
 const GROUP_RANK=new Map(),GROUP_NAME_RANK=new Map();
 GROUP_ORDER.forEach((r,i)=>{for(let k=1;k<4;k++){GROUP_RANK.set(r[0]+'|'+r[k],i);if(!GROUP_NAME_RANK.has(r[k]))GROUP_NAME_RANK.set(r[k],i)}});
 const DOMAIN_ORDER=['universal','social','medical','migration','legal','sfi-c','sfi-d'];
@@ -222,7 +207,7 @@ function queryTerms(){
   }
   return [...terms].filter(t=>t.length>=2||/[\u4e00-\u9fff]/.test(t));
 }
-const STOD_GROUPS=['综合对话练习1','住房','经济家庭','成瘾','治疗康复','tvang','安全退出团伙','Integrated dialogue 1','Housing','Finances & family','Addiction','Treatment & rehabilitation','Compulsory measures','Safe exit from gangs','حوار شامل ١','السكن','الاقتصاد والأسرة','الإدمان','العلاج والتأهيل','الإجراءات القسرية','الخروج الآمن من العصابات'];
+const STOD_GROUPS=['综合对话练习1','住房','经济家庭','成瘾','治疗康复','强制措施','安全退出团伙','Integrated dialogue 1','Housing','Finances & family','Addiction','Treatment & rehabilitation','Compulsory measures','Safe exit from gangs','حوار شامل ١','السكن','الاقتصاد والأسرة','الإدمان','العلاج والتأهيل','الإجراءات القسرية','الخروج الآمن من العصابات'];
 const isStodQuery=()=>['stod och utredning','stod och utredningsenhet','stod- och utredningsenhet'].includes(query);
 function matches(e,terms){
   if(!terms)return true;
@@ -268,6 +253,7 @@ function epHTML(e){return `<div class="ep ${cur&&cur.id===e.id&&playerOpen?'play
     <div class="title">${esc(e.title)} ${e.mode==='dictation'?'<span class="badge">'+T('听写 · 等待更长（约4倍，写完点下一句）','Dictation · longer wait (~4x)')+'</span>':''}</div>
     <div class="meta">${esc(e.domain_zh)} · ${esc(tagLabel(e.group)||e.group)} · ${fmt(e.duration)}${e.title_sv?' · '+esc(e.title_sv):''}</div>
     <div>${displayTags(e).slice(0,6).map(([t,l])=>`<span class="tag" data-tag="${esc(t)}">${esc(l)}</span>`).join('')}</div></div>
+    <button class="epplay" data-open="${e.id}" aria-label="${T('播放','Play','تشغيل')} ${esc(e.title)}" title="${T('播放','Play','تشغيل')}">${cur&&cur.id===e.id&&playerOpen?'❚❚':'▶'}</button>
     ${cur&&cur.id===e.id&&playerOpen?'<div class="inlineplayer" id="inlineplayer"></div>':''}</div>`}
 function cardHTML(title,desc,eps,attrs){
   const d=doneIn(eps);

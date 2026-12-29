@@ -273,3 +273,9 @@ html[dir=rtl] #vocabpop .vocabx{right:auto;left:6px}
 #topbtn{bottom:calc(var(--minih,0px) + 66px + env(safe-area-inset-bottom));z-index:21}
 body.mini-on{padding-bottom:calc(var(--minih,0px) + 120px)}
 #updated{color:#888;font-size:12px;margin:4px 0 18px}
+
+/* large play button right of episode title (like Space version) */
+.epplay{flex:none;width:52px;height:52px;border-radius:50%;border:0;background:#14532d;color:#fff;font-size:20px;cursor:pointer;display:flex;align-items:center;justify-content:center;align-self:center;box-shadow:0 2px 8px rgba(20,83,45,.35)}
+.epplay:hover{background:#166534}.epplay:active{transform:scale(.95)}
+.ep.playing .epplay{background:#16a34a}
+@media(max-width:480px){.epplay{width:46px;height:46px;font-size:18px}}

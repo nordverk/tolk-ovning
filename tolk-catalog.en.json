@@ -2010,7 +2010,7 @@
    "title": "Additional – Youth clinic – contraception, STI testing and confidentiality",
    "domain": "medical",
    "domain_zh": "Medical",
-   "group": "Additional",
+   "group": "Youth clinic",
    "tags": [
     "Additional",
     "Youth clinic",
@@ -2038,7 +2038,7 @@
    "title": "Additional – Hearing rehabilitation – hearing loss, hearing aid and tinnitus",
    "domain": "medical",
    "domain_zh": "Medical",
-   "group": "Additional",
+   "group": "ENT",
    "tags": [
     "Additional",
     "Hearing rehabilitation",
@@ -2046,7 +2046,8 @@
     "Hearing aid",
     "Tinnitus",
     "Assistive devices",
-    "Assessment and aid fitting"
+    "Assessment and aid fitting",
+    "ENT"
    ],
    "duration": 492,
    "priority": 114,
@@ -2066,7 +2067,7 @@
    "title": "Additional – Vision rehabilitation – low vision, aids and orientation",
    "domain": "medical",
    "domain_zh": "Medical",
-   "group": "Additional",
+   "group": "Ophthalmology",
    "tags": [
     "Additional",
     "Low-vision centre",
@@ -2074,7 +2075,8 @@
     "Magnifying aids",
     "Orientation",
     "Disability transport service",
-    "Functional assessment and aids"
+    "Functional assessment and aids",
+    "Ophthalmology"
    ],
    "duration": 493,
    "priority": 115,
@@ -2094,7 +2096,7 @@
    "title": "Additional – Speech therapy – aphasia and swallowing after stroke",
    "domain": "medical",
    "domain_zh": "Medical",
-   "group": "Additional",
+   "group": "Rehabilitation",
    "tags": [
     "Additional",
     "Speech therapy",
@@ -2102,7 +2104,8 @@
     "Swallowing",
     "Stroke",
     "Communication support",
-    "Assessment and rehabilitation"
+    "Assessment and rehabilitation",
+    "Rehabilitation"
    ],
    "duration": 497,
    "priority": 116,
@@ -2122,7 +2125,7 @@
    "title": "Additional – Patient board – complaint, explanation and compensation",
    "domain": "medical",
    "domain_zh": "Medical",
-   "group": "Additional",
+   "group": "Cross-department",
    "tags": [
     "Additional",
     "Patient board",
@@ -2130,7 +2133,8 @@
     "IVO",
     "Medical record",
     "Patient insurance",
-    "Complaint handling"
+    "Complaint handling",
+    "Cross-department"
    ],
    "duration": 512,
    "priority": 117,
@@ -2149,7 +2153,7 @@
    "title": "Additional – Care of older people – coordinated care planning after hospital stay",
    "domain": "medical",
    "domain_zh": "Medical",
-   "group": "Additional",
+   "group": "Geriatrics",
    "tags": [
     "Additional",
     "Care of older people",
@@ -2157,7 +2161,8 @@
     "Home care services",
     "SIP",
     "Discharge",
-    "Care planning and transition"
+    "Care planning and transition",
+    "Geriatrics"
    ],
    "duration": 542,
    "priority": 118,
@@ -2176,7 +2181,7 @@
    "title": "Additional – Child rehabilitation – disability, team and aids",
    "domain": "medical",
    "domain_zh": "Medical",
-   "group": "Additional",
+   "group": "Paediatrics",
    "tags": [
     "Additional",
     "Child rehabilitation",
@@ -2184,7 +2189,8 @@
     "Assistive devices",
     "LSS",
     "Habilitation plan",
-    "Habilitation planning"
+    "Habilitation planning",
+    "Paediatrics"
    ],
    "duration": 536,
    "priority": 119,
@@ -2203,7 +2209,7 @@
    "title": "Additional – Child vaccination – BVC programme and catch-up vaccination",
    "domain": "medical",
    "domain_zh": "Medical",
-   "group": "Additional",
+   "group": "Paediatrics",
    "tags": [
     "Additional",
     "Child vaccination",
@@ -2211,7 +2217,8 @@
     "MPR",
     "Catch-up vaccination",
     "Side effects",
-    "Vaccination counselling"
+    "Vaccination counselling",
+    "Paediatrics"
    ],
    "duration": 495,
    "priority": 120,
@@ -2229,7 +2236,7 @@
    "title": "Additional – Outpatient psychiatry – depression follow-up",
    "domain": "medical",
    "domain_zh": "Medical",
-   "group": "Additional",
+   "group": "Psychiatry",
    "tags": [
     "Additional",
     "Psychiatry",
@@ -2257,7 +2264,7 @@
    "title": "Additional – Emergency dental care – toothache, swelling and treatment",
    "domain": "medical",
    "domain_zh": "Medical",
-   "group": "Additional",
+   "group": "Dental",
    "tags": [
     "Additional",
     "Emergency dental care",
@@ -2265,7 +2272,8 @@
     "Swelling",
     "Root canal treatment",
     "Antibiotics",
-    "Emergency assessment and treatment"
+    "Emergency assessment and treatment",
+    "Dental"
    ],
    "duration": 501,
    "priority": 122,
@@ -3185,14 +3193,15 @@
    "title": "Prosecutors – Bringing charges",
    "domain": "legal",
    "domain_zh": "Legal",
-   "group": "Prosecutors",
+   "group": "Prosecutors & corrections",
    "tags": [
     "Prosecutors",
     "Prosecutor",
     "District court",
     "Prosecution",
     "RB",
-    "BrB"
+    "BrB",
+    "Prosecutors & corrections"
    ],
    "duration": 615,
    "priority": 999,
@@ -3209,13 +3218,14 @@
    "title": "Prosecutors – Decision not to prosecute",
    "domain": "legal",
    "domain_zh": "Legal",
-   "group": "Prosecutors",
+   "group": "Prosecutors & corrections",
    "tags": [
     "Prosecutors",
     "Prosecutor",
     "Decision not to prosecute",
     "RB",
-    "BrB"
+    "BrB",
+    "Prosecutors & corrections"
    ],
    "duration": 675,
    "priority": 999,
@@ -3231,13 +3241,14 @@
    "title": "Prosecutors – Probation service",
    "domain": "legal",
    "domain_zh": "Legal",
-   "group": "Prosecutors",
+   "group": "Prosecutors & corrections",
    "tags": [
     "Prosecutors",
     "Kriminalvården",
     "Probation service",
     "BrB",
-    "Probation Service Act"
+    "Probation Service Act",
+    "Prosecutors & corrections"
    ],
    "duration": 570,
    "priority": 999,
@@ -3254,13 +3265,14 @@
    "title": "Prosecutors – Probation with supervision",
    "domain": "legal",
    "domain_zh": "Legal",
-   "group": "Prosecutors",
+   "group": "Prosecutors & corrections",
    "tags": [
     "Prosecutors",
     "Kriminalvården",
     "District court",
     "Probation",
-    "BrB"
+    "BrB",
+    "Prosecutors & corrections"
    ],
    "duration": 610,
    "priority": 999,
@@ -3277,12 +3289,13 @@
    "title": "Prosecutors – Community service",
    "domain": "legal",
    "domain_zh": "Legal",
-   "group": "Prosecutors",
+   "group": "Prosecutors & corrections",
    "tags": [
     "Prosecutors",
     "Kriminalvården",
     "Community service",
-    "BrB"
+    "BrB",
+    "Prosecutors & corrections"
    ],
    "duration": 609,
    "priority": 999,
@@ -3298,12 +3311,13 @@
    "title": "Prosecutors – Admission to prison",
    "domain": "legal",
    "domain_zh": "Legal",
-   "group": "Prosecutors",
+   "group": "Prosecutors & corrections",
    "tags": [
     "Prosecutors",
     "Kriminalvården",
     "Prison admission",
-    "Prisons Act (Fängelselagen)"
+    "Prisons Act (Fängelselagen)",
+    "Prosecutors & corrections"
    ],
    "duration": 674,
    "priority": 999,
@@ -3320,12 +3334,13 @@
    "title": "Prosecutors – Prison leave",
    "domain": "legal",
    "domain_zh": "Legal",
-   "group": "Prosecutors",
+   "group": "Prosecutors & corrections",
    "tags": [
     "Prosecutors",
     "Kriminalvården",
     "Prison leave",
-    "Prisons Act (Fängelselagen)"
+    "Prisons Act (Fängelselagen)",
+    "Prosecutors & corrections"
    ],
    "duration": 579,
    "priority": 999,
@@ -3342,13 +3357,14 @@
    "title": "Prosecutors – Conditional release",
    "domain": "legal",
    "domain_zh": "Legal",
-   "group": "Prosecutors",
+   "group": "Prosecutors & corrections",
    "tags": [
     "Prosecutors",
     "Kriminalvården",
     "Conditional release",
     "BrB",
-    "Prisons Act (Fängelselagen)"
+    "Prisons Act (Fängelselagen)",
+    "Prosecutors & corrections"
    ],
    "duration": 635,
    "priority": 999,
@@ -3365,12 +3381,13 @@
    "title": "Prosecutors – Electronic ankle tag",
    "domain": "legal",
    "domain_zh": "Legal",
-   "group": "Prosecutors",
+   "group": "Prosecutors & corrections",
    "tags": [
     "Prosecutors",
     "Kriminalvården",
     "Electronic ankle tag",
-    "Electronic Monitoring Act"
+    "Electronic Monitoring Act",
+    "Prosecutors & corrections"
    ],
    "duration": 606,
    "priority": 999,
@@ -3387,7 +3404,7 @@
    "title": "Prosecutors – Enforcing an expulsion order",
    "domain": "legal",
    "domain_zh": "Legal",
-   "group": "Prosecutors",
+   "group": "Prosecutors & corrections",
    "tags": [
     "Prosecutors",
     "Kriminalvården",
@@ -3395,7 +3412,8 @@
     "Migrationsverket",
     "Enforcing expulsion",
     "UtlL",
-    "BrB"
+    "BrB",
+    "Prosecutors & corrections"
    ],
    "duration": 689,
    "priority": 999,
@@ -3847,7 +3865,7 @@
    "title": "Children & family – Interviewing a child",
    "domain": "legal",
    "domain_zh": "Legal",
-   "group": "Children & family",
+   "group": "Police",
    "tags": [
     "Children & family",
     "Police",
@@ -5057,12 +5075,13 @@
    "title": "Reception accommodation – Reception accommodation for asylum seekers",
    "domain": "migration",
    "domain_zh": "Migration",
-   "group": "Reception accommodation",
+   "group": "Reception & integration",
    "tags": [
     "Migrationsverket",
     "Housing",
     "LMA",
-    "Reception accommodation"
+    "Reception accommodation",
+    "Reception & integration"
    ],
    "duration": 347,
    "priority": 999,
@@ -5079,13 +5098,14 @@
    "title": "Municipal placement – Municipal placement under the Settlement Act",
    "domain": "migration",
    "domain_zh": "Migration",
-   "group": "Municipal placement",
+   "group": "Reception & integration",
    "tags": [
     "Migrationsverket",
     "Municipality",
     "Settlement",
     "Municipal placement",
-    "Settlement Act (Bosättningslagen)"
+    "Settlement Act (Bosättningslagen)",
+    "Reception & integration"
    ],
    "duration": 373,
    "priority": 999,
@@ -5103,13 +5123,14 @@
    "title": "Establishment plan – Establishment plan at Arbetsförmedlingen",
    "domain": "migration",
    "domain_zh": "Migration",
-   "group": "Establishment plan",
+   "group": "Reception & integration",
    "tags": [
     "Arbetsförmedlingen",
     "Establishment",
     "Municipality",
     "Establishment plan",
-    "Establishment Act (Etableringslagen)"
+    "Establishment Act (Etableringslagen)",
+    "Reception & integration"
    ],
    "duration": 353,
    "priority": 999,
@@ -5127,12 +5148,13 @@
    "title": "Swedish for Immigrants (SFI) – SFI – Swedish for Immigrants",
    "domain": "migration",
    "domain_zh": "Migration",
-   "group": "Swedish for Immigrants (SFI)",
+   "group": "Reception & integration",
    "tags": [
     "School",
     "Swedish for Immigrants (SFI)",
     "Municipality",
-    "Education Act (Skollagen)"
+    "Education Act (Skollagen)",
+    "Reception & integration"
    ],
    "duration": 345,
    "priority": 999,
@@ -5149,12 +5171,13 @@
    "title": "Civic orientation – Civic orientation",
    "domain": "migration",
    "domain_zh": "Migration",
-   "group": "Civic orientation",
+   "group": "Reception & integration",
    "tags": [
     "Municipality",
     "Establishment",
     "Civic orientation",
-    "Establishment Act (Etableringslagen)"
+    "Establishment Act (Etableringslagen)",
+    "Reception & integration"
    ],
    "duration": 360,
    "priority": 999,
@@ -5171,13 +5194,14 @@
    "title": "Settlement – Settling in the municipality",
    "domain": "migration",
    "domain_zh": "Migration",
-   "group": "Settlement",
+   "group": "Reception & integration",
    "tags": [
     "Municipality",
     "Settlement",
     "Establishment",
     "Settlement Act (Bosättningslagen)",
-    "SoL"
+    "SoL",
+    "Reception & integration"
    ],
    "duration": 354,
    "priority": 999,
@@ -5194,14 +5218,15 @@
    "title": "Unaccompanied minors' housing – Housing for unaccompanied minors",
    "domain": "migration",
    "domain_zh": "Migration",
-   "group": "Unaccompanied minors' housing",
+   "group": "Reception & integration",
    "tags": [
     "Municipality",
     "Unaccompanied minors",
     "Housing",
     "Unaccompanied minors' housing",
     "SoL",
-    "LVU"
+    "LVU",
+    "Reception & integration"
    ],
    "duration": 341,
    "priority": 999,
@@ -5218,14 +5243,15 @@
    "title": "Legal guardian (god man) – Legal guardian for unaccompanied minors",
    "domain": "migration",
    "domain_zh": "Migration",
-   "group": "Legal guardian (god man)",
+   "group": "Reception & integration",
    "tags": [
     "Överförmyndare (chief guardian)",
     "Unaccompanied minors",
     "Municipality",
     "Legal guardian (god man)",
     "FB",
-    "Legal Guardians for Unaccompanied Minors Act"
+    "Legal Guardians for Unaccompanied Minors Act",
+    "Reception & integration"
    ],
    "duration": 330,
    "priority": 999,
@@ -5243,14 +5269,15 @@
    "title": "School & education – School for newly arrived pupils",
    "domain": "migration",
    "domain_zh": "Migration",
-   "group": "School & education",
+   "group": "Reception & integration",
    "tags": [
     "School & education",
     "School",
     "Municipality",
     "Children",
     "School (new arrivals)",
-    "Education Act (Skollagen)"
+    "Education Act (Skollagen)",
+    "Reception & integration"
    ],
    "duration": 337,
    "priority": 999,
@@ -5269,13 +5296,14 @@
    "title": "Health examinations – Health examination for asylum seekers and new arrivals",
    "domain": "migration",
    "domain_zh": "Migration",
-   "group": "Health examinations",
+   "group": "Reception & integration",
    "tags": [
     "Health centre",
     "Health",
     "Migrationsverket",
     "Health examinations",
-    "Healthcare for Asylum Seekers Act"
+    "Healthcare for Asylum Seekers Act",
+    "Reception & integration"
    ],
    "duration": 353,
    "priority": 999,
@@ -5293,13 +5321,14 @@
    "title": "Refugee healthcare – Healthcare for asylum seekers",
    "domain": "migration",
    "domain_zh": "Migration",
-   "group": "Refugee healthcare",
+   "group": "Reception & integration",
    "tags": [
     "Health centre",
     "Hospital",
     "Health",
     "Refugee healthcare",
-    "Healthcare for Asylum Seekers Act"
+    "Healthcare for Asylum Seekers Act",
+    "Reception & integration"
    ],
    "duration": 335,
    "priority": 999,
@@ -5317,7 +5346,7 @@
    "title": "Finances & establishment – Finances during establishment",
    "domain": "migration",
    "domain_zh": "Migration",
-   "group": "Finances & establishment",
+   "group": "Reception & integration",
    "tags": [
     "Försäkringskassan",
     "Arbetsförmedlingen",
@@ -5325,7 +5354,8 @@
     "Finances & establishment",
     "Establishment Act (Etableringslagen)",
     "SFB",
-    "SoL"
+    "SoL",
+    "Reception & integration"
    ],
    "duration": 359,
    "priority": 999,
@@ -5343,13 +5373,14 @@
    "title": "Job matching – Job matching and work placement",
    "domain": "migration",
    "domain_zh": "Migration",
-   "group": "Job matching",
+   "group": "Reception & integration",
    "tags": [
     "Arbetsförmedlingen",
     "Work",
     "Establishment",
     "Job matching",
-    "Establishment Act (Etableringslagen)"
+    "Establishment Act (Etableringslagen)",
+    "Reception & integration"
    ],
    "duration": 325,
    "priority": 999,
@@ -5367,13 +5398,14 @@
    "title": "Validation of qualifications – Validation of education and professional skills",
    "domain": "migration",
    "domain_zh": "Migration",
-   "group": "Validation of qualifications",
+   "group": "Reception & integration",
    "tags": [
     "Arbetsförmedlingen",
     "UHR (higher education council)",
     "Education",
     "Validation of qualifications",
-    "Establishment Act (Etableringslagen)"
+    "Establishment Act (Etableringslagen)",
+    "Reception & integration"
    ],
    "duration": 347,
    "priority": 999,
@@ -5391,13 +5423,14 @@
    "title": "Housing – Housing after a permanent residence permit",
    "domain": "migration",
    "domain_zh": "Migration",
-   "group": "Housing",
+   "group": "Reception & integration",
    "tags": [
     "Municipality",
     "Housing",
     "Finances",
     "Tenancy Act (Hyreslagen)",
-    "SFB"
+    "SFB",
+    "Reception & integration"
    ],
    "duration": 350,
    "priority": 999,
@@ -5414,7 +5447,7 @@
    "title": "Everyday law – Family immigration in everyday life",
    "domain": "migration",
    "domain_zh": "Migration",
-   "group": "Everyday law",
+   "group": "Reception & integration",
    "tags": [
     "Everyday law",
     "Municipality",
@@ -5422,7 +5455,8 @@
     "Establishment",
     "Relatives in everyday life",
     "UtlL",
-    "SoL"
+    "SoL",
+    "Reception & integration"
    ],
    "duration": 383,
    "priority": 999,
@@ -5440,11 +5474,12 @@
    "title": "Return migration – Voluntary return migration",
    "domain": "migration",
    "domain_zh": "Migration",
-   "group": "Return migration",
+   "group": "Reception & integration",
    "tags": [
     "Migrationsverket",
     "Return migration",
-    "UtlL"
+    "UtlL",
+    "Reception & integration"
    ],
    "duration": 381,
    "priority": 999,
@@ -5459,13 +5494,14 @@
    "title": "Support organisations – Support organisations for new arrivals",
    "domain": "migration",
    "domain_zh": "Migration",
-   "group": "Support organisations",
+   "group": "Reception & integration",
    "tags": [
     "Municipality",
     "Support",
     "Civil society",
     "Support organisations",
-    "SoL"
+    "SoL",
+    "Reception & integration"
    ],
    "duration": 348,
    "priority": 999,
@@ -5482,14 +5518,15 @@
    "title": "Integration – Interpreters in integration",
    "domain": "migration",
    "domain_zh": "Migration",
-   "group": "Integration",
+   "group": "Reception & integration",
    "tags": [
     "Integration",
     "Municipality",
     "Interpreter",
     "Migrationsverket",
     "Administrative Procedure Act (Förvaltningslagen)",
-    "SoL"
+    "SoL",
+    "Reception & integration"
    ],
    "duration": 364,
    "priority": 999,
@@ -5507,12 +5544,13 @@
    "title": "Citizenship ceremony – Citizenship ceremony",
    "domain": "migration",
    "domain_zh": "Migration",
-   "group": "Citizenship ceremony",
+   "group": "Reception & integration",
    "tags": [
     "Municipality",
     "Citizenship",
     "Citizenship ceremony",
-    "Citizenship Act (Medborgarskapslagen)"
+    "Citizenship Act (Medborgarskapslagen)",
+    "Reception & integration"
    ],
    "duration": 350,
    "priority": 999,
@@ -5743,14 +5781,15 @@
    "title": "Children & family – Citizenship for children",
    "domain": "migration",
    "domain_zh": "Migration",
-   "group": "Children & family",
+   "group": "Residence permits",
    "tags": [
     "Children & family",
     "Migrationsverket",
     "Citizenship",
     "Children",
     "Citizenship for children",
-    "Citizenship Act (Medborgarskapslagen)"
+    "Citizenship Act (Medborgarskapslagen)",
+    "Residence permits"
    ],
    "duration": 357,
    "priority": 999,
@@ -6509,14 +6548,15 @@
    "title": "Children & family – Interpreting for children",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "Children & family",
+   "group": "General skills",
    "tags": [
     "Children & family",
     "Social services",
     "School",
     "Interpreting for children",
     "Interpreter ethics",
-    "SoL"
+    "SoL",
+    "General skills"
    ],
    "duration": 356,
    "priority": 999,
@@ -6558,12 +6598,13 @@
    "title": "Employment – Arbetsförmedlingen – registering as a jobseeker",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "Employment",
+   "group": "Employment & social insurance",
    "tags": [
     "Employment",
     "Arbetsförmedlingen",
     "Arbetsförmedlingen registration",
-    "ALF"
+    "ALF",
+    "Employment & social insurance"
    ],
    "duration": 401,
    "priority": 999,
@@ -6579,12 +6620,13 @@
    "title": "Employment – Activity report",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "Employment",
+   "group": "Employment & social insurance",
    "tags": [
     "Employment",
     "Arbetsförmedlingen",
     "Activity report",
-    "ALF"
+    "ALF",
+    "Employment & social insurance"
    ],
    "duration": 368,
    "priority": 999,
@@ -6600,12 +6642,13 @@
    "title": "Employment – Unemployment insurance fund (a-kassa)",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "Employment",
+   "group": "Employment & social insurance",
    "tags": [
     "Employment",
     "Arbetsförmedlingen",
     "Unemployment insurance fund (a-kassa)",
-    "ALF"
+    "ALF",
+    "Employment & social insurance"
    ],
    "duration": 369,
    "priority": 999,
@@ -6621,12 +6664,13 @@
    "title": "Employment – Work placement",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "Employment",
+   "group": "Employment & social insurance",
    "tags": [
     "Employment",
     "Arbetsförmedlingen",
     "Work placement",
-    "ALF"
+    "ALF",
+    "Employment & social insurance"
    ],
    "duration": 372,
    "priority": 999,
@@ -6642,12 +6686,13 @@
    "title": "Employment – Wage subsidy",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "Employment",
+   "group": "Employment & social insurance",
    "tags": [
     "Employment",
     "Arbetsförmedlingen",
     "Wage subsidy",
-    "ALF"
+    "ALF",
+    "Employment & social insurance"
    ],
    "duration": 361,
    "priority": 999,
@@ -6663,12 +6708,13 @@
    "title": "Employment – Sickness benefit",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "Employment",
+   "group": "Employment & social insurance",
    "tags": [
     "Employment",
     "Försäkringskassan",
     "Sickness benefit",
-    "SFB"
+    "SFB",
+    "Employment & social insurance"
    ],
    "duration": 383,
    "priority": 999,
@@ -6684,13 +6730,14 @@
    "title": "Employment – Rehabilitation with Försäkringskassan",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "Employment",
+   "group": "Employment & social insurance",
    "tags": [
     "Employment",
     "Försäkringskassan",
     "Arbetsförmedlingen",
     "Rehabilitation (Försäkringskassan)",
-    "SFB"
+    "SFB",
+    "Employment & social insurance"
    ],
    "duration": 371,
    "priority": 999,
@@ -6707,12 +6754,13 @@
    "title": "Employment – Activity compensation",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "Employment",
+   "group": "Employment & social insurance",
    "tags": [
     "Employment",
     "Försäkringskassan",
     "Activity compensation",
-    "SFB"
+    "SFB",
+    "Employment & social insurance"
    ],
    "duration": 374,
    "priority": 999,
@@ -6728,13 +6776,14 @@
    "title": "Employment – Parental benefit",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "Employment",
+   "group": "Employment & social insurance",
    "tags": [
     "Employment",
     "Försäkringskassan",
     "Parental benefit",
     "SFB",
-    "Parental Leave Act (Föräldraledighetslagen)"
+    "Parental Leave Act (Föräldraledighetslagen)",
+    "Employment & social insurance"
    ],
    "duration": 402,
    "priority": 999,
@@ -6751,12 +6800,13 @@
    "title": "Children & family – Child allowance and housing allowance",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "Children & family",
+   "group": "Employment & social insurance",
    "tags": [
     "Children & family",
     "Försäkringskassan",
     "Child and housing allowance",
-    "SFB"
+    "SFB",
+    "Employment & social insurance"
    ],
    "duration": 378,
    "priority": 999,
@@ -6772,13 +6822,14 @@
    "title": "Disability support (LSS) – Child maintenance support",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "Disability support (LSS)",
+   "group": "Employment & social insurance",
    "tags": [
     "Disability support (LSS)",
     "Försäkringskassan",
     "Child maintenance support",
     "SFB",
-    "FB"
+    "FB",
+    "Employment & social insurance"
    ],
    "duration": 378,
    "priority": 999,
@@ -6794,13 +6845,14 @@
    "title": "Employment – Establishment allowance",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "Employment",
+   "group": "Employment & social insurance",
    "tags": [
     "Employment",
     "Arbetsförmedlingen",
     "Försäkringskassan",
     "Establishment allowance",
-    "Establishment Act (Etableringslagen)"
+    "Establishment Act (Etableringslagen)",
+    "Employment & social insurance"
    ],
    "duration": 364,
    "priority": 999,
@@ -6818,12 +6870,13 @@
    "title": "Employment – CSN student finance",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "Employment",
+   "group": "Employment & social insurance",
    "tags": [
     "Employment",
     "CSN",
     "CSN student finance",
-    "Student Finance Act (Studiestödslagen)"
+    "Student Finance Act (Studiestödslagen)",
+    "Employment & social insurance"
    ],
    "duration": 372,
    "priority": 999,
@@ -6840,12 +6893,13 @@
    "title": "Employment – Pension and housing supplement",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "Employment",
+   "group": "Employment & social insurance",
    "tags": [
     "Employment",
     "Försäkringskassan",
     "Pension and housing supplement",
-    "SFB"
+    "SFB",
+    "Employment & social insurance"
    ],
    "duration": 382,
    "priority": 999,
@@ -7201,12 +7255,13 @@
    "title": "Marriage & divorce – Marriage and divorce",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "Marriage & divorce",
+   "group": "Family & everyday life",
    "tags": [
     "Skatteverket",
     "District court",
     "Marriage & divorce",
-    "Marriage Code (Äktenskapsbalken)"
+    "Marriage Code (Äktenskapsbalken)",
+    "Family & everyday life"
    ],
    "duration": 367,
    "priority": 999,
@@ -7223,12 +7278,13 @@
    "title": "Estate inventory & inheritance – Estate inventory and inheritance",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "Estate inventory & inheritance",
+   "group": "Family & everyday life",
    "tags": [
     "Skatteverket",
     "District court",
     "Estate inventory & inheritance",
-    "ÄB"
+    "ÄB",
+    "Family & everyday life"
    ],
    "duration": 383,
    "priority": 999,
@@ -7244,11 +7300,12 @@
    "title": "Wills – Making a will",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "Wills",
+   "group": "Family & everyday life",
    "tags": [
     "District court",
     "Wills",
-    "ÄB"
+    "ÄB",
+    "Family & everyday life"
    ],
    "duration": 369,
    "priority": 999,
@@ -7263,11 +7320,12 @@
    "title": "Population registration – Population registration",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "Population registration",
+   "group": "Family & everyday life",
    "tags": [
     "Skatteverket",
     "Population registration",
-    "Population Registration Act (Folkbokföringslagen)"
+    "Population Registration Act (Folkbokföringslagen)",
+    "Family & everyday life"
    ],
    "duration": 350,
    "priority": 999,
@@ -7283,12 +7341,13 @@
    "title": "Personal identity number – Personal identity number and coordination number",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "Personal identity number",
+   "group": "Family & everyday life",
    "tags": [
     "Skatteverket",
     "Migrationsverket",
     "Personal identity number",
-    "Population Registration Act (Folkbokföringslagen)"
+    "Population Registration Act (Folkbokföringslagen)",
+    "Family & everyday life"
    ],
    "duration": 389,
    "priority": 999,
@@ -7305,11 +7364,12 @@
    "title": "Driving licence – Driving licence",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "Driving licence",
+   "group": "Family & everyday life",
    "tags": [
     "Transportstyrelsen",
     "Driving licence",
-    "Driving Licence Act (Körkortslagen)"
+    "Driving Licence Act (Körkortslagen)",
+    "Family & everyday life"
    ],
    "duration": 368,
    "priority": 999,
@@ -7325,11 +7385,12 @@
    "title": "Rental contracts – Rental contract",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "Rental contracts",
+   "group": "Family & everyday life",
    "tags": [
     "Social services",
     "Rental contracts",
-    "Tenancy Act (Hyreslagen)"
+    "Tenancy Act (Hyreslagen)",
+    "Family & everyday life"
    ],
    "duration": 382,
    "priority": 999,
@@ -7345,11 +7406,12 @@
    "title": "Consumer complaints – Consumer complaint",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "Consumer complaints",
+   "group": "Family & everyday life",
    "tags": [
     "Konsumentverket",
     "Consumer complaints",
-    "Consumer Sales Act (Konsumentköplagen)"
+    "Consumer Sales Act (Konsumentköplagen)",
+    "Family & everyday life"
    ],
    "duration": 355,
    "priority": 999,
@@ -7365,11 +7427,12 @@
    "title": "Debt restructuring (Kronofogden) – Debt restructuring and Kronofogden",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "Debt restructuring (Kronofogden)",
+   "group": "Family & everyday life",
    "tags": [
     "Kronofogden",
     "Debt restructuring (Kronofogden)",
-    "Debt Restructuring Act (Skuldsaneringslagen)"
+    "Debt Restructuring Act (Skuldsaneringslagen)",
+    "Family & everyday life"
    ],
    "duration": 364,
    "priority": 999,
@@ -7385,11 +7448,12 @@
    "title": "Tax returns – Tax return",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "Tax returns",
+   "group": "Family & everyday life",
    "tags": [
     "Skatteverket",
     "Tax returns",
-    "Tax Procedures Act (Skatteförfarandelagen)"
+    "Tax Procedures Act (Skatteförfarandelagen)",
+    "Family & everyday life"
    ],
    "duration": 399,
    "priority": 999,
@@ -7405,11 +7469,12 @@
    "title": "BankID – Banking and BankID",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "BankID",
+   "group": "Family & everyday life",
    "tags": [
     "Skatteverket",
     "BankID",
-    "Money Laundering Act (Penningtvättslagen)"
+    "Money Laundering Act (Penningtvättslagen)",
+    "Family & everyday life"
    ],
    "duration": 353,
    "priority": 999,
@@ -7425,11 +7490,12 @@
    "title": "Discrimination (DO) – Discrimination – the Equality Ombudsman (DO)",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "Discrimination (DO)",
+   "group": "Family & everyday life",
    "tags": [
     "DO (Equality Ombudsman)",
     "Discrimination (DO)",
-    "Discrimination Act (Diskrimineringslagen)"
+    "Discrimination Act (Diskrimineringslagen)",
+    "Family & everyday life"
    ],
    "duration": 382,
    "priority": 999,
@@ -7840,13 +7906,14 @@
    "title": "Children & family – Children who have witnessed violence",
    "domain": "social",
    "domain_zh": "Social services",
-   "group": "Children & family",
+   "group": "Domestic violence",
    "tags": [
     "Children & family",
     "Social services",
     "Children who witnessed violence",
     "SoL",
-    "BrB"
+    "BrB",
+    "Domestic violence"
    ],
    "duration": 375,
    "priority": 999,
