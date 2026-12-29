@@ -249,10 +249,10 @@ const doneIn=eps=>eps.filter(e=>practiced.has(e.id)).length;
 const pct=(a,b)=>b?Math.round(a/b*100):0;
 function syncEpPlay(){
   document.querySelectorAll('.epplay[data-play]').forEach(b=>{
-    const playing=playerOpen&&cur&&cur.id===b.dataset.play&&!audio.paused&&!audio.ended;
+    const open=playerOpen&&cur&&cur.id===b.dataset.play;
     const ep=EPS.find(e=>e.id===b.dataset.play);
-    const label=playing?T('暂停','Pause','إيقاف مؤقت'):T('播放','Play','تشغيل');
-    b.textContent=playing?'❚❚':'▶';b.title=label;
+    const label=open?T('收起','Collapse','طيّ'):T('播放','Play','تشغيل');
+    b.textContent=open?'✕':'▶';b.title=label;
     b.setAttribute('aria-label',label+(ep?' '+ep.title:''));
   });
 }
@@ -262,7 +262,7 @@ function epHTML(e){return `<div class="ep ${cur&&cur.id===e.id&&playerOpen?'play
     <div class="title">${esc(e.title)} ${e.mode==='dictation'?'<span class="badge">'+T('听写 · 等待更长（约4倍，写完点下一句）','Dictation · longer wait (~4x)')+'</span>':''}</div>
     <div class="meta">${esc(e.domain_zh)} · ${esc(tagLabel(e.group)||e.group)} · ${fmt(e.duration)}${e.title_sv?' · '+esc(e.title_sv):''}</div>
     <div>${displayTags(e).slice(0,6).map(([t,l])=>`<span class="tag" data-tag="${esc(t)}">${esc(l)}</span>`).join('')}</div></div>
-    <button class="epplay" data-play="${e.id}" aria-label="${cur&&cur.id===e.id&&playerOpen&&!audio.paused&&!audio.ended?T('暂停','Pause','إيقاف مؤقت'):T('播放','Play','تشغيل')} ${esc(e.title)}" title="${cur&&cur.id===e.id&&playerOpen&&!audio.paused&&!audio.ended?T('暂停','Pause','إيقاف مؤقت'):T('播放','Play','تشغيل')}">${cur&&cur.id===e.id&&playerOpen&&!audio.paused&&!audio.ended?'❚❚':'▶'}</button>
+    <button class="epplay" data-play="${e.id}" aria-label="${cur&&cur.id===e.id&&playerOpen?T('收起','Collapse','طيّ'):T('播放','Play','تشغيل')} ${esc(e.title)}" title="${cur&&cur.id===e.id&&playerOpen?T('收起','Collapse','طيّ'):T('播放','Play','تشغيل')}">${cur&&cur.id===e.id&&playerOpen?'✕':'▶'}</button>
     ${cur&&cur.id===e.id&&playerOpen?'<div class="inlineplayer" id="inlineplayer"></div>':''}</div>`}
 function cardHTML(title,desc,eps,attrs){
   const d=doneIn(eps);
@@ -486,10 +486,10 @@ function render(){
   });
   document.querySelectorAll('[data-play]').forEach(el=>{
     el.onclick=ev=>{ev.stopPropagation();const ep=EPS.find(e=>e.id===el.dataset.play);if(!ep)return;
-      // Big play button (Xi 2026-12-29): on the open episode it only
-      // pauses/resumes — never collapses. Collapse stays on the
-      // title (data-open) and the player's close button.
-      if(playerOpen&&cur&&cur.id===ep.id){cancelAutoNext();if(audio.paused){clearExtend();audio.play().catch(()=>{})}else audio.pause();syncEpPlay()}
+      // Big button (Xi 2026-12-29): ▶ opens/plays; on the open
+      // episode it shows ✕ and collapses/stops. Pause lives in
+      // the player bar, so no pause icon here.
+      if(playerOpen&&cur&&cur.id===ep.id){closePlayer();render()}
       else openEp(ep)};
   });
   document.querySelectorAll('.tag[data-tag]').forEach(el=>el.onclick=ev=>{ev.stopPropagation();$('#search').value=el.dataset.tag;query=norm(el.dataset.tag);view='list';expandedGroup=null;shownByGroup={};$('#clear').style.display='';render()});
