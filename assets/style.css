@@ -301,6 +301,7 @@ body.mini-on{padding-bottom:calc(var(--minih,0px) + 120px)}
 @media(max-width:380px){.prow .subseglabel{padding:0 4px}.prow .subseg button{padding:0 2px}.prow #speed{padding:0 6px}}
 
 .installrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+#apkbtn{display:inline-flex;align-items:center;gap:6px}.androidicon{width:17px;height:17px;flex:none}
 #pwabtn,#apkbtn{background:#fff;color:#14532d;border:0;border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;cursor:pointer}
 #apkmodal,#pwamodal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;z-index:60;padding:18px}
 #apkmodal.open,#pwamodal.open{display:flex}
