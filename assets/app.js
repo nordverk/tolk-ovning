@@ -135,7 +135,7 @@ function syncSearchPlaceholder(){
 }
 /* Logical list order (2026-12-27): pinned universal first, then domain
    (social before medical/migration/legal), then group in GROUP_ORDER
-   (基础练习 core7 heads social), then episode by priority and catalogue
+   (综合对话练习1 core7 heads social, after pinned universal), then episode by priority and catalogue
    order. Catalogue order inside a group is the authored numeric/title
    sequence (一..七, 01, 02, …) in zh/en/ar alike; title localeCompare
    scrambled Chinese numerals (一七三二五六四) and differed per language,
@@ -144,7 +144,7 @@ function syncSearchPlaceholder(){
    different domains (住房/Housing, 儿童家庭…) ranks per domain.
    Unknown future groups fall to the end of their domain. */
 const GROUP_ORDER=[["universal","通用开场","General opening","بداية عامة"],["universal","通用结尾","General closing","نهاية عامة"],
-["social","基础练习","Basic practice","تدريب أساسي"],["social","住房","Housing","السكن"],["social","经济家庭","Finances & family","الاقتصاد والأسرة"],
+["social","综合对话练习1","Integrated dialogue 1","حوار شامل ١"],["social","住房","Housing","السكن"],["social","经济家庭","Finances & family","الاقتصاد والأسرة"],
 ["social","成瘾","Addiction","الإدمان"],["social","治疗康复","Treatment & rehabilitation","العلاج والتأهيل"],
 ["social","tvang","Compulsory measures","الإجراءات القسرية"],["social","安全退出团伙","Safe exit from gangs","الخروج الآمن من العصابات"],
 ["social","通用技能","General skills","مهارات عامة"],["social","儿童家庭","Children & family","الأطفال والأسرة"],
@@ -222,7 +222,7 @@ function queryTerms(){
   }
   return [...terms].filter(t=>t.length>=2||/[\u4e00-\u9fff]/.test(t));
 }
-const STOD_GROUPS=['基础练习','住房','经济家庭','成瘾','治疗康复','tvang','安全退出团伙','Basic practice','Housing','Finances & family','Addiction','Treatment & rehabilitation','Compulsory measures','Safe exit from gangs','تدريب أساسي','السكن','الاقتصاد والأسرة','الإدمان','العلاج والتأهيل','الإجراءات القسرية','الخروج الآمن من العصابات'];
+const STOD_GROUPS=['综合对话练习1','住房','经济家庭','成瘾','治疗康复','tvang','安全退出团伙','Integrated dialogue 1','Housing','Finances & family','Addiction','Treatment & rehabilitation','Compulsory measures','Safe exit from gangs','حوار شامل ١','السكن','الاقتصاد والأسرة','الإدمان','العلاج والتأهيل','الإجراءات القسرية','الخروج الآمن من العصابات'];
 const isStodQuery=()=>['stod och utredning','stod och utredningsenhet','stod- och utredningsenhet'].includes(query);
 function matches(e,terms){
   if(!terms)return true;
@@ -456,10 +456,18 @@ function render(){
   // group into accordion sections, only one expanded, paginated inside
   const groups=groupedOrder(list);
   if(expandedGroup!==null&&!groups.some(g=>g.key===expandedGroup))expandedGroup=null;
+  let lastSection='';
   $('#list').innerHTML=groups.map(g=>{
     const open=g.key===expandedGroup,d=doneIn(g.eps);
+    let sectionBar='';
+    if(domain==='social'&&!narrowed){
+      const sec=g.eps[0].domain==='universal'?T('通用','General','عام')
+        :['综合对话练习1','Integrated dialogue 1','حوار شامل ١'].includes(g.eps[0].group)?T('综合对话','Integrated dialogue','حوار شامل')
+        :T('主题练习','Topic practice','تدريب حسب الموضوع');
+      if(sec!==lastSection){lastSection=sec;sectionBar=`<div class="sectionbar">${esc(sec)}</div>`}
+    }
     const shown=Math.min(shownByGroup[g.key]||PAGE,g.eps.length);
-    return `<section class="acc ${open?'open':''}">
+    return sectionBar+`<section class="acc ${open?'open':''}">
     <button class="acchead" data-groupkey="${esc(g.key)}" aria-expanded="${open}">
       <span class="accname">${esc(g.key)}</span>
       <span class="accmeta">${g.eps.length} ${T('集 · 已练','episodes · Done')} ${d}/${g.eps.length}</span>
