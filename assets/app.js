@@ -10,7 +10,9 @@ if(CFG.kind==='tolk'){localStorage.setItem('tolk:lang',LANG);
   CFG.sub2=LANG==='en'?'Original + translation':LANG==='ar'?'الأصل + الترجمة':'原文+译文';
   CFG.groupLabel=LANG==='en'?'Department / topic':LANG==='ar'?'القسم / الموضوع':'科室/主题';
   document.documentElement.lang=LANG==='en'?'en':LANG==='ar'?'ar':'zh-CN';
-  document.documentElement.dir=LANG==='ar'?'rtl':'ltr'}
+  document.documentElement.dir=LANG==='ar'?'rtl':'ltr';
+  const ml=document.querySelector('link[rel="manifest"]');if(ml)ml.href=LANG==='en'?'manifest-en.webmanifest':LANG==='ar'?'manifest-ar.webmanifest':'manifest.webmanifest';
+  const at=document.querySelector('meta[name="apple-mobile-web-app-title"]');if(at)at.content=LANG==='en'?'Interpreting':LANG==='ar'?'الترجمة الشفوية':'口译练习'}
 // Arabic UI strings keyed by the English string; interpolated strings pass ar explicitly as T's 3rd arg.
 const AR={'Speed ':'سرعة التشغيل ',', tap to change':'، انقر للتبديل','Playback speed, tap to change':'سرعة التشغيل، انقر للتبديل',
 'Failed to load catalogue. Please refresh.':'فشل تحميل القائمة، يرجى التحديث.','▶ Continue':'▶ متابعة التدريب',

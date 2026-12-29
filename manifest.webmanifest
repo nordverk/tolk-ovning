@@ -3,6 +3,7 @@
  "short_name": "口译练习",
  "description": "通用 / 社会 / 医疗 / 移民 / 法律双向口译练习",
  "lang": "zh-CN",
+ "id": "./",
  "start_url": ".",
  "scope": ".",
  "display": "standalone",
@@ -10,28 +11,16 @@
  "theme_color": "#14532d",
  "icons": [
   {
-   "src": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/app/icon-tolk-192.png",
-   "sizes": "192x192",
-   "type": "image/png",
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
    "purpose": "any"
-  },
-  {
-   "src": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/app/icon-tolk-512.png",
-   "sizes": "512x512",
-   "type": "image/png",
-   "purpose": "any"
-  },
-  {
-   "src": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/app/icon-tolk-512.png",
-   "sizes": "512x512",
-   "type": "image/png",
-   "purpose": "maskable"
   },
   {
    "src": "icon.svg",
    "sizes": "any",
    "type": "image/svg+xml",
-   "purpose": "any"
+   "purpose": "maskable"
   }
  ]
 }
