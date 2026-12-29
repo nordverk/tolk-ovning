@@ -143,15 +143,15 @@ function syncSearchPlaceholder(){
    [domain, zh group, en group, ar group]; the same group name in
    different domains (住房/Housing, 儿童家庭…) ranks per domain.
    Unknown future groups fall to the end of their domain. */
-const GROUP_ORDER=[["universal","通用开场","General opening","بداية عامة"],["universal","通用结尾","General closing","نهاية عامة"],
+const GROUP_ORDER=[["universal","通用开场","General opening","بداية عامة"],["universal","通用技能","General skills","مهارات عامة"],["universal","通用结尾","General closing","نهاية عامة"],
 ["social","综合对话练习1","Integrated dialogue 1","حوار شامل ١"],["social","住房","Housing","السكن"],["social","经济家庭","Finances & family","الاقتصاد والأسرة"],
 ["social","成瘾","Addiction","الإدمان"],["social","治疗康复","Treatment & rehabilitation","العلاج والتأهيل"],
 ["social","强制措施","Compulsory measures","الإجراءات القسرية"],["social","安全退出团伙","Safe exit from gangs","الخروج الآمن من العصابات"],
-["social","通用技能","General skills","مهارات عامة"],["social","儿童家庭","Children & family","الأطفال والأسرة"],
+["social","儿童家庭","Children & family","الأطفال والأسرة"],
 ["social","养老","Elderly care","رعاية المسنين"],["social","残疾支持LSS","Disability support (LSS)","دعم ذوي الإعاقة LSS"],
 ["social","就业与社会保险","Employment & social insurance","العمل والتأمين الاجتماعي"],["social","心理健康","Mental health","الصحة النفسية"],
 ["social","家庭暴力","Domestic violence","العنف الأسري"],["social","家庭与日常","Family & everyday life","الأسرة والحياة اليومية"],
-["medical","医疗通用","General medical","طبي عام"],["medical","社区门诊","Health centre","المركز الصحي"],["medical","急诊","Emergency","الطوارئ"],
+["medical","就诊通用","Medical basics","أساسيات طبية"],["medical","社区门诊","Health centre","المركز الصحي"],["medical","急诊","Emergency","الطوارئ"],
 ["medical","心脏科","Cardiology","أمراض القلب"],["medical","呼吸科","Respiratory","أمراض الجهاز التنفسي"],
 ["medical","消化科","Gastroenterology","أمراض الجهاز الهضمي"],["medical","内分泌","Endocrinology","الغدد الصماء"],
 ["medical","肾内科","Nephrology","أمراض الكلى"],["medical","神经科","Neurology","الأعصاب"],["medical","骨科","Orthopaedics","العظام"],

@@ -163,6 +163,119 @@
    "data": "data-zh/tolk-uni-08-siffror-datum.json"
   },
   {
+   "id": "tolk-soc-allman-01-oppning-sekretess",
+   "title": "通用技能01 口译开场与保密 (Öppning och sekretess – tolkteknik)",
+   "domain": "universal",
+   "domain_zh": "通用",
+   "group": "通用技能",
+   "tags": [
+    "socialtjanst",
+    "通用技能",
+    "社会服务",
+    "oppning-sekretess",
+    "Tolketik"
+   ],
+   "duration": 342,
+   "priority": -92,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/social/tolk-soc-allman-01-oppning-sekretess.mp3",
+   "data": "data-zh/tolk-soc-allman-01-oppning-sekretess.json"
+  },
+  {
+   "id": "tolk-soc-allman-02-telefontolkning",
+   "title": "通用技能02 电话口译技巧 (Telefontolkning)",
+   "domain": "universal",
+   "domain_zh": "通用",
+   "group": "通用技能",
+   "tags": [
+    "socialtjanst",
+    "通用技能",
+    "社会服务",
+    "telefontolkning",
+    "Tolketik"
+   ],
+   "duration": 331,
+   "priority": -91,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/social/tolk-soc-allman-02-telefontolkning.mp3",
+   "data": "data-zh/tolk-soc-allman-02-telefontolkning.json"
+  },
+  {
+   "id": "tolk-soc-allman-03-siffror-datum",
+   "title": "通用技能03 数字日期口译 (Siffror och datum)",
+   "domain": "universal",
+   "domain_zh": "通用",
+   "group": "通用技能",
+   "tags": [
+    "forsakringskassan",
+    "socialtjanst",
+    "通用技能",
+    "社会服务",
+    "siffror-datum",
+    "Tolketik"
+   ],
+   "duration": 379,
+   "priority": -90,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/social/tolk-soc-allman-03-siffror-datum.mp3",
+   "data": "data-zh/tolk-soc-allman-03-siffror-datum.json"
+  },
+  {
+   "id": "tolk-soc-allman-04-avbryta-fortydliga",
+   "title": "通用技能04 打断与澄清技巧 (Avbryta och förtydliga)",
+   "domain": "universal",
+   "domain_zh": "通用",
+   "group": "通用技能",
+   "tags": [
+    "socialtjanst",
+    "通用技能",
+    "社会服务",
+    "avbryta-fortydliga",
+    "Tolketik"
+   ],
+   "duration": 348,
+   "priority": -89,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/social/tolk-soc-allman-04-avbryta-fortydliga.mp3",
+   "data": "data-zh/tolk-soc-allman-04-avbryta-fortydliga.json"
+  },
+  {
+   "id": "tolk-soc-allman-05-barntolkning",
+   "title": "通用技能05 儿童口译注意事项 (Tolkning för barn)",
+   "domain": "universal",
+   "domain_zh": "通用",
+   "group": "通用技能",
+   "tags": [
+    "socialtjanst",
+    "skola",
+    "儿童家庭",
+    "社会服务",
+    "barntolkning",
+    "Tolketik",
+    "SoL",
+    "通用技能"
+   ],
+   "duration": 328,
+   "priority": -88,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/social/tolk-soc-allman-05-barntolkning.mp3",
+   "data": "data-zh/tolk-soc-allman-05-barntolkning.json"
+  },
+  {
+   "id": "tolk-soc-allman-06-svara-besked",
+   "title": "通用技能06 传达困难消息 (Svåra besked)",
+   "domain": "universal",
+   "domain_zh": "通用",
+   "group": "通用技能",
+   "tags": [
+    "socialtjanst",
+    "migrationsverket",
+    "通用技能",
+    "社会服务",
+    "svara-besked",
+    "Tolketik"
+   ],
+   "duration": 352,
+   "priority": -87,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/social/tolk-soc-allman-06-svara-besked.mp3",
+   "data": "data-zh/tolk-soc-allman-06-svara-besked.json"
+  },
+  {
    "id": "tolk-uni-09-avslutning",
    "title": "通用09 结尾与下一步 (Avslutning och nästa steg)",
    "domain": "universal",
@@ -178,7 +291,7 @@
     "通用结尾"
    ],
    "duration": 240,
-   "priority": -92,
+   "priority": -86,
    "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/universal/tolk-uni-09-avslutning.mp3",
    "data": "data-zh/tolk-uni-09-avslutning.json"
   },
@@ -198,7 +311,7 @@
     "通用结尾"
    ],
    "duration": 263,
-   "priority": -91,
+   "priority": -85,
    "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/universal/tolk-uni-10-klagomal.mp3",
    "data": "data-zh/tolk-uni-10-klagomal.json"
   },
@@ -1483,119 +1596,6 @@
    "data": "data-zh/tolk-soc-aldre-12-dodsfall-begravning.json"
   },
   {
-   "id": "tolk-soc-allman-01-oppning-sekretess",
-   "title": "口译开场与保密 (Öppning och sekretess – tolkteknik)",
-   "domain": "social",
-   "domain_zh": "社会服务",
-   "group": "通用技能",
-   "tags": [
-    "socialtjanst",
-    "通用技能",
-    "社会服务",
-    "oppning-sekretess",
-    "Tolketik"
-   ],
-   "duration": 342,
-   "priority": 999,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/social/tolk-soc-allman-01-oppning-sekretess.mp3",
-   "data": "data-zh/tolk-soc-allman-01-oppning-sekretess.json"
-  },
-  {
-   "id": "tolk-soc-allman-02-telefontolkning",
-   "title": "电话口译技巧 (Telefontolkning)",
-   "domain": "social",
-   "domain_zh": "社会服务",
-   "group": "通用技能",
-   "tags": [
-    "socialtjanst",
-    "通用技能",
-    "社会服务",
-    "telefontolkning",
-    "Tolketik"
-   ],
-   "duration": 331,
-   "priority": 999,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/social/tolk-soc-allman-02-telefontolkning.mp3",
-   "data": "data-zh/tolk-soc-allman-02-telefontolkning.json"
-  },
-  {
-   "id": "tolk-soc-allman-03-siffror-datum",
-   "title": "数字日期口译 (Siffror och datum)",
-   "domain": "social",
-   "domain_zh": "社会服务",
-   "group": "通用技能",
-   "tags": [
-    "forsakringskassan",
-    "socialtjanst",
-    "通用技能",
-    "社会服务",
-    "siffror-datum",
-    "Tolketik"
-   ],
-   "duration": 379,
-   "priority": 999,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/social/tolk-soc-allman-03-siffror-datum.mp3",
-   "data": "data-zh/tolk-soc-allman-03-siffror-datum.json"
-  },
-  {
-   "id": "tolk-soc-allman-04-avbryta-fortydliga",
-   "title": "打断与澄清技巧 (Avbryta och förtydliga)",
-   "domain": "social",
-   "domain_zh": "社会服务",
-   "group": "通用技能",
-   "tags": [
-    "socialtjanst",
-    "通用技能",
-    "社会服务",
-    "avbryta-fortydliga",
-    "Tolketik"
-   ],
-   "duration": 348,
-   "priority": 999,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/social/tolk-soc-allman-04-avbryta-fortydliga.mp3",
-   "data": "data-zh/tolk-soc-allman-04-avbryta-fortydliga.json"
-  },
-  {
-   "id": "tolk-soc-allman-05-barntolkning",
-   "title": "儿童口译注意事项 (Tolkning för barn)",
-   "domain": "social",
-   "domain_zh": "社会服务",
-   "group": "通用技能",
-   "tags": [
-    "socialtjanst",
-    "skola",
-    "儿童家庭",
-    "社会服务",
-    "barntolkning",
-    "Tolketik",
-    "SoL",
-    "通用技能"
-   ],
-   "duration": 328,
-   "priority": 999,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/social/tolk-soc-allman-05-barntolkning.mp3",
-   "data": "data-zh/tolk-soc-allman-05-barntolkning.json"
-  },
-  {
-   "id": "tolk-soc-allman-06-svara-besked",
-   "title": "传达困难消息 (Svåra besked)",
-   "domain": "social",
-   "domain_zh": "社会服务",
-   "group": "通用技能",
-   "tags": [
-    "socialtjanst",
-    "migrationsverket",
-    "通用技能",
-    "社会服务",
-    "svara-besked",
-    "Tolketik"
-   ],
-   "duration": 352,
-   "priority": 999,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/social/tolk-soc-allman-06-svara-besked.mp3",
-   "data": "data-zh/tolk-soc-allman-06-svara-besked.json"
-  },
-  {
    "id": "tolk-soc-arbete-01-arbetsformedlingen-inskrivning",
    "title": "就业局登记求职 (Arbetsförmedlingen – inskrivning)",
    "domain": "social",
@@ -2818,10 +2818,10 @@
   },
   {
    "id": "tolk-med-uni-01-identitet",
-   "title": "医疗通用01 身份核对与就诊原因 (Identitetskontroll och besöksorsak)",
+   "title": "就诊通用01 身份核对与就诊原因 (Identitetskontroll och besöksorsak)",
    "domain": "medical",
    "domain_zh": "医疗",
-   "group": "医疗通用",
+   "group": "就诊通用",
    "tags": [
     "通用",
     "医疗通用",
@@ -2831,7 +2831,8 @@
     "personnummer",
     "vårdcentral",
     "akuten",
-    "医疗"
+    "医疗",
+    "就诊通用"
    ],
    "duration": 260,
    "priority": -50,
@@ -2840,10 +2841,10 @@
   },
   {
    "id": "tolk-med-uni-02-allergi-sjukhistoria",
-   "title": "医疗通用02 过敏与既往病史 (Allergi och sjukhistoria)",
+   "title": "就诊通用02 过敏与既往病史 (Allergi och sjukhistoria)",
    "domain": "medical",
    "domain_zh": "医疗",
-   "group": "医疗通用",
+   "group": "就诊通用",
    "tags": [
     "通用",
     "医疗通用",
@@ -2852,7 +2853,8 @@
     "allergi",
     "sjukhistoria",
     "penicillin",
-    "医疗"
+    "医疗",
+    "就诊通用"
    ],
    "duration": 251,
    "priority": -49,
@@ -2861,10 +2863,10 @@
   },
   {
    "id": "tolk-med-uni-03-lakemedelslista",
-   "title": "医疗通用03 用药清单核对 (Läkemedelslista)",
+   "title": "就诊通用03 用药清单核对 (Läkemedelslista)",
    "domain": "medical",
    "domain_zh": "医疗",
-   "group": "医疗通用",
+   "group": "就诊通用",
    "tags": [
     "通用",
     "医疗通用",
@@ -2873,7 +2875,8 @@
     "läkemedel",
     "medicinlista",
     "dosering",
-    "医疗"
+    "医疗",
+    "就诊通用"
    ],
    "duration": 242,
    "priority": -48,
@@ -2882,10 +2885,10 @@
   },
   {
    "id": "tolk-med-uni-04-smartbedomning",
-   "title": "医疗通用04 疼痛评估 (Smärtbedömning)",
+   "title": "就诊通用04 疼痛评估 (Smärtbedömning)",
    "domain": "medical",
    "domain_zh": "医疗",
-   "group": "医疗通用",
+   "group": "就诊通用",
    "tags": [
     "通用",
     "医疗通用",
@@ -2893,7 +2896,8 @@
     "疼痛评分",
     "smärta",
     "smärtskala",
-    "医疗"
+    "医疗",
+    "就诊通用"
    ],
    "duration": 234,
    "priority": -47,
@@ -2902,10 +2906,10 @@
   },
   {
    "id": "tolk-med-uni-05-samtycke",
-   "title": "医疗通用05 知情同意与检查说明 (Informerat samtycke)",
+   "title": "就诊通用05 知情同意与检查说明 (Informerat samtycke)",
    "domain": "medical",
    "domain_zh": "医疗",
-   "group": "医疗通用",
+   "group": "就诊通用",
    "tags": [
     "通用",
     "医疗通用",
@@ -2914,7 +2918,8 @@
     "samtycke",
     "undersökning",
     "risker",
-    "医疗"
+    "医疗",
+    "就诊通用"
    ],
    "duration": 268,
    "priority": -46,
