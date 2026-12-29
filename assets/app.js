@@ -247,13 +247,22 @@ function groupedOrder(list){
 function renderAll(){buildToolbar();render()}
 const doneIn=eps=>eps.filter(e=>practiced.has(e.id)).length;
 const pct=(a,b)=>b?Math.round(a/b*100):0;
+function syncEpPlay(){
+  document.querySelectorAll('.epplay[data-play]').forEach(b=>{
+    const playing=playerOpen&&cur&&cur.id===b.dataset.play&&!audio.paused&&!audio.ended;
+    const ep=EPS.find(e=>e.id===b.dataset.play);
+    const label=playing?T('暂停','Pause','إيقاف مؤقت'):T('播放','Play','تشغيل');
+    b.textContent=playing?'❚❚':'▶';b.title=label;
+    b.setAttribute('aria-label',label+(ep?' '+ep.title:''));
+  });
+}
 function epHTML(e){return `<div class="ep ${cur&&cur.id===e.id&&playerOpen?'playing':''}" data-ep="${e.id}">
     <input type="checkbox" data-id="${e.id}" ${practiced.has(e.id)?'checked':''} title="${T('标记完成','Mark done')}" aria-label="${T('标记完成','Mark done')}">
     <div class="t" data-open="${e.id}" role="button" tabindex="0">
     <div class="title">${esc(e.title)} ${e.mode==='dictation'?'<span class="badge">'+T('听写 · 等待更长（约4倍，写完点下一句）','Dictation · longer wait (~4x)')+'</span>':''}</div>
     <div class="meta">${esc(e.domain_zh)} · ${esc(tagLabel(e.group)||e.group)} · ${fmt(e.duration)}${e.title_sv?' · '+esc(e.title_sv):''}</div>
     <div>${displayTags(e).slice(0,6).map(([t,l])=>`<span class="tag" data-tag="${esc(t)}">${esc(l)}</span>`).join('')}</div></div>
-    <button class="epplay" data-open="${e.id}" aria-label="${T('播放','Play','تشغيل')} ${esc(e.title)}" title="${T('播放','Play','تشغيل')}">${cur&&cur.id===e.id&&playerOpen?'❚❚':'▶'}</button>
+    <button class="epplay" data-play="${e.id}" aria-label="${cur&&cur.id===e.id&&playerOpen&&!audio.paused&&!audio.ended?T('暂停','Pause','إيقاف مؤقت'):T('播放','Play','تشغيل')} ${esc(e.title)}" title="${cur&&cur.id===e.id&&playerOpen&&!audio.paused&&!audio.ended?T('暂停','Pause','إيقاف مؤقت'):T('播放','Play','تشغيل')}">${cur&&cur.id===e.id&&playerOpen&&!audio.paused&&!audio.ended?'❚❚':'▶'}</button>
     ${cur&&cur.id===e.id&&playerOpen?'<div class="inlineplayer" id="inlineplayer"></div>':''}</div>`}
 function cardHTML(title,desc,eps,attrs){
   const d=doneIn(eps);
@@ -475,6 +484,14 @@ function render(){
     el.onclick=ev=>{if(ev.target.dataset.tag)return;openEp(EPS.find(e=>e.id===el.dataset.open))};
     el.onkeydown=ev=>{if(ev.key==='Enter')openEp(EPS.find(e=>e.id===el.dataset.open))};
   });
+  document.querySelectorAll('[data-play]').forEach(el=>{
+    el.onclick=ev=>{ev.stopPropagation();const ep=EPS.find(e=>e.id===el.dataset.play);if(!ep)return;
+      // Big play button (Xi 2026-12-29): on the open episode it only
+      // pauses/resumes — never collapses. Collapse stays on the
+      // title (data-open) and the player's close button.
+      if(playerOpen&&cur&&cur.id===ep.id){cancelAutoNext();if(audio.paused){clearExtend();audio.play().catch(()=>{})}else audio.pause();syncEpPlay()}
+      else openEp(ep)};
+  });
   document.querySelectorAll('.tag[data-tag]').forEach(el=>el.onclick=ev=>{ev.stopPropagation();$('#search').value=el.dataset.tag;query=norm(el.dataset.tag);view='list';expandedGroup=null;shownByGroup={};$('#clear').style.display='';render()});
   document.querySelectorAll('input[type=checkbox][data-id]').forEach(c=>c.onchange=()=>{
     c.checked?practiced.add(c.dataset.id):practiced.delete(c.dataset.id);
@@ -577,7 +594,7 @@ function playChime(done){
   }catch(e){fail()}
 }
 function onEpisodeEnded(){
-  if(!cur)return;syncSkipBtn(null);syncSentenceBounds();
+  syncEpPlay();if(!cur)return;syncSkipBtn(null);syncSentenceBounds();
   if(autoMark){practiced.add(cur.id);store.set('practiced',[...practiced]);syncDone();buildToolbar();render()}
   if(autoNextMode==='off'||!playerOpen)return;
   const nxt=autoNextMode==='todo'?nextUnfinishedEpisode():nextEpisode(),endedId=cur.id,gen=autoNextGen; // nxt null: chime, then stop (no wrap)
@@ -656,8 +673,8 @@ function bindPlayer(){
   ensurePlayerChrome();
   const play=$('#play');
   play.onclick=()=>{if(!cur)return;cancelAutoNext();if(audio.paused){clearExtend();audio.play().catch(()=>{})}else audio.pause()};
-  audio.onplay=()=>{wlOn();play.textContent=T('⏸ 暂停','⏸ Pause');const m=$('#mini2play');if(m)m.textContent='⏸';syncMediaSession();startRaf()};
-  audio.onpause=()=>{if(!extendTimer)wlOff();play.textContent=T('▶ 播放','▶ Play');const m=$('#mini2play');if(m)m.textContent='▶';syncMediaSession()};
+  audio.onplay=()=>{wlOn();syncEpPlay();play.textContent=T('⏸ 暂停','⏸ Pause');const m=$('#mini2play');if(m)m.textContent='⏸';syncMediaSession();startRaf()};
+  audio.onpause=()=>{syncEpPlay();if(!extendTimer)wlOff();play.textContent=T('▶ 播放','▶ Play');const m=$('#mini2play');if(m)m.textContent='▶';syncMediaSession()};
   $('#back').onclick=()=>seekTo(audio.currentTime-10);
   $('#fwd').onclick=()=>seekTo(audio.currentTime+10);
   if(!document.documentElement.dataset.speedBound){document.documentElement.dataset.speedBound='1';document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#speed,#minispeed')){speedIdx=(speedIdx+1)%SPEEDS.length;store.set('speed',speed());syncSpeed();audio.playbackRate=speed()}})}syncSpeed();
