@@ -659,7 +659,7 @@ function syncSettings(){
   const _ps=$('#playersettings'),_open=!!(_ps&&_ps.open);
   set('#settingssummary',_open?T('⚙ 收起设置 ⌃','⚙ Collapse settings ⌃','⚙ طيّ الإعدادات ⌃'):T('⚙ 设置 ⌄','⚙ Settings ⌄','⚙ الإعدادات ⌄'));
   set('#automarklabel',T('播完自动标记完成','Mark episode done when it finishes','وضع علامة إنجاز عند انتهاء الحلقة'));
-  set('#autonextlabel',T('播完后（提示音后间隔2秒）','When episode ends (chime, then 2s gap)','عند انتهاء الحلقة (تنبيه ثم ثانيتان)'));
+  set('#autonextlabel',T('每集播完后','When each episode ends','عند انتهاء كل حلقة'));
   set('#autonextofflabel',T('不自动跳转','Don’t advance automatically','لا تنتقل تلقائيًا'));
   set('#autonextnextlabel',T('自动跳转下一集','Automatically go to the next episode','الانتقال تلقائيًا إلى الحلقة التالية'));
   set('#autonexttodolabel',T('自动跳转下一集未完成','Automatically go to the next unfinished episode','الانتقال تلقائيًا إلى الحلقة التالية غير المنجزة'));
@@ -699,7 +699,6 @@ function bindPlayer(){
   $('#sentence').onclick=()=>{sentenceMode=!sentenceMode;store.set('sentence',sentenceMode);store.set('autoskip',autoSkip);syncToggles()};
   $('#wminus').onclick=()=>setWait(waitFactor/1.2);
   $('#wplus').onclick=()=>setWait(waitFactor*1.2);
-  $('#closeplayer').onclick=()=>{closePlayer();render()};
   audio.addEventListener('timeupdate',()=>tick());
   audio.addEventListener('seeked',()=>tick(true));
   audio.onended=onEpisodeEnded;
