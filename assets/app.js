@@ -143,7 +143,7 @@ function syncSearchPlaceholder(){
    [domain, zh group, en group, ar group]; the same group name in
    different domains (住房/Housing, 儿童家庭…) ranks per domain.
    Unknown future groups fall to the end of their domain. */
-const GROUP_ORDER=[["universal","通用开场","General opening","بداية عامة"],["universal","通用技能","General skills","مهارات عامة"],["universal","通用结尾","General closing","نهاية عامة"],
+const GROUP_ORDER=[["universal","通用练习","General practice","تدريب عام"],
 ["social","综合对话练习1","Integrated dialogue 1","حوار شامل ١"],["social","住房","Housing","السكن"],["social","经济家庭","Finances & family","الاقتصاد والأسرة"],
 ["social","成瘾","Addiction","الإدمان"],["social","治疗康复","Treatment & rehabilitation","العلاج والتأهيل"],
 ["social","强制措施","Compulsory measures","الإجراءات القسرية"],["social","安全退出团伙","Safe exit from gangs","الخروج الآمن من العصابات"],

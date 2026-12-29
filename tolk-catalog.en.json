@@ -3,15 +3,16 @@
  "episodes": [
   {
    "id": "tolk-uni-01-halsning-presentation",
-   "title": "General opening – Greetings and introductions",
+   "title": "General – Greetings and introductions",
    "domain": "universal",
    "domain_zh": "General",
-   "group": "General opening",
+   "group": "General practice",
    "tags": [
     "General opening",
     "Greetings",
     "Introductions",
-    "Interpreter"
+    "Interpreter",
+    "General practice"
    ],
    "duration": 292,
    "priority": -100,
@@ -25,15 +26,16 @@
   },
   {
    "id": "tolk-uni-02-sekretess-neutralitet",
-   "title": "General opening – Confidentiality and neutrality",
+   "title": "General – Confidentiality and neutrality",
    "domain": "universal",
    "domain_zh": "General",
-   "group": "General opening",
+   "group": "General practice",
    "tags": [
     "General opening",
     "Confidentiality",
     "Duty of confidentiality",
-    "Neutrality"
+    "Neutrality",
+    "General practice"
    ],
    "duration": 264,
    "priority": -99,
@@ -47,14 +49,15 @@
   },
   {
    "id": "tolk-uni-03-forsta-person",
-   "title": "General opening – First person and conversation rules",
+   "title": "General – First person and conversation rules",
    "domain": "universal",
    "domain_zh": "General",
-   "group": "General opening",
+   "group": "General practice",
    "tags": [
     "General opening",
     "First person",
-    "First-person form"
+    "First-person form",
+    "General practice"
    ],
    "duration": 257,
    "priority": -98,
@@ -67,14 +70,15 @@
   },
   {
    "id": "tolk-uni-04-placering-rummet",
-   "title": "General opening – Seating and placement in the room",
+   "title": "General – Seating and placement in the room",
    "domain": "universal",
    "domain_zh": "General",
-   "group": "General opening",
+   "group": "General practice",
    "tags": [
     "General opening",
     "Seating / placement",
-    "Seating"
+    "Seating",
+    "General practice"
    ],
    "duration": 261,
    "priority": -97,
@@ -87,14 +91,15 @@
   },
   {
    "id": "tolk-uni-05-telefontolkning",
-   "title": "General opening – Telephone interpreting – technical check",
+   "title": "General – Telephone interpreting – technical check",
    "domain": "universal",
    "domain_zh": "General",
-   "group": "General opening",
+   "group": "General practice",
    "tags": [
     "General opening",
     "Telephone interpreting",
-    "Telephone"
+    "Telephone",
+    "General practice"
    ],
    "duration": 251,
    "priority": -96,
@@ -107,14 +112,15 @@
   },
   {
    "id": "tolk-uni-06-videotolkning",
-   "title": "General opening – Video interpreting – technical check",
+   "title": "General – Video interpreting – technical check",
    "domain": "universal",
    "domain_zh": "General",
-   "group": "General opening",
+   "group": "General practice",
    "tags": [
     "General opening",
     "Video interpreting",
-    "Video"
+    "Video",
+    "General practice"
    ],
    "duration": 279,
    "priority": -95,
@@ -127,14 +133,15 @@
   },
   {
    "id": "tolk-uni-07-fortydligande",
-   "title": "General opening – Clarifying and interrupting",
+   "title": "General – Clarifying and interrupting",
    "domain": "universal",
    "domain_zh": "General",
-   "group": "General opening",
+   "group": "General practice",
    "tags": [
     "General opening",
     "Clarifying",
-    "Repeating"
+    "Repeating",
+    "General practice"
    ],
    "duration": 273,
    "priority": -94,
@@ -147,16 +154,17 @@
   },
   {
    "id": "tolk-uni-08-siffror-datum",
-   "title": "General opening – Numbers, dates and amounts",
+   "title": "General – Numbers, dates and amounts",
    "domain": "universal",
    "domain_zh": "General",
-   "group": "General opening",
+   "group": "General practice",
    "tags": [
     "General opening",
     "Numbers",
     "Dates",
     "Amounts",
-    "Personal identity number"
+    "Personal identity number",
+    "General practice"
    ],
    "duration": 278,
    "priority": -93,
@@ -170,101 +178,11 @@
    ]
   },
   {
-   "id": "tolk-soc-allman-01-oppning-sekretess",
-   "title": "General skills – Opening and confidentiality – interpreting technique",
-   "domain": "universal",
-   "domain_zh": "General",
-   "group": "General skills",
-   "tags": [
-    "General skills",
-    "Social services",
-    "Opening and confidentiality",
-    "Interpreter ethics"
-   ],
-   "duration": 384,
-   "priority": -92,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/en/social/tolk-soc-allman-01-oppning-sekretess-en.mp3",
-   "data": "data-en/tolk-soc-allman-01-oppning-sekretess-en.json",
-   "search_tags": [
-    "socialtjanst",
-    "oppning-sekretess",
-    "Tolketik"
-   ]
-  },
-  {
-   "id": "tolk-soc-allman-02-telefontolkning",
-   "title": "General skills – Telephone interpreting",
-   "domain": "universal",
-   "domain_zh": "General",
-   "group": "General skills",
-   "tags": [
-    "General skills",
-    "Social services",
-    "Telephone interpreting",
-    "Interpreter ethics"
-   ],
-   "duration": 374,
-   "priority": -91,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/en/social/tolk-soc-allman-02-telefontolkning-en.mp3",
-   "data": "data-en/tolk-soc-allman-02-telefontolkning-en.json",
-   "search_tags": [
-    "socialtjanst",
-    "telefontolkning",
-    "Tolketik"
-   ]
-  },
-  {
-   "id": "tolk-soc-allman-03-siffror-datum",
-   "title": "General skills – Numbers and dates",
-   "domain": "universal",
-   "domain_zh": "General",
-   "group": "General skills",
-   "tags": [
-    "General skills",
-    "Försäkringskassan",
-    "Social services",
-    "Numbers and dates",
-    "Interpreter ethics"
-   ],
-   "duration": 423,
-   "priority": -90,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/en/social/tolk-soc-allman-03-siffror-datum-en.mp3",
-   "data": "data-en/tolk-soc-allman-03-siffror-datum-en.json",
-   "search_tags": [
-    "forsakringskassan",
-    "socialtjanst",
-    "siffror-datum",
-    "Tolketik"
-   ]
-  },
-  {
-   "id": "tolk-soc-allman-04-avbryta-fortydliga",
-   "title": "General skills – Interrupting and clarifying",
-   "domain": "universal",
-   "domain_zh": "General",
-   "group": "General skills",
-   "tags": [
-    "General skills",
-    "Social services",
-    "Interrupting and clarifying",
-    "Interpreter ethics"
-   ],
-   "duration": 394,
-   "priority": -89,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/en/social/tolk-soc-allman-04-avbryta-fortydliga-en.mp3",
-   "data": "data-en/tolk-soc-allman-04-avbryta-fortydliga-en.json",
-   "search_tags": [
-    "socialtjanst",
-    "avbryta-fortydliga",
-    "Tolketik"
-   ]
-  },
-  {
    "id": "tolk-soc-allman-05-barntolkning",
-   "title": "General skills – Interpreting for children",
+   "title": "General – Interpreting for children",
    "domain": "universal",
    "domain_zh": "General",
-   "group": "General skills",
+   "group": "General practice",
    "tags": [
     "Children & family",
     "Social services",
@@ -272,10 +190,11 @@
     "Interpreting for children",
     "Interpreter ethics",
     "SoL",
-    "General skills"
+    "General skills",
+    "General practice"
    ],
    "duration": 356,
-   "priority": -88,
+   "priority": -92,
    "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/en/social/tolk-soc-allman-05-barntolkning-en.mp3",
    "data": "data-en/tolk-soc-allman-05-barntolkning-en.json",
    "search_tags": [
@@ -287,19 +206,20 @@
   },
   {
    "id": "tolk-soc-allman-06-svara-besked",
-   "title": "General skills – Breaking difficult news",
+   "title": "General – Breaking difficult news",
    "domain": "universal",
    "domain_zh": "General",
-   "group": "General skills",
+   "group": "General practice",
    "tags": [
     "General skills",
     "Social services",
     "Migrationsverket",
     "Difficult news",
-    "Interpreter ethics"
+    "Interpreter ethics",
+    "General practice"
    ],
    "duration": 392,
-   "priority": -87,
+   "priority": -91,
    "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/en/social/tolk-soc-allman-06-svara-besked-en.mp3",
    "data": "data-en/tolk-soc-allman-06-svara-besked-en.json",
    "search_tags": [
@@ -311,17 +231,18 @@
   },
   {
    "id": "tolk-uni-09-avslutning",
-   "title": "General closing – Closing and next steps",
+   "title": "General – Closing and next steps",
    "domain": "universal",
    "domain_zh": "General",
-   "group": "General closing",
+   "group": "General practice",
    "tags": [
     "General closing",
     "Closing",
-    "Next steps"
+    "Next steps",
+    "General practice"
    ],
    "duration": 246,
-   "priority": -86,
+   "priority": -90,
    "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/en/universal/tolk-uni-09-avslutning-en.mp3",
    "data": "data-en/tolk-uni-09-avslutning-en.json",
    "search_tags": [
@@ -331,18 +252,19 @@
   },
   {
    "id": "tolk-uni-10-klagomal",
-   "title": "General closing – Complaints and dissatisfaction",
+   "title": "General – Complaints and dissatisfaction",
    "domain": "universal",
    "domain_zh": "General",
-   "group": "General closing",
+   "group": "General practice",
    "tags": [
     "General closing",
     "Complaints",
     "Dissatisfaction",
-    "Changing interpreter"
+    "Changing interpreter",
+    "General practice"
    ],
    "duration": 276,
-   "priority": -85,
+   "priority": -89,
    "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/en/universal/tolk-uni-10-klagomal-en.mp3",
    "data": "data-en/tolk-uni-10-klagomal-en.json",
    "search_tags": [

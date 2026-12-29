@@ -5,7 +5,7 @@
    "title": "通用01 问候与自我介绍 (Hälsning och presentation)",
    "domain": "universal",
    "domain_zh": "通用",
-   "group": "通用开场",
+   "group": "通用练习",
    "tags": [
     "通用",
     "开场",
@@ -14,7 +14,8 @@
     "hälsning",
     "presentation",
     "tolk",
-    "通用开场"
+    "通用开场",
+    "通用练习"
    ],
    "duration": 276,
    "priority": -100,
@@ -26,7 +27,7 @@
    "title": "通用02 保密与中立 (Sekretess och neutralitet)",
    "domain": "universal",
    "domain_zh": "通用",
-   "group": "通用开场",
+   "group": "通用练习",
    "tags": [
     "通用",
     "开场",
@@ -35,7 +36,8 @@
     "sekretess",
     "tystnadsplikt",
     "neutralitet",
-    "通用开场"
+    "通用开场",
+    "通用练习"
    ],
    "duration": 252,
    "priority": -99,
@@ -47,7 +49,7 @@
    "title": "通用03 第一人称与对话规则 (Första person och samtalsregler)",
    "domain": "universal",
    "domain_zh": "通用",
-   "group": "通用开场",
+   "group": "通用练习",
    "tags": [
     "通用",
     "开场",
@@ -55,7 +57,8 @@
     "对话规则",
     "första person",
     "jag-form",
-    "通用开场"
+    "通用开场",
+    "通用练习"
    ],
    "duration": 246,
    "priority": -98,
@@ -67,7 +70,7 @@
    "title": "通用04 座位与现场安排 (Placering i rummet)",
    "domain": "universal",
    "domain_zh": "通用",
-   "group": "通用开场",
+   "group": "通用练习",
    "tags": [
     "通用",
     "开场",
@@ -75,7 +78,8 @@
     "现场",
     "placering",
     "sittplatser",
-    "通用开场"
+    "通用开场",
+    "通用练习"
    ],
    "duration": 252,
    "priority": -97,
@@ -87,14 +91,15 @@
    "title": "通用05 电话口译技术检查 (Telefontolkning – teknikkontroll)",
    "domain": "universal",
    "domain_zh": "通用",
-   "group": "通用开场",
+   "group": "通用练习",
    "tags": [
     "通用",
     "电话口译",
     "技术检查",
     "telefontolkning",
     "telefon",
-    "通用开场"
+    "通用开场",
+    "通用练习"
    ],
    "duration": 252,
    "priority": -96,
@@ -106,14 +111,15 @@
    "title": "通用06 视频口译技术检查 (Videotolkning – teknikkontroll)",
    "domain": "universal",
    "domain_zh": "通用",
-   "group": "通用开场",
+   "group": "通用练习",
    "tags": [
     "通用",
     "视频口译",
     "技术检查",
     "videotolkning",
     "video",
-    "通用开场"
+    "通用开场",
+    "通用练习"
    ],
    "duration": 270,
    "priority": -95,
@@ -125,7 +131,7 @@
    "title": "通用07 澄清与打断 (Förtydligande och avbrott)",
    "domain": "universal",
    "domain_zh": "通用",
-   "group": "通用开场",
+   "group": "通用练习",
    "tags": [
     "通用",
     "澄清",
@@ -133,7 +139,8 @@
     "重复",
     "förtydligande",
     "upprepa",
-    "通用开场"
+    "通用开场",
+    "通用练习"
    ],
    "duration": 266,
    "priority": -94,
@@ -145,7 +152,7 @@
    "title": "通用08 数字日期与金额 (Siffror, datum och belopp)",
    "domain": "universal",
    "domain_zh": "通用",
-   "group": "通用开场",
+   "group": "通用练习",
    "tags": [
     "通用",
     "数字",
@@ -155,7 +162,8 @@
     "datum",
     "belopp",
     "personnummer",
-    "通用开场"
+    "通用开场",
+    "通用练习"
    ],
    "duration": 263,
    "priority": -93,
@@ -163,84 +171,11 @@
    "data": "data-zh/tolk-uni-08-siffror-datum.json"
   },
   {
-   "id": "tolk-soc-allman-01-oppning-sekretess",
-   "title": "通用技能01 口译开场与保密 (Öppning och sekretess – tolkteknik)",
-   "domain": "universal",
-   "domain_zh": "通用",
-   "group": "通用技能",
-   "tags": [
-    "socialtjanst",
-    "通用技能",
-    "社会服务",
-    "oppning-sekretess",
-    "Tolketik"
-   ],
-   "duration": 342,
-   "priority": -92,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/social/tolk-soc-allman-01-oppning-sekretess.mp3",
-   "data": "data-zh/tolk-soc-allman-01-oppning-sekretess.json"
-  },
-  {
-   "id": "tolk-soc-allman-02-telefontolkning",
-   "title": "通用技能02 电话口译技巧 (Telefontolkning)",
-   "domain": "universal",
-   "domain_zh": "通用",
-   "group": "通用技能",
-   "tags": [
-    "socialtjanst",
-    "通用技能",
-    "社会服务",
-    "telefontolkning",
-    "Tolketik"
-   ],
-   "duration": 331,
-   "priority": -91,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/social/tolk-soc-allman-02-telefontolkning.mp3",
-   "data": "data-zh/tolk-soc-allman-02-telefontolkning.json"
-  },
-  {
-   "id": "tolk-soc-allman-03-siffror-datum",
-   "title": "通用技能03 数字日期口译 (Siffror och datum)",
-   "domain": "universal",
-   "domain_zh": "通用",
-   "group": "通用技能",
-   "tags": [
-    "forsakringskassan",
-    "socialtjanst",
-    "通用技能",
-    "社会服务",
-    "siffror-datum",
-    "Tolketik"
-   ],
-   "duration": 379,
-   "priority": -90,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/social/tolk-soc-allman-03-siffror-datum.mp3",
-   "data": "data-zh/tolk-soc-allman-03-siffror-datum.json"
-  },
-  {
-   "id": "tolk-soc-allman-04-avbryta-fortydliga",
-   "title": "通用技能04 打断与澄清技巧 (Avbryta och förtydliga)",
-   "domain": "universal",
-   "domain_zh": "通用",
-   "group": "通用技能",
-   "tags": [
-    "socialtjanst",
-    "通用技能",
-    "社会服务",
-    "avbryta-fortydliga",
-    "Tolketik"
-   ],
-   "duration": 348,
-   "priority": -89,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/social/tolk-soc-allman-04-avbryta-fortydliga.mp3",
-   "data": "data-zh/tolk-soc-allman-04-avbryta-fortydliga.json"
-  },
-  {
    "id": "tolk-soc-allman-05-barntolkning",
-   "title": "通用技能05 儿童口译注意事项 (Tolkning för barn)",
+   "title": "通用09 儿童口译注意事项 (Tolkning för barn)",
    "domain": "universal",
    "domain_zh": "通用",
-   "group": "通用技能",
+   "group": "通用练习",
    "tags": [
     "socialtjanst",
     "skola",
@@ -249,38 +184,40 @@
     "barntolkning",
     "Tolketik",
     "SoL",
-    "通用技能"
+    "通用技能",
+    "通用练习"
    ],
    "duration": 328,
-   "priority": -88,
+   "priority": -92,
    "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/social/tolk-soc-allman-05-barntolkning.mp3",
    "data": "data-zh/tolk-soc-allman-05-barntolkning.json"
   },
   {
    "id": "tolk-soc-allman-06-svara-besked",
-   "title": "通用技能06 传达困难消息 (Svåra besked)",
+   "title": "通用10 传达困难消息 (Svåra besked)",
    "domain": "universal",
    "domain_zh": "通用",
-   "group": "通用技能",
+   "group": "通用练习",
    "tags": [
     "socialtjanst",
     "migrationsverket",
     "通用技能",
     "社会服务",
     "svara-besked",
-    "Tolketik"
+    "Tolketik",
+    "通用练习"
    ],
    "duration": 352,
-   "priority": -87,
+   "priority": -91,
    "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/social/tolk-soc-allman-06-svara-besked.mp3",
    "data": "data-zh/tolk-soc-allman-06-svara-besked.json"
   },
   {
    "id": "tolk-uni-09-avslutning",
-   "title": "通用09 结尾与下一步 (Avslutning och nästa steg)",
+   "title": "通用11 结尾与下一步 (Avslutning och nästa steg)",
    "domain": "universal",
    "domain_zh": "通用",
-   "group": "通用结尾",
+   "group": "通用练习",
    "tags": [
     "通用",
     "结尾",
@@ -288,19 +225,20 @@
     "总结",
     "avslutning",
     "nästa steg",
-    "通用结尾"
+    "通用结尾",
+    "通用练习"
    ],
    "duration": 240,
-   "priority": -86,
+   "priority": -90,
    "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/universal/tolk-uni-09-avslutning.mp3",
    "data": "data-zh/tolk-uni-09-avslutning.json"
   },
   {
    "id": "tolk-uni-10-klagomal",
-   "title": "通用10 投诉与不满处理 (Klagomål och missnöje)",
+   "title": "通用12 投诉与不满处理 (Klagomål och missnöje)",
    "domain": "universal",
    "domain_zh": "通用",
-   "group": "通用结尾",
+   "group": "通用练习",
    "tags": [
     "通用",
     "投诉",
@@ -308,10 +246,11 @@
     "klagomål",
     "missnöje",
     "byte av tolk",
-    "通用结尾"
+    "通用结尾",
+    "通用练习"
    ],
    "duration": 263,
-   "priority": -85,
+   "priority": -89,
    "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/tolk/universal/tolk-uni-10-klagomal.mp3",
    "data": "data-zh/tolk-uni-10-klagomal.json"
   },
