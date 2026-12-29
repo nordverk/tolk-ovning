@@ -14,9 +14,9 @@ if(CFG.kind!=='tolk')return;
 var lang=(new URLSearchParams(location.search).get('lang'))||localStorage.getItem('tolk:lang')||'zh';
 if(['zh','en','ar'].indexOf(lang)<0)lang='zh';
 var L={
- zh:{title:'术语表',loading:'术语加载中…',fail:'术语加载失败，请检查网络后重新打开本集。',add:'＋生词',added:'已加入 ✓',addAll:'全部加入生词本',hint:'点术语加入/取消生词本',terms:'个术语'},
- en:{title:'Terminology',loading:'Loading terminology…',fail:'Terminology failed to load. Check your connection and reopen this episode.',add:'+ Vocab',added:'Saved ✓',addAll:'Add all to vocab',hint:'Tap a term to save/remove',terms:'terms'},
- ar:{title:'المصطلحات',loading:'جارٍ تحميل المصطلحات…',fail:'تعذّر تحميل المصطلحات. تحقق من الاتصال وأعد فتح الحلقة.',add:'+ مفردات',added:'تم الحفظ ✓',addAll:'إضافة الكل إلى المفردات',hint:'انقر على المصطلح لحفظه',terms:'مصطلحًا'}
+ zh:{title:'术语表',loading:'术语加载中…',fail:'术语加载失败，请检查网络后重新打开本集。',add:'＋生词',added:'已加入 ✓',addAll:'全部加入生词本',hint:'点术语加入/取消生词本',terms:'个术语',close:'收起术语表'},
+ en:{title:'Terminology',loading:'Loading terminology…',fail:'Terminology failed to load. Check your connection and reopen this episode.',add:'+ Vocab',added:'Saved ✓',addAll:'Add all to vocab',hint:'Tap a term to save/remove',terms:'terms',close:'Collapse terminology'},
+ ar:{title:'المصطلحات',loading:'جارٍ تحميل المصطلحات…',fail:'تعذّر تحميل المصطلحات. تحقق من الاتصال وأعد فتح الحلقة.',add:'+ مفردات',added:'تم الحفظ ✓',addAll:'إضافة الكل إلى المفردات',hint:'انقر على المصطلح لحفظه',terms:'مصطلحًا',close:'طيّ المصطلحات'}
 }[lang];
 var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
 var meaning=function(t){return lang==='en'?t[2]:(lang==='ar'?t[2]:t[1])};
@@ -27,8 +27,9 @@ style.textContent=
 '#termbox summary{cursor:pointer;padding:11px 14px;font-weight:700;font-size:15px;list-style:none;display:flex;align-items:center;gap:8px;min-height:44px}'+
 '#termbox summary::-webkit-details-marker{display:none}'+
 '#termbox summary .tcount{font-weight:400;font-size:13px;color:#666}'+
-'#termbox summary .tchev{margin-left:auto;color:#14532d;transition:transform .2s}'+
+'#termbox summary .tchev{margin-left:auto;color:#14532d;font-size:20px;line-height:1;flex:none;transition:transform .2s}'+
 '#termbox[open] summary .tchev{transform:rotate(180deg)}'+
+'#termbox .tclose{display:none;font-weight:600;font-size:13px;color:#14532d;white-space:nowrap}'+'#termbox[open] .tclose{display:inline}'+'#termbox[open] .thint{display:none}'+'@media(max-width:560px){#termbox[open] .tclose{display:none}}'+
 '#termbody{padding:0 12px 12px}'+
 '.termrow{display:flex;gap:10px;align-items:flex-start;padding:9px 2px;border-top:1px solid #e5e7eb}'+
 '.termrow .tsv{font-weight:700;cursor:pointer;border-bottom:1px dotted #14532d}'+
@@ -49,7 +50,7 @@ function ensureBox(){
   if(!inner)return null;
   box=document.createElement('details');box.id='termbox';
   box.innerHTML='<summary><span>'+esc(L.title)+'</span><span class="tcount"></span>'+
-    '<span class="tcount">'+esc(L.hint)+'</span><span class="tchev" aria-hidden="true">⌄</span></summary>'+
+    '<span class="tcount thint">'+esc(L.hint)+'</span><span class="tclose">'+esc(L.close)+'</span><span class="tchev" aria-hidden="true">▼</span></summary>'+
     '<div id="termbody"></div>';
   inner.appendChild(box);
   body=box.querySelector('#termbody');
