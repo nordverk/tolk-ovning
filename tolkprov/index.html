@@ -4,8 +4,7 @@
 <body><main><header><h1>Tolkprov · Realia</h1><p>模拟考试原型：60 题 · 60 分钟 · 四选一。按 Kammarkollegiet 公布的 Realia 结构：社会 10、劳动与教育 10、医疗照护 15、法律与移民 20、口译伦理与技巧 5。</p>
 <button onclick="start('mock')">开始模拟考试（60分钟）</button><button class="alt" onclick="start('practice')">练习模式（即时讲解）</button>
 <button class="alt" onclick="share()">分享</button>
-<button class="alt" id="reviewbtn" onclick="startReview()">复习错题/标记</button>
-<button class="alt" onclick="showBank()">错题本</button><p id="best"></p><p id="srsstat"></p></header>
+<button class="alt" id="reviewbtn" onclick="showBank()">错题本 · 复习</button><p id="best"></p><p id="srsstat"></p></header>
 <section id="app" class="card"><p>原创练习题，非官方考试题。中文讲解帮助理解；正式考试为瑞典语。</p></section>
 <footer>© 2026 nordverk. 原创练习，非 Kammarkollegiet 官方材料，不保证考试结果。最后更新 2026-12-30。</footer></main>
 <div id="confirmbg" class="modalbg" role="dialog" aria-modal="true" aria-labelledby="confirmtitle" onclick="if(event.target===this)closeConfirm()">
@@ -23,7 +22,7 @@ function plusDays(n){let d=new Date();d.setDate(d.getDate()+n);return d.getFullY
 function srsStat(){let d=loadSRS(),v=Object.values(d),t=today();
  let wrong=v.filter(x=>x.wrong>0).length,marked=v.filter(x=>x.marked).length,due=v.filter(x=>(x.wrong>0||x.marked)&&x.due<=t).length;
  let el=document.getElementById('srsstat');if(el)el.textContent=(wrong||marked)?('错题 '+wrong+' · 标记 '+marked+' · 今日到期 '+due):'';
- let b=document.getElementById('reviewbtn');if(b)b.textContent='复习错题/标记'+(due?'（今日到期 '+due+'）':'')}
+ let b=document.getElementById('reviewbtn');if(b)b.textContent='错题本 · 复习'+(due?'（今日到期 '+due+'）':'')}
 function toggleMark(j){let d=loadSRS(),id=qid(j);d[id]=d[id]||{wrong:0,marked:false,box:0,due:today()};
  d[id].marked=!d[id].marked;if(d[id].marked&&d[id].due>today())d[id].due=today();
  if(!d[id].marked&&!d[id].wrong)delete d[id];saveSRS(d);
@@ -43,10 +42,9 @@ function startReview(){let d=loadSRS(),t=today();
  mode='review';i=0;ans=Array(60).fill(-1);done=false;clearInterval(timer);render()}
 function showBank(){mode='bank';clearInterval(timer);let d=loadSRS();
  let items=Q.map((q,j)=>[q,j]).filter(([q,j])=>{let x=d[qid(j)];return x&&(x.wrong>0||x.marked)});
- app.innerHTML='<h2>错题本（'+items.length+'）</h2>'+(items.length?items.map(([q,j])=>{let x=d[qid(j)];
+ app.innerHTML='<h2>错题本 · 复习（'+items.length+'）</h2><p class="meta">错题和标记的题都在这里：点「开始复习」按到期顺序重做，或在下面列表里看答案和讲解。</p>'+(items.length?'<button onclick="startReview()">开始复习</button>':'')+(items.length?items.map(([q,j])=>{let x=d[qid(j)];
   return `<div class="card"><b>${j+1}. ${q.q}</b><p class="meta">${q.c} · 错 ${x.wrong} 次${x.marked?' · ★已标记':''} · 下次复习 ${x.due}</p><p>正确答案：${'ABCD'[q.a]}. ${q.o[q.a]}</p><p>${q.e}</p><button class="alt" onclick="toggleMark(${j})">${x.marked?'取消标记':'☆ 标记复习'}</button></div>`}).join('')
-  :'<p>还没有错题或标记。做完一套题后错题会自动收进来。</p>')+
-  (items.length?'<button onclick="startReview()">开始复习</button>':'')}
+  :'<p>还没有错题或标记。做完一套题后错题会自动收进来。</p>')}
 
 function best(){let b=localStorage.getItem('tolkprov:best');document.getElementById('best').textContent=b?'历史最好成绩：'+b+'/60':''}best();srsStat();
 function fmt(s){return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
@@ -75,7 +73,7 @@ function finish(auto){if(done)return;closeConfirm();done=true;clearInterval(time
  let cats={};Q.forEach((q,j)=>{cats[q.c]=cats[q.c]||[0,0];cats[q.c][1]++;if(ans[j]===q.a)cats[q.c][0]++});
  app.innerHTML=`<h2>${score}/${total} · ${Math.round(score/total*100)}%</h2><p>${mode==='review'?'答对的题下次复习间隔拉长（1→3→7→14→30→60 天），答错的明天再来。':(score>=45?'达到原型设定的 75% 参考线（45/60）。':'未达到 75% 参考线（45/60），看下面错题讲解。')+' 错题已自动进入复习队列，明天到期。'}</p>`+
  (mode==='review'?'':Object.entries(cats).map(([c,v])=>`<p>${c}：<b>${v[0]}/${v[1]}</b></p>`).join(''))+
- `<button onclick="${mode==='review'?'startReview()':"start('"+mode+"')"}">再做一次</button><button class="alt" onclick="showBank()">错题本</button><h3>错题与讲解</h3>`+
+ `<button onclick="${mode==='review'?'startReview()':"start('"+mode+"')"}">再做一次</button><button class="alt" onclick="showBank()">错题本 · 复习</button><h3>错题与讲解</h3>`+
  idx.map(j=>{let q=Q[j];return ans[j]===q.a?'':`<div class="card"><b>${j+1}. ${q.q}</b><p>你的答案：${ans[j]>=0?'ABCD'[ans[j]]+'. '+q.o[ans[j]]:'未答'}<br>正确答案：${'ABCD'[q.a]}. ${q.o[q.a]}</p><p>${q.e}</p></div>`}).join('')}
 async function share(){let d={title:'Tolkprov Realia',text:'我正在使用这个 Tolkprov Realia 模拟考试网站，60 题限时练习，还有中文讲解，推荐给你：',url:location.href};
  if(navigator.share)try{await navigator.share(d)}catch(e){}else{await navigator.clipboard.writeText(d.text+d.url);alert('链接已复制')}}
