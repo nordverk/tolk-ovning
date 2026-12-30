@@ -14,6 +14,7 @@
 <button class="tab" id="tab-term" role="tab" aria-selected="false" onclick="showTab('term')">术语词汇</button>
 <button class="tab" id="tab-swedish" role="tab" aria-selected="false" onclick="showTab('swedish')">瑞典语能力</button>
 <button class="tab" id="tab-dialog" role="tab" aria-selected="false" onclick="showTab('dialog')">口试对话</button></nav>
+<div id="reportbar" style="display:none;margin:10px 0"></div>
 <section class="panel on" id="panel-realia">
 <div class="card"><h2 style="margin-top:0">Realia</h2><p id="intro">60 题 · 60 分钟 · 四选一。按 Kammarkollegiet 公布的 Realia 结构：社会 10、劳动与教育 10、医疗照护 15、法律与移民 20、口译伦理与技巧 5。模拟考试和练习模式都在这个标签里选，不用另开标签。</p>
 <button id="btnmock" onclick="start('mock')">模拟考试（60分钟）</button><button class="alt" id="btnpractice" onclick="start('practice')">练习模式（即时讲解）</button>
@@ -40,6 +41,24 @@ const EXP_EN=["Income support is decided by the municipality's social services c
 const EXP_SV=["Försörjningsstöd beslutas av kommunens socialnämnd.", "Först görs en förhandsbedömning av om utredning ska inledas.", "Vård enligt LVU beslutas av förvaltningsrätten efter ansökan från socialtjänsten.", "Överförmyndaren utövar tillsyn över gode män och förvaltare.", "Bostadsbidrag handläggs av Försäkringskassan.", "Den allmänna pensionen ansvarar Pensionsmyndigheten för.", "Föräldrapenning betalas ut av Försäkringskassan.", "Daglig verksamhet är en insats enligt LSS.", "Hemtjänst kräver biståndsbeslut efter behovsprövning.", "Skyddat boende beviljas oftast av socialtjänsten.", "För a-kassa krävs bland annat inskrivning hos Arbetsförmedlingen.", "Uppsägning från arbetsgivaren kräver sakliga skäl.", "Provanställning får vara högst sex månader.", "Semesterlagen ger som huvudregel 25 dagar.", "Sjuklön dag 2–14 betalas av arbetsgivaren.", "SFI erbjuds av kommunen.", "Prövning innebär betyg genom prov utan att läsa kursen.", "Studiemedel från CSN består normalt av bidrag och lån.", "Arbetsmiljön tillsynas av Arbetsmiljöverket.", "Kollektivavtal ingås mellan arbetsgivare och facklig organisation.", "Vårdcentralen tillhör primärvården.", "En remiss är en hänvisning till annan vårdgivare eller undersökning.", "Vård ska som huvudregel ges med patientens samtycke.", "Patientjournalen regleras främst av patientdatalagen.", "Hälsouppgifter omfattas normalt av sekretess.", "IVO utövar tillsyn över hälso- och sjukvården.", "1177 erbjuder sjukvårdsrådgivning och e-tjänster.", "Vid livshotande tillstånd: ring 112.", "Läkemedel godkänns av Läkemedelsverket.", "Anmälningspliktig sjukdom anmäls bland annat till smittskyddsläkaren.", "Tvångsvård inom psykiatrin regleras av LPT.", "BVC är barnhälsovård för små barn.", "På mödravårdscentralen arbetar barnmorskor.", "Patientavgifterna har ett tak under en period.", "Palliativ vård ska lindra lidande och ge livskvalitet.", "Åklagaren väcker åtal i brottmål.", "Häktning beslutas av tingsrätten.", "Offentlig försvarare biträder den misstänkte.", "Målsägande är den som utsatts för brott.", "Högsta domstolen är högsta allmänna domstol.", "Myndighetsbeslut överklagas ofta till förvaltningsrätten.", "Uppehållstillstånd beslutas av Migrationsverket.", "Flyktingstatus grundas på välgrundad fruktan för förföljelse.", "Dublinförordningen avgör vilket EU-land som prövar asylansökan.", "Utvisning på grund av brott beslutas av domstol.", "Medborgarskap prövas normalt av Migrationsverket.", "Arbetstillstånd kräver bland annat godtagbart anställningserbjudande.", "Vid familjeanknytning kan försörjning och lämplig bostad krävas.", "Svenskt pass utfärdas av Polisen.", "Körkort utfärdas av Transportstyrelsen.", "Skuldsanering handläggs av Kronofogden.", "Hyresgästen har i princip besittningsskydd, med undantag.", "Äktenskapsskillnad beslutas av tingsrätten.", "Vid vårdnadstvist gäller barnets bästa främst.", "Skuld ska bevisas bortom rimligt tvivel.", "God tolksed innebär tystnadsplikt.", "Tolka normalt i första person.", "Vid jäv: avstå och meddela.", "Tolka allt utan tillägg eller utelämnande.", "Förstår du inte: avbryt och be om förtydligande, gissa inte."];
 function expl(j){return uiLang==='en'?EXP_EN[j]:uiLang==='sv'?EXP_SV[j]:Q[j].e}
 function T(zh,en,sv){return uiLang==='en'?en:uiLang==='sv'?sv:zh}
+const REP_KEY='tolkprov:reports';
+function loadReports(){try{return JSON.parse(localStorage.getItem(REP_KEY))||{}}catch(e){return{}}}
+function reportBtn(key,label){let on=!!loadReports()[key];
+ return '<button class="alt" onclick="toggleReport(\''+key+'\',\''+label.replace(/'/g,"\\'")+'\')">'+(on?T('⚠ 已报告（点此取消）','⚠ Reported (tap to cancel)','⚠ Rapporterat (tryck för att ångra)'):T('⚠ 报告问题','⚠ Report issue','⚠ Rapportera problem'))+'</button>'}
+function toggleReport(key,label){let d=loadReports();
+ if(d[key])delete d[key];else d[key]={label:label,lang:uiLang,date:today()};
+ localStorage.setItem(REP_KEY,JSON.stringify(d));syncReports();
+ if(mode==='bank')showBank();else if(started&&!done&&document.getElementById('panel-realia').classList.contains('on'))render();
+ if(termView==='flash'&&termQueue.length&&termIdx<termQueue.length)renderFlash(true);
+ else if(termView==='quiz'&&quiz&&quiz.i<quiz.qs.length&&!quiz.answered)renderQuiz();
+ let rb=document.getElementById('dlgreport');if(rb&&dlgEp)rb.outerHTML='<span id="dlgreport">'+reportBtn('dlg:'+dlgEp.id,'Dialog: '+epTitle(dlgEp))+'</span>'}
+function syncReports(){let d=loadReports(),n=Object.keys(d).length,el=document.getElementById('reportbar');if(!el)return;
+ el.style.display=n?'block':'none';
+ el.innerHTML=n?'<span class="meta">⚠ '+T('已报告 ','Reported ','Rapporterade ')+n+'</span> <button class="alt" onclick="copyReports()">'+T('复制报告队列','Copy report queue','Kopiera rapportkön')+'</button><button class="alt" onclick="clearReports()">'+T('清空','Clear','Rensa')+'</button>':''}
+async function copyReports(){let d=loadReports();
+ let txt=T('Tolkprov 问题报告队列：','Tolkprov issue report queue:','Tolkprov rapportkö:')+'\n'+Object.entries(d).map(([k,v],i)=>(i+1)+'. ['+v.lang+'] '+v.label+' ('+k+')').join('\n');
+ try{await navigator.clipboard.writeText(txt);alert(T('报告队列已复制，粘贴发给管理员即可。','Report queue copied — paste it to the admin.','Rapportkön kopierad — klistra in den till administratören.'))}catch(e){prompt(T('复制以下报告：','Copy this report:','Kopiera rapporten:'),txt)}}
+function clearReports(){if(confirm(T('清空全部问题报告？','Clear all issue reports?','Rensa alla problemrapporter?'))){localStorage.removeItem(REP_KEY);syncReports()}}
 const app=document.getElementById('app');
 const SRS_KEY='tolkprov:srs',IVL=[1,3,7,14,30,60];
 function qid(j){let h=0,t=Q[j].q;for(let k=0;k<t.length;k++)h=(h*31+t.charCodeAt(k))>>>0;return 'q'+h.toString(36)}
@@ -97,6 +116,7 @@ function render(){let j=cur(),q=Q[j],total=mode==='review'?queue.length:60,answe
  (mode!=='mock'&&ans[j]>=0?`<p><b>${ans[j]===q.a?T('✓ 正确','✓ Correct','✓ Rätt'):T('✗ 正确答案 ','✗ Correct answer ','✗ Rätt svar ')+'ABCD'[q.a]}</b> ${expl(j)}</p>`:'')+
  `<div><button class="alt" onclick="go(-1)" ${i?'':'disabled'}>${T('上一题','Previous','Föregående')}</button><button class="alt" onclick="go(1)" ${i<total-1?'':'disabled'}>${T('下一题','Next','Nästa')}</button>
  <button class="alt" onclick="toggleMark(${j})">${marked?T('★ 已标记（点此取消）','★ Marked (tap to unmark)','★ Markerad (tryck för att avmarkera)'):T('☆ 标记复习','☆ Mark for review','☆ Markera för repetition')}</button>
+ ${reportBtn('realia:'+qid(j),'Realia '+(j+1)+': '+q.q)}
  <button onclick="confirmFinish()">${mode==='review'?T('完成复习','Finish review','Avsluta repetition'):T('交卷','Submit','Lämna in')}</button></div>`}
 function pick(k){ans[cur()]=k;render()}function go(d){let t=mode==='review'?queue.length:60;i=Math.min(t-1,Math.max(0,i+d));render();scrollQ()}
 function confirmFinish(){if(done)return;let idx=mode==='review'?queue:Q.map((_,k)=>k),answered=idx.filter(k=>ans[k]>=0).length,un=idx.length-answered;
@@ -140,7 +160,7 @@ function applyLang(rerender){let t=I18N[uiLang],set=(id,v)=>{let e=document.getE
 function showTab(n){['realia','term','swedish','dialog'].forEach(k=>{document.getElementById('panel-'+k).classList.toggle('on',k===n);
  let b=document.getElementById('tab-'+k);b.classList.toggle('on',k===n);b.setAttribute('aria-selected',k===n)});
  let u=new URL(location.href);if(n==='realia')u.searchParams.delete('tab');else u.searchParams.set('tab',n);history.replaceState(null,'',u)}
-applyLang();
+applyLang();syncReports();
 let initTab=new URLSearchParams(location.search).get('tab');if(['term','swedish','dialog'].includes(initTab))showTab(initTab);
 let deferredInstall=null;
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredInstall=e});
@@ -210,13 +230,13 @@ function renderFlash(keep){let el=document.getElementById('termapp');
  '<h2 style="font-size:34px;margin:14px 0">'+esc(t.sv)+'</h2><div id="termans"></div>'+
  '<div id="flashctl"><button onclick="revealTerm()">'+T('显示释义','Show meaning','Visa betydelse')+'</button>'+
  '<button onclick="gradeFlash(true)">'+T('✓ 认识','✓ Know it','✓ Kan')+'</button><button class="alt" onclick="gradeFlash(false)">'+T('✗ 不认识',"✗ Don't know",'✗ Kan inte')+'</button>'+
- markBtn(t,'toggleTermMarkFlash()')+'</div>';
+ markBtn(t,'toggleTermMarkFlash()')+reportBtn('term:'+t.sv.toLowerCase(),'Term: '+t.sv)+'</div>';
  if(was||localStorage.getItem('tolkprov:termShowMean')==='1')revealTerm()}
 function revealTerm(){let t=termQueue[termIdx];termRevealed=true;
  document.getElementById('termans').innerHTML='<p style="font-size:20px"><b>'+esc(meaning(t))+'</b>'+(uiLang==='zh'?' <span class="meta">'+esc(t.en)+'</span>':'')+'</p>'+
  (t.ex?'<p class="meta">'+T('例句：','Example: ','Exempel: ')+esc(t.ex)+'</p>':'');
  let c=document.getElementById('flashctl');
- if(c)c.innerHTML='<button onclick="gradeFlash(false)">'+T('✗ 不认识',"✗ Don't know",'✗ Kan inte')+'</button><button onclick="gradeFlash(true)">'+T('✓ 认识','✓ Know it','✓ Kan')+'</button>'+markBtn(t,'toggleTermMarkFlash()')}
+ if(c)c.innerHTML=reportBtn('term:'+t.sv.toLowerCase(),'Term: '+t.sv)+'<button onclick="gradeFlash(false)">'+T('✗ 不认识',"✗ Don't know",'✗ Kan inte')+'</button><button onclick="gradeFlash(true)">'+T('✓ 认识','✓ Know it','✓ Kan')+'</button>'+markBtn(t,'toggleTermMarkFlash()')}
 function gradeFlash(ok){termGrade(termQueue[termIdx],ok);termIdx++;renderFlash()}
 async function termQuiz(){await loadTerms();termView='quiz';
  let n=+(document.getElementById('quizcount')||{}).value||10;
@@ -231,7 +251,7 @@ function renderQuiz(){let el=document.getElementById('termapp'),q=quiz;
  el.innerHTML='<p class="meta">'+T('测验 ','Quiz ','Quiz ')+(q.i+1)+'/'+q.qs.length+' · '+domName(t.dom)+' · '+T('得分 ','Score ','Poäng ')+q.score+'</p>'+
  '<h2 style="font-size:30px;margin:12px 0">'+esc(t.sv)+'</h2><p class="meta">'+T('选正确的中文释义','Choose the correct English meaning','Välj rätt engelska betydelse')+'</p>'+
  opts.map((o,k)=>'<button class="opt" id="qopt'+k+'" onclick="pickTerm('+k+')">'+'ABCD'[k]+'. '+esc(meaning(o))+'</button>').join('')+
- '<button class="alt" id="quizmark" onclick="toggleTermMarkQuiz()">'+(termMarked(t)?T('★ 已标记（点此取消）','★ Marked (tap to unmark)','★ Markerad (tryck för att avmarkera)'):T('☆ 标记复习','☆ Mark for review','☆ Markera för repetition'))+'</button><div id="quizfb"></div>'}
+ '<button class="alt" id="quizmark" onclick="toggleTermMarkQuiz()">'+(termMarked(t)?T('★ 已标记（点此取消）','★ Marked (tap to unmark)','★ Markerad (tryck för att avmarkera)'):T('☆ 标记复习','☆ Mark for review','☆ Markera för repetition'))+'</button>'+reportBtn('term:'+t.sv.toLowerCase(),'Term: '+t.sv)+'<div id="quizfb"></div>'}
 function pickTerm(k){if(quiz.answered)return;quiz.answered=true;
  let t=quiz.qs[quiz.i],ok=quiz.opts[k].sv===t.sv;
  if(ok)quiz.score++;termGrade(t,ok);
@@ -336,6 +356,7 @@ async function openDlg(ep){dlgEp=ep;dlgLastTurn=-1;dlgSentPausedFor=-1;let el=do
  '<button class="alt" onclick="dlgReplay(1)">'+T('播参考','Play reference','Spela referens')+'</button>'+
  '<button class="alt" onclick="document.getElementById(\'dlgcheck\').scrollIntoView({behavior:\'smooth\'})">'+T('标记完成','Mark done','Markera klar')+'</button>'+
  '<button onclick="dlgRandom()">'+T('下一集 🎲','Next 🎲','Nästa 🎲')+'</button></div>'+
+ '<div><span id="dlgreport">'+reportBtn('dlg:'+ep.id,'Dialog: '+epTitle(ep))+'</span></div>'+
  '<audio id="dlgaudio" preload="metadata" src="'+ep.audio+'"></audio>'+
  '<div class="card" id="dlgcheck"><h3 style="margin-top:0">'+T('自评（按官方口试评审维度）','Self-check (official oral assessment dimensions)','Självkontroll (officiella bedömningsdimensioner)')+'</h3>'+
  [T('信息完整：无漏译/多译','Completeness: no omissions/additions','Fullständighet: inga utelämnanden/tillägg'),
