@@ -29,6 +29,9 @@ const AR={'Speed ':'سرعة التشغيل ',', tap to change':'، انقر ل�
 'Wait ×':'الانتظار ×',' (dictation ~4x)':' (إملاء نحو ٤ أضعاف)','(Subtitles off)':'(الترجمة النصية متوقفة)',
 'Sentence mode: tap Next to continue':'وضع الجملة: انقر «التالي» للمتابعة','left':'المتبقي','s':'ث','Reference: ':'الترجمة المرجعية: '};
 const T=(zh,en,ar)=>LANG==='ar'?(ar??AR[en]??en):LANG==='en'?en:zh;
+/* L3: zh/en/sv for svenska-ovning, zh/en/ar for tolk (shared hiss code) */
+const L3=(zh,en,sv,ar)=>T(zh,en,ar);
+const epTitle=e=>e.title;
 let EPS=[],SYN=[],domain=CFG.defaultDomain||'all',group='all',query='',filter='all',cross=false,deptTag='';
 let cur=null,tl=[],audio=new Audio();audio.preload='metadata';
 /* Dictation uses ONE shared Audio element (see deploy-sfi): per-render
@@ -714,7 +717,7 @@ function bindPlayer(){
   $('#nextep').onclick=()=>{const nxt=nextEpisode();if(nxt)openEp(nxt)};
   const replayBtn=$('#replay');if(replayBtn)replayBtn.onclick=replayAnswer;
   const replayOrigBtn=$('#replayorig');if(replayOrigBtn)replayOrigBtn.onclick=replayOriginal;
-  bindHiss();
+  try{bindHiss()}catch(e){console.error(e)}
   document.querySelectorAll('input[name="autonext"]').forEach(r=>r.onchange=e=>{if(!e.target.checked)return;autoNextMode=['next','todo'].includes(e.target.value)?e.target.value:'off';store.set('autonextmode',autoNextMode);store.set('autonext',autoNextMode!=='off');if(autoNextMode==='off')cancelAutoNext()});
   const amEl=$('#automark');if(amEl)amEl.onchange=e=>{autoMark=e.target.checked;store.set('automark',autoMark)};
   document.querySelectorAll('input[name="bgmode"]').forEach(r=>r.onchange=e=>{if(!e.target.checked)return;bgMode=e.target.value==='autostop'?'autostop':'background';bgAutoPaused=false;store.set('bgmode',bgMode);syncMediaSession()});
