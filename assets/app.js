@@ -54,7 +54,17 @@ function termIn(hay,term){if(!term)return false;if(term.length<=3&&/^[a-z0-9]+$/
 function stemIn(hay,term){const st=term.replace(/(en|et|na|n)$/,'');return st.length>=6&&st!==term&&hay.includes(st)}
 function applyStatic(){
   if(CFG.kind!=='tolk')return;
-  const seg=$('#langseg');if(seg){seg.querySelectorAll('button').forEach(b=>{b.classList.toggle('on',b.dataset.lang===LANG);b.onclick=()=>{if(b.dataset.lang!==LANG){localStorage.setItem('tolk:lang',b.dataset.lang);location.search='?lang='+b.dataset.lang}}})}
+  const seg=$('#langseg');if(seg){seg.querySelectorAll('button').forEach(b=>{b.classList.toggle('on',b.dataset.lang===LANG);b.onclick=()=>{localStorage.setItem('tolk:langchosen','1');if(b.dataset.lang!==LANG){localStorage.setItem('tolk:lang',b.dataset.lang);location.search='?lang='+b.dataset.lang}else{seg.style.display='none';const t=$('#langtoggle');if(t)t.setAttribute('aria-expanded','false');const c=$('#langchange');if(c)c.textContent=T('更改语言 ▼','Change language ▼','تغيير اللغة ▼')}}})}
+  /* Folded language selector (Xi 2026-12-30): one user practises in
+     one language, so collapse like svenska-ovning level bar.
+     First visit (never chosen, no ?lang) starts expanded. */
+  const lt=$('#langtoggle');
+  if(lt&&seg){const cur={zh:'中文 ↔ Svenska',en:'English ↔ Svenska',ar:'العربية ↔ Svenska'}[LANG];
+    $('#langcurrent').innerHTML=T('当前语言：','Current language: ','اللغة الحالية: ')+'<b>'+cur+'</b>';
+    const chosen=localStorage.getItem('tolk:langchosen')==='1'||new URLSearchParams(location.search).has('lang');
+    let open=!chosen;
+    const sync=()=>{seg.style.display=open?'flex':'none';lt.setAttribute('aria-expanded',String(open));$('#langchange').textContent=T('更改语言 ','Change language ','تغيير اللغة ')+(open?'▲':'▼')};
+    lt.onclick=()=>{open=!open;sync()};sync()}
   if(LANG==='zh')return;
   const S=LANG==='ar'?{title:'تدريب الترجمة الشفوية السويدية · Kontakttolk',
     sub:'عام / اجتماعي / طبي / هجرة / قانوني — استمع، ترجم، ثم استمع إلى الترجمة المرجعية',
