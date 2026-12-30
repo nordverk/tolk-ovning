@@ -65,6 +65,7 @@ function applyStatic(){
     let open=!chosen;
     const sync=()=>{seg.style.display=open?'flex':'none';lt.setAttribute('aria-expanded',String(open));$('#langchange').textContent=T('更改学习语言 ','Change study language ','تغيير لغة الدراسة ')+(open?'▲':'▼')};
     lt.onclick=()=>{open=!open;sync()};sync()}
+  const cp=document.getElementById('copyright');if(cp)cp.textContent=T('© 2026 nordverk. 保留所有权利。','© 2026 nordverk. All rights reserved.','© 2026 nordverk. جميع الحقوق محفوظة.');
   if(LANG==='zh')return;
   const S=LANG==='ar'?{title:'تدريب الترجمة الشفوية السويدية · Kontakttolk',
     sub:'عام / اجتماعي / طبي / هجرة / قانوني — استمع، ترجم، ثم استمع إلى الترجمة المرجعية',
