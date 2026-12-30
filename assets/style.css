@@ -344,3 +344,11 @@ header #langseg button.on{background:#fff;border-color:#fff;color:#14532d}
   #pwabtn,#apkbtn{padding:5px 10px;font-size:12px;min-height:30px;background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.55);font-weight:600}
   .androidicon{width:14px;height:14px}
 }
+
+/*20261230-bottomfix: main padding-bottom (96px) and body padding-bottom
+   (150px) stacked, leaving ~246px blank under the footer. Keep only the
+   clearance the floating vocab/top buttons need (~106px total below the
+   last footer line; mini player adds its measured height).*/
+main{padding-bottom:16px}
+body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+body.mini-on{padding-bottom:calc(var(--minih,0px) + 72px + env(safe-area-inset-bottom))}
