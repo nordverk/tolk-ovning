@@ -352,3 +352,9 @@ header #langseg button.on{background:#fff;border-color:#fff;color:#14532d}
 main{padding-bottom:16px}
 body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
 body.mini-on{padding-bottom:calc(var(--minih,0px) + 72px + env(safe-area-inset-bottom))}
+
+/* Hiss marking row (2026-12-30) */
+.controls.hissrow{grid-template-columns:1.15fr 1.35fr .6fr}
+.controls.hissrow button{height:38px;font-size:13px}
+#hissmark{border-color:#d97706;color:#92400e}
+@media(prefers-color-scheme:dark){#hissmark{color:#fbbf24;border-color:#92400e}}

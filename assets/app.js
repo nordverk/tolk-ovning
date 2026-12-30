@@ -714,6 +714,7 @@ function bindPlayer(){
   $('#nextep').onclick=()=>{const nxt=nextEpisode();if(nxt)openEp(nxt)};
   const replayBtn=$('#replay');if(replayBtn)replayBtn.onclick=replayAnswer;
   const replayOrigBtn=$('#replayorig');if(replayOrigBtn)replayOrigBtn.onclick=replayOriginal;
+  bindHiss();
   document.querySelectorAll('input[name="autonext"]').forEach(r=>r.onchange=e=>{if(!e.target.checked)return;autoNextMode=['next','todo'].includes(e.target.value)?e.target.value:'off';store.set('autonextmode',autoNextMode);store.set('autonext',autoNextMode!=='off');if(autoNextMode==='off')cancelAutoNext()});
   const amEl=$('#automark');if(amEl)amEl.onchange=e=>{autoMark=e.target.checked;store.set('automark',autoMark)};
   document.querySelectorAll('input[name="bgmode"]').forEach(r=>r.onchange=e=>{if(!e.target.checked)return;bgMode=e.target.value==='autostop'?'autostop':'background';bgAutoPaused=false;store.set('bgmode',bgMode);syncMediaSession()});
@@ -732,6 +733,52 @@ function bindPlayer(){
   audio.onended=onEpisodeEnded;
 }
 function shortTitle(t){const m=String(t).match(/\d/);if(m)return String(t).slice(m.index).trim();const i=String(t).indexOf('：');return i>=0?String(t).slice(i+1).trim():t}
+/* Hiss marking (Xi 2026-12-30): q5 re-encode left audible hiss on some
+   episodes. One tap records episode + timestamp into a local queue;
+   copy the queue and send it for per-episode q3 re-encode. Queue is
+   language-independent (each entry carries its lang) so marks made in
+   zh/en/ar accumulate in one list. Only tolk index has the buttons;
+   shared copies without them no-op via null guards. */
+const hissQueue=()=>{try{const q=JSON.parse(localStorage.getItem('tolk:hissqueue')||'[]');return Array.isArray(q)?q:[]}catch(e){return[]}};
+const hissSave=q=>{try{localStorage.setItem('tolk:hissqueue',JSON.stringify(q))}catch(e){}syncHiss()};
+function syncHiss(){
+  const mark=$('#hissmark'),copy=$('#hisscopy'),clear=$('#hissclear');if(!mark)return;
+  const n=hissQueue().length;
+  if(!mark.dataset.flash)mark.textContent=T('⚠ 标记杂音','⚠ Mark hiss','⚠ وضع علامة على الضوضاء');
+  mark.title=T('听到杂音时点一下，记下本集和时间点','Tap when you hear hiss to record this episode and time','انقر عند سماع ضوضاء لتسجيل الحلقة والوقت');
+  if(copy){copy.textContent=T('复制待修队列','Copy repair queue','نسخ قائمة الإصلاح')+(n?' ('+n+')':'');copy.disabled=!n;copy.style.opacity=n?'':'.45'}
+  if(clear){clear.textContent=T('清空','Clear','مسح');clear.disabled=!n;clear.style.opacity=n?'':'.45'}
+}
+function markHiss(){
+  if(!cur)return;
+  const t=Math.max(0,audio.currentTime||0),q=hissQueue();
+  const dup=q.some(x=>x.id===cur.id&&x.lang===LANG&&Math.abs((x.time||0)-t)<10);
+  if(!dup){q.push({id:cur.id,title:cur.title,lang:LANG,time:Math.round(t*10)/10,at:new Date().toISOString(),audio:cur.audio||''});hissSave(q)}
+  const mark=$('#hissmark');
+  if(mark){mark.dataset.flash='1';mark.textContent=(dup?T('已标记过 ','Already marked ','تم وضع علامة '):T('已标记 ✓ ','Marked ✓ ','تم ✓ '))+fmt(t);
+    setTimeout(()=>{delete mark.dataset.flash;syncHiss()},1600)}
+}
+async function copyHissQueue(){
+  const q=hissQueue();if(!q.length)return;
+  const lines=[T('口译练习杂音待修队列（请逐集 q3 重新编码）','Interpreting practice hiss repair queue (re-encode each at q3)','قائمة إصلاح ضوضاء تدريب الترجمة (إعادة ترميز q3)')];
+  q.forEach((x,i)=>{lines.push((i+1)+'. ['+x.lang+'] '+x.title+' ('+x.id+') @ '+fmt(x.time))});
+  const text=lines.join('\n');
+  let ok=false;
+  try{await navigator.clipboard.writeText(text);ok=true}catch(e){
+    try{const ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();ok=document.execCommand('copy');ta.remove()}catch(e2){}}
+  const copy=$('#hisscopy');
+  if(copy){const old=copy.textContent;copy.textContent=ok?T('已复制 ✓','Copied ✓','تم النسخ ✓'):T('复制失败','Copy failed','فشل النسخ');
+    setTimeout(syncHiss,1600)}
+  if(!ok)prompt(T('复制下面的待修队列：','Copy the repair queue below:','انسخ القائمة أدناه:'),text);
+}
+function bindHiss(){
+  const mark=$('#hissmark');if(!mark||mark.dataset.bound)return;mark.dataset.bound='1';
+  mark.onclick=markHiss;
+  const copy=$('#hisscopy');if(copy)copy.onclick=copyHissQueue;
+  const clear=$('#hissclear');if(clear)clear.onclick=()=>{
+    if(confirm(T('清空杂音待修队列？','Clear the hiss repair queue?','مسح قائمة الإصلاح؟')))hissSave([])};
+  syncHiss();
+}
 function syncDone(){$('#done').textContent=cur&&practiced.has(cur.id)?T('已完成 ✓','Done ✓ (tap to undo)','تم الإنجاز ✓'):T('标记完成','Mark done','وضع علامة إنجاز')}
 let _wl=null;async function wlOn(){try{if('wakeLock' in navigator&&!_wl){_wl=await navigator.wakeLock.request('screen');_wl.addEventListener('release',()=>{_wl=null})}}catch(e){}}
 function wlOff(){try{if(_wl)_wl.release()}catch(e){}_wl=null}
