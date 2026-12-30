@@ -741,22 +741,53 @@ function shortTitle(t){const m=String(t).match(/\d/);if(m)return String(t).slice
    shared copies without them no-op via null guards. */
 const hissQueue=()=>{try{const q=JSON.parse(localStorage.getItem('tolk:hissqueue')||'[]');return Array.isArray(q)?q:[]}catch(e){return[]}};
 const hissSave=q=>{try{localStorage.setItem('tolk:hissqueue',JSON.stringify(q))}catch(e){}syncHiss()};
+let hissUndoAt=null,hissFlashTimer=null;
+function renderHissList(){
+  const box=$('#hissqueuebox');if(!box)return;
+  const q=hissQueue();
+  box.textContent='';
+  if(!q.length){box.hidden=true;return}
+  q.forEach((x,i)=>{
+    const row=document.createElement('div');row.className='hissitem';
+    const label=document.createElement('span');label.className='hisstext';
+    label.textContent='['+x.lang+'] '+x.title+' @ '+fmt(x.time);
+    const del=document.createElement('button');del.type='button';del.className='hissdel';del.textContent='✕';
+    del.title=T('取消这条标记','Remove this mark','إزالة هذه العلامة');
+    del.setAttribute('aria-label',del.title+': '+x.title+' @ '+fmt(x.time));
+    del.onclick=()=>{const q2=hissQueue();q2.splice(i,1);hissSave(q2)};
+    row.appendChild(label);row.appendChild(del);box.appendChild(row);
+  });
+}
 function syncHiss(){
-  const mark=$('#hissmark'),copy=$('#hisscopy'),clear=$('#hissclear');if(!mark)return;
+  const mark=$('#hissmark'),copy=$('#hisscopy'),clear=$('#hissclear'),list=$('#hisslist');if(!mark)return;
   const n=hissQueue().length;
   if(!mark.dataset.flash)mark.textContent=T('⚠ 标记杂音','⚠ Mark hiss','⚠ وضع علامة على الضوضاء');
   mark.title=T('听到杂音时点一下，记下本集和时间点','Tap when you hear hiss to record this episode and time','انقر عند سماع ضوضاء لتسجيل الحلقة والوقت');
+  if(list){const box=$('#hissqueuebox');list.textContent=T('队列','Queue','القائمة')+(n?' ('+n+')':'');list.disabled=!n;list.style.opacity=n?'':'.45';list.setAttribute('aria-expanded',String(!!box&&!box.hidden))}
   if(copy){copy.textContent=T('复制待修队列','Copy repair queue','نسخ قائمة الإصلاح')+(n?' ('+n+')':'');copy.disabled=!n;copy.style.opacity=n?'':'.45'}
   if(clear){clear.textContent=T('清空','Clear','مسح');clear.disabled=!n;clear.style.opacity=n?'':'.45'}
+  renderHissList();
 }
 function markHiss(){
+  const mark=$('#hissmark');
+  /* Just-marked flash doubles as undo: tapping again within the flash
+     window removes that single entry instead of marking anew. */
+  if(hissUndoAt){
+    const q=hissQueue().filter(x=>x.at!==hissUndoAt);
+    hissUndoAt=null;if(hissFlashTimer)clearTimeout(hissFlashTimer);
+    if(mark)delete mark.dataset.flash;
+    hissSave(q);return;
+  }
   if(!cur)return;
   const t=Math.max(0,audio.currentTime||0),q=hissQueue();
-  const dup=q.some(x=>x.id===cur.id&&x.lang===LANG&&Math.abs((x.time||0)-t)<10);
-  if(!dup){q.push({id:cur.id,title:cur.title,lang:LANG,time:Math.round(t*10)/10,at:new Date().toISOString(),audio:cur.audio||''});hissSave(q)}
-  const mark=$('#hissmark');
-  if(mark){mark.dataset.flash='1';mark.textContent=(dup?T('已标记过 ','Already marked ','تم وضع علامة '):T('已标记 ✓ ','Marked ✓ ','تم ✓ '))+fmt(t);
-    setTimeout(()=>{delete mark.dataset.flash;syncHiss()},1600)}
+  const dup=q.find(x=>x.id===cur.id&&x.lang===LANG&&Math.abs((x.time||0)-t)<10);
+  let entry=dup;
+  if(!dup){entry={id:cur.id,title:cur.title,lang:LANG,time:Math.round(t*10)/10,at:new Date().toISOString(),audio:cur.audio||''};q.push(entry);hissSave(q)}
+  hissUndoAt=entry.at;
+  if(mark){mark.dataset.flash='1';
+    mark.textContent=(dup?T('已标记过 ','Already marked ','تم وضع علامة '):T('已标记 ✓ ','Marked ✓ ','تم ✓ '))+fmt(t)+T(' · 点此取消',' · tap to undo',' · انقر للتراجع');
+    if(hissFlashTimer)clearTimeout(hissFlashTimer);
+    hissFlashTimer=setTimeout(()=>{hissUndoAt=null;delete mark.dataset.flash;syncHiss()},5000)}
 }
 async function copyHissQueue(){
   const q=hissQueue();if(!q.length)return;
@@ -774,6 +805,7 @@ async function copyHissQueue(){
 function bindHiss(){
   const mark=$('#hissmark');if(!mark||mark.dataset.bound)return;mark.dataset.bound='1';
   mark.onclick=markHiss;
+  const list=$('#hisslist');if(list)list.onclick=()=>{const box=$('#hissqueuebox');if(box){box.hidden=!box.hidden;syncHiss()}};
   const copy=$('#hisscopy');if(copy)copy.onclick=copyHissQueue;
   const clear=$('#hissclear');if(clear)clear.onclick=()=>{
     if(confirm(T('清空杂音待修队列？','Clear the hiss repair queue?','مسح قائمة الإصلاح؟')))hissSave([])};
