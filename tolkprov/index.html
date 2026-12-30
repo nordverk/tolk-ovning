@@ -311,15 +311,33 @@ function hwRedraw(){let c=document.getElementById('hwcanvas');if(!c)return;let c
 function hwUndo(){hwStrokes.pop();hwRedraw()}
 function hwClear(){hwStrokes=[];hwRedraw();let r=document.getElementById('hwresult');if(r)r.innerHTML=''}
 function hwNorm(x){return String(x||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9\u4e00-\u9fff]+/g,'')}
+const SYN=[['雇佣','雇用','聘用','就业','工作'],['工资','薪水','薪资','工钱'],['雇主','用人单位'],['雇员','员工','职工','工作人员'],['解雇','辞退','开除'],['辞职','离职'],['失业','待业'],['申请','申报'],['投诉','申诉'],['医生','大夫'],['病人','患者'],['治疗','医治','诊治'],['疼痛','疼','痛'],['发烧','发热'],['怀孕','妊娠'],['孩子','儿童','小孩'],['父母','家长'],['老师','教师'],['学生','学员'],['警察','警员'],['法院','法庭'],['犯罪','犯法','违法'],['偷窃','盗窃','偷盗'],['抢劫','抢夺'],['威胁','恐吓'],['住房','住所','住处'],['房租','租金'],['搬家','迁居'],['离婚','离异'],['死亡','去世','逝世'],['出生','诞生'],['钱','金钱'],['债务','欠债','负债'],['贷款','借款'],['养老金','退休金'],['补贴','补助','津贴'],['收入','所得'],['税收','税款'],['居留许可','居留证','居住许可'],['公民','国民'],['难民','避难者'],['口译员','译员'],['保密','守密'],['拒绝','驳回'],['上诉','申诉'],['调查','审查','核查'],['会议','会面','见面'],['通知','告知'],['信件','函件'],['表格','表单'],['证明','证书','证明书'],['身份证','身份证明'],['地址','住址'],['疾病','病症'],['症状','征兆'],['药物','药品'],['手术','开刀'],['急诊','急救'],['残疾','残障'],['老人','老年人','长者'],['护理','照护','照顾','照料'],['帮助','援助','协助'],['问题','疑问'],['回答','答复','回复'],['解释','说明','阐明'],['理解','明白'],['重要','要紧'],['困难','难题'],['安全','平安'],['成瘾','上瘾'],['酒精','酒'],['毒品','麻醉品'],['吸烟','抽烟'],['工作','职业','岗位','职位'],['合同','协议','合约'],['法律','法规'],['权利','权益'],['义务','责任','职责'],['规则','规定','规章'],['费用','收费'],['价格','价钱'],['免费','无偿'],['付费','付款','支付'],['银行账户','账户'],['市镇','市政府','地方政府'],['机构','机关'],['幼儿园','托儿所'],['大学','高校'],['教育','教学'],['培训','训练'],['考试','测验','考核'],['成绩','分数'],['瑞典语','瑞典文'],['中文','汉语','华语'],
+['employment','job','work'],['salary','wage','pay'],['employee','worker'],['dismissal','firing'],['resign','quit'],['doctor','physician'],['treatment','therapy'],['pain','ache'],['child','kid'],['student','pupil'],['police officer','policeman'],['court','tribunal'],['prison','jail'],['crime','offence','offense'],['theft','stealing'],['housing','accommodation'],['money','funds'],['benefit','allowance','subsidy'],['income','earnings'],['confidentiality','secrecy'],['consent','permission'],['refusal','rejection'],['investigation','inquiry'],['meeting','appointment'],['illness','disease'],['medicine','medication'],['surgery','operation'],['help','assistance'],['answer','reply'],['addiction','dependence'],['drugs','narcotics'],['contract','agreement'],['law','legislation'],['duty','obligation'],['fee','charge'],['cost','price'],['free','free of charge'],['education','schooling'],['exam','test'],
+['anställning','jobb'],['lön','betalning'],['anställd','arbetstagare'],['uppsägning','avsked'],['läkare','doktor'],['behandling','terapi'],['smärta','värk'],['elev','student'],['domstol','rätt'],['bostad','boende'],['bidrag','ersättning'],['sekretess','tystnadsplikt'],['samtycke','tillstånd'],['utredning','undersökning'],['blankett','formulär'],['intyg','bevis'],['läkemedel','medicin'],['operation','ingrepp'],['funktionsnedsättning','funktionshinder'],['vård','omsorg'],['hjälp','stöd'],['missbruk','beroende'],['narkotika','droger'],['avtal','kontrakt'],['skyldighet','plikt'],['avgift','kostnad'],['gratis','avgiftsfri'],['prov','test']];
 function hwAlts(t,dir){let raw=dir==='sv2x'?hwTarget(t):t.sv;
- return raw.split(/[\/、;；,，|]/).map(x=>x.replace(/\([^)]*\)/g,'').trim()).filter(Boolean).concat([raw])}
+ let alts=raw.split(/[\/、;；,，|]/).map(x=>x.trim()).filter(Boolean);
+ alts=alts.flatMap(x=>[x,x.replace(/\([^)]*\)/g,'').trim(),...(x.match(/\(([^)]*)\)/g)||[]).map(y=>y.slice(1,-1))]);
+ alts.push(raw);
+ /* synonyms from the term bank itself: same gloss in another language = same meaning */
+ if(TERMS){for(let o of TERMS){if(o===t)continue;
+  if(dir==='x2sv'&&(o.zh===t.zh||o.en.toLowerCase()===t.en.toLowerCase()))alts.push(o.sv);
+  if(dir==='sv2x'&&uiLang!=='zh'&&o.zh===t.zh)alts.push(o.en)}}
+ /* curated synonym groups */
+ let normAlts=new Set(alts.map(hwNorm));
+ for(let g of SYN)if(g.some(w=>normAlts.has(hwNorm(w))))alts.push(...g);
+ /* word-form variants: zh suffix, en article/plural, sv definite/genitive/plural */
+ let extra=[];
+ for(let a of alts){extra.push(a+'的',a.replace(/[的地了]$/,''));
+  extra.push('the '+a,a.replace(/^the /i,''),a+'s',a+'es',a.replace(/s$/,''));
+  extra.push(a+'en',a+'et',a+'n',a.replace(/e$/,'et'),a+'s',a+'ar',a+'er',a+'or',a+'na',a.replace(/(en|et|na|ar|er|or)$/,''))}
+ return[...new Set(alts.concat(extra).filter(Boolean))]}
 function hwSim(a,b){if(!a||!b)return 0;if(a===b)return 1;if(a.includes(b)||b.includes(a))return .9;
  let m=a.length,n=b.length,dp=Array.from({length:m+1},(_,i)=>[i,...Array(n).fill(0)]);
  for(let j=0;j<=n;j++)dp[0][j]=j;
  for(let i=1;i<=m;i++)for(let j=1;j<=n;j++)dp[i][j]=Math.min(dp[i-1][j]+1,dp[i][j-1]+1,dp[i-1][j-1]+(a[i-1]===b[j-1]?0:1));
  return 1-dp[m][n]/Math.max(m,n)}
 function hwJudge(text,conf){let q=hw.qs[hw.i],t=q.t,got=hwNorm(text);
- let best=Math.max(...hwAlts(t,q.dir).map(a=>hwSim(got,hwNorm(a))),0);
+ let matched=null,best=0;for(let a of hwAlts(t,q.dir)){let v=hwSim(got,hwNorm(a));if(v>best){best=v;matched=a}}
  let expectZh=q.dir==='sv2x'&&uiLang==='zh';
  let scriptOk=expectZh?/[\u4e00-\u9fff]/.test(text||''):/[A-Za-z\u00c0-\u024f]/.test(text||'');
  let verdict;
@@ -329,6 +347,7 @@ function hwJudge(text,conf){let q=hw.qs[hw.i],t=q.t,got=hwNorm(text);
  let head=verdict==='right'?T('✓ 系统判对','✓ System: correct','✓ Systemet: rätt'):verdict==='close'?T('△ 很接近（可能是识别误读或拼写小错）','△ Very close (maybe misrecognition or small spelling slip)','△ Mycket nära (kanske igenkänningsfel eller liten stavmiss)'):verdict==='unknown'?T('△ 未能可靠识别（不算判错，请对照参考答案自评）','△ Could not recognise reliably (not counted as wrong — compare with the reference and self-grade)','△ Kunde inte känna igen tillförlitligt (räknas inte som fel — jämför med facit och bedöm själv)'):T('✗ 系统判错','✗ System: wrong','✗ Systemet: fel');
  document.getElementById('hwresult').innerHTML='<div class="card" style="margin:10px 0"><p><b>'+head+'</b></p>'+
  '<p>'+T('识别/作答：','Recognised / your answer: ','Igenkänt / ditt svar: ')+'<b>'+esc(text||'—')+'</b><br>'+T('参考答案：','Reference answer: ','Facit: ')+'<b>'+esc(correct)+'</b></p>'+
+ (verdict==='right'&&matched&&hwNorm(matched)!==hwNorm(correct)?'<p class="meta">'+T('同义词/词形变化也算对。','Synonyms / word-form variants count as correct.','Synonymer / ordformer räknas som rätt.')+'</p>':'')+
  (t.ex?'<p class="meta">'+T('例句：','Example: ','Exempel: ')+esc(t.ex)+'</p>':'')+
  '<p class="meta">'+T('识别会误读（连笔尤其差），最终由你确认：','Recognition can misread (cursive especially) — you make the final call:','Igenkänning kan läsa fel (särskilt skrivstil) — du avgör slutgiltigt:')+'</p>'+
  '<button onclick="hwConfirm(true)">'+T('✓ 我写对了','✓ I was right','✓ Jag hade rätt')+'</button><button class="alt" onclick="hwConfirm(false)">'+T('✗ 我写错了','✗ I was wrong','✗ Jag hade fel')+'</button></div>'}
