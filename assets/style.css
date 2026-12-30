@@ -335,3 +335,10 @@ header #langseg button.on{background:#fff;border-color:#fff;color:#14532d}
   header .langtoggle{font-size:15px;padding:10px 12px}
   header .langchange{font-size:13px;padding:6px 10px}
 }
+
+/* Quieter mobile install buttons (Xi 2026-12-30, synced with svenska-ovning) */
+@media(max-width:720px){
+  header .installrow{gap:6px;margin-top:6px}
+  #pwabtn,#apkbtn{padding:5px 10px;font-size:12px;min-height:30px;background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.55);font-weight:600}
+  .androidicon{width:14px;height:14px}
+}
