@@ -96,14 +96,14 @@ async function init(){applyStatic();bindPlayer();syncToggles();
   catch(e){$('#list').textContent=T('目录加载失败，请刷新。','Failed to load catalogue. Please refresh.');return}
   practiced=new Set([...practiced].filter(id=>EPS.some(e=>e.id===id)));store.set('practiced',[...practiced]);
   const MODE_ALIAS={dialogue:'情景问答 情景 对话 问答 dialogue',shadowing:'跟读 shadowing',retelling:'复述 retelling',dictation:'听写 dictation'};
-  const synEntries=(SYN||[]).map(x=>({all:[x.tag,x.zh,...(x.zh||'').split(/[/、]/),...(x.aliases||[])].map(norm).filter(Boolean),zhParts:(x.zh||'').split(/[/、]/).map(norm).filter(Boolean)}));
+  const synEntries=(SYN||[]).map(x=>({all:[x.tag,x.zh,...(x.zh||'').split(/[/、]/),...(x.aliases||[])].map(norm).filter(Boolean),zhParts:(x.zh||'').split(/[/、]/).map(norm).filter(Boolean),ids:x.ids||null,canon:[x.tag,x.zh,...(x.zh||'').split(/[/、]/)].map(norm).filter(Boolean)}));
   EPS.forEach((e,i)=>{e._idx=i;
     const base=norm([e.id,e.title,e.title_sv,e.group,e.domain,e.domain_zh,e.mode,MODE_ALIAS[e.mode]||'',(e.tags||[]).join(' ')+' '+(e.search_tags||[]).join(' ')+' '+(e.tags||[]).map(t=>TAG_LABELS[t]||'').join(' ')].join(' '));
     const zhTokens=[e.group,e.domain_zh,...(e.tags||[])].filter(t=>t&&/[\u4e00-\u9fff]/.test(t)&&t.length>=2);
     const extra=[];
     for(const en of synEntries){
-      const hit=en.all.some(a=>termIn(base,a)||stemIn(base,a))||en.zhParts.some(z=>zhTokens.some(t=>z.includes(t)||t.includes(z)));
-      if(hit)extra.push(...en.all);
+      const hit=en.ids?en.ids.includes(e.id):(en.all.some(a=>termIn(base,a)||stemIn(base,a))||en.zhParts.some(z=>zhTokens.some(t=>z===t)));
+      if(hit)extra.push(...(en.ids?en.all:en.canon));
     }
     e._search=base+' '+extra.join(' ');
   });
@@ -214,7 +214,7 @@ function queryTerms(){
   const terms=new Set([query]);
   for(const s of SYN){
     const all=[s.tag,s.zh,...s.aliases].map(norm);
-    if(all.some(a=>a===query||(/[一-鿿]/.test(query)&&a.includes(query))||(query.length>=4&&a.startsWith(query))||(a.length>=6&&query.includes(a)))){
+    if(all.some(a=>a===query||(query.length>=5&&a.startsWith(query)&&a.length-query.length<=3))){
       all.forEach(a=>terms.add(a));
     }
   }
