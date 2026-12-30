@@ -20,7 +20,7 @@
 <section id="app" class="card"><p>原创练习题，非官方考试题。中文讲解帮助理解；正式考试为瑞典语。</p></section></section>
 <section class="panel" id="panel-term"><div class="card"><h2 id="termtitle" style="margin-top:0">术语词汇</h2><p id="termdesc">瑞典语术语 → 中文释义。正式考试术语部分为瑞典语词译成口译语言（20 个语境词 + 40 个术语），这里按社会/医疗/移民/法律/通用分类随机抽练，错的自动进间隔复习。</p>
 <div id="termctl"><select id="termcat" style="font:inherit;padding:11px;border-radius:10px;border:1px solid #14532d;margin:4px"></select>
-<button onclick="termFlash()">闪卡复习</button><button class="alt" onclick="termQuiz()">四选一测验（10题）</button><button class="alt" onclick="termList()">术语列表/搜索</button>
+<button onclick="termFlash()">闪卡复习</button><label>测验题数 <select id="quizcount" style="font:inherit;padding:11px;border-radius:10px;border:1px solid #14532d;margin:4px"><option>10</option><option>20</option><option>40</option><option>60</option></select></label><button class="alt" onclick="termQuiz()">四选一测验</button><button class="alt" id="termbankbtn" onclick="termBank()">术语错题本 · 复习</button><button class="alt" onclick="termList()">术语列表/搜索</button>
 <p id="termstat" class="meta"></p></div><div id="termapp"><p class="meta">加载术语库…</p></div></div></section>
 <section class="panel" id="panel-dialog"><div class="card"><h2 id="dialogtitle" style="margin-top:0">口试 · 对话</h2><p id="dialogdesc">口试角色扮演练习：随机抽一集对话，逐句听原句 → 自己口译 → 听参考译文，再自评。共 403 集（通用/社会/医疗/移民/法律），和口译练习同一题库。</p>
 <div><select id="dlgcat" style="font:inherit;padding:11px;border-radius:10px;border:1px solid #14532d;margin:4px"></select>
@@ -137,7 +137,7 @@ function esc(x){return String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;',
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function meaning(t){return uiLang==='zh'?t.zh:t.en}
 /* --- terminology --- */
-let TERMS=null,termQueue=[],termIdx=0,termRevealed=false,quiz=null;
+let TERMS=null,termQueue=[],termIdx=0,termRevealed=false,quiz=null,termView='home',termBankFilter='all',termBankCat='all';
 const TERM_KEY='tolkprov:termSRS';
 function termSRS(){try{return JSON.parse(localStorage.getItem(TERM_KEY))||{}}catch(e){return{}}}
 function termSave(d){localStorage.setItem(TERM_KEY,JSON.stringify(d));termStat()}
@@ -157,53 +157,108 @@ function termPool(){let c=document.getElementById('termcat').value;
  return TERMS.filter(t=>c==='all'||t.dom===c)}
 function termStat(){if(!TERMS)return;let d=termSRS(),v=Object.values(d),t=today();
  let due=v.filter(x=>x.due<=t).length,known=v.filter(x=>x.box>=3).length;
- document.getElementById('termstat').textContent='已练 '+v.length+'/'+TERMS.length+' · 今日到期 '+due+' · 已掌握（间隔≥7天）'+known}
+ let wrong=v.filter(x=>x.wrong>0).length,marked=v.filter(x=>x.marked).length;
+ let bankDue=v.filter(x=>(x.wrong>0||x.marked)&&x.due<=t).length;
+ document.getElementById('termstat').textContent='已练 '+v.length+'/'+TERMS.length+' · 错题 '+wrong+' · 标记 '+marked+' · 今日到期 '+due+' · 已掌握（间隔≥7天）'+known;
+ let b=document.getElementById('termbankbtn');if(b)b.textContent='术语错题本 · 复习'+(bankDue?'（今日到期 '+bankDue+'）':'')}
+function termMarked(t){return !!(termSRS()[t.sv.toLowerCase()]||{}).marked}
+function markBtn(t,fn){return '<button class="alt" onclick="'+fn+'">'+(termMarked(t)?'★ 已标记（点此取消）':'☆ 标记复习')+'</button>'}
+function toggleTermMark(t){let d=termSRS(),k=t.sv.toLowerCase();
+ d[k]=d[k]||{box:0,due:today(),wrong:0,marked:false};
+ d[k].marked=!d[k].marked;if(d[k].marked)d[k].due=today();
+ if(!d[k].marked&&!d[k].wrong&&!d[k].box&&!d[k].seen)delete d[k];
+ termSave(d)}
+function toggleTermMarkIdx(j){toggleTermMark(TERMS[j]);
+ if(termView==='bank')termBank();else if(termView==='list')renderTermList()}
+function toggleTermMarkFlash(){toggleTermMark(termQueue[termIdx]);renderFlash(true)}
+function toggleTermMarkQuiz(){toggleTermMark(quiz.qs[quiz.i]);
+ let b=document.getElementById('quizmark');if(b)b.textContent=termMarked(quiz.qs[quiz.i])?'★ 已标记（点此取消）':'☆ 标记复习'}
 function termGrade(t,ok){let d=termSRS(),k=t.sv.toLowerCase();
- d[k]=d[k]||{box:0,due:today(),wrong:0};
+ d[k]=d[k]||{box:0,due:today(),wrong:0,marked:false};d[k].seen=(d[k].seen||0)+1;
  if(ok){d[k].box=Math.min(d[k].box+1,IVL.length-1);d[k].due=plusDays(IVL[d[k].box])}
  else{d[k].box=0;d[k].wrong=(d[k].wrong||0)+1;d[k].due=plusDays(1)}
  termSave(d)}
-async function termFlash(){await loadTerms();let pool=termPool(),d=termSRS(),t=today();
+async function termFlash(){await loadTerms();termView='flash';let pool=termPool(),d=termSRS(),t=today();
  let due=shuffle(pool.filter(x=>d[x.sv.toLowerCase()]&&d[x.sv.toLowerCase()].due<=t));
  let fresh=shuffle(pool.filter(x=>!d[x.sv.toLowerCase()]));
  termQueue=due.concat(fresh).slice(0,20);termIdx=0;
  if(!termQueue.length){document.getElementById('termapp').innerHTML='<p>这个类别没有到期或新术语了，换个类别或做四选一测验。</p>';return}
  renderFlash()}
-function renderFlash(){let el=document.getElementById('termapp');
- if(termIdx>=termQueue.length){el.innerHTML='<h3>闪卡完成 ✓</h3><p>认识的间隔拉长（1→3→7→14→30→60 天），不认识的明天再来。</p><button onclick="termFlash()">再来一组</button>';termStat();return}
- let t=termQueue[termIdx];termRevealed=false;
+function renderFlash(keep){let el=document.getElementById('termapp');
+ if(termIdx>=termQueue.length){el.innerHTML='<h3>闪卡完成 ✓</h3><p>认识的间隔拉长（1→3→7→14→30→60 天），不认识的已进术语错题本，明天再来。</p><button onclick="termFlash()">再来一组</button><button class="alt" onclick="termBank()">术语错题本 · 复习</button>';termStat();return}
+ let t=termQueue[termIdx];let was=keep&&termRevealed;termRevealed=false;
  el.innerHTML='<p class="meta">闪卡 '+(termIdx+1)+'/'+termQueue.length+' · '+DOM_ZH[t.dom]+'</p>'+
  '<h2 style="font-size:34px;margin:14px 0">'+esc(t.sv)+'</h2><div id="termans"></div>'+
- '<button onclick="revealTerm()">显示释义</button>'}
+ '<button onclick="revealTerm()">显示释义</button>'+markBtn(t,'toggleTermMarkFlash()');
+ if(was)revealTerm()}
 function revealTerm(){let t=termQueue[termIdx];termRevealed=true;
  document.getElementById('termans').innerHTML='<p style="font-size:20px"><b>'+esc(meaning(t))+'</b>'+(uiLang==='zh'?' <span class="meta">'+esc(t.en)+'</span>':'')+'</p>'+
  (t.ex?'<p class="meta">例句：'+esc(t.ex)+'</p>':'')+
  '<button onclick="gradeFlash(false)">✗ 不认识</button><button onclick="gradeFlash(true)">✓ 认识</button>'}
 function gradeFlash(ok){termGrade(termQueue[termIdx],ok);termIdx++;renderFlash()}
-async function termQuiz(){await loadTerms();let pool=shuffle(termPool()).slice(0,10);
+async function termQuiz(){await loadTerms();termView='quiz';
+ let n=+(document.getElementById('quizcount')||{}).value||10;
+ let pool=shuffle(termPool()).slice(0,n);
  quiz={qs:pool,i:0,score:0,answered:false};renderQuiz()}
 function renderQuiz(){let el=document.getElementById('termapp'),q=quiz;
- if(q.i>=q.qs.length){el.innerHTML='<h3>测验完成：'+q.score+'/'+q.qs.length+'</h3><p>答错的术语已进入间隔复习，明天到期。</p><button onclick="termQuiz()">再测一组</button><button class="alt" onclick="termFlash()">闪卡复习</button>';termStat();return}
+ if(q.i>=q.qs.length){el.innerHTML='<h3>测验完成：'+q.score+'/'+q.qs.length+'</h3><p>答错的术语已进术语错题本，明天到期。</p><button onclick="termQuiz()">再测一组</button><button class="alt" onclick="termBank()">术语错题本 · 复习</button><button class="alt" onclick="termFlash()">闪卡复习</button>';termStat();return}
  let t=q.qs[q.i];quiz.answered=false;
  let same=TERMS.filter(x=>x.dom===t.dom&&x.sv!==t.sv&&meaning(x)!==meaning(t));
  let opts=shuffle([t].concat(shuffle(same).slice(0,3)));
  quiz.opts=opts;
  el.innerHTML='<p class="meta">测验 '+(q.i+1)+'/'+q.qs.length+' · '+DOM_ZH[t.dom]+' · 得分 '+q.score+'</p>'+
  '<h2 style="font-size:30px;margin:12px 0">'+esc(t.sv)+'</h2><p class="meta">选正确的'+(uiLang==='zh'?'中文':'英文')+'释义</p>'+
- opts.map((o,k)=>'<button class="opt" id="qopt'+k+'" onclick="pickTerm('+k+')">'+'ABCD'[k]+'. '+esc(meaning(o))+'</button>').join('')+'<div id="quizfb"></div>'}
+ opts.map((o,k)=>'<button class="opt" id="qopt'+k+'" onclick="pickTerm('+k+')">'+'ABCD'[k]+'. '+esc(meaning(o))+'</button>').join('')+
+ '<button class="alt" id="quizmark" onclick="toggleTermMarkQuiz()">'+(termMarked(t)?'★ 已标记（点此取消）':'☆ 标记复习')+'</button><div id="quizfb"></div>'}
 function pickTerm(k){if(quiz.answered)return;quiz.answered=true;
  let t=quiz.qs[quiz.i],ok=quiz.opts[k].sv===t.sv;
  if(ok)quiz.score++;termGrade(t,ok);
  quiz.opts.forEach((o,j)=>{let b=document.getElementById('qopt'+j);
   if(o.sv===t.sv)b.classList.add('right');else if(j===k)b.classList.add('wrong')});
  document.getElementById('quizfb').innerHTML='<p><b>'+(ok?'✓ 正确':'✗ 正确答案：'+esc(meaning(t)))+'</b>'+(t.ex?' <span class="meta">'+esc(t.ex)+'</span>':'')+'</p><button onclick="quiz.i++;renderQuiz()">下一题</button>'}
-async function termList(){await loadTerms();let el=document.getElementById('termapp');
+async function termList(){await loadTerms();termView='list';let el=document.getElementById('termapp');
  el.innerHTML='<input id="termsearch" placeholder="搜索瑞典语/中文/英文" style="font:inherit;padding:11px;border-radius:10px;border:1px solid #14532d;width:100%;box-sizing:border-box" oninput="renderTermList()"><div id="termlist"></div>';
  renderTermList()}
 function renderTermList(){let kw=(document.getElementById('termsearch').value||'').toLowerCase();
  let items=termPool().filter(t=>!kw||t.sv.toLowerCase().includes(kw)||t.zh.includes(kw)||t.en.toLowerCase().includes(kw));
  document.getElementById('termlist').innerHTML='<p class="meta">'+items.length+' 条'+(items.length>100?'（只显示前 100）':'')+'</p>'+
- items.slice(0,100).map(t=>'<p><b>'+esc(t.sv)+'</b> · '+esc(meaning(t))+' <span class="meta">'+DOM_ZH[t.dom]+'</span></p>').join('')}
+ items.slice(0,100).map(t=>{let x=termSRS()[t.sv.toLowerCase()]||{};
+  return '<p><b>'+esc(t.sv)+'</b> · '+esc(meaning(t))+' <span class="meta">'+DOM_ZH[t.dom]+(x.wrong?' · 错 '+x.wrong+' 次':'')+(x.marked?' · ★已标记':'')+'</span> '+markBtn(t,'toggleTermMarkIdx('+TERMS.indexOf(t)+')')+'</p>'}).join('')}
+
+function setTermBankFilter(f){termBankFilter=f;termBank()}
+function setTermBankCat(c){termBankCat=c;termBank()}
+function termBankItems(){let d=termSRS();
+ return TERMS.filter(t=>{let x=d[t.sv.toLowerCase()];
+  return x&&(x.wrong>0||x.marked)&&(termBankCat==='all'||t.dom===termBankCat)&&
+   (termBankFilter==='all'||(termBankFilter==='wrong'&&x.wrong>0)||(termBankFilter==='marked'&&x.marked))})}
+async function termBank(){await loadTerms();termView='bank';let d=termSRS(),el=document.getElementById('termapp');
+ let all=TERMS.filter(t=>{let x=d[t.sv.toLowerCase()];return x&&(x.wrong>0||x.marked)});
+ let nWrong=all.filter(t=>d[t.sv.toLowerCase()].wrong>0).length;
+ let nMarked=all.filter(t=>d[t.sv.toLowerCase()].marked).length;
+ let items=termBankItems();
+ el.innerHTML='<h3>术语错题本 · 复习（'+items.length+'/'+all.length+'）</h3>'+
+ '<p class="meta">答错（闪卡不认识/测验答错）自动收进来；不确定的点「☆ 标记复习」手动加。点「开始复习」按到期顺序用闪卡重练。</p>'+
+ (all.length?'<button onclick="termBankReview()">开始复习</button>':'')+
+ '<div><button class="'+(termBankFilter==='all'?'':'alt')+'" onclick="setTermBankFilter(\'all\')">全部 '+all.length+'</button>'+
+ '<button class="'+(termBankFilter==='wrong'?'':'alt')+'" onclick="setTermBankFilter(\'wrong\')">只看错题 '+nWrong+'</button>'+
+ '<button class="'+(termBankFilter==='marked'?'':'alt')+'" onclick="setTermBankFilter(\'marked\')">只看标记 ★ '+nMarked+'</button>'+
+ '<select onchange="setTermBankCat(this.value)" style="font:inherit;padding:11px;border-radius:10px;border:1px solid #14532d;margin:4px">'+
+ ['all','universal','social','medical','migration','legal'].map(c=>'<option value="'+c+'"'+(termBankCat===c?' selected':'')+'>'+(c==='all'?'全部类别':DOM_ZH[c])+'</option>').join('')+'</select></div>'+
+ (items.length?items.map(t=>{let x=d[t.sv.toLowerCase()];
+   return '<div class="card"><b>'+esc(t.sv)+'</b> · '+esc(meaning(t))+
+   (uiLang==='zh'?' <span class="meta">'+esc(t.en)+'</span>':'')+
+   '<p class="meta">'+DOM_ZH[t.dom]+' · 错 '+(x.wrong||0)+' 次'+(x.marked?' · ★已标记':'')+' · 下次复习 '+x.due+'</p>'+
+   (t.ex?'<p class="meta">例句：'+esc(t.ex)+'</p>':'')+
+   markBtn(t,'toggleTermMarkIdx('+TERMS.indexOf(t)+')')+'</div>'}).join('')
+  :(all.length?'<p>这个筛选下没有术语，换个筛选看看。</p>':'<p>还没有错题或标记。闪卡点「不认识」、测验答错会自动收进来；也可以在闪卡/测验/列表里点「☆ 标记复习」。</p>'));
+ el.scrollIntoView({behavior:'smooth',block:'start'})}
+async function termBankReview(){await loadTerms();termView='flash';let d=termSRS(),t=today();
+ let items=termBankItems();
+ let due=shuffle(items.filter(x=>d[x.sv.toLowerCase()].due<=t));
+ let rest=shuffle(items.filter(x=>d[x.sv.toLowerCase()].due>t));
+ termQueue=due.concat(rest).slice(0,20);termIdx=0;
+ if(!termQueue.length){document.getElementById('termapp').innerHTML='<p>这个筛选下没有可复习的术语。</p>';return}
+ renderFlash();document.getElementById('termapp').scrollIntoView({behavior:'smooth',block:'start'})}
 /* --- dialogue / oral --- */
 let EPS=null,dlgEp=null,dlgTurns=[],dlgStopAt=null;
 const DLG_KEY='tolkprov:dialogDone';
