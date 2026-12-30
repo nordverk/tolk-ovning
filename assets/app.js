@@ -31,6 +31,10 @@ const AR={'Speed ':'سرعة التشغيل ',', tap to change':'، انقر ل�
 const T=(zh,en,ar)=>LANG==='ar'?(ar??AR[en]??en):LANG==='en'?en:zh;
 let EPS=[],SYN=[],domain=CFG.defaultDomain||'all',group='all',query='',filter='all',cross=false,deptTag='';
 let cur=null,tl=[],audio=new Audio();audio.preload='metadata';
+/* Dictation uses ONE shared Audio element (see deploy-sfi): per-render
+   Audio() objects overlapped on prev/next (Xi 2026-12-30). */
+let diktAudio=null;
+function stopDikt(){if(!diktAudio)return;try{diktAudio.pause()}catch(e){}diktAudio.onerror=null;try{diktAudio.removeAttribute('src');diktAudio.load()}catch(e){}}
 let playerOpen=false,playerObserver=null,playerInView=true;
 let view='home',expandedGroup=null,shownByGroup={};const PAGE=20;
 let waitFactor=1,autoSkip=false,sentenceMode=false,subMode=2;
@@ -431,6 +435,8 @@ function dataUrl(ep){
   return u;
 }
 function render(){
+  stopDikt();
+  document.querySelectorAll('#list audio').forEach(a=>{try{a.pause()}catch(e){}});
   detachPlayer();
   if(rwView){renderRW();return}
   syncSearchPlaceholder();
@@ -989,8 +995,9 @@ function renderDictInput(list,x){
   <button class="loadmore" id="diktnext" style="width:auto;min-width:120px">下一句 ▶</button></p>
   <div id="diktfb"></div><p class="meta">提示：${esc(x.hint_zh||'')}</p></article>`;
   bindRWLevel(list);
-  const au=new Audio();au.preload='auto';
-  const playDikt=rate=>{
+  if(!diktAudio){diktAudio=new Audio();diktAudio.preload='auto'}
+  const au=diktAudio;
+  const playDikt=rate=>{try{au.pause();audio.pause()}catch(e){}
     /* R2 pre-generated mp3 primary (speechSynthesis is silent on many
        devices), same-origin dictation/ fallback. */
     const local=(CFG.dikt||'dictation/')+x.id+'.mp3';
