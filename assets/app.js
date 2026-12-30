@@ -228,10 +228,11 @@ function matches(e,terms){
   // synonym canonical tag may appear in episode tags/title via zh label
   return false;
 }
+let searchFallback=false;
 function visible(ignorePracticedFilter){
   const terms=queryTerms();
   const searching=!!query||!!deptTag;
-  return EPS.filter(e=>{
+  const scoped=EPS.filter(e=>{
     if(searching&&(cross||isStodQuery())){/* all domains */}
     else if(!inDomain(e))return false;
     if(group!=='all'&&e.group!==group)return false;
@@ -239,7 +240,13 @@ function visible(ignorePracticedFilter){
     if(deptTag&&!norm((e.tags||[]).join(' ')+' '+(e.search_tags||[]).join(' ')+' '+(e.tags||[]).map(t=>TAG_LABELS[t]||'').join(' ')+' '+e.group).includes(norm(deptTag)))return false;
     if(isStodQuery())return e.domain==='social'&&STOD_GROUPS.includes(e.group);
     return matches(e,terms);
-  }).sort((a,b)=>{
+  });
+  /* Search must not dead-end (Xi 2026-12-30: benbrott showed no result
+     while in another category/group): if the current category, group
+     or done-filter hides every hit, show hits from all categories. */
+  searchFallback=!!query&&!scoped.length;
+  const list=searchFallback?EPS.filter(e=>matches(e,terms)):scoped;
+  return list.sort((a,b)=>{
     if(isStodQuery()){const ga=STOD_GROUPS.indexOf(a.group),gb=STOD_GROUPS.indexOf(b.group);if(ga!==gb)return ga-gb;return epOrder(a,b)}
     return domainRank(a.domain)-domainRank(b.domain)||groupRank(a)-groupRank(b)||epOrder(a,b);
   });
@@ -439,7 +446,9 @@ function render(){
   if(back)back.style.display='';
   const list=visible();
   let hint='';
-  if((query||deptTag)&&!cross&&domain!=='all'){
+  if(query&&searchFallback){
+    hint=T('（当前范围没有，已自动显示全部类别的结果）','(None in the current view — showing results from all categories)','(لا نتائج في العرض الحالي — تُعرض نتائج كل الفئات)');
+  }else if((query||deptTag)&&!cross&&domain!=='all'){
     const terms=queryTerms();
     const other=EPS.filter(e=>!inDomain(e)&&matches(e,terms)).length;
     if(other)hint=T(`（其他类别还有 ${other} 集，打开「跨类别」一起看）`,`(${other} more in other categories — turn on Cross-category)`,`(${other} حلقة أخرى في فئات أخرى — فعّل «عبر الفئات»)`);
