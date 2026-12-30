@@ -20,7 +20,7 @@
 <section id="app" class="card"><p>原创练习题，非官方考试题。中文讲解帮助理解；正式考试为瑞典语。</p></section></section>
 <section class="panel" id="panel-term"><div class="card"><h2 id="termtitle" style="margin-top:0">术语词汇</h2><p id="termdesc">瑞典语术语 → 中文释义。正式考试术语部分为瑞典语词译成口译语言（20 个语境词 + 40 个术语），这里按社会/医疗/移民/法律/通用分类随机抽练，错的自动进间隔复习。</p>
 <div id="termctl"><select id="termcat" style="font:inherit;padding:11px;border-radius:10px;border:1px solid #14532d;margin:4px"></select>
-<button onclick="termFlash()">闪卡复习</button><label>测验题数 <select id="quizcount" style="font:inherit;padding:11px;border-radius:10px;border:1px solid #14532d;margin:4px"><option>10</option><option>20</option><option>40</option><option>60</option></select></label><button class="alt" onclick="termQuiz()">四选一测验</button><button class="alt" id="termbankbtn" onclick="termBank()">术语错题本 · 复习</button><button class="alt" onclick="termList()">术语列表/搜索</button>
+<button onclick="termFlash()">闪卡复习</button><label>测验题数 <select id="quizcount" style="font:inherit;padding:11px;border-radius:10px;border:1px solid #14532d;margin:4px"><option>10</option><option>20</option><option>40</option><option>60</option></select></label><button class="alt" onclick="termQuiz()">四选一测验</button><button class="alt" id="termbankbtn" onclick="termBank()">术语错题本 · 复习</button><button class="alt" onclick="termList()">术语列表/搜索</button><label style="margin:4px"><input type="checkbox" id="termshowmean" onchange="localStorage.setItem('tolkprov:termShowMean',this.checked?'1':'0')"> 默认显示释义</label>
 <p id="termstat" class="meta"></p></div><div id="termapp"><p class="meta">加载术语库…</p></div></div></section>
 <section class="panel" id="panel-dialog"><div class="card"><h2 id="dialogtitle" style="margin-top:0">口试 · 对话</h2><p id="dialogdesc">口试角色扮演练习：随机抽一集对话，逐句听原句 → 自己口译 → 听参考译文，再自评。共 403 集（通用/社会/医疗/移民/法律），和口译练习同一题库。</p>
 <div><select id="dlgcat" style="font:inherit;padding:11px;border-radius:10px;border:1px solid #14532d;margin:4px"></select>
@@ -151,6 +151,7 @@ async function loadTerms(){if(TERMS)return TERMS;
  sel.innerHTML=['all','universal','social','medical','migration','legal'].map(d=>{
   let n=d==='all'?TERMS.length:TERMS.filter(t=>t.dom===d).length;
   return '<option value="'+d+'">'+DOM_ZH[d]+'（'+n+'）</option>'}).join('');
+ let sm=document.getElementById('termshowmean');if(sm)sm.checked=localStorage.getItem('tolkprov:termShowMean')==='1';
  termStat();document.getElementById('termapp').innerHTML='<p>术语库已加载：'+TERMS.length+' 条。选类别后点「闪卡复习」或「四选一测验」；每次从题库随机抽，今日到期的优先。</p>';
  return TERMS}
 function termPool(){let c=document.getElementById('termcat').value;
@@ -192,7 +193,7 @@ function renderFlash(keep){let el=document.getElementById('termapp');
  '<div id="flashctl"><button onclick="revealTerm()">显示释义</button>'+
  '<button onclick="gradeFlash(true)">✓ 认识</button><button class="alt" onclick="gradeFlash(false)">✗ 不认识</button>'+
  markBtn(t,'toggleTermMarkFlash()')+'</div>';
- if(was)revealTerm()}
+ if(was||localStorage.getItem('tolkprov:termShowMean')==='1')revealTerm()}
 function revealTerm(){let t=termQueue[termIdx];termRevealed=true;
  document.getElementById('termans').innerHTML='<p style="font-size:20px"><b>'+esc(meaning(t))+'</b>'+(uiLang==='zh'?' <span class="meta">'+esc(t.en)+'</span>':'')+'</p>'+
  (t.ex?'<p class="meta">例句：'+esc(t.ex)+'</p>':'');
