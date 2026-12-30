@@ -18,8 +18,15 @@
 <button id="btnmock" onclick="start('mock')">模拟考试（60分钟）</button><button class="alt" id="btnpractice" onclick="start('practice')">练习模式（即时讲解）</button>
 <button class="alt" id="reviewbtn" onclick="showBank()">错题本 · 复习</button><p id="best"></p><p id="srsstat"></p></div>
 <section id="app" class="card"><p>原创练习题，非官方考试题。中文讲解帮助理解；正式考试为瑞典语。</p></section></section>
-<section class="panel" id="panel-term"><div class="card"><h2 id="termtitle" style="margin-top:0">术语词汇</h2><p id="termdesc">按类别的瑞典语术语闪卡与中文释义，间隔复习。内容筹备中。</p><button class="alt" disabled id="termsoon">筹备中</button></div></section>
-<section class="panel" id="panel-dialog"><div class="card"><h2 id="dialogtitle" style="margin-top:0">口试 · 对话</h2><p id="dialogdesc">口试对话场景练习：听原句、自己口译、听参考。内容筹备中。</p><button class="alt" disabled id="dialogsoon">筹备中</button></div></section>
+<section class="panel" id="panel-term"><div class="card"><h2 id="termtitle" style="margin-top:0">术语词汇</h2><p id="termdesc">瑞典语术语 → 中文释义。正式考试术语部分为瑞典语词译成口译语言（20 个语境词 + 40 个术语），这里按社会/医疗/移民/法律/通用分类随机抽练，错的自动进间隔复习。</p>
+<div id="termctl"><select id="termcat" style="font:inherit;padding:11px;border-radius:10px;border:1px solid #14532d;margin:4px"></select>
+<button onclick="termFlash()">闪卡复习</button><button class="alt" onclick="termQuiz()">四选一测验（10题）</button><button class="alt" onclick="termList()">术语列表/搜索</button>
+<p id="termstat" class="meta"></p></div><div id="termapp"><p class="meta">加载术语库…</p></div></div></section>
+<section class="panel" id="panel-dialog"><div class="card"><h2 id="dialogtitle" style="margin-top:0">口试 · 对话</h2><p id="dialogdesc">口试角色扮演练习：随机抽一集对话，逐句听原句 → 自己口译 → 听参考译文，再自评。共 403 集（通用/社会/医疗/移民/法律），和口译练习同一题库。</p>
+<div><select id="dlgcat" style="font:inherit;padding:11px;border-radius:10px;border:1px solid #14532d;margin:4px"></select>
+<button onclick="dlgRandom()">🎲 随机抽一集</button>
+<input id="dlgsearch" placeholder="搜索对话标题/主题" style="font:inherit;padding:11px;border-radius:10px;border:1px solid #14532d;margin:4px;max-width:100%" oninput="dlgList()">
+<p id="dlgstat" class="meta"></p></div><div id="dlgapp"><p class="meta">加载对话库…</p></div></div></section>
 <footer>© 2026 nordverk. 原创练习，非 Kammarkollegiet 官方材料，不保证考试结果。最后更新 2026-12-30。</footer></main>
 <div id="confirmbg" class="modalbg" role="dialog" aria-modal="true" aria-labelledby="confirmtitle" onclick="if(event.target===this)closeConfirm()">
 <div class="modal"><h2 id="confirmtitle">确认交卷？</h2><p id="confirmtext"></p>
@@ -100,9 +107,9 @@ function finish(auto){if(done)return;closeConfirm();done=true;clearInterval(time
  idx.map(j=>{let q=Q[j];return ans[j]===q.a?'':`<div class="card"><b>${j+1}. ${q.q}</b><p>你的答案：${ans[j]>=0?'ABCD'[ans[j]]+'. '+q.o[ans[j]]:'未答'}<br>正确答案：${'ABCD'[q.a]}. ${q.o[q.a]}</p><p>${q.e}</p></div>`}).join('')}
 
 const I18N={
-zh:{intro:'60 题 · 60 分钟 · 四选一。按 Kammarkollegiet 公布的 Realia 结构：社会 10、劳动与教育 10、医疗照护 15、法律与移民 20、口译伦理与技巧 5。',mock:'模拟考试（60分钟）',practice:'练习模式（即时讲解）',install:'＋ 添加到主屏',apk:'安卓APP下载',lang:'🌐 界面语言',tabterm:'术语词汇',tabdialog:'口试对话',termtitle:'术语词汇',termdesc:'按类别的瑞典语术语闪卡与中文释义，间隔复习。内容筹备中。',dialogtitle:'口试 · 对话',dialogdesc:'口试对话场景练习：听原句、自己口译、听参考。内容筹备中。',soon:'筹备中'},
-en:{intro:'60 questions · 60 minutes · four choices. Based on Kammarkollegiet\u2019s Realia structure: society 10, work & education 10, health care 15, law & migration 20, interpreting ethics & technique 5. Explanations are in Chinese for now.',mock:'Mock exam (60 min)',practice:'Practice mode (instant explanations)',install:'+ Add to home screen',apk:'Android app',lang:'🌐 Language',tabterm:'Terminology',tabdialog:'Dialogue',termtitle:'Terminology',termdesc:'Swedish term flashcards by category with spaced repetition. Content in preparation.',dialogtitle:'Oral exam · Dialogue',dialogdesc:'Oral dialogue practice: listen, interpret, hear the reference. Content in preparation.',soon:'Coming soon'},
-sv:{intro:'60 frågor · 60 minuter · fyra alternativ. Enligt Kammarkollegiets realia-struktur: samhälle 10, arbetsmarknad & utbildning 10, vård & omsorg 15, juridik & migration 20, tolketik & teknik 5. Förklaringarna är än så länge på kinesiska.',mock:'Provsimulering (60 min)',practice:'Övningsläge (direkt förklaring)',install:'+ Lägg till på hemskärmen',apk:'Android-app',lang:'🌐 Språk',tabterm:'Terminologi',tabdialog:'Dialog',termtitle:'Terminologi',termdesc:'Svenska termkort per kategori med repetition. Innehåll förbereds.',dialogtitle:'Muntligt prov · Dialog',dialogdesc:'Dialogövning inför muntliga provet: lyssna, tolka, hör referensen. Innehåll förbereds.',soon:'Kommer snart'}};
+zh:{intro:'60 题 · 60 分钟 · 四选一。按 Kammarkollegiet 公布的 Realia 结构：社会 10、劳动与教育 10、医疗照护 15、法律与移民 20、口译伦理与技巧 5。',mock:'模拟考试（60分钟）',practice:'练习模式（即时讲解）',install:'＋ 添加到主屏',apk:'安卓APP下载',lang:'🌐 界面语言',tabterm:'术语词汇',tabdialog:'口试对话',termtitle:'术语词汇',termdesc:'瑞典语术语 → 中文释义，按类别随机抽练，错的进间隔复习。',dialogtitle:'口试 · 对话',dialogdesc:'随机抽一集对话逐句口译：听原句 → 自己口译 → 听参考 → 自评。'},
+en:{intro:'60 questions · 60 minutes · four choices. Based on Kammarkollegiet\u2019s Realia structure: society 10, work & education 10, health care 15, law & migration 20, interpreting ethics & technique 5. Explanations are in Chinese for now.',mock:'Mock exam (60 min)',practice:'Practice mode (instant explanations)',install:'+ Add to home screen',apk:'Android app',lang:'🌐 Language',tabterm:'Terminology',tabdialog:'Dialogue',termtitle:'Terminology',termdesc:'Swedish terms with flashcards, a 10-question quiz and spaced repetition (meanings in English).',dialogtitle:'Oral exam · Dialogue',dialogdesc:'Draw a random dialogue and interpret turn by turn: listen, interpret, hear the reference, self-check.'},
+sv:{intro:'60 frågor · 60 minuter · fyra alternativ. Enligt Kammarkollegiets realia-struktur: samhälle 10, arbetsmarknad & utbildning 10, vård & omsorg 15, juridik & migration 20, tolketik & teknik 5. Förklaringarna är än så länge på kinesiska.',mock:'Provsimulering (60 min)',practice:'Övningsläge (direkt förklaring)',install:'+ Lägg till på hemskärmen',apk:'Android-app',lang:'🌐 Språk',tabterm:'Terminologi',tabdialog:'Dialog',termtitle:'Terminologi',termdesc:'Svenska termer med termkort, quiz och repetition (betydelser på engelska).',dialogtitle:'Muntligt prov · Dialog',dialogdesc:'Dra en slumpmässig dialog och tolka replik för replik: lyssna, tolka, hör referensen.'}};
 let uiLang=new URLSearchParams(location.search).get('lang')||localStorage.getItem('tolkprov:lang')||'zh';
 if(!I18N[uiLang])uiLang='zh';
 function setLang(l){uiLang=I18N[l]?l:'zh';localStorage.setItem('tolkprov:lang',uiLang);
@@ -111,7 +118,6 @@ function applyLang(){let t=I18N[uiLang],set=(id,v)=>{let e=document.getElementBy
  set('intro',t.intro);set('btnmock',t.mock);set('btnpractice',t.practice);set('installbtn',t.install);set('apkbtn',t.apk);
  set('langlabel',t.lang);set('tab-term',t.tabterm);set('tab-dialog',t.tabdialog);
  set('termtitle',t.termtitle);set('termdesc',t.termdesc);set('dialogtitle',t.dialogtitle);set('dialogdesc',t.dialogdesc);
- set('termsoon',t.soon);set('dialogsoon',t.soon);
  let sel=document.getElementById('langsel');if(sel)sel.value=uiLang;document.documentElement.lang=uiLang==='zh'?'zh':uiLang}
 function showTab(n){['realia','term','dialog'].forEach(k=>{document.getElementById('panel-'+k).classList.toggle('on',k===n);
  let b=document.getElementById('tab-'+k);b.classList.toggle('on',k===n);b.setAttribute('aria-selected',k===n)});
@@ -124,6 +130,137 @@ async function installApp(){if(deferredInstall){deferredInstall.prompt();await d
  alert(uiLang==='sv'?'Öppna webbläsarens meny (⋮ eller Dela) och välj \u201cLägg till på hemskärmen\u201d / \u201cInstallera app\u201d.':uiLang==='en'?'Open the browser menu (⋮ or Share) and choose \u201cAdd to Home screen\u201d / \u201cInstall app\u201d.':'打开浏览器菜单（⋮ 或分享），选择「添加到主屏」/「安装应用」。')}
 function apkInfo(){location.href='https://pub-f79cfe88ba0748d5b96be6857f8d48f4.r2.dev/app/tolkprov.apk'}
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+
+/* ===== Terminology + Dialogue tabs ===== */
+const DOM_ZH={all:'全部类别',universal:'通用',social:'社会',medical:'医疗',migration:'移民',legal:'法律'};
+function esc(x){return String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function meaning(t){return uiLang==='zh'?t.zh:t.en}
+/* --- terminology --- */
+let TERMS=null,termQueue=[],termIdx=0,termRevealed=false,quiz=null;
+const TERM_KEY='tolkprov:termSRS';
+function termSRS(){try{return JSON.parse(localStorage.getItem(TERM_KEY))||{}}catch(e){return{}}}
+function termSave(d){localStorage.setItem(TERM_KEY,JSON.stringify(d));termStat()}
+function domOf(ep){let p=ep.split('-')[1];return{uni:'universal',ovning:'universal',soc:'social',extra:'social',med:'medical',mig:'migration',jur:'legal'}[p]||'social'}
+async function loadTerms(){if(TERMS)return TERMS;
+ let raw=await(await fetch('../terminology.json')).json(),seen={};
+ for(let ep in raw)for(let x of raw[ep]){let k=x[0].toLowerCase();
+  if(!seen[k])seen[k]={sv:x[0],zh:x[1],en:x[2],ex:x[3]||'',dom:domOf(ep)}}
+ TERMS=Object.values(seen);
+ let sel=document.getElementById('termcat');
+ sel.innerHTML=['all','universal','social','medical','migration','legal'].map(d=>{
+  let n=d==='all'?TERMS.length:TERMS.filter(t=>t.dom===d).length;
+  return '<option value="'+d+'">'+DOM_ZH[d]+'（'+n+'）</option>'}).join('');
+ termStat();document.getElementById('termapp').innerHTML='<p>术语库已加载：'+TERMS.length+' 条。选类别后点「闪卡复习」或「四选一测验」；每次从题库随机抽，今日到期的优先。</p>';
+ return TERMS}
+function termPool(){let c=document.getElementById('termcat').value;
+ return TERMS.filter(t=>c==='all'||t.dom===c)}
+function termStat(){if(!TERMS)return;let d=termSRS(),v=Object.values(d),t=today();
+ let due=v.filter(x=>x.due<=t).length,known=v.filter(x=>x.box>=3).length;
+ document.getElementById('termstat').textContent='已练 '+v.length+'/'+TERMS.length+' · 今日到期 '+due+' · 已掌握（间隔≥7天）'+known}
+function termGrade(t,ok){let d=termSRS(),k=t.sv.toLowerCase();
+ d[k]=d[k]||{box:0,due:today(),wrong:0};
+ if(ok){d[k].box=Math.min(d[k].box+1,IVL.length-1);d[k].due=plusDays(IVL[d[k].box])}
+ else{d[k].box=0;d[k].wrong=(d[k].wrong||0)+1;d[k].due=plusDays(1)}
+ termSave(d)}
+async function termFlash(){await loadTerms();let pool=termPool(),d=termSRS(),t=today();
+ let due=shuffle(pool.filter(x=>d[x.sv.toLowerCase()]&&d[x.sv.toLowerCase()].due<=t));
+ let fresh=shuffle(pool.filter(x=>!d[x.sv.toLowerCase()]));
+ termQueue=due.concat(fresh).slice(0,20);termIdx=0;
+ if(!termQueue.length){document.getElementById('termapp').innerHTML='<p>这个类别没有到期或新术语了，换个类别或做四选一测验。</p>';return}
+ renderFlash()}
+function renderFlash(){let el=document.getElementById('termapp');
+ if(termIdx>=termQueue.length){el.innerHTML='<h3>闪卡完成 ✓</h3><p>认识的间隔拉长（1→3→7→14→30→60 天），不认识的明天再来。</p><button onclick="termFlash()">再来一组</button>';termStat();return}
+ let t=termQueue[termIdx];termRevealed=false;
+ el.innerHTML='<p class="meta">闪卡 '+(termIdx+1)+'/'+termQueue.length+' · '+DOM_ZH[t.dom]+'</p>'+
+ '<h2 style="font-size:34px;margin:14px 0">'+esc(t.sv)+'</h2><div id="termans"></div>'+
+ '<button onclick="revealTerm()">显示释义</button>'}
+function revealTerm(){let t=termQueue[termIdx];termRevealed=true;
+ document.getElementById('termans').innerHTML='<p style="font-size:20px"><b>'+esc(meaning(t))+'</b>'+(uiLang==='zh'?' <span class="meta">'+esc(t.en)+'</span>':'')+'</p>'+
+ (t.ex?'<p class="meta">例句：'+esc(t.ex)+'</p>':'')+
+ '<button onclick="gradeFlash(false)">✗ 不认识</button><button onclick="gradeFlash(true)">✓ 认识</button>'}
+function gradeFlash(ok){termGrade(termQueue[termIdx],ok);termIdx++;renderFlash()}
+async function termQuiz(){await loadTerms();let pool=shuffle(termPool()).slice(0,10);
+ quiz={qs:pool,i:0,score:0,answered:false};renderQuiz()}
+function renderQuiz(){let el=document.getElementById('termapp'),q=quiz;
+ if(q.i>=q.qs.length){el.innerHTML='<h3>测验完成：'+q.score+'/'+q.qs.length+'</h3><p>答错的术语已进入间隔复习，明天到期。</p><button onclick="termQuiz()">再测一组</button><button class="alt" onclick="termFlash()">闪卡复习</button>';termStat();return}
+ let t=q.qs[q.i];quiz.answered=false;
+ let same=TERMS.filter(x=>x.dom===t.dom&&x.sv!==t.sv&&meaning(x)!==meaning(t));
+ let opts=shuffle([t].concat(shuffle(same).slice(0,3)));
+ quiz.opts=opts;
+ el.innerHTML='<p class="meta">测验 '+(q.i+1)+'/'+q.qs.length+' · '+DOM_ZH[t.dom]+' · 得分 '+q.score+'</p>'+
+ '<h2 style="font-size:30px;margin:12px 0">'+esc(t.sv)+'</h2><p class="meta">选正确的'+(uiLang==='zh'?'中文':'英文')+'释义</p>'+
+ opts.map((o,k)=>'<button class="opt" id="qopt'+k+'" onclick="pickTerm('+k+')">'+'ABCD'[k]+'. '+esc(meaning(o))+'</button>').join('')+'<div id="quizfb"></div>'}
+function pickTerm(k){if(quiz.answered)return;quiz.answered=true;
+ let t=quiz.qs[quiz.i],ok=quiz.opts[k].sv===t.sv;
+ if(ok)quiz.score++;termGrade(t,ok);
+ quiz.opts.forEach((o,j)=>{let b=document.getElementById('qopt'+j);
+  if(o.sv===t.sv)b.classList.add('right');else if(j===k)b.classList.add('wrong')});
+ document.getElementById('quizfb').innerHTML='<p><b>'+(ok?'✓ 正确':'✗ 正确答案：'+esc(meaning(t)))+'</b>'+(t.ex?' <span class="meta">'+esc(t.ex)+'</span>':'')+'</p><button onclick="quiz.i++;renderQuiz()">下一题</button>'}
+async function termList(){await loadTerms();let el=document.getElementById('termapp');
+ el.innerHTML='<input id="termsearch" placeholder="搜索瑞典语/中文/英文" style="font:inherit;padding:11px;border-radius:10px;border:1px solid #14532d;width:100%;box-sizing:border-box" oninput="renderTermList()"><div id="termlist"></div>';
+ renderTermList()}
+function renderTermList(){let kw=(document.getElementById('termsearch').value||'').toLowerCase();
+ let items=termPool().filter(t=>!kw||t.sv.toLowerCase().includes(kw)||t.zh.includes(kw)||t.en.toLowerCase().includes(kw));
+ document.getElementById('termlist').innerHTML='<p class="meta">'+items.length+' 条'+(items.length>100?'（只显示前 100）':'')+'</p>'+
+ items.slice(0,100).map(t=>'<p><b>'+esc(t.sv)+'</b> · '+esc(meaning(t))+' <span class="meta">'+DOM_ZH[t.dom]+'</span></p>').join('')}
+/* --- dialogue / oral --- */
+let EPS=null,dlgEp=null,dlgTurns=[],dlgStopAt=null;
+const DLG_KEY='tolkprov:dialogDone';
+function dlgDone(){try{return JSON.parse(localStorage.getItem(DLG_KEY))||{}}catch(e){return{}}}
+async function loadEps(){if(EPS)return EPS;
+ let c=await(await fetch('../tolk-catalog.json')).json();EPS=c.episodes;
+ let sel=document.getElementById('dlgcat');
+ sel.innerHTML=['all','universal','social','medical','migration','legal'].map(d=>{
+  let n=d==='all'?EPS.length:EPS.filter(e=>e.domain===d).length;
+  return '<option value="'+d+'">'+DOM_ZH[d]+'（'+n+'）</option>'}).join('');
+ dlgStat();
+ document.getElementById('dlgapp').innerHTML='<p>对话库已加载：'+EPS.length+' 集。点「🎲 随机抽一集」按所选类别随机抽（全部类别即按题库配比），或搜索标题点选。</p>';
+ return EPS}
+function dlgStat(){if(!EPS)return;let d=dlgDone();
+ document.getElementById('dlgstat').textContent='已完成 '+Object.keys(d).length+'/'+EPS.length+' 集'}
+function dlgPool(){let c=document.getElementById('dlgcat').value;
+ return EPS.filter(e=>c==='all'||e.domain===c)}
+async function dlgRandom(){await loadEps();let pool=dlgPool();
+ return openDlg(pool[Math.floor(Math.random()*pool.length)])}
+async function dlgList(){await loadEps();let kw=document.getElementById('dlgsearch').value.trim().toLowerCase();
+ if(!kw)return;let items=EPS.filter(e=>e.title.toLowerCase().includes(kw)||(e.tags||[]).join(' ').toLowerCase().includes(kw)).slice(0,30);
+ document.getElementById('dlgapp').innerHTML='<p class="meta">找到 '+items.length+' 集</p>'+
+ items.map(e=>'<button class="opt" onclick="openDlgById(\''+e.id+'\')">'+esc(e.title)+' <span class="meta">'+DOM_ZH[e.domain]+' · '+Math.round(e.duration/60)+' 分钟</span></button>').join('')}
+function openDlgById(id){return openDlg(EPS.find(e=>e.id===id))}
+async function openDlg(ep){dlgEp=ep;let el=document.getElementById('dlgapp');
+ el.innerHTML='<p class="meta">加载对话…</p>';
+ let d=await(await fetch('../'+ep.data)).json();dlgTurns=d.timeline||[];
+ let done=dlgDone()[ep.id];
+ el.innerHTML='<h3>'+esc(ep.title)+'</h3><p class="meta">'+DOM_ZH[ep.domain]+' · '+esc(ep.group||'')+' · '+dlgTurns.length+' 句 · 约 '+Math.round(ep.duration/60)+' 分钟'+(done?' · ✓ 已完成（自评 '+done.rating+'/5）':'')+'</p>'+
+ '<p>逐句练：点「▶ 原句」听一句，在等待时间里自己口译，再点「▶ 参考」听参考译文。原文和参考默认隐藏，点按钮才显示。</p>'+
+ '<audio id="dlgaudio" controls preload="metadata" src="'+ep.audio+'" style="width:100%"></audio>'+
+ '<div><label>速度 <select onchange="document.getElementById(\'dlgaudio\').playbackRate=+this.value" style="font:inherit;padding:6px;border-radius:8px"><option>0.75</option><option selected>1</option><option>1.25</option><option>1.5</option></select></label>'+
+ ' <button class="alt" onclick="dlgRandom()">🎲 再抽一集</button></div>'+
+ dlgTurns.map((t,k)=>'<div class="card"><b>第 '+(k+1)+' 句</b> <span class="meta">'+esc(t.direction||'')+'</span><div>'+
+ '<button onclick="playSeg('+k+',0)">▶ 原句</button><button class="alt" onclick="toggleTxt(\'orig'+k+'\')">原文</button>'+
+ '<button onclick="playSeg('+k+',1)">▶ 参考</button><button class="alt" onclick="toggleTxt(\'ans'+k+'\')">参考译文</button></div>'+
+ '<p id="orig'+k+'" style="display:none">'+esc(t.orig_text)+'</p>'+
+ '<p id="ans'+k+'" style="display:none">'+esc(t.answer_text)+'</p></div>').join('')+
+ '<div class="card"><h3 style="margin-top:0">自评（口试检查）</h3>'+
+ ['漏译/多译','术语准确','数字日期金额','第一人称、不增不减','流畅度/停顿'].map((x,k)=>'<label style="display:block;margin:6px 0"><input type="checkbox" id="chk'+k+'"> '+x+' 没问题</label>').join('')+
+ '<p>整体自评 <select id="dlgrating" style="font:inherit;padding:6px;border-radius:8px"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select> /5</p>'+
+ '<button onclick="dlgFinish()">标记完成</button> <span id="dlgmsg"></span></div>';
+ el.scrollIntoView({behavior:'smooth',block:'start'})}
+function toggleTxt(id){let e=document.getElementById(id);e.style.display=e.style.display==='none'?'block':'none'}
+function playSeg(k,ref){let a=document.getElementById('dlgaudio'),t=dlgTurns[k];
+ a.currentTime=ref?t.answer_start:t.start;dlgStopAt=ref?t.end:t.answer_start;a.play();
+ a.ontimeupdate=()=>{if(dlgStopAt&&a.currentTime>=dlgStopAt){a.pause();dlgStopAt=null}}}
+function dlgFinish(){let d=dlgDone();
+ d[dlgEp.id]={rating:+document.getElementById('dlgrating').value,
+  checks:[0,1,2,3,4].map(k=>document.getElementById('chk'+k).checked),date:today()};
+ localStorage.setItem(DLG_KEY,JSON.stringify(d));dlgStat();
+ document.getElementById('dlgmsg').textContent='✓ 已记录。再抽一集继续。'}
+let _showTab=showTab;
+showTab=function(n){_showTab(n);if(n==='term')loadTerms().catch(e=>{document.getElementById('termapp').innerHTML='<p>术语库加载失败，请刷新重试。</p>'});
+ if(n==='dialog')loadEps().catch(e=>{document.getElementById('dlgapp').innerHTML='<p>对话库加载失败，请刷新重试。</p>'})};
+if(['term','dialog'].includes(initTab))showTab(initTab);
+
 async function share(){let d={title:'Tolkprov',text:'我正在使用这个 Tolkprov 备考网站，有 Realia 模拟考试和练习、错题复习，还有中文讲解，推荐给你：',url:location.href};
  if(navigator.share)try{await navigator.share(d)}catch(e){}else{await navigator.clipboard.writeText(d.text+d.url);alert('链接已复制')}}
 </script></body></html>
