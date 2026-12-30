@@ -189,12 +189,15 @@ function renderFlash(keep){let el=document.getElementById('termapp');
  let t=termQueue[termIdx];let was=keep&&termRevealed;termRevealed=false;
  el.innerHTML='<p class="meta">闪卡 '+(termIdx+1)+'/'+termQueue.length+' · '+DOM_ZH[t.dom]+'</p>'+
  '<h2 style="font-size:34px;margin:14px 0">'+esc(t.sv)+'</h2><div id="termans"></div>'+
- '<button onclick="revealTerm()">显示释义</button>'+markBtn(t,'toggleTermMarkFlash()');
+ '<div id="flashctl"><button onclick="revealTerm()">显示释义</button>'+
+ '<button onclick="gradeFlash(true)">✓ 认识</button><button class="alt" onclick="gradeFlash(false)">✗ 不认识</button>'+
+ markBtn(t,'toggleTermMarkFlash()')+'</div>';
  if(was)revealTerm()}
 function revealTerm(){let t=termQueue[termIdx];termRevealed=true;
  document.getElementById('termans').innerHTML='<p style="font-size:20px"><b>'+esc(meaning(t))+'</b>'+(uiLang==='zh'?' <span class="meta">'+esc(t.en)+'</span>':'')+'</p>'+
- (t.ex?'<p class="meta">例句：'+esc(t.ex)+'</p>':'')+
- '<button onclick="gradeFlash(false)">✗ 不认识</button><button onclick="gradeFlash(true)">✓ 认识</button>'}
+ (t.ex?'<p class="meta">例句：'+esc(t.ex)+'</p>':'');
+ let c=document.getElementById('flashctl');
+ if(c)c.innerHTML='<button onclick="gradeFlash(false)">✗ 不认识</button><button onclick="gradeFlash(true)">✓ 认识</button>'+markBtn(t,'toggleTermMarkFlash()')}
 function gradeFlash(ok){termGrade(termQueue[termIdx],ok);termIdx++;renderFlash()}
 async function termQuiz(){await loadTerms();termView='quiz';
  let n=+(document.getElementById('quizcount')||{}).value||10;
