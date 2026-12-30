@@ -642,8 +642,8 @@ function syncMediaSession(){
   }catch(e){}
 }
 /* Replay button label (Xi 2026-12-28): before the current turn's answer
-   has been shown it plays the answer (播译文); once shown it replays it
-   (重播译文). Sentence-mode pause sits after the answer: replay. */
+   has been shown it plays the answer (播参考); once shown it replays it
+   (重播参考). Sentence-mode pause sits after the answer: replay. */
 function syncReplayLabel(){
   const b=$('#replay');if(!b)return;
   let shown=false;
@@ -651,7 +651,7 @@ function syncReplayLabel(){
     if(sentencePausedAt>=0)shown=true;
     else{const i=curTurnIdx();shown=i>=0&&audio.currentTime>=tl[i].answer_start}
   }
-  const t=shown?T('重播译文','Replay translation','إعادة الترجمة'):T('播译文','Play translation','تشغيل الترجمة');
+  const t=shown?T('重播参考','Replay reference','إعادة الترجمة'):T('播参考','Play reference','تشغيل الترجمة');
   if(b.textContent!==t)b.textContent=t;
 }
 function syncSettings(){
