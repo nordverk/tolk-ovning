@@ -1365,3 +1365,37 @@ init();
  m.onclick=e=>{if(e.target===m)close()};
  document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
 })();
+
+// Share button (icon only, left of add-to-home): system share sheet with
+// localized text + URL carrying current language (and level on svenska).
+(function(){const b=document.getElementById('sharebtn');if(!b)return;
+ const label=L3('分享给朋友','Share with a friend','Dela med en vän','مشاركة مع صديق');
+ b.setAttribute('aria-label',label);b.title=label;
+ const icon=b.innerHTML;
+ b.onclick=async()=>{
+  const u=new URL(location.origin+location.pathname);
+  u.searchParams.set('lang',LANG);
+  let title,text;
+  if(CFG.kind==='sfi'){
+   u.searchParams.set('level',sfiLevel==='sfi-c'?'c':sfiLevel==='sva-g2'?'sva':'d');
+   const lv=sfiLevel==='sva-g2'?'SVA grund 2':(sfiLevel==='sfi-c'?'SFI C':'SFI D');
+   title=L3('Svenska övning · 瑞典语练习','Swedish Practice · Svenska övning','Svenska övning');
+   text=L3('我在用这个免费练瑞典语（SFI C/D + SVA grund 2）：听力、口语、阅读、写作、生词本都有，当前级别 '+lv+'。推荐给你：',
+           'Free Swedish practice (SFI C/D + SVA grund 2): listening, speaking, reading, writing and a word list. Current level: '+lv+'. Try it:',
+           'Gratis svenskaövning (SFI C/D + SVA grund 2): höra, tala, läsa, skriva och ordlista. Nuvarande nivå: '+lv+'. Prova:');
+  }else{
+   title=L3('瑞典语口译练习 · Kontakttolk','Swedish Interpreting Practice · Kontakttolk','Swedish Interpreting Practice','تدريب الترجمة الشفوية السويدية');
+   text=L3('我在用这个免费练瑞典语口译：403 集双向对话（通用/社会/医疗/移民/法律），听原句→自己口译→听参考译文，还有术语表和生词本。推荐给你：',
+           'Free Swedish interpreting practice: 403 bilingual dialogues (general, social, medical, migration, legal) — listen, interpret, then hear the reference. With terminology and a word list. Try it:',
+           'Free Swedish interpreting practice: 403 bilingual dialogues — listen, interpret, then hear the reference. Try it:',
+           'تدريب مجاني على الترجمة الشفوية السويدية: 403 حوارات ثنائية اللغة (عام/اجتماعي/طبي/هجرة/قانوني) — استمع، ترجم، ثم استمع إلى الترجمة المرجعية. جرّبه:');
+  }
+  const url=u.toString();
+  if(navigator.share){try{await navigator.share({title,text,url});return}catch(e){if(e&&e.name==='AbortError')return}}
+  try{await navigator.clipboard.writeText(text+' '+url);
+   b.innerHTML='<span aria-hidden="true" style="font-size:15px;font-weight:800;line-height:1">✓</span>';
+   b.title=L3('链接已复制','Link copied','Länken kopierad','تم نسخ الرابط');
+   setTimeout(()=>{b.innerHTML=icon;b.title=label},1800);
+  }catch(e){prompt(label,text+' '+url)}
+ };
+})();
