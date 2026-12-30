@@ -277,7 +277,7 @@ function termBankItems(){let d=termSRS();
    (termBankFilter==='all'||(termBankFilter==='wrong'&&x.wrong>0)||(termBankFilter==='marked'&&x.marked))})}
 
 /* --- handwriting OCR quiz (both directions) --- */
-let hw=null,hwStrokes=[],hwDrawing=false,hwCur=null;
+let hw=null,hwStrokes=[],hwDrawing=false,hwCur=null,hwNextTimer=null,hwJudgeSeq=0;
 function hwTarget(t){return uiLang==='zh'?t.zh:uiLang==='ar'?(TERM_AR[t.sv]||t.en):t.en}
 function hwDirOf(){let v=(document.getElementById('hwdir')||{}).value||'sv2x';return v}
 async function termHandwrite(){await loadTerms();termView='hw';
@@ -285,7 +285,7 @@ async function termHandwrite(){await loadTerms();termView='hw';
  let pool=shuffle(termPool()).slice(0,n),dir=hwDirOf();
  hw={qs:pool.map(t=>({t,dir:dir==='mix'?(Math.random()<.5?'sv2x':'x2sv'):dir})),i:0,score:0,graded:false};
  renderHW();document.getElementById('termapp').scrollIntoView({behavior:'smooth',block:'start'})}
-function renderHW(){let el=document.getElementById('termapp');
+function renderHW(){clearTimeout(hwNextTimer);let el=document.getElementById('termapp');
  if(hw.i>=hw.qs.length){el.innerHTML='<h3>'+T('手写测验完成：','Handwriting quiz done: ','انتهى اختبار الكتابة اليدوية: ')+hw.score+'/'+hw.qs.length+'</h3><p>'+T('答错的术语已进术语错题本，明天到期。','Wrong terms are in the term review book, due tomorrow.','المصطلحات الخاطئة في دفتر مراجعة المصطلحات وتستحق غدًا.')+'</p><button onclick="termHandwrite()">'+T('再测一组','Another round','جولة أخرى')+'</button><button class="alt" onclick="termBank()">'+T('术语错题本 · 复习','Term review book','دفتر مراجعة المصطلحات')+'</button>';termStat();return}
  let q=hw.qs[hw.i],t=q.t,prompt=q.dir==='sv2x'?t.sv:hwTarget(t);
  let ansLang=q.dir==='sv2x'?T('中文','English','العربية'):T('瑞典语','Swedish','السويدية');
@@ -294,7 +294,7 @@ function renderHW(){let el=document.getElementById('termapp');
  '<h2 style="font-size:32px;margin:12px 0">'+esc(prompt)+'</h2>'+
  '<div class="card" style="margin:10px 0"><p><b>'+T('推荐：用手机手写键盘作答（真手写、支持连笔）','Recommended: answer with your phone handwriting keyboard (real handwriting, cursive OK)','موصى به: أجب بلوحة مفاتيح الكتابة اليدوية في هاتفك (كتابة يدوية حقيقية، المتصلة مقبولة)')+'</b></p>'+
  '<p class="meta">'+T('安卓 Gboard：设置 → 语言 → 中文和瑞典语各勾选「手写」，长按地球键切换语言，然后点下面输入框直接手写。iPhone 内置手写只有中文（瑞典语请打字）。也可以直接键盘打字。','Android Gboard: Settings → Languages → enable Handwriting for both English and Swedish, long-press the globe key to switch, then tap the box below and write. Or just type.','أندرويد Gboard: الإعدادات ← اللغات ← فعّل الكتابة اليدوية للعربية والسويدية، واضغط مطولًا على مفتاح الكرة الأرضية للتبديل، ثم انقر المربع أدناه واكتب. أو اكتب بلوحة المفاتيح.')+'</p>'+
- '<div><input id="hwtype" autocomplete="off" style="font:inherit;font-size:22px;padding:14px;border-radius:10px;border:2px solid #14532d;width:min(520px,92%)" placeholder="'+T('点这里，用手写键盘或打字作答','Tap here — handwriting keyboard or type','انقر هنا — لوحة الكتابة اليدوية أو الكتابة')+'" onkeydown="if(event.key===\'Enter\')hwGradeTyped()"> <button onclick="hwGradeTyped()">'+T('判分','Grade','تصحيح')+'</button></div></div>'+
+ '<div><input id="hwtype" autocomplete="off" style="font:inherit;font-size:22px;padding:14px;border-radius:10px;border:2px solid #14532d;width:min(520px,92%)" placeholder="'+T('点这里，用手写键盘或打字作答','Tap here — handwriting keyboard or type','انقر هنا — لوحة الكتابة اليدوية أو الكتابة')+'" onkeydown="if(event.key===\'Enter\')hwGradeTyped()" oninput="hwAutoGrade()" oncompositionend="hwAutoGrade()"> <button onclick="hwGradeTyped()">'+T('判分','Grade','تصحيح')+'</button></div><p class="meta">'+T('写对（含同义词，如「病人」也可以）会自动判分并自动进入下一题，不用点按钮；写完没自动判分，再点「判分」。','A correct answer (synonyms included) is graded automatically and moves to the next question — no button needed; if nothing happens, tap Grade.','تُصحَّح الإجابة الصحيحة (بما فيها المرادفات) تلقائيًا دون زر؛ وإن لم يحدث شيء فاضغط «تصحيح».')+'</p></div>'+
  '<details><summary style="cursor:pointer;padding:8px 0">'+T('可选：在画布上写（识别为实验功能，连笔可能误读）','Optional: write on the canvas (experimental recognition, cursive may misread)','اختياري: اكتب على اللوحة (تعرّف تجريبي، قد تخطئ الكتابة المتصلة)')+'</summary>'+
  '<canvas id="hwcanvas" width="1000" height="600"></canvas>'+
  '<div><button class="alt" onclick="hwUndo()">'+T('撤销一笔','Undo stroke','التراجع عن خط')+'</button><button class="alt" onclick="hwClear()">'+T('清空','Clear','مسح')+'</button>'+
@@ -352,12 +352,21 @@ function hwJudge(text,conf){let q=hw.qs[hw.i],t=q.t,got=hwNorm(text);
  document.getElementById('hwresult').innerHTML='<div class="card" style="margin:10px 0"><p><b>'+head+'</b></p>'+
  '<p>'+T('识别/作答：','Recognised / your answer: ','المُتعرَّف عليه / إجابتك: ')+'<b>'+esc(text||'—')+'</b><br>'+T('参考答案：','Reference answer: ','الإجابة المرجعية: ')+'<b>'+esc(correct)+'</b></p>'+
  (verdict==='right'&&matched&&hwNorm(matched)!==hwNorm(correct)?'<p class="meta">'+T('同义词/词形变化也算对。','Synonyms / word-form variants count as correct.','تُحسب المرادفات وصيغ الكلمة المختلفة صحيحة.')+'</p>':'')+
+ (verdict==='right'?'<p class="meta">'+T('答对了，自动进入下一题…（想改判请马上点下面按钮）','Correct — moving to the next question automatically… (tap a button below now to override)','صحيح — الانتقال تلقائيًا إلى السؤال التالي… (اضغط زرًا أدناه الآن لتغيير الحكم)')+'</p>':'')+
  (t.ex?'<p class="meta">'+T('例句：','Example: ','مثال: ')+esc(t.ex)+'</p>':'')+
  '<p class="meta">'+T('识别会误读（连笔尤其差），最终由你确认：','Recognition can misread (cursive especially) — you make the final call:','قد يخطئ التعرّف في القراءة (خاصة الكتابة المتصلة) — القرار الأخير لك:')+'</p>'+
- '<button onclick="hwConfirm(true)">'+T('✓ 我写对了','✓ I was right','✓ كنت محقًّا')+'</button><button class="alt" onclick="hwConfirm(false)">'+T('✗ 我写错了','✗ I was wrong','✗ كنت مخطئًا')+'</button></div>'}
-function hwConfirm(ok){if(hw.graded)return;hw.graded=true;let t=hw.qs[hw.i].t;termGrade(t,ok);if(ok)hw.score++;hw.i++;renderHW()}
+ '<button onclick="hwConfirm(true)">'+T('✓ 我写对了','✓ I was right','✓ كنت محقًّا')+'</button><button class="alt" onclick="hwConfirm(false)">'+T('✗ 我写错了','✗ I was wrong','✗ كنت مخطئًا')+'</button></div>';
+ let r=document.getElementById('hwresult');if(r&&r.scrollIntoView)r.scrollIntoView({behavior:'smooth',block:'nearest'});
+ clearTimeout(hwNextTimer);let seq=++hwJudgeSeq,idx=hw.i;
+ if(verdict==='right')hwNextTimer=setTimeout(()=>{if(hw&&!hw.graded&&hw.i===idx&&hwJudgeSeq===seq)hwConfirm(true)},3000)}
+function hwConfirm(ok){clearTimeout(hwNextTimer);if(hw.graded)return;hw.graded=true;let t=hw.qs[hw.i].t;termGrade(t,ok);if(ok)hw.score++;hw.i++;renderHW()}
 function hwGradeTyped(){let v=document.getElementById('hwtype').value.trim();
  if(!v){alert(T('先打字，或在上面手写后点识别。','Type first, or write above and tap recognise.','اكتب أولًا، أو اكتب بخط اليد أعلاه واضغط التعرّف.'));return}hwJudge(v)}
+let hwAutoTimer=null;
+function hwAutoGrade(){if(!hw||hw.graded||hw.i>=hw.qs.length)return;clearTimeout(hwAutoTimer);
+ hwAutoTimer=setTimeout(()=>{if(!hw||hw.graded)return;let el=document.getElementById('hwtype');if(!el)return;
+  let v=el.value.trim();if(!v)return;let q=hw.qs[hw.i];
+  if(hwAlts(q.t,q.dir).some(a=>hwNorm(a)===hwNorm(v)))hwJudge(v)},700)}
 async function hwNative(langTag){if(!('createHandwritingRecognizer' in navigator)||typeof HandwritingStroke==='undefined')return null;
  try{let rec=await navigator.createHandwritingRecognizer({languages:[langTag]});
   let drawing=rec.startDrawing({recognitionType:'text',alternatives:3});
