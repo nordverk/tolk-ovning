@@ -155,16 +155,16 @@ function syncSearchPlaceholder(){
 }
 /* Logical list order (2026-12-27): pinned universal first, then domain
    (social before medical/migration/legal), then group in GROUP_ORDER
-   (综合对话练习1 core7 heads social, after pinned universal), then episode by priority and catalogue
+   (综合对话练习 15 eps heads social, after pinned universal), then episode by priority and catalogue
    order. Catalogue order inside a group is the authored numeric/title
-   sequence (一..七, 01, 02, …) in zh/en/ar alike; title localeCompare
+   sequence (1-1..1-7, 2-1..2-8, 01, 02, …) in zh/en/ar alike; title localeCompare
    scrambled Chinese numerals (一七三二五六四) and differed per language,
    so it is never a sort key. GROUP_ORDER rows are
    [domain, zh group, en group, ar group]; the same group name in
    different domains (住房/Housing, 儿童家庭…) ranks per domain.
    Unknown future groups fall to the end of their domain. */
 const GROUP_ORDER=[["universal","通用练习","General practice","تدريب عام"],
-["social","综合对话练习1","Integrated dialogue 1","حوار شامل ١"],["social","住房","Housing","السكن"],["social","经济家庭","Finances & family","الاقتصاد والأسرة"],
+["social","综合对话练习","Integrated dialogue practice","تدريب الحوار المتكامل"],["social","住房","Housing","السكن"],["social","经济家庭","Finances & family","الاقتصاد والأسرة"],
 ["social","成瘾","Addiction","الإدمان"],["social","治疗康复","Treatment & rehabilitation","العلاج والتأهيل"],
 ["social","强制措施","Compulsory measures","الإجراءات القسرية"],["social","安全退出团伙","Safe exit from gangs","الخروج الآمن من العصابات"],
 ["social","儿童家庭","Children & family","الأطفال والأسرة"],
@@ -227,7 +227,7 @@ function queryTerms(){
   }
   return [...terms].filter(t=>t.length>=2||/[\u4e00-\u9fff]/.test(t));
 }
-const STOD_GROUPS=['综合对话练习1','住房','经济家庭','成瘾','治疗康复','强制措施','安全退出团伙','Integrated dialogue 1','Housing','Finances & family','Addiction','Treatment & rehabilitation','Compulsory measures','Safe exit from gangs','حوار شامل ١','السكن','الاقتصاد والأسرة','الإدمان','العلاج والتأهيل','الإجراءات القسرية','الخروج الآمن من العصابات'];
+const STOD_GROUPS=['综合对话练习','住房','经济家庭','成瘾','治疗康复','强制措施','安全退出团伙','Integrated dialogue practice','Housing','Finances & family','Addiction','Treatment & rehabilitation','Compulsory measures','Safe exit from gangs','تدريب الحوار المتكامل','السكن','الاقتصاد والأسرة','الإدمان','العلاج والتأهيل','الإجراءات القسرية','الخروج الآمن من العصابات'];
 const isStodQuery=()=>['stod och utredning','stod och utredningsenhet','stod- och utredningsenhet'].includes(query);
 function matches(e,terms){
   if(!terms)return true;
@@ -488,7 +488,7 @@ function render(){
     let sectionBar='';
     if(domain==='social'&&!narrowed){
       const sec=g.eps[0].domain==='universal'?T('通用','General','عام')
-        :['综合对话练习1','Integrated dialogue 1','حوار شامل ١'].includes(g.eps[0].group)?T('综合对话','Integrated dialogue','حوار شامل')
+        :['综合对话练习','Integrated dialogue practice','تدريب الحوار المتكامل'].includes(g.eps[0].group)?T('综合对话','Integrated dialogue','حوار شامل')
         :T('主题练习','Topic practice','تدريب حسب الموضوع');
       if(sec!==lastSection){lastSection=sec;sectionBar=`<div class="sectionbar">${esc(sec)}</div>`}
     }
