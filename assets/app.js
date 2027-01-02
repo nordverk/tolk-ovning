@@ -255,7 +255,8 @@ const DOMAIN_ORDER=['universal','social','medical','migration','legal','sfi-c','
 const domainRank=d=>{const i=DOMAIN_ORDER.indexOf(d);return i<0?DOMAIN_ORDER.length:i};
 const groupRank=e=>GROUP_RANK.get(e.domain+'|'+e.group)??9999;
 const epOrder=(a,b)=>(a.priority??999)-(b.priority??999)||(a._idx??0)-(b._idx??0);
-function domains(){return [...new Map(EPS.map(e=>[e.domain,e.domain_zh])).entries()].sort((a,b)=>domainRank(a[0])-domainRank(b[0]))}
+const DOMAIN_LABELS={universal:['通用','General','عام'],social:['社会服务','Social services','الخدمات الاجتماعية'],medical:['医疗','Medical','طبي'],migration:['移民','Migration','الهجرة'],legal:['法律','Legal','قانوني']};
+function domains(){const seen=new Map();for(const e of EPS)if(!seen.has(e.domain))seen.set(e.domain,e.domain_zh);return [...seen.entries()].map(([d,z])=>[d,DOMAIN_LABELS[d]?T(...DOMAIN_LABELS[d]):z]).sort((a,b)=>domainRank(a[0])-domainRank(b[0]))}
 function inDomain(e){
   if(domain==='all')return true;
   if(e.domain===domain)return true;
