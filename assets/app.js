@@ -44,6 +44,65 @@ let waitFactor=1,autoSkip=false,sentenceMode=false,subMode=2;
 let sentencePausedAt=-1,extendTimer=null,extendUntil=0,rafId=null,lastTickTurn=-1,skipArmedFor=-1;
 const store={get(k,d){try{const v=JSON.parse(localStorage.getItem(CFG.key+k));return v??d}catch(e){return d}},set(k,v){try{localStorage.setItem(CFG.key+k,JSON.stringify(v))}catch(e){}}};
 let practiced=new Set(store.get('practiced',[]));
+/* Progress export/import (2027-01-02): file + copyable code, merge on import.
+   Exports done episodes, vocab, settings, last episode and positions for
+   the current language scope only; nothing leaves the device except the
+   file/code the user saves or pastes themselves. */
+function progressPayload(){
+  const settings={};['wait','autoskip','sentence','sub','cross','speed','autonextmode','automark','bgmode','last'].forEach(k=>{const v=store.get(k,null);if(v!==null)settings[k]=v});
+  const positions={};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.startsWith(CFG.key+'pos:')){try{positions[k.slice(CFG.key.length+4)]=JSON.parse(localStorage.getItem(k))}catch(e){}}}
+  let vocab=[];try{vocab=JSON.parse(localStorage.getItem('vocab')||'[]')}catch(e){}
+  return {app:'tolk-ovning',version:1,exportedAt:new Date().toISOString(),lang:LANG,practiced:[...practiced],vocab,settings,positions};
+}
+function progressCode(){return 'TOLK1.'+btoa(unescape(encodeURIComponent(JSON.stringify(progressPayload()))))}
+function applyProgress(d){
+  if(!d||d.app!=='tolk-ovning'||!Array.isArray(d.practiced))throw new Error('bad format');
+  const valid=new Set(EPS.map(e=>e.id));let added=0;
+  d.practiced.forEach(id=>{if(typeof id==='string'&&(!valid.size||valid.has(id))&&!practiced.has(id)){practiced.add(id);added++}});
+  store.set('practiced',[...practiced]);
+  let vocabAdded=0;
+  if(Array.isArray(d.vocab)){let cur=[];try{cur=JSON.parse(localStorage.getItem('vocab')||'[]')}catch(e){}
+    const seen=new Set(cur.map(x=>String(x&&x.w||'').toLowerCase()));
+    d.vocab.forEach(x=>{if(x&&x.w&&!seen.has(String(x.w).toLowerCase())){cur.push(x);seen.add(String(x.w).toLowerCase());vocabAdded++}});
+    try{localStorage.setItem('vocab',JSON.stringify(cur))}catch(e){}}
+  if(d.settings&&typeof d.settings==='object')Object.entries(d.settings).forEach(([k,v])=>{if(['wait','autoskip','sentence','sub','cross','speed','autonextmode','automark','bgmode','last'].includes(k))store.set(k,v)});
+  if(d.positions&&typeof d.positions==='object')Object.entries(d.positions).forEach(([id,v])=>{if(typeof v==='number'&&(!valid.size||valid.has(id)))store.set('pos:'+id,v)});
+  return {added,vocabAdded,total:practiced.size};
+}
+function bindProgressIO(){
+  const ex=$('#exportprogress'),im=$('#importprogress'),codeBtn=$('#importcode'),file=$('#progressfile'),status=$('#progressstatus');
+  if(!ex||ex.dataset.bound)return;ex.dataset.bound='1';
+  const label=(id,zh,en,ar)=>{const e=$(id);if(e)e.textContent=T(zh,en,ar)};
+  label('#exportprogress','⬇ 导出进度','⬇ Export progress','⬇ تصدير التقدم');
+  label('#importprogress','⬆ 导入进度文件','⬆ Import progress file','⬆ استيراد ملف التقدم');
+  label('#importcode','粘贴进度代码导入','Import by pasting code','الاستيراد بلصق الرمز');
+  const say=m=>{if(status)status.textContent=m};
+  ex.onclick=async()=>{
+    const payload=progressPayload(),text=JSON.stringify(payload,null,1);
+    const blob=new Blob([text],{type:'application/json'}),a=document.createElement('a');
+    a.href=URL.createObjectURL(blob);a.download='tolk-progress-'+LANG+'-'+new Date().toISOString().slice(0,10)+'.json';
+    document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+    let copied=false;try{await navigator.clipboard.writeText(progressCode());copied=true}catch(e){}
+    say(T(`已导出 ${payload.practiced.length} 集进度${copied?'，进度代码已复制到剪贴板':''}。换设备时用「导入」恢复。`,
+      `Exported progress for ${payload.practiced.length} episodes${copied?'; progress code copied to clipboard':''}. Use Import on the other device to restore.`,
+      `تم تصدير تقدم ${payload.practiced.length} حلقة${copied?'؛ نُسخ رمز التقدم إلى الحافظة':''}. استخدم الاستيراد في الجهاز الآخر للاستعادة.`));
+  };
+  const doImport=text=>{
+    try{let d;const t=String(text||'').trim();
+      if(t.startsWith('TOLK1.'))d=JSON.parse(decodeURIComponent(escape(atob(t.slice(6)))));
+      else d=JSON.parse(t);
+      const r=applyProgress(d);
+      say(T(`导入完成：新增已练 ${r.added} 集、生词 ${r.vocabAdded} 个，现共已练 ${r.total} 集。正在刷新…`,
+        `Import done: added ${r.added} done episodes and ${r.vocabAdded} words; ${r.total} done in total. Refreshing…`,
+        `اكتمل الاستيراد: أُضيفت ${r.added} حلقة منجزة و${r.vocabAdded} كلمة؛ المجموع ${r.total}. جارٍ التحديث…`));
+      setTimeout(()=>location.reload(),900);
+    }catch(e){say(T('导入失败：文件或代码格式不对，请确认是本应用导出的进度。','Import failed: wrong file or code format. Please use progress exported from this app.','فشل الاستيراد: تنسيق الملف أو الرمز غير صحيح. استخدم تقدماً مُصدّراً من هذا التطبيق.'))}
+  };
+  im.onclick=()=>file&&file.click();
+  if(file)file.onchange=()=>{const f=file.files&&file.files[0];if(!f)return;f.text().then(doImport);file.value=''};
+  codeBtn.onclick=()=>{const t=prompt(T('粘贴进度代码（TOLK1. 开头）或进度 JSON：','Paste the progress code (starting with TOLK1.) or progress JSON:','الصق رمز التقدم (يبدأ بـ TOLK1.) أو JSON التقدم:'));if(t)doImport(t)};
+}
+
 waitFactor=store.get('wait',1);autoSkip=store.get('autoskip',false);sentenceMode=store.get('sentence',false);subMode=store.get('sub',2);cross=store.get('cross',false);let sfiLevel=store.get('level','sfi-d');
 let autoNextMode=store.get('autonextmode',null);if(!['off','next','todo'].includes(autoNextMode))autoNextMode=store.get('autonext',false)===true?'next':'off';let autoMark=store.get('automark',false)===true,bgMode=store.get('bgmode','background');if(bgMode!=='autostop')bgMode='background';let bgAutoPaused=false;
 let autoNextTimer=null,autoNextGen=0,chimeAudio=null;
@@ -72,6 +131,7 @@ function applyStatic(){
     let open=!chosen;
     const sync=()=>{seg.style.display=open?'flex':'none';lt.setAttribute('aria-expanded',String(open));$('#langchange').textContent=T('更改学习语言 ','Change study language ','تغيير لغة الدراسة ')+(open?'▲':'▼')};
     lt.onclick=()=>{open=!open;sync()};sync()}
+  bindProgressIO();
   const cp=document.getElementById('copyright');if(cp)cp.textContent=T('© 2026 nordverk. 保留所有权利。','© 2026 nordverk. All rights reserved.','© 2026 nordverk. جميع الحقوق محفوظة.');
   if(LANG==='zh')return;
   const S=LANG==='ar'?{title:'تدريب الترجمة الشفوية السويدية · Kontakttolk',
