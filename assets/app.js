@@ -514,6 +514,7 @@ function render(){
   if(home)home.style.display='none';
   if(back)back.style.display='';
   const list=visible();
+  if(query&&!list.length){const _q=query;clearTimeout(window._nvMissT);window._nvMissT=setTimeout(()=>{if(query===_q&&typeof nvStats!=='undefined')nvStats.searchMiss(_q)},900)}
   let hint='';
   if(query&&searchFallback){
     hint=T('（当前范围没有，已自动显示全部类别的结果）','(None in the current view — showing results from all categories)','(لا نتائج في العرض الحالي — تُعرض نتائج كل الفئات)');
@@ -585,7 +586,7 @@ function render(){
   });
   document.querySelectorAll('.tag[data-tag]').forEach(el=>el.onclick=ev=>{ev.stopPropagation();$('#search').value=el.dataset.tag;query=norm(el.dataset.tag);view='list';expandedGroup=null;shownByGroup={};$('#clear').style.display='';render()});
   document.querySelectorAll('input[type=checkbox][data-id]').forEach(c=>c.onchange=()=>{
-    c.checked?practiced.add(c.dataset.id):practiced.delete(c.dataset.id);
+    c.checked?practiced.add(c.dataset.id):practiced.delete(c.dataset.id);if(c.checked&&typeof nvStats!=='undefined')nvStats.complete('episode-marked');
     store.set('practiced',[...practiced]);buildToolbar();render();
     if(cur&&cur.id===c.dataset.id)syncDone();
   });
@@ -599,7 +600,7 @@ async function openEp(ep,resume){
   if(!ep)return;
   // dropdown behaviour: clicking the open episode again collapses it
   if(playerOpen&&cur&&cur.id===ep.id&&!resume){closePlayer();render();return}
-  cancelAutoNext();cur=ep;playerOpen=true;store.set('last',ep.id);sentencePausedAt=-1;lastTickTurn=-1;skipArmedFor=-1;clearExtend();tl=[];syncSentenceBounds();
+  cancelAutoNext();cur=ep;playerOpen=true;store.set('last',ep.id);if(typeof nvStats!=='undefined')nvStats.startTask('episode:'+(ep.domain||'all'));sentencePausedAt=-1;lastTickTurn=-1;skipArmedFor=-1;clearExtend();tl=[];syncSentenceBounds();
   if(view!=='list'||!ensureExpanded(ep)){
     query='';deptTag='';filter='all';group='all';view='list';domain=ep.domain;
     const si=$('#search');if(si)si.value='';
@@ -685,7 +686,7 @@ function playChime(done){
   }catch(e){fail()}
 }
 function onEpisodeEnded(){
-  syncEpPlay();if(!cur)return;syncSkipBtn(null);syncSentenceBounds();
+  syncEpPlay();if(!cur)return;if(typeof nvStats!=='undefined')nvStats.complete('episode:'+(cur.domain||'all'));syncSkipBtn(null);syncSentenceBounds();
   if(autoMark){practiced.add(cur.id);store.set('practiced',[...practiced]);syncDone();buildToolbar();render()}
   if(autoNextMode==='off'||!playerOpen)return;
   const nxt=autoNextMode==='todo'?nextUnfinishedEpisode():nextEpisode(),endedId=cur.id,gen=autoNextGen; // nxt null: chime, then stop (no wrap)
@@ -785,7 +786,7 @@ function bindPlayer(){
   if(_psEl&&!_psEl.dataset.toggleBound){_psEl.dataset.toggleBound='1';_psEl.addEventListener('toggle',syncSettings);document.addEventListener('click',e=>{if(_psEl.open&&!_psEl.contains(e.target)){_psEl.open=false;syncSettings()}})}
   syncSettings();
   const upd=$('#updated');if(upd&&CFG.updated)upd.textContent=T('最后更新：','Last updated: ','آخر تحديث: ')+CFG.updated;
-  $('#done').onclick=()=>{if(!cur)return;practiced.has(cur.id)?practiced.delete(cur.id):practiced.add(cur.id);store.set('practiced',[...practiced]);syncDone();buildToolbar();render()};
+  $('#done').onclick=()=>{if(!cur)return;const _was=practiced.has(cur.id);_was?practiced.delete(cur.id):practiced.add(cur.id);if(!_was&&typeof nvStats!=='undefined')nvStats.complete('episode-marked');store.set('practiced',[...practiced]);syncDone();buildToolbar();render()};
   document.querySelectorAll('[data-sub]').forEach(b=>b.onclick=()=>{subMode=+b.dataset.sub;store.set('sub',subMode);syncToggles();fitSubHeight();tick(true)});const _sb=$('#subbtn');if(_sb)_sb.onclick=()=>{subMode=(subMode+1)%3;store.set('sub',subMode);syncToggles();fitSubHeight();tick(true)};
   $('#autoskip').onclick=()=>{autoSkip=!autoSkip;store.set('autoskip',autoSkip);store.set('sentence',sentenceMode);syncToggles()};
   $('#sentence').onclick=()=>{sentenceMode=!sentenceMode;store.set('sentence',sentenceMode);store.set('autoskip',autoSkip);syncToggles()};
